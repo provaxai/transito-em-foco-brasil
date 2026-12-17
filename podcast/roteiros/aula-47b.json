@@ -1,0 +1,26 @@
+{
+  "titulo": "Prova X · Aula 47, parte 2 · Suspensão, cassação e curso preventivo: cumprimento, prazos, cassação, reabilitação e prescrição",
+  "modelo": "eleven_v4",
+  "vozes": {
+    "ana": "4NRXT5DGqWzIcL6iVqtF",
+    "pedro": "3ULAAai0IVN00DTWA6vF"
+  },
+  "falas": [
+    { "voz": "ana", "texto": "Bem-vindo de volta ao Prova X. Este é o segundo episódio da Aula 47: cumprimento da suspensão, curso de reciclagem, prazos, cassação, reabilitação e prescrição." },
+    { "voz": "pedro", "texto": "A notificação da penalidade traz órgão, infrator, processo, suspensão com dosimetria e fundamento legal, data limite para entregar a habilitação ou recorrer à JARI, e data de início do cumprimento. O prazo não é inferior a trinta dias, e não quinze." },
+    { "voz": "ana", "texto": "O início do cumprimento. Sem recurso, quinze dias corridos após o fim do prazo de recurso. Mantida em segunda instância, no dia seguinte ao fim do prazo de entrega. Se o documento físico for entregue antes, na data da entrega." },
+    { "voz": "pedro", "texto": "O Renach registra início e término da penalidade e o período em que o condutor deve fazer o curso de reciclagem, exceto na suspensão por exame toxicológico, em que o curso não é exigido." },
+    { "voz": "ana", "texto": "Cumprido o prazo sem fazer o curso, ou sendo reprovado, a restrição impede devolução ou renovação da CNH, segunda via do documento físico e PID. Flagrado conduzindo nessa situação, recolhe-se o documento físico; sem ele, ou sendo eletrônico, aplica-se o artigo duzentos e trinta e dois do Código, e não o cento e sessenta e cinco." },
+    { "voz": "pedro", "texto": "O documento físico entregue fica nos autos e é devolvido depois do prazo e da aprovação no curso de reciclagem." },
+    { "voz": "ana", "texto": "Os prazos, desde primeiro de novembro de dois mil e dezesseis. Por pontos: de seis meses a um ano, e na reincidência, de oito meses a dois anos. Por infração específica: de dois a oito meses, e na reincidência, de oito a dezoito meses. Exame toxicológico: três meses." },
+    { "voz": "pedro", "texto": "No regime anterior a primeiro de novembro de dois mil e dezesseis: de um a doze meses sem reincidência, e de seis a vinte e quatro meses com reincidência, conforme a multa agravada." },
+    { "voz": "ana", "texto": "Cassação. É instaurada pelo órgão de registro quando o suspenso conduz veículo, na reincidência em doze meses das infrações listadas, e na receptação, descaminho ou contrabando com condenação transitada em julgado." },
+    { "voz": "pedro", "texto": "Conduzir suspenso: o processo só abre depois de esgotada a defesa da infração. Havendo outra infração com suspensão, abre-se só a cassação, sem prejuízo da multa. A ciência por qualquer meio de prova admitido obriga a instaurar, e não se exige abordagem em todos os casos." },
+    { "voz": "ana", "texto": "Sem abordagem, não se cassa o proprietário nas infrações originalmente dele, nem nas de estacionamento sem precisão do início durante a suspensão. Mas pode-se cassar o proprietário que não indica o condutor." },
+    { "voz": "pedro", "texto": "Na reincidência, contam as datas do cometimento. Na primeira infração, aplicam-se todas as penalidades. Na que configura a reincidência, a suspensão prevista deixa de ser aplicada, por causa da cassação." },
+    { "voz": "ana", "texto": "Reabilitação: depois de dois anos da cassação, com todos os exames. São cinco anos se a cassação judicial se basear no artigo duzentos e setenta e oito A do Código. O condutor fica inabilitado até concluir." },
+    { "voz": "pedro", "texto": "Prescrição: a ação punitiva, cinco anos; a executória, cinco anos; e a intercorrente, três anos. Interrompem a prescrição a notificação de instauração, a aplicação da penalidade e o julgamento da JARI. A prescrição fica suspensa durante o processo judicial." },
+    { "voz": "ana", "texto": "Durante o processo, não há restrição no prontuário, como categoria, renovação e transferência. Recurso intempestivo não impede o cadastro no Renach. A prescrição declarada não implica, necessariamente, prejuízo da aplicação das demais penalidades." },
+    { "voz": "pedro", "texto": "As regras valem, no que couber, para a Permissão para Dirigir, a ACC e a PID. Não conceder a CNH ao permissionário não é cassação. Os artigos vinte e nove e trinta e dois foram revogados pela Resolução 844 de 2021. Resumindo: suspensão por pontos, seis meses a um ano; específica, dois a oito meses; toxicológico, três meses; reabilitação, dois anos; prescrição, cinco, cinco e três. Faça os exercícios. Bons estudos." }
+  ]
+}

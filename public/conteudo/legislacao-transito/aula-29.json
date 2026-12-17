@@ -1,0 +1,840 @@
+{
+  "id": "aula-29",
+  "numero": 29,
+  "titulo": "Vidros, películas e visibilidade: Resolução 960/2022 (antigas 216/2006, 253/2007 e 254/2007)",
+  "resumoAula": "A Resolução 960/2022: vidros de segurança (laminado no para-brisa), transmitância mínima de 70% e de 28%, películas e chancela, vedações (película refletiva, adesivos, cortinas, painéis luminosos), danos no para-brisa, medidor de transmitância (valor considerado = medição + 7%) e as infrações do art. 230 e do art. 237.",
+  "edital": "O edital PRF/Cebraspe nº 1/2021 cita as Resoluções CONTRAN nº 216/2006, 253/2007 e 254/2007 (vidros e películas), todas revogadas pela Resolução CONTRAN nº 960/2022, em vigor desde 1º de junho de 2022. Texto lido: DOU de 25/05/2022. Os Anexos (figuras das áreas indispensáveis e da área crítica) não foram estudados.",
+  "tempoEstimadoMin": 80,
+  "radar": {
+    "baseadoEm": "Texto integral da Resolução 960/2022, conferido com o CTB (art. 230, incisos XII, XV, XVI, XVII e XVIII, e art. 237). Todas as questões são inéditas.",
+    "peso": "Aula de peso 3. Os números mais cobrados: 70% (para-brisa e laterais dianteiras) e 28% (demais), valor considerado = medição + 7%, e os limites de danos no para-brisa (3 danos e 20 cm em ônibus, micro-ônibus e caminhões; 2 danos e 10 cm nos demais).",
+    "pegadinhasClassicas": [
+      "Para-brisa laminado; demais vidros temperados ou laminados.",
+      "70% para para-brisa e áreas indispensáveis (inclui laterais dianteiras); 28% para os demais; teto fora dos limites; vigia com retrovisores nos dois lados.",
+      "Película só não refletiva, com chancela legível pelo lado externo.",
+      "Valor considerado = medição realizada + 7%.",
+      "Danos: ônibus, micro-ônibus e caminhões, até três e trinca de 20 cm; demais veículos, até dois e trinca de 10 cm; fratura circular de até 4 cm; zero na área crítica e na faixa de 2,5 cm.",
+      "Art. 230, XVI (película e adesivos nas áreas indispensáveis), XVIII (dano no para-brisa), XV (publicidade) e art. 237 (vidro de segurança em desacordo)."
+    ]
+  },
+  "blocos": [
+    {
+      "id": "a29-b1",
+      "titulo": "Vidros de segurança e transmitância luminosa: 70% e 28% (Res. 960/2022, arts. 1º a 7º)",
+      "incidencia": "alta",
+      "lei": {
+        "artigo": "Res. CONTRAN 960/2022, arts. 1º a 7º",
+        "texto": "Art. 1º Esta Resolução dispõe sobre os requisitos de segurança de vidros, a visibilidade para fins de circulação, o uso de vidros em veículos blindados e o uso de medidores de transmitância luminosa.\n\nArt. 2º Os veículos automotores, os reboques e semirreboques deverão sair de fábrica com as suas partes envidraçadas equipadas com vidros de segurança que atendam aos termos desta Resolução e aos requisitos estabelecidos na ABNT NBR 9491.\n\nParágrafo único. A exigência prevista no caput aplica-se também aos vidros destinados a reposição.\n\nArt. 3º Para circulação nas vias públicas do território nacional é obrigatório o uso de vidro de segurança laminado no para-brisa de todos os veículos e de vidro de segurança temperado, uniformemente protendido, ou laminado, nas demais partes envidraçadas.\n\nArt. 4º A transmitância luminosa das áreas envidraçadas:\n\nI - não poderá ser inferior a 70% para os vidros dos para-brisas e das demais áreas envidraçadas indispensáveis à dirigibilidade do veículo; e\n\nII - não poderá ser inferior a 28% para os vidros que não interferem nas áreas envidraçadas indispensáveis à dirigibilidade do veículo.\n\n§ 1º Consideram-se áreas envidraçadas indispensáveis à dirigibilidade do veículo, conforme ilustrado no Anexo I desta resolução:\n\nI - a área do para-brisa, excluídas a faixa periférica de serigrafia destinada a dar acabamento ao vidro, a área ocupada pela banda degradê, caso existente, conforme estabelece a ABNT NBR 9491, e a faixa de 20 centímetros na parte inferior do para-brisa dos veículos de carga com Peso Bruto Total (PBT) superior a 3.500 kg e dos micro-ônibus e ônibus; e\n\nII - as áreas envidraçadas situadas nas laterais dianteiras do veículo, respeitando o campo de visão do condutor.\n\n§ 2º Aplica-se ao vidro de segurança traseiro (vigia) o disposto no inciso II do caput, desde que o veículo esteja dotado de espelho retrovisor em ambos os lados, conforme a legislação vigente.\n\n§ 3º Os vidros de segurança situados no teto dos veículos ficam excluídos dos limites fixados neste artigo.\n\nArt. 5º Os vidros de segurança aos quais se refere esta Resolução, deverão trazer marcação indelével em local de fácil visualização contendo, no mínimo, a marca do fabricante do vidro e o símbolo de conformidade com a legislação brasileira definido pelo Instituto Nacional de Metrologia, Qualidade e Tecnologia (INMETRO).\n\nArt. 6º Fica a critério do órgão máximo executivo de trânsito da União admitir, exclusivamente para os vidros de segurança, para efeito de comprovação do atendimento da NBR 9491 e suas normas complementares, os resultados de testes e ensaios obtidos por procedimentos ou métodos equivalentes, realizados no exterior.\n\nArt. 7º O fabricante, o representante e o importador do veículo deverão certificar-se de que seus produtos obedecem aos preceitos estabelecidos por esta Resolução, mantendo-se em condição de comprová-los, quando solicitados pelo órgão máximo executivo de trânsito da União."
+      },
+      "explicacao": "**Situação do edital:** as **Resoluções 216/2006, 253/2007 e 254/2007** (vidros e películas), do edital, foram **revogadas** pela **Resolução CONTRAN 960/2022** (junto com a 334/2009, 385/2011, 386/2011, 580/2016, 707/2017, 869/2021 e o art. 3º da 786/2020), **em vigor desde 1º de junho de 2022**.\n\n**Tema:** **requisitos de segurança dos vidros**, **visibilidade para circulação**, **vidros em veículos blindados** e **medidores de transmitância luminosa**.\n\n**De fábrica (art. 2º):** veículos automotores, **reboques e semirreboques** saem **com vidros de segurança** conforme a **ABNT NBR 9491**; vale **também para vidros de reposição**.\n\n**Tipo de vidro para circular (art. 3º):** **PARA-BRISA: vidro de segurança LAMINADO**, em **todos os veículos**. **Demais partes envidraçadas: vidro de segurança TEMPERADO (uniformemente protendido) OU LAMINADO.**\n\n**TRANSMITÂNCIA LUMINOSA (art. 4º), o número que mais cai:**\n\n**NÃO PODE SER INFERIOR A 70%** nos **para-brisas** e nas **demais áreas indispensáveis à dirigibilidade**.\n\n**NÃO PODE SER INFERIOR A 28%** nos vidros que **não** interferem nas áreas indispensáveis à dirigibilidade.\n\n**Áreas indispensáveis à dirigibilidade (§ 1º):** **(I)** a área do **para-brisa**, **excluídas** a **faixa de serigrafia**, a **banda degradê** (se houver) e a **faixa de 20 cm na parte inferior** do para-brisa de **veículos de carga com PBT acima de 3.500 kg, micro-ônibus e ônibus**; e **(II)** as **laterais dianteiras**, respeitado o campo de visão do condutor.\n\n**Vigia (vidro traseiro), § 2º:** vale o limite de **28%**, **desde que o veículo tenha retrovisor externo dos dois lados**. **Vidros do teto (§ 3º): excluídos** desses limites.\n\n**Marcação (art. 5º):** **marcação indelével**, em **local de fácil visualização**, com **no mínimo a marca do fabricante** e o **símbolo de conformidade do INMETRO**. **Ensaios no exterior (art. 6º):** **a critério do órgão máximo executivo de trânsito da União**, **só para vidros de segurança** (aceitos os de órgãos da Comissão ou Comunidade Europeia e dos EUA, com marcações como “E”, “e” ou “DOT”). **Responsabilidade (art. 7º):** **fabricante, representante e importador** devem **comprovar a conformidade** quando solicitado.",
+      "resumo": [
+        "A Res. 960/2022 revogou as Res. 216/2006, 253/2007 e 254/2007 (e outras) e está em vigor desde 1º de junho de 2022.",
+        "Veículos, reboques e semirreboques saem de fábrica com vidros de segurança conforme a ABNT NBR 9491; vale também para reposição.",
+        "Para-brisa: vidro de segurança laminado; demais vidros: temperado ou laminado.",
+        "Transmitância luminosa mínima: 70% para para-brisa e áreas indispensáveis à dirigibilidade; 28% para os demais vidros.",
+        "Áreas indispensáveis: para-brisa (menos serigrafia, banda degradê e faixa de 20 cm em carga acima de 3.500 kg, micro-ônibus e ônibus) e laterais dianteiras.",
+        "Vigia: 28%, desde que haja retrovisor dos dois lados; vidros do teto ficam fora dos limites.",
+        "Marcação indelével com marca do fabricante e símbolo de conformidade do INMETRO."
+      ],
+      "macete": "PARA-BRISA: LAMINADO, ≥ 70%. LATERAIS DIANTEIRAS: ≥ 70%. DEMAIS (traseiro com retrovisores nos dois lados, laterais traseiras): ≥ 28%. TETO: fora. Demais vidros: temperado OU laminado.",
+      "pegadinhas": [
+        "Dizer que as Res. 216, 253 e 254 continuam em vigor (revogadas pela 960/2022).",
+        "Dizer que o para-brisa pode ser de vidro temperado (é obrigatório o laminado).",
+        "Dizer que o limite de 28% vale para o para-brisa (vale para os vidros que não interferem na dirigibilidade; o para-brisa é 70%).",
+        "Dizer que as laterais dianteiras podem ter 28% (são áreas indispensáveis: 70%).",
+        "Dizer que o vigia tem sempre limite de 28%, mesmo sem retrovisores externos (somente com espelho retrovisor em ambos os lados).",
+        "Dizer que os vidros do teto devem ter 70% (ficam excluídos dos limites)."
+      ],
+      "questoes": [
+        {
+          "id": "a29-q01",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "A Resolução CONTRAN nº 960/2022 dispõe sobre os requisitos de segurança de vidros, a visibilidade para fins de circulação, o uso de vidros em veículos blindados e o uso de medidores de transmitância luminosa.",
+          "gabarito": "C",
+          "comentario": "Certo. A Resolução CONTRAN nº 960/2022 dispõe sobre os requisitos de segurança de vidros, a visibilidade para fins de circulação, o uso de vidros em veículos blindados e o uso de medidores de transmitância luminosa (art. 1º).",
+          "dispositivo": "Res. CONTRAN 960/2022, art. 1º"
+        },
+        {
+          "id": "a29-q02",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "As Resoluções CONTRAN nº 216/2006, 253/2007 e 254/2007 foram revogadas pela Resolução nº 960/2022.",
+          "gabarito": "C",
+          "comentario": "Certo. A Resolução nº 960/2022 revogou as Resoluções CONTRAN nº 216/2006, 253/2007 e 254/2007 (art. 22). Quem estuda pela 254/2007 (sobre vidros e películas) está desatualizado.",
+          "dispositivo": "Res. CONTRAN 960/2022, art. 22"
+        },
+        {
+          "id": "a29-q03",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Os veículos automotores, reboques e semirreboques devem sair de fábrica com vidros de segurança que atendam à ABNT NBR 9491, exigência que se aplica também aos vidros de reposição.",
+          "gabarito": "C",
+          "comentario": "Certo. Os veículos automotores, reboques e semirreboques devem sair de fábrica com as partes envidraçadas equipadas com vidros de segurança que atendam à resolução e à ABNT NBR 9491, e a exigência vale também para os vidros de reposição (art. 2º e parágrafo único).",
+          "dispositivo": "Res. CONTRAN 960/2022, art. 2º"
+        },
+        {
+          "id": "a29-q04",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "É obrigatório o uso de vidro de segurança laminado no para-brisa de todos os veículos.",
+          "gabarito": "C",
+          "comentario": "Certo. É obrigatório o uso de vidro de segurança laminado no para-brisa de todos os veículos, enquanto nas demais partes envidraçadas se admite o vidro temperado (uniformemente protendido) ou o laminado (art. 3º). O para-brisa é o único que exige o laminado.",
+          "dispositivo": "Res. CONTRAN 960/2022, art. 3º"
+        },
+        {
+          "id": "a29-q05",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Nas demais partes envidraçadas, é obrigatório o uso exclusivamente de vidro de segurança laminado.",
+          "gabarito": "E",
+          "comentario": "Nas demais partes, é vidro de segurança temperado, uniformemente protendido, ou laminado.",
+          "dispositivo": "Res. CONTRAN 960/2022, art. 3º"
+        },
+        {
+          "id": "a29-q06",
+          "tipo": "me",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "A transmitância luminosa dos vidros dos para-brisas e das demais áreas indispensáveis à dirigibilidade do veículo não poderá ser inferior a:",
+          "opcoes": [
+            "28%.",
+            "40%.",
+            "50%.",
+            "70%.",
+            "75%."
+          ],
+          "gabarito": "D",
+          "comentario": "Art. 4º, I: 70%. Os vidros que não interferem na dirigibilidade: 28%.",
+          "dispositivo": "Res. CONTRAN 960/2022, art. 4º"
+        },
+        {
+          "id": "a29-q07",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "A transmitância luminosa dos vidros que não interferem nas áreas indispensáveis à dirigibilidade não poderá ser inferior a 56%.",
+          "gabarito": "E",
+          "comentario": "Errado. O item trocou “28%” por “56%”; o correto é “28%”. (Res. CONTRAN 960/2022, art. 4º, II).",
+          "dispositivo": "Res. CONTRAN 960/2022, art. 4º, II"
+        },
+        {
+          "id": "a29-q08",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "As áreas envidraçadas situadas nas laterais dianteiras do veículo são consideradas indispensáveis à dirigibilidade e devem ter transmitância não inferior a 28%.",
+          "gabarito": "E",
+          "comentario": "São áreas indispensáveis à dirigibilidade, com mínimo de 70%.",
+          "dispositivo": "Res. CONTRAN 960/2022, art. 4º, § 1º, II"
+        },
+        {
+          "id": "a29-q09",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "No para-brisa dos veículos de carga com PBT superior a 14.000 kg, micro-ônibus e ônibus, a faixa de 20 centímetros da parte inferior não é considerada área indispensável à dirigibilidade.",
+          "gabarito": "E",
+          "comentario": "Errado. O item trocou “3.500 kg” por “14.000 kg”; o correto é “3.500 kg”. (Res. CONTRAN 960/2022, art. 4º, § 1º, I).",
+          "dispositivo": "Res. CONTRAN 960/2022, art. 4º, § 1º, I"
+        },
+        {
+          "id": "a29-q10",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Ao vidro de segurança traseiro (vigia) aplica-se o limite de 7%, desde que o veículo esteja dotado de espelho retrovisor em ambos os lados.",
+          "gabarito": "E",
+          "comentario": "Errado. O item trocou “28%” por “7%”; o correto é “28%”. (Res. CONTRAN 960/2022, art. 4º, § 2º).",
+          "dispositivo": "Res. CONTRAN 960/2022, art. 4º, § 2º"
+        },
+        {
+          "id": "a29-q11",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Os vidros de segurança situados no teto dos veículos ficam excluídos dos limites de transmitância fixados no art. 4º.",
+          "gabarito": "C",
+          "comentario": "Certo. Os vidros de segurança situados no teto dos veículos ficam excluídos dos limites de transmitância do art. 4º (art. 4º, § 3º). Os limites são 70% para o para-brisa e áreas indispensáveis à dirigibilidade e 28% para os demais vidros.",
+          "dispositivo": "Res. CONTRAN 960/2022, art. 4º, § 3º"
+        },
+        {
+          "id": "a29-q12",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Os vidros de segurança devem trazer marcação indelével, em local de fácil visualização, com, no mínimo, a marca do fabricante e o símbolo de conformidade definido pelo INMETRO.",
+          "gabarito": "C",
+          "comentario": "Certo. Os vidros de segurança devem ter marcação indelével, em local de fácil visualização, com no mínimo a marca do fabricante do vidro e o símbolo de conformidade com a legislação brasileira definido pelo Inmetro (art. 5º).",
+          "dispositivo": "Res. CONTRAN 960/2022, art. 5º"
+        },
+        {
+          "id": "a29-q13",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Cabe ao fabricante, ao representante e ao importador do veículo certificar-se de que seus produtos obedecem à resolução, mantendo-se em condição de comprovar quando solicitado pelo órgão máximo executivo de trânsito da União.",
+          "gabarito": "C",
+          "comentario": "Certo. O fabricante, o representante e o importador do veículo devem se certificar de que seus produtos obedecem à resolução e manter-se em condição de comprovar, quando o órgão máximo executivo de trânsito da União solicitar (art. 7º).",
+          "dispositivo": "Res. CONTRAN 960/2022, art. 7º"
+        },
+        {
+          "id": "a29-q14",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O vigia (vidro traseiro) está sujeito ao limite de 28% em qualquer hipótese, ainda que o veículo não possua retrovisor externo em um dos lados.",
+          "gabarito": "E",
+          "comentario": "O limite de 28% vale desde que o veículo esteja dotado de espelho retrovisor em ambos os lados.",
+          "dispositivo": "Res. CONTRAN 960/2022, art. 4º, § 2º"
+        },
+        {
+          "id": "a29-q15",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O limite de transmitância de 70% vale para o para-brisa, mas as laterais dianteiras podem ter 28%.",
+          "gabarito": "E",
+          "comentario": "As laterais dianteiras são áreas indispensáveis à dirigibilidade e também têm mínimo de 70%.",
+          "dispositivo": "Res. CONTRAN 960/2022, art. 4º, § 1º"
+        },
+        {
+          "id": "a29-q16",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O para-brisa pode ser de vidro de segurança temperado, desde que uniformemente protendido.",
+          "gabarito": "E",
+          "comentario": "No para-brisa é obrigatório o vidro de segurança laminado; o temperado serve para as demais partes envidraçadas.",
+          "dispositivo": "Res. CONTRAN 960/2022, art. 3º",
+          "soSimulado": true
+        },
+        {
+          "id": "a29-q17",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "A Resolução CONTRAN nº 960/2022 não revogou as Resoluções 216/2006, 253/2007 e 254/2007, apenas as alterou.",
+          "gabarito": "E",
+          "comentario": "Errado. A Resolução nº 960/2022 revogou as Resoluções nº 216/2006, 253/2007 e 254/2007 (art. 22), e não apenas as alterou.",
+          "dispositivo": "Res. CONTRAN 960/2022, art. 22",
+          "soSimulado": true
+        },
+        {
+          "id": "a29-q57",
+          "tipo": "me",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Com base na Resolução CONTRAN nº 960/2022, ficam excluídos dos limites de 70% as áreas envidraçadas que não são indispensáveis à dirigibilidade do veículo. Para esses vidros, a transmitância luminosa não poderá ser inferior:",
+          "opcoes": [
+            "a 25%.",
+            "a 26%.",
+            "a 28%.",
+            "a 23%."
+          ],
+          "gabarito": "C",
+          "comentario": "Passo a passo: o limite de transmitância luminosa é de 70% para o para-brisa e para as áreas indispensáveis à dirigibilidade (as laterais dianteiras) e de 28% para os demais vidros, como os laterais traseiros e o vigia (desde que haja retrovisor externo dos dois lados). Resposta C. Antes, na Res. 254/2007, o limite era 75% e 70%; hoje são 70% e 28%.",
+          "dispositivo": "Res. CONTRAN 960/2022, arts. 1º a 7º",
+          "soSimulado": true
+        }
+      ]
+    },
+    {
+      "id": "a29-b2",
+      "titulo": "Películas, inscrições, cortinas e vedações; blindados e exclusões (arts. 8º a 12)",
+      "incidencia": "alta",
+      "lei": {
+        "artigo": "Res. CONTRAN 960/2022, arts. 8º a 12",
+        "texto": "Art. 8º A aplicação de película não refletiva nas áreas envidraçadas dos veículos automotores, definidas no artigo 2º, será permitida desde que atendidas as mesmas condições de transmitância para o conjunto vidro-película estabelecidas no artigo 4º.\n\n§ 1º A marca do instalador e o índice de transmitância luminosa existentes em cada conjunto vidro-película localizadas nas áreas envidraçadas dos veículos indispensáveis à dirigibilidade serão gravados indelevelmente na película por meio de chancela.\n\n§ 2º As informações inscritas na chancela devem ser legíveis pelos lados externos dos vidros.\n\nArt. 9º Fora das áreas envidraçadas indispensáveis à dirigibilidade do veículo, a aplicação de inscrições, pictogramas ou painéis decorativos de qualquer espécie será permitida, desde que o veículo possua espelhos retrovisores externos de ambos os lados e que sejam atendidas as mesmas condições de transmitância para o conjunto vidro-pictograma/inscrição estabelecidas no artigo 4º desta Resolução.\n\nArt. 10. São vedados:\n\nI - a aplicação de películas refletivas nas áreas envidraçadas do veículo;\n\nII - a manutenção de películas com bolhas na área crítica de visão do condutor e nas áreas indispensáveis à dirigibilidade do veículo;\n\nIII - o uso de qualquer inscrição, adesivo, legenda ou símbolo pintados ou afixados nas áreas envidraçadas dos veículos indispensáveis à dirigibilidade;\n\nIV - o uso de cortinas, persianas fechadas ou similares nos veículos em movimento, salvo nas áreas não indispensáveis à dirigibilidade, desde que possuam espelhos retrovisores em ambos os lados;\n\nV - o uso de painéis luminosos que reproduzam mensagens dinâmicas ou estáticas, excetuando-se as utilizadas em transporte coletivo de passageiro com finalidade de informar o serviço ao usuário da linha.\n\nArt. 11. O disposto na presente Resolução não se aplica às máquinas agrícolas, rodoviárias e florestais e aos veículos destinados à circulação exclusivamente fora das vias públicas e nem aos veículos incompletos, inacabados e destinados à exportação.\n\nArt. 12. Os veículos blindados são isentos do uso dos vidros de segurança exigidos no artigo 2º e dos requisitos do artigo 4º, aplicando-se às suas áreas envidraçadas o estabelecido na NBR 16218 da ABNT.\n\nParágrafo único. A isenção prevista no caput aplica-se também aos vidros destinados a reposição."
+      },
+      "explicacao": "**Película (art. 8º):** a aplicação de **película NÃO REFLETIVA** é permitida **desde que o conjunto vidro-película atenda aos mesmos índices do art. 4º** (**70% / 28%**). **Chancela (§§ 1º e 2º):** nas áreas indispensáveis à dirigibilidade, **a marca do instalador e o índice de transmitância são gravados indelevelmente na película, por chancela**, e **as informações devem ser legíveis pelo lado EXTERNO** do vidro.\n\n**Inscrições fora das áreas indispensáveis (art. 9º):** **inscrições, pictogramas ou painéis decorativos de qualquer espécie são permitidos**, **desde que o veículo tenha retrovisores externos dos dois lados** e o **conjunto vidro + inscrição atenda ao índice do art. 4º**.\n\n**SÃO VEDADOS (art. 10):**\n\n**I.** **película REFLETIVA** nas áreas envidraçadas;\n\n**II.** **película com BOLHAS** na **área crítica de visão do condutor** e nas áreas indispensáveis à dirigibilidade;\n\n**III.** **qualquer inscrição, adesivo, legenda ou símbolo** (pintado ou afixado) nas **áreas indispensáveis à dirigibilidade**;\n\n**IV.** **cortinas, persianas fechadas ou similares com o veículo em movimento**, **salvo** nas áreas **não indispensáveis à dirigibilidade**, **desde que haja retrovisores dos dois lados**;\n\n**V.** **painéis luminosos** com **mensagens dinâmicas ou estáticas**, **exceto** os do **transporte coletivo** que informam **o serviço ao usuário da linha**.\n\n**Não se aplica (art. 11)** a **máquinas agrícolas, rodoviárias e florestais**, a veículos que circulam **exclusivamente fora das vias públicas**, nem a veículos **incompletos, inacabados e destinados à exportação**.\n\n**Blindados (art. 12):** **isentos** dos **vidros de segurança do art. 2º** e dos **requisitos do art. 4º** (transmitância); suas áreas envidraçadas seguem a **ABNT NBR 16218**; **isenção vale também para vidros de reposição**.",
+      "resumo": [
+        "Película não refletiva é permitida se o conjunto vidro-película atender aos mesmos índices de transmitância (70% e 28%).",
+        "Nas áreas indispensáveis, a película tem chancela gravada com marca do instalador e índice de transmitância, legível pelo lado externo.",
+        "Fora das áreas indispensáveis, inscrições, pictogramas e painéis decorativos são permitidos com retrovisores externos dos dois lados e índice atendido.",
+        "Vedados: película refletiva; película com bolhas na área crítica; inscrição ou adesivo nas áreas indispensáveis; cortinas fechadas em movimento (salvo áreas não indispensáveis e retrovisores nos dois lados); painéis luminosos (exceto informação de linha em transporte coletivo).",
+        "Não se aplica a máquinas agrícolas, rodoviárias e florestais, veículos fora das vias públicas, incompletos, inacabados e de exportação.",
+        "Blindados: isentos dos vidros de segurança e da transmitância; seguem a NBR 16218."
+      ],
+      "macete": "PELÍCULA: só NÃO REFLETIVA, com CHANCELA legível de FORA. VEDADO: refletiva · bolha na área crítica · adesivo/inscrição nas áreas indispensáveis · cortina fechada andando (sem retrovisores nos dois lados) · painel luminoso (exceto linha de ônibus). Blindado: NBR 16218.",
+      "pegadinhas": [
+        "Dizer que película refletiva é permitida em vidros traseiros (é vedada a película refletiva nas áreas envidraçadas).",
+        "Dizer que a chancela deve ser legível pelo lado interno (pelo lado externo).",
+        "Dizer que qualquer adesivo é permitido em qualquer vidro (nas áreas indispensáveis é vedado; fora delas, só com retrovisores dos dois lados e índice atendido).",
+        "Dizer que cortinas fechadas são sempre proibidas, em qualquer vidro (são admitidas nas áreas não indispensáveis à dirigibilidade, com retrovisores nos dois lados).",
+        "Dizer que os painéis luminosos são vedados inclusive os de informação de linha de ônibus (essa é a exceção).",
+        "Dizer que blindados seguem os mesmos 70% e 28% (são isentos; aplica-se a NBR 16218)."
+      ],
+      "questoes": [
+        {
+          "id": "a29-q18",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "A aplicação de película não refletiva nas áreas envidraçadas é permitida, desde que o conjunto vidro-película atenda às mesmas condições de transmitância do art. 4º.",
+          "gabarito": "C",
+          "comentario": "Certo. A aplicação de película não refletiva nas áreas envidraçadas é permitida, desde que o conjunto vidro-película atenda às mesmas condições de transmitância do art. 4º: no mínimo 70% nas áreas indispensáveis à dirigibilidade e 28% nas demais (art. 8º). A película refletiva é vedada (art. 10, I).",
+          "dispositivo": "Res. CONTRAN 960/2022, art. 8º"
+        },
+        {
+          "id": "a29-q19",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Nas áreas envidraçadas indispensáveis à dirigibilidade, a marca do instalador e o índice de transmitância luminosa do conjunto vidro-película devem ser gravados indelevelmente na película por meio de chancela.",
+          "gabarito": "C",
+          "comentario": "Certo. Nas áreas envidraçadas indispensáveis à dirigibilidade, a marca do instalador e o índice de transmitância luminosa do conjunto vidro-película são gravados indelevelmente na película por meio de chancela (art. 8º, § 1º). Aplicar película sem a chancela é infração.",
+          "dispositivo": "Res. CONTRAN 960/2022, art. 8º, § 1º"
+        },
+        {
+          "id": "a29-q20",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "As informações inscritas na chancela devem ser legíveis pelo lado interno dos vidros.",
+          "gabarito": "E",
+          "comentario": "Errado. As informações da chancela devem ser legíveis pelos lados externos dos vidros, e não pelo lado interno (art. 8º, § 2º). O agente precisa lê-las de fora do veículo.",
+          "dispositivo": "Res. CONTRAN 960/2022, art. 8º, § 2º"
+        },
+        {
+          "id": "a29-q21",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Fora das áreas indispensáveis à dirigibilidade, a aplicação de inscrições, pictogramas ou painéis decorativos é permitida, desde que o veículo possua retrovisores externos de ambos os lados e o conjunto vidro-inscrição atenda ao índice do art. 4º.",
+          "gabarito": "C",
+          "comentario": "Certo. Fora das áreas envidraçadas indispensáveis à dirigibilidade, é permitido aplicar inscrições, pictogramas ou painéis decorativos, desde que o veículo tenha retrovisores externos de ambos os lados e o conjunto vidro-inscrição atenda às condições de transmitância do art. 4º (art. 9º).",
+          "dispositivo": "Res. CONTRAN 960/2022, art. 9º"
+        },
+        {
+          "id": "a29-q22",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "É vedada a aplicação de películas refletivas nas áreas envidraçadas do veículo.",
+          "gabarito": "C",
+          "comentario": "Certo. É vedada a aplicação de películas refletivas nas áreas envidraçadas do veículo (art. 10, I). Só a película não refletiva é permitida (art. 8º).",
+          "dispositivo": "Res. CONTRAN 960/2022, art. 10, I"
+        },
+        {
+          "id": "a29-q23",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "É vedada a manutenção de películas com bolhas na área crítica de visão do condutor e nas áreas indispensáveis à dirigibilidade.",
+          "gabarito": "C",
+          "comentario": "Certo. É vedado manter películas com bolhas na área crítica de visão do condutor e nas áreas indispensáveis à dirigibilidade (art. 10, II).",
+          "dispositivo": "Res. CONTRAN 960/2022, art. 10, II"
+        },
+        {
+          "id": "a29-q24",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "É vedado o uso de qualquer inscrição, adesivo, legenda ou símbolo nas áreas envidraçadas indispensáveis à dirigibilidade.",
+          "gabarito": "C",
+          "comentario": "Certo. É vedado o uso de qualquer inscrição, adesivo, legenda ou símbolo, pintados ou afixados, nas áreas envidraçadas indispensáveis à dirigibilidade (art. 10, III). Fora dessas áreas, as inscrições são permitidas, nas condições do art. 9º.",
+          "dispositivo": "Res. CONTRAN 960/2022, art. 10, III"
+        },
+        {
+          "id": "a29-q25",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O uso de cortinas ou persianas fechadas é vedado em qualquer vidro de veículo em movimento, sem nenhuma exceção.",
+          "gabarito": "E",
+          "comentario": "É admitido nas áreas não indispensáveis à dirigibilidade, desde que o veículo possua espelhos retrovisores em ambos os lados.",
+          "dispositivo": "Res. CONTRAN 960/2022, art. 10, IV"
+        },
+        {
+          "id": "a29-q26",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "É vedado o uso de painéis luminosos que reproduzam mensagens dinâmicas ou estáticas, excetuando-se os utilizados em transporte coletivo para informar o serviço ao usuário da linha.",
+          "gabarito": "C",
+          "comentario": "Certo. É vedado o uso de painéis luminosos que reproduzam mensagens dinâmicas ou estáticas, exceto os usados em transporte coletivo de passageiros para informar o serviço ao usuário da linha (art. 10, V).",
+          "dispositivo": "Res. CONTRAN 960/2022, art. 10, V"
+        },
+        {
+          "id": "a29-q27",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "A resolução aplica-se às máquinas agrícolas, rodoviárias e florestais, que devem observar os limites de transmitância.",
+          "gabarito": "E",
+          "comentario": "Não se aplica a elas (nem aos veículos que circulam exclusivamente fora das vias públicas, incompletos, inacabados e destinados à exportação).",
+          "dispositivo": "Res. CONTRAN 960/2022, art. 11"
+        },
+        {
+          "id": "a29-q28",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Os veículos blindados são isentos dos vidros de segurança exigidos no art. 2º e dos requisitos do art. 4º, aplicando-se às suas áreas envidraçadas a NBR 16218 da ABNT.",
+          "gabarito": "C",
+          "comentario": "Certo. Os veículos blindados são isentos do uso dos vidros de segurança exigidos no art. 2º e dos requisitos do art. 4º, e às suas áreas envidraçadas aplica-se a NBR 16218 da ABNT (art. 12).",
+          "dispositivo": "Res. CONTRAN 960/2022, art. 12"
+        },
+        {
+          "id": "a29-q29",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "A isenção dos blindados aplica-se também aos vidros destinados a reposição.",
+          "gabarito": "C",
+          "comentario": "Certo. A isenção dos veículos blindados aplica-se também aos vidros destinados à reposição (art. 12, parágrafo único).",
+          "dispositivo": "Res. CONTRAN 960/2022, art. 12, p. único"
+        },
+        {
+          "id": "a29-q30",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "É permitida a aplicação de película refletiva nos vidros laterais traseiros, desde que respeitado o limite de 28% de transmitância.",
+          "gabarito": "E",
+          "comentario": "É vedada a aplicação de películas refletivas nas áreas envidraçadas do veículo.",
+          "dispositivo": "Res. CONTRAN 960/2022, art. 10, I"
+        },
+        {
+          "id": "a29-q31",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "A película não refletiva é permitida em qualquer percentual de transmitância, desde que tenha chancela.",
+          "gabarito": "E",
+          "comentario": "O conjunto vidro-película deve atender aos limites do art. 4º (70% e 28%), além de ter a chancela.",
+          "dispositivo": "Res. CONTRAN 960/2022, art. 8º"
+        },
+        {
+          "id": "a29-q32",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "É permitida a aplicação de cortinas ou persianas fechadas em qualquer vidro com o veículo em movimento, desde que existam retrovisores dos dois lados.",
+          "gabarito": "E",
+          "comentario": "Só nas áreas envidraçadas não indispensáveis à dirigibilidade e com espelhos retrovisores em ambos os lados.",
+          "dispositivo": "Res. CONTRAN 960/2022, art. 10, IV"
+        },
+        {
+          "id": "a29-q33",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Nas áreas indispensáveis à dirigibilidade, é permitido o adesivo de legenda ou símbolo desde que a transmitância seja de 70%.",
+          "gabarito": "E",
+          "comentario": "É vedado o uso de qualquer inscrição, adesivo, legenda ou símbolo nas áreas indispensáveis à dirigibilidade.",
+          "dispositivo": "Res. CONTRAN 960/2022, art. 10, III",
+          "soSimulado": true
+        }
+      ]
+    },
+    {
+      "id": "a29-b3",
+      "titulo": "Danos no para-brisa, medidor de transmitância (MTL), valor considerado (+7%) e infrações (arts. 13 a 23)",
+      "incidencia": "alta",
+      "lei": {
+        "artigo": "Res. CONTRAN 960/2022, arts. 13 a 23",
+        "texto": "Art. 13. Para efeito desta Resolução, as trincas e fraturas de configuração circular são consideradas dano ao para-brisa.\n\nArt. 14. Na área crítica de visão do condutor e em uma faixa periférica de 2,5 centímetros de largura das bordas externas do para-brisa não devem existir trincas e fraturas de configuração circular e, caso ocorram, não podem ser recuperadas.\n\nArt. 15. Nos para-brisas dos ônibus, micro-ônibus e caminhões, a área crítica de visão do condutor, conforme figura ilustrativa do Anexo II, é aquela situada à esquerda do veículo, determinada por um retângulo de 50 centímetros de altura por 40 centímetros de largura, cujo eixo de simetria vertical é demarcado pela projeção da linha de centro do volante de direção, paralela à linha de centro do veículo, cuja base coincide com a linha tangente do ponto mais alto do volante.\n\nParágrafo único. Nos para-brisas dos veículos de que trata o caput, são permitidos no máximo três danos, exceto nas regiões definidas no art. 14, respeitados os seguintes limites:\n\nI - trinca não superior a 20 centímetros de comprimento; e\n\nII - fratura de configuração circular não superior a 4 centímetros de diâmetro.\n\nArt. 16. Nos demais veículos automotores, a área crítica de visão do condutor é a metade esquerda da região de varredura das palhetas do limpador de para-brisa.\n\nParágrafo único. Nos para-brisas dos veículos de que trata o caput, são permitidos no máximo dois danos, exceto nas regiões definidas no art. 14, respeitando-se os seguintes limites:\n\nI - trinca não superior a 10 centímetros de comprimento; e\n\nII - fratura de configuração circular não superior a 4 centímetros de diâmetro.\n\nArt. 17. A verificação dos índices de transmitância luminosa das áreas envidraçadas de veículos estabelecidos nesta Resolução deve ser efetuada por meio de instrumento denominado medidor de transmitância luminosa - MTL.\n\nParágrafo único. MTL é o instrumento de medição destinado a medir, em valores percentuais, a transmitância luminosa de vidros, películas, filmes e outros materiais simples ou compostos.\n\nArt. 18. O MTL das áreas envidraçadas de veículos deve ter seu modelo aprovado pelo INMETRO e ser aprovado na verificação metrológica em periodicidade conforme regulamentação metrológica em vigor.\n\nArt. 19. O auto de infração lavrado com base na medição da transmitância luminosa e a respectiva notificação da autuação, além do disposto no CTB, e na legislação complementar, deverão conter, expressas em termos percentuais:\n\nI - a medição realizada pelo instrumento;\n\nII - o valor considerado para fins de aplicação de penalidade; e\n\nIII - o limite regulamentado para a área envidraçada fiscalizada.\n\n§ 1º Para obtenção do Valor Considerado (VC), deverá ser somado à Medição Realizada (MR) o percentual de 7% (VC = MR + 7%).\n\n§ 2º Além das demais disposições deste artigo, deve ser informada no auto de infração a identificação da área envidraçada objeto da autuação.\n\nArt. 20. Quando o MTL for dotado de dispositivo impressor, o registro impresso deve conter os seguintes dados: I - data e hora; II - placa do veículo; III - transmitância medida pelo instrumento; IV - área envidraçada fiscalizada; V - identificação do instrumento; e VI - identificação do agente.\n\nArt. 21. O descumprimento do disposto nesta Resolução implicará, conforme o caso, na aplicação ao infrator das seguintes penalidades e medidas administrativas previstas no CTB:\n\nI - art. 230, inciso XII: veículo com painéis luminosos em desacordo com esta Resolução;\n\nII - art. 230, inciso XV: veículo com adesivo, inscrição, legenda, painel, pictograma, pintura, símbolo, ou qualquer outro material de caráter publicitário no para-brisa ou no vidro traseiro do veículo, em desacordo com o previsto nesta Resolução;\n\nIII - art. 230, inciso XVI: a) veículo com vidros total ou parcialmente cobertos por película refletiva ou opaca; b) veículo com vidros cobertos com película não refletiva com índice de transmitância luminosa em desacordo com o previsto nesta Resolução; c) veículo com vidros cobertos com película não refletiva sem chancela; d) veículo com vidros cobertos com película não refletiva com chancela na qual não esteja legível qualquer das informações obrigatórias; e) veículo com adesivo, inscrição, legenda, painel decorativo, pictograma, pintura, símbolo, ou qualquer outro material em desacordo com o previsto nesta Resolução, nas áreas envidraçadas indispensáveis à dirigibilidade.\n\nIV - art. 230, inciso XVII: a) veículo que não possua espelhos retrovisores em ambos os lados, em movimento, com cortinas, persianas ou similares fechadas; e b) veículo que possua espelhos retrovisores em ambos os lados, em movimento, com cortinas, persianas ou similares fechadas, em desacordo com o previsto nesta Resolução;\n\nV - art. 230, inciso XVIII: a) veículo com dano no para-brisa além dos limites e condições estabelecidos nesta Resolução; e b) veículo com ausência de qualquer dos vidros de segurança;\n\nVI - art. 237: veículo com qualquer vidro de segurança em desacordo com o previsto nesta Resolução.\n\nParágrafo único. As situações infracionais descritas nos incisos deste artigo não afastam a possibilidade de aplicação de outras penalidades previstas no CTB.\n\nArt. 22. Fica revogado o art. 3º da Resolução CONTRAN nº 786, de 18 de junho de 2020, e as Resoluções CONTRAN nº 216/2006; nº 253/2007; nº 254/2007; nº 334/2009; nº 385/2011; nº 386/2011; nº 580/2016; nº 707/2017; e nº 869/2021.\n\nArt. 23. Esta Resolução entra em vigor em 1º de junho de 2022."
+      },
+      "explicacao": "**Danos no para-brisa (arts. 13 a 16):** **trincas e fraturas de configuração circular são dano ao para-brisa.** **Na ÁREA CRÍTICA DE VISÃO do condutor e numa FAIXA PERIFÉRICA DE 2,5 CM das bordas externas, NÃO pode haver trinca nem fratura circular, e, se ocorrerem, NÃO podem ser recuperadas** (art. 14).\n\n**Ônibus, micro-ônibus e caminhões (art. 15):** a **área crítica** é um **retângulo de 50 cm de altura por 40 cm de largura**, **à esquerda**, com o **eixo vertical na linha de centro do volante** e a **base na linha tangente ao ponto mais alto do volante**. **Permitidos no máximo TRÊS danos** (fora das regiões do art. 14): **trinca de até 20 cm** e **fratura circular de até 4 cm de diâmetro**.\n\n**Demais veículos (art. 16):** a **área crítica** é a **metade esquerda da região de varredura das palhetas do limpador**. **Permitidos no máximo DOIS danos** (fora das regiões do art. 14): **trinca de até 10 cm** e **fratura circular de até 4 cm**.\n\n**Medidor de transmitância luminosa (MTL) (arts. 17 a 20):** **instrumento que mede em % a transmitância** de **vidros, películas, filmes** e outros materiais. **Modelo aprovado pelo INMETRO** e **aprovado na verificação metrológica** na periodicidade da regulamentação.\n\n**Auto de infração (art. 19):** deve conter, **em percentual**: **(I) a medição realizada; (II) o valor considerado para a penalidade; (III) o limite regulamentado para a área fiscalizada**, e a **identificação da área envidraçada**. **VALOR CONSIDERADO: VC = MR + 7%** (**soma-se 7 pontos à medição realizada**, em favor do condutor). **Exemplo:** medição de **65%** no para-brisa → **VC = 72%** → **não há infração** (o limite é 70%).\n\n**Impressão (art. 20):** o registro impresso traz **data e hora, placa, transmitância medida, área fiscalizada, identificação do instrumento e do agente**.\n\n**INFRAÇÕES (art. 21):**\n\n**Art. 230, XII:** **painéis luminosos** em desacordo. **Art. 230, XV:** **adesivo, inscrição, painel etc. de caráter PUBLICITÁRIO no para-brisa ou no vidro traseiro**.\n\n**Art. 230, XVI:** **película refletiva ou opaca**; **película não refletiva fora do índice**; **sem chancela** ou **chancela ilegível**; **adesivo, pintura etc. nas áreas indispensáveis**.\n\n**Art. 230, XVII:** **cortinas ou persianas fechadas em movimento**, **sem retrovisores nos dois lados** **ou** **com retrovisores mas em desacordo com a resolução**.\n\n**Art. 230, XVIII:** **dano no para-brisa além dos limites** e **ausência de qualquer vidro de segurança**. **Art. 237:** **vidro de segurança em desacordo** com a resolução.\n\n**Os tipos não impedem outras penalidades do CTB** (parágrafo único).",
+      "resumo": [
+        "Trincas e fraturas de configuração circular são dano ao para-brisa; na área crítica de visão e numa faixa de 2,5 cm das bordas não pode haver esses danos, nem recuperados.",
+        "Ônibus, micro-ônibus e caminhões: área crítica de 50 × 40 cm à esquerda; no máximo três danos, com trinca de até 20 cm e fratura circular de até 4 cm.",
+        "Demais veículos: área crítica é a metade esquerda da varredura das palhetas; no máximo dois danos, com trinca de até 10 cm e fratura circular de até 4 cm.",
+        "MTL: instrumento que mede a transmitância em porcentagem; modelo aprovado pelo INMETRO e com verificação metrológica.",
+        "Auto de infração traz a medição realizada, o valor considerado e o limite, além da área envidraçada; VC = MR + 7%.",
+        "Art. 230, XII (painéis), XV (publicidade no para-brisa e vidro traseiro), XVI (película e adesivos nas áreas indispensáveis), XVII (cortinas), XVIII (dano no para-brisa e ausência de vidro) e art. 237 (vidro de segurança em desacordo)."
+      ],
+      "macete": "DANO: área crítica + borda de 2,5 cm = ZERO e não recupera. ÔNIBUS/CAMINHÃO: 50×40, até 3 danos (trinca 20 cm). DEMAIS: metade esquerda do limpador, até 2 danos (trinca 10 cm). Fratura circular: 4 cm. MTL: VC = MR + 7%. Infrações: 230 XII, XV, XVI, XVII, XVIII e 237.",
+      "pegadinhas": [
+        "Dizer que o valor considerado é a medição menos 7% (é a medição mais 7%).",
+        "Dizer que trincas na área crítica podem ser recuperadas se pequenas (não podem existir e, se ocorrerem, não podem ser recuperadas).",
+        "Trocar os limites: ônibus, micro-ônibus e caminhões, três danos e trinca de 20 cm; demais veículos, dois danos e trinca de 10 cm.",
+        "Dizer que a fratura circular admitida é de 10 cm (até 4 cm de diâmetro nos dois casos).",
+        "Dizer que película sem chancela é infração do art. 237 (é do art. 230, XVI; o art. 237 é vidro de segurança em desacordo).",
+        "Dizer que o auto de infração por transmitância dispensa informar o limite regulamentado (deve conter medição realizada, valor considerado e limite)."
+      ],
+      "questoes": [
+        {
+          "id": "a29-p01",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "prova",
+            "texto": "PRF 2021 · Cebraspe",
+            "conferido": true
+          },
+          "enunciado": "Ainda com relação às resoluções do CONTRAN e suas alterações, julgue o item subsequente. É permitido que veículos de passageiros, ônibus, micro-ônibus e caminhões transitem em rodovia com trincas em seus para-brisas, desde que elas estejam dentro do limite previsto em norma específica e não haja fratura de configuração circular.",
+          "gabarito": "E",
+          "comentario": "Fora da área crítica de visão e da faixa de 2,5 cm nas bordas, a norma admite danos limitados: ônibus, micro-ônibus e caminhões, até 3 danos (trinca até 20 cm; fratura circular até 4 cm); demais veículos, até 2 (trinca até 10 cm; fratura circular até 4 cm). Ou seja, uma fratura circular pequena é permitida; o item erra ao exigir que não exista nenhuma.",
+          "dispositivo": "Res. CONTRAN 960/2022, arts. 14 a 16"
+        },
+        {
+          "id": "a29-q34",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Para efeito da resolução, as trincas e fraturas de configuração circular são consideradas dano ao para-brisa.",
+          "gabarito": "C",
+          "comentario": "Certo. Para os efeitos da resolução, as trincas e fraturas de configuração circular são consideradas dano ao para-brisa (art. 13). Na área crítica de visão e na faixa periférica de 2,5 cm das bordas, elas não podem existir nem ser recuperadas (art. 14).",
+          "dispositivo": "Res. CONTRAN 960/2022, art. 13"
+        },
+        {
+          "id": "a29-q35",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Na área crítica de visão do condutor e numa faixa periférica de 3,0 cm das bordas externas do para-brisa não devem existir trincas e fraturas circulares e, caso ocorram, não podem ser recuperadas.",
+          "gabarito": "E",
+          "comentario": "Errado. O item trocou “2,5 cm” por “3,0 cm”; o correto é “2,5 cm”. (Res. CONTRAN 960/2022, art. 14).",
+          "dispositivo": "Res. CONTRAN 960/2022, art. 14"
+        },
+        {
+          "id": "a29-q36",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Nos para-brisas de ônibus, micro-ônibus e caminhões, a área crítica de visão do condutor é um retângulo de 200 cm de altura por 40 cm de largura, situado à esquerda do veículo.",
+          "gabarito": "E",
+          "comentario": "Errado. O item trocou “50 cm” por “200 cm”; o correto é “50 cm”. (Res. CONTRAN 960/2022, art. 15).",
+          "dispositivo": "Res. CONTRAN 960/2022, art. 15"
+        },
+        {
+          "id": "a29-q37",
+          "tipo": "me",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Nos para-brisas de ônibus, micro-ônibus e caminhões, são permitidos, exceto nas regiões do art. 14, no máximo:",
+          "opcoes": [
+            "um dano, com trinca de até 10 cm.",
+            "dois danos, com trinca de até 10 cm.",
+            "três danos, com trinca de até 20 cm e fratura circular de até 4 cm.",
+            "três danos, com trinca de até 10 cm e fratura circular de até 10 cm.",
+            "quatro danos, com trinca de até 20 cm."
+          ],
+          "gabarito": "C",
+          "comentario": "Art. 15, parágrafo único: até três danos; trinca não superior a 20 cm; fratura circular não superior a 4 cm de diâmetro.",
+          "dispositivo": "Res. CONTRAN 960/2022, art. 15, p. único"
+        },
+        {
+          "id": "a29-q38",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Nos demais veículos automotores, a área crítica de visão do condutor é a metade esquerda da região de varredura das palhetas do limpador de para-brisa.",
+          "gabarito": "C",
+          "comentario": "Certo. Nos demais veículos automotores (que não são ônibus, micro-ônibus e caminhões), a área crítica de visão do condutor é a metade esquerda da região de varredura das palhetas do limpador de para-brisa (art. 16). Nos ônibus, micro-ônibus e caminhões, é um retângulo de 50 cm por 40 cm (art. 15).",
+          "dispositivo": "Res. CONTRAN 960/2022, art. 16"
+        },
+        {
+          "id": "a29-q39",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Nos demais veículos automotores, são permitidos no máximo dois danos no para-brisa, fora das regiões do art. 14, com trinca não superior a 11 cm e fratura circular não superior a 4 cm de diâmetro.",
+          "gabarito": "E",
+          "comentario": "Errado. O item trocou “10 cm” por “11 cm”; o correto é “10 cm”. (Res. CONTRAN 960/2022, art. 16, p. único).",
+          "dispositivo": "Res. CONTRAN 960/2022, art. 16, p. único"
+        },
+        {
+          "id": "a29-q40",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Nos automóveis, são permitidos até três danos no para-brisa, com trinca de até 20 cm.",
+          "gabarito": "E",
+          "comentario": "Esse limite é de ônibus, micro-ônibus e caminhões. Nos demais veículos: dois danos e trinca de até 10 cm.",
+          "dispositivo": "Res. CONTRAN 960/2022, art. 16"
+        },
+        {
+          "id": "a29-q41",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "A verificação da transmitância luminosa deve ser feita por meio do medidor de transmitância luminosa (MTL), que mede em valores percentuais a transmitância de vidros, películas e filmes.",
+          "gabarito": "C",
+          "comentario": "Certo. A verificação dos índices de transmitância luminosa é feita por meio do medidor de transmitância luminosa (MTL), instrumento que mede, em valores percentuais, a transmitância de vidros, películas, filmes e outros materiais (art. 17).",
+          "dispositivo": "Res. CONTRAN 960/2022, art. 17"
+        },
+        {
+          "id": "a29-q42",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O MTL deve ter modelo aprovado pelo INMETRO e ser aprovado na verificação metrológica na periodicidade da regulamentação em vigor.",
+          "gabarito": "C",
+          "comentario": "Certo. O MTL das áreas envidraçadas deve ter o modelo aprovado pelo Inmetro e ser aprovado na verificação metrológica, na periodicidade da regulamentação metrológica em vigor (art. 18).",
+          "dispositivo": "Res. CONTRAN 960/2022, art. 18"
+        },
+        {
+          "id": "a29-q43",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O auto de infração lavrado com base na medição da transmitância deve conter a medição realizada, o valor considerado para a penalidade e o limite regulamentado para a área fiscalizada.",
+          "gabarito": "C",
+          "comentario": "Certo. O auto de infração com base na medição da transmitância e a notificação da autuação devem conter, em termos percentuais, a medição realizada pelo instrumento, o valor considerado para aplicar a penalidade e o limite regulamentado para a área fiscalizada (art. 19, I a III). Deve constar também a identificação da área envidraçada autuada (§ 2º).",
+          "dispositivo": "Res. CONTRAN 960/2022, art. 19"
+        },
+        {
+          "id": "a29-q44",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Para obtenção do Valor Considerado, deve ser subtraído da Medição Realizada o percentual de 7%.",
+          "gabarito": "E",
+          "comentario": "Errado. Para obter o Valor Considerado, soma-se 7% à Medição Realizada (VC = MR + 7%), e não se subtrai (art. 19, § 1º). A margem favorece o condutor: o valor considerado fica acima do medido.",
+          "dispositivo": "Res. CONTRAN 960/2022, art. 19, § 1º"
+        },
+        {
+          "id": "a29-q45",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Em medição de 65% de transmitância no para-brisa, o valor considerado é de 72%, superior ao limite mínimo de 70%, e não há infração.",
+          "gabarito": "C",
+          "comentario": "Certo. Com medição de 65% no para-brisa, o Valor Considerado é VC = MR + 7% = 72% (art. 19, § 1º). Como o limite mínimo do para-brisa é 70% (art. 4º, I), 72% é superior ao limite, e não há infração.",
+          "dispositivo": "Res. CONTRAN 960/2022, art. 19, § 1º"
+        },
+        {
+          "id": "a29-q46",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Aplicar película não refletiva sem chancela caracteriza infração do art. 230, inciso XVI, do CTB.",
+          "gabarito": "C",
+          "comentario": "Certo. Aplicar película não refletiva sem a chancela exigida caracteriza infração do art. 230, XVI, do CTB (art. 21, III, c). A chancela é a gravação, na película, da marca do instalador e do índice de transmitância (art. 8º, § 1º).",
+          "dispositivo": "Res. CONTRAN 960/2022, art. 21, III"
+        },
+        {
+          "id": "a29-q47",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Conduzir o veículo com dano no para-brisa além dos limites da resolução caracteriza infração do art. 230, inciso XVIII, do CTB.",
+          "gabarito": "C",
+          "comentario": "Certo. Conduzir o veículo com dano no para-brisa além dos limites da resolução caracteriza infração do art. 230, XVIII, do CTB (art. 21, V, a). Os limites variam: ônibus, micro-ônibus e caminhões admitem até três danos (trinca de até 20 cm e fratura circular de até 4 cm), e os demais veículos, até dois danos (trinca de até 10 cm).",
+          "dispositivo": "Res. CONTRAN 960/2022, art. 21, V"
+        },
+        {
+          "id": "a29-q48",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Transitar com qualquer vidro de segurança em desacordo com a resolução caracteriza infração do art. 237 do CTB.",
+          "gabarito": "C",
+          "comentario": "Certo. Transitar com qualquer vidro de segurança em desacordo com a resolução caracteriza infração do art. 237 do CTB (art. 21, VI).",
+          "dispositivo": "Res. CONTRAN 960/2022, art. 21, VI",
+          "soSimulado": true
+        },
+        {
+          "id": "a29-q49",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Película refletiva no vidro caracteriza infração do art. 237 do CTB, e vidro de segurança em desacordo, do art. 230, inciso XVI.",
+          "gabarito": "E",
+          "comentario": "Está trocado: película refletiva é art. 230, XVI; vidro de segurança em desacordo é art. 237.",
+          "dispositivo": "Res. CONTRAN 960/2022, art. 21",
+          "soSimulado": true
+        },
+        {
+          "id": "a29-q50",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O auto de infração lavrado com base na medição pelo MTL dispensa a informação da área envidraçada fiscalizada, bastando a placa do veículo.",
+          "gabarito": "E",
+          "comentario": "Deve conter a medição realizada, o valor considerado, o limite regulamentado e a identificação da área envidraçada objeto da autuação.",
+          "dispositivo": "Res. CONTRAN 960/2022, art. 19",
+          "soSimulado": true
+        },
+        {
+          "id": "a29-q51",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O adesivo de caráter publicitário no para-brisa ou no vidro traseiro, em desacordo com a resolução, caracteriza infração do art. 230, inciso XV, do CTB.",
+          "gabarito": "C",
+          "comentario": "Certo. O adesivo de caráter publicitário no para-brisa ou no vidro traseiro, em desacordo com a resolução, caracteriza infração do art. 230, XV, do CTB (art. 21, II). Nas áreas indispensáveis à dirigibilidade, qualquer adesivo, inscrição ou símbolo é vedado (art. 10, III).",
+          "dispositivo": "Res. CONTRAN 960/2022, art. 21, II",
+          "soSimulado": true
+        },
+        {
+          "id": "a29-q52",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Nos para-brisas de automóveis, a trinca admitida fora das regiões do art. 14 é de até 20 cm.",
+          "gabarito": "E",
+          "comentario": "Nos demais veículos (que não ônibus, micro-ônibus e caminhões), a trinca admitida é de até 10 cm, com no máximo dois danos.",
+          "dispositivo": "Res. CONTRAN 960/2022, art. 16",
+          "soSimulado": true
+        },
+        {
+          "id": "a29-q53",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "A fratura de configuração circular admitida no para-brisa é de até 10 cm de diâmetro.",
+          "gabarito": "E",
+          "comentario": "É de até 4 cm de diâmetro, tanto nos ônibus, micro-ônibus e caminhões quanto nos demais veículos.",
+          "dispositivo": "Res. CONTRAN 960/2022, arts. 15 e 16",
+          "soSimulado": true
+        },
+        {
+          "id": "a29-q54",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Respeitadas as exceções, nos para-brisas dos ônibus e dos veículos de passeio são permitidos, em geral, até 3 e 2 danos, respectivamente.",
+          "gabarito": "C",
+          "comentario": "Passo a passo: pela Res. CONTRAN nº 960/2022, o para-brisa pode ter, no máximo, três danos em ônibus, micro-ônibus e caminhões (com trinca de até 20 cm e fratura circular de até 4 cm), e, no máximo, dois danos nos demais veículos (trinca de até 10 cm e fratura circular de até 4 cm). CERTO. Macete: 3 danos nos pesados; 2 nos demais.",
+          "dispositivo": "Res. CONTRAN 960/2022, arts. 13 a 23",
+          "soSimulado": true
+        },
+        {
+          "id": "a29-q55",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Nos para-brisas de veículos automotores, a trinca não pode ser superior a 15 cm de comprimento.",
+          "gabarito": "E",
+          "comentario": "Passo a passo: o limite da trinca varia: até 20 cm em ônibus, micro-ônibus e caminhões, e até 10 cm nos demais veículos. Não existe o limite único de 15 cm para todos. ERRADO.",
+          "dispositivo": "Res. CONTRAN 960/2022, arts. 13 a 23",
+          "soSimulado": true
+        },
+        {
+          "id": "a29-q56",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Na área crítica de visão do condutor e em uma faixa periférica de 3,5 centímetros de largura das bordas externas do para-brisa não devem existir trincas e fraturas de configuração circular, e elas não podem ser recuperadas.",
+          "gabarito": "E",
+          "comentario": "Passo a passo: na área crítica de visão do condutor e numa faixa de 2,5 cm das bordas do para-brisa não pode haver trincas nem fraturas de configuração circular, nem recuperadas. A faixa é de 2,5 cm, e não de 3,5 cm. ERRADO. Pegadinha da banca: trocar a medida.",
+          "dispositivo": "Res. CONTRAN 960/2022, arts. 13 a 23",
+          "soSimulado": true
+        }
+      ]
+    }
+  ]
+}

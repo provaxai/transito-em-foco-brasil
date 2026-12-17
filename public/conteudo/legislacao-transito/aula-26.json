@@ -1,0 +1,1085 @@
+{
+  "id": "aula-26",
+  "numero": 26,
+  "titulo": "Sinalização semafórica: Resolução 973/2022 e MBST Vol. V",
+  "resumoAula": "O Volume V do Manual de Sinalização: o que significam as cores e as setas do semáforo (veículos, pedestres, ciclistas e faixa reversível), os tipos de grupo focal, a advertência em amarelo intermitente, o tempo parcial, o entreverdes e onde posicionar semáforos, botoeiras e controladores.",
+  "edital": "A sinalização de trânsito consta do edital PRF/Cebraspe nº 1/2021 pela Resolução CONTRAN nº 160/2004, revogada pela Resolução CONTRAN nº 973/2022, que adotou o Manual Brasileiro de Sinalização de Trânsito (MBST). Texto lido: Volume V do MBST (Sinalização Semafórica, Anexo V da Res. 973/2022, site do órgão máximo executivo de trânsito da União), capítulos de definição, cores e sinais, tipos de semáforos, componentes, amarelo intermitente, tempo parcial, tipos de controle, entreverdes, posicionamento e remoção. Os capítulos de engenharia de tráfego (critérios de implantação por volume, método de Webster, defasagens e coordenação) não foram estudados, por serem pouco prováveis em prova. Os demais volumes têm aula própria (III: Aula 40; VI: Aula 41; VII: Aula 42; VIII: Aula 43; IX: Aula 44). As figuras são páginas inteiras do manual, com as margens cortadas. A numeração interna de alguns itens do manual não coincide com o sumário.",
+  "tempoEstimadoMin": 90,
+  "radar": {
+    "baseadoEm": "Volume V do MBST (itens 1, 2, 3.3, 3.4, 4, 5.7, 9 e 10 conforme o texto), conferido com o CTB para o art. 208. Todas as questões são inéditas.",
+    "peso": "Aula de peso 2. As questões típicas são o significado de cada indicação (amarelo, vermelho intermitente do pedestre, seta), a advertência em amarelo intermitente e o que fazer no apagão do semáforo (a regra de preferência do art. 29, III).",
+    "pegadinhasClassicas": [
+      "Amarelo: término do direito de passagem; parar, salvo se não for possível com segurança.",
+      "Amarelo intermitente: advertência; reduzir a velocidade e observar as normas.",
+      "Vermelho intermitente do pedestre: não inicia a travessia; quem já iniciou conclui.",
+      "Grupo focal de pedestres: só vermelho e verde, quadrado; de ciclistas: vermelho, amarelo e verde, circular.",
+      "Amarelo intermitente por horário: veículos piscam, pedestres apagados; não se usa acima de 60 km/h.",
+      "Tempo parcial: luzes totalmente apagadas fora do período.",
+      "Amarelo mínimo de 3 s (até 40 km/h), 4 s (50 ou 60), 5 s (70); máximo de 5 s.",
+      "Alturas: 5,50 m (projetado), 2,40 m (coluna), 1,75 a 2,0 m (pedestres); botoeira de 0,80 a 1,20 m."
+    ]
+  },
+  "blocos": [
+    {
+      "id": "a26-b1",
+      "titulo": "Sinalização semafórica: função, cores, formas e significados (MBST Vol. V, caps. 1 e 2)",
+      "incidencia": "alta",
+      "lei": {
+        "artigo": "MBST Vol. V (Anexo V da Res. CONTRAN 973/2022), itens 1 e 2.1 a 2.4",
+        "texto": "A sinalização semafórica é um subsistema da sinalização viária que se compõe de indicações luminosas acionadas alternada ou intermitentemente por meio de sistema eletromecânico ou eletrônico. Tem a finalidade de transmitir diferentes mensagens aos usuários da via pública, regulamentando o direito de passagem ou advertindo sobre situações especiais nas vias.\n\nA decisão pela adoção da sinalização semafórica no controle do tráfego deve ser precedida da avaliação da eficácia de outras formas de controle, tais como: controle a partir da obediência às normas gerais de circulação e conduta estabelecidas no CTB; controle com o uso de sinalização vertical de regulamentação (placas R-1 ou R-2) e/ou de sinalização horizontal (faixa de travessia de pedestres tipo zebrada); implantação de rotatórias ou outras formas de canalização do tráfego em interseções.\n\nA sinalização semafórica tem por finalidade transmitir aos usuários a informação sobre o direito de passagem em interseções e/ou seções de via onde o espaço viário é disputado por dois ou mais movimentos conflitantes, ou advertir sobre a presença de situações na via que possam comprometer a segurança dos usuários. É classificada, segundo sua função, em: sinalização semafórica de regulamentação – tem a função de efetuar o controle do trânsito numa interseção ou seção de via, através de indicações luminosas, alternando o direito de passagem dos vários fluxos de veículos e/ou pedestres; sinalização semafórica de advertência – tem a função de advertir sobre a existência de obstáculo ou situação perigosa, devendo o condutor reduzir a velocidade e adotar as medidas de precaução compatíveis com a segurança para seguir adiante.\n\nFocos de forma circular. Vermelha: indica a proibição do direito de passagem; obrigatoriedade do condutor em parar o veículo. Amarela: indica o término do direito de passagem; o condutor deve parar o veículo salvo se não for possível imobilizá-lo em condições de segurança. Verde: indica a permissão do direito de passagem; o condutor tem a permissão de iniciar ou prosseguir em marcha, podendo efetuar os movimentos de acordo com a indicação luminosa e observar as normas de circulação e conduta. Amarela (intermitente): adverte da existência de situação perigosa ou obstáculo; o condutor deve reduzir a velocidade e observar as normas de circulação e conduta. Amarela com seta (opcional): indica término do direito de passagem em semáforo direcional. Vermelha com seta: indica a proibição do direito de passagem de acordo com a direção e sentido da seta. Verde com seta: indica a permissão do direito de passagem de acordo com a direção e sentido da seta. Vermelha e verde (ciclista): indicam para o ciclista a proibição e a permissão do direito de passagem.\n\nFocos de forma quadrada. Vermelha: indica para o pedestre a proibição da travessia; o pedestre não deve iniciar a travessia. Vermelha (intermitente): indica para o pedestre o término do direito de iniciar a travessia; sua duração deve permitir a conclusão das travessias iniciadas no tempo de verde; o pedestre não deve iniciar a travessia, e o que já iniciou no tempo de verde deve concluí-la, atentando para o fato de que os veículos estão prestes a receber indicação luminosa verde. Verde: indica para o pedestre a permissão do direito de travessia. Vermelha com símbolo “X”: indica a proibição de circular na faixa sinalizada. Verde com seta: permite a circulação na faixa indicada pela seta.\n\nFormas e dimensões das lentes: veículos automotores, circular, diâmetro de 200 ou 300 mm; bicicletas, circular, 200 ou 300 mm; faixas reversíveis, quadrada, lado de 300 mm (mínimo); advertência, circular, 200 ou 300 mm; pedestres, quadrada, lado de 200 ou 300 mm. A utilização de focos com formas e/ou sinais diferentes dos previstos, em caráter experimental, só será admitida mediante autorização expressa do CONTRAN.\n\nAs mensagens da sinalização semafórica de regulamentação são imperativas e seu desrespeito constitui infração, conforme Capítulo XV do CTB."
+      },
+      "explicacao": "**O que é:** a sinalização semafórica é formada por **indicações luminosas acionadas alternada ou intermitentemente** (sistema eletromecânico ou eletrônico). **Duas funções:** **regulamentação** (controla o **direito de passagem**, alternando os fluxos de veículos e/ou pedestres) e **advertência** (obstáculo ou situação perigosa; o condutor **reduz a velocidade e toma cuidado**).\n\n**Antes de semaforizar:** o manual manda avaliar **outras formas de controle**: **obedecer às normas gerais do CTB**, **placas R-1 ou R-2** e/ou **faixa de pedestres zebrada**, **rotatórias** ou outras canalizações.\n\n**Foco CIRCULAR (veículos e ciclistas):**\n\n**VERMELHO:** **proíbe o direito de passagem** e **obriga o condutor a parar** (**art. 208 do CTB**, avançar o sinal vermelho: gravíssima). **AMARELO:** **término do direito de passagem**; o condutor **deve parar, salvo se não for possível imobilizar o veículo em condições de segurança**. **VERDE:** **permite iniciar ou prosseguir**, **observadas as normas de circulação e conduta**. **AMARELO INTERMITENTE:** **advertência**; **reduzir a velocidade** e observar as normas. **COM SETA:** **vermelho com seta** (proíbe naquela direção), **verde com seta** (permite naquela direção) e **amarelo com seta (opcional)** no semáforo direcional.\n\n**Foco QUADRADO (pedestres e faixa reversível):**\n\n**VERMELHO fixo:** pedestre **não inicia** a travessia. **VERMELHO INTERMITENTE:** acabou o direito de **iniciar** a travessia; quem **já começou no verde conclui**, e os **veículos estão prestes a receber o verde**. **VERDE:** pode **iniciar** a travessia. **Faixa reversível:** **vermelho com “X”** (proibido circular na faixa) e **verde com seta** (pode circular).\n\n**Formas e tamanhos de lente:** **veículos, bicicletas e advertência: circular, 200 ou 300 mm de diâmetro.** **Pedestres: quadrada, lado de 200 ou 300 mm.** **Faixa reversível: quadrada, lado de 300 mm (mínimo).** **Foco de forma ou sinal diferente** só **em caráter experimental com autorização expressa do CONTRAN**.\n\n**Aspecto legal:** as mensagens da semafórica de regulamentação são **imperativas**; o desrespeito é **infração do Capítulo XV do CTB**. (A **ordem de prevalência** dos sinais, com o **agente de trânsito acima do semáforo**, está no **art. 89** do CTB, **Aula 7**.)",
+      "resumo": [
+        "Sinalização semafórica: indicações luminosas alternadas ou intermitentes; função de regulamentação (direito de passagem) ou de advertência.",
+        "Antes de semaforizar, avaliar outras formas de controle (normas do CTB, R-1 ou R-2, faixa zebrada, rotatórias).",
+        "Vermelho: proíbe a passagem e obriga a parar; amarelo: fim do direito de passagem, parar salvo se não for possível com segurança; verde: permite iniciar ou prosseguir.",
+        "Amarelo intermitente: adverte; reduzir a velocidade e observar as normas.",
+        "Pedestres: vermelho (não inicia), vermelho intermitente (não inicia; quem já iniciou conclui), verde (pode iniciar).",
+        "Faixa reversível: vermelho com “X” (proibido) e verde com seta (permitido).",
+        "Lentes: veículos, bicicletas e advertência circulares de 200 ou 300 mm; pedestres quadradas de 200 ou 300 mm; faixa reversível quadrada de 300 mm no mínimo.",
+        "Mensagens de regulamentação são imperativas; desrespeito é infração do Capítulo XV do CTB."
+      ],
+      "macete": "VERMELHO = PARA; AMARELO = FIM do direito (para, salvo se NÃO der com segurança); VERDE = pode; AMARELO PISCANTE = ADVERTÊNCIA (reduz). Pedestre: VERMELHO PISCANTE = não começa, quem começou TERMINA. Lente: 200 ou 300 mm.",
+      "pegadinhas": [
+        "Dizer que o amarelo manda acelerar para atravessar (indica o término do direito de passagem; deve parar, salvo se não for possível imobilizar com segurança).",
+        "Dizer que o amarelo intermitente é sinal de regulamentação que proíbe a passagem (é advertência: reduzir a velocidade e observar as normas).",
+        "Dizer que o vermelho intermitente do pedestre manda interromper a travessia já iniciada (quem iniciou no verde deve concluí-la).",
+        "Dizer que os focos de pedestres são circulares (são quadrados).",
+        "Dizer que o município pode adotar livremente focos de formas e sinais diferentes (só em caráter experimental, com autorização expressa do CONTRAN).",
+        "Dizer que o semáforo sempre é a melhor solução e dispensa avaliar outras formas de controle (deve-se avaliar a eficácia de outras formas antes)."
+      ],
+      "questoes": [
+        {
+          "id": "a26-q01",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "A sinalização semafórica tem a finalidade de regulamentar o direito de passagem ou advertir sobre situações especiais nas vias, por meio de indicações luminosas acionadas alternada ou intermitentemente.",
+          "gabarito": "C",
+          "comentario": "Certo. A sinalização semafórica é um subsistema da sinalização viária composto de indicações luminosas, acionadas alternada ou intermitentemente, com a finalidade de regulamentar o direito de passagem ou advertir sobre situações especiais nas vias (MBST Vol. V, cap. 1).",
+          "dispositivo": "MBST Vol. V (Anexo V da Res. CONTRAN 973/2022), cap. 1"
+        },
+        {
+          "id": "a26-q02",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "A decisão de adotar a sinalização semafórica deve ser precedida da avaliação da eficácia de outras formas de controle, como as normas gerais do CTB, as placas R-1 ou R-2, a faixa de pedestres zebrada e as rotatórias.",
+          "gabarito": "C",
+          "comentario": "Certo. A decisão de adotar semáforo deve ser precedida da avaliação da eficácia de outras formas de controle: obediência às normas gerais do CTB, sinalização vertical (placas R-1 ou R-2), faixa de pedestres zebrada e rotatórias ou canalização (MBST Vol. V, item 1.1). O semáforo não é o primeiro recurso.",
+          "dispositivo": "MBST Vol. V (Anexo V da Res. CONTRAN 973/2022), 1.1"
+        },
+        {
+          "id": "a26-q03",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "A sinalização semafórica de advertência tem a função de efetuar o controle do trânsito numa interseção, alternando o direito de passagem dos fluxos.",
+          "gabarito": "E",
+          "comentario": "Essa é a função da semafórica de regulamentação. A de advertência avisa de obstáculo ou situação perigosa, e o condutor deve reduzir a velocidade.",
+          "dispositivo": "MBST Vol. V (Anexo V da Res. CONTRAN 973/2022), 2.1"
+        },
+        {
+          "id": "a26-q04",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "A indicação luminosa vermelha, em foco circular, indica a proibição do direito de passagem e a obrigatoriedade de o condutor parar o veículo.",
+          "gabarito": "C",
+          "comentario": "Certo. A luz vermelha, em foco circular, indica a proibição do direito de passagem e a obrigatoriedade de o condutor parar o veículo (MBST Vol. V, Tabela 3.1).",
+          "dispositivo": "MBST Vol. V (Anexo V da Res. CONTRAN 973/2022), Tabela 3.1"
+        },
+        {
+          "id": "a26-q05",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "A indicação luminosa amarela indica o término do direito de passagem, e o condutor deve parar o veículo, salvo se não for possível imobilizá-lo em condições de segurança.",
+          "gabarito": "C",
+          "comentario": "Certo. A luz amarela indica o término do direito de passagem, e o condutor deve parar o veículo, salvo se não for possível imobilizá-lo em condições de segurança (MBST Vol. V, Tabela 3.1). A regra é parar, e a exceção é a impossibilidade de frear com segurança.",
+          "dispositivo": "MBST Vol. V (Anexo V da Res. CONTRAN 973/2022), Tabela 3.1"
+        },
+        {
+          "id": "a26-q06",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "A indicação amarela autoriza o condutor a acelerar para concluir a travessia da interseção.",
+          "gabarito": "E",
+          "comentario": "Indica o término do direito de passagem; o condutor deve parar, salvo se não for possível imobilizar o veículo em condições de segurança.",
+          "dispositivo": "MBST Vol. V (Anexo V da Res. CONTRAN 973/2022), Tabela 3.1"
+        },
+        {
+          "id": "a26-q07",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O amarelo intermitente adverte da existência de situação perigosa ou obstáculo, devendo o condutor reduzir a velocidade e observar as normas de circulação e conduta.",
+          "gabarito": "C",
+          "comentario": "Certo. O amarelo intermitente adverte da existência de situação perigosa ou obstáculo, e o condutor deve reduzir a velocidade e observar as normas de circulação e conduta (MBST Vol. V, Tabela 3.1). Não manda parar, e sim ter cautela.",
+          "dispositivo": "MBST Vol. V (Anexo V da Res. CONTRAN 973/2022), Tabela 3.1"
+        },
+        {
+          "id": "a26-q08",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O vermelho com seta indica a proibição do direito de passagem de acordo com a direção e o sentido da seta apresentada na indicação luminosa.",
+          "gabarito": "C",
+          "comentario": "Certo. O vermelho com seta indica a proibição do direito de passagem de acordo com a direção e o sentido da seta apresentada na indicação luminosa (MBST Vol. V, Tabela 3.1). Já o verde com seta permite a passagem na direção da seta.",
+          "dispositivo": "MBST Vol. V (Anexo V da Res. CONTRAN 973/2022), Tabela 3.1"
+        },
+        {
+          "id": "a26-q09",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "No semáforo de pedestres, o vermelho intermitente indica o término do direito de iniciar a travessia, e o pedestre que já a iniciou no verde deve concluí-la.",
+          "gabarito": "C",
+          "comentario": "Certo. No semáforo de pedestres, o vermelho intermitente indica o fim do direito de iniciar a travessia: o pedestre não deve começar a atravessar, e quem já começou no verde deve concluí-la, pois os veículos estão prestes a receber o verde (MBST Vol. V, Tabela 3.2).",
+          "dispositivo": "MBST Vol. V (Anexo V da Res. CONTRAN 973/2022), Tabela 3.2"
+        },
+        {
+          "id": "a26-q10",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Quando o semáforo de pedestres está com o vermelho intermitente, o pedestre que já iniciou a travessia deve interrompê-la e retornar à calçada de origem.",
+          "gabarito": "E",
+          "comentario": "Errado. Com o vermelho intermitente de pedestres, quem iniciou a travessia no tempo de verde deve concluí-la, e não voltar à calçada (MBST Vol. V, Tabela 3.2). O que não se deve fazer é iniciar a travessia.",
+          "dispositivo": "MBST Vol. V (Anexo V da Res. CONTRAN 973/2022), Tabela 3.2"
+        },
+        {
+          "id": "a26-q11",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Na faixa reversível, o foco vermelho com o símbolo “X” indica a proibição de circular na faixa sinalizada, e o verde com seta permite a circulação na faixa indicada.",
+          "gabarito": "C",
+          "comentario": "Certo. Na faixa reversível, o foco vermelho com o símbolo “X” indica a proibição de circular na faixa sinalizada, e o verde com seta permite a circulação na faixa indicada pela seta (MBST Vol. V, Tabela 3.2).",
+          "dispositivo": "MBST Vol. V (Anexo V da Res. CONTRAN 973/2022), Tabela 3.2"
+        },
+        {
+          "id": "a26-q12",
+          "tipo": "me",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Os focos dos semáforos destinados a pedestres têm forma e dimensão de lente de:",
+          "opcoes": [
+            "circular, diâmetro de 200 ou 300 mm.",
+            "circular, diâmetro de 100 mm.",
+            "quadrada, lado de 200 ou 300 mm.",
+            "quadrada, lado de 300 mm (mínimo).",
+            "retangular, de 300 por 200 mm."
+          ],
+          "gabarito": "C",
+          "comentario": "Pedestres: quadrada, lado de 200 ou 300 mm. A quadrada de 300 mm (mínimo) é a da faixa reversível.",
+          "dispositivo": "MBST Vol. V (Anexo V da Res. CONTRAN 973/2022), Tabela 3.3"
+        },
+        {
+          "id": "a26-q13",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O uso de focos com formas ou sinais diferentes dos previstos no manual, em caráter experimental, só é admitido mediante autorização expressa do CONTRAN.",
+          "gabarito": "C",
+          "comentario": "Certo. O uso de focos com formas ou sinais diferentes dos previstos no manual, em caráter experimental, só é admitido mediante autorização expressa do CONTRAN (MBST Vol. V, item 2.2.1). O órgão local não pode criar sinais por conta própria.",
+          "dispositivo": "MBST Vol. V (Anexo V da Res. CONTRAN 973/2022), 2.2.1"
+        },
+        {
+          "id": "a26-q14",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "As mensagens da sinalização semafórica de regulamentação são imperativas, e seu desrespeito constitui infração, conforme o Capítulo XV do CTB.",
+          "gabarito": "C",
+          "comentario": "Certo. As mensagens da sinalização semafórica de regulamentação são imperativas, e seu desrespeito constitui infração, conforme o Capítulo XV do CTB (MBST Vol. V, item 2.4).",
+          "dispositivo": "MBST Vol. V (Anexo V da Res. CONTRAN 973/2022), 2.4"
+        },
+        {
+          "id": "a26-q15",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "A indicação luminosa verde, em foco circular, dispensa o condutor de observar as normas de circulação e conduta, pois indica a permissão absoluta do direito de passagem.",
+          "gabarito": "E",
+          "comentario": "O verde permite iniciar ou prosseguir em marcha, mas o condutor deve observar as normas de circulação e conduta.",
+          "dispositivo": "MBST Vol. V (Anexo V da Res. CONTRAN 973/2022), Tabela 3.1"
+        },
+        {
+          "id": "a26-q16",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Os focos de semáforos destinados a veículos automotores e a bicicletas são circulares, com lentes de diâmetro de 200 ou 300 mm.",
+          "gabarito": "C",
+          "comentario": "Certo. Os focos de semáforos destinados a veículos automotores e a bicicletas são circulares, com lentes de diâmetro de 200 ou 300 mm (MBST Vol. V, Tabela 3.3). Os focos de pedestres são quadrados.",
+          "dispositivo": "MBST Vol. V (Anexo V da Res. CONTRAN 973/2022), Tabela 3.3",
+          "soSimulado": true
+        }
+      ],
+      "figuras": [
+        {
+          "src": "/conteudo/legislacao-transito/img/mbst5/pag_011.webp",
+          "legenda": "Página 11 do manual: Tabela 3.1, cores e sinais da sinalização semafórica em focos de forma circular: significado e ação do usuário.",
+          "alt": "Página 11 do manual: Tabela 3.1, cores e sinais da sinalização semafórica em focos de forma circular: significado e ação do usuário."
+        },
+        {
+          "src": "/conteudo/legislacao-transito/img/mbst5/pag_012.webp",
+          "legenda": "Página 12 do manual: Tabela 3.2, focos de forma quadrada (pedestres e faixa reversível), e Tabela 3.3, formas e dimensões das lentes.",
+          "alt": "Página 12 do manual: Tabela 3.2, focos de forma quadrada (pedestres e faixa reversível), e Tabela 3.3, formas e dimensões das lentes."
+        }
+      ]
+    },
+    {
+      "id": "a26-b2",
+      "titulo": "Tipos de semáforos (grupos focais), advertência, sequência e componentes",
+      "incidencia": "media",
+      "lei": {
+        "artigo": "MBST Vol. V (Anexo V da Res. CONTRAN 973/2022), itens 2.2.2, 2.2.3, 2.3 e 2.5",
+        "texto": "O semáforo, ou grupo focal, é o conjunto obtido pela montagem de um ou mais focos luminosos com suas faces voltadas para o sentido do movimento. Os grupos focais são empregados na sinalização semafórica de regulamentação e advertência.\n\nVEICULAR (exceto de ciclista): possui três indicações luminosas: vermelha, amarela e verde, dispostas nesta ordem, de cima para baixo quando vertical, e da esquerda para a direita quando horizontal. Pode-se, também, utilizar grupo focal composto de dois focos vermelhos, um amarelo e um verde, dispostos verticalmente.\n\nVEICULAR DIRECIONAL: possui três indicações luminosas: vermelha com seta, amarela com ou sem seta e verde com seta. Deve ser utilizado, apenas, nas aproximações em que há períodos de verde distintos para diferentes movimentos. As setas devem ser orientadas ou para cima, ou para a direita ou para a esquerda.\n\nVEICULAR DIREÇÃO LIVRE: é constituído somente pelo foco verde com seta. A seta deve ser orientada ou para cima, ou para a direita ou para a esquerda.\n\nVEICULAR CONTROLE DE ACESSO ESPECÍFICO: possui focos vermelho e verde, para uso exclusivo em controles do tipo praças de pedágio e balsa.\n\nVEICULAR CONTROLE OU FAIXA REVERSÍVEL: é formado por um foco vermelho com símbolo “X” e por um foco verde com seta orientada para baixo, dispostos nesta ordem, da esquerda para a direita, na posição horizontal.\n\nPEDESTRES: os grupos focais de pedestres são compostos por focos vermelho e verde, com os pictogramas respectivos, dispostos nesta ordem, de cima para baixo, na posição vertical. CICLISTAS: os grupos focais de ciclistas são compostos por focos vermelho, amarelo e verde, com os pictogramas respectivos, dispostos nesta ordem, de cima para baixo, na posição vertical.\n\nOs grupos focais utilizados na sinalização semafórica de advertência devem ser formados por um ou dois focos amarelos em funcionamento intermitente. O foco deve piscar de um em um segundo (frequência de 1Hz) e na proporção aceso/apagado na faixa de 30 a 50% (lâmpada acesa). No caso da utilização de dois focos em funcionamento intermitente, eles devem piscar alternadamente. Em situações especiais, o semáforo de regulamentação pode ser utilizado para efeito de sinalização semafórica de advertência. Para tanto, os focos verde e vermelho são apagados e o foco amarelo opera de forma intermitente em todas as aproximações. Nessa situação os focos de pedestres também devem ser apagados.\n\nAs sequências de acionamento das indicações luminosas dos semáforos de regulamentação devem ser: semáforo veicular e veicular direcional: verde, amarelo, vermelho, retornando ao verde; semáforo de pedestres: verde, vermelho intermitente, vermelho, retornando ao verde.\n\nA sinalização semafórica deve vir acompanhada por Linha de Retenção (LRE) em todas as aproximações da interseção ou da faixa de pedestres implantada em segmento viário localizado em meio de quadra. Quando necessário, em função das condições de visibilidade do semáforo, deve ser utilizada a placa A-14 – Semáforo à frente. Quando a sinalização semafórica incluir grupos focais específicos para pedestres, deve vir acompanhada de Faixas de Travessia de Pedestres (FTP). Em via interceptada por ciclovia ou ciclofaixa, onde estão implantados semáforos para ciclistas, deve ser implantada Marcação de Cruzamento Rodocicloviário (MCC).\n\nFoco semafórico: unidade que fornece indicação luminosa, formada por conjunto óptico (lente, fonte de luz e, quando necessário, refletor), máscara, pestana ou cobre-foco e caixa porta-foco. Fontes de luz usuais: lâmpada incandescente com filamento reforçado; lâmpada halógena; módulo ou lâmpada de LEDs. Pestana ou cobre-foco: superfície semicilíndrica ou retangular, em cor preta fosca ou cinza fosca, colocada sobre o foco para reduzir a incidência da luz solar sobre a lente. Anteparo: painel que emoldura o grupo focal; em semáforo instalado em suporte projetado sobre a via deve ser utilizado anteparo; em coluna simples o uso do anteparo é opcional; a cor do anteparo deve ser preta fosca.\n\nElementos de sustentação: colunas, braços projetados, cordoalhas e pórticos; devem ser na cor cinza ou preta fosca e suas características não devem comprometer a visibilidade do grupo focal.\n\nControladores semafóricos: equipamentos programáveis que comandam as trocas das indicações luminosas dos grupos focais; dividem-se em eletromecânicos e eletrônicos. Detectores de tráfego: dispositivos que detectam a demanda de tráfego (veículos motorizados, não motorizados e pedestres), como laços detectores indutivos, botoeiras, vídeo, micro-ondas, magnéticos, infravermelho e ultrassônicos. Botoeiras: detectam a solicitação de pedestres, sendo acionadas manualmente; eventualmente podem ser utilizadas em sinalização semafórica veicular para acionar saídas de veículos de emergência. Detectores magnéticos normalmente não reconhecem veículos parados ou em velocidades inferiores a 10 ou 15 km/h."
+      },
+      "explicacao": "**Grupo focal (semáforo):** conjunto de **um ou mais focos** voltados para o sentido do movimento. **Tipos na regulamentação:**\n\n**VEICULAR:** **vermelho, amarelo e verde, nessa ordem (de cima para baixo ou da esquerda para a direita)**; pode ter **dois vermelhos, um amarelo e um verde** na vertical.\n\n**VEICULAR DIRECIONAL:** **vermelho com seta, amarelo com ou sem seta e verde com seta**; **só onde há períodos de verde diferentes para movimentos diferentes**; setas **para cima, direita ou esquerda**.\n\n**DIREÇÃO LIVRE:** **só o foco verde com seta**.\n\n**CONTROLE DE ACESSO ESPECÍFICO:** **vermelho e verde**, para **praças de pedágio e balsa**.\n\n**CONTROLE OU FAIXA REVERSÍVEL:** **vermelho com “X” e verde com seta para baixo**, na **horizontal**.\n\n**PEDESTRES:** **vermelho e verde**, com pictogramas, na **vertical**. **CICLISTAS:** **vermelho, amarelo e verde**, com pictogramas, na **vertical**.\n\n**Advertência:** **um ou dois focos AMARELOS intermitentes**; pisca **1 vez por segundo (1 Hz)**, com a lâmpada **acesa de 30 a 50%** do tempo; com **dois focos, piscam alternadamente**. O semáforo de **regulamentação** pode servir de advertência: **verde e vermelho apagados**, **amarelo piscando em todas as aproximações**, **focos de pedestres apagados**.\n\n**Sequência de acionamento:** **veicular e direcional: verde → amarelo → vermelho → verde.** **Pedestres: verde → vermelho intermitente → vermelho → verde.**\n\n**Deve vir acompanhada de:** **linha de retenção (LRE) em todas as aproximações** (e na faixa de pedestres de meio de quadra); **A-14 (semáforo à frente)** quando a visibilidade exigir; **faixa de travessia (FTP)** quando houver focos de pedestres; **marcação de cruzamento rodocicloviário (MCC)** quando houver semáforo de ciclistas. (**Aulas 24 e 25**.)\n\n**Componentes:** **foco** (**lente, fonte de luz, refletor, máscara, pestana ou cobre-foco e caixa porta-foco**; fontes: **incandescente, halógena, LED**); **pestana** preta ou cinza fosca, para **reduzir a luz do sol**; **anteparo** (painel preto fosco; **obrigatório em suporte projetado sobre a via; opcional em coluna simples**); **sustentação** (colunas, braços projetados, cordoalhas, pórticos; cinza ou preta fosca); **controladores** (eletromecânicos ou eletrônicos); **detectores** (laços indutivos, vídeo, micro-ondas, magnéticos, infravermelho, ultrassônicos); **botoeiras** (**pedestres**; às vezes **saída de veículos de emergência**). **Detector magnético não vê veículo parado nem abaixo de 10 ou 15 km/h.**",
+      "resumo": [
+        "Grupo focal veicular: vermelho, amarelo, verde (de cima para baixo ou da esquerda para a direita).",
+        "Direcional: vermelho com seta, amarelo com ou sem seta e verde com seta, só onde há verdes distintos por movimento.",
+        "Direção livre: só verde com seta. Controle de acesso específico: vermelho e verde (pedágio e balsa). Faixa reversível: vermelho com X e verde com seta para baixo.",
+        "Pedestres: vermelho e verde, vertical. Ciclistas: vermelho, amarelo e verde, vertical.",
+        "Advertência: um ou dois focos amarelos intermitentes a 1 Hz, com 30 a 50% aceso; dois focos piscam alternadamente.",
+        "Sequência: veicular verde, amarelo, vermelho; pedestres verde, vermelho intermitente, vermelho.",
+        "Semafórica vem com linha de retenção; A-14 quando necessário; FTP com focos de pedestres; MCC com semáforo de ciclistas.",
+        "Anteparo obrigatório em suporte projetado sobre a via, opcional em coluna simples; pestana e caixa porta-foco em preto ou cinza fosco."
+      ],
+      "macete": "Veicular: V-A-V de cima p/ baixo. Pedestre: só vermelho e verde. Ciclista: vermelho, amarelo, verde. Faixa reversível: X vermelho + seta verde PARA BAIXO. Advertência: amarelo piscante 1 Hz (30–50% aceso). Sequência de pedestre: verde → vermelho PISCANTE → vermelho.",
+      "pegadinhas": [
+        "Dizer que o grupo focal de pedestres tem foco amarelo (só vermelho e verde; o de ciclistas é que tem os três).",
+        "Dizer que o semáforo direcional pode ser usado em qualquer aproximação (só onde há períodos de verde distintos para diferentes movimentos).",
+        "Dizer que o semáforo de advertência é formado por focos vermelhos e verdes (é de um ou dois focos amarelos intermitentes).",
+        "Dizer que a sequência do pedestre é verde, amarelo, vermelho (é verde, vermelho intermitente, vermelho).",
+        "Dizer que o anteparo é proibido em coluna simples (é opcional; é obrigatório em suporte projetado).",
+        "Dizer que o semáforo dispensa a linha de retenção (deve vir acompanhado de LRE em todas as aproximações)."
+      ],
+      "questoes": [
+        {
+          "id": "a26-q17",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O grupo focal veicular possui três indicações luminosas, vermelha, amarela e verde, dispostas nesta ordem, de cima para baixo quando vertical, e da esquerda para a direita quando horizontal.",
+          "gabarito": "C",
+          "comentario": "Certo. O grupo focal veicular (exceto o de ciclista) tem três indicações luminosas, vermelha, amarela e verde, nessa ordem, de cima para baixo quando vertical e da esquerda para a direita quando horizontal (MBST Vol. V, item 2.2.2). Pode também ter dois focos vermelhos, um amarelo e um verde, na vertical.",
+          "dispositivo": "MBST Vol. V (Anexo V da Res. CONTRAN 973/2022), 2.2.2"
+        },
+        {
+          "id": "a26-q18",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O grupo focal veicular direcional deve ser utilizado apenas nas aproximações em que há períodos de verde distintos para diferentes movimentos.",
+          "gabarito": "C",
+          "comentario": "Certo. O grupo focal veicular direcional deve ser usado apenas nas aproximações em que há períodos de verde distintos para diferentes movimentos (MBST Vol. V, item 2.2.2). Tem vermelho com seta, amarelo com ou sem seta e verde com seta.",
+          "dispositivo": "MBST Vol. V (Anexo V da Res. CONTRAN 973/2022), 2.2.2"
+        },
+        {
+          "id": "a26-q19",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O grupo focal veicular direção livre é constituído somente pelo foco verde com seta.",
+          "gabarito": "C",
+          "comentario": "Certo. O grupo focal veicular de direção livre é constituído somente pelo foco verde com seta, orientada para cima, para a direita ou para a esquerda (MBST Vol. V, item 2.2.2).",
+          "dispositivo": "MBST Vol. V (Anexo V da Res. CONTRAN 973/2022), 2.2.2"
+        },
+        {
+          "id": "a26-q20",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O grupo focal de controle de acesso específico, com focos vermelho e verde, é de uso exclusivo em controles do tipo praças de pedágio e balsa.",
+          "gabarito": "C",
+          "comentario": "Certo. O grupo focal de controle de acesso específico tem focos vermelho e verde, para uso exclusivo em controles do tipo praças de pedágio e balsa (MBST Vol. V, item 2.2.2).",
+          "dispositivo": "MBST Vol. V (Anexo V da Res. CONTRAN 973/2022), 2.2.2"
+        },
+        {
+          "id": "a26-q21",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O grupo focal de pedestres é composto por focos vermelho, amarelo e verde, com os pictogramas respectivos.",
+          "gabarito": "E",
+          "comentario": "É composto apenas por focos vermelho e verde. O de ciclistas é que tem vermelho, amarelo e verde.",
+          "dispositivo": "MBST Vol. V (Anexo V da Res. CONTRAN 973/2022), 2.2.2"
+        },
+        {
+          "id": "a26-q22",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O grupo focal de controle ou faixa reversível é formado por um foco vermelho com o símbolo “X” e um foco verde com seta orientada para baixo, na posição horizontal.",
+          "gabarito": "C",
+          "comentario": "Certo. O grupo focal de controle ou faixa reversível é formado por um foco vermelho com o símbolo “X” e um foco verde com seta orientada para baixo, nessa ordem, da esquerda para a direita, na posição horizontal (MBST Vol. V, item 2.2.2).",
+          "dispositivo": "MBST Vol. V (Anexo V da Res. CONTRAN 973/2022), 2.2.2"
+        },
+        {
+          "id": "a26-q23",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Os grupos focais da sinalização semafórica de advertência são formados por um ou dois focos amarelos em funcionamento intermitente, piscando de um em um segundo.",
+          "gabarito": "C",
+          "comentario": "Certo. Os grupos focais da sinalização semafórica de advertência são formados por um ou dois focos amarelos em funcionamento intermitente, piscando de um em um segundo (1 Hz) (MBST Vol. V, item 2.2.2, b).",
+          "dispositivo": "MBST Vol. V (Anexo V da Res. CONTRAN 973/2022), 2.2.2"
+        },
+        {
+          "id": "a26-q24",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Na advertência com dois focos amarelos intermitentes, eles devem piscar simultaneamente.",
+          "gabarito": "E",
+          "comentario": "Errado. Na advertência com dois focos amarelos intermitentes, eles devem piscar alternadamente, e não ao mesmo tempo (MBST Vol. V, item 2.2.2, b).",
+          "dispositivo": "MBST Vol. V (Anexo V da Res. CONTRAN 973/2022), 2.2.2"
+        },
+        {
+          "id": "a26-q25",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Em situações especiais, o semáforo de regulamentação pode operar como advertência, com os focos verde e vermelho apagados, o amarelo intermitente em todas as aproximações e os focos de pedestres apagados.",
+          "gabarito": "C",
+          "comentario": "Certo. Em situações especiais, o semáforo de regulamentação pode funcionar como advertência: os focos verde e vermelho são apagados, o amarelo opera de forma intermitente em todas as aproximações e os focos de pedestres também ficam apagados (MBST Vol. V, item 2.2.2, b).",
+          "dispositivo": "MBST Vol. V (Anexo V da Res. CONTRAN 973/2022), 2.2.2"
+        },
+        {
+          "id": "a26-q26",
+          "tipo": "me",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "A sequência de acionamento das indicações luminosas do semáforo de pedestres é:",
+          "opcoes": [
+            "verde, amarelo, vermelho.",
+            "verde, vermelho intermitente, vermelho.",
+            "vermelho, verde, vermelho intermitente.",
+            "verde, vermelho, vermelho intermitente.",
+            "vermelho intermitente, verde, vermelho."
+          ],
+          "gabarito": "B",
+          "comentario": "Pedestres: verde, vermelho intermitente, vermelho, retornando ao verde. O veicular segue verde, amarelo, vermelho.",
+          "dispositivo": "MBST Vol. V (Anexo V da Res. CONTRAN 973/2022), 2.2.3"
+        },
+        {
+          "id": "a26-q27",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "A sinalização semafórica deve vir acompanhada de linha de retenção em todas as aproximações da interseção.",
+          "gabarito": "C",
+          "comentario": "Certo. A sinalização semafórica deve vir acompanhada de linha de retenção (LRE) em todas as aproximações da interseção, ou da faixa de pedestres de meio de quadra (MBST Vol. V, item 2.3). Quando necessário, usa-se também a placa A-14 (Semáforo à frente).",
+          "dispositivo": "MBST Vol. V (Anexo V da Res. CONTRAN 973/2022), 2.3"
+        },
+        {
+          "id": "a26-q28",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Quando a sinalização semafórica incluir grupos focais de pedestres, deve vir acompanhada de faixas de travessia de pedestres.",
+          "gabarito": "C",
+          "comentario": "Certo. Quando a sinalização semafórica inclui grupos focais específicos para pedestres, deve vir acompanhada de faixas de travessia de pedestres (FTP) (MBST Vol. V, item 2.3). Em via interceptada por ciclovia ou ciclofaixa com semáforo para ciclistas, usa-se a MCC.",
+          "dispositivo": "MBST Vol. V (Anexo V da Res. CONTRAN 973/2022), 2.3"
+        },
+        {
+          "id": "a26-q29",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O anteparo é obrigatório em semáforo instalado em coluna simples e dispensado em semáforo instalado em suporte projetado sobre a via.",
+          "gabarito": "E",
+          "comentario": "É o contrário: obrigatório em suporte projetado sobre a via; opcional em coluna simples.",
+          "dispositivo": "MBST Vol. V (Anexo V da Res. CONTRAN 973/2022), 2.5.1"
+        },
+        {
+          "id": "a26-q30",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Os detectores magnéticos normalmente não reconhecem veículos parados ou em velocidades inferiores a 10 ou 45 km/h.",
+          "gabarito": "E",
+          "comentario": "Errado. O item trocou “15 km/h” por “45 km/h”; o correto é “15 km/h”. (MBST Vol. V (Anexo V da Res. CONTRAN 973/2022), 2.5.4.5).",
+          "dispositivo": "MBST Vol. V (Anexo V da Res. CONTRAN 973/2022), 2.5.4.5"
+        },
+        {
+          "id": "a26-q31",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Em sinalização semafórica veicular, a botoeira pode eventualmente ser utilizada para acionar saídas de veículos de emergência.",
+          "gabarito": "C",
+          "comentario": "Certo. Em sinalização semafórica veicular, a botoeira pode eventualmente ser usada para acionar saídas de veículos de emergência (MBST Vol. V, item 2.5.4.2). A botoeira é mais comum nas travessias de pedestres.",
+          "dispositivo": "MBST Vol. V (Anexo V da Res. CONTRAN 973/2022), 2.5.4.2"
+        },
+        {
+          "id": "a26-q32",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O grupo focal veicular direcional pode ser utilizado em qualquer aproximação, independentemente dos períodos de verde dos movimentos.",
+          "gabarito": "E",
+          "comentario": "Deve ser utilizado apenas nas aproximações em que há períodos de verde distintos para diferentes movimentos.",
+          "dispositivo": "MBST Vol. V (Anexo V da Res. CONTRAN 973/2022), 2.2.2",
+          "soSimulado": true
+        },
+        {
+          "id": "a26-q33",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "A frequência de piscada do foco amarelo de advertência é de 1 Hz, com a lâmpada acesa de 30 a 200% do tempo.",
+          "gabarito": "E",
+          "comentario": "Errado. O item trocou “50%” por “200%”; o correto é “50%”. (MBST Vol. V (Anexo V da Res. CONTRAN 973/2022), 2.2.2).",
+          "dispositivo": "MBST Vol. V (Anexo V da Res. CONTRAN 973/2022), 2.2.2",
+          "soSimulado": true
+        }
+      ],
+      "figuras": [
+        {
+          "src": "/conteudo/legislacao-transito/img/mbst5/pag_014.webp",
+          "legenda": "Página 14 do manual: Tabela 3.4, semáforos da sinalização semafórica de regulamentação (veicular, direcional, direção livre, pedestre e ciclista).",
+          "alt": "Página 14 do manual: Tabela 3.4, semáforos da sinalização semafórica de regulamentação (veicular, direcional, direção livre, pedestre e ciclista)."
+        },
+        {
+          "src": "/conteudo/legislacao-transito/img/mbst5/pag_015.webp",
+          "legenda": "Página 15 do manual: Tabela 3.5, semáforos de advertência com dois focos, e a sequência de acionamento das indicações luminosas.",
+          "alt": "Página 15 do manual: Tabela 3.5, semáforos de advertência com dois focos, e a sequência de acionamento das indicações luminosas."
+        },
+        {
+          "src": "/conteudo/legislacao-transito/img/mbst5/pag_017.webp",
+          "legenda": "Página 17 do manual: Componentes do foco semafórico: fontes de luz, refletor, máscara, pestana e caixa porta-foco (Figura 3.1).",
+          "alt": "Página 17 do manual: Componentes do foco semafórico: fontes de luz, refletor, máscara, pestana e caixa porta-foco (Figura 3.1)."
+        }
+      ]
+    },
+    {
+      "id": "a26-b3",
+      "titulo": "Operação: amarelo intermitente, tempo parcial, tipos de controle e entreverdes",
+      "incidencia": "media",
+      "lei": {
+        "artigo": "MBST Vol. V (Anexo V da Res. CONTRAN 973/2022), itens 3.3, 3.4, 4 e 5.7",
+        "texto": "Os controladores semafóricos eletrônicos permitem a programação, por horário, para operação em amarelo intermitente. Nesse caso o condutor do veículo fica obrigado a reduzir a velocidade e respeitar o disposto no Art. 29, inciso III, do CTB. Em horários em que a demanda de veículos em uma interseção semaforizada é muito baixa, em geral durante a madrugada, a sinalização semafórica programada em tempos fixos acaba gerando paradas desnecessárias.\n\nO amarelo intermitente em interseções, em períodos de baixa demanda veicular, não deve ser utilizado nos seguintes casos: onde pelo menos uma das vias tenha velocidade regulamentada acima de 60 km/h; onde a intervisibilidade dos condutores dos movimentos conflitantes não atende a distância de frenagem; em sinalização semafórica que opera com três ou mais estágios veiculares; onde existirem duas ou mais linhas focais próximas, em sequência, no mesmo campo de visão do condutor, e uma delas não possa operar em amarelo intermitente.\n\nRecomenda-se que a decisão pelo uso do amarelo intermitente considere os seguintes fatores de risco: presença de pedestres na interseção; existência de duplo sentido de circulação em pelo menos uma das vias da interseção com velocidade regulamentada igual ou superior a 40 km/h, sem canteiro central ou com canteiro central com largura inferior a 5 m; circulação de caminhões e ônibus.\n\nDistância de frenagem (velocidade / distância / distância mínima usada na cidade de São Paulo): 30 km/h, 12 m, 9 m; 40 km/h, 21 m, 16 m; 50 km/h, 33 m, 25 m; 60 km/h, 47 m, 35 m. No amarelo intermitente, todos os grupos focais veiculares do local devem operar em amarelo intermitente e todos os grupos focais de pedestres devem permanecer apagados.\n\nDenomina-se operação em tempo parcial aquela em que a sinalização semafórica opera normalmente em determinados períodos do dia e permanece com todas suas luzes apagadas em outros períodos, como nos acessos a postos de bombeiros, quartéis e hospitais, e em travessias de pedestres de meio de quadra nos acessos a escolas. A operação em tempo parcial deve vir acompanhada de sinalização vertical de advertência (A-14 com informação complementar). Na coluna ou braço do semáforo deve ser adotada sinalização especial de advertência.\n\nTipos de controle: tempo fixo e atuado pelo tráfego. No tempo fixo, os planos semafóricos são calculados com base em dados de tráfego disponíveis. No controle atuado, o semiatuado é, em geral, empregado em cruzamentos de vias de grande volume (vias principais) com vias de baixo volume (vias secundárias): a indicação verde é dada continuamente para os veículos da via principal, sendo interrompida quando detectores implantados nas aproximações da via secundária indicarem a presença de veículos; em travessias de pedestres ou ciclistas, quando as botoeiras forem acionadas. No totalmente atuado há detectores em todas as aproximações, permitindo alterações nos tempos dos estágios. Estratégias: controle isolado (cada interseção independente) e controle em rede (corredor, em rede aberta; ou área, em rede fechada), que exige a definição da defasagem. Modos de operação: controle local (descentralizado) e controle centralizado.\n\nO entreverdes é a parte do estágio programada após o fim do intervalo de verde, com o propósito de evitar acidentes entre os usuários que estão perdendo seu direito de passagem e aqueles que vão passar a adquiri-lo no estágio subsequente. No caso dos grupos focais veiculares, compõe-se do intervalo de amarelo seguido, sempre que possível, do intervalo de vermelho geral. No caso de grupos focais de pedestres, consiste no intervalo de vermelho intermitente seguido do intervalo de vermelho geral.\n\nPor razões de segurança, em vias com velocidade máxima regulamentada igual ou inferior a 40 km/h, o tempo de amarelo não deve ser inferior a 3 s. Em vias com velocidade máxima regulamentada igual a 50 ou 60 km/h, o tempo de amarelo não deve ser inferior a 4 s. Para vias com velocidade regulamentada igual a 70 km/h, o tempo mínimo de amarelo deve ser igual a 5 s. Para todas as velocidades máximas regulamentadas, o tempo de amarelo não deve ser superior a 5 s. O vermelho geral do estágio veicular deve ser acrescido de, no mínimo, 1 segundo sempre que o estágio subsequente atender travessia de pedestres. O intervalo de vermelho geral para pedestres deve ter duração mínima de 1 segundo."
+      },
+      "explicacao": "**Amarelo intermitente por horário (madrugada, baixa demanda):** o controlador eletrônico pode ser programado para **todos os grupos veiculares piscarem em amarelo** e **os de pedestres ficarem APAGADOS**. Nesse caso o condutor **fica obrigado a reduzir a velocidade e respeitar o art. 29, III, do CTB** (**preferência: rodovia, rotatória, quem vem pela direita**, **Aula 2** e **Aula 23**).\n\n**NÃO se usa o amarelo intermitente:** **quando pelo menos uma das vias tem velocidade regulamentada ACIMA de 60 km/h**; **sem intervisibilidade** nem distância de frenagem; em semáforo com **três ou mais estágios veiculares**; com **duas ou mais linhas focais em sequência** no mesmo campo de visão em que uma delas não possa piscar.\n\n**Fatores de risco a considerar:** **pedestres** na interseção; **duplo sentido com 40 km/h ou mais, sem canteiro ou com canteiro de menos de 5 m**; **caminhões e ônibus**. **Distância de frenagem de referência:** **30 km/h → 12 m; 40 → 21 m; 50 → 33 m; 60 → 47 m** (mínimas usadas em São Paulo: 9, 16, 25 e 35 m).\n\n**Tempo parcial:** o semáforo **funciona em certos períodos e fica TODO APAGADO nos demais** (acessos a **bombeiros, quartéis e hospitais**; **travessia em meio de quadra** perto de escola). Exige **A-14 com informação complementar** e **sinalização especial de advertência na coluna ou no braço**. (**Apagado** não é o mesmo que **amarelo intermitente**.)\n\n**Tipos de controle:** **tempo fixo** (planos calculados com dados de tráfego) e **atuado** (**semiatuado**: **verde contínuo na via principal**, interrompido por **detector na via secundária ou botoeira**; **totalmente atuado**: **detectores em todas as aproximações**). **Estratégias:** **isolado** ou **em rede** (**corredor** = rede aberta; **área** = rede fechada; usa **defasagem**). **Modos:** **local** ou **centralizado**.\n\n**Entreverdes:** vem **depois do verde**, para **evitar acidente entre quem perde e quem ganha o direito de passagem**. **Veículos: amarelo + vermelho geral. Pedestres: vermelho intermitente + vermelho geral.**\n\n**Tempo de amarelo (limites):** **até 40 km/h: mínimo de 3 s**; **50 ou 60 km/h: mínimo de 4 s**; **70 km/h: mínimo de 5 s**; **nunca mais de 5 s**. **Vermelho geral do estágio veicular: acrescer no mínimo 1 s se o estágio seguinte for de pedestres.** **Vermelho geral para pedestres: mínimo de 1 s.**",
+      "resumo": [
+        "Amarelo intermitente por horário: grupos veiculares piscando em amarelo e grupos de pedestres apagados; condutor reduz e respeita o art. 29, III, do CTB.",
+        "Não usar amarelo intermitente com via acima de 60 km/h, sem intervisibilidade, com três ou mais estágios veiculares ou com linhas focais em sequência que não possam piscar.",
+        "Fatores de risco: pedestres; duplo sentido a partir de 40 km/h sem canteiro ou com canteiro menor que 5 m; caminhões e ônibus.",
+        "Tempo parcial: opera em certos períodos e fica totalmente apagado nos outros; exige A-14 com informação complementar e sinalização especial no semáforo.",
+        "Controle: tempo fixo; atuado (semiatuado e totalmente atuado); isolado ou em rede (corredor e área); local ou centralizado.",
+        "Entreverdes: veículos, amarelo e vermelho geral; pedestres, vermelho intermitente e vermelho geral.",
+        "Amarelo: mínimo 3 s (até 40 km/h), 4 s (50 ou 60), 5 s (70); máximo 5 s.",
+        "Vermelho geral: mais 1 s, no mínimo, antes de estágio de pedestres; vermelho geral de pedestres, mínimo de 1 s."
+      ],
+      "macete": "Amarelo piscante por horário: veículos PISCAM, pedestres APAGADOS; vale o art. 29, III. Proibido se > 60 km/h. Tempo PARCIAL = tudo APAGADO fora do período. Amarelo: 3 s (≤40) · 4 s (50–60) · 5 s (70) · MÁX 5 s.",
+      "pegadinhas": [
+        "Dizer que no amarelo intermitente por horário os focos de pedestres piscam também (permanecem apagados).",
+        "Dizer que o amarelo intermitente pode ser usado em vias de até 80 km/h (não onde pelo menos uma via passe de 60 km/h).",
+        "Confundir tempo parcial com amarelo intermitente (no parcial as luzes ficam todas apagadas).",
+        "Dizer que o tempo de amarelo pode passar de 5 s se o cálculo exigir (limite de 5 s; o resto vira vermelho geral).",
+        "Dizer que o entreverdes dos pedestres é amarelo (é vermelho intermitente mais vermelho geral).",
+        "Dizer que no controle semiatuado o verde é contínuo na via secundária (é contínuo na via principal)."
+      ],
+      "questoes": [
+        {
+          "id": "a26-q34",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Na operação em amarelo intermitente programada por horário, o condutor fica obrigado a reduzir a velocidade e a respeitar o disposto no art. 29, inciso III, do CTB.",
+          "gabarito": "C",
+          "comentario": "Certo. Na operação em amarelo intermitente programada por horário, o condutor fica obrigado a reduzir a velocidade e a respeitar o art. 29, III, do CTB (MBST Vol. V, item 3.3), ou seja, as regras de preferência nas interseções.",
+          "dispositivo": "MBST Vol. V (Anexo V da Res. CONTRAN 973/2022), 3.3"
+        },
+        {
+          "id": "a26-q35",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Na operação em amarelo intermitente, todos os grupos focais veiculares operam em amarelo intermitente e todos os grupos focais de pedestres permanecem apagados.",
+          "gabarito": "C",
+          "comentario": "Certo. Na operação em amarelo intermitente, todos os grupos focais veiculares do local operam em amarelo intermitente e todos os grupos focais de pedestres permanecem apagados (MBST Vol. V, item 3.3.4).",
+          "dispositivo": "MBST Vol. V (Anexo V da Res. CONTRAN 973/2022), 3.3.4"
+        },
+        {
+          "id": "a26-q36",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Na operação em amarelo intermitente, os focos de pedestres também devem piscar em amarelo, alertando os pedestres.",
+          "gabarito": "E",
+          "comentario": "Errado. No amarelo intermitente, os grupos focais de pedestres permanecem apagados, e não piscam em amarelo (MBST Vol. V, item 3.3.4). Só os focos veiculares operam em amarelo intermitente.",
+          "dispositivo": "MBST Vol. V (Anexo V da Res. CONTRAN 973/2022), 3.3.4"
+        },
+        {
+          "id": "a26-q37",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O amarelo intermitente não deve ser utilizado onde pelo menos uma das vias da interseção tenha velocidade regulamentada acima de 240 km/h.",
+          "gabarito": "E",
+          "comentario": "Errado. O item trocou “60 km/h” por “240 km/h”; o correto é “60 km/h”. (MBST Vol. V (Anexo V da Res. CONTRAN 973/2022), 3.3.2).",
+          "dispositivo": "MBST Vol. V (Anexo V da Res. CONTRAN 973/2022), 3.3.2"
+        },
+        {
+          "id": "a26-q38",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O amarelo intermitente não deve ser utilizado em sinalização semafórica que opera com três ou mais estágios veiculares.",
+          "gabarito": "C",
+          "comentario": "Certo. O amarelo intermitente, em períodos de baixa demanda, não deve ser usado em sinalização semafórica que opera com três ou mais estágios veiculares (MBST Vol. V, item 3.3.2). Também não se usa onde uma das vias tenha velocidade regulamentada acima de 60 km/h ou onde a intervisibilidade não atenda à distância de frenagem.",
+          "dispositivo": "MBST Vol. V (Anexo V da Res. CONTRAN 973/2022), 3.3.2"
+        },
+        {
+          "id": "a26-q39",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O amarelo intermitente pode ser utilizado mesmo onde a intervisibilidade entre os condutores dos movimentos conflitantes não atenda à distância de frenagem.",
+          "gabarito": "E",
+          "comentario": "Não deve ser utilizado onde a intervisibilidade não atende à distância de frenagem.",
+          "dispositivo": "MBST Vol. V (Anexo V da Res. CONTRAN 973/2022), 3.3.2"
+        },
+        {
+          "id": "a26-q40",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Recomenda-se considerar como fatores de risco para o uso do amarelo intermitente a presença de pedestres e a circulação de caminhões e ônibus.",
+          "gabarito": "C",
+          "comentario": "Certo. A decisão pelo uso do amarelo intermitente deve considerar fatores de risco, como a presença de pedestres na interseção, a existência de duplo sentido de circulação em via com velocidade de 40 km/h ou mais, sem canteiro central ou com canteiro inferior a 5 m, e a circulação de caminhões e ônibus (MBST Vol. V, item 3.3.2).",
+          "dispositivo": "MBST Vol. V (Anexo V da Res. CONTRAN 973/2022), 3.3.2"
+        },
+        {
+          "id": "a26-q41",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "A operação em tempo parcial é aquela em que a sinalização semafórica opera normalmente em certos períodos do dia e permanece com todas as luzes apagadas nos demais.",
+          "gabarito": "C",
+          "comentario": "Certo. A operação em tempo parcial é aquela em que a sinalização semafórica opera normalmente em determinados períodos do dia e permanece com todas as luzes apagadas nos demais (MBST Vol. V, item 3.4). É comum em acessos a postos de bombeiros, quartéis, hospitais e escolas.",
+          "dispositivo": "MBST Vol. V (Anexo V da Res. CONTRAN 973/2022), 3.4"
+        },
+        {
+          "id": "a26-q42",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Na operação em tempo parcial, nos períodos fora de operação os semáforos permanecem em amarelo intermitente.",
+          "gabarito": "E",
+          "comentario": "Errado. Na operação em tempo parcial, fora dos períodos de funcionamento os semáforos ficam com todas as luzes apagadas, e não em amarelo intermitente (MBST Vol. V, item 3.4). O amarelo intermitente é outro modo de operação.",
+          "dispositivo": "MBST Vol. V (Anexo V da Res. CONTRAN 973/2022), 3.4"
+        },
+        {
+          "id": "a26-q43",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Na operação em tempo parcial, deve haver sinalização horizontal de advertência (A-14 com informação complementar) e, na coluna ou braço do semáforo, sinalização especial de advertência.",
+          "gabarito": "E",
+          "comentario": "Errado. O item trocou “sinalização vertical” por “sinalização horizontal”; o correto é “sinalização vertical”. (MBST Vol. V (Anexo V da Res. CONTRAN 973/2022), 3.4).",
+          "dispositivo": "MBST Vol. V (Anexo V da Res. CONTRAN 973/2022), 3.4"
+        },
+        {
+          "id": "a26-q44",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "No controle semiatuado, a indicação verde é dada continuamente aos veículos da via principal, sendo interrompida quando detectores da via secundária indicarem a presença de veículos.",
+          "gabarito": "C",
+          "comentario": "Certo. No controle semiatuado, a indicação verde é dada continuamente aos veículos da via principal e é interrompida quando detectores da via secundária indicam a presença de veículos (MBST Vol. V, item 4.2.1). No totalmente atuado, há detectores em todas as aproximações.",
+          "dispositivo": "MBST Vol. V (Anexo V da Res. CONTRAN 973/2022), 4.2.1"
+        },
+        {
+          "id": "a26-q45",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O entreverdes dos grupos focais de pedestres é composto pelo intervalo de amarelo seguido do vermelho geral.",
+          "gabarito": "E",
+          "comentario": "Para pedestres, é composto pelo vermelho intermitente seguido do vermelho geral. O amarelo é do entreverdes veicular.",
+          "dispositivo": "MBST Vol. V (Anexo V da Res. CONTRAN 973/2022), 5.7"
+        },
+        {
+          "id": "a26-q46",
+          "tipo": "me",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Em via com velocidade máxima regulamentada de 50 ou 60 km/h, o tempo de amarelo não deve ser inferior a:",
+          "opcoes": [
+            "2 s.",
+            "3 s.",
+            "4 s.",
+            "5 s.",
+            "6 s."
+          ],
+          "gabarito": "C",
+          "comentario": "Até 40 km/h: 3 s; 50 ou 60 km/h: 4 s; 70 km/h: 5 s. Em nenhum caso o amarelo passa de 5 s.",
+          "dispositivo": "MBST Vol. V (Anexo V da Res. CONTRAN 973/2022), 5.7.1"
+        },
+        {
+          "id": "a26-q47",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Para qualquer velocidade máxima regulamentada, o tempo de amarelo não deve ser superior a 6 segundos.",
+          "gabarito": "E",
+          "comentario": "Errado. O item trocou “5 segundos” por “6 segundos”; o correto é “5 segundos”. (MBST Vol. V (Anexo V da Res. CONTRAN 973/2022), 5.7.1).",
+          "dispositivo": "MBST Vol. V (Anexo V da Res. CONTRAN 973/2022), 5.7.1"
+        },
+        {
+          "id": "a26-q48",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O intervalo de vermelho geral para pedestres deve ter duração mínima de 1 segundo.",
+          "gabarito": "C",
+          "comentario": "Certo. O intervalo de vermelho geral para pedestres deve ter duração mínima de 1 segundo (MBST Vol. V, item 5.7.2). O entreverdes é o intervalo programado após o verde para evitar acidentes entre quem perde e quem ganha o direito de passagem.",
+          "dispositivo": "MBST Vol. V (Anexo V da Res. CONTRAN 973/2022), 5.7.2"
+        },
+        {
+          "id": "a26-q49",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O amarelo intermitente por horário pode ser utilizado em interseção em que uma das vias tenha velocidade regulamentada de 70 km/h, desde que haja canteiro central.",
+          "gabarito": "E",
+          "comentario": "Não deve ser utilizado onde pelo menos uma das vias tenha velocidade regulamentada acima de 60 km/h.",
+          "dispositivo": "MBST Vol. V (Anexo V da Res. CONTRAN 973/2022), 3.3.2",
+          "soSimulado": true
+        },
+        {
+          "id": "a26-q50",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "No controle semiatuado, a indicação verde é contínua para a via secundária e interrompida pela presença de veículos na via principal.",
+          "gabarito": "E",
+          "comentario": "O verde é contínuo para a via principal e interrompido por detectores da via secundária (ou por botoeira).",
+          "dispositivo": "MBST Vol. V (Anexo V da Res. CONTRAN 973/2022), 4.2.1",
+          "soSimulado": true
+        }
+      ],
+      "figuras": [
+        {
+          "src": "/conteudo/legislacao-transito/img/mbst5/pag_054.webp",
+          "legenda": "Página 54 do manual: Critérios de utilização do amarelo intermitente e Tabela 4.6, distância de frenagem.",
+          "alt": "Página 54 do manual: Critérios de utilização do amarelo intermitente e Tabela 4.6, distância de frenagem."
+        },
+        {
+          "src": "/conteudo/legislacao-transito/img/mbst5/pag_058.webp",
+          "legenda": "Página 58 do manual: Sinalização semafórica operando em tempo parcial e as placas de advertência (Figuras 4.22 e 4.23).",
+          "alt": "Página 58 do manual: Sinalização semafórica operando em tempo parcial e as placas de advertência (Figuras 4.22 e 4.23)."
+        },
+        {
+          "src": "/conteudo/legislacao-transito/img/mbst5/pag_061.webp",
+          "legenda": "Página 61 do manual: Exemplo de diagrama de estágios e de diagrama de intervalos luminosos (Figuras 5.2 e 5.3).",
+          "alt": "Página 61 do manual: Exemplo de diagrama de estágios e de diagrama de intervalos luminosos (Figuras 5.2 e 5.3)."
+        },
+        {
+          "src": "/conteudo/legislacao-transito/img/mbst5/pag_062.webp",
+          "legenda": "Página 62 do manual: Tipos de controle: tempo fixo e atuado (semiatuado e totalmente atuado).",
+          "alt": "Página 62 do manual: Tipos de controle: tempo fixo e atuado (semiatuado e totalmente atuado)."
+        },
+        {
+          "src": "/conteudo/legislacao-transito/img/mbst5/pag_076.webp",
+          "legenda": "Página 76 do manual: Entreverdes para os veículos: distâncias percorridas junto à aproximação (Figura 6.6).",
+          "alt": "Página 76 do manual: Entreverdes para os veículos: distâncias percorridas junto à aproximação (Figura 6.6)."
+        },
+        {
+          "src": "/conteudo/legislacao-transito/img/mbst5/pag_077.webp",
+          "legenda": "Página 77 do manual: Composição do tempo de entreverdes: amarelo e vermelho geral.",
+          "alt": "Página 77 do manual: Composição do tempo de entreverdes: amarelo e vermelho geral."
+        }
+      ]
+    },
+    {
+      "id": "a26-b4",
+      "titulo": "Posicionamento dos semáforos, pedestres, botoeiras, controlador e remoção",
+      "incidencia": "media",
+      "lei": {
+        "artigo": "MBST Vol. V (Anexo V da Res. CONTRAN 973/2022), itens 9 e 10 (posicionamento e remoção)",
+        "texto": "Existem basicamente dois padrões de posicionamento de semáforos em interseções: antes e depois da via transversal. Neste manual não se pretende recomendar a adoção de um único padrão nacional, mas sim a opção, pelo município ou região, de um único padrão. O descumprimento do padrão somente deve ocorrer em caráter excepcional.\n\nOs semáforos (grupos focais) de uma aproximação devem ser visíveis ao condutor de veículos motorizados sob duas condições: quando o veículo está em movimento de aproximação (visibilidade à distância) e quando o veículo está parado na linha de retenção (visibilidade a partir da linha de retenção). Distância de visibilidade de parada (tempo de percepção e reação de 1,0 s e desaceleração de 3,0 m/s²): 30 km/h, 20 m; 40 km/h, 32 m; 50 km/h, 46 m; 60 km/h, 63 m; 70 km/h, 82 m; 80 km/h, 105 m.\n\nDistância da linha de retenção ao grupo focal: semáforo em coluna simples (H = 2,40 m), mínima 4,50 m e máxima 30,00 m; semáforo projetado sobre a via (H = 5,50 m), mínima 13,00 m e máxima 30,00 m. No caso de as condições locais não permitirem a distância mínima, deve ser colocado grupo focal repetidor. O ângulo entre o eixo de cada aproximação e a linha de visada ao grupo focal deve ser menor ou igual a 20 graus; quando a visibilidade é garantida por semáforo em coluna simples, admite-se até 30 graus.\n\nPara o condutor parado junto à linha de retenção, deve ser garantida em todas as faixas a visibilidade de pelo menos um grupo focal. Para o condutor em movimento, é importante assegurar a informação da indicação luminosa vermelha à distância, considerando a possibilidade de queima de uma lâmpada. Para tanto, uma das seguintes medidas deve ser adotada: usar, no mínimo, dois grupos focais por aproximação; implantar, pelo menos, um grupo focal com dois focos vermelhos. Em vias de mão dupla, sem canteiro central, a sinalização semafórica deve ser implantada do lado direito.\n\nO afastamento lateral mínimo de todo e qualquer elemento de sinalização semafórica deve ser de 0,30 metros do meio-fio. Usualmente as colunas semafóricas são implantadas a uma distância de 0,80 metros do meio-fio. A altura livre do anteparo dos grupos focais em projeção sobre a via deve ser de 5,50 metros. A altura livre dos grupos focais ou anteparos fixados em colunas deve ser de 2,40 metros.\n\nNão é permitida a implantação de travessia semaforizada em meio de quadra apenas com grupos focais veiculares, sem grupos focais de pedestres. Para faixas de pedestres com largura igual ou inferior a 8 m: um grupo focal em qualquer posição; entre 8 e 12 m: um grupo focal na porção central ou um em cada extremidade; superior a 12 m: no mínimo dois grupos focais. A altura livre dos grupos focais de pedestres deve ser de 1,75 m a 2,0 m.\n\nDeve-se instalar botoeiras sempre que o estágio de pedestres for demandado em pelo menos um período do dia. A coluna que sustenta a botoeira deve estar locada na calçada, afastada a uma distância de no máximo 1,20 m do meio-fio. A botoeira deve ser instalada a uma altura entre 0,80 e 1,20 metros, e vir acompanhada da placa ou adesivo educativo.\n\nOs controladores devem ser locados de forma a garantir um afastamento lateral mínimo de 0,50 m do meio-fio, na calçada, de forma a não interferir na circulação de pedestres. A instalação de controladores não deve ser feita em locais sujeitos a enchentes e alagamentos, próximos a faixas de travessia de pedestres, ou com intensa movimentação de pedestres.\n\nA avaliação da necessidade da permanência de uma sinalização semafórica é tão importante quanto a decisão de se implantar uma nova. A remoção é recomendada, por exemplo, no término da intervenção que justificou a implantação, na redução da intensidade do fluxo veicular a um nível que possibilite o controle por outros meios, na desativação de polo gerador de viagens e na implantação de travessia de pedestres em desnível. A metodologia envolve, em sequência: estudo técnico; avaliação prática da operação sem sinalização semafórica; e tomada de decisão. Na avaliação prática, os semáforos são desligados por um período mínimo de um e máximo de três meses, devem ser ensacados (recobertos, de preferência por plástico preto) e devem ser instaladas placas com a informação “Desligado” para todas as aproximações. O desligamento deve ser precedido de ampla divulgação junto aos usuários da via."
+      },
+      "explicacao": "**Dois padrões de posição:** **antes** ou **depois** da via transversal. O manual **não impõe um padrão nacional**; **o município ou a região escolhe UM e o mantém**. Descumprir **só em caráter excepcional**.\n\n**Visibilidade:** o semáforo deve ser visto **à distância** (condutor em movimento) e **a partir da linha de retenção** (parado). **Distância de visibilidade de parada** (**1,0 s de percepção e reação; desaceleração de 3,0 m/s²**): **30 km/h → 20 m; 40 → 32; 50 → 46; 60 → 63; 70 → 82; 80 → 105 m.**\n\n**Distância da linha de retenção ao grupo focal:** **coluna simples (altura 2,40 m): mínima 4,50 m, máxima 30 m**; **projetado sobre a via (altura 5,50 m): mínima 13,00 m, máxima 30 m**. Sem espaço para a mínima, usa-se **grupo focal repetidor**. **Ângulo da linha de visada com o eixo da aproximação: até 20º** (**até 30º** com **coluna simples**).\n\n**Quantidade:** **pelo menos um grupo focal visível em cada faixa** para o condutor parado. Para o **vermelho** não falhar se **queimar uma lâmpada**: **no mínimo dois grupos focais por aproximação** **ou** **pelo menos um com dois focos vermelhos**. **Mão dupla sem canteiro central: lado direito.**\n\n**Afastamento e altura:** **0,30 m do meio-fio no mínimo** (usual **0,80 m**); **altura livre do anteparo projetado: 5,50 m**; **em coluna: 2,40 m**.\n\n**Pedestres:** **travessia semaforizada em meio de quadra NÃO pode ter só focos veiculares**; **faixa até 8 m: um grupo focal; de 8 a 12 m: um no centro ou um em cada ponta; acima de 12 m: pelo menos dois**; **altura livre de 1,75 a 2,0 m**.\n\n**Botoeira:** onde o estágio de pedestres for demandado em pelo menos um período do dia; coluna **na calçada, a no máximo 1,20 m do meio-fio**; **altura de 0,80 a 1,20 m**, com **placa ou adesivo educativo**.\n\n**Controlador:** **afastamento mínimo de 0,50 m do meio-fio**, **na calçada** sem atrapalhar pedestres; **não** em locais sujeitos a **enchente**, **perto de faixa de pedestres** ou com **intensa movimentação de pedestres**.\n\n**Remoção:** a necessidade de manter o semáforo deve ser **reavaliada**; **causas:** fim da obra que justificou, fluxo menor, polo gerador desativado, travessia em desnível. **Etapas:** **estudo técnico → avaliação prática → decisão.** **Avaliação prática: semáforos desligados por no mínimo 1 e no máximo 3 meses, ensacados (plástico preto), com placa “Desligado” e ampla divulgação.**",
+      "resumo": [
+        "Padrão de posição do semáforo: antes ou depois da via transversal; o município adota um único padrão.",
+        "Distância de visibilidade de parada: 30 km/h, 20 m; 40, 32; 50, 46; 60, 63; 70, 82; 80, 105 m.",
+        "Retenção ao grupo focal: coluna simples 4,50 a 30 m; projetado sobre a via 13 a 30 m; ângulo até 20º (30º em coluna simples).",
+        "Vermelho garantido: pelo menos dois grupos focais por aproximação ou um com dois focos vermelhos.",
+        "Afastamento lateral mínimo 0,30 m (usual 0,80 m); altura livre 5,50 m (projetado) e 2,40 m (coluna).",
+        "Meio de quadra: não pode ter só focos veiculares; faixa até 8 m, um grupo focal; de 8 a 12 m, um central ou dois; acima de 12 m, no mínimo dois.",
+        "Botoeira: altura de 0,80 a 1,20 m, coluna a no máximo 1,20 m do meio-fio; controlador a no mínimo 0,50 m do meio-fio.",
+        "Remoção: estudo técnico, avaliação prática (desligado de 1 a 3 meses, ensacado, placa “Desligado”) e decisão."
+      ],
+      "macete": "Retenção→grupo focal: coluna 4,50–30 m; projetado 13–30 m. Ângulo ≤ 20º (30º coluna). Vermelho: 2 grupos OU 1 com 2 vermelhos. Lateral 0,30 m (usual 0,80). Altura: 5,50 projetado / 2,40 coluna / 1,75–2,0 pedestre. Botoeira 0,80–1,20 m. Controlador 0,50 m. Desligado: 1 a 3 meses, ensacado.",
+      "pegadinhas": [
+        "Dizer que o manual impõe um padrão nacional de posição do semáforo (cada município adota um único padrão).",
+        "Trocar as alturas: 5,50 m (projetado), 2,40 m (coluna) e 1,75 a 2,0 m (pedestres).",
+        "Dizer que o semáforo de meio de quadra pode ter só focos veiculares (exige grupos focais de pedestres).",
+        "Dizer que o afastamento lateral mínimo do grupo focal é 0,50 m (é 0,30 m; 0,50 m é o do controlador).",
+        "Dizer que a avaliação prática de remoção dura seis meses (de 1 a 3 meses).",
+        "Dizer que basta um grupo focal com um só vermelho para a aproximação (dois grupos focais, ou um com dois focos vermelhos)."
+      ],
+      "questoes": [
+        {
+          "id": "a26-q51",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Há dois padrões de posicionamento de semáforos em interseções, antes e depois da via transversal, e o município ou região deve optar por um único padrão.",
+          "gabarito": "C",
+          "comentario": "Certo. Há dois padrões de posicionamento de semáforos em interseções: antes e depois da via transversal. O manual não impõe um padrão nacional, mas recomenda que o município ou região adote um único padrão, só descumprido em caráter excepcional (MBST Vol. V, item 9.1.1).",
+          "dispositivo": "MBST Vol. V (Anexo V da Res. CONTRAN 973/2022), 9.1.1"
+        },
+        {
+          "id": "a26-q52",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "A distância de visibilidade de parada do semáforo para velocidade de 15 km/h é de 63 m, considerando tempo de percepção e reação de 1,0 s e desaceleração de 3,0 m/s².",
+          "gabarito": "E",
+          "comentario": "Errado. O item trocou “60 km/h” por “15 km/h”; o correto é “60 km/h”. (MBST Vol. V (Anexo V da Res. CONTRAN 973/2022), 9.1.2).",
+          "dispositivo": "MBST Vol. V (Anexo V da Res. CONTRAN 973/2022), 9.1.2"
+        },
+        {
+          "id": "a26-q53",
+          "tipo": "me",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "A distância mínima da linha de retenção ao grupo focal projetado sobre a via (H = 5,50 m) é de:",
+          "opcoes": [
+            "4,50 m.",
+            "10,00 m.",
+            "13,00 m.",
+            "30,00 m.",
+            "5,50 m."
+          ],
+          "gabarito": "C",
+          "comentario": "Coluna simples: mínima 4,50 m. Projetado: mínima 13,00 m. A máxima é 30,00 m para ambos.",
+          "dispositivo": "MBST Vol. V (Anexo V da Res. CONTRAN 973/2022), 9.1.2"
+        },
+        {
+          "id": "a26-q54",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Não permitindo as condições locais a distância mínima da linha de retenção ao grupo focal, deve ser colocado grupo focal repetidor.",
+          "gabarito": "C",
+          "comentario": "Certo. Se as condições locais não permitirem a distância mínima da linha de retenção ao grupo focal (4,50 m para coluna simples e 13,00 m para semáforo projetado sobre a via), deve ser colocado um grupo focal repetidor (MBST Vol. V, item 9.1.2).",
+          "dispositivo": "MBST Vol. V (Anexo V da Res. CONTRAN 973/2022), 9.1.2"
+        },
+        {
+          "id": "a26-q55",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O ângulo entre o eixo da aproximação e a linha de visada ao grupo focal deve ser menor ou igual a 20 graus, admitindo-se até 30 graus quando a visibilidade for garantida por semáforo em coluna simples.",
+          "gabarito": "C",
+          "comentario": "Certo. O ângulo entre o eixo da aproximação e a linha de visada ao grupo focal deve ser menor ou igual a 20 graus, e admite-se até 30 graus quando a visibilidade é garantida por semáforo em coluna simples (MBST Vol. V, item 9.1.2).",
+          "dispositivo": "MBST Vol. V (Anexo V da Res. CONTRAN 973/2022), 9.1.2"
+        },
+        {
+          "id": "a26-q56",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Para garantir a informação do vermelho caso uma lâmpada queime, deve-se usar no mínimo dois grupos focais por aproximação ou ao menos um grupo focal com dois focos vermelhos.",
+          "gabarito": "C",
+          "comentario": "Certo. Para garantir a informação do vermelho à distância mesmo se uma lâmpada queimar, deve-se usar no mínimo dois grupos focais por aproximação ou implantar ao menos um grupo focal com dois focos vermelhos (MBST Vol. V, item 9.1.3).",
+          "dispositivo": "MBST Vol. V (Anexo V da Res. CONTRAN 973/2022), 9.1.3"
+        },
+        {
+          "id": "a26-q57",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Em vias de mão dupla sem canteiro central, a sinalização semafórica deve ser implantada do lado esquerdo.",
+          "gabarito": "E",
+          "comentario": "Errado. Em vias de mão dupla sem canteiro central, a sinalização semafórica deve ser implantada do lado direito, e não do esquerdo (MBST Vol. V, item 9.1.4).",
+          "dispositivo": "MBST Vol. V (Anexo V da Res. CONTRAN 973/2022), 9.1.4"
+        },
+        {
+          "id": "a26-q58",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O afastamento lateral mínimo de todo elemento de sinalização semafórica é de 0,36 m do meio-fio, sendo usual a implantação das colunas a 0,80 m do meio-fio.",
+          "gabarito": "E",
+          "comentario": "Errado. O item trocou “0,30 m” por “0,36 m”; o correto é “0,30 m”. (MBST Vol. V (Anexo V da Res. CONTRAN 973/2022), 9.1.5).",
+          "dispositivo": "MBST Vol. V (Anexo V da Res. CONTRAN 973/2022), 9.1.5"
+        },
+        {
+          "id": "a26-q59",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "A altura livre do anteparo dos grupos focais em projeção sobre a via deve ser de 2,40 m, e a dos fixados em colunas, de 5,50 m.",
+          "gabarito": "E",
+          "comentario": "Está invertido: projetado sobre a via, 5,50 m; fixado em coluna, 2,40 m.",
+          "dispositivo": "MBST Vol. V (Anexo V da Res. CONTRAN 973/2022), 9.1.5"
+        },
+        {
+          "id": "a26-q60",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Não é permitida a implantação de travessia semaforizada em meio de quadra apenas com grupos focais veiculares, sem grupos focais de pedestres.",
+          "gabarito": "C",
+          "comentario": "Certo. Não é permitida travessia semaforizada em meio de quadra apenas com grupos focais veiculares, sem grupos focais de pedestres (MBST Vol. V, item 9.2.1.1). A travessia exige o semáforo de pedestres.",
+          "dispositivo": "MBST Vol. V (Anexo V da Res. CONTRAN 973/2022), 9.2.1.1"
+        },
+        {
+          "id": "a26-q61",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Para faixas de pedestres com largura superior a 48 m, recomendam-se no mínimo dois grupos focais de pedestres.",
+          "gabarito": "E",
+          "comentario": "Errado. O item trocou “12 m” por “48 m”; o correto é “12 m”. (MBST Vol. V (Anexo V da Res. CONTRAN 973/2022), 9.2.2).",
+          "dispositivo": "MBST Vol. V (Anexo V da Res. CONTRAN 973/2022), 9.2.2"
+        },
+        {
+          "id": "a26-q62",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "A altura livre dos grupos focais de pedestres deve ser de 1,40 m a 2,0 m.",
+          "gabarito": "E",
+          "comentario": "Errado. O item trocou “1,75 m” por “1,40 m”; o correto é “1,75 m”. (MBST Vol. V (Anexo V da Res. CONTRAN 973/2022), 9.2.4).",
+          "dispositivo": "MBST Vol. V (Anexo V da Res. CONTRAN 973/2022), 9.2.4"
+        },
+        {
+          "id": "a26-q63",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "A botoeira deve ser instalada a uma altura entre 0,80 e 1,80 m e a coluna que a sustenta deve estar a no máximo 1,20 m do meio-fio.",
+          "gabarito": "E",
+          "comentario": "Errado. O item trocou “1,20 m” por “1,80 m”; o correto é “1,20 m”. (MBST Vol. V (Anexo V da Res. CONTRAN 973/2022), 9.2.5).",
+          "dispositivo": "MBST Vol. V (Anexo V da Res. CONTRAN 973/2022), 9.2.5"
+        },
+        {
+          "id": "a26-q64",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O controlador semafórico deve ser locado com afastamento lateral mínimo de 0,30 m do meio-fio.",
+          "gabarito": "E",
+          "comentario": "Errado. O controlador semafórico deve ser locado com afastamento lateral mínimo de 0,50 m do meio-fio, e não de 0,30 m (MBST Vol. V, item 9.4). Os 0,30 m são o afastamento mínimo dos elementos da sinalização semafórica em geral (grupos focais e colunas), conforme o item anterior.",
+          "dispositivo": "MBST Vol. V (Anexo V da Res. CONTRAN 973/2022), 9.4"
+        },
+        {
+          "id": "a26-q65",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Na avaliação prática para remoção da sinalização semafórica, os semáforos são desligados por no mínimo um e no máximo seis meses, ensacados e com placas “Desligado” para todas as aproximações.",
+          "gabarito": "E",
+          "comentario": "Errado. O item trocou “três meses” por “seis meses”; o correto é “três meses”. (MBST Vol. V (Anexo V da Res. CONTRAN 973/2022), 10.2.2).",
+          "dispositivo": "MBST Vol. V (Anexo V da Res. CONTRAN 973/2022), 10.2.2"
+        },
+        {
+          "id": "a26-q66",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O manual recomenda a adoção de um único padrão nacional de posicionamento dos semáforos, antes da via transversal.",
+          "gabarito": "E",
+          "comentario": "Não se recomenda um único padrão nacional; o município ou região opta por um único padrão, antes ou depois da via transversal.",
+          "dispositivo": "MBST Vol. V (Anexo V da Res. CONTRAN 973/2022), 9.1.1",
+          "soSimulado": true
+        },
+        {
+          "id": "a26-q67",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Para faixas de pedestres com largura igual ou inferior a 8 m, são necessários dois grupos focais de pedestres.",
+          "gabarito": "E",
+          "comentario": "Até 8 m: um grupo focal em qualquer posição. Dois ou mais só a partir de 8 m (ou mais de 12 m, no mínimo dois).",
+          "dispositivo": "MBST Vol. V (Anexo V da Res. CONTRAN 973/2022), 9.2.2",
+          "soSimulado": true
+        }
+      ],
+      "figuras": [
+        {
+          "src": "/conteudo/legislacao-transito/img/mbst5/pag_210.webp",
+          "legenda": "Página 210 do manual: Visibilidade dos semáforos: campo visual do condutor em movimento (Figura 10.1).",
+          "alt": "Página 210 do manual: Visibilidade dos semáforos: campo visual do condutor em movimento (Figura 10.1)."
+        },
+        {
+          "src": "/conteudo/legislacao-transito/img/mbst5/pag_213.webp",
+          "legenda": "Página 213 do manual: Ângulo entre a linha de visada e o eixo da faixa, e quantidade de grupos focais (Figura 10.3).",
+          "alt": "Página 213 do manual: Ângulo entre a linha de visada e o eixo da faixa, e quantidade de grupos focais (Figura 10.3)."
+        },
+        {
+          "src": "/conteudo/legislacao-transito/img/mbst5/pag_214.webp",
+          "legenda": "Página 214 do manual: Afastamento lateral e altura livre do grupo focal (Figura 10.4).",
+          "alt": "Página 214 do manual: Afastamento lateral e altura livre do grupo focal (Figura 10.4)."
+        },
+        {
+          "src": "/conteudo/legislacao-transito/img/mbst5/pag_218.webp",
+          "legenda": "Página 218 do manual: Semáforos anteriores e posteriores à interseção, com caixa de acomodação suficiente (Figura 10.8).",
+          "alt": "Página 218 do manual: Semáforos anteriores e posteriores à interseção, com caixa de acomodação suficiente (Figura 10.8)."
+        },
+        {
+          "src": "/conteudo/legislacao-transito/img/mbst5/pag_222.webp",
+          "legenda": "Página 222 do manual: Locação dos grupos focais de pedestres e botoeiras.",
+          "alt": "Página 222 do manual: Locação dos grupos focais de pedestres e botoeiras."
+        },
+        {
+          "src": "/conteudo/legislacao-transito/img/mbst5/pag_225.webp",
+          "legenda": "Página 225 do manual: Semáforo de ciclistas e uso de uma só placa para sinalizar uma botoeira (Figura 10.17).",
+          "alt": "Página 225 do manual: Semáforo de ciclistas e uso de uma só placa para sinalizar uma botoeira (Figura 10.17)."
+        },
+        {
+          "src": "/conteudo/legislacao-transito/img/mbst5/pag_226.webp",
+          "legenda": "Página 226 do manual: Critérios de locação do controlador semafórico.",
+          "alt": "Página 226 do manual: Critérios de locação do controlador semafórico."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "titulo": "Prova X · Aula 33, parte 2 · Habilitação: exame de direção, Permissão para Dirigir, mudança de categoria, reciclagem e renovação",
+  "modelo": "eleven_v4",
+  "vozes": {
+    "ana": "4NRXT5DGqWzIcL6iVqtF",
+    "pedro": "3ULAAai0IVN00DTWA6vF"
+  },
+  "falas": [
+    { "voz": "ana", "texto": "Bem-vindo de volta ao Prova X. Este é o segundo episódio da Aula 33: exame de direção, Permissão para Dirigir, mudança e adição de categoria, reciclagem, renovação e habilitações estrangeiras." },
+    { "voz": "pedro", "texto": "O exame de direção vem depois do registro das aulas práticas, para A e B, ou depois da aprovação no teórico, para a ACC. O preposto transmite instruções, zela pela segurança e registra ocorrências, mas não dá a nota. Quem avalia é a comissão de três membros, com pelo menos um habilitado em categoria igual ou superior." },
+    { "voz": "ana", "texto": "A nota começa em zero e sobe. Infração leve, um ponto; média, dois; grave, quatro; gravíssima, seis. Aprova-se com no máximo dez pontos, ou seja, com nota não superior a dez. Pegadinha: a nota não começa em cem." },
+    { "voz": "pedro", "texto": "Se o exame é interrompido por imperícia reiterada ou instabilidade emocional, fica não concluído, sem nota. Não há limite de tentativas, a segunda é sem taxa, e a nova tentativa pode ser no mesmo dia, se houver disponibilidade." },
+    { "voz": "ana", "texto": "Aprovado, a Permissão para Dirigir é expedida automaticamente, dispensa instrutor e vale um ano. Durante a PPD, não pode haver infração grave ou gravíssima, nem reincidência em média." },
+    { "voz": "pedro", "texto": "Após um ano, a CNH é expedida automaticamente. O condutor não precisa requerer. Havendo infração impeditiva, a CNH sai enquanto não houver decisão definitiva; se a decisão confirmar, ela é cancelada de ofício, e o candidato reinicia o processo. Não é cassação imediata." },
+    { "voz": "ana", "texto": "Mudança de categoria entre B, C, D e E. Exige toxicológico, exames médicos, que podem ser reaproveitados, curso especializado prático de no mínimo dez horas, exame de direção e CNH." },
+    { "voz": "pedro", "texto": "Os requisitos. Para C: categoria B há um ano, com no máximo uma infração gravíssima em doze meses. Para D e E: maior de vinte e um anos, com no máximo uma gravíssima em doze meses. Para D: habilitado há dois anos na B, ou há um ano na C. Para E: um ano na C." },
+    { "voz": "ana", "texto": "O rebaixamento de C, D ou E para categoria inferior dispensa os exames; para B, dispensa também o toxicológico. A adição de categoria exige exames médicos, aulas práticas e exame de direção, e pode ser revertida a qualquer tempo." },
+    { "voz": "pedro", "texto": "Reciclagem. Ocorre em cinco casos: suspensão; sinistro grave com contribuição do condutor, sem exigir condenação judicial; condenação por delito de trânsito; risco à segurança; e a preventiva, do artigo duzentos e sessenta e um, parágrafo quinto, do Código. Nos casos dois, três e quatro, há avaliação psicológica." },
+    { "voz": "ana", "texto": "Aprovada a reciclagem e cumprida a suspensão, eliminam-se os pontos e devolve-se a CNH." },
+    { "voz": "pedro", "texto": "Renovação: exame de aptidão física e mental; toxicológico, só para C, D e E; e avaliação psicológica para quem exerce atividade remunerada. O toxicológico não é de todas as categorias." },
+    { "voz": "ana", "texto": "Habilitação estrangeira. O estrangeiro habilitado dirige até cento e oitenta dias da entrada no território, com documentos. Depois disso, faz exames e obtém a CNH. Diplomatas são dispensados." },
+    { "voz": "pedro", "texto": "O brasileiro habilitado no exterior precisa comprovar residência por pelo menos seis meses. E a Permissão Internacional para Dirigir não substitui a CNH. Resumindo: nota começa em zero; aprova com até dez pontos; PPD, um ano, sem instrutor; categoria D, B há dois anos ou C há um; estrangeiro, cento e oitenta dias. Faça os exercícios. Bons estudos." }
+  ]
+}

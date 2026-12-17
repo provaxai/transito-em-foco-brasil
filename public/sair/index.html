@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Parar de receber · Prova X</title>
+<style>
+  body{margin:0;min-height:100vh;display:flex;align-items:center;justify-content:center;background:#0b1a36;font-family:system-ui,-apple-system,"Segoe UI",sans-serif;color:#1b2740;padding:20px;box-sizing:border-box}
+  main{background:#fff;border-radius:16px;border-top:4px solid #f5b70a;max-width:420px;width:100%;padding:28px 24px;text-align:center}
+  h1{font-size:1.35rem;margin:0 0 10px}
+  p{line-height:1.55;margin:0 0 18px}
+  button{font:inherit;font-weight:700;border:0;border-radius:28px;background:#f5b70a;color:#0b1a36;padding:14px 22px;width:100%;cursor:pointer}
+  button[disabled]{opacity:.6;cursor:default}
+  a{color:#2b5797}
+</style>
+</head>
+<body>
+<main>
+  <h1 id="titulo">Parar de receber os e-mails?</h1>
+  <p id="texto">Você deixa de receber os avisos e novidades do Prova X. E-mails da sua conta, como o de nova senha, continuam.</p>
+  <button type="button" id="sair">Parar de receber</button>
+  <p style="margin:18px 0 0"><a href="/">Ir para o Prova X</a></p>
+</main>
+<script>
+(function () {
+  var codigo = new URLSearchParams(location.search).get('c') || ''
+  var botao = document.getElementById('sair'), titulo = document.getElementById('titulo'), texto = document.getElementById('texto')
+  var CHAVE = 'sb_publishable_wm5Y8eFatqwfssYKtiLuBw_xzQtRCz0'
+  function ajuda() {
+    titulo.textContent = 'Não consegui concluir'
+    texto.textContent = 'Escreva para contato@provaxai.com.br pedindo para sair da lista.'
+  }
+  if (!/^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$/i.test(codigo)) { ajuda(); botao.hidden = true; return }
+  botao.addEventListener('click', function () {
+    botao.disabled = true
+    fetch('https://lcojdyrlvsmyehtqrpqp.supabase.co/rest/v1/rpc/sair_da_lista', {
+      method: 'POST',
+      headers: { apikey: CHAVE, 'Content-Type': 'application/json' },
+      body: JSON.stringify({ p_codigo: codigo })
+    }).then(function (r) {
+      if (!r.ok) throw new Error()
+      titulo.textContent = 'Pronto'
+      texto.textContent = 'Você não vai mais receber esses e-mails.'
+      botao.hidden = true
+    }).catch(function () { botao.disabled = false; ajuda() })
+  })
+})()
+</script>
+</body>
+</html>

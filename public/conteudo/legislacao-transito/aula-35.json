@@ -1,0 +1,1144 @@
+{
+  "id": "aula-35",
+  "numero": 35,
+  "titulo": "Cronotacógrafo: Resolução 938/2022 (antiga 92/1999)",
+  "resumoAula": "A Resolução 938/2022: o que o cronotacógrafo registra nas últimas 24 horas, homologação e certificação, o que o agente verifica na fiscalização, prazos de guarda, infrações do art. 230 do CTB e os principais números dos Anexos I (disco) e II (fita).",
+  "edital": "O edital PRF/Cebraspe nº 1/2021 cita a Resolução CONTRAN nº 92/1999, revogada pela Resolução CONTRAN nº 938/2022 (em vigor desde 01/04/2022; revogou também a nº 406/2012 e o art. 2º da nº 786/2020). Texto lido: a resolução inteira, com os Anexos I e II. A obrigatoriedade do aparelho vem do art. 105, II, do CTB (conferido). Os artigos 67-E e 230 do CTB também foram conferidos. A resolução cita o art. 238 do CTB, que no texto conferido trata da recusa de entregar documentos à autoridade; mantive a citação como está na resolução. Os prazos de guarda do corpo da resolução (90 dias; 1 ano em acidente) e do Anexo II (5 anos em acidente; 1 ano em meio magnético) são diferentes e aparecem juntos no texto oficial. Não conferi se houve alteração posterior da resolução.",
+  "tempoEstimadoMin": 75,
+  "radar": {
+    "baseadoEm": "Texto da Resolução 938/2022 (arts. 1º a 13 e Anexos I e II) e CTB, arts. 67-E, 105, 230 e 279. Todas as questões são inéditas. A aula não replica a Res. 92/1999.",
+    "peso": "Aula de peso 2. Caem as informações das 24 horas, os cinco itens da fiscalização, os prazos de guarda e os erros máximos tolerados.",
+    "pegadinhas": [
+      "Obrigatoriedade: escolar, passageiros com mais de dez lugares e carga acima de 4.536 kg (CTB, art. 105, II).",
+      "Fiscalização: condições, lacres, informações, disco ou fita reserva e verificação metrológica; agente assina o verso.",
+      "Guarda: 90 dias normal; 1 ano em acidente (corpo); Anexo II prevê 5 anos em acidente e 1 ano em meio magnético.",
+      "Erros em uso: velocidade 6% ou 6 km/h; distância 4% ou 40 m; tempo 2 min/24 h e 10 min/7 dias.",
+      "Fita: tipo A na fiscalização, tipo B para acidente; senha de pelo menos 8 caracteres; 0 a 150 km/h.",
+      "Art. 230, IX, X e XIV: grave, multa e retenção; sinistro com vítima: só o perito oficial retira o disco (art. 279)."
+    ]
+  },
+  "blocos": [
+    {
+      "id": "a35-b1",
+      "titulo": "O que é o cronotacógrafo, o que ele registra e como é homologado (Res. 938/2022, arts. 1º a 5º)",
+      "incidencia": "alta",
+      "lei": {
+        "artigo": "Res. CONTRAN 938/2022, arts. 1º a 5º; CTB, art. 105, II",
+        "texto": "Art. 1º Esta Resolução dispõe sobre requisitos técnicos mínimos do registrador instantâneo e inalterável de velocidade e tempo, doravente denominado cronotacógrafo.\n\nArt. 2º O cronotacógrafo pode constituir-se num único aparelho mecânico, eletrônico ou compor um conjunto computadorizado que, além das funções específicas, exerça outros controles.\n\nArt. 3º Deverá apresentar e disponibilizar a qualquer momento, pelo menos, as seguintes informações das últimas 24 (vinte e quatro) horas de operação do veículo: I - velocidades desenvolvidas pelo veículo; II - distância percorrida pelo veículo; III - tempo de movimentação do veículo e suas interrupções; IV - data e hora de início da operação; V - identificação do veículo; VI - identificação do(s) condutor(es); e VII - identificação de abertura do compartimento que contém o disco diagrama ou de emissão da fita diagrama.\n\nParágrafo único. Para a apuração dos períodos de trabalho e de repouso diário dos condutores, a autoridade competente utilizará as informações previstas nos incisos III, IV, V e VI.\n\nArt. 4º O fabricante do cronotacógrafo deverá requerer a homologação do equipamento e do respectivo disco ou fita diagrama junto ao órgão máximo executivo de trânsito da União.\n\nParágrafo único. Após receber o requerimento devidamente instruído e protocolado, o órgão máximo executivo de trânsito da União notificará o interessado acerca da viabilidade do pedido no prazo de 60 (sessenta) dias.\n\nArt. 5º O cronotacógrafo e o respectivo disco ou fita diagrama submetidos à aprovação do órgão máximo executivo de trânsito da União deverão ser certificados pelo Instituto Nacional de Metrologia, Qualidade e Tecnologia (INMETRO) ou por entidade por ele credenciada.\n\nParágrafo único. Para a certificação de que trata o caput, o cronotacógrafo e o respectivo disco ou fita diagrama deverão, no mínimo, atender às especificações técnicas do Anexo I (para equipamentos providos de disco diagrama) e Anexo II (para os equipamentos eletrônicos providos de fita diagrama), além dos seguintes requisitos: I - possuir registrador próprio, em meio físico adequado, das informações relativas a espaço percorrido, velocidades desenvolvidas e tempo de operação do veículo, no período de 24 (vinte e quatro) horas; II - fornecer, a qualquer momento, as informações de que trata o art. 3º desta Resolução; III - assegurar a inviolabilidade e inalterabilidade do registro de informações; IV - possuir lacre de proteção das ligações necessárias ao seu funcionamento e de acesso interno ao equipamento; V - dispor de indicação de violação; VI - ser constituído de material compatível para o fim a que se destina; VII - totalizar a distância percorrida pelo veículo; VIII - ter os seus dispositivos indicadores iluminados adequadamente, com luz não ofuscante ao motorista; IX - utilizar como padrão as seguintes unidades de medida e suas frações: a) quilômetro por hora (km/h), para velocidade; b) quilômetro (km), para espaço/distância percorrido(a); e c) hora (h), para tempo; X - situar-se na faixa de tolerância máxima de erro nas indicações, conforme Anexo I e Anexo II; e XI - possibilitar leitura fácil, direta e sem uso de instrumental próprio no local de fiscalização dos dados registrados no meio físico.\n\nCTB, art. 105 (conferido): São equipamentos obrigatórios dos veículos, entre outros a serem estabelecidos pelo CONTRAN: [...] II - para os veículos de transporte e de condução escolar, os de transporte de passageiros com mais de dez lugares e os de carga com peso bruto total superior a quatro mil, quinhentos e trinta e seis quilogramas, equipamento registrador instantâneo inalterável de velocidade e tempo;"
+      },
+      "explicacao": "**Situação do edital:** a **Resolução CONTRAN 92/1999** (e a **406/2012**, que a alterou) foi **revogada** pela **Resolução CONTRAN 938/2022**, **em vigor desde 1º de abril de 2022**. A 938 também revogou o **art. 2º da Res. 786/2020**. Ela trata dos **requisitos técnicos mínimos do cronotacógrafo**: o **registrador instantâneo e inalterável de velocidade e tempo**. **Quem é obrigado a ter o aparelho vem do CTB (art. 105, II)**, não da resolução.\n\n**Quem tem de ter (art. 105, II, do CTB):** **veículos de transporte e de condução ESCOLAR**; **veículos de transporte de passageiros com MAIS DE DEZ LUGARES**; **veículos de CARGA com peso bruto total ACIMA de 4.536 kg**. (**Art. 136, IV**, do CTB repete a exigência para o **escolar**.)\n\n**Que tipo de aparelho (art. 2º):** pode ser **um único aparelho mecânico ou eletrônico** ou **parte de um conjunto computadorizado** que também exerça outros controles. **Dois modelos nos anexos:** **Anexo I = com DISCO diagrama** (analógico) e **Anexo II = eletrônico, com FITA diagrama** (conjunto computadorizado).\n\n**O QUE ELE TEM DE MOSTRAR (art. 3º), das ÚLTIMAS 24 HORAS, a qualquer momento:** **(I)** velocidades; **(II)** distância percorrida; **(III)** tempo de movimentação e **interrupções**; **(IV)** data e hora de início da operação; **(V)** identificação do veículo; **(VI)** identificação do(s) condutor(es); **(VII)** abertura do compartimento do disco ou emissão da fita. **Para apurar trabalho e repouso diário dos condutores** a autoridade usa **os incisos III, IV, V e VI** (**tempo, início da operação, veículo e condutor**). (É a ligação com a **Aula 27**, Res. 525/2015.)\n\n**Homologação (art. 4º):** **o FABRICANTE requer a homologação do equipamento e do disco ou fita** **ao órgão máximo executivo de trânsito da União (Senatran)**, que **notifica a viabilidade do pedido em 60 dias**.\n\n**Certificação (art. 5º):** o equipamento e o disco ou a fita **precisam ser certificados pelo INMETRO ou entidade credenciada**, atendendo ao **Anexo I (disco)** ou **Anexo II (fita)** e a estes requisitos: **registrador próprio em meio físico das últimas 24 h**; **fornecer as informações do art. 3º a qualquer momento**; **inviolabilidade e inalterabilidade**; **lacre de proteção** das ligações e do acesso interno; **indicação de violação**; **totalizar a distância**; **indicadores iluminados sem ofuscar**; **unidades: km/h, km e h**; **dentro da tolerância de erro dos anexos**; e **leitura fácil, direta e sem instrumental próprio no local da fiscalização**.",
+      "resumo": [
+        "A Res. 938/2022 trata dos requisitos técnicos mínimos do cronotacógrafo e revogou as Res. 92/1999 e 406/2012 e o art. 2º da Res. 786/2020.",
+        "Quem deve ter o aparelho é definido pelo CTB, art. 105, II: transporte escolar, passageiros com mais de dez lugares e carga acima de 4.536 kg de peso bruto total.",
+        "O cronotacógrafo pode ser mecânico, eletrônico ou parte de um conjunto computadorizado; o Anexo I trata do modelo com disco e o Anexo II, do modelo com fita.",
+        "Deve mostrar a qualquer momento, das últimas 24 horas: velocidade, distância, tempo de movimentação e interrupções, início da operação, veículo, condutor e abertura do compartimento.",
+        "Para apurar trabalho e repouso diário usam-se tempo, início da operação, veículo e condutor.",
+        "O fabricante pede a homologação à União, que notifica a viabilidade em 60 dias.",
+        "O INMETRO (ou entidade credenciada) certifica o equipamento e o disco ou a fita.",
+        "Exige lacre, indicação de violação, unidades em km/h, km e h, e leitura direta no local da fiscalização."
+      ],
+      "macete": "CRONOTACÓGRAFO = 24 HORAS: velocidade · distância · tempo (e paradas) · início · veículo · condutor · abertura. Anexo I = DISCO · Anexo II = FITA. FABRICANTE pede homologação à UNIÃO (60 dias); INMETRO CERTIFICA. Obrigatório: escolar · mais de 10 lugares · carga acima de 4.536 kg.",
+      "pegadinhas": [
+        "Dizer que a Res. 92/1999 continua em vigor (revogada pela 938/2022).",
+        "Dizer que a obrigação de ter o aparelho nasce da resolução (vem do art. 105, II, do CTB).",
+        "Dizer que o cronotacógrafo registra só velocidade (também distância, tempo e paradas, início da operação, veículo, condutor e abertura do compartimento).",
+        "Dizer que o condutor pede a homologação do aparelho (o fabricante).",
+        "Dizer que a certificação é feita pela PRF (INMETRO ou entidade credenciada).",
+        "Confundir Anexo I (disco) com Anexo II (fita eletrônica)."
+      ],
+      "questoes": [
+        {
+          "id": "a35-p01",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "prova",
+            "texto": "PRF 2021 · Cebraspe",
+            "conferido": true
+          },
+          "enunciado": "Acerca do registrador instantâneo e inalterável de velocidade e tempo, julgue o item a seguir. O equipamento em questão deve apresentar o tempo de movimentação do veículo, bem como suas interrupções.",
+          "gabarito": "C",
+          "comentario": "O cronotacógrafo deve mostrar, a qualquer momento, entre outras informações das últimas 24 horas, o tempo de movimentação do veículo e as suas interrupções.",
+          "dispositivo": "Res. CONTRAN 938/2022, art. 3º"
+        },
+        {
+          "id": "a35-q01",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "A Resolução CONTRAN 938/2022 dispõe sobre os requisitos técnicos mínimos do registrador instantâneo e inalterável de velocidade e tempo, denominado cronotacógrafo.",
+          "gabarito": "C",
+          "comentario": "Certo. A Resolução CONTRAN 938/2022 dispõe sobre os requisitos técnicos mínimos do registrador instantâneo e inalterável de velocidade e tempo, chamado de cronotacógrafo (art. 1º).",
+          "dispositivo": "Res. CONTRAN 938/2022, art. 1º"
+        },
+        {
+          "id": "a35-q02",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "A Resolução 938/2022 revogou as Resoluções CONTRAN 92/1999 e 406/2012.",
+          "gabarito": "C",
+          "comentario": "Certo. A Resolução 938/2022 revogou as Resoluções CONTRAN 92/1999 e 406/2012, além do art. 2º da Resolução 786/2020 (art. 12) e entrou em vigor em 1º de abril de 2022 (art. 13).",
+          "dispositivo": "Res. CONTRAN 938/2022, art. 12"
+        },
+        {
+          "id": "a35-q03",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "A Resolução 92/1999, que o edital menciona, continua sendo a norma vigente sobre o cronotacógrafo.",
+          "gabarito": "E",
+          "comentario": "Errado. A Resolução 92/1999, citada no edital, foi revogada pela Resolução 938/2022 (art. 12, II), e a norma vigente sobre o cronotacógrafo é a 938/2022.",
+          "dispositivo": "Res. CONTRAN 938/2022, art. 12, II"
+        },
+        {
+          "id": "a35-q04",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O cronotacógrafo pode constituir-se num único aparelho mecânico, eletrônico ou compor um conjunto computadorizado que exerça também outros controles.",
+          "gabarito": "C",
+          "comentario": "Certo. O cronotacógrafo pode ser um único aparelho mecânico ou eletrônico, ou compor um conjunto computadorizado que, além das funções específicas, exerça outros controles (art. 2º).",
+          "dispositivo": "Res. CONTRAN 938/2022, art. 2º"
+        },
+        {
+          "id": "a35-q05",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Os veículos de carga com peso bruto total superior a 9.072 kg estão entre os que devem ter o registrador instantâneo inalterável de velocidade e tempo.",
+          "gabarito": "E",
+          "comentario": "Errado. O item trocou “4.536 kg” por “9.072 kg”; o correto é “4.536 kg”. (CTB, art. 105, II).",
+          "dispositivo": "CTB, art. 105, II"
+        },
+        {
+          "id": "a35-q06",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "A obrigação de os veículos de transporte de passageiros com mais de dez lugares terem cronotacógrafo é criada pela Resolução 938/2022, e não pelo CTB.",
+          "gabarito": "E",
+          "comentario": "A obrigatoriedade vem do art. 105, II, do CTB; a resolução trata dos requisitos técnicos do aparelho.",
+          "dispositivo": "CTB, art. 105, II"
+        },
+        {
+          "id": "a35-q07",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O cronotacógrafo deve apresentar e disponibilizar a qualquer momento, pelo menos, as informações das últimas 6 horas de operação do veículo.",
+          "gabarito": "E",
+          "comentario": "Errado. O item trocou “24 horas” por “6 horas”; o correto é “24 horas”. (Res. CONTRAN 938/2022, art. 3º).",
+          "dispositivo": "Res. CONTRAN 938/2022, art. 3º"
+        },
+        {
+          "id": "a35-q08",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Entre as informações mínimas estão as velocidades, a distância percorrida, o tempo de movimentação e suas interrupções, a identificação do veículo e a do condutor.",
+          "gabarito": "C",
+          "comentario": "Certo. Entre as informações mínimas das últimas 24 horas de operação estão as velocidades desenvolvidas, a distância percorrida, o tempo de movimentação e suas interrupções, a data e hora de início da operação, a identificação do veículo, a identificação do(s) condutor(es) e a abertura do compartimento do disco ou emissão da fita (art. 3º, I a VII).",
+          "dispositivo": "Res. CONTRAN 938/2022, art. 3º"
+        },
+        {
+          "id": "a35-q09",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O cronotacógrafo deve registrar apenas a velocidade do veículo, sendo facultativo registrar a distância e o tempo.",
+          "gabarito": "E",
+          "comentario": "Distância, tempo de movimentação, interrupções e identificações também são informações mínimas.",
+          "dispositivo": "Res. CONTRAN 938/2022, art. 3º"
+        },
+        {
+          "id": "a35-q10",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Para a apuração dos períodos de trabalho e de repouso diário dos condutores, a autoridade usa as informações de tempo de movimentação, data e hora de início da operação, identificação do veículo e identificação do condutor.",
+          "gabarito": "C",
+          "comentario": "Certo. Para apurar os períodos de trabalho e de repouso diário dos condutores, a autoridade usa as informações dos incisos III (tempo de movimentação e interrupções), IV (data e hora de início da operação), V (identificação do veículo) e VI (identificação do condutor) (art. 3º, parágrafo único).",
+          "dispositivo": "Res. CONTRAN 938/2022, art. 3º, p. único"
+        },
+        {
+          "id": "a35-q11",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O fabricante do cronotacógrafo deve requerer a homologação do equipamento e do disco ou fita ao órgão máximo executivo de trânsito da União.",
+          "gabarito": "C",
+          "comentario": "Certo. O fabricante do cronotacógrafo deve requerer a homologação do equipamento e do respectivo disco ou fita diagrama ao órgão máximo executivo de trânsito da União (art. 4º). Esse órgão notifica o interessado sobre a viabilidade do pedido em até 60 dias (parágrafo único).",
+          "dispositivo": "Res. CONTRAN 938/2022, art. 4º"
+        },
+        {
+          "id": "a35-q12",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "A homologação do cronotacógrafo é requerida pelo condutor ao órgão de trânsito do Estado onde o veículo está registrado.",
+          "gabarito": "E",
+          "comentario": "Quem requer é o fabricante, perante o órgão máximo executivo de trânsito da União.",
+          "dispositivo": "Res. CONTRAN 938/2022, art. 4º"
+        },
+        {
+          "id": "a35-q13",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Recebido o requerimento devidamente instruído, o órgão máximo executivo de trânsito da União notifica o interessado sobre a viabilidade do pedido em 70 dias.",
+          "gabarito": "E",
+          "comentario": "Errado. O item trocou “60 dias” por “70 dias”; o correto é “60 dias”. (Res. CONTRAN 938/2022, art. 4º, p. único).",
+          "dispositivo": "Res. CONTRAN 938/2022, art. 4º, p. único"
+        },
+        {
+          "id": "a35-q14",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O cronotacógrafo e o disco ou fita diagrama devem ser certificados pelo INMETRO ou por entidade por ele credenciada.",
+          "gabarito": "C",
+          "comentario": "Certo. O cronotacógrafo e o respectivo disco ou fita diagrama, submetidos à aprovação do órgão máximo executivo de trânsito da União, devem ser certificados pelo Inmetro ou por entidade por ele credenciada (art. 5º).",
+          "dispositivo": "Res. CONTRAN 938/2022, art. 5º"
+        },
+        {
+          "id": "a35-q15",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "A certificação do cronotacógrafo é feita pela Polícia Rodoviária Federal, que fiscaliza as estradas federais.",
+          "gabarito": "E",
+          "comentario": "Errado. A certificação do cronotacógrafo cabe ao Inmetro ou à entidade por ele credenciada (art. 5º), e não à Polícia Rodoviária Federal. A PRF fiscaliza o uso, mas não certifica o equipamento.",
+          "dispositivo": "Res. CONTRAN 938/2022, art. 5º",
+          "soSimulado": true
+        },
+        {
+          "id": "a35-q16",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O Anexo I trata dos equipamentos providos de disco diagrama, e o Anexo II, dos equipamentos eletrônicos providos de fita diagrama.",
+          "gabarito": "C",
+          "comentario": "Certo. O Anexo I traz as especificações técnicas dos equipamentos providos de disco diagrama, e o Anexo II, as dos equipamentos eletrônicos providos de fita diagrama (art. 5º, parágrafo único).",
+          "dispositivo": "Res. CONTRAN 938/2022, art. 5º, p. único",
+          "soSimulado": true
+        },
+        {
+          "id": "a35-q17",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Entre os requisitos para a certificação estão o lacre de proteção das ligações, a indicação de violação e a leitura fácil, direta e sem instrumental próprio no local de fiscalização.",
+          "gabarito": "C",
+          "comentario": "Certo. Entre os requisitos para a certificação estão o lacre de proteção das ligações necessárias ao funcionamento e do acesso interno (inciso IV), a indicação de violação (inciso V) e a leitura fácil, direta e sem instrumental próprio no local de fiscalização (inciso XI) (art. 5º, parágrafo único).",
+          "dispositivo": "Res. CONTRAN 938/2022, art. 5º",
+          "soSimulado": true
+        },
+        {
+          "id": "a35-q18",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "As unidades de medida padrão do cronotacógrafo são milhas por hora, para velocidade, e milhas, para distância.",
+          "gabarito": "E",
+          "comentario": "Errado. As unidades de medida padrão são o quilômetro por hora (km/h) para a velocidade, o quilômetro (km) para a distância e a hora (h) para o tempo (art. 5º, parágrafo único, IX), e não milhas.",
+          "dispositivo": "Res. CONTRAN 938/2022, art. 5º, p. único, IX",
+          "soSimulado": true
+        },
+        {
+          "id": "a35-q19",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Os veículos de carga com peso bruto total de até 4.536 kg estão obrigados a ter cronotacógrafo.",
+          "gabarito": "E",
+          "comentario": "A obrigação vale para carga com peso bruto total superior a 4.536 kg.",
+          "dispositivo": "CTB, art. 105, II",
+          "soSimulado": true
+        },
+        {
+          "id": "a35-q20",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O cronotacógrafo deve apresentar a qualquer momento as informações das últimas 72 horas de operação.",
+          "gabarito": "E",
+          "comentario": "Errado. O cronotacógrafo deve apresentar e disponibilizar a qualquer momento as informações das últimas 24 horas de operação do veículo (art. 3º), e não das últimas 72 horas.",
+          "dispositivo": "Res. CONTRAN 938/2022, art. 3º",
+          "soSimulado": true
+        },
+        {
+          "id": "a35-q21",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "A certificação do INMETRO exige que o cronotacógrafo seja dispensado de lacre, para facilitar a manutenção.",
+          "gabarito": "E",
+          "comentario": "Exige lacre de proteção das ligações e do acesso interno, e indicação de violação.",
+          "dispositivo": "Res. CONTRAN 938/2022, art. 5º, p. único, IV e V",
+          "soSimulado": true
+        }
+      ]
+    },
+    {
+      "id": "a35-b2",
+      "titulo": "Fiscalização do cronotacógrafo, guarda dos dados e infrações (Res. 938/2022, arts. 6º a 13)",
+      "incidencia": "alta",
+      "lei": {
+        "artigo": "Res. CONTRAN 938/2022, arts. 6º a 13; CTB, arts. 67-E, 230 e 279",
+        "texto": "Art. 6º A fiscalização das condições de funcionamento do cronotacógrafo, nos veículos em que seu uso é obrigatório, será exercida pelos órgãos ou entidades de trânsito com circunscrição sobre a via onde o veículo estiver transitando.\n\n§ 1º Na ação de fiscalização de que trata o caput, o agente deverá verificar e inspecionar: I - se o cronotacógrafo encontra-se em perfeitas condições de uso; II - se as ligações necessárias ao seu correto funcionamento estão devidamente conectadas, lacradas e seus componentes sem qualquer alteração; III - se as informações previstas no art. 3º estão disponíveis e se a sua forma de registro continua ativa; IV - se o condutor dispõe de disco ou fita diagrama reserva para manter o funcionamento do cronotacógrafo até o final da operação do veículo; e V - se o cronotacógrafo está aprovado na verificação metrológica realizada pelo INMETRO ou entidade credenciada.\n\n§ 2º Nas operações de fiscalização do cronotacógrafo, o agente fiscalizador deverá identificar-se e assinar o verso do disco ou fita diagrama, bem como mencionar o local, a data e o horário em que ocorreu a fiscalização.\n\n§ 3º A comprovação da verificação metrológica de que trata o inciso V do § 1º poderá ser feita por meio do sítio eletrônico do INMETRO na rede mundial de computadores ou por meio da via original ou cópia autenticada do certificado de verificação metrológica.\n\nArt. 7º Para a extração, análise e interpretação dos dados registrados, o agente fiscalizador deverá ser submetido a treinamento prévio, sob responsabilidade do fabricante, conforme instrução dos fabricantes dos equipamentos ou pelos órgãos incumbidos da fiscalização.\n\nArt. 8º Ao final de cada período de 24 (vinte e quatro) horas, as informações previstas no art. 3º ficarão à disposição da autoridade policial ou da autoridade administrativa com jurisdição sobre a via, pelo prazo de 90 (noventa) dias.\n\nArt. 9º Em caso de acidente, as informações referentes às últimas 24 (vinte e quatro) horas de operação do veículo ficarão à disposição das autoridades competentes pelo prazo de 1 (um) ano.\n\nParágrafo único. Havendo necessidade de apreensão do cronotacógrafo ou do dispositivo que contenha o registro das informações, a autoridade competente fará justificativa fundamentada.\n\nArt. 10. A inobservância do disciplinado nesta Resolução constitui infração de trânsito prevista no art. 238 e nos incisos IX , X e XIV do art. 230 do CTB, sujeitando o infrator às respectivas penalidades e medidas administrativas aplicáveis previstas no CTB, não excluindo outras estabelecidas em legislação específica.\n\nParágrafo único. As situações infracionais descritas no caput não afastam a possibilidade de aplicações de outras penalidades previstas no CTB.\n\nArt. 11. A violação ou adulteração do cronotacógrafo sujeitará o infrator às cominações da legislação penal aplicável.\n\nArt. 12. Ficam revogados: I - o art. 2º da Resolução CONTRAN nº 786, de 18 de junho de 2020; e II - as Resoluções CONTRAN: a) nº 92, de 04 de maio de 1999; e b) nº 406, de 12 de junho de 2012.\n\nArt. 13. Esta Resolução entra em vigor em 1º de abril de 2022.\n\nCTB, art. 230 (conferido): Conduzir o veículo: [...] IX - sem equipamento obrigatório ou estando este ineficiente ou inoperante; X - com equipamento obrigatório em desacordo com o estabelecido pelo CONTRAN; [...] XIV - com registrador instantâneo inalterável de velocidade e tempo viciado ou defeituoso, quando houver exigência desse aparelho; [...] Infração - grave; Penalidade - multa; Medida administrativa - retenção do veículo para regularização.\n\nCTB, art. 67-E (conferido): § 3º O equipamento eletrônico ou registrador deverá funcionar de forma independente de qualquer interferência do condutor, quanto aos dados registrados. § 4º A guarda, a preservação e a exatidão das informações contidas no equipamento registrador instantâneo inalterável de velocidade e de tempo são de responsabilidade do condutor.\n\nCTB, art. 279 (conferido): Em caso de sinistro com vítima envolvendo veículo equipado com registrador instantâneo de velocidade e tempo, somente o perito oficial encarregado do levantamento pericial poderá retirar o disco ou unidade armazenadora do registro."
+      },
+      "explicacao": "**QUEM FISCALIZA (art. 6º):** os **órgãos ou entidades de trânsito com circunscrição sobre a via** onde o veículo trafega, **nos veículos em que o uso é obrigatório**. **A PRF fiscaliza nas rodovias federais.**\n\n**O QUE O AGENTE VERIFICA (art. 6º, § 1º), cinco coisas:** **(I)** aparelho **em perfeitas condições de uso**; **(II)** **ligações conectadas, LACRADAS e componentes sem alteração**; **(III)** **informações do art. 3º disponíveis e registro ativo**; **(IV)** o condutor tem **disco ou fita DIAGRAMA RESERVA** para manter o funcionamento **até o fim da operação**; **(V)** o aparelho está **aprovado na verificação METROLÓGICA** do INMETRO ou entidade credenciada.\n\n**A comprovação da verificação metrológica (§ 3º)** pode ser feita **pelo site do INMETRO** ou pela **via original ou cópia autenticada do certificado**.\n\n**O agente se identifica no documento (§ 2º):** **assina o VERSO do disco ou da fita** e anota **local, data e horário da fiscalização**.\n\n**Treinamento (art. 7º):** o agente **recebe treinamento PRÉVIO** para **extrair, analisar e interpretar** os dados, **sob responsabilidade do fabricante**, conforme instrução dos fabricantes ou dos órgãos de fiscalização.\n\n**PRAZOS DE GUARDA (arts. 8º e 9º):** **ao fim de cada período de 24 horas**, as informações ficam **à disposição da autoridade policial ou administrativa com jurisdição sobre a via por 90 DIAS** (art. 8º). **Em caso de ACIDENTE**, as **últimas 24 horas** ficam à disposição das autoridades **por 1 ANO** (art. 9º). **Se for preciso APREENDER o aparelho ou o dispositivo com o registro, a autoridade faz JUSTIFICATIVA FUNDAMENTADA** (art. 9º, parágrafo único). (Veja que o **Anexo II** prevê prazos próprios para a fita, no **Bloco 3**.)\n\n**INFRAÇÕES (art. 10):** descumprir a resolução é **infração do art. 238** e **dos incisos IX, X e XIV do art. 230 do CTB**. **No CTB**, o **art. 230, IX, X e XIV** são **grave**, **multa** e **retenção do veículo para regularização**: **IX** (**sem equipamento obrigatório ou ineficiente/inoperante**), **X** (**equipamento obrigatório em desacordo com o CONTRAN**) e **XIV** (**registrador viciado ou defeituoso, quando exigido**). **Observação: o art. 238 do CTB, no texto conferido, trata da recusa de entregar à autoridade os documentos exigidos; foi assim que a resolução o citou.** Isso **não afasta outras penalidades** do CTB.\n\n**Violação ou adulteração (art. 11):** **sujeita o infrator à legislação penal aplicável**.\n\n**Regras do CTB que se somam:** **art. 67-E, § 3º**: o registrador deve funcionar **de forma independente de qualquer interferência do condutor**; **§ 4º**: **a guarda, a preservação e a exatidão das informações são de responsabilidade do CONDUTOR**; **art. 279**: em **sinistro com vítima**, **só o PERITO OFICIAL** pode retirar o disco ou a unidade armazenadora do registro.",
+      "resumo": [
+        "Fiscaliza o órgão com circunscrição sobre a via, nos veículos em que o uso é obrigatório.",
+        "O agente verifica: perfeitas condições, ligações lacradas e sem alteração, informações do art. 3º disponíveis, disco ou fita reserva e verificação metrológica do INMETRO.",
+        "A verificação metrológica pode ser comprovada pelo site do INMETRO ou pelo certificado original ou cópia autenticada.",
+        "O agente assina o verso do disco ou da fita e anota local, data e horário.",
+        "O agente recebe treinamento prévio, sob responsabilidade do fabricante.",
+        "As informações de cada período de 24 horas ficam à disposição por 90 dias; em acidente, as últimas 24 horas ficam por 1 ano.",
+        "A apreensão do aparelho ou do dispositivo exige justificativa fundamentada.",
+        "A inobservância é infração do art. 230, IX, X e XIV (grave, multa e retenção); violar ou adulterar sujeita à lei penal.",
+        "No CTB, a guarda e a exatidão dos dados são de responsabilidade do condutor, e em sinistro com vítima só o perito oficial retira o disco ou a unidade."
+      ],
+      "macete": "FISCALIZAÇÃO = 5 itens: CONDIÇÕES · LACRES · INFORMAÇÕES (24h) · DISCO/FITA RESERVA · METROLOGIA (INMETRO). Agente ASSINA O VERSO e anota local/data/hora. Guarda: 90 DIAS normal · 1 ANO acidente. Art. 230 IX, X e XIV = GRAVE + retenção.",
+      "pegadinhas": [
+        "Dizer que o agente não precisa verificar o disco ou a fita reserva (inciso IV do §1º do art. 6º).",
+        "Dizer que o agente assina a frente do disco ou da fita (assina o verso, com local, data e horário).",
+        "Trocar os prazos: 90 dias (normal) e 1 ano (acidente).",
+        "Dizer que o condutor pode retirar o disco após sinistro com vítima (só o perito oficial, art. 279 do CTB).",
+        "Dizer que a responsabilidade pela guarda e exatidão dos dados é do fabricante (do condutor, art. 67-E, § 4º, do CTB).",
+        "Dizer que o art. 230, IX, X e XIV são infrações gravíssimas (são graves, com retenção para regularização).",
+        "Dizer que o agente fiscaliza sem treinamento (treinamento prévio, sob responsabilidade do fabricante)."
+      ],
+      "questoes": [
+        {
+          "id": "a35-p02",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "prova",
+            "texto": "PRF 2021 · Cebraspe",
+            "conferido": true
+          },
+          "enunciado": "Acerca do registrador instantâneo e inalterável de velocidade e tempo, julgue o item a seguir. Em caso de operação de fiscalização do registrador instantâneo e inalterável de velocidade e tempo, o policial rodoviário federal deve identificar-se e assinar o verso do disco ou da fita diagrama, além de mencionar o local, a data e horário em que ocorreu a fiscalização.",
+          "gabarito": "C",
+          "comentario": "Na fiscalização do cronotacógrafo, o agente deve identificar-se e assinar o verso do disco ou da fita diagrama e anotar o local, a data e o horário da fiscalização.",
+          "dispositivo": "Res. CONTRAN 938/2022, art. 6º, § 2º"
+        },
+        {
+          "id": "a35-p03",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "prova",
+            "texto": "PRF 2021 · Cebraspe",
+            "conferido": true
+          },
+          "enunciado": "Acerca do registrador instantâneo e inalterável de velocidade e tempo, julgue o item a seguir. É de seis meses o prazo em que as informações relativas às últimas vinte e quatro horas de operação do veículo devem ficar à disposição das autoridades competentes em caso de acidente.",
+          "gabarito": "E",
+          "comentario": "As informações de cada período de 24 horas ficam à disposição por 90 dias. Em caso de acidente, as informações das últimas 24 horas ficam à disposição por 1 ano, e não por seis meses.",
+          "dispositivo": "Res. CONTRAN 938/2022, arts. 8º e 9º"
+        },
+        {
+          "id": "a35-p04",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "prova",
+            "texto": "PRF 2021 · Cebraspe",
+            "conferido": true
+          },
+          "enunciado": "No que se refere à fiscalização do tempo de direção e de descanso do motorista profissional, julgue o item seguinte. A responsabilidade pela guarda, pela proteção e pela precisão das informações contidas no equipamento registrador instantâneo inalterável de velocidade e de tempo é do proprietário do veículo.",
+          "gabarito": "E",
+          "comentario": "A guarda, a preservação e a exatidão das informações do registrador instantâneo inalterável de velocidade e tempo são de responsabilidade do condutor, e não do proprietário do veículo.",
+          "dispositivo": "CTB, art. 67-E, § 4º"
+        },
+        {
+          "id": "a35-p05",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "prova",
+            "texto": "PRF 2019 · Cebraspe (gabarito conferido com a Res. 938/2022)",
+            "conferido": true
+          },
+          "enunciado": "No dia 3/1/2019, às 21 horas, um policial rodoviário federal, em rodovia federal de pista simples, abordou um veículo do tipo cegonha — combinação de um caminhão-trator e um semirreboque —, com 22 metros de comprimento e distância entre eixos extremos de 18 metros, que transportava veículos nas plataformas inferior e superior. O disco-diagrama do registrador instantâneo e inalterável de velocidade e tempo do veículo mostrava superposição de registros, o que impossibilitava a leitura do tempo de movimentação do veículo e de suas interrupções. Na ficha de trabalho de autônomo do condutor constavam: data de saída = 3/1/2019 e hora de saída = 17 horas. Além disso, a autorização especial de trânsito de posse do condutor não permitia o tráfego em local e horário distintos do que prevê a norma aplicável. Considerando essa situação hipotética, julgue o próximo item, à luz do CTB e das resoluções do CONTRAN. Nessa situação, apesar de o disco-diagrama não se prestar para exame, não cabe a aplicação de penalidade decorrente do defeito no aparelho registrador, já que foi possível a fiscalização do tempo de direção do motorista por meio da verificação da ficha de trabalho do autônomo.",
+          "gabarito": "E",
+          "comentario": "Registrador viciado ou defeituoso é infração por si só. Poder comprovar o tempo de direção por outro meio (a ficha do autônomo) não afasta a penalidade pelo defeito do aparelho.",
+          "dispositivo": "CTB, art. 230, XIV; Res. CONTRAN 938/2022, art. 10"
+        },
+        {
+          "id": "a35-q22",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "A fiscalização do cronotacógrafo, nos veículos em que o seu uso é obrigatório, é exercida pelos órgãos ou entidades de trânsito com circunscrição sobre a via onde o veículo estiver transitando.",
+          "gabarito": "C",
+          "comentario": "Certo. A fiscalização das condições de funcionamento do cronotacógrafo, nos veículos em que seu uso é obrigatório, é exercida pelos órgãos ou entidades de trânsito com circunscrição sobre a via onde o veículo estiver transitando (art. 6º).",
+          "dispositivo": "Res. CONTRAN 938/2022, art. 6º"
+        },
+        {
+          "id": "a35-q23",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Na ação de fiscalização, o agente deve verificar se o cronotacógrafo está em perfeitas condições de uso e se as ligações estão conectadas, lacradas e sem qualquer alteração.",
+          "gabarito": "C",
+          "comentario": "Certo. Na fiscalização, o agente verifica se o cronotacógrafo está em perfeitas condições de uso (inciso I) e se as ligações necessárias ao funcionamento estão conectadas, lacradas e sem qualquer alteração (inciso II) (art. 6º, § 1º).",
+          "dispositivo": "Res. CONTRAN 938/2022, art. 6º, § 1º"
+        },
+        {
+          "id": "a35-q24",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O agente deve verificar se o condutor dispõe de disco ou fita diagrama reserva para manter o funcionamento do cronotacógrafo até o final da operação do veículo.",
+          "gabarito": "C",
+          "comentario": "Certo. O agente deve verificar se o condutor dispõe de disco ou fita diagrama reserva, para manter o cronotacógrafo funcionando até o final da operação do veículo (art. 6º, § 1º, IV).",
+          "dispositivo": "Res. CONTRAN 938/2022, art. 6º, § 1º, IV"
+        },
+        {
+          "id": "a35-q25",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Cabe ao agente verificar se o cronotacógrafo foi aprovado na verificação metrológica realizada pelo INMETRO ou por entidade credenciada.",
+          "gabarito": "C",
+          "comentario": "Certo. Cabe ao agente verificar se o cronotacógrafo está aprovado na verificação metrológica feita pelo Inmetro ou por entidade credenciada (art. 6º, § 1º, V).",
+          "dispositivo": "Res. CONTRAN 938/2022, art. 6º, § 1º, V"
+        },
+        {
+          "id": "a35-q26",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Não cabe ao agente verificar se o condutor possui disco ou fita reserva, pois isso é problema da empresa.",
+          "gabarito": "E",
+          "comentario": "A verificação do disco ou da fita reserva é um dos itens do art. 6º, § 1º, IV.",
+          "dispositivo": "Res. CONTRAN 938/2022, art. 6º, § 1º, IV"
+        },
+        {
+          "id": "a35-q27",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Na fiscalização, o agente deve identificar-se e assinar o verso do disco ou da fita diagrama, mencionando o local, a data e o horário.",
+          "gabarito": "C",
+          "comentario": "Certo. Na fiscalização do cronotacógrafo, o agente deve identificar-se e assinar o verso do disco ou fita diagrama, mencionando o local, a data e o horário da fiscalização (art. 6º, § 2º).",
+          "dispositivo": "Res. CONTRAN 938/2022, art. 6º, § 2º"
+        },
+        {
+          "id": "a35-q28",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O agente deve assinar a frente do disco diagrama, na zona de registro da velocidade, sem necessidade de mencionar local e horário.",
+          "gabarito": "E",
+          "comentario": "A assinatura é no verso, com menção a local, data e horário.",
+          "dispositivo": "Res. CONTRAN 938/2022, art. 6º, § 2º"
+        },
+        {
+          "id": "a35-q29",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "A comprovação da verificação metrológica pode ser feita pelo sítio eletrônico do INMETRO ou pela via original ou cópia autenticada do certificado de verificação metrológica.",
+          "gabarito": "C",
+          "comentario": "Certo. A comprovação da verificação metrológica pode ser feita pelo sítio eletrônico do Inmetro ou pela via original ou cópia autenticada do certificado de verificação metrológica (art. 6º, § 3º).",
+          "dispositivo": "Res. CONTRAN 938/2022, art. 6º, § 3º"
+        },
+        {
+          "id": "a35-q30",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Para a extração, análise e interpretação dos dados registrados, o agente fiscalizador deve ser submetido a treinamento prévio, sob responsabilidade do fabricante.",
+          "gabarito": "C",
+          "comentario": "Certo. Para extrair, analisar e interpretar os dados registrados, o agente fiscalizador deve passar por treinamento prévio, sob responsabilidade do fabricante, conforme instrução dos fabricantes ou dos órgãos de fiscalização (art. 7º).",
+          "dispositivo": "Res. CONTRAN 938/2022, art. 7º"
+        },
+        {
+          "id": "a35-q31",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Ao final de cada período de 34 horas, as informações previstas no art. 3º ficam à disposição da autoridade pelo prazo de 90 dias.",
+          "gabarito": "E",
+          "comentario": "Errado. O item trocou “24 horas” por “34 horas”; o correto é “24 horas”. (Res. CONTRAN 938/2022, art. 8º).",
+          "dispositivo": "Res. CONTRAN 938/2022, art. 8º"
+        },
+        {
+          "id": "a35-q32",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Em caso de acidente, as informações referentes às últimas 24 horas de operação ficam à disposição das autoridades competentes pelo prazo de 90 dias.",
+          "gabarito": "E",
+          "comentario": "Em caso de acidente, o prazo é de 1 ano; os 90 dias valem para as informações de cada período de 24 horas.",
+          "dispositivo": "Res. CONTRAN 938/2022, arts. 8º e 9º"
+        },
+        {
+          "id": "a35-q33",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Havendo necessidade de apreensão do cronotacógrafo ou do dispositivo que contenha o registro das informações, a autoridade competente fará justificativa fundamentada.",
+          "gabarito": "C",
+          "comentario": "Certo. Havendo necessidade de apreender o cronotacógrafo ou o dispositivo que contenha o registro das informações, a autoridade competente faz justificativa fundamentada (art. 9º, parágrafo único). As informações das últimas 24 horas ficam à disposição das autoridades por um ano em caso de acidente (caput).",
+          "dispositivo": "Res. CONTRAN 938/2022, art. 9º, p. único",
+          "soSimulado": true
+        },
+        {
+          "id": "a35-q34",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "A inobservância da resolução constitui infração de trânsito prevista no art. 238 e nos incisos IX, X e XIV do art. 230 do CTB.",
+          "gabarito": "C",
+          "comentario": "Certo. A inobservância da resolução constitui infração de trânsito prevista no art. 238 e nos incisos IX, X e XIV do art. 230 do CTB, sem excluir outras penalidades previstas em legislação específica (art. 10).",
+          "dispositivo": "Res. CONTRAN 938/2022, art. 10",
+          "soSimulado": true
+        },
+        {
+          "id": "a35-q35",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Conduzir veículo com registrador instantâneo inalterável de velocidade e tempo viciado ou defeituoso, quando houver exigência do aparelho, é infração grave, com multa e retenção do veículo para regularização.",
+          "gabarito": "C",
+          "comentario": "Certo. Conduzir veículo com registrador instantâneo inalterável de velocidade e tempo viciado ou defeituoso, quando houver exigência do aparelho, é infração grave, punida com multa (art. 230, XIV, do CTB). O CTB também prevê a retenção do veículo para regularização.",
+          "dispositivo": "CTB, art. 230, XIV",
+          "soSimulado": true
+        },
+        {
+          "id": "a35-q36",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Conduzir veículo com registrador viciado ou defeituoso é infração gravíssima, com multa e apreensão do veículo.",
+          "gabarito": "E",
+          "comentario": "O art. 230, XIV, do CTB é infração grave, com multa e retenção do veículo para regularização.",
+          "dispositivo": "CTB, art. 230, XIV",
+          "soSimulado": true
+        },
+        {
+          "id": "a35-q37",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "A violação ou adulteração do cronotacógrafo sujeita o infrator às cominações da legislação penal aplicável.",
+          "gabarito": "C",
+          "comentario": "Certo. A violação ou adulteração do cronotacógrafo sujeita o infrator às cominações da legislação penal aplicável (art. 11), além das infrações de trânsito do art. 10.",
+          "dispositivo": "Res. CONTRAN 938/2022, art. 11",
+          "soSimulado": true
+        },
+        {
+          "id": "a35-q38",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "A guarda, a preservação e a exatidão das informações do registrador são de responsabilidade do condutor.",
+          "gabarito": "C",
+          "comentario": "Certo. A guarda, a preservação e a exatidão das informações contidas no registrador instantâneo e inalterável de velocidade e tempo são de responsabilidade do condutor (art. 67-E, § 4º, do CTB).",
+          "dispositivo": "CTB, art. 67-E, § 4º",
+          "soSimulado": true
+        },
+        {
+          "id": "a35-q39",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Em sinistro com vítima, o condutor pode retirar o disco ou a unidade armazenadora do registro e entregá-lo ao agente, se quiser colaborar.",
+          "gabarito": "E",
+          "comentario": "Somente o perito oficial encarregado do levantamento pericial pode retirá-lo.",
+          "dispositivo": "CTB, art. 279",
+          "soSimulado": true
+        },
+        {
+          "id": "a35-q40",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O equipamento eletrônico ou registrador deve funcionar de forma independente de qualquer interferência do condutor quanto aos dados registrados.",
+          "gabarito": "C",
+          "comentario": "Certo. O equipamento eletrônico ou o registrador deve funcionar de forma independente de qualquer interferência do condutor quanto aos dados registrados (art. 67-E, § 3º, do CTB). O condutor não pode alterar os registros.",
+          "dispositivo": "CTB, art. 67-E, § 3º",
+          "soSimulado": true
+        },
+        {
+          "id": "a35-q41",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "A resolução dispensa o agente de identificar-se no documento, bastando que anote a placa do veículo.",
+          "gabarito": "E",
+          "comentario": "Ele deve identificar-se e assinar o verso do disco ou fita, com local, data e horário.",
+          "dispositivo": "Res. CONTRAN 938/2022, art. 6º, § 2º",
+          "soSimulado": true
+        },
+        {
+          "id": "a35-q42",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "A guarda e a exatidão das informações do registrador são de responsabilidade do fabricante do equipamento.",
+          "gabarito": "E",
+          "comentario": "Errado. A guarda, a preservação e a exatidão das informações do registrador são de responsabilidade do condutor, e não do fabricante do equipamento (art. 67-E, § 4º, do CTB).",
+          "dispositivo": "CTB, art. 67-E, § 4º",
+          "soSimulado": true
+        },
+        {
+          "id": "a35-q43",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Conduzir sem equipamento obrigatório ou estando este ineficiente ou inoperante é infração leve.",
+          "gabarito": "E",
+          "comentario": "O art. 230, IX, do CTB é infração grave, com multa e retenção para regularização.",
+          "dispositivo": "CTB, art. 230, IX",
+          "soSimulado": true
+        }
+      ]
+    },
+    {
+      "id": "a35-b3",
+      "titulo": "Requisitos técnicos dos Anexos I (disco diagrama) e II (fita diagrama): números que caem em prova",
+      "incidencia": "media",
+      "lei": {
+        "artigo": "Res. CONTRAN 938/2022, Anexos I e II (seleção)",
+        "texto": "ANEXO I (disco diagrama) - 1.2. O instrumento pode ter períodos de registro de 24 (vinte e quatro) horas, em um único disco, ou de 7 (sete) ou 8 (oito) dias em um conjunto de 7 (sete) ou 8 (oito) discos de 24 (vinte e quatro) horas cada um. Nesse caso, o registrador troca automaticamente o disco após as 24 (vinte e quatro) horas de utilização de cada um.\n\n2. [...] O cronotacógrafo deverá fornecer os seguintes registros: a) distância percorrida pelo veículo; b) velocidade do veículo; c) tempo de movimentação do veículo e suas interrupções; d) abertura do compartimento de que aloja o disco diagrama; e e) poderá ainda, dependendo do modelo, fornecer outros tempos como: direção efetiva, disponibilidade e repouso do motorista.\n\n4.1. Indicador da distância percorrida (odômetro) a) A divisão mínima do dispositivo indicador da distância percorrida deve ser de 0,1 km (um décimo de quilômetro ou cem metros). [...] c) Os algarismos do contador totalizador devem ser claramente legíveis e ter uma altura visível de, pelo menos, 4 mm (quatro milímetros). d) O contador totalizador deve poder indicar, pelo menos, até 99.999,9 km.\n\n4.2. Indicador de velocidade (velocímetro) a) No interior do campo de medida, a escala da velocidade deve ser graduada uniformemente por 1 (um), 2 (dois), 5 (cinco) ou 10 (dez) km/h. O valor de uma divisão da velocidade (espaço compreendido entre duas marcas sucessivas) não deve exceder 10% (dez por cento) da velocidade máxima que figurar no fim da escala. [...] c) O comprimento de cada divisão correspondente a uma diferença de velocidade de 10 km/h (dez quilômetros por hora) não deve ser inferior a 10 mm (dez milímetros). d) Em indicador com ponteiro, a distância entre ente e o mostrador não deve ultrapassar 3 mm (três milímetros).\n\n5.1. [...] c) O dispositivo que faz avançar o disco diagrama é comandado pelo mecanismo do relógio. Nesse caso, o movimento de rotação do disco diagrama será contínuo e uniforme com uma velocidade mínima de 7 mm/h (sete milímetros por hora), medida no bordo inferior da coroa circular que delimita a zona de registro da velocidade. [...] e) O disco diagrama inserido no cronotacógrafo deverá conter, necessariamente, a data da operação, o número da placa do veículo, o nome ou o prontuário do condutor, a quilometragem inicial e o término de sua utilização, a quilometragem final do veículo. f) Nos veículos que revezam dois condutores, as informações poderão ser registradas: - De forma diferenciada, em um único disco diagrama, quando o cronotacógrafo for dotado de dispositivo de comutação de condutor ou; - Separadamente, em dois discos diagramas, sendo um disco para cada condutor.\n\n5.2. a) Todo o percurso de 1 km (um quilômetro) de distância deve ser representado no disco diagrama por uma variação de, pelo menos, 1 mm (um milímetro) da coordenada correspondente.\n\nANEXO I - 6.2. Qualquer abertura do compartimento que contém o disco diagrama e o comando do dispositivo de ajustamento da hora deverá ser automaticamente registrada no disco.\n\n8. ERROS MÁXIMOS TOLERADOS: 8.1. No banco de ensaio antes da instalação: [...] b) Para registro da velocidade, o erro máximo admissível é o maior dos valores abaixo, positivo ou negativo: - 3% (três por cento) da velocidade real; - 3 km/h (três quilômetros por hora) da velocidade real. c) Para registro do tempo decorrido o erro máximo admissível e o abaixo discriminado: - 2 minutos a cada 24 (vinte e quatro) horas com o máximo de 10 (dez) minutos em 7 (sete) dias.\n8.2. Na instalação: a) Para registro da distância percorrida, o erro máximo é o maior dos valores abaixo positivo ou negativo: - 2% (dois por cento) da distância real, sendo esta pelo menos igual a 1 km (um quilômetro); - 20 m (vinte metros) da distância real, sendo esta pelo menos igual a 1 km (um quilômetro). b) Para registro da velocidade, o erro máximo é o maior dos valores abaixo positivo e negativo: - 4% (quatro por cento) da velocidade real; - 4km/h (quatro quilômetros por hora) da velocidade real; c) Para registro do tempo decorrido, o erro máximo admissível é o abaixo discriminado: - 2 (dois) minutos a cada 24 (vinte e quatro) horas, com o máximo de 10 (dez) minutos em 7 (sete) dias.\n8.3 Em uso: a) Para registro da distância percorrida, o erro máximo admissível é o maior dos valores abaixo positivo ou negativo: - 4% da distância real, sendo esta, pelo menos igual a 1 km (um quilômetro); - 40 m da distância real ,sendo esta, pelo menos igual a 1 km (um quilômetro). b) Para registro da velocidade, o erro máximo admissível é o maior dos valores abaixo positivo e negativo: - 6% (seis por cento) da velocidade real; - 6km/h (seis quilômetros por hora) da velocidade real. c) Para registro do tempo decorrido, o erro máximo admissível é o abaixo discriminado: - 2 (dois) minutos a cada 24 (vinte e quatro) horas, com o máximo de 10 (dez) minutos em 7 (sete) dias.\n\nANEXO I - 9.2. a) [...] Em condições normais de conservação, os registros devem ser legíveis com precisão durante, pelo menos, 5 (cinco) anos. b) A capacidade de registro no disco diagrama deve ser de 24 (vinte e quatro) horas.\n\n9.3. b) A zona reservada ao registro da velocidade deve estar subdivida, no mínimo, de 20 (vinte) em 20 km/h (vinte quilômetros por hora). [...] f) Além disso, cada disco deve ter impresso pelo menos uma escala de tempo, graduada de forma a permitir a leitura direta do tempo com intervalo de 5 (cinco) minutos, bem como a determinação fácil de cada intervalo de 15 (quinze) minutos. g) Deve haver um espaço livre que permita ao condutor a inscrição de, pelo menos, as seguintes indicações manuscritas: - nome do condutor ou número do prontuário; - data e lugar do início da utilização do disco; - número da placa do veículo; - quilometragem inicial; - quilometragem final; e - total de quilômetros.\n\nANEXO II (fita diagrama) - 1.1. Conjunto computadorizado instalado em veículos automotores para registro eletrônico instantâneo, simultâneo, inalterável e contínuo, em memória circular não volátil, de dados sobre a operação desse veículo e de seus condutores. 1.2. O conjunto deverá obrigatoriamente conter um equipamento emissor de fita diagrama para disponibilização das informações registradas. 1.3. Esse conjunto deverá ter capacidade de armazenar os dados previstos relativos as últimas 24 (vinte e quatro) horas de operação do veículo.\n\n2.1. [...] h) constante k.\n\n2.3. a) Em caso de acidente com o veículo, as informações das últimas 24 (vinte e quatro) horas, ficarão à disposição das autoridades competentes, em mídia eletrônica e em documento impresso, pelo prazo de 5 (cinco) anos. [...] f) Os dados das últimas 24 (vinte e quatro) horas antes da apreensão deverão permanecer intactos na memória do dispositivo, independente do fornecimento de energia elétrica, por pelo menos um ano.\n\n3.4. [...] c) O registro deverá ser feito com resolução mínima de 10 metros (dez metros). d) A aferição deverá ser realizada mediante o envio ao conjunto computadorizado para registro eletrônico, por meio de um microcomputador, de um parâmetro numérico acompanhado de uma senha alfanumérica de pelo menos 8 (oito) caracteres e deverá portar, em local adequado, a inscrição do valor da constante k. e) O erro máximo tolerado na aferição deverá ser de 1% (um por cento) para mais ou para menos da distância real.\n\n3.5. a) Operará com o tempo de digitalização de registro da velocidade não superior a um segundo nas últimas 24 (vinte e quatro) horas. [...] e) O registro de velocidades deverá ser feito na faixa de 0 (zero) a 150 km/h (cento e cinquenta quilômetros por hora), com resolução de 1 km/h (um quilômetro por hora).\n\n3.6. a) [...] relógio eletrônico interno [...] deverá ter precisão até 0,05% (cinco centésimos de ponto percentual). b) [...] o relógio eletrônico deverá manter-se em funcionamento normal por um período não inferior a 5 (cinco) anos.\n\nANEXO II - 3.9. a) Os dados obtidos do conjunto computadorizado para registro instantâneo e inalterável de velocidade e tempo, para cada período de 24 (vinte e quatro) horas, deverão ser mantidos em meio magnético pelo prazo de 1 (um) ano. b) É responsabilidade do usuário manter um sistema de armazenamento de dados que atenda esta exigência.\n\n3.10. d) [A fita] Não deverá ter largura superior a 75 mm (setenta e cinco milímetros) e comprimento mínimo para os registros de 24 (vinte e quatro) horas.\n\n4.1. O equipamento emissor de fita diagrama, deverá ser uma impressora de, no mínimo, 250 pontos por linha.\n\n4.2. Deverá disponibilizar informações do tipo A e B. 4.2.1. Tipo A: [...] - as velocidades atingidas pelo veículo, sendo que qualquer variação de 10 km/h (dez quilômetros por hora) deverá ser representada no diagrama de fita por uma variação de 2,0 +/- 0,1 mm da coordenada correspondente; - 1 (um) marco a cada 5 km (cinco quilômetros) de distância percorrida [...]; - a marcação de velocidade na fita deve ser a cada minuto e o valor marcado deve ser a da maior velocidade dos sessenta segundos anteriores a marcação. [...] f) O tempo máximo de impressão de uma fita diagrama deve ser de 3 (três) minutos.\n\n4.2.2. Tipo B: a) As informações das últimas 24 (vinte e quatro) horas deverão ser enviadas para um microcomputador mediante o uso de uma senha programável independente daquela usada para a aferição. [...] d) Este tipo de informação é direcionado para análise de situações de acidente [...]"
+      },
+      "explicacao": "**Aviso de estudo:** este bloco é **técnico** e de **incidência média**. A parte mais cobrada em concurso costuma ser a dos **Blocos 1 e 2**. Aqui estão **os números principais dos anexos**; deixei de fora detalhes de desenho, como o formato das escalas impressas no disco.\n\n**ANEXO I: DISCO DIAGRAMA (analógico)**\n\n**Período de registro:** **24 horas em um disco** **ou** **7 ou 8 dias em um conjunto de 7 ou 8 discos de 24 h**, com **troca automática do disco a cada 24 h**. **Registros obrigatórios:** **distância**, **velocidade**, **tempo de movimentação e interrupções**, **abertura do compartimento do disco**. **Conforme o modelo**, pode registrar também **direção efetiva, disponibilidade e repouso**.\n\n**Odômetro:** divisão mínima **0,1 km (100 m)**; algarismos com altura mínima de **4 mm**; indica **até 99.999,9 km**. **Velocímetro:** escala graduada de **1, 2, 5 ou 10 km/h**; cada divisão **não passa de 10% da velocidade máxima da escala**; a divisão de **10 km/h tem no mínimo 10 mm**; ponteiro a **no máximo 3 mm** do mostrador. **Disco gira em velocidade mínima de 7 mm/h.** **Cada 1 km** aparece no disco como variação de **pelo menos 1 mm**.\n\n**Dados no disco (5.1, \"e\"):** **data da operação, placa, nome ou prontuário do condutor, quilometragem inicial e final.** **Dois condutores alternando:** **um disco com dispositivo de comutação** **ou dois discos**, um por condutor. **Qualquer abertura do compartimento é registrada automaticamente no disco.** **Registros legíveis por no mínimo 5 anos**; zona de velocidade subdividida **no mínimo de 20 em 20 km/h**; escala de tempo que permita leitura direta de **5 em 5 minutos** e determinação fácil de **15 em 15 minutos**.\n\n**ERROS MÁXIMOS TOLERADOS (Anexo I, item 8)** (vale o **maior** dos dois valores):\n\n**Banco de ensaio:** velocidade **3% ou 3 km/h**.\n\n**Na instalação:** distância **2% ou 20 m**; velocidade **4% ou 4 km/h**.\n\n**Em uso:** distância **4% ou 40 m**; velocidade **6% ou 6 km/h**.\n\n**Tempo (nas três situações):** **2 minutos a cada 24 horas, com máximo de 10 minutos em 7 dias**.\n\n**ANEXO II: FITA DIAGRAMA (conjunto computadorizado)**\n\n**Memória circular NÃO VOLÁTIL**; capacidade das **últimas 24 horas**; **obrigatoriamente** com **equipamento emissor de fita**. Registra, entre outros, **a constante k**. **Registro da distância com resolução mínima de 10 m.** **Aferição** por **microcomputador, com senha alfanumérica de no mínimo 8 caracteres**; erro máximo de **1%** (para mais ou menos). **Velocidade:** **digitalização não superior a 1 segundo**; faixa de **0 a 150 km/h**, resolução **1 km/h**. **Relógio:** precisão de **0,05%** e funcionamento normal por **no mínimo 5 anos sem energia**.\n\n**GUARDA DOS DADOS NO ANEXO II (atenção às diferenças):** **Em caso de acidente**, as informações das últimas 24 h ficam à disposição **em mídia eletrônica e em documento impresso por 5 ANOS** (Anexo II, 2.3, \"a\"). **Após apreensão do conjunto**, os dados das últimas 24 h **ficam intactos por pelo menos 1 ANO, mesmo sem energia** (2.3, \"f\"). **Para cada período de 24 h, os dados são mantidos em meio magnético por 1 ANO**, e **o sistema de armazenamento é responsabilidade do USUÁRIO** (3.9). **Compare com o corpo da resolução:** art. 8º, **90 dias**; art. 9º, **1 ano** em acidente. **Os prazos do texto principal e os do Anexo II aparecem juntos na resolução**; **em prova, leia qual trecho a questão cita**.\n\n**Fita:** largura **no máximo 75 mm**; legível por **no mínimo 5 anos**; impressora de **no mínimo 250 pontos por linha**. **Informação TIPO A** (impressa na fiscalização): variação de **10 km/h = 2,0 ± 0,1 mm**; **1 marco a cada 5 km**; **marcação de velocidade a cada minuto**, com **a maior velocidade dos 60 s anteriores**; **tempo máximo de impressão: 3 minutos**. **Informação TIPO B** (para **análise de acidente**): enviada a um **microcomputador com senha programável independente da usada na aferição**, com **assinatura digital** que garante a autenticidade.",
+      "resumo": [
+        "Disco diagrama: 24 horas em um disco ou 7 ou 8 dias em conjunto de 7 ou 8 discos de 24 horas, com troca automática.",
+        "O disco deve conter data, placa, nome ou prontuário do condutor e quilometragens inicial e final; com dois condutores, usa-se comutação em um disco ou dois discos.",
+        "Odômetro: divisão mínima de 0,1 km e capacidade de pelo menos 99.999,9 km; velocímetro com escala de 1, 2, 5 ou 10 km/h.",
+        "Erros máximos: banco de ensaio, velocidade 3% ou 3 km/h; instalação, distância 2% ou 20 m e velocidade 4% ou 4 km/h; em uso, distância 4% ou 40 m e velocidade 6% ou 6 km/h; tempo 2 minutos por 24 horas e 10 minutos por 7 dias.",
+        "Os registros do disco devem ser legíveis por pelo menos 5 anos.",
+        "Fita diagrama: memória circular não volátil das últimas 24 horas, constante k, aferição com senha de pelo menos 8 caracteres, velocidade de 0 a 150 km/h com resolução de 1 km/h e relógio com precisão de 0,05%.",
+        "No Anexo II, em acidente, as informações ficam em mídia eletrônica e impressa por 5 anos; os dados de cada 24 horas são mantidos por 1 ano em meio magnético, por conta do usuário.",
+        "Fita: largura de até 75 mm; impressora de pelo menos 250 pontos por linha; tipo A é impresso na fiscalização (marco a cada 5 km, impressão em até 3 minutos); tipo B é para análise de acidente em microcomputador."
+      ],
+      "macete": "DISCO: 24 h (ou 7/8 dias com 7/8 discos) · erro EM USO: velocidade 6% ou 6 km/h, distância 4% ou 40 m · instalação 4%/4 km/h e 2%/20 m · banco 3%/3 km/h · tempo 2 min/24 h e 10 min/7 dias. FITA: memória circular · k · 0–150 km/h · 1 km/h · senha 8 caracteres · tipo A (fiscalização) e tipo B (acidente).",
+      "pegadinhas": [
+        "Trocar os erros máximos de cada situação (banco 3%, instalação 4%, em uso 6% para a velocidade).",
+        "Dizer que o disco registra só 12 horas (24 horas, ou conjunto de 7 ou 8 discos).",
+        "Dizer que o disco não precisa de placa e condutor (precisa de data, placa, condutor e quilometragens).",
+        "Dizer que a fita diagrama funciona sem memória de registro (memória circular não volátil).",
+        "Confundir tipo A (impresso na fiscalização) com tipo B (análise de acidente em microcomputador).",
+        "Misturar os prazos do corpo da resolução (90 dias; 1 ano em acidente) com os do Anexo II (5 anos em acidente, mídia e papel; 1 ano em meio magnético).",
+        "Dizer que o erro de tempo tolerado é de 10 minutos por 24 horas (2 minutos por 24 horas, com máximo de 10 minutos em 7 dias)."
+      ],
+      "questoes": [
+        {
+          "id": "a35-q44",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "No cronotacógrafo com disco diagrama, o período de registro pode ser de 96 horas em um único disco ou de 7 ou 8 dias em um conjunto de 7 ou 8 discos de 24 horas.",
+          "gabarito": "E",
+          "comentario": "Errado. O item trocou “24 horas” por “96 horas”; o correto é “24 horas”. (Res. CONTRAN 938/2022, Anexo I, 1.2).",
+          "dispositivo": "Res. CONTRAN 938/2022, Anexo I, 1.2"
+        },
+        {
+          "id": "a35-q45",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "No conjunto de 7 ou 8 discos, o registrador troca automaticamente o disco após as 34 horas de utilização de cada um.",
+          "gabarito": "E",
+          "comentario": "Errado. O item trocou “24 horas” por “34 horas”; o correto é “24 horas”. (Res. CONTRAN 938/2022, Anexo I, 1.2).",
+          "dispositivo": "Res. CONTRAN 938/2022, Anexo I, 1.2"
+        },
+        {
+          "id": "a35-q46",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O cronotacógrafo com disco diagrama deve registrar distância percorrida, velocidade, tempo de movimentação e suas interrupções e abertura do compartimento do disco.",
+          "gabarito": "C",
+          "comentario": "Certo. O cronotacógrafo com disco diagrama deve fornecer distância percorrida, velocidade do veículo, tempo de movimentação e suas interrupções e abertura do compartimento que aloja o disco (Anexo I, item 2). Outros tempos, como direção efetiva, disponibilidade e repouso do motorista, dependem do modelo.",
+          "dispositivo": "Res. CONTRAN 938/2022, Anexo I, 2"
+        },
+        {
+          "id": "a35-q47",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O disco diagrama inserido no cronotacógrafo deve conter, necessariamente, a data da operação, a placa do veículo, o nome ou prontuário do condutor e as quilometragens inicial e final.",
+          "gabarito": "C",
+          "comentario": "Certo. O disco diagrama inserido no cronotacógrafo deve conter, necessariamente, a data da operação, o número da placa do veículo, o nome ou o prontuário do condutor, a quilometragem inicial e a final do veículo (Anexo I, item 5.1, e).",
+          "dispositivo": "Res. CONTRAN 938/2022, Anexo I, 5.1"
+        },
+        {
+          "id": "a35-q48",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Nos veículos que revezam dois condutores, as informações podem ser registradas em um único disco, se houver dispositivo de comutação de condutor, ou em dois discos, um para cada condutor.",
+          "gabarito": "C",
+          "comentario": "Certo. Nos veículos que revezam dois condutores, as informações podem ser registradas em um único disco, de forma diferenciada, se o cronotacógrafo tiver dispositivo de comutação de condutor, ou em dois discos, um para cada condutor (Anexo I, item 5.1, f).",
+          "dispositivo": "Res. CONTRAN 938/2022, Anexo I, 5.1, f"
+        },
+        {
+          "id": "a35-q49",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Qualquer abertura do compartimento que contém o disco diagrama deve ser registrada automaticamente no disco.",
+          "gabarito": "C",
+          "comentario": "Certo. Qualquer abertura do compartimento que contém o disco diagrama e o comando do dispositivo de ajuste da hora deve ser registrada automaticamente no disco (Anexo I, item 6.2).",
+          "dispositivo": "Res. CONTRAN 938/2022, Anexo I, 6.2"
+        },
+        {
+          "id": "a35-q50",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "A divisão mínima do dispositivo indicador da distância percorrida (odômetro) deve ser de 0,6 km, e o contador totalizador deve poder indicar pelo menos até 99.999,9 km.",
+          "gabarito": "E",
+          "comentario": "Errado. O item trocou “0,1 km” por “0,6 km”; o correto é “0,1 km”. (Res. CONTRAN 938/2022, Anexo I, 4.1).",
+          "dispositivo": "Res. CONTRAN 938/2022, Anexo I, 4.1"
+        },
+        {
+          "id": "a35-q51",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "A escala de velocidade do velocímetro deve ser graduada uniformemente por 1, 2, 5 ou 40 km/h.",
+          "gabarito": "E",
+          "comentario": "Errado. O item trocou “10 km/h” por “40 km/h”; o correto é “10 km/h”. (Res. CONTRAN 938/2022, Anexo I, 4.2).",
+          "dispositivo": "Res. CONTRAN 938/2022, Anexo I, 4.2"
+        },
+        {
+          "id": "a35-q52",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Em condições normais de conservação, os registros do disco diagrama devem ser legíveis com precisão durante, pelo menos, 7 anos.",
+          "gabarito": "E",
+          "comentario": "Errado. O item trocou “5 anos” por “7 anos”; o correto é “5 anos”. (Res. CONTRAN 938/2022, Anexo I, 9.2).",
+          "dispositivo": "Res. CONTRAN 938/2022, Anexo I, 9.2"
+        },
+        {
+          "id": "a35-q53",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "A capacidade de registro de cada disco diagrama deve ser de 12 horas.",
+          "gabarito": "E",
+          "comentario": "A capacidade de registro no disco diagrama deve ser de 24 horas.",
+          "dispositivo": "Res. CONTRAN 938/2022, Anexo I, 9.2, b"
+        },
+        {
+          "id": "a35-q54",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "No banco de ensaio antes da instalação, o erro máximo admissível para a velocidade é o maior valor entre 8% da velocidade real e 3 km/h.",
+          "gabarito": "E",
+          "comentario": "Errado. O item trocou “3%” por “8%”; o correto é “3%”. (Res. CONTRAN 938/2022, Anexo I, 8.1).",
+          "dispositivo": "Res. CONTRAN 938/2022, Anexo I, 8.1"
+        },
+        {
+          "id": "a35-q55",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Na instalação, o erro máximo admissível para a velocidade é o maior valor entre 4% da velocidade real e 4 km/h.",
+          "gabarito": "C",
+          "comentario": "Certo. Na instalação, o erro máximo admissível para a velocidade é o maior valor entre 4% da velocidade real e 4 km/h (Anexo I, item 8.2, b). No banco de ensaio, antes da instalação, é o maior entre 3% e 3 km/h (item 8.1, b).",
+          "dispositivo": "Res. CONTRAN 938/2022, Anexo I, 8.2"
+        },
+        {
+          "id": "a35-q56",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Em uso, o erro máximo admissível para a velocidade é o maior valor entre 6% da velocidade real e 6 km/h.",
+          "gabarito": "C",
+          "comentario": "Certo. Em uso, o erro máximo admissível para a velocidade é o maior valor entre 6% da velocidade real e 6 km/h (Anexo I, item 8.3, b). Os erros toleráveis aumentam do banco de ensaio (3%), para a instalação (4%) e para o uso (6%).",
+          "dispositivo": "Res. CONTRAN 938/2022, Anexo I, 8.3"
+        },
+        {
+          "id": "a35-q57",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Em uso, o erro máximo admissível para a distância é o maior valor entre 4% da distância real e 40 m, sendo esta pelo menos igual a 1 km.",
+          "gabarito": "C",
+          "comentario": "Certo. Em uso, o erro máximo admissível para a distância é o maior valor entre 4% da distância real e 40 m, sendo esta distância pelo menos igual a 1 km (Anexo I, item 8.3, a). Na instalação, são 2% e 20 m (item 8.2, a).",
+          "dispositivo": "Res. CONTRAN 938/2022, Anexo I, 8.3"
+        },
+        {
+          "id": "a35-q58",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Na instalação, o erro máximo admissível para a distância é o maior valor entre 2% da distância real e 20 m, sendo esta pelo menos igual a 1 km.",
+          "gabarito": "C",
+          "comentario": "Certo. Na instalação, o erro máximo admissível para a distância é o maior valor entre 2% da distância real e 20 m, sendo esta distância pelo menos igual a 1 km (Anexo I, item 8.2, a).",
+          "dispositivo": "Res. CONTRAN 938/2022, Anexo I, 8.2"
+        },
+        {
+          "id": "a35-q59",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O erro máximo admissível para o tempo decorrido é de 2 minutos a cada 24 horas, com o máximo de 10 minutos em 7 dias.",
+          "gabarito": "C",
+          "comentario": "Certo. O erro máximo admissível para o tempo decorrido é de 2 minutos a cada 24 horas, com o máximo de 10 minutos em 7 dias (Anexo I, item 8). É a mesma tolerância descontada na fiscalização do tempo de direção (Res. 525/2015, art. 2º, § 4º).",
+          "dispositivo": "Res. CONTRAN 938/2022, Anexo I, 8",
+          "soSimulado": true
+        },
+        {
+          "id": "a35-q60",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O erro máximo admissível para o tempo decorrido é de 10 minutos a cada 24 horas.",
+          "gabarito": "E",
+          "comentario": "É de 2 minutos a cada 24 horas, com máximo de 10 minutos em 7 dias.",
+          "dispositivo": "Res. CONTRAN 938/2022, Anexo I, 8",
+          "soSimulado": true
+        },
+        {
+          "id": "a35-q61",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Em uso, o erro máximo admissível para a velocidade é de 3% ou 3 km/h, o mesmo do banco de ensaio.",
+          "gabarito": "E",
+          "comentario": "Em uso, o valor é o maior entre 6% e 6 km/h; 3% ou 3 km/h é o do banco de ensaio.",
+          "dispositivo": "Res. CONTRAN 938/2022, Anexo I, 8.1 e 8.3",
+          "soSimulado": true
+        },
+        {
+          "id": "a35-q62",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O disco diagrama dispensa a indicação da placa do veículo, pois o cronotacógrafo já está instalado no veículo.",
+          "gabarito": "E",
+          "comentario": "O disco deve conter, necessariamente, a placa do veículo, entre outras informações.",
+          "dispositivo": "Res. CONTRAN 938/2022, Anexo I, 5.1, e",
+          "soSimulado": true
+        },
+        {
+          "id": "a35-q63",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O cronotacógrafo com fita diagrama é um conjunto computadorizado com registro eletrônico em memória circular não volátil, que deve obrigatoriamente conter equipamento emissor de fita diagrama.",
+          "gabarito": "C",
+          "comentario": "Certo. O cronotacógrafo com fita diagrama é um conjunto computadorizado com registro eletrônico em memória circular não volátil, que deve conter obrigatoriamente o equipamento emissor da fita diagrama (Anexo II, itens 1.1 e 1.2).",
+          "dispositivo": "Res. CONTRAN 938/2022, Anexo II, 1",
+          "soSimulado": true
+        },
+        {
+          "id": "a35-q64",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "A aferição do conjunto computadorizado é feita por microcomputador, com senha alfanumérica de pelo menos 8 caracteres.",
+          "gabarito": "C",
+          "comentario": "Certo. A aferição do conjunto computadorizado é feita por microcomputador, com senha alfanumérica de pelo menos 8 caracteres (Anexo II, item 3.4, d).",
+          "dispositivo": "Res. CONTRAN 938/2022, Anexo II, 3.4",
+          "soSimulado": true
+        },
+        {
+          "id": "a35-q65",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O registro de velocidades do conjunto computadorizado é feito na faixa de 0 a 150 km/h, com resolução de 1 km/h.",
+          "gabarito": "C",
+          "comentario": "Certo. O registro de velocidades do conjunto computadorizado é feito na faixa de 0 a 150 km/h, com resolução de 1 km/h (Anexo II, item 3.5, e).",
+          "dispositivo": "Res. CONTRAN 938/2022, Anexo II, 3.5",
+          "soSimulado": true
+        },
+        {
+          "id": "a35-q66",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O relógio eletrônico deve ter precisão até 0,05% e manter-se em funcionamento normal por no mínimo 5 anos na ausência de energia.",
+          "gabarito": "C",
+          "comentario": "Certo. O relógio eletrônico deve ter precisão de até 0,05% e manter-se em funcionamento normal por no mínimo 5 anos na ausência de energia (Anexo II, item 3.6).",
+          "dispositivo": "Res. CONTRAN 938/2022, Anexo II, 3.6",
+          "soSimulado": true
+        },
+        {
+          "id": "a35-q67",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Em caso de acidente, as informações das últimas 24 horas ficam à disposição das autoridades, em mídia eletrônica e em documento impresso, por 5 anos, segundo o Anexo II.",
+          "gabarito": "C",
+          "comentario": "Certo. Em caso de acidente, as informações das últimas 24 horas ficam à disposição das autoridades, em mídia eletrônica e em documento impresso, por 5 anos, segundo o Anexo II (item 2.3, a). Cuidado com os números: o art. 9º do corpo da resolução menciona o prazo de 1 ano, e o Anexo II, o de 5 anos, como o item afirma.",
+          "dispositivo": "Res. CONTRAN 938/2022, Anexo II, 2.3",
+          "soSimulado": true
+        },
+        {
+          "id": "a35-q68",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Os dados de cada período de 24 horas devem ser mantidos em meio magnético por 1 ano, sendo responsabilidade do usuário manter o sistema de armazenamento.",
+          "gabarito": "C",
+          "comentario": "Certo. Os dados de cada período de 24 horas devem ser mantidos em meio magnético por 1 ano, e o usuário é responsável por manter o sistema de armazenamento (Anexo II, item 3.9).",
+          "dispositivo": "Res. CONTRAN 938/2022, Anexo II, 3.9",
+          "soSimulado": true
+        },
+        {
+          "id": "a35-q69",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "A informação do tipo A é a disponibilizada em forma gráfica pelo equipamento emissor de fita diagrama na ação de fiscalização.",
+          "gabarito": "C",
+          "comentario": "Certo. A informação do tipo A é a disponibilizada em forma gráfica pelo equipamento emissor de fita diagrama na ação de fiscalização (Anexo II, item 4.2.1, b).",
+          "dispositivo": "Res. CONTRAN 938/2022, Anexo II, 4.2.1",
+          "soSimulado": true
+        },
+        {
+          "id": "a35-q70",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "A informação do tipo B é enviada a microcomputador por senha programável independente da usada na aferição e é direcionada à análise de situações de acidente.",
+          "gabarito": "C",
+          "comentario": "Certo. A informação do tipo B é enviada a microcomputador por senha programável, independente da usada na aferição, e é direcionada à análise de situações de acidente (Anexo II, item 4.2.2).",
+          "dispositivo": "Res. CONTRAN 938/2022, Anexo II, 4.2.2",
+          "soSimulado": true
+        },
+        {
+          "id": "a35-q71",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O equipamento emissor de fita diagrama deve ser uma impressora de, no mínimo, 25 pontos por linha.",
+          "gabarito": "E",
+          "comentario": "Errado. O equipamento emissor da fita diagrama deve ser uma impressora de, no mínimo, 250 pontos por linha, e não 25 (Anexo II, item 4.1).",
+          "dispositivo": "Res. CONTRAN 938/2022, Anexo II, 4.1",
+          "soSimulado": true
+        },
+        {
+          "id": "a35-q72",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "A fita diagrama pode ter qualquer largura, desde que o comprimento comporte 24 horas de registro.",
+          "gabarito": "E",
+          "comentario": "Errado. A largura da fita diagrama não deve ser superior a 75 mm (Anexo II, item 3.10, d). Ela não pode ter qualquer largura.",
+          "dispositivo": "Res. CONTRAN 938/2022, Anexo II, 3.10, d",
+          "soSimulado": true
+        },
+        {
+          "id": "a35-q73",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Para o conjunto computadorizado, a aferição aceita erro máximo de 10% para mais ou para menos da distância real.",
+          "gabarito": "E",
+          "comentario": "O erro máximo tolerado na aferição é de 1%, para mais ou para menos.",
+          "dispositivo": "Res. CONTRAN 938/2022, Anexo II, 3.4, e",
+          "soSimulado": true
+        },
+        {
+          "id": "a35-q74",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O conjunto de discos para 7 ou 8 dias troca de disco manualmente a cada 24 horas, por ação do condutor.",
+          "gabarito": "E",
+          "comentario": "Errado. No conjunto de discos para 7 ou 8 dias, o registrador troca o disco automaticamente após as 24 horas de utilização de cada um (Anexo I, item 1.2), e não manualmente pelo condutor.",
+          "dispositivo": "Res. CONTRAN 938/2022, Anexo I, 1.2",
+          "soSimulado": true
+        },
+        {
+          "id": "a35-q75",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Na aferição do conjunto computadorizado, a senha alfanumérica exigida tem no mínimo 4 caracteres.",
+          "gabarito": "E",
+          "comentario": "Errado. Na aferição do conjunto computadorizado, a senha alfanumérica tem pelo menos 8 caracteres, e não 4 (Anexo II, item 3.4, d).",
+          "dispositivo": "Res. CONTRAN 938/2022, Anexo II, 3.4, d",
+          "soSimulado": true
+        },
+        {
+          "id": "a35-q76",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "A informação do tipo B é impressa na fita diagrama durante a fiscalização, no prazo de até 3 minutos.",
+          "gabarito": "E",
+          "comentario": "O tipo B é enviado a microcomputador e direcionado à análise de acidente; o tempo máximo de 3 minutos refere-se à impressão da fita do tipo A.",
+          "dispositivo": "Res. CONTRAN 938/2022, Anexo II, 4.2",
+          "soSimulado": true
+        },
+        {
+          "id": "a35-q77",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O relógio eletrônico deve manter funcionamento normal sem energia por no mínimo 30 dias.",
+          "gabarito": "E",
+          "comentario": "Errado. O relógio eletrônico deve manter funcionamento normal na ausência de energia por no mínimo 5 anos, e não 30 dias (Anexo II, item 3.6, b).",
+          "dispositivo": "Res. CONTRAN 938/2022, Anexo II, 3.6, b",
+          "soSimulado": true
+        }
+      ]
+    }
+  ]
+}

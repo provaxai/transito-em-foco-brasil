@@ -1,0 +1,21 @@
+{
+  "titulo": "Prova X · Aula 48 · Lei 5.970/1973: remoção imediata em acidente de trânsito",
+  "modelo": "eleven_v4",
+  "vozes": {
+    "ana": "4NRXT5DGqWzIcL6iVqtF",
+    "pedro": "3ULAAai0IVN00DTWA6vF"
+  },
+  "falas": [
+    { "voz": "ana", "texto": "Bem-vindo ao Prova X. Hoje é a Aula 48: a Lei 5.970 de 1973, remoção imediata em acidente de trânsito, e os pontos do Código sobre sinistro com vítima." },
+    { "voz": "pedro", "texto": "A Lei 5.970 de 1973 tem dois artigos e exclui, nos acidentes de trânsito, a aplicação dos artigos sexto, inciso um, sessenta e quatro e cento e sessenta e nove do Código de Processo Penal. Ela não dispensa o CPP por inteiro. A redação atual do artigo primeiro é da Lei 8.862 de 1994, que não a revogou." },
+    { "voz": "ana", "texto": "Quem pode: a autoridade ou agente policial que primeiro tomar conhecimento do fato, e não só a autoridade policial civil. Ela pode autorizar a imediata remoção, independentemente de exame do local, sem esperar os peritos." },
+    { "voz": "pedro", "texto": "Podem ser removidas as pessoas que sofreram lesão e os veículos envolvidos, se estiverem no leito da via pública e prejudicarem o tráfego. Não é qualquer veículo." },
+    { "voz": "ana", "texto": "Para autorizar a remoção, lavra-se boletim da ocorrência, com o fato, as testemunhas e as demais circunstâncias necessárias ao esclarecimento da verdade. O boletim vem para autorizar a remoção, e não depois dela." },
+    { "voz": "pedro", "texto": "O artigo sexto, inciso um, e o cento e sessenta e nove do CPP mandam preservar o local até a chegada dos peritos. O artigo sessenta e quatro trata da ação civil de ressarcimento e da possibilidade de suspendê-la. A lei vigora desde a publicação, em dezembro de mil novecentos e setenta e três." },
+    { "voz": "ana", "texto": "Agora o Código de Trânsito. O artigo cento e setenta e seis cobra do condutor, no sinistro com vítima, socorro, preservação do local, remoção quando determinada e identificação. É infração gravíssima, com multa cinco vezes, suspensão do direito de dirigir e recolhimento do documento de habilitação. A medida administrativa é o recolhimento do documento, e não a remoção do veículo." },
+    { "voz": "pedro", "texto": "O artigo cento e setenta e sete: não prestar socorro quando solicitado pela autoridade e seus agentes é infração grave, com multa. O artigo cento e setenta e oito: no sinistro sem vítima, não remover o veículo quando necessário à segurança e fluidez do trânsito é infração média, com multa." },
+    { "voz": "ana", "texto": "Crimes. Artigo trezentos e quatro, omissão de socorro: detenção de seis meses a um ano, ou multa. Incide mesmo se terceiros socorrerem, ou se a vítima tiver morte instantânea ou ferimentos leves. Artigo trezentos e cinco, afastar-se do local para fugir da responsabilidade: detenção de seis meses a um ano, ou multa. Basta afastar-se; não exige condenação anterior." },
+    { "voz": "pedro", "texto": "Artigo trezentos e doze, fraude processual: inovar artificiosamente o local, a coisa ou a pessoa, em sinistro com vítima, para induzir a erro. Vale mesmo antes de iniciado procedimento, inquérito ou processo. E o artigo trezentos e um: não há prisão em flagrante nem fiança para o condutor que prestar pronto e integral socorro à vítima." },
+    { "voz": "ana", "texto": "Resumindo: Lei 5.970, dois artigos; remoção imediata de feridos e veículos que atrapalham o tráfego; boletim antes; cento e setenta e seis, gravíssima; trezentos e quatro, omissão de socorro; trezentos e cinco, fuga; trezentos e doze, fraude. Faça os exercícios. Bons estudos." }
+  ]
+}

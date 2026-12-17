@@ -1,0 +1,25 @@
+{
+  "titulo": "Prova X · Aula 31 · Modificação de veículos: Resolução 916/2022",
+  "modelo": "eleven_v4",
+  "vozes": {
+    "ana": "4NRXT5DGqWzIcL6iVqtF",
+    "pedro": "3ULAAai0IVN00DTWA6vF"
+  },
+  "falas": [
+    { "voz": "ana", "texto": "Bem-vindo ao Prova X. Hoje é a Aula 31: modificação de veículos, a Resolução 916 de 2022, que substituiu a antiga 292 de 2008." },
+    { "voz": "pedro", "texto": "A Resolução 916 revogou a 292 de 2008 e outras treze, e está em vigor desde primeiro de abril de dois mil e vinte e dois. A 292 não continua em vigor." },
+    { "voz": "ana", "texto": "Todo veículo deve ter código de marca, modelo e versão, concedido junto com o CAT pelo órgão máximo executivo de trânsito da União. O CAT não é emitido pelo Detran estadual. As modificações permitidas constam dos Anexos quatro e cinco." },
+    { "voz": "pedro", "texto": "Para modificar veículo registrado, são três passos. Um: autorização prévia do órgão de registro, pelo artigo noventa e oito do Código. Dois: novo código e CAT, mas só nas modificações do Anexo quatro. Três: inspeção de segurança veicular, com o CSV, pelo artigo cento e seis. Não dá para modificar primeiro e autorizar depois." },
+    { "voz": "ana", "texto": "O CSV é expedido por Instituição Técnica Licenciada, a ITL, e não pelo Detran. Depois da modificação, entregam-se o CAT do Anexo quatro, a nota fiscal e o CSV ao órgão do Estado ou do Distrito Federal de registro." },
+    { "voz": "pedro", "texto": "O órgão junta os documentos ao prontuário, altera a BIN e expede novo CRLV-e com o número do CSV. O CSV deve constar em campo específico ou nas observações." },
+    { "voz": "ana", "texto": "Suspensão. Para veículo modificado com peso bruto total até três mil e quinhentos quilos, a altura mínima de circulação é de cem milímetros, e os pneus não podem tocar o veículo no esterçamento. Acima de três mil e quinhentos quilos, o nivelamento da longarina é de até dois graus, e é proibido alterar a suspensão dianteira, exceto tração ou eixo auxiliar, direcional ou autodirecional. A altura livre do solo vai nas observações do CRLV-e." },
+    { "voz": "pedro", "texto": "O GNV é permitido, exceto em ciclomotores, motonetas, motocicletas e triciclos. Exige CSV com instalador do Inmetro e CAGN do Ibama. E exige novo CSV a cada licenciamento, e não um só para a vida toda do veículo." },
+    { "voz": "ana", "texto": "Proibidos: roda ou pneu fora do para-lama, ou que toque o veículo; variação de diâmetro além de mais ou menos três por cento, com exceção para utilitário tipo jipe; troca de chassi ou monobloco, sendo a exceção o sinistro em motocicletas e assemelhados; quarto eixo em caminhão, salvo direcional; xenônio, exceto substituição em veículo originalmente dotado; eixo auxiliar em semirreboque até dez vírgula cinquenta metros; chassi de ônibus para carga; e GLP, exceto em empilhadeiras." },
+    { "voz": "pedro", "texto": "O quarto eixo em semirreboque exige ABS, laudo estrutural com ART, para cinquenta e oito vírgula cinco toneladas de peso bruto total combinado, laudo de freios e atendimento às CVC." },
+    { "voz": "ana", "texto": "Inclusão ou modificação de eixo exige CSV, nota fiscal, certificado do Inmetro, ART no caso do direcional, e componentes de direção, com peças sem uso." },
+    { "voz": "pedro", "texto": "Cor. Na complementação de caminhão inacabado, o comprimento da carroçaria é registrado no CRLV-e. Alteração de cor é pintura ou adesivamento em mais de cinquenta por cento do veículo, excluídas as áreas envidraçadas. Pintar só o capô ou um painel não é alteração de cor. E a cor fantasia é atribuída quando não há cor predominante." },
+    { "voz": "ana", "texto": "Substituição de equipamento: exige CSV, CAT do equipamento e nota fiscal. Equipamento usado ou reformado, fabricado antes de sete de maio de dois mil e dois, dispensa o CAT, com comprovação de procedência. E a declaração do proprietário sobre a procedência não o isenta: ele responde civil e criminalmente." },
+    { "voz": "pedro", "texto": "Os cadastros são classificados conforme o Anexo um, e nos já registrados a adequação ocorre a cada novo CRLV-e." },
+    { "voz": "ana", "texto": "As infrações. Modificar sem prévia autorização é o artigo duzentos e trinta, inciso sete. Veículo movido a GLP é o artigo duzentos e trinta, inciso doze. Não troque: sete é sem autorização, e doze é GLP. Resumindo: autorização prévia, CAT só no Anexo quatro, CSV da ITL, e cor é mais de cinquenta por cento. Faça os exercícios. Bons estudos." }
+  ]
+}

@@ -1,0 +1,318 @@
+{
+  "id": "aula-38",
+  "numero": 38,
+  "titulo": "Sinalização de veículo imobilizado em emergência: Resolução 36/1998",
+  "resumoAula": "A Resolução 36/1998 (dois artigos): pisca-alerta imediato, triângulo ou equipamento similar a pelo menos 30 metros da parte traseira, instalado perpendicularmente ao eixo da via e com boa visibilidade; ligação com os arts. 40, V, 46 e 251, I, do CTB.",
+  "edital": "O edital PRF/Cebraspe nº 1/2021 cita a Resolução CONTRAN nº 36/1998, que no índice oficial do CONTRAN consta como em vigor. Texto lido: a resolução inteira (dois artigos), obtida em arquivo .doc do site do Ministério dos Transportes. Os artigos 40 V, 46 e 251 I do CTB e a definição de pisca-alerta foram conferidos no texto da lei. A aula não inclui regras que a resolução não traz (por exemplo, distâncias diferentes para rodovias ou curvas). Quais veículos precisam levar o triângulo está na Aula 22.",
+  "tempoEstimadoMin": 25,
+  "radar": {
+    "baseadoEm": "Texto integral da Resolução 36/1998 e CTB, arts. 40 V, 46 e 251 I e Anexo I. Todas as questões são inéditas.",
+    "peso": "Aula de peso 1. Cai o número (30 metros), o sentido (mínima, parte traseira) e a instalação (perpendicular, boa visibilidade).",
+    "pegadinhas": [
+      "Pisca-alerta de imediato e triângulo ou equipamento similar.",
+      "30 metros: distância mínima, contada da parte traseira.",
+      "Perpendicular ao eixo da via, com boa visibilidade.",
+      "Pisca-alerta fora de imobilização ou emergência: art. 251, I (média).",
+      "O art. 46 do CTB manda; a resolução diz como."
+    ]
+  },
+  "blocos": [
+    {
+      "id": "a38-b1",
+      "titulo": "Veículo imobilizado em emergência: pisca-alerta e triângulo a 30 metros (Res. 36/1998, arts. 1º e 2º; CTB, arts. 40, V, e 46)",
+      "incidencia": "alta",
+      "lei": {
+        "artigo": "Res. CONTRAN 36/1998, arts. 1º e 2º; CTB, arts. 40, V, 46 e 251, I",
+        "texto": "Art.1º O condutor deverá acionar de imediato as luzes de advertência (pisca-alerta) providenciando a colocação do triângulo de sinalização ou equipamento similar à distância mínima de 30 metros da parte traseira do veículo.\n\nParágrafo único. O equipamento de sinalização de emergência deverá ser instalado perpendicularmente ao eixo da via, e em condição de boa visibilidade.\n\nArt. 2º Esta Resolução entra em vigor na data de sua publicação.\n\nCTB, art. 46 (conferido): Sempre que for necessária a imobilização temporária de um veículo no leito viário, em situação de emergência, deverá ser providenciada a imediata sinalização de advertência, na forma estabelecida pelo CONTRAN.\n\nCTB, art. 40 (conferido): O uso de luzes em veículo obedecerá às seguintes determinações: [...] V - O condutor utilizará o pisca-alerta nas seguintes situações: a) em imobilizações ou situações de emergência; b) quando a regulamentação da via assim o determinar;\n\nCTB, Anexo I (conferido): PISCA-ALERTA - luz intermitente do veículo, utilizada em caráter de advertência, destinada a indicar aos demais usuários da via que o veículo está imobilizado ou em situação de emergência.\n\nCTB, art. 251 (conferido): Utilizar as luzes do veículo: I - o pisca-alerta, exceto em imobilizações ou situações de emergência; [...] Infração - média; Penalidade - multa."
+      },
+      "explicacao": "**Situação do edital:** a **Resolução CONTRAN 36/1998** consta do edital e, no índice oficial do CONTRAN que consultei, está **\"em vigor\"**. É uma resolução de **dois artigos**, e eu a **li inteira**. Ela dá o **\"como\"** do **art. 46 do CTB**.\n\n**A regra do CTB (art. 46):** **sempre que for necessária a imobilização TEMPORÁRIA de um veículo no leito viário, em SITUAÇÃO DE EMERGÊNCIA**, o condutor deve providenciar a **IMEDIATA sinalização de advertência**, **\"na forma estabelecida pelo CONTRAN\"**. **A forma é a da Resolução 36/1998.**\n\n**O QUE A RESOLUÇÃO MANDA (art. 1º), em duas ações:**\n\n**1)** **acionar DE IMEDIATO as luzes de advertência (PISCA-ALERTA)**;\n\n**2)** **providenciar a colocação do TRIÂNGULO de sinalização ou EQUIPAMENTO SIMILAR**, **a uma distância MÍNIMA de 30 METROS da PARTE TRASEIRA do veículo**.\n\n**COMO INSTALAR (parágrafo único):** o equipamento fica **PERPENDICULAR ao EIXO da via** e em **condição de BOA VISIBILIDADE**.\n\n**O pisca-alerta no CTB:** **definição (Anexo I):** **luz intermitente do veículo, em caráter de advertência, para indicar aos demais usuários da via que o veículo está IMOBILIZADO ou em SITUAÇÃO DE EMERGÊNCIA**. **Art. 40, V:** o condutor **usa o pisca-alerta** **(a)** **em imobilizações ou situações de emergência** e **(b)** **quando a regulamentação da via assim determinar**. **Art. 251, I:** usar o pisca-alerta **fora** de imobilização ou emergência é **infração MÉDIA, multa**.\n\n**Cuidado:** a resolução diz **\"MÍNIMA de 30 metros\"**; **não fixa um teto**. **A distância é contada da PARTE TRASEIRA do veículo**, e o texto **não diz** que o triângulo vai **só atrás** nem trata de **vias com características especiais** (curvas, aclives). **Eu não incluí na aula nada que a resolução não diga**.\n\n**Ligações com outras aulas:** **quais veículos precisam levar o triângulo** (**automóvel sim; motocicleta não**) está na **Aula 22** (equipamentos obrigatórios).",
+      "resumo": [
+        "A Res. 36/1998 estabelece a forma de sinalização de advertência dos veículos imobilizados no leito viário em situação de emergência; consta como em vigor no índice do CONTRAN.",
+        "O art. 46 do CTB manda providenciar a imediata sinalização de advertência, na forma do CONTRAN, sempre que for necessária a imobilização temporária no leito viário, em emergência.",
+        "O condutor deve acionar de imediato o pisca-alerta e providenciar o triângulo (ou equipamento similar) a pelo menos 30 metros da parte traseira do veículo.",
+        "O equipamento é instalado perpendicularmente ao eixo da via, em condição de boa visibilidade.",
+        "Pisca-alerta: luz intermitente de advertência, que indica veículo imobilizado ou em emergência; seu uso é previsto no art. 40, V, do CTB.",
+        "Usar o pisca-alerta fora de imobilização ou emergência é infração média (art. 251, I, do CTB).",
+        "A resolução entrou em vigor na data da publicação e tem dois artigos."
+      ],
+      "macete": "EMERGÊNCIA = PISCA-ALERTA JÁ + TRIÂNGULO a 30 m (MÍNIMO) da PARTE TRASEIRA, PERPENDICULAR ao eixo da via, com BOA VISIBILIDADE. CTB art. 46 manda; a Res. 36/98 diz como.",
+      "pegadinhas": [
+        "Dizer que a distância do triângulo é de 15 metros ou de 50 metros (a resolução fixa 30 metros mínimos).",
+        "Dizer que a distância é máxima de 30 metros (é mínima).",
+        "Dizer que o triângulo é colocado à frente do veículo (a distância é da parte traseira).",
+        "Dizer que o triângulo fica paralelo ao eixo da via (perpendicular).",
+        "Dizer que basta acionar o pisca-alerta e dispensar o triângulo (a resolução manda as duas coisas).",
+        "Dizer que o pisca-alerta pode ser usado a qualquer momento (fora de imobilização ou emergência é infração média).",
+        "Dizer que a sinalização pode ser feita depois de resolver o problema (de imediato)."
+      ],
+      "questoes": [
+        {
+          "id": "a38-p01",
+          "tipo": "me",
+          "fonte": {
+            "origem": "prova",
+            "texto": "PRF 2008 · Cespe/Cebraspe",
+            "conferido": true
+          },
+          "enunciado": "Um veículo parado no leito da via pode atrapalhar o fluxo de veículos, além de possibilitar a ocorrência de acidentes. Por esse e outros motivos, o CTB prescreve as providências a serem tomadas para a imediata sinalização de advertência, como estabelecida pelo CONTRAN. Acerca dessas providências, assinale a opção correta.",
+          "opcoes": [
+            "A imobilização de veículo no leito viário, em situação de emergência, deverá ser sinalizada imediatamente, podendo o veículo, bem sinalizado, permanecer na via por, no máximo, uma hora.",
+            "Na condição citada, o condutor deverá acionar de imediato as luzes de advertência (pisca-alerta) e colocar o triângulo de sinalização, ou equipamento similar, preso junto ao pára-choque traseiro do veículo.",
+            "Na situação considerada, o equipamento de sinalização de emergência deverá ser instalado perpendicularmente ao eixo da via, e em condição de boa visibilidade.",
+            "Na ausência do triângulo de segurança, a resolução referida indica a utilização de galhos vegetais para sinalização do veículo imobilizado no leito da via, já que ambos os dispositivos cumprem formalmente o mesmo objetivo.",
+            "Ônibus ou caminhões imobilizados temporariamente no leito viário devem usar pelo menos dois triângulos para sinalização dos veículos."
+          ],
+          "gabarito": "C",
+          "comentario": "A Res. 36/1998 manda acionar o pisca-alerta e colocar o triângulo (ou equipamento similar) a pelo menos 30 metros da parte traseira do veículo, instalado perpendicularmente ao eixo da via e em condição de boa visibilidade. Não há limite de uma hora, o triângulo não vai preso ao para-choque, galhos não substituem o triângulo e não há regra de dois triângulos para ônibus e caminhões.",
+          "dispositivo": "Res. CONTRAN 36/1998, arts. 1º e parágrafo único; CTB, art. 46"
+        },
+        {
+          "id": "a38-q01",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "A Resolução CONTRAN 36/1998 estabelece a forma de sinalização de advertência para os veículos que, em situação de emergência, estiverem imobilizados no leito viário.",
+          "gabarito": "C",
+          "comentario": "Certo. A Resolução CONTRAN 36/1998 estabelece a forma de sinalização de advertência para veículos que, em situação de emergência, estejam imobilizados no leito viário, como diz sua ementa. Ela regulamenta o art. 46 do CTB.",
+          "dispositivo": "Res. CONTRAN 36/1998, ementa"
+        },
+        {
+          "id": "a38-q02",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O art. 46 do CTB determina que, sempre que for necessária a imobilização temporária de um veículo no leito viário, em situação de emergência, seja providenciada a imediata sinalização de advertência, na forma estabelecida pelo CONTRAN.",
+          "gabarito": "C",
+          "comentario": "Certo. O art. 46 do CTB manda providenciar a imediata sinalização de advertência sempre que for necessária a imobilização temporária de um veículo no leito viário, em situação de emergência, na forma estabelecida pelo CONTRAN. A forma é a da Resolução 36/1998.",
+          "dispositivo": "CTB, art. 46"
+        },
+        {
+          "id": "a38-q03",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O condutor deve acionar de imediato as luzes de advertência (pisca-alerta).",
+          "gabarito": "C",
+          "comentario": "Certo. O condutor deve acionar de imediato as luzes de advertência (pisca-alerta) (art. 1º). O pisca-alerta é de uso permitido em imobilizações ou situações de emergência (CTB, art. 40, V, a).",
+          "dispositivo": "Res. CONTRAN 36/1998, art. 1º"
+        },
+        {
+          "id": "a38-q04",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Além do pisca-alerta, o condutor deve providenciar a colocação do triângulo de sinalização ou equipamento similar.",
+          "gabarito": "C",
+          "comentario": "Certo. Além do pisca-alerta, o condutor deve providenciar a colocação do triângulo de sinalização ou equipamento similar, à distância mínima de 30 metros da parte traseira do veículo (art. 1º). São duas providências juntas.",
+          "dispositivo": "Res. CONTRAN 36/1998, art. 1º"
+        },
+        {
+          "id": "a38-q05",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O triângulo de sinalização ou equipamento similar deve ser colocado à distância mínima de 60 metros da parte traseira do veículo.",
+          "gabarito": "E",
+          "comentario": "Errado. O item trocou “30 metros” por “60 metros”; o correto é “30 metros”. (Res. CONTRAN 36/1998, art. 1º).",
+          "dispositivo": "Res. CONTRAN 36/1998, art. 1º"
+        },
+        {
+          "id": "a38-q06",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O triângulo deve ser colocado à distância mínima de 15 metros da parte traseira do veículo.",
+          "gabarito": "E",
+          "comentario": "Errado. O triângulo ou equipamento similar deve ficar a uma distância mínima de 30 metros da parte traseira do veículo, e não de 15 metros (art. 1º).",
+          "dispositivo": "Res. CONTRAN 36/1998, art. 1º"
+        },
+        {
+          "id": "a38-q07",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "A distância de 30 metros do triângulo é a distância máxima admitida pela resolução.",
+          "gabarito": "E",
+          "comentario": "Errado. Os 30 metros são a distância mínima, e não a máxima (art. 1º). A resolução fixa o piso: pode-se colocar o triângulo mais longe, mas não mais perto.",
+          "dispositivo": "Res. CONTRAN 36/1998, art. 1º"
+        },
+        {
+          "id": "a38-q08",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "A distância do triângulo é medida a partir da parte dianteira do veículo imobilizado.",
+          "gabarito": "E",
+          "comentario": "Errado. A distância do triângulo é medida a partir da parte traseira do veículo imobilizado, e não da dianteira (art. 1º). O triângulo avisa quem vem por trás.",
+          "dispositivo": "Res. CONTRAN 36/1998, art. 1º"
+        },
+        {
+          "id": "a38-q09",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O equipamento de sinalização de emergência deve ser instalado perpendicularmente ao eixo da via.",
+          "gabarito": "C",
+          "comentario": "Certo. O equipamento de sinalização de emergência deve ser instalado perpendicularmente ao eixo da via, e em condição de boa visibilidade (art. 1º, parágrafo único).",
+          "dispositivo": "Res. CONTRAN 36/1998, art. 1º, p. único"
+        },
+        {
+          "id": "a38-q10",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O equipamento de sinalização de emergência deve ser instalado paralelamente ao eixo da via, para ficar alinhado ao veículo.",
+          "gabarito": "E",
+          "comentario": "Errado. O equipamento de sinalização de emergência deve ser instalado perpendicularmente ao eixo da via, e não paralelamente (art. 1º, parágrafo único). Assim ele fica de frente para os veículos que se aproximam.",
+          "dispositivo": "Res. CONTRAN 36/1998, art. 1º, p. único"
+        },
+        {
+          "id": "a38-q11",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O equipamento de sinalização de emergência deve ser instalado em condição de boa visibilidade.",
+          "gabarito": "C",
+          "comentario": "Certo. O equipamento de sinalização de emergência deve ser instalado em condição de boa visibilidade, e perpendicularmente ao eixo da via (art. 1º, parágrafo único).",
+          "dispositivo": "Res. CONTRAN 36/1998, art. 1º, p. único"
+        },
+        {
+          "id": "a38-q12",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Acionado o pisca-alerta, fica dispensada a colocação do triângulo de sinalização ou equipamento similar.",
+          "gabarito": "E",
+          "comentario": "A resolução manda acionar o pisca-alerta e providenciar o triângulo ou equipamento similar.",
+          "dispositivo": "Res. CONTRAN 36/1998, art. 1º"
+        },
+        {
+          "id": "a38-q13",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O pisca-alerta deve ser acionado de imediato, e não depois de solucionado o problema do veículo.",
+          "gabarito": "C",
+          "comentario": "Certo. O pisca-alerta deve ser acionado de imediato (art. 1º), e não depois de resolvido o problema do veículo. A urgência é sinalizar a imobilização assim que ela ocorre.",
+          "dispositivo": "Res. CONTRAN 36/1998, art. 1º"
+        },
+        {
+          "id": "a38-q16",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Utilizar o pisca-alerta fora de imobilização ou situação de emergência é infração leve, punida com multa.",
+          "gabarito": "E",
+          "comentario": "Errado. O item trocou a gravidade: o correto é “média”, e não “leve”. (CTB, art. 251, I).",
+          "dispositivo": "CTB, art. 251, I"
+        },
+        {
+          "id": "a38-q17",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Usar o pisca-alerta durante a circulação normal, para pedir passagem, é infração leve.",
+          "gabarito": "E",
+          "comentario": "Errado. Utilizar o pisca-alerta fora de imobilizações ou situações de emergência, como para pedir passagem, é infração média, punida com multa (art. 251, I, do CTB), e não leve. O uso é permitido em imobilizações ou situações de emergência ou quando a regulamentação da via determinar (art. 40, V).",
+          "dispositivo": "CTB, art. 251, I",
+          "soSimulado": true
+        },
+        {
+          "id": "a38-q18",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "A Resolução 36/1998 permite o uso de equipamento similar ao triângulo de sinalização, desde que atendidas as condições de distância e de instalação.",
+          "gabarito": "C",
+          "comentario": "Certo. A resolução admite o uso de equipamento similar ao triângulo de sinalização, desde que respeitadas a distância mínima de 30 metros da traseira, a instalação perpendicular ao eixo da via e a boa visibilidade (art. 1º e parágrafo único).",
+          "dispositivo": "Res. CONTRAN 36/1998, art. 1º",
+          "soSimulado": true
+        },
+        {
+          "id": "a38-q19",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "A Resolução 36/1998 entrou em vigor na data de sua publicação.",
+          "gabarito": "C",
+          "comentario": "Certo. A Resolução 36/1998 entrou em vigor na data de sua publicação (art. 2º).",
+          "dispositivo": "Res. CONTRAN 36/1998, art. 2º",
+          "soSimulado": true
+        },
+        {
+          "id": "a38-q20",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "A Resolução 36/1998 consta como em vigor no índice oficial de resoluções do CONTRAN.",
+          "gabarito": "C",
+          "comentario": "Certo. A Resolução 36/1998 consta como em vigor no índice oficial de resoluções do CONTRAN, e por isso continua valendo, como cobra o edital.",
+          "dispositivo": "Índice de resoluções do CONTRAN",
+          "soSimulado": true
+        },
+        {
+          "id": "a38-q21",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "A Resolução 36/1998 fixa a distância de 30 metros como suficiente para qualquer via, inclusive em curvas e aclives.",
+          "gabarito": "E",
+          "comentario": "A resolução fixa apenas a distância mínima de 30 metros da parte traseira e as condições de instalação; não traz regras para curvas ou aclives.",
+          "dispositivo": "Res. CONTRAN 36/1998, art. 1º",
+          "soSimulado": true
+        },
+        {
+          "id": "a38-q22",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O art. 46 do CTB dispensa a sinalização de advertência quando a imobilização do veículo no leito viário for temporária.",
+          "gabarito": "E",
+          "comentario": "O art. 46 aplica-se justamente à imobilização temporária no leito viário, em situação de emergência.",
+          "dispositivo": "CTB, art. 46",
+          "soSimulado": true
+        }
+      ]
+    }
+  ]
+}

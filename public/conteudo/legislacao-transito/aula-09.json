@@ -1,0 +1,1232 @@
+{
+  "id": "aula-09",
+  "numero": 9,
+  "titulo": "Registro e licenciamento de veículos",
+  "resumoAula": "Os Capítulos X, XI e XII do CTB (arts. 118 a 135): veículo estrangeiro e a saída do país, o registro e o CRV, as hipóteses de novo CRV, a baixa do registro, o licenciamento anual e o porte do CLA.",
+  "edital": "Lei nº 9.503/1997 (CTB), Capítulos X a XII (arts. 118 a 135), com as alterações da Lei nº 14.071/2020 (edital PRF/Cebraspe 2021). A Resolução CONTRAN 809/2020 (CRLV-e) consta do edital de 2021, mas foi revogada pela Res. 1.027/2026 (registro, licenciamento e transferência de propriedade), que ainda não foi coberta.",
+  "tempoEstimadoMin": 85,
+  "radar": {
+    "baseadoEm": "Questões reais de Legislação de Trânsito do banco do Prova X (PRF 2019 e 2021, Detran-DF e Detran-AM 2022, Quadrix e Cesgranrio). Amostra, não estatística oficial.",
+    "peso": "Aula de peso 2, mas com itens muito objetivos: o art. 123 (novo CRV, 4 hipóteses e 30 dias) foi cobrado na PRF 2021, e o art. 119 (veículo estrangeiro paga antes de sair) na PRF 2019. Os prazos (30 dias, 60 dias) e a diferença entre baixa e novo CRV são onde a banca derruba.",
+    "pegadinhasClassicas": [
+      "Novo CRV obrigatório em quatro casos: transferência, mudança de Município, alteração de característica e mudança de categoria.",
+      "Prazo na transferência de propriedade: 30 dias; nos demais casos, providências imediatas.",
+      "Veículo licenciado no exterior: paga ou deposita antes de sair do Brasil; saiu devendo e voltou, fica retido.",
+      "Débitos não impedem a baixa do registro, mas impedem o novo CRV.",
+      "Importado por pessoa física: informa o órgão alfandegário; por pessoa jurídica: informa o importador.",
+      "Reboque e semirreboque também são licenciados anualmente; só o veículo de uso bélico escapa.",
+      "Licenciamento: débitos quitados (independentemente de quem cometeu a infração), inspeções aprovadas e recall atendido.",
+      "Recall: entram no CLA as campanhas NÃO atendidas em 1 ano.",
+      "Porte do CLA: obrigatório, dispensado se o agente consulta o sistema informatizado.",
+      "Vendedor: se o comprador não transferir, 60 dias para comunicar; senão responde por penalidades e reincidências até a comunicação.",
+      "Registro de veículos oficiais: nome do órgão pintado nas portas, exceto os de representação e os do art. 116."
+    ]
+  },
+  "blocos": [
+    {
+      "id": "a9-b1",
+      "titulo": "Veículo estrangeiro: circulação internacional e a saída do país (arts. 118 e 119)",
+      "incidencia": "media",
+      "lei": {
+        "artigo": "CTB, arts. 118 e 119",
+        "texto": "Art. 118. A circulação de veículo no território nacional, independentemente de sua origem, em trânsito entre o Brasil e os países com os quais exista acordo ou tratado internacional, reger-se-á pelas disposições deste Código, pelas convenções e acordos internacionais ratificados.\n\nArt. 119. As repartições aduaneiras e os órgãos de controle de fronteira comunicarão diretamente ao RENAVAM a entrada e saída temporária ou definitiva de veículos.\n\n§ 1º Os veículos licenciados no exterior não poderão sair do território nacional sem o prévio pagamento ou o depósito, judicial ou administrativo, dos valores correspondentes às infrações de trânsito cometidas e ao ressarcimento de danos que tiverem causado ao patrimônio público ou de particulares, independentemente da fase do processo administrativo ou judicial envolvendo a questão.\n\n§ 2º Os veículos que saírem do território nacional sem o cumprimento do disposto no § 1º e que posteriormente forem flagrados tentando ingressar ou já em circulação no território nacional serão retidos até a regularização da situação."
+      },
+      "explicacao": "Esse bloco é **de fronteira**, e a PRF **trabalha nas rodovias que levam às fronteiras**. O **art. 118** diz que, **no território nacional**, o veículo em trânsito entre o Brasil e países com **acordo ou tratado** segue **o CTB e as convenções internacionais ratificadas**, **independentemente da origem do veículo**. O **art. 119** manda as **repartições aduaneiras e os órgãos de controle de fronteira** comunicarem **diretamente ao RENAVAM** a **entrada e a saída (temporária ou definitiva)** de veículos. O **§ 1º** é o que mais cai: o veículo **licenciado no exterior** **só sai do Brasil depois de pagar, ou depositar** (**judicialmente ou administrativamente**), os valores das **infrações cometidas** e do **ressarcimento de danos** ao patrimônio público ou de particulares, **mesmo que o processo ainda esteja em andamento**. Ou seja: **a multa se paga aqui, antes de sair**, e **não no país de origem**. O **§ 2º** fecha a conta: quem sair **sem cumprir** isso e voltar (ou for **flagrado circulando**) fica **retido até regularizar**.",
+      "resumo": [
+        "Veículo em trânsito entre o Brasil e países com acordo ou tratado: regido pelo CTB e pelas convenções ratificadas.",
+        "Repartições aduaneiras e órgãos de fronteira comunicam ao RENAVAM a entrada e a saída (temporária ou definitiva).",
+        "Veículo licenciado no exterior: só sai do Brasil depois de pagar ou depositar (judicial ou administrativo) as multas e o ressarcimento de danos.",
+        "A exigência vale independentemente da fase do processo.",
+        "Quem saiu sem cumprir e é flagrado tentando ingressar ou circulando: retido até a regularização."
+      ],
+      "macete": "Estrangeiro autuado no Brasil: PAGA ou DEPOSITA ANTES de sair. Saiu devendo e voltou? RETIDO.",
+      "pegadinhas": [
+        "Dizer que a multa do veículo licenciado no exterior é paga no país de origem.",
+        "Dizer que o depósito só pode ser judicial (também vale o administrativo).",
+        "Dizer que a exigência só vale depois de terminado o processo (vale independentemente da fase).",
+        "Esquecer que o ressarcimento de danos ao patrimônio público ou de particulares também entra.",
+        "Dizer que o veículo que saiu sem pagar e voltou pode circular normalmente (é retido).",
+        "Atribuir ao CONTRAN, e não às repartições aduaneiras e órgãos de fronteira, a comunicação ao RENAVAM."
+      ],
+      "questoes": [
+        {
+          "id": "a9-p01",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "prova",
+            "texto": "PRF 2019 · Cebraspe",
+            "conferido": true
+          },
+          "enunciado": "Se um policial rodoviário federal autuar, por infração de trânsito, um condutor de veículo em circulação no Brasil, mas licenciado no exterior, o infrator deverá pagar a multa no país de origem do licenciamento do automóvel, na forma estabelecida pelo CONTRAN.",
+          "gabarito": "E",
+          "comentario": "Pelo art. 119, § 1º, o veículo licenciado no exterior não pode sair do território nacional sem o prévio pagamento ou depósito dos valores das infrações cometidas e do ressarcimento de danos.",
+          "dispositivo": "CTB, art. 119, § 1º"
+        },
+        {
+          "id": "a9-q01",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "A circulação de veículo no território nacional, em trânsito entre o Brasil e países com os quais exista acordo ou tratado internacional, reger-se-á pelo CTB e pelas convenções e acordos internacionais ratificados.",
+          "gabarito": "C",
+          "comentario": "Certo. O veículo em trânsito entre o Brasil e países com os quais exista acordo ou tratado internacional, qualquer que seja a sua origem, segue o Código e as convenções e acordos internacionais ratificados (art. 118). Valem as duas fontes: o CTB e o que o Brasil ratificou.",
+          "dispositivo": "CTB, art. 118"
+        },
+        {
+          "id": "a9-q02",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "As repartições aduaneiras e os órgãos de controle de fronteira comunicarão diretamente ao RENAVAM a entrada e a saída temporária ou definitiva de veículos.",
+          "gabarito": "C",
+          "comentario": "Certo. As repartições aduaneiras e os órgãos de controle de fronteira comunicam diretamente ao RENAVAM a entrada e a saída, temporária ou definitiva, de veículos (art. 119, caput). A comunicação é direta ao Renavam, o registro nacional de veículos automotores.",
+          "dispositivo": "CTB, art. 119"
+        },
+        {
+          "id": "a9-q03",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Os veículos licenciados no exterior não poderão sair do território nacional sem o prévio pagamento ou o depósito, judicial ou administrativo, dos valores das infrações de trânsito cometidas e do ressarcimento de danos que tiverem causado.",
+          "gabarito": "C",
+          "comentario": "Certo. Veículo licenciado no exterior não pode sair do território nacional sem o prévio pagamento ou depósito, judicial ou administrativo, dos valores das infrações de trânsito cometidas e do ressarcimento de danos causados ao patrimônio público ou de particulares, independentemente da fase do processo (art. 119, § 1º). O pagamento ou depósito vem antes da saída.",
+          "dispositivo": "CTB, art. 119, § 1º"
+        },
+        {
+          "id": "a9-q04",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "A exigência de pagamento ou depósito prévio dos valores das infrações só se aplica ao veículo licenciado no exterior depois de concluído o processo administrativo ou judicial.",
+          "gabarito": "E",
+          "comentario": "O § 1º vale “independentemente da fase do processo administrativo ou judicial”.",
+          "dispositivo": "CTB, art. 119, § 1º"
+        },
+        {
+          "id": "a9-q05",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Os veículos que saírem do território nacional sem cumprir a exigência de pagamento e que posteriormente forem flagrados tentando ingressar ou já em circulação no país serão retidos até a regularização da situação.",
+          "gabarito": "C",
+          "comentario": "Certo. O veículo que saiu do país sem cumprir o pagamento ou depósito do § 1º e depois é flagrado tentando ingressar ou já em circulação no território nacional é retido até a regularização da situação (art. 119, § 2º). A medida é a retenção, até a regularização.",
+          "dispositivo": "CTB, art. 119, § 2º"
+        },
+        {
+          "id": "a9-p12",
+          "tipo": "me",
+          "fonte": {
+            "origem": "prova",
+            "texto": "Detran-DF 2022 · IBFC",
+            "conferido": true
+          },
+          "enunciado": "O Código de Trânsito Brasileiro possui capítulo próprio para os veículos em circulação internacional. A respeito da circulação de veículos provenientes do exterior no território nacional, analise as afirmativas abaixo e dê valores Verdadeiro (V) ou Falso (F). ( ) As repartições aduaneiras e os órgãos de controle de fronteira comunicarão diretamente à Polícia Rodoviária Federal a entrada e saída temporária ou definitiva de veículos. ( ) Os veículos licenciados no exterior não poderão sair do território nacional sem o prévio pagamento ou o depósito dos valores correspondentes às infrações cometidas e ao ressarcimento de danos que tiverem causado ao patrimônio público ou de particulares, quando o processo administrativo ou judicial já possuir decisão transitada em julgado. ( ) Os veículos licenciados no exterior que saírem do território nacional sem esse pagamento ou depósito e que posteriormente forem flagrados tentando ingressar ou já em circulação no território nacional serão retidos até a regularização da situação e terão dobrados os valores devidos quanto ao ressarcimento de danos causados ao patrimônio público. Assinale a alternativa que apresenta a sequência correta, de cima para baixo.",
+          "opcoes": [
+            "F - F - F",
+            "F - F - V",
+            "F - V - V",
+            "V - V - V"
+          ],
+          "gabarito": "A",
+          "comentario": "Passo a passo, afirmativa por afirmativa. 1ª FALSA: as repartições aduaneiras e os órgãos de controle de fronteira comunicam a entrada e saída de veículos diretamente ao RENAVAM (art. 119, caput), não à PRF. 2ª FALSA: o veículo licenciado no exterior não sai do país sem pagar ou depositar os valores devidos \"independentemente da fase do processo\" (§ 1º); não precisa haver decisão transitada em julgado. 3ª FALSA: quem saiu sem cumprir e é flagrado depois tentando entrar ou já circulando fica retido até regularizar a situação (§ 2º); a lei não prevê dobrar os valores. Sequência F - F - F, letra A. Pegadinha da banca: acrescentar condição ou penalidade que o artigo não traz.",
+          "dispositivo": "CTB, art. 119, caput e §§ 1º e 2º"
+        },
+        {
+          "id": "a9-q41",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "É possível a circulação de veículo no território nacional, independentemente de sua origem, em trânsito entre o Brasil e os países com os quais exista acordo ou tratado internacional, observadas as disposições do CTB e as convenções e acordos internacionais ratificados.",
+          "gabarito": "C",
+          "comentario": "Passo a passo: o art. 118 diz que a circulação de veículo no território nacional, independentemente de sua origem, em trânsito entre o Brasil e países com os quais exista acordo ou tratado internacional, reger-se-á pelo CTB e pelas convenções e acordos internacionais ratificados. Item CERTO. Resumo: é possível circular, mas dentro das regras do Código e dos tratados.",
+          "dispositivo": "CTB, art. 118"
+        },
+        {
+          "id": "a9-q48",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "A circulação de veículo no território nacional, independentemente de sua origem, em trânsito entre o Brasil e os países com os quais exista acordo ou tratado internacional, reger-se-á, exclusivamente, pelas disposições do CTB.",
+          "gabarito": "E",
+          "comentario": "Passo a passo: o art. 118 manda que a circulação de veículo no território nacional, em trânsito entre o Brasil e países com os quais exista acordo ou tratado internacional, reja-se pelo estabelecido no Código E pelas disposições convencionadas. Dizer \"exclusivamente pelo CTB\" ignora o tratado ou acordo. ERRADO. Pegadinha: a palavra \"exclusivamente\".",
+          "dispositivo": "CTB, art. 118"
+        },
+        {
+          "id": "a9-q49",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Os veículos licenciados no exterior não poderão sair do território nacional sem o prévio pagamento ou o depósito, judicial ou administrativo, dos valores correspondentes às infrações de trânsito cometidas e ao ressarcimento de danos que tiverem causado ao patrimônio público ou de particulares, independentemente da fase do processo administrativo ou judicial envolvendo a questão.",
+          "gabarito": "C",
+          "comentario": "Passo a passo: o parágrafo único do art. 119 proíbe que os veículos licenciados no exterior saiam do território nacional sem o prévio pagamento ou depósito, judicial ou administrativo, dos valores das infrações de trânsito e do ressarcimento de danos causados ao patrimônio público ou de particulares, qualquer que seja a fase do processo administrativo ou judicial. O item copia a regra. CERTO.",
+          "dispositivo": "CTB, art. 119, parágrafo único"
+        }
+      ]
+    },
+    {
+      "id": "a9-b2",
+      "titulo": "O registro do veículo e o CRV (arts. 120 a 122)",
+      "incidencia": "media",
+      "lei": {
+        "artigo": "CTB, arts. 120 a 122",
+        "texto": "Art. 120. Todo veículo automotor, articulado, reboque ou semirreboque, deve ser registrado perante o órgão executivo de trânsito do Estado ou do Distrito Federal, no Município de domicílio ou residência de seu proprietário, na forma da lei.\n\n§ 1º Os órgãos executivos de trânsito dos Estados e do Distrito Federal somente registrarão veículos oficiais de propriedade da administração direta, da União, dos Estados, do Distrito Federal e dos Municípios, de qualquer um dos poderes, com indicação expressa, por pintura nas portas, do nome, sigla ou logotipo do órgão ou entidade em cujo nome o veículo será registrado, excetuando-se os veículos de representação e os previstos no art. 116.\n\n§ 2º O disposto neste artigo não se aplica ao veículo de uso bélico.\n\nArt. 121. Registrado o veículo, expedir-se-á o Certificado de Registro de Veículo (CRV), em meio físico e/ou digital, à escolha do proprietário, de acordo com os modelos e com as especificações estabelecidos pelo Contran, com as características e as condições de invulnerabilidade à falsificação e à adulteração.\n\nArt. 122. Para a expedição do Certificado de Registro de Veículo o órgão executivo de trânsito consultará o cadastro do RENAVAM e exigirá do proprietário os seguintes documentos:\n\nI - nota fiscal fornecida pelo fabricante ou revendedor, ou documento equivalente expedido por autoridade competente;\n\nII - documento fornecido pelo Ministério das Relações Exteriores, quando se tratar de veículo importado por membro de missões diplomáticas, de repartições consulares de carreira, de representações de organismos internacionais e de seus integrantes."
+      },
+      "explicacao": "O **registro** é **a certidão de nascimento do veículo**. Pelo **art. 120**, **todo veículo automotor, articulado, reboque ou semirreboque** deve ser registrado **no órgão executivo de trânsito do Estado ou do DF**, **no Município de domicílio ou residência do proprietário**. **Duas exceções ou regras especiais:** o **veículo de uso bélico** não entra, e os **veículos oficiais** (da administração direta de qualquer dos poderes) só são registrados **com pintura nas portas** do **nome, sigla ou logotipo** do órgão, **exceto os de representação e os do art. 116** (as **placas particulares de serviço reservado policial** que você viu na Aula 8). Depois do registro, expede-se o **CRV (Certificado de Registro de Veículo)**, **em meio físico e/ou digital, à escolha do proprietário** (**art. 121**), com **invulnerabilidade à falsificação**. Para **expedir o CRV**, o órgão **consulta o RENAVAM** e exige **(I) nota fiscal** do fabricante ou revendedor (ou documento equivalente de autoridade competente) e **(II) documento do Ministério das Relações Exteriores**, no caso de veículo importado por **missão diplomática**, **consulado de carreira** ou **organismo internacional** (**art. 122**).",
+      "resumo": [
+        "Registro: órgão executivo de trânsito do Estado ou DF, no Município de domicílio ou residência do proprietário.",
+        "Sujeitos ao registro: veículo automotor, articulado, reboque e semirreboque. Uso bélico: não se aplica.",
+        "Veículos oficiais: só registrados com pintura nas portas do nome, sigla ou logotipo do órgão (exceto os de representação e os do art. 116).",
+        "CRV: físico e/ou digital, à escolha do proprietário.",
+        "Para o CRV: consulta ao RENAVAM; nota fiscal (ou documento equivalente); documento do Ministério das Relações Exteriores, para veículo importado por missão diplomática e afins."
+      ],
+      "macete": "Registro é do ESTADO/DF, no Município do DONO. CRV: papel OU digital, o dono escolhe. Veículo oficial: nome do órgão PINTADO na porta.",
+      "pegadinhas": [
+        "Atribuir o registro ao órgão municipal ou federal (é do órgão executivo de trânsito do Estado ou do DF).",
+        "Dizer que o registro é feito no Município da sede do fabricante.",
+        "Dispensar a pintura do nome do órgão nas portas dos veículos oficiais comuns.",
+        "Dizer que o CRV só pode ser expedido em meio físico.",
+        "Esquecer que o veículo de uso bélico não está sujeito a essas regras.",
+        "Dizer que a nota fiscal é a única exigência em qualquer caso (para importados de missão diplomática, exige-se documento do Itamaraty)."
+      ],
+      "questoes": [
+        {
+          "id": "a9-q06",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Todo veículo automotor, articulado, reboque ou semirreboque deve ser registrado perante o órgão executivo de trânsito do Estado ou do Distrito Federal, no Município de domicílio ou residência de seu proprietário.",
+          "gabarito": "C",
+          "comentario": "Certo. Todo veículo automotor, articulado, reboque ou semirreboque deve ser registrado no órgão executivo de trânsito do Estado ou do DF, no Município de domicílio ou residência do proprietário (art. 120, caput). O registro é feito pelo órgão estadual ou distrital, no Município do domicílio do proprietário. Isso combina com o art. 22, III: registrar e licenciar é competência dos órgãos estaduais e do DF, por delegação da União.",
+          "dispositivo": "CTB, art. 120"
+        },
+        {
+          "id": "a9-q07",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O registro dos veículos automotores é feito pelo órgão executivo de trânsito do Município de domicílio do proprietário.",
+          "gabarito": "E",
+          "comentario": "O registro é perante o órgão executivo de trânsito do Estado ou do DF, no Município de domicílio ou residência do proprietário.",
+          "dispositivo": "CTB, art. 120"
+        },
+        {
+          "id": "a9-q08",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Os órgãos executivos de trânsito dos Municípios e do DF somente registrarão veículos oficiais com indicação expressa, por pintura nas portas, do nome, sigla ou logotipo do órgão ou entidade em cujo nome o veículo será registrado, excetuando-se os veículos de representação e os previstos no art. 116.",
+          "gabarito": "E",
+          "comentario": "Errado. O item trocou “dos Estados” por “dos Municípios”; o correto é “dos Estados”. Os órgãos estaduais e do DF só registram veículos oficiais da administração direta, da União, dos Estados, do DF e dos Municípios, de qualquer dos poderes, com indicação expressa, por pintura nas portas, do nome, sigla ou logotipo do órgão em cujo nome o veículo será registrado (art. 120, § 1º). Ficam de fora os veículos de representação e os previstos no art. 116 (placas particulares em serviço reservado de caráter policial).",
+          "dispositivo": "CTB, art. 120, § 1º"
+        },
+        {
+          "id": "a9-q09",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O disposto no art. 120 do CTB sobre o registro não se aplica ao veículo de uso bélico.",
+          "gabarito": "C",
+          "comentario": "Certo. A regra de registro do art. 120 não se aplica ao veículo de uso bélico (art. 120, § 2º). O veículo de uso bélico também fica fora do licenciamento (art. 130, § 1º) e das regras de placas (art. 115, § 5º).",
+          "dispositivo": "CTB, art. 120, § 2º"
+        },
+        {
+          "id": "a9-q10",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Registrado o veículo, será expedido o Certificado de Registro de Veículo (CRV), exclusivamente em meio físico.",
+          "gabarito": "E",
+          "comentario": "O art. 121 prevê meio físico e/ou digital, à escolha do proprietário.",
+          "dispositivo": "CTB, art. 121"
+        },
+        {
+          "id": "a9-q11",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Para a expedição do CRV, o órgão executivo de trânsito consultará o cadastro do RENAVAM e exigirá do proprietário a nota fiscal fornecida pelo fabricante ou revendedor, ou documento equivalente expedido por autoridade competente.",
+          "gabarito": "C",
+          "comentario": "Certo. Registrado o veículo, o órgão executivo de trânsito consulta o cadastro do RENAVAM e, para expedir o CRV, exige do proprietário a nota fiscal do fabricante ou revendedor, ou documento equivalente expedido por autoridade competente (art. 122, caput e I). O CRV pode ser expedido em meio físico ou digital, à escolha do proprietário (art. 121).",
+          "dispositivo": "CTB, art. 122, I"
+        },
+        {
+          "id": "a9-q12",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Quando se tratar de veículo importado por membro de missão diplomática, será exigido documento fornecido pelo Ministério das Relações Exteriores para a expedição do CRV.",
+          "gabarito": "C",
+          "comentario": "Certo. Para o veículo importado por membro de missão diplomática, de repartição consular de carreira ou de representação de organismo internacional (e seus integrantes), exige-se, para o CRV, documento fornecido pelo Ministério das Relações Exteriores (art. 122, II). A mesma exigência reaparece no novo CRV (art. 124, VI).",
+          "dispositivo": "CTB, art. 122, II"
+        },
+        {
+          "id": "a9-q42",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Registrado o veículo, expedir-se-á o Certificado de Registro de Veículo (CRV), em meio físico e/ou digital, à escolha do proprietário, de acordo com os modelos e especificações estabelecidos pelo Contran, com as características e condições de invulnerabilidade à falsificação e à adulteração.",
+          "gabarito": "C",
+          "comentario": "Passo a passo: o art. 121 manda expedir o Certificado de Registro de Veículo (CRV), em meio físico e/ou digital, à escolha do proprietário, de acordo com o modelo do Contran, com condições de invulnerabilidade à falsificação e à adulteração. O item repete o texto. CERTO. Não confunda com o CLA (licenciamento anual, art. 131).",
+          "dispositivo": "CTB, art. 121"
+        },
+        {
+          "id": "a9-p13",
+          "tipo": "me",
+          "fonte": {
+            "origem": "prova",
+            "texto": "DETRAN/AM 2022 · IBFC",
+            "conferido": true
+          },
+          "enunciado": "A Lei nº 9.503/97 estabelece o registro de veículos perante o órgão executivo de trânsito do Estado ou do Distrito Federal, no Município de domicílio ou residência de seu proprietário. Assinale a alternativa correta a respeito dos veículos sujeitos a registro.",
+          "opcoes": [
+            "Veículo automotor, elétrico, articulado, reboque ou semirreboque.",
+            "Veículo automotor, elétrico, veículo de tração animal.",
+            "Apenas veículo automotor e reboque.",
+            "Apenas veículo automotor."
+          ],
+          "gabarito": "A",
+          "comentario": "Passo a passo: o art. 120 manda registrar todo veículo automotor, elétrico, articulado, reboque ou semirreboque, perante o órgão executivo de trânsito do Estado ou do DF, no Município de domicílio ou residência do proprietário. Resposta A. A exceção é o veículo de uso bélico (art. 120, § 2º). Veículo de tração animal e de propulsão humana não se registram no Estado: o registro e o licenciamento deles seguem a legislação municipal (art. 129). A C e a D reduzem a lista.",
+          "dispositivo": "CTB, art. 120"
+        },
+        {
+          "id": "a9-p15",
+          "tipo": "me",
+          "fonte": {
+            "origem": "prova",
+            "texto": "DETRAN/SC 2011 · Ieses",
+            "conferido": true
+          },
+          "enunciado": "Assinale a alternativa correta:",
+          "opcoes": [
+            "Para a expedição do Certificado de Registro de Veículo o órgão executivo de trânsito consultará o cadastro do RENAVAM e exigirá do proprietário, dentre outros documentos, aquele fornecido pelo fabricante ou revendedor quando se tratar de veículo importado por membro de missões diplomáticas, de repartições consulares de carreira, de representações de organismos internacionais e de seus integrantes.",
+            "Para a expedição do Certificado de Registro de Veículo o órgão executivo de trânsito consultará o cadastro do RENAVAM e exigirá do proprietário, dentre outros documentos, nota fiscal fornecida pelo fabricante ou revendedor, ou documento equivalente expedido por autoridade competente.",
+            "Para a expedição do Certificado de Registro de Veículo o órgão executivo de trânsito consultará o cadastro do RENAVAM e exigirá do proprietário, dentre outros documentos, aquele fornecido pelo Ministério das Relações Internacionais, quando se tratar de veículo nacional ou importado por membro de missões diplomáticas, de repartições consulares de carreira, de representações de organismos internacionais e de seus integrantes.",
+            "Para a expedição do Certificado de Regularidade de Veículo o órgão executivo de trânsito consultará o cadastro do RENAVAM e exigirá do proprietário, dentre outros documentos, nota fiscal fornecida pelo fabricante ou revendedor, ou documento equivalente expedido por autoridade competente."
+          ],
+          "gabarito": "B",
+          "comentario": "Passo a passo: o art. 122 pede, para o Certificado de REGISTRO de Veículo, a consulta ao RENAVAM e, entre os documentos: (I) a nota fiscal do fabricante ou revendedor, ou documento equivalente de autoridade competente; (II) o documento fornecido pelo MINISTÉRIO DAS RELAÇÕES EXTERIORES, quando o veículo for importado por membro de missões diplomáticas, repartições consulares de carreira ou organismos internacionais. A B copia o inciso I. A A troca o emissor (fabricante em vez do MRE). A C inventa o \"Ministério das Relações Internacionais\" e diz \"nacional\". A D troca \"Registro\" por \"Regularidade\".",
+          "dispositivo": "CTB, art. 122"
+        }
+      ]
+    },
+    {
+      "id": "a9-b3",
+      "titulo": "Novo CRV: quando é obrigatório, prazos e documentos (arts. 123 e 124)",
+      "incidencia": "alta",
+      "lei": {
+        "artigo": "CTB, arts. 123 e 124",
+        "texto": "Art. 123. Será obrigatória a expedição de novo Certificado de Registro de Veículo quando:\n\nI - for transferida a propriedade;\n\nII - o proprietário mudar o Município de domicílio ou residência;\n\nIII - for alterada qualquer característica do veículo;\n\nIV - houver mudança de categoria.\n\n§ 1º No caso de transferência de propriedade, o prazo para o proprietário adotar as providências necessárias à efetivação da expedição do novo Certificado de Registro de Veículo é de trinta dias, sendo que nos demais casos as providências deverão ser imediatas.\n\n§ 2º No caso de transferência de domicílio ou residência no mesmo Município, o proprietário comunicará o novo endereço num prazo de trinta dias e aguardará o novo licenciamento para alterar o Certificado de Licenciamento Anual.\n\n§ 3º A expedição do novo certificado será comunicada ao órgão executivo de trânsito que expediu o anterior e ao RENAVAM.\n\n§ 4º A transferência de propriedade referida no inciso I do caput deste artigo poderá ser realizada integralmente por meio eletrônico pelo órgão máximo executivo de trânsito da União ou pelos órgãos executivos de trânsito dos Estados e do Distrito Federal, observadas as seguintes regras:\n\nI - no caso de transferência de propriedade realizada em meio eletrônico, o contrato de compra e venda de veículo deverá conter as assinaturas eletrônicas qualificadas ou avançadas, na forma da Lei nº 14.063, de 23 de setembro de 2020, e das normas regulamentares do Contran;\n\n[...]\n\nV - a vistoria de transferência da propriedade poderá ser realizada em formato eletrônico a critério do órgão executivo de trânsito dos Estados e do Distrito Federal.\n\nArt. 124. Para a expedição do novo Certificado de Registro de Veículo serão exigidos os seguintes documentos:\n\nI - Certificado de Registro de Veículo anterior;\n\nII - Certificado de Licenciamento Anual;\n\nIII - comprovante de transferência de propriedade, quando for o caso, conforme modelo e normas estabelecidas pelo CONTRAN;\n\nIV - Certificado de Segurança Veicular e de emissão de poluentes e ruído, quando houver adaptação ou alteração de características do veículo;\n\nV - comprovante de procedência e justificativa da propriedade dos componentes e agregados adaptados ou montados no veículo, quando houver alteração das características originais de fábrica;\n\nVI - autorização do Ministério das Relações Exteriores, no caso de veículo da categoria de missões diplomáticas, de repartições consulares de carreira, de representações de organismos internacionais e de seus integrantes;\n\nVII - certidão negativa de roubo ou furto de veículo, expedida no Município do registro anterior, que poderá ser substituída por informação do RENAVAM;\n\nVIII - comprovante de quitação de débitos relativos a tributos, encargos e multas de trânsito vinculados ao veículo, independentemente da responsabilidade pelas infrações cometidas;\n\n[...]\n\nX - comprovante relativo ao cumprimento do disposto no art. 98, quando houver alteração nas características originais do veículo que afetem a emissão de poluentes e ruído;\n\nXI - comprovante de aprovação de inspeção veicular e de poluentes e ruído, quando for o caso, conforme regulamentações do CONTRAN e do CONAMA.\n\nParágrafo único. Os veículos cuja transferência de propriedade seja resultado de apreensão ou de confisco por decisão judicial, leilão de veículo recolhido em depósito ou de doação a órgãos ou entidades da administração pública são dispensados do cumprimento do disposto no inciso VIII do caput deste artigo, e os débitos existentes devem ser cobrados do proprietário anterior."
+      },
+      "explicacao": "Esse é **o bloco mais cobrado da aula**, e foi **cobrado na PRF 2021**. O **novo CRV é obrigatório em quatro casos**: **(I) transferência de propriedade**, **(II) mudança de Município** de domicílio ou residência, **(III) alteração de qualquer característica** do veículo e **(IV) mudança de categoria**. Guarde **os quatro**: a banca monta item dizendo que a mudança de Município é “dispensável”, e **está errado**. **Prazos (§ 1º):** na **transferência de propriedade**, **30 dias**; **nos demais casos**, **providências imediatas**. Se o dono se **muda dentro do mesmo Município**, **comunica o novo endereço em 30 dias** e aguarda o **novo licenciamento** para alterar o **CLA** (§ 2º). A **transferência pode ser 100% eletrônica** (§ 4º), com **contrato de compra e venda assinado por assinatura eletrônica qualificada ou avançada**, e a **vistoria** também pode ser **eletrônica**, **a critério do órgão estadual**. No **art. 124**, os documentos: **CRV anterior**, **CLA**, **comprovante de transferência**, **certificado de segurança** e de emissões (se houver alteração), **comprovante de procedência dos componentes** adaptados, **autorização do MRE** (diplomáticos), **certidão negativa de roubo ou furto** (substituível por **informação do RENAVAM**) e, **ponto de prova**, **quitação de débitos de tributos, encargos e multas** **“independentemente da responsabilidade pelas infrações”**. **Exceção (par. único):** **apreensão ou confisco judicial**, **leilão de veículo recolhido a depósito** e **doação a órgãos públicos** **dispensam** a quitação; os **débitos são cobrados do proprietário anterior**.",
+      "resumo": [
+        "Novo CRV obrigatório: transferência de propriedade; mudança de Município; alteração de característica; mudança de categoria.",
+        "Prazo: 30 dias na transferência de propriedade; nos demais casos, providências imediatas.",
+        "Mudança de endereço no mesmo Município: comunicar em 30 dias e aguardar o novo licenciamento para alterar o CLA.",
+        "Expedição do novo certificado: comunicada ao órgão que expediu o anterior e ao RENAVAM.",
+        "Transferência pode ser integralmente eletrônica (assinatura eletrônica qualificada ou avançada); vistoria pode ser eletrônica.",
+        "Documentos: CRV anterior; CLA; comprovante de transferência; certificados de segurança e emissões (se houver alteração); procedência dos componentes; autorização do MRE; certidão negativa de roubo ou furto (ou RENAVAM); quitação de débitos.",
+        "Quitação independe de quem cometeu a infração; dispensada em apreensão ou confisco judicial, leilão de depósito e doação a órgão público (débitos cobrados do proprietário anterior)."
+      ],
+      "macete": "Novo CRV: VENDEU, MUDOU de município, ALTEROU o veículo, MUDOU de categoria. Prazo: 30 dias (venda), IMEDIATO (os outros).",
+      "pegadinhas": [
+        "Dizer que a mudança de Município dispensa novo CRV (é hipótese obrigatória).",
+        "Trocar 30 dias por 60 dias na transferência de propriedade.",
+        "Dizer que a mudança de endereço no mesmo Município exige novo CRV (basta comunicar em 30 dias).",
+        "Dizer que a quitação de débitos só alcança as infrações do atual proprietário (é independente da responsabilidade).",
+        "Exigir quitação de débitos no veículo adquirido por leilão de depósito ou por confisco judicial (é dispensada).",
+        "Dizer que a transferência de propriedade eletrônica exige reconhecimento de firma por tabelião (a lei prevê assinatura eletrônica qualificada ou avançada)."
+      ],
+      "questoes": [
+        {
+          "id": "a9-p11",
+          "tipo": "me",
+          "fonte": {
+            "origem": "prova",
+            "texto": "PRF 2009 · Funrio",
+            "conferido": true
+          },
+          "enunciado": "O Certificado de Registro de Veículo (CRV) é documento obrigatório para proprietários de veículos automotores. A expedição de novo CRV deverá ser imediata quando",
+          "opcoes": [
+            "ocorrer mudança de endereço no mesmo município.",
+            "se alterar qualquer característica do veículo.",
+            "houver transferência de propriedade.",
+            "se extraviar nota fiscal fornecida pelo fabricante.",
+            "da quitação de multas de trânsito."
+          ],
+          "gabarito": "B",
+          "comentario": "Novo CRV é obrigatório na transferência de propriedade, na mudança de município de domicílio ou residência, na alteração de característica do veículo e na mudança de categoria. Na transferência, o proprietário tem 30 dias para as providências; nos demais casos, as providências são imediatas (art. 123, § 1º). Por isso a alteração de característica é o caso de expedição imediata.",
+          "dispositivo": "CTB, art. 123, III e § 1º"
+        },
+        {
+          "id": "a9-p02",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "prova",
+            "texto": "PRF 2021 · Cebraspe",
+            "conferido": true
+          },
+          "enunciado": "A emissão de Certificado de Registro e Licenciamento de Veículo em meio digital (CRLV-e), no qual constam o Certificado de Registro de Veículo (CRV) e o Certificado de Licenciamento Anual (CLA), é obrigatória se houver transferência de propriedade, sendo dispensável em caso de mudança de município de residência do proprietário.",
+          "gabarito": "E",
+          "comentario": "O art. 123 torna obrigatório o novo CRV tanto na transferência de propriedade (inciso I) quanto na mudança de Município de domicílio ou residência (inciso II).",
+          "dispositivo": "CTB, art. 123, I e II"
+        },
+        {
+          "id": "a9-p03",
+          "tipo": "me",
+          "fonte": {
+            "origem": "prova",
+            "texto": "Detran-AM 2022 · IBFC",
+            "conferido": true
+          },
+          "enunciado": "Torna-se obrigatória a expedição de novo Certificado de Registro de Veículo quando:",
+          "opcoes": [
+            "o proprietário mudar o Município de domicílio.",
+            "for transferida a detenção.",
+            "este tiver sido apreendido.",
+            "for transferida a posse."
+          ],
+          "gabarito": "A",
+          "comentario": "Art. 123, II: mudança do Município de domicílio ou residência do proprietário. Detenção, apreensão e posse não constam do rol.",
+          "dispositivo": "CTB, art. 123"
+        },
+        {
+          "id": "a9-p04",
+          "tipo": "me",
+          "fonte": {
+            "origem": "prova",
+            "texto": "Detran-DF 2022 · IBFC",
+            "conferido": true
+          },
+          "enunciado": "Sobre o registro de veículos, previsto no CTB, assinale a alternativa correta.",
+          "opcoes": [
+            "Todo veículo automotor, elétrico, articulado, reboque, semirreboque ou bélico, deve ser registrado perante o órgão executivo de trânsito do Estado ou do Distrito Federal, no Município de domicílio ou residência de seu proprietário.",
+            "Será obrigatória a expedição de novo CRV quando for transferida sua propriedade, sendo de 60 dias o prazo para o proprietário adotar as providências necessárias.",
+            "Será obrigatória a expedição de novo CRV quando o proprietário transferir seu domicílio ou residência no mesmo município.",
+            "Será obrigatória a expedição de novo CRV quando for alterada qualquer característica do veículo, devendo o proprietário adotar imediatamente as providências necessárias à efetivação da expedição do novo CRV."
+          ],
+          "gabarito": "D",
+          "comentario": "Art. 123, III e § 1º: na alteração de característica, as providências devem ser imediatas. A primeira alternativa inclui o veículo bélico (excluído pelo art. 120, § 2º); a segunda troca 30 por 60 dias; a terceira trata de mudança no mesmo Município (basta comunicar o novo endereço).",
+          "dispositivo": "CTB, arts. 120, 123"
+        },
+        {
+          "id": "a9-p05",
+          "tipo": "me",
+          "fonte": {
+            "origem": "prova",
+            "texto": "Detran-DF 2010 · Quadrix",
+            "conferido": true
+          },
+          "enunciado": "No caso de transferência de propriedade, o prazo para o proprietário adotar as providências necessárias à efetivação da expedição do novo Certificado de Registro de Veículos é de:",
+          "opcoes": [
+            "120 dias.",
+            "90 dias.",
+            "60 dias.",
+            "30 dias.",
+            "15 dias."
+          ],
+          "gabarito": "D",
+          "comentario": "Alternativa D. Na transferência de propriedade, o proprietário tem 30 dias para tomar as providências necessárias à expedição do novo CRV (art. 123, § 1º). Nos demais casos que exigem novo CRV (mudança de Município, alteração de característica do veículo e mudança de categoria), as providências devem ser imediatas. Trinta dias também é o prazo para comunicar o novo endereço, quando a mudança é dentro do mesmo Município (§ 2º).",
+          "dispositivo": "CTB, art. 123, § 1º"
+        },
+        {
+          "id": "a9-q13",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "No caso de transferência de domicílio ou residência no mesmo Município, o proprietário comunicará o novo endereço num prazo de trinta dias e aguardará o novo licenciamento para alterar o Certificado de Licenciamento Anual.",
+          "gabarito": "C",
+          "comentario": "Certo. Na mudança de domicílio ou residência dentro do mesmo Município, o proprietário comunica o novo endereço em 30 dias e aguarda o novo licenciamento para alterar o Certificado de Licenciamento Anual (art. 123, § 2º). Se mudar de Município, a regra é outra: novo CRV, com providências imediatas (art. 123, II e § 1º).",
+          "dispositivo": "CTB, art. 123, § 2º"
+        },
+        {
+          "id": "a9-q14",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "A transferência de propriedade poderá ser realizada integralmente por meio eletrônico, devendo o contrato de compra e venda conter assinaturas eletrônicas qualificadas ou avançadas.",
+          "gabarito": "C",
+          "comentario": "Certo. A transferência de propriedade pode ser feita integralmente por meio eletrônico, pelo órgão máximo executivo de trânsito da União ou pelos órgãos estaduais e do DF, e o contrato de compra e venda deve ter assinaturas eletrônicas qualificadas ou avançadas, nos termos da Lei 14.063/2020 e das normas do Contran (art. 123, § 4º, I, incluído pela Lei 14.071/2020). O requisito cobrado é a assinatura eletrônica qualificada ou avançada.",
+          "dispositivo": "CTB, art. 123, § 4º, I"
+        },
+        {
+          "id": "a9-q15",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "A vistoria de transferência da propriedade poderá ser realizada em formato eletrônico a critério do órgão executivo de trânsito dos Municípios e do Distrito Federal.",
+          "gabarito": "E",
+          "comentario": "Errado. O item trocou “dos Estados” por “dos Municípios”; o correto é “dos Estados”. A vistoria de transferência de propriedade pode ser feita em formato eletrônico, a critério do órgão executivo de trânsito dos Estados e do DF (art. 123, § 4º, V). Quem decide é o órgão estadual ou distrital.",
+          "dispositivo": "CTB, art. 123, § 4º, V"
+        },
+        {
+          "id": "a9-q16",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Para a expedição do novo CRV, a certidão negativa de roubo ou furto de veículo, expedida no Município do registro anterior, poderá ser substituída por informação do RENAVAM.",
+          "gabarito": "C",
+          "comentario": "Certo. Entre os documentos exigidos para o novo CRV está a certidão negativa de roubo ou furto de veículo, expedida no Município do registro anterior, que pode ser substituída por informação do RENAVAM (art. 124, VII). A lista também inclui o CRV anterior e o Certificado de Licenciamento Anual (incisos I e II).",
+          "dispositivo": "CTB, art. 124, VII"
+        },
+        {
+          "id": "a9-q17",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Para a expedição do novo CRV, exige-se comprovante de quitação de débitos relativos a tributos, encargos e multas de trânsito vinculados ao veículo, independentemente da responsabilidade pelas infrações cometidas.",
+          "gabarito": "C",
+          "comentario": "Certo. Para o novo CRV exige-se o comprovante de quitação de débitos relativos a tributos, encargos e multas de trânsito vinculados ao veículo, independentemente da responsabilidade pelas infrações cometidas (art. 124, VIII). A dívida acompanha o veículo e não a pessoa: o art. 128 repete a ideia, e sem quitar débitos fiscais e multas de trânsito e ambientais vinculadas ao veículo, não sai novo CRV.",
+          "dispositivo": "CTB, art. 124, VIII"
+        },
+        {
+          "id": "a9-q18",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Os veículos cuja transferência de propriedade seja resultado de apreensão ou confisco por decisão judicial, de leilão de veículo recolhido em depósito ou de doação a órgãos da administração pública são dispensados da comprovação de quitação de débitos, os quais serão cobrados do proprietário anterior.",
+          "gabarito": "C",
+          "comentario": "Certo. A transferência por apreensão ou confisco por decisão judicial, leilão de veículo recolhido em depósito ou doação a órgãos ou entidades da administração pública dispensa o comprovante de quitação de débitos (art. 124, parágrafo único, em relação ao inciso VIII); os débitos, nesses casos, são cobrados do proprietário anterior. É a exceção à regra de que os débitos acompanham o veículo.",
+          "dispositivo": "CTB, art. 124, parágrafo único"
+        },
+        {
+          "id": "a9-q43",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Será obrigatória a expedição de novo Certificado de Registro de Veículo quando for transferida a propriedade, o proprietário mudar de domicílio ou residência, for alterada qualquer característica do veículo e houver mudança de categoria, devendo as providências ser adotadas em trinta dias no primeiro caso e imediatamente nos demais.",
+          "gabarito": "E",
+          "comentario": "Passo a passo: o art. 123, II, exige novo CRV quando o proprietário mudar o MUNICÍPIO de domicílio ou residência. O item diz apenas \"mudar de domicílio ou residência\", o que alcançaria mudança dentro do mesmo município, que não gera novo CRV: nesse caso (§ 2º) o proprietário só comunica o novo endereço em 30 dias e aguarda o novo licenciamento. Item ERRADO. Pegadinha da banca: omitir a palavra \"Município\". O prazo de 30 dias é só para a transferência de propriedade; nos demais casos, as providências são imediatas.",
+          "dispositivo": "CTB, art. 123, caput e § 1º",
+          "soSimulado": true
+        },
+        {
+          "id": "a9-q50",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Ao ser transferida a propriedade do veículo, o CRV acompanha o veículo, segundo a regra de que o acessório segue o principal.",
+          "gabarito": "E",
+          "comentario": "Passo a passo: o CRV não \"acompanha\" o veículo. Quando a propriedade é transferida, o art. 123, I, torna obrigatória a expedição de NOVO Certificado de Registro de Veículo, pois ele registra quem é o proprietário. Os outros casos de novo CRV são: mudança de Município de domicílio ou residência, alteração de qualquer característica do veículo e mudança de categoria. ERRADO.",
+          "dispositivo": "CTB, art. 123, I",
+          "soSimulado": true
+        },
+        {
+          "id": "a9-p14",
+          "tipo": "me",
+          "fonte": {
+            "origem": "prova",
+            "texto": "Pref. de Jaboatão dos Guararapes 2003 · IAUPE",
+            "conferido": true
+          },
+          "enunciado": "Qual das alternativas abaixo NÃO se aplica quando da expedição de novo Certificado de Registro de Veículo?",
+          "opcoes": [
+            "Certificado de Registro de Veículo anterior.",
+            "Certificado de Licenciamento Anual.",
+            "Comprovante de transferência de propriedade, quando for o caso, conforme modelo e normas estabelecidas pelo CONTRAN.",
+            "Certidão negativa de roubo ou furto de veículo, expedida no município do registro, que poderá ser substituída por informação do CONTRAN.",
+            "Comprovante de quitação de débitos relativos a tributos, encargos e multas de trânsito vinculados ao veículo, independentemente da responsabilidade pelas infrações cometidas."
+          ],
+          "gabarito": "D",
+          "comentario": "Passo a passo: o art. 124 lista os documentos para o novo CRV: o CRV anterior, o Certificado de Licenciamento Anual, o comprovante de transferência de propriedade (quando for o caso), a certidão negativa de roubo ou furto (que pode ser substituída por informação do RENAVAM) e o comprovante de quitação de débitos relativos a tributos, encargos e multas de trânsito vinculados ao veículo, independentemente da responsabilidade pelas infrações. A D troca RENAVAM por CONTRAN: é a única que não se aplica. Pegadinha da banca: trocar o órgão ou o cadastro por outro parecido.",
+          "dispositivo": "CTB, art. 124"
+        },
+        {
+          "id": "a9-p16",
+          "tipo": "me",
+          "fonte": {
+            "origem": "prova",
+            "texto": "TRE/AC 2005 · FCC",
+            "conferido": true
+          },
+          "enunciado": "No caso de transferência de domicílio ou residência no mesmo Município, o proprietário do veículo comunicará o novo endereço ao órgão executivo de trânsito num prazo máximo de",
+          "opcoes": [
+            "15 dias.",
+            "20 dias.",
+            "30 dias.",
+            "45 dias.",
+            "60 dias."
+          ],
+          "gabarito": "C",
+          "comentario": "Passo a passo: o art. 123, § 2º, diz que, no caso de transferência de domicílio ou residência no mesmo Município, o proprietário comunicará o novo endereço num prazo de trinta dias e aguardará o novo licenciamento para alterar o Certificado de Licenciamento Anual. Resposta C. Macete: 30 dias para tudo no art. 123 (transferência de propriedade e endereço no mesmo Município).",
+          "dispositivo": "CTB, art. 123, § 2º"
+        },
+        {
+          "id": "a9-p17",
+          "tipo": "me",
+          "fonte": {
+            "origem": "prova",
+            "texto": "TRF 2004 · FCC",
+            "conferido": true
+          },
+          "enunciado": "Um proprietário de veículo mudou de endereço, no mesmo Município, e pretende regularizar a situação do cadastro de seu veículo. Para tanto, ele deve comunicar ao Detran o novo endereço no prazo máximo de",
+          "opcoes": [
+            "10 dias.",
+            "20 dias.",
+            "30 dias.",
+            "45 dias.",
+            "60 dias."
+          ],
+          "gabarito": "C",
+          "comentario": "Passo a passo: é o mesmo caso do art. 123, § 2º: mudança de endereço no mesmo Município, comunicação em 30 dias, aguardando o novo licenciamento para alterar o Certificado de Licenciamento Anual. Resposta C.",
+          "dispositivo": "CTB, art. 123, § 2º"
+        },
+        {
+          "id": "a9-p18",
+          "tipo": "me",
+          "fonte": {
+            "origem": "prova",
+            "texto": "TRE/PI 2002 · FCC",
+            "conferido": true
+          },
+          "enunciado": "A atualização do endereço de um proprietário de veículo que muda de residência de um Estado para outro deve ser feita em até trinta dias. A responsabilidade por essa atualização é",
+          "opcoes": [
+            "do Detran do Estado de origem.",
+            "do próprio proprietário.",
+            "do Detran do Estado de destino.",
+            "da Prefeitura de origem.",
+            "da Prefeitura de destino."
+          ],
+          "gabarito": "B",
+          "comentario": "Passo a passo: quando o proprietário muda de Município (ou de Estado), o art. 123, II, torna obrigatório um novo CRV, e a responsabilidade de pedir a atualização é DO PROPRIETÁRIO, em 30 dias. Deixar de efetuar o registro nesse prazo é infração média (art. 233), com retenção do veículo para regularização. Resposta B. Nem o Detran de origem, nem o de destino, nem as prefeituras fazem isso por conta própria.",
+          "dispositivo": "CTB, art. 123, II e § 1º"
+        }
+      ]
+    },
+    {
+      "id": "a9-b4",
+      "titulo": "RENAVAM, baixa do registro, débitos e registros especiais (arts. 125 a 129-B)",
+      "incidencia": "media",
+      "lei": {
+        "artigo": "CTB, arts. 125 a 129-B",
+        "texto": "Art. 125. As informações sobre o chassi, o monobloco, os agregados e as características originais do veículo deverão ser prestadas ao RENAVAM:\n\nI - pelo fabricante ou montadora, antes da comercialização, no caso de veículo nacional;\n\nII - pelo órgão alfandegário, no caso de veículo importado por pessoa física;\n\nIII - pelo importador, no caso de veículo importado por pessoa jurídica.\n\nParágrafo único. As informações recebidas pelo RENAVAM serão repassadas ao órgão executivo de trânsito responsável pelo registro, devendo este comunicar ao RENAVAM, tão logo seja o veículo registrado.\n\nArt. 126. O proprietário de veículo irrecuperável, ou destinado à desmontagem, deverá requerer a baixa do registro, no prazo e forma estabelecidos pelo Contran, vedada a remontagem do veículo sobre o mesmo chassi de forma a manter o registro anterior.\n\n§ 1º A obrigação de que trata este artigo é da companhia seguradora ou do adquirente do veículo destinado à desmontagem, quando estes sucederem ao proprietário.\n\n§ 2º A existência de débitos fiscais ou de multas de trânsito e ambientais vinculadas ao veículo não impede a baixa do registro.\n\nArt. 127. O órgão executivo de trânsito competente só efetuará a baixa do registro após prévia consulta ao cadastro do RENAVAM.\n\nParágrafo único. Efetuada a baixa do registro, deverá ser esta comunicada, de imediato, ao RENAVAM.\n\nArt. 128. Não será expedido novo Certificado de Registro de Veículo enquanto houver débitos fiscais e de multas de trânsito e ambientais, vinculadas ao veículo, independentemente da responsabilidade pelas infrações cometidas.\n\nArt. 129. O registro e o licenciamento dos veículos de propulsão humana e dos veículos de tração animal obedecerão à regulamentação estabelecida em legislação municipal do domicílio ou residência de seus proprietários.\n\nArt. 129-A. O registro dos tratores e demais aparelhos automotores destinados a puxar ou a arrastar maquinaria agrícola ou a executar trabalhos agrícolas será efetuado, sem ônus, pelo Ministério da Agricultura e Pecuária, diretamente ou mediante convênio.\n\nArt. 129-B. O registro de contratos de garantias de alienação fiduciária em operações financeiras, consórcio, arrendamento mercantil, reserva de domínio ou penhor será realizado nos órgãos ou entidades executivos de trânsito dos Estados e do Distrito Federal, em observância ao disposto no § 1º do art. 1.361 da Lei nº 10.406, de 10 de janeiro de 2002 (Código Civil), e na Lei nº 13.709, de 14 de agosto de 2018 (Lei Geral de Proteção de Dados Pessoais).\n\nParágrafo único. O registro previsto no caput deste artigo será executado por empresas registradoras de contrato especializadas, na modalidade de credenciamento pelos órgãos executivos de trânsito dos Estados e do Distrito Federal, observado o disposto no inciso III do parágrafo único do art. 79 da Lei nº 14.133, de 1º de abril de 2021."
+      },
+      "explicacao": "Esse bloco é a **vida e a morte do cadastro**. **Entrada no RENAVAM (art. 125):** quem informa **chassi, monobloco, agregados e características originais** depende da origem: **veículo nacional**: **o fabricante ou montadora, antes de comercializar**; **importado por pessoa física**: **o órgão alfandegário**; **importado por pessoa jurídica**: **o próprio importador**. A pegadinha mais comum é **trocar essas duas últimas**. **Baixa do registro (arts. 126 e 127):** o dono de **veículo irrecuperável ou destinado à desmontagem** **deve requerer a baixa**, e **é vedado remontar** o veículo **sobre o mesmo chassi** para **manter o registro anterior**. A obrigação passa à **seguradora ou ao adquirente** do veículo para desmontagem quando eles sucedem o proprietário. **Ponto de prova:** **débitos e multas NÃO impedem a baixa** (§ 2º). Mas, **para emitir novo CRV**, **os débitos IMPEDEM** (art. 128): **baixar é livre, transferir exige quitação**. O órgão **só dá a baixa depois de consultar o RENAVAM** e **comunica de imediato** o RENAVAM. **Registros especiais:** **bicicleta e tração animal**: **legislação municipal** (art. 129); **tratores e máquinas agrícolas**: **Ministério da Agricultura e Pecuária**, **sem ônus** (art. 129-A); **contratos de garantia** (alienação fiduciária, consórcio, leasing, reserva de domínio, penhor): **órgãos executivos de trânsito dos Estados e do DF**, executado por **empresas registradoras credenciadas** (art. 129-B).",
+      "resumo": [
+        "Informações ao RENAVAM: fabricante ou montadora (nacional, antes de comercializar); órgão alfandegário (importado por pessoa física); importador (importado por pessoa jurídica).",
+        "Veículo irrecuperável ou destinado à desmontagem: baixa do registro; vedada a remontagem sobre o mesmo chassi para manter o registro.",
+        "A obrigação da baixa passa à seguradora ou ao adquirente que suceder o proprietário.",
+        "Débitos e multas não impedem a baixa do registro.",
+        "Débitos e multas impedem a expedição de novo CRV (art. 128).",
+        "Baixa: só após consulta ao RENAVAM e comunicação imediata a ele.",
+        "Propulsão humana e tração animal: registro e licenciamento por legislação municipal.",
+        "Tratores agrícolas: registro sem ônus pelo Ministério da Agricultura e Pecuária.",
+        "Contratos de garantia: registrados nos órgãos de trânsito estaduais e do DF, por empresas registradoras credenciadas."
+      ],
+      "macete": "BAIXAR com dívida: PODE. TRANSFERIR com dívida: NÃO. Importado: pessoa FÍSICA = ALFÂNDEGA; pessoa JURÍDICA = IMPORTADOR.",
+      "pegadinhas": [
+        "Dizer que débitos de multas impedem a baixa do registro (§ 2º do art. 126 diz o contrário).",
+        "Trocar quem informa o RENAVAM: o importador (pessoa jurídica) e o órgão alfandegário (pessoa física).",
+        "Dizer que o proprietário pode remontar o veículo sobre o mesmo chassi e manter o registro.",
+        "Atribuir à prefeitura o registro de tratores agrícolas (é do Ministério da Agricultura e Pecuária).",
+        "Dizer que o registro de bicicletas e tração animal é feito pelo Detran.",
+        "Dizer que o registro de contratos de garantia é feito em cartório de imóveis."
+      ],
+      "questoes": [
+        {
+          "id": "a9-p06",
+          "tipo": "me",
+          "fonte": {
+            "origem": "prova",
+            "texto": "Detran-DF 2022 · IBFC",
+            "conferido": true
+          },
+          "enunciado": "Sobre o registro de veículos, previsto no CTB, analise as afirmativas a seguir.\nI. As informações sobre o chassi, o monobloco, os agregados e as características originais do veículo deverão ser prestadas ao RENAVAM pelo órgão alfandegário, no caso de veículo importado por pessoa jurídica.\nII. Caso um veículo cuja transferência de propriedade seja resultado de apreensão ou de confisco por decisão judicial, será dispensada a comprovação de quitação de débitos relativos a tributos, encargos e multas de trânsito vinculados a este veículo para expedição de novo Certificado de Registro de Veículo.\nIII. O proprietário de veículo irrecuperável, ou destinado à desmontagem que de forma segura e exitosa promover a remontagem do veículo sobre o mesmo chassi poderá manter o registro anterior no Contran.\nIV. A existência de débitos fiscais ou de multas de trânsito e ambientais vinculadas ao veículo irrecuperável ou destinado à desmontagem não impede a baixa do registro.\nEstão corretas as afirmativas:",
+          "opcoes": [
+            "I e II apenas.",
+            "I e IV apenas.",
+            "II e IV apenas.",
+            "I, II e IV apenas."
+          ],
+          "gabarito": "C",
+          "comentario": "II reproduz o art. 124, parágrafo único, e IV o art. 126, § 2º. O item I está errado: para veículo importado por pessoa jurídica, quem informa é o importador (art. 125, III). O item III está errado: o art. 126 veda a remontagem sobre o mesmo chassi para manter o registro anterior.",
+          "dispositivo": "CTB, arts. 124, parágrafo único, 125, 126"
+        },
+        {
+          "id": "a9-q19",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "As informações sobre o chassi, o monobloco, os agregados e as características originais do veículo nacional deverão ser prestadas ao RENAVAM pelo fabricante ou montadora, antes da comercialização.",
+          "gabarito": "C",
+          "comentario": "Certo. As informações sobre chassi, monobloco, agregados e características originais do veículo nacional são prestadas ao RENAVAM pelo fabricante ou montadora, antes da comercialização (art. 125, I). No veículo importado, quem informa é o órgão alfandegário (importação por pessoa física) ou o importador (pessoa jurídica) (incisos II e III).",
+          "dispositivo": "CTB, art. 125, I"
+        },
+        {
+          "id": "a9-q20",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "No caso de veículo importado por pessoa física, as informações sobre o chassi e as características originais serão prestadas ao RENAVAM pelo importador.",
+          "gabarito": "E",
+          "comentario": "No caso de pessoa física, quem presta as informações é o órgão alfandegário; o importador é quem presta quando se trata de pessoa jurídica (art. 125, II e III).",
+          "dispositivo": "CTB, art. 125, II e III"
+        },
+        {
+          "id": "a9-q21",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O proprietário de veículo irrecuperável ou destinado à desmontagem deverá requerer a baixa do registro, sendo vedada a remontagem do veículo sobre o mesmo chassi de forma a manter o registro anterior.",
+          "gabarito": "C",
+          "comentario": "Certo. O proprietário de veículo irrecuperável ou destinado à desmontagem deve requerer a baixa do registro, no prazo e forma estabelecidos pelo Contran, sendo vedada a remontagem do veículo sobre o mesmo chassi de forma a manter o registro anterior (art. 126, caput). Débitos fiscais ou multas de trânsito e ambientais vinculadas ao veículo não impedem a baixa do registro (§ 2º).",
+          "dispositivo": "CTB, art. 126"
+        },
+        {
+          "id": "a9-q22",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "A obrigação de requerer a baixa do registro é da companhia seguradora ou do adquirente do veículo destinado à desmontagem, quando estes sucederem ao proprietário.",
+          "gabarito": "C",
+          "comentario": "Certo. A obrigação de requerer a baixa do registro é da companhia seguradora ou do adquirente do veículo destinado à desmontagem, quando eles sucedem ao proprietário (art. 126, § 1º). A regra é do proprietário e passa à seguradora ou ao adquirente quando eles o sucedem.",
+          "dispositivo": "CTB, art. 126, § 1º"
+        },
+        {
+          "id": "a9-q23",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "A existência de débitos fiscais ou de multas de trânsito e ambientais vinculadas ao veículo impede a baixa do registro.",
+          "gabarito": "E",
+          "comentario": "O § 2º do art. 126 diz que esses débitos não impedem a baixa do registro.",
+          "dispositivo": "CTB, art. 126, § 2º"
+        },
+        {
+          "id": "a9-q24",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Não será expedido novo Certificado de Registro de Veículo enquanto houver débitos fiscais e de multas de trânsito e ambientais vinculadas ao veículo, independentemente da responsabilidade pelas infrações cometidas.",
+          "gabarito": "C",
+          "comentario": "Certo. Não se expede novo CRV enquanto houver débitos fiscais e multas de trânsito e ambientais vinculadas ao veículo, independentemente da responsabilidade pelas infrações cometidas (art. 128). Contraste importante: para a baixa do registro, a existência de débitos não impede (art. 126, § 2º); para o novo CRV, impede.",
+          "dispositivo": "CTB, art. 128"
+        },
+        {
+          "id": "a9-q25",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O órgão executivo de trânsito competente só efetuará a baixa do registro após prévia consulta ao cadastro do RENAVAM, devendo comunicar a baixa de imediato ao RENAVAM.",
+          "gabarito": "C",
+          "comentario": "Certo. O órgão executivo de trânsito competente só baixa o registro depois de consultar previamente o cadastro do RENAVAM, e deve comunicar a baixa de imediato ao RENAVAM (art. 127 e parágrafo único). São duas etapas: consultar antes e comunicar de imediato depois.",
+          "dispositivo": "CTB, art. 127"
+        },
+        {
+          "id": "a9-q26",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O registro e o licenciamento dos veículos de propulsão humana e de tração animal obedecerão à regulamentação estabelecida em legislação municipal do domicílio ou residência de seus proprietários.",
+          "gabarito": "C",
+          "comentario": "Certo. O registro e o licenciamento dos veículos de propulsão humana e de tração animal seguem a legislação municipal do domicílio ou residência dos proprietários (art. 129). Isso combina com a competência dos Municípios de registrar e licenciar esses veículos (art. 24, XVII).",
+          "dispositivo": "CTB, art. 129"
+        },
+        {
+          "id": "a9-q27",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O registro dos tratores e demais aparelhos automotores destinados a trabalhos agrícolas será efetuado, sem ônus, pelo Ministério da Agricultura e Pecuária, diretamente ou mediante convênio.",
+          "gabarito": "C",
+          "comentario": "Certo. O registro dos tratores e demais aparelhos automotores destinados a puxar ou arrastar maquinaria agrícola ou a executar trabalhos agrícolas é feito, sem ônus, pelo Ministério da Agricultura e Pecuária, diretamente ou por convênio (art. 129-A). Atenção ao “sem ônus”: o registro é gratuito.",
+          "dispositivo": "CTB, art. 129-A"
+        },
+        {
+          "id": "a9-q28",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O registro de contratos de garantias de alienação fiduciária em operações financeiras será realizado nos órgãos ou entidades executivos de trânsito dos Municípios e do Distrito Federal.",
+          "gabarito": "E",
+          "comentario": "Errado. O item trocou “dos Estados” por “dos Municípios”; o correto é “dos Estados”. O registro de contratos de garantias de alienação fiduciária em operações financeiras, consórcio, arrendamento mercantil, reserva de domínio ou penhor é feito nos órgãos ou entidades executivos de trânsito dos Estados e do DF (art. 129-B, caput). O parágrafo único diz que o registro é executado por empresas registradoras de contrato credenciadas pelos órgãos executivos de trânsito dos Estados e do DF.",
+          "dispositivo": "CTB, art. 129-B"
+        }
+      ]
+    },
+    {
+      "id": "a9-b5",
+      "titulo": "Licenciamento anual e o que o condiciona (arts. 130 e 131)",
+      "incidencia": "alta",
+      "lei": {
+        "artigo": "CTB, arts. 130 e 131",
+        "texto": "Art. 130. Todo veículo automotor, articulado, reboque ou semirreboque, para transitar na via, deverá ser licenciado anualmente pelo órgão executivo de trânsito do Estado, ou do Distrito Federal, onde estiver registrado o veículo.\n\n§ 1º O disposto neste artigo não se aplica a veículo de uso bélico.\n\n§ 2º No caso de transferência de residência ou domicílio, é válido, durante o exercício, o licenciamento de origem.\n\nArt. 131. O Certificado de Licenciamento Anual será expedido ao veículo licenciado, vinculado ao Certificado de Registro de Veículo, em meio físico e/ou digital, à escolha do proprietário, de acordo com o modelo e com as especificações estabelecidos pelo Contran.\n\n§ 1º O primeiro licenciamento será feito simultaneamente ao registro.\n\n§ 2º O veículo somente será considerado licenciado estando quitados os débitos relativos a tributos, encargos e multas de trânsito e ambientais, vinculados ao veículo, independentemente da responsabilidade pelas infrações cometidas.\n\n§ 3º Ao licenciar o veículo, o proprietário deverá comprovar sua aprovação nas inspeções de segurança veicular e de controle de emissões de gases poluentes e de ruído, conforme disposto no art. 104.\n\n§ 4º As informações referentes às campanhas de chamamento de consumidores para substituição ou reparo de veículos realizadas a partir de 1º de outubro de 2019 e não atendidas no prazo de 1 (um) ano, contado da data de sua comunicação, deverão constar do Certificado de Licenciamento Anual.\n\n§ 5º Após a inclusão das informações de que trata o § 4º deste artigo no Certificado de Licenciamento Anual, o veículo somente será licenciado mediante comprovação do atendimento às campanhas de chamamento de consumidores para substituição ou reparo de veículos.\n\n§ 6º O Contran regulamentará a inserção dos dados no Certificado de Licenciamento Anual referentes às campanhas de chamamento de consumidores para substituição ou reparo de veículos realizadas antes da data prevista no § 4º deste artigo.\n\n§ 7º O Contran, excepcionalmente, poderá prorrogar a exigência do disposto no § 5º deste artigo diante da comprovada falta de peças ou da necessidade de escalonamento para o atendimento ao chamamento dos consumidores, avaliadas as questões de segurança viária."
+      },
+      "explicacao": "O **licenciamento** é **a autorização anual para o veículo circular**. **Art. 130:** **todo veículo automotor, articulado, reboque ou semirreboque** **precisa ser licenciado anualmente**, **pelo órgão executivo de trânsito do Estado ou DF onde está registrado**. **Uso bélico** fica fora. Se o dono muda de residência ou domicílio, **vale durante o exercício o licenciamento de origem**. Note que **reboque e semirreboque também são licenciados** (a banca já colocou um item dizendo o contrário). **Art. 131:** o **CLA (Certificado de Licenciamento Anual)** é **vinculado ao CRV**, em **meio físico e/ou digital** à escolha do proprietário, e **o primeiro licenciamento é feito junto com o registro**. As **três condições** do licenciamento: **(1) quitação de tributos, encargos e multas de trânsito e ambientais** vinculados ao veículo, **independentemente de quem cometeu a infração** (§ 2º), **(2) aprovação nas inspeções** de segurança e de emissões, **na forma do art. 104** (§ 3º), e **(3) atendimento às campanhas de chamamento (recall)** **não atendidas em 1 ano**, para as campanhas feitas **a partir de 1º/10/2019** (§§ 4º e 5º). O **CONTRAN pode prorrogar** a exigência do recall **excepcionalmente**, por **falta de peças** ou **necessidade de escalonamento** (§ 7º). **Detalhe:** o **“débito” que impede o licenciamento é do veículo**, e **não da pessoa**: por isso, quem compra um veículo **com IPVA atrasado** precisa quitar antes de licenciar.",
+      "resumo": [
+        "Licenciamento anual: órgão executivo de trânsito do Estado ou DF onde o veículo está registrado; vale para automotor, articulado, reboque e semirreboque.",
+        "Uso bélico: não se aplica.",
+        "Mudança de residência ou domicílio: vale, no exercício, o licenciamento de origem.",
+        "CLA: vinculado ao CRV; físico e/ou digital, à escolha do proprietário; primeiro licenciamento junto com o registro.",
+        "Licenciado só com débitos quitados (tributos, encargos e multas de trânsito e ambientais), independentemente de quem cometeu a infração.",
+        "Exige aprovação nas inspeções de segurança e de emissões (art. 104).",
+        "Recall (campanhas a partir de 1º/10/2019) não atendido em 1 ano: consta do CLA e condiciona o licenciamento; CONTRAN pode prorrogar por falta de peças."
+      ],
+      "macete": "Licenciamento = QUITA (débitos do veículo) + INSPEÇÃO (art. 104) + RECALL atendido. Reboque também licencia; só o BÉLICO escapa.",
+      "pegadinhas": [
+        "Dizer que reboque e semirreboque são dispensados do licenciamento anual.",
+        "Dizer que os débitos só impedem o licenciamento se forem do atual proprietário.",
+        "Dizer que o primeiro licenciamento é feito em momento posterior ao registro.",
+        "Inverter a regra do recall: informações de campanhas ATENDIDAS no prazo de 1 ano entrarem no CLA (a lei fala nas NÃO atendidas).",
+        "Dizer que a mudança de domicílio invalida o licenciamento de origem no exercício.",
+        "Dizer que o CLA só pode ser em meio físico."
+      ],
+      "questoes": [
+        {
+          "id": "a9-p07",
+          "tipo": "me",
+          "fonte": {
+            "origem": "prova",
+            "texto": "Detran-AM 2022 · IBFC",
+            "conferido": true
+          },
+          "enunciado": "Todo veículo automotor, para transitar na via, deverá ser licenciado anualmente pelo órgão executivo de trânsito do Estado, ou do Distrito Federal, onde estiver registrado o veículo. Sobre o licenciamento, analise as afirmativas abaixo:\nI. O primeiro licenciamento será feito simultaneamente ao registro.\nII. Veículos de uso bélico são dispensados do licenciamento anual.\nIII. Veículos de reboque ou semirreboque são dispensados do licenciamento anual.\nIV. Os veículos elétricos devem ser licenciados anualmente.\nEstão corretas as afirmativas:",
+          "opcoes": [
+            "I e II apenas.",
+            "II apenas.",
+            "I, II, III e IV.",
+            "I, II e IV apenas."
+          ],
+          "gabarito": "D",
+          "comentario": "I (art. 131, § 1º) e II (art. 130, § 1º) estão corretos. O item III está errado: reboque e semirreboque também são licenciados anualmente (art. 130, caput). O IV está correto: o veículo elétrico é automotor e se licencia.",
+          "dispositivo": "CTB, arts. 130 e 131"
+        },
+        {
+          "id": "a9-p08",
+          "tipo": "me",
+          "fonte": {
+            "origem": "prova",
+            "texto": "Detran-DF 2022 · IBFC (gabarito conferido com o art. 131)",
+            "conferido": true
+          },
+          "enunciado": "O CTB estabelece, em seu art. 131, que o Certificado de Licenciamento Anual será expedido ao veículo licenciado, vinculado ao Certificado de Registro de Veículo, em meio físico e/ou digital, à escolha do proprietário. A respeito do licenciamento, assinale a alternativa incorreta.",
+          "opcoes": [
+            "O primeiro licenciamento será feito simultaneamente ao registro.",
+            "As informações referentes às campanhas de chamamento de consumidores para substituição ou reparo de veículos realizadas a partir de 1º de outubro de 2019 e atendidas no prazo de 1 (um) ano, contado da data de sua comunicação, deverão constar do Certificado de Licenciamento Anual.",
+            "Os veículos novos não estão sujeitos ao licenciamento e terão sua circulação regulada pelo Contran durante o trajeto entre a fábrica e o Município de destino.",
+            "É obrigatório o porte do Certificado de Licenciamento Anual, que será dispensado quando, no momento da fiscalização, for possível ter acesso ao devido sistema informatizado para verificar se o veículo está licenciado."
+          ],
+          "gabarito": "B",
+          "comentario": "A alternativa B está errada: constam do CLA as informações de campanhas NÃO atendidas no prazo de 1 ano (art. 131, § 4º). As demais reproduzem o art. 131, § 1º, o art. 132 e o art. 133.",
+          "dispositivo": "CTB, arts. 131, § 4º, 132 e 133"
+        },
+        {
+          "id": "a9-p09",
+          "tipo": "me",
+          "fonte": {
+            "origem": "prova",
+            "texto": "Detran-AC 2009 · Cesgranrio",
+            "conferido": true
+          },
+          "enunciado": "Patrícia adquiriu veículo seminovo em 2009 e descobriu que o antigo proprietário deixou de pagar o IPVA relativo ao ano de 2008. Neste caso, para obter o certificado de licenciamento anual do veículo referente a 2009, Patrícia:",
+          "opcoes": [
+            "não precisa pagar nenhum IPVA, uma vez que o certificado de licenciamento anual não é documento de porte obrigatório.",
+            "não precisa pagar nenhum IPVA, visto que o pagamento de tributo não é condição para a obtenção do certificado de licenciamento anual.",
+            "deverá pagar apenas o IPVA de 2009, uma vez que as dívidas anteriores, relativas ao veículo, são de responsabilidade do antigo proprietário, já que a transferência de propriedade foi comunicada no prazo legal.",
+            "deverá pagar apenas o IPVA de 2008, uma vez que o licenciamento anual depende apenas da quitação de débitos relativos aos exercícios anteriores.",
+            "deverá pagar os IPVA de 2008 e 2009, uma vez que a responsabilidade por tais débitos é sempre do proprietário do veículo."
+          ],
+          "gabarito": "E",
+          "comentario": "O art. 131, § 2º, só considera licenciado o veículo com os débitos de tributos, encargos e multas quitados, independentemente da responsabilidade (de quem cometeu a infração ou deixou de pagar). Os débitos acompanham o veículo.",
+          "dispositivo": "CTB, art. 131, § 2º"
+        },
+        {
+          "id": "a9-q29",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Todo veículo automotor, articulado, reboque ou semirreboque, para transitar na via, deverá ser licenciado anualmente pelo órgão executivo de trânsito do Estado ou do Distrito Federal onde estiver registrado.",
+          "gabarito": "C",
+          "comentario": "Certo. Todo veículo automotor, articulado, reboque ou semirreboque precisa ser licenciado anualmente para transitar, pelo órgão executivo de trânsito do Estado ou do DF onde está registrado (art. 130, caput). O licenciamento é anual e do local do registro. Fica de fora o veículo de uso bélico (§ 1º).",
+          "dispositivo": "CTB, art. 130"
+        },
+        {
+          "id": "a9-q30",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "No caso de transferência de residência ou domicílio, é válido, durante o exercício, o licenciamento de origem.",
+          "gabarito": "C",
+          "comentario": "Certo. Quem transfere residência ou domicílio mantém, durante o exercício, o licenciamento de origem válido (art. 130, § 2º). Não é preciso licenciar de novo no mesmo ano só por causa da mudança. O novo CRV, porém, é exigido na mudança de Município (art. 123, II).",
+          "dispositivo": "CTB, art. 130, § 2º"
+        },
+        {
+          "id": "a9-q31",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Ao licenciar o veículo, o proprietário deverá comprovar sua aprovação nas inspeções de segurança veicular e de controle de emissões de gases poluentes e de ruído, conforme disposto no art. 104.",
+          "gabarito": "C",
+          "comentario": "Certo. Ao licenciar o veículo, o proprietário deve comprovar a aprovação nas inspeções de segurança veicular e de controle de emissões de gases poluentes e de ruído, conforme o art. 104 (art. 131, § 3º). Para o veículo ser considerado licenciado, também precisam estar quitados os débitos de tributos, encargos e multas de trânsito e ambientais vinculados a ele (§ 2º).",
+          "dispositivo": "CTB, art. 131, § 3º"
+        },
+        {
+          "id": "a9-q32",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Depois de incluídas as informações de campanhas de chamamento não atendidas no Certificado de Licenciamento Anual, o veículo somente será licenciado mediante comprovação do atendimento às campanhas de substituição ou reparo.",
+          "gabarito": "C",
+          "comentario": "Certo. Depois que as informações sobre campanhas de chamamento de consumidores (substituição ou reparo) não atendidas no prazo de 1 ano entram no Certificado de Licenciamento Anual, o veículo só é licenciado com a comprovação de que atendeu às campanhas (art. 131, §§ 4º e 5º). As campanhas consideradas são as realizadas a partir de 1º de outubro de 2019 (§ 4º).",
+          "dispositivo": "CTB, art. 131, § 5º"
+        },
+        {
+          "id": "a9-q33",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O CONTRAN, excepcionalmente, poderá prorrogar a exigência de atendimento às campanhas de chamamento diante da comprovada falta de peças ou da necessidade de escalonamento, avaliadas as questões de segurança viária.",
+          "gabarito": "C",
+          "comentario": "Certo. O CONTRAN pode, excepcionalmente, prorrogar a exigência de atender às campanhas de chamamento diante da comprovada falta de peças ou da necessidade de escalonamento, avaliadas as questões de segurança viária (art. 131, § 7º). É a válvula de escape do § 5º, e a prorrogação é do CONTRAN e é excepcional.",
+          "dispositivo": "CTB, art. 131, § 7º"
+        },
+        {
+          "id": "a9-q44",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O Certificado de Licenciamento Anual será expedido ao veículo licenciado, vinculado ao Certificado de Registro de Veículo, em meio físico e/ou digital, à escolha do proprietário, de acordo com o modelo e as especificações estabelecidos pelo Contran.",
+          "gabarito": "C",
+          "comentario": "Passo a passo: o art. 131, caput, diz que o Certificado de Licenciamento Anual será expedido ao veículo licenciado, vinculado ao CRV, em meio físico e/ou digital à escolha do proprietário, conforme modelo do Contran. O item repete. CERTO.",
+          "dispositivo": "CTB, art. 131, caput"
+        },
+        {
+          "id": "a9-q45",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "As informações referentes às campanhas de chamamento de consumidores para substituição ou reparo de veículos não atendidas no prazo de seis meses, contado da data de sua comunicação, deverão constar do Certificado de Licenciamento Anual.",
+          "gabarito": "E",
+          "comentario": "Passo a passo: o art. 131, § 4º, manda constar do CLA as informações sobre campanhas de chamamento (recall) não atendidas no prazo de 1 ano, e não de seis meses. Depois disso, o veículo só é licenciado mediante comprovação do atendimento (§ 5º). Item ERRADO. Pegadinha da banca: trocar o prazo.",
+          "dispositivo": "CTB, art. 131, § 4º"
+        },
+        {
+          "id": "a9-q51",
+          "tipo": "me",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Sobre o art. 130 do Código de Trânsito Brasileiro (\"Todo veículo automotor, elétrico, articulado, reboque ou semirreboque, para transitar na via, deverá ser licenciado anualmente pelo órgão executivo de trânsito do Estado, ou do Distrito Federal, onde estiver registrado o veículo\"), assinale a afirmação correta.",
+          "opcoes": [
+            "Os veículos do Poder Judiciário estão isentos desta obrigação em razão da independência dos Poderes da República.",
+            "Os veículos do Poder Judiciário estão isentos desta obrigação, mas devem ser registrados quando da sua aquisição.",
+            "Os veículos do Poder Judiciário estão obrigados a cumprir esta disposição legal, mas são isentos do porte obrigatório do Certificado de Licenciamento Anual.",
+            "Somente os veículos da esfera federal do Judiciário estão dispensados do cumprimento da obrigação, já os dos Tribunais Estaduais não.",
+            "Nenhum veículo do Poder Judiciário está isento desta obrigação."
+          ],
+          "gabarito": "E",
+          "comentario": "Passo a passo: o art. 130 exige o licenciamento anual de todo veículo automotor, elétrico, articulado, reboque ou semirreboque. A única exceção está no § 1º: o veículo de uso bélico. Não existe isenção para veículos de Poder (Judiciário, Executivo ou Legislativo), nem por esfera federal, estadual ou municipal. Resposta E. O porte do Certificado de Licenciamento Anual também vale para todos (art. 133).",
+          "dispositivo": "CTB, art. 130"
+        },
+        {
+          "id": "a9-q52",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "De acordo com o CTB, todos os veículos automotores ou elétricos devem ser registrados e licenciados perante o órgão executivo de trânsito do estado onde trafegam. Nessa situação também se enquadram as ambulâncias, as viaturas de polícia e do corpo de bombeiros e os veículos de uso bélico.",
+          "gabarito": "E",
+          "comentario": "Passo a passo: o item erra em dois pontos. (1) O registro e o licenciamento são feitos no Estado (ou DF) onde o veículo está REGISTRADO, no Município de domicílio ou residência do proprietário, e não \"onde trafega\". (2) Os veículos de uso bélico ficam FORA da regra: o art. 120, § 2º, dispensa o registro e o art. 130, § 1º, dispensa o licenciamento. Ambulâncias, viaturas de polícia e dos bombeiros precisam de registro e licenciamento como os demais. ERRADO.",
+          "dispositivo": "CTB, arts. 120, § 2º, e 130, § 1º"
+        },
+        {
+          "id": "a9-p19",
+          "tipo": "me",
+          "fonte": {
+            "origem": "prova",
+            "texto": "Pref. de Cupira 2009 · IAUPE",
+            "conferido": true
+          },
+          "enunciado": "Todo veículo automotor, elétrico, articulado, reboque ou semirreboque, para transitar na via, deverá ser licenciado anualmente pelo órgão executivo de trânsito, onde estiver registrado o veículo, EXCETO os (as)",
+          "opcoes": [
+            "veículos públicos federais.",
+            "veículos públicos municipais.",
+            "ambulâncias.",
+            "veículos de uso bélico.",
+            "tratores e veículos agrários."
+          ],
+          "gabarito": "D",
+          "comentario": "Passo a passo: o art. 130 exige licenciamento anual de todo veículo automotor, elétrico, articulado, reboque ou semirreboque, e o § 1º exclui só o veículo de uso bélico (alternativa D). Veículos públicos (federais e municipais), ambulâncias, tratores e veículos agrários também são licenciados, com o mesmo CLA.",
+          "dispositivo": "CTB, art. 130, § 1º"
+        }
+      ]
+    },
+    {
+      "id": "a9-b6",
+      "titulo": "Veículo novo, porte do CLA, transferência não comunicada e aluguel (arts. 132 a 135)",
+      "incidencia": "alta",
+      "lei": {
+        "artigo": "CTB, arts. 132 a 135",
+        "texto": "Art. 132. Os veículos novos não estão sujeitos ao licenciamento e terão sua circulação regulada pelo CONTRAN durante o trajeto entre a fábrica e o Município de destino.\n\n§ 1º O disposto neste artigo aplica-se, igualmente, aos veículos importados, durante o trajeto entre a alfândega ou entreposto alfandegário e o Município de destino.\n\nArt. 133. É obrigatório o porte do Certificado de Licenciamento Anual.\n\nParágrafo único. O porte será dispensado quando, no momento da fiscalização, for possível ter acesso ao devido sistema informatizado para verificar se o veículo está licenciado.\n\nArt. 134. No caso de transferência de propriedade, expirado o prazo previsto no § 1º do art. 123 deste Código sem que o novo proprietário tenha tomado as providências necessárias à efetivação da expedição do novo Certificado de Registro de Veículo, o antigo proprietário deverá encaminhar ao órgão executivo de trânsito do Estado ou do Distrito Federal, no prazo de 60 (sessenta) dias, cópia autenticada do comprovante de transferência de propriedade, devidamente assinado e datado, sob pena de ter que se responsabilizar solidariamente pelas penalidades impostas e suas reincidências até a data da comunicação.\n\nParágrafo único. O comprovante de transferência de propriedade de que trata o caput deste artigo poderá ser substituído por documento eletrônico com assinatura eletrônica válida, na forma regulamentada pelo Contran.\n\nArt. 134-A. O Contran especificará as bicicletas motorizadas e equiparados não sujeitos ao registro, ao licenciamento e ao emplacamento para circulação nas vias.\n\nArt. 135. Os veículos de aluguel, destinados ao transporte individual ou coletivo de passageiros de linhas regulares ou empregados em qualquer serviço remunerado, para registro, licenciamento e respectivo emplacamento de característica comercial, deverão estar devidamente autorizados pelo poder público concedente."
+      },
+      "explicacao": "Esse bloco tem **o que a PRF confere na abordagem**. **Art. 132:** **veículo novo** **não é licenciado**, e a circulação dele **no trajeto fábrica → Município de destino** é **regulada pelo CONTRAN**; vale também para o **importado**, no trajeto **da alfândega ou entreposto** até o destino. **Art. 133:** **é obrigatório o porte do CLA**, **mas o porte é dispensado** quando o agente **consegue consultar o sistema informatizado** e ver se o veículo **está licenciado**. Na prática, **o aplicativo e o sistema da PRF dispensam o papel**. **Art. 134 (o “vendi e o comprador não transferiu”):** passados os **30 dias** do comprador (art. 123, § 1º), o **vendedor tem 60 dias** para **enviar ao órgão estadual ou do DF** **cópia autenticada do comprovante de transferência, assinado e datado**; senão **responde solidariamente pelas penalidades impostas e suas reincidências até a data da comunicação**. O comprovante **pode ser eletrônico**, com **assinatura eletrônica válida**. Aqui a banca troca **“penalidades” por “IPVA e impostos”** (**errado**: a lei fala em **penalidades e reincidências**). **Art. 134-A:** o **CONTRAN** especifica as **bicicletas motorizadas e equiparados** **não sujeitos** a **registro, licenciamento e emplacamento**. **Art. 135:** veículos de **aluguel e serviço remunerado** só têm **registro, licenciamento e emplacamento de característica comercial** **se autorizados pelo poder público concedente**.",
+      "resumo": [
+        "Veículo novo: não licenciado; circulação regulada pelo CONTRAN no trajeto fábrica → Município de destino (importado: da alfândega ou entreposto).",
+        "Porte do CLA: obrigatório; dispensado se o agente puder consultar o sistema informatizado.",
+        "Vendedor: se o comprador não transferir em 30 dias, deve encaminhar ao órgão estadual ou DF, em 60 dias, cópia autenticada do comprovante de transferência.",
+        "Sem essa comunicação: responsabilidade solidária pelas penalidades impostas e suas reincidências até a data da comunicação.",
+        "Comprovante de transferência: pode ser documento eletrônico com assinatura eletrônica válida.",
+        "Bicicletas motorizadas e equiparados não sujeitos a registro, licenciamento e emplacamento: especificados pelo CONTRAN.",
+        "Veículos de aluguel e serviço remunerado: placa de característica comercial só com autorização do poder público concedente."
+      ],
+      "macete": "Vendeu e o comprador sumiu? 30 dias dele + 60 dias SEUS para comunicar; senão paga solidário as MULTAS (penalidades). CLA: porte obrigatório, mas o SISTEMA dispensa o papel.",
+      "pegadinhas": [
+        "Dizer que o porte do CLA é dispensado em qualquer hipótese, sem condicionar ao acesso ao sistema.",
+        "Dizer que o porte é sempre obrigatório, sem a dispensa do parágrafo único.",
+        "Trocar 60 dias por 90 dias na comunicação do vendedor.",
+        "Dizer que a responsabilidade solidária do vendedor é por impostos (IPVA) e não por penalidades.",
+        "Dizer que o veículo novo precisa ser licenciado antes de ir da fábrica ao Município de destino.",
+        "Esquecer que o comprovante de transferência pode ser eletrônico, com assinatura eletrônica válida."
+      ],
+      "questoes": [
+        {
+          "id": "a9-p10",
+          "tipo": "me",
+          "fonte": {
+            "origem": "prova",
+            "texto": "Detran-DF 2022 · IBFC",
+            "conferido": true
+          },
+          "enunciado": "Antônio vendeu a José um veículo automotor em 2 de maio de 2022, firmando instrumento de transferência de propriedade e entregando o bem no mesmo dia ao comprador. Posteriormente, Antônio tomou conhecimento de que José ainda não havia adotado as providências necessárias à efetivação da expedição do novo Certificado de Registro de Veículo, cujo prazo legal havia expirado. Considerando o disposto no CTB, assinale a alternativa correta.",
+          "opcoes": [
+            "Expirado o prazo legal para José, Antônio deverá, no prazo legal, encaminhar ao órgão executivo de trânsito cópia autenticada do comprovante de transferência, sob pena de responder solidariamente pelo pagamento do IPVA até a data da comunicação.",
+            "O comprovante de transferência de propriedade não poderá ser substituído por documento eletrônico com assinatura eletrônica válida, uma vez que o CTB ainda exige o reconhecimento de firma atestado por tabelião.",
+            "Expirado o prazo legal para José, Antônio deverá, no prazo de 90 dias, encaminhar ao órgão executivo de trânsito cópia autenticada do comprovante de transferência, sob pena de responder solidariamente pelas penalidades impostas e impostos devidos até a data da comunicação.",
+            "Expirado o prazo legal para José, Antônio deverá encaminhar ao órgão executivo de trânsito do Estado ou do DF, no prazo de 60 dias, cópia autenticada do comprovante de transferência de propriedade, devidamente assinado e datado, sob pena de ter que se responsabilizar solidariamente pelas penalidades impostas e suas reincidências até a data da comunicação."
+          ],
+          "gabarito": "D",
+          "comentario": "Art. 134: 60 dias, cópia autenticada do comprovante, sob pena de responsabilidade solidária pelas penalidades impostas e suas reincidências até a data da comunicação. A primeira fala em IPVA, a segunda nega o documento eletrônico (o parágrafo único o admite) e a terceira troca 60 por 90 dias.",
+          "dispositivo": "CTB, art. 134"
+        },
+        {
+          "id": "a9-q34",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Os veículos novos não estão sujeitos ao licenciamento e terão sua circulação regulada pelo CONTRAN durante o trajeto entre a fábrica e o Município de destino.",
+          "gabarito": "C",
+          "comentario": "Certo. Os veículos novos não estão sujeitos ao licenciamento e têm a circulação regulada pelo CONTRAN no trajeto entre a fábrica e o Município de destino (art. 132, caput). A regra vale só durante esse trajeto. Depois, o veículo é registrado e licenciado normalmente, e o primeiro licenciamento é feito junto ao registro (art. 131, § 1º).",
+          "dispositivo": "CTB, art. 132"
+        },
+        {
+          "id": "a9-q35",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "A regra de circulação regulada pelo CONTRAN, sem licenciamento, aplica-se também aos veículos importados durante o trajeto entre a alfândega ou entreposto alfandegário e o Município de destino.",
+          "gabarito": "C",
+          "comentario": "Certo. A regra do art. 132 vale também para os veículos importados, durante o trajeto entre a alfândega ou o entreposto alfandegário e o Município de destino (art. 132, § 1º). No importado, o ponto de partida é a alfândega ou o entreposto; no nacional, é a fábrica.",
+          "dispositivo": "CTB, art. 132, § 1º"
+        },
+        {
+          "id": "a9-q36",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "É facultativo o porte do Certificado de Licenciamento Anual, sendo o porte dispensado quando, no momento da fiscalização, for possível ter acesso ao sistema informatizado para verificar se o veículo está licenciado.",
+          "gabarito": "E",
+          "comentario": "Errado. O item trocou “obrigatório” por “facultativo”; o correto é “obrigatório”. O porte do Certificado de Licenciamento Anual é obrigatório, mas dispensado quando, no momento da fiscalização, for possível acessar o sistema informatizado para verificar se o veículo está licenciado (art. 133 e parágrafo único). Conduzir o veículo sem os documentos de porte obrigatório é infração leve, com retenção do veículo até a apresentação do documento (art. 232).",
+          "dispositivo": "CTB, art. 133"
+        },
+        {
+          "id": "a9-q37",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O porte do Certificado de Licenciamento Anual é dispensado em qualquer situação, ainda que o agente de trânsito não tenha acesso ao sistema informatizado.",
+          "gabarito": "E",
+          "comentario": "A dispensa depende de ser possível, no momento da fiscalização, acessar o sistema informatizado (art. 133, parágrafo único).",
+          "dispositivo": "CTB, art. 133, parágrafo único"
+        },
+        {
+          "id": "a9-q38",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O comprovante de transferência de propriedade de que trata o art. 134 poderá ser substituído por documento eletrônico com assinatura eletrônica válida, na forma regulamentada pelo CONTRAN.",
+          "gabarito": "C",
+          "comentario": "Certo. O comprovante de transferência de propriedade do art. 134 pode ser substituído por documento eletrônico com assinatura eletrônica válida, na forma regulamentada pelo Contran (art. 134, parágrafo único). O caput trata de quem vendeu: se o novo proprietário não providenciar o novo CRV no prazo do art. 123, § 1º, o antigo proprietário deve enviar, em 60 dias, cópia autenticada do comprovante, sob pena de responder solidariamente pelas penalidades e suas reincidências até a data da comunicação.",
+          "dispositivo": "CTB, art. 134, parágrafo único"
+        },
+        {
+          "id": "a9-q39",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O CONTRAN especificará as bicicletas motorizadas e equiparados não sujeitos ao registro, ao licenciamento e ao emplacamento para circulação nas vias.",
+          "gabarito": "C",
+          "comentario": "Certo. Cabe ao Contran especificar as bicicletas motorizadas e equiparados que não estão sujeitos a registro, licenciamento e emplacamento para circular nas vias (art. 134-A). Quem define quais ficam dispensados é o Contran.",
+          "dispositivo": "CTB, art. 134-A"
+        },
+        {
+          "id": "a9-q40",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Os veículos de aluguel destinados ao transporte de passageiros deverão estar devidamente autorizados pelo poder público concedente para registro, licenciamento e emplacamento de característica comercial.",
+          "gabarito": "C",
+          "comentario": "Certo. Os veículos de aluguel (transporte individual ou coletivo de passageiros de linhas regulares, ou empregados em qualquer serviço remunerado) precisam estar devidamente autorizados pelo poder público concedente para registro, licenciamento e emplacamento de característica comercial (art. 135). Veja também o art. 107: eles devem atender às condições técnicas e aos requisitos de segurança, higiene e conforto fixados pelo poder competente.",
+          "dispositivo": "CTB, art. 135"
+        },
+        {
+          "id": "a9-q46",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "No caso de transferência de propriedade, expirado o prazo de 40 dias sem que o novo proprietário tenha tomado as providências para a expedição do novo CRV, o antigo proprietário deverá encaminhar ao órgão executivo de trânsito do Estado ou do Distrito Federal, no prazo de 60 dias, cópia autenticada do comprovante de transferência de propriedade, devidamente assinado e datado, sob pena de ter que se responsabilizar solidariamente pelas penalidades impostas e suas reincidências até a data da comunicação.",
+          "gabarito": "E",
+          "comentario": "Errado. O item trocou “30 dias” por “40 dias”; o correto é “30 dias”. (CTB, art. 134).",
+          "dispositivo": "CTB, art. 134"
+        },
+        {
+          "id": "a9-q47",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Os veículos de aluguel, destinados ao transporte individual ou coletivo de passageiros de linhas regulares ou empregados em qualquer serviço remunerado, para registro, licenciamento e respectivo emplacamento de característica comercial, deverão estar devidamente autorizados pelo poder público concedente.",
+          "gabarito": "C",
+          "comentario": "Passo a passo: o art. 135 exige autorização do poder público concedente para registrar, licenciar e emplacar com característica comercial os veículos de aluguel destinados ao transporte individual ou coletivo de passageiros de linhas regulares ou empregados em qualquer serviço remunerado. O item repete. CERTO.",
+          "dispositivo": "CTB, art. 135"
+        },
+        {
+          "id": "a9-q53",
+          "tipo": "me",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Assinale a alternativa correta:",
+          "opcoes": [
+            "No caso de transferência de propriedade de veículo, o novo proprietário deverá encaminhar ao órgão executivo de trânsito do Estado, dentro de um prazo de quinze dias, cópia autenticada do comprovante de transferência de propriedade, devidamente assinado e datado, sob pena de ter que se responsabilizar solidariamente pelas penalidades impostas e suas reincidências até a data da comunicação.",
+            "No caso de transferência de propriedade de veículo, o novo proprietário deverá encaminhar ao órgão executivo de trânsito do Estado, dentro de um prazo de trinta dias, cópia autenticada do comprovante de transferência de propriedade, devidamente assinado e datado, sob pena de ter que se responsabilizar solidariamente pelas penalidades impostas e suas reincidências até a data da comunicação.",
+            "No caso de transferência de propriedade de veículo, o proprietário antigo deverá encaminhar ao órgão executivo de trânsito do Estado, dentro de um prazo de sessenta dias, cópia autenticada do comprovante de transferência de propriedade, devidamente assinado e datado, sob pena de ter que se responsabilizar solidariamente pelas penalidades impostas e suas reincidências até a data da comunicação.",
+            "No caso de transferência de propriedade de veículo, o proprietário antigo deverá encaminhar ao órgão executivo de trânsito do Estado, dentro de um prazo de quinze dias, cópia autenticada do comprovante de transferência de propriedade, devidamente assinado e datado, sob pena de ter que se responsabilizar solidariamente pelas penalidades impostas e suas reincidências até a data da comunicação."
+          ],
+          "gabarito": "C",
+          "comentario": "Passo a passo: aqui há dois prazos. O NOVO proprietário tem 30 dias para providenciar o novo CRV (art. 123, § 1º). Se ele não fizer, o ANTIGO proprietário deve, em 60 dias, encaminhar ao órgão de trânsito cópia autenticada do comprovante de transferência, assinado e datado, sob pena de responder solidariamente pelas penalidades impostas e suas reincidências até a data da comunicação (art. 134). Resposta C. Pegadinha: quem comunica (antigo, e não o novo) e o prazo (60, e não 15 ou 30). O comprovante pode ser substituído por documento eletrônico com assinatura eletrônica válida, na forma do CONTRAN.",
+          "dispositivo": "CTB, art. 134"
+        },
+        {
+          "id": "a9-q54",
+          "tipo": "me",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Assinale a alternativa CORRETA.",
+          "opcoes": [
+            "Não será obrigatória a expedição de novo Certificado de Registro de Veículo quando houver mudança de categoria.",
+            "Poderá ser expedido novo Certificado de Registro de Veículo independentemente de débitos fiscais ou multas de trânsito.",
+            "É obrigatório o porte do Certificado de Licenciamento Anual.",
+            "O licenciamento é obrigatório para os veículos de uso bélico.",
+            "No caso de transferência de propriedade, o proprietário antigo deverá encaminhar ao órgão executivo de trânsito do Estado, dentro de um prazo de 45 dias, cópia autenticada do comprovante de transferência de propriedade, devidamente assinado e datado, sob pena de ter que se responsabilizar solidariamente pelas penalidades impostas."
+          ],
+          "gabarito": "C",
+          "comentario": "Passo a passo: a C copia o art. 133: é obrigatório o porte do Certificado de Licenciamento Anual (o porte é dispensado quando a fiscalização puder consultar o sistema informatizado). A A erra: a mudança de categoria obriga novo CRV (art. 123, IV). A B erra: o art. 128 impede novo CRV enquanto houver débitos fiscais e multas de trânsito e ambientais vinculados ao veículo. A D erra: o veículo de uso bélico não é licenciado. A E erra: o prazo do antigo proprietário é de 60 dias (art. 134), e não 45.",
+          "dispositivo": "CTB, art. 133"
+        }
+      ]
+    }
+  ]
+}

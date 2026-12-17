@@ -1,0 +1,24 @@
+{
+  "titulo": "Prova X · Aula 11 · Escolares, moto-frete e motorista profissional",
+  "modelo": "eleven_v4",
+  "vozes": {
+    "ana": "4NRXT5DGqWzIcL6iVqtF",
+    "pedro": "3ULAAai0IVN00DTWA6vF"
+  },
+  "falas": [
+    { "voz": "ana", "texto": "Bem-vindo ao Prova X. Hoje é a Aula 11: transporte de escolares, moto-frete e motorista profissional. São quatro blocos curtos, cheios de pegadinhas de número." },
+    { "voz": "pedro", "texto": "Começando pelo veículo de escolares, nos artigos cento e trinta e seis e cento e trinta e sete. A autorização vem do órgão executivo de trânsito dos Estados e do Distrito Federal, e não do Município. O veículo precisa estar registrado como veículo de passageiros, ter inspeção semestral, faixa amarela de quarenta centímetros com a palavra escolar em preto, registrador instantâneo de velocidade e tempo, lanternas, e cintos de segurança em número igual à lotação." },
+    { "voz": "ana", "texto": "Se a carroçaria for amarela, as cores da faixa e do dístico se invertem. A autorização fica afixada na parte interna, em local visível, com a lotação permitida. É vedado transportar escolares acima da capacidade do fabricante. E conduzir sem portar a autorização é infração gravíssima, com multa cinco vezes e remoção do veículo." },
+    { "voz": "pedro", "texto": "O macete: escolar tem faixa de quarenta centímetros, inspeção semestral, tacógrafo, e cinto para todos. A auto-escola é que tem faixa de vinte centímetros." },
+    { "voz": "ana", "texto": "Agora o condutor de escolares, nos artigos cento e trinta e oito e cento e trinta e nove. Ele precisa ter mais de vinte e um anos, habilitação na categoria D, no máximo uma infração gravíssima nos últimos doze meses, e curso especializado, conforme regulamento do Contran." },
+    { "voz": "pedro", "texto": "Habilitação B não basta: o veículo de escolares exige categoria D. Conduzir com habilitação de categoria diferente é infração gravíssima, com multa de duas vezes e retenção do veículo. E o Município mantém a competência de aplicar as exigências de seus regulamentos para o transporte de escolares." },
+    { "voz": "ana", "texto": "Mais uma: ultrapassar pela direita veículo de escolares parado para embarque ou desembarque, sem refúgio de segurança, é infração gravíssima. Cuidado com questões antigas, que usam a classificação anterior, de grave." },
+    { "voz": "pedro", "texto": "Passando ao moto-frete, nos artigos cento e trinta e nove A e cento e trinta e nove B. É o transporte remunerado de mercadorias em motocicletas e motonetas, e não em qualquer veículo de carga. A autorização também é do órgão executivo de trânsito dos Estados e do Distrito Federal." },
+    { "voz": "ana", "texto": "As exigências são quatro: registro como veículo da categoria de aluguel, protetor de motor mata-cachorro fixado no chassi, aparador de linha, a antena corta-pipas, e inspeção semestral. Os dispositivos para transporte de cargas seguem a regulamentação do Contran." },
+    { "voz": "pedro", "texto": "É proibido transportar combustíveis, produtos inflamáveis ou tóxicos e galões. A exceção é o gás de cozinha e os galões de água mineral, e só com side-car. E tem uma pegadinha recente: a Medida Provisória mil trezentos e sessenta, de dois mil e vinte e seis, revogou as exigências de aluguel e de inspeção, mas perdeu a eficácia em setembro de dois mil e vinte e seis por falta de votação. Então esses incisos voltaram a valer." },
+    { "voz": "ana", "texto": "O macete: moto-frete é aluguel, mata-cachorro, corta-pipas e inspeção semestral. Gás de cozinha e água mineral, só com side-car. E a medida provisória que tirou aluguel e inspeção caducou." },
+    { "voz": "pedro", "texto": "Por fim, o quadro do motorista profissional, que a Aula 3 já detalhou. É o do transporte rodoviário coletivo de passageiros e o do transporte rodoviário de cargas. É vedado dirigir mais de cinco horas e meia ininterruptas. Na carga, trinta minutos de descanso dentro de cada seis horas. Nos passageiros, trinta minutos a cada quatro horas. As pausas são fracionáveis." },
+    { "voz": "ana", "texto": "O exame toxicológico vale para as categorias C, D e E, na obtenção e na renovação. A avaliação psicológica é feita na primeira habilitação de todos, e em toda renovação só para quem exerce atividade remunerada ao veículo, e essa informação consta na CNH. E a empresa que usa condutores contratados deve fornecer os cursos de direção defensiva e primeiros socorros." },
+    { "voz": "pedro", "texto": "Resumindo: escolar é faixa de quarenta centímetros, inspeção semestral e categoria D; moto-frete é só motocicleta e motoneta; profissional é cinco horas e meia no máximo e pausa de trinta minutos. Faça os exercícios e revise as pegadinhas. Bons estudos." }
+  ]
+}

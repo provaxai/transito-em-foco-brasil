@@ -1,0 +1,1630 @@
+{
+  "id": "aula-01",
+  "numero": 1,
+  "titulo": "CTB: disposições preliminares, vias e velocidades",
+  "resumoAula": "Âmbito de aplicação do CTB (arts. 1º a 4º), classificação das vias (art. 60 e Anexo I) e limites de velocidade (arts. 61 e 62).",
+  "edital": "Lei nº 9.503/1997 (Código de Trânsito Brasileiro) e suas alterações, inclusive as da Lei nº 14.071/2020 (edital PRF/Cebraspe 2021).",
+  "tempoEstimadoMin": 45,
+  "radar": {
+    "baseadoEm": "Questões reais de Legislação de Trânsito do banco do Prova X (provas PRF 2019–2021 e demais provas Cebraspe). Amostra, não estatística oficial.",
+    "peso": "Classificação das vias e velocidades está empatado em 2º lugar entre os assuntos de trânsito mais cobrados em questões Cebraspe do banco (21 itens, junto com Sistema Nacional de Trânsito), atrás só de Normas Gerais de Circulação (27).",
+    "pegadinhasClassicas": [
+      "Trocar o valor da velocidade (110, 100, 90 e 60 nas rurais; 80, 60, 40 e 30 nas urbanas).",
+      "Afirmar que dois grupos de veículos têm “a mesma velocidade máxima” (confira se estão no mesmo grupo da lei).",
+      "Igualar “via” e “pista” (via é o todo; pista é a parte de circulação dos veículos).",
+      "Confundir rodovia (pavimentada) com estrada (não pavimentada).",
+      "“Em nenhuma situação” sobre velocidade mínima: o art. 62 tem ressalva.",
+      "Dizer que o órgão só pode reduzir a velocidade: o § 2º do art. 61 permite superiores ou inferiores.",
+      "Usar a velocidade supletiva do CTB quando existe placa: ela só vale onde não houver sinalização.",
+      "Esquecer que praias abertas, condomínios de unidades autônomas e estacionamentos de uso coletivo são “vias” para o CTB.",
+      "Questão antiga com limites que mudaram: a redação atual do art. 61, § 1º, II, a e b, é da Lei nº 14.440/2022."
+    ]
+  },
+  "blocos": [
+    {
+      "id": "a1-b1",
+      "titulo": "Art. 1º: o que é trânsito e a quem o CTB se aplica",
+      "incidencia": "alta",
+      "lei": {
+        "artigo": "CTB, art. 1º, caput e § 1º",
+        "texto": "Art. 1º O trânsito de qualquer natureza nas vias terrestres do território nacional, abertas à circulação, rege-se por este Código.\n\n§ 1º Considera-se trânsito a utilização das vias por pessoas, veículos e animais, isolados ou em grupos, conduzidos ou não, para fins de circulação, parada, estacionamento e operação de carga ou descarga."
+      },
+      "explicacao": "Na rodovia, o CTB manda em tudo que se move ou para na via: carro, moto, pedestre e até o boi solto na pista. Repare que trânsito não é só andar. É circular, parar, estacionar e carregar ou descarregar. Se o caminhão está parado no acostamento fazendo descarga, isso também é trânsito. Agora o detalhe que a banca explora: o Código vale para as vias terrestres **abertas à circulação**. Uma mata fechada dentro de uma fazenda particular não é via aberta à circulação.",
+      "resumo": [
+        "O CTB rege o trânsito nas vias terrestres abertas à circulação.",
+        "Trânsito = uso das vias por pessoas, veículos e animais.",
+        "Isolados ou em grupos, conduzidos ou não.",
+        "Fins: circulação, parada, estacionamento e operação de carga ou descarga."
+      ],
+      "macete": "PVA faz CPEO: Pessoas, Veículos e Animais fazem Circulação, Parada, Estacionamento e Operação de carga/descarga.",
+      "pegadinhas": [
+        "“Conduzidos ou não”: o animal solto também entra no conceito.",
+        "Só vale nas vias terrestres e abertas à circulação.",
+        "Operação de carga e descarga faz parte do conceito, mesmo sem deslocamento.",
+        "Achar que o CTB vale em qualquer lugar: ele rege o trânsito nas vias terrestres abertas à circulação (propriedade particular fechada à circulação fica de fora, salvo o que o parágrafo único do art. 2º inclui)."
+      ],
+      "questoes": [
+        {
+          "id": "a1-q01",
+          "tipo": "ce",
+          "enunciado": "De acordo com o CTB, animais soltos na pista, ainda que não conduzidos por pessoa, estão abrangidos pelo conceito legal de trânsito.",
+          "gabarito": "C",
+          "comentario": "O § 1º do art. 1º inclui animais, “isolados ou em grupos, conduzidos ou não”. Portanto o animal solto é parte do conceito de trânsito.",
+          "dispositivo": "CTB, art. 1º, § 1º",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          }
+        },
+        {
+          "id": "a1-q02",
+          "tipo": "ce",
+          "enunciado": "A operação de carga e descarga em via aberta à circulação não integra o conceito de trânsito adotado pelo CTB, porque não envolve deslocamento do veículo.",
+          "gabarito": "E",
+          "comentario": "O conceito legal abrange circulação, parada, estacionamento e operação de carga ou descarga. A imobilização para carga e descarga é trânsito, ainda que sem deslocamento.",
+          "dispositivo": "CTB, art. 1º, § 1º",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          }
+        },
+        {
+          "id": "a1-q34",
+          "tipo": "ce",
+          "enunciado": "O CTB rege o trânsito de qualquer natureza nas vias terrestres abertas à circulação. Por isso, a movimentação de um trator exclusivamente dentro de uma propriedade rural particular, sem passar por via aberta à circulação, não se submete às regras de trânsito do CTB.",
+          "gabarito": "C",
+          "comentario": "O caput do art. 1º limita a aplicação do Código às vias terrestres abertas à circulação. Terra particular fechada à circulação não é via nesse sentido (as áreas particulares que o Código inclui estão no parágrafo único do art. 2º: praias abertas, vias de condomínios e estacionamentos de uso coletivo).",
+          "dispositivo": "CTB, art. 1º, caput, e art. 2º, parágrafo único",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          }
+        },
+        {
+          "id": "a1-q35",
+          "tipo": "ce",
+          "enunciado": "O trator, por ser veículo de trabalho agrícola, continua fora do alcance do CTB mesmo quando passa a circular por uma estrada aberta à circulação pública.",
+          "gabarito": "E",
+          "comentario": "Na estrada aberta à circulação o trânsito rege-se pelo CTB (art. 1º, caput), e as disposições do Código aplicam-se a qualquer veículo (art. 3º). O fato de o trator ser máquina de trabalho agrícola não o dispensa das regras quando ele usa a via.",
+          "dispositivo": "CTB, arts. 1º, caput, e 3º",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          }
+        },
+        {
+          "id": "a1-p15",
+          "tipo": "me",
+          "fonte": {
+            "origem": "prova",
+            "texto": "CP Trairí 2018 · Funcern",
+            "conferido": true
+          },
+          "enunciado": "O Código de Trânsito Brasileiro define trânsito como sendo:",
+          "opcoes": [
+            "o conhecimento dos direitos e deveres que devem ser cumpridos e exercidos para que a vida em sociedade seja possível por meio da utilização das vias por pessoas, veículos e animais.",
+            "a movimentação de veículos, pessoas e animais nas vias terrestres.",
+            "a movimentação de veículos, pessoas e animais de forma segura a todos os usuários das vias, alertando o motorista sobre situações de perigo que possam colocar em risco sua integridade física e a dos demais usuários da via.",
+            "a utilização das vias por pessoas, veículos e animais, isolados ou em grupos, conduzidos ou não, para fins de circulação, parada, estacionamento e operação de carga ou descarga."
+          ],
+          "gabarito": "D",
+          "comentario": "Gabarito D, cópia do art. 1º, § 1º. Trânsito é a UTILIZAÇÃO das vias por pessoas, veículos e animais, isolados ou em grupos, conduzidos ou não, para cinco fins: circulação, parada, estacionamento, operação de carga ou descarga. Por que as outras caem: A descreve educação e cidadania, não a definição da lei. B fala só em \"movimentação\" e esquece a imobilização (parada, estacionamento, carga e descarga); o Anexo I diz \"movimentação e imobilização\". C mistura trânsito com segurança, que é outro assunto (§ 2º). Pegadinha: a banca costuma tirar um dos fins (ex.: \"só circulação\") ou tirar o animal. Se faltar algo da lista, está errado.",
+          "dispositivo": "CTB, art. 1º, § 1º, e Anexo I"
+        },
+        {
+          "id": "a1-q36",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O art. 1º do CTB submete ao Código o trânsito \"de qualquer natureza\". Por isso, as regras do CTB valem também para o movimento de embarcações em rios e de aeronaves em aeroportos.",
+          "gabarito": "E",
+          "comentario": "O art. 1º diz que o CTB rege \"o trânsito de qualquer natureza nas vias terrestres do território nacional, abertas à circulação\". \"De qualquer natureza\" quer dizer qualquer uso dessas vias: veículos, pessoas, animais, em grupo ou isolados. Mas o espaço está delimitado: vias TERRESTRES. Embarcações em rios e aeronaves em aeroportos ficam fora do Código. Pegadinha: a banca pega a expressão \"de qualquer natureza\" e a estica para outros meios de transporte. O limite é o tipo de via, não o tipo de trânsito.",
+          "dispositivo": "CTB, art. 1º, caput"
+        },
+        {
+          "id": "a1-q51",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Considera-se trânsito a utilização das vias por pessoas, veículos e animais, isolados ou em grupos, conduzidos ou não, para fins de circulação, parada, estacionamento e operação de carga ou descarga.",
+          "gabarito": "C",
+          "comentario": "Passo a passo: o item repete o art. 1º, § 1º, palavra por palavra. Confira os três pontos que a lei fixa. Quem usa a via: pessoas, veículos e animais. Como usa: isolados ou em grupos, conduzidos ou não. Para quê: circulação, parada, estacionamento e operação de carga ou descarga. Os três estão certos, então o item está CERTO. Pegadinha da banca: trocar um desses pontos (por exemplo, tirar os animais ou a carga e descarga) para o texto parecer completo e ficar errado.",
+          "dispositivo": "CTB, art. 1º, § 1º"
+        },
+        {
+          "id": "a1-q57",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Considera-se trânsito a utilização das vias somente por veículos, para fins de circulação, parada, estacionamento e operação de carga ou descarga.",
+          "gabarito": "E",
+          "comentario": "Passo a passo: o art. 1º, § 1º, define trânsito como a utilização das vias por pessoas, veículos e animais, isolados ou em grupos, conduzidos ou não, para fins de circulação, parada, estacionamento e operação de carga ou descarga. O item diz \"somente por veículos\", o que exclui pessoas e animais. ERRADO.",
+          "dispositivo": "CTB, art. 1º, § 1º"
+        }
+      ]
+    },
+    {
+      "id": "a1-b2",
+      "titulo": "Art. 1º: trânsito seguro, responsabilidade e prioridade",
+      "incidencia": "media",
+      "lei": {
+        "artigo": "CTB, art. 1º, §§ 2º, 3º e 5º",
+        "texto": "§ 2º O trânsito, em condições seguras, é um direito de todos e dever dos órgãos e entidades componentes do Sistema Nacional de Trânsito, a estes cabendo, no âmbito das respectivas competências, adotar as medidas destinadas a assegurar esse direito.\n\n§ 3º Os órgãos e entidades componentes do Sistema Nacional de Trânsito respondem, no âmbito das respectivas competências, objetivamente, por danos causados aos cidadãos em virtude de ação, omissão ou erro na execução e manutenção de programas, projetos e serviços que garantam o exercício do direito do trânsito seguro.\n\n§ 4º (VETADO)\n\n§ 5º Os órgãos e entidades de trânsito pertencentes ao Sistema Nacional de Trânsito darão prioridade em suas ações à defesa da vida, nela incluída a preservação da saúde e do meio-ambiente."
+      },
+      "explicacao": "A lógica é simples: o trânsito seguro é direito de todos, e o dever de garanti-lo é dos órgãos do Sistema Nacional de Trânsito (a PRF é um deles). Se o órgão falha ao executar ou manter um programa ou serviço e isso causa dano ao cidadão, ele responde **objetivamente**, ou seja, o cidadão não precisa provar culpa do agente público. O que se discute é o dano e a relação dele com a falha. E quando a lei fala em prioridade, o que vem primeiro é a **defesa da vida**, com a saúde e o meio ambiente junto. Não é fluidez, não é arrecadação.",
+      "resumo": [
+        "Trânsito seguro: direito de todos; dever dos órgãos do SNT.",
+        "Responsabilidade objetiva dos órgãos, nas suas competências.",
+        "Cobre ação, omissão ou erro na execução e manutenção de programas, projetos e serviços.",
+        "Prioridade: defesa da vida, incluída a saúde e o meio ambiente.",
+        "O § 4º foi vetado."
+      ],
+      "macete": "Direito de TODOS, dever dos ÓRGÃOS, responsabilidade OBJETIVA, prioridade à VIDA.",
+      "pegadinhas": [
+        "Trocar “objetivamente” por “subjetivamente” (ou exigir prova de culpa).",
+        "Dizer que o dever é só dos condutores.",
+        "Trocar a prioridade (vida) por fluidez do tráfego ou arrecadação.",
+        "Citar o § 4º como se existisse: foi vetado."
+      ],
+      "questoes": [
+        {
+          "id": "a1-p14",
+          "tipo": "me",
+          "fonte": {
+            "origem": "prova",
+            "texto": "PRF 2009 · Funrio",
+            "conferido": true
+          },
+          "enunciado": "O trânsito de qualquer natureza nas vias terrestres do território nacional, abertas à circulação, rege-se pelo Código de Trânsito Brasileiro instituído pela lei n º 9.503, de 23 de setembro de 1997. Assim, é correto afirmar que:",
+          "opcoes": [
+            "O trânsito, em condições seguras, é um direito de todos e dever dos órgãos e entidades componentes do Sistema Estadual de Trânsito, a estes cabendo, no âmbito das respectivas competências, adotar as medidas destinadas a assegurar esse direito.",
+            "Os órgãos e entidades componentes do Sistema Nacional de Trânsito respondem, no âmbito das respectivas competências, objetivamente, sendo necessária a comprovação de culpa, por danos causados aos cidadãos em virtude de ação, omissão ou erro na execução e manutenção de programas, projetos e serviços que garantam o exercício do direito do trânsito seguro.",
+            "Os órgãos e entidades de trânsito pertencentes ao Sistema Nacional de Trânsito darão prioridade em suas ações à defesa da vida, não incluindo neste caso a preservação da saúde e do meio-ambiente.",
+            "Considera-se trânsito a utilização das vias por pessoas, veículos e animais, isolados ou em grupos, conduzidos ou não, para fins de circulação, parada, estacionamento e operação de carga ou descarga.",
+            "As disposições deste Código são aplicáveis a qualquer veículo, bem como aos proprietários, condutores dos veículos nacionais ressalvados os veículos estrangeiros e as pessoas nele expressamente mencionadas."
+          ],
+          "gabarito": "D",
+          "comentario": "O art. 1º, § 1º, define trânsito exatamente assim. As outras alternativas erram: o dever de assegurar o trânsito seguro é do Sistema Nacional de Trânsito, e não \"Estadual\" (art. 1º, § 2º); a responsabilidade dos órgãos é objetiva e dispensa prova de culpa (§ 3º); a prioridade à defesa da vida inclui a preservação da saúde e do meio ambiente (§ 5º); e o Código vale também para veículos estrangeiros (art. 3º).",
+          "dispositivo": "CTB, art. 1º, §§ 1º, 2º, 3º e 5º, e art. 3º"
+        },
+        {
+          "id": "a1-q03",
+          "tipo": "ce",
+          "enunciado": "Os órgãos e entidades do Sistema Nacional de Trânsito respondem, no âmbito de suas competências, de forma objetiva por danos causados aos cidadãos em razão de ação, omissão ou erro na execução e manutenção de serviços que garantam o direito ao trânsito seguro.",
+          "gabarito": "C",
+          "comentario": "É a redação do § 3º do art. 1º: responsabilidade objetiva, nas respectivas competências, por ação, omissão ou erro.",
+          "dispositivo": "CTB, art. 1º, § 3º",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          }
+        },
+        {
+          "id": "a1-q04",
+          "tipo": "me",
+          "enunciado": "Segundo o CTB, os órgãos e entidades de trânsito pertencentes ao Sistema Nacional de Trânsito darão prioridade em suas ações à:",
+          "opcoes": [
+            "fluidez do tráfego nas vias de maior movimento.",
+            "arrecadação decorrente da aplicação de penalidades.",
+            "defesa da vida, nela incluída a preservação da saúde e do meio ambiente.",
+            "fiscalização de velocidade em rodovias.",
+            "formação de condutores habilitados."
+          ],
+          "gabarito": "C",
+          "comentario": "O § 5º do art. 1º manda priorizar a defesa da vida, incluídas a preservação da saúde e do meio ambiente. As demais opções são atividades do sistema, mas não são a prioridade legal.",
+          "dispositivo": "CTB, art. 1º, § 5º",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          }
+        },
+        {
+          "id": "a1-q05",
+          "tipo": "ce",
+          "enunciado": "O direito ao trânsito em condições seguras é dever exclusivo dos condutores, cabendo aos órgãos do Sistema Nacional de Trânsito apenas fiscalizar o cumprimento das normas.",
+          "gabarito": "E",
+          "comentario": "O § 2º do art. 1º diz que o trânsito seguro é direito de todos e dever dos órgãos e entidades do SNT, que devem adotar as medidas para assegurá-lo. A palavra “exclusivo” e a limitação à fiscalização tornam o item errado.",
+          "dispositivo": "CTB, art. 1º, § 2º",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          }
+        },
+        {
+          "id": "a1-p16",
+          "tipo": "me",
+          "fonte": {
+            "origem": "prova",
+            "texto": "Detran-CE 2018 · UECE",
+            "conferido": true
+          },
+          "enunciado": "Atente à seguinte proposição: \"Os órgãos e entidades componentes do Sistema Nacional de Trânsito respondem, no âmbito das respectivas competências, objetivamente, por danos causados aos cidadãos em virtude de ação, omissão ou erro na execução e manutenção de programas, projetos e serviços que garantam o exercício do direito do trânsito seguro\". Considerando a proposição acima, é correto afirmar que",
+          "opcoes": [
+            "é falsa, pois a responsabilidade referida é subjetiva, necessitando da comprovação de culpa.",
+            "é verdadeira, pois a responsabilidade referida é subjetiva, não necessitando da comprovação de culpa.",
+            "é falsa, pois a responsabilidade referida é objetiva, necessitando da comprovação de culpa.",
+            "é verdadeira, pois a responsabilidade referida é objetiva, não necessitando da comprovação de culpa."
+          ],
+          "gabarito": "D",
+          "comentario": "Gabarito D. A frase repete o art. 1º, § 3º, então é VERDADEIRA. Responsabilidade objetiva é a que existe sem precisar provar culpa ou dolo de quem agiu: basta o dano e a ligação com a ação, omissão ou erro do serviço. Por isso: A e C dizem que a frase é falsa (erro); B chama de subjetiva (erro); C ainda se contradiz, pois \"objetiva\" e \"necessitando de culpa\" não combinam. Pegadinha: a banca troca \"objetivamente\" por \"subjetivamente\" ou acrescenta \"desde que comprovada a culpa\". Qualquer condição extra para a responsabilidade dos órgãos do SNT torna a frase errada.",
+          "dispositivo": "CTB, art. 1º, § 3º"
+        },
+        {
+          "id": "a1-q38",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Segundo o CTB, os órgãos e entidades de trânsito pertencentes ao Sistema Nacional de Trânsito darão prioridade em suas ações à defesa da saúde, nela incluída a preservação da vida e do meio ambiente.",
+          "gabarito": "E",
+          "comentario": "A regra do art. 1º, § 5º é: prioridade à defesa da VIDA, \"nela incluída\" a preservação da saúde e do meio ambiente. A frase inverte: coloca a saúde como prioridade e a vida como parte dela. Pegadinha: a troca de posição entre \"vida\" e \"saúde\" é um clássico. Para fixar: vida é o gênero (o mais importante), saúde e meio ambiente ficam dentro dela.",
+          "dispositivo": "CTB, art. 1º, § 5º"
+        },
+        {
+          "id": "a1-q39",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Em um cruzamento, a sinalização estava totalmente encoberta pela vegetação das margens, e dois veículos se envolveram em acidente sem que houvesse culpa dos condutores. Nessa situação, o órgão ou entidade responsável pela sinalização da via pode responder pelos danos, no âmbito de sua competência, sem que o prejudicado precise provar culpa de algum agente público.",
+          "gabarito": "C",
+          "comentario": "O art. 1º, § 3º prevê responsabilidade OBJETIVA dos órgãos e entidades do SNT por danos causados por ação, omissão ou erro na execução e manutenção dos serviços que garantem o trânsito seguro. Sinalização encoberta é omissão na manutenção desse serviço. Como a responsabilidade é objetiva, o prejudicado não precisa provar culpa de nenhum servidor. Pegadinha: o enunciado ressalta que \"não houve culpa dos condutores\". Isso não livra o órgão: a culpa do condutor é outro assunto. A responsabilidade do órgão nasce da falha do serviço.",
+          "dispositivo": "CTB, art. 1º, § 3º"
+        },
+        {
+          "id": "a1-q52",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Os órgãos e entidades componentes do Sistema Nacional de Trânsito respondem, no âmbito das respectivas competências, subjetivamente, por danos causados aos cidadãos em virtude de ação, omissão ou erro na execução e manutenção de programas, projetos e serviços que garantam o exercício do direito do trânsito seguro.",
+          "gabarito": "E",
+          "comentario": "Passo a passo: o texto é o do art. 1º, § 3º, com uma palavra trocada. A lei diz \"objetivamente\", e o item diz \"subjetivamente\". Responsabilidade objetiva é a que dispensa a prova de culpa: o prejudicado só mostra o dano e a falha do serviço. A subjetiva exigiria provar culpa de um agente. O resto da frase (âmbito das competências; ação, omissão ou erro; execução e manutenção dos serviços) está igual ao da lei, por isso o item está ERRADO. Pegadinha da banca: mudar uma única palavra no meio de um texto longo e correto. Macete: OBJETIVA = sem culpa; SUBJETIVA = com culpa.",
+          "dispositivo": "CTB, art. 1º, § 3º"
+        }
+      ]
+    },
+    {
+      "id": "a1-b3",
+      "titulo": "Art. 2º: o que é via terrestre",
+      "incidencia": "alta",
+      "lei": {
+        "artigo": "CTB, art. 2º e parágrafo único",
+        "texto": "Art. 2º São vias terrestres urbanas e rurais as ruas, as avenidas, os logradouros, os caminhos, as passagens, as estradas e as rodovias, que terão seu uso regulamentado pelo órgão ou entidade com circunscrição sobre elas, de acordo com as peculiaridades locais e as circunstâncias especiais.\n\nParágrafo único. Para os efeitos deste Código, são consideradas vias terrestres as praias abertas à circulação pública, as vias internas pertencentes aos condomínios constituídos por unidades autônomas e as vias e áreas de estacionamento de estabelecimentos privados de uso coletivo. (Redação dada pela Lei nº 13.146, de 2015)"
+      },
+      "explicacao": "O art. 2º dá o rol de vias: ruas, avenidas, logradouros, caminhos, passagens, estradas e rodovias, urbanas ou rurais. O uso é regulamentado pelo órgão com circunscrição sobre a via, e isso é importante para saber quem manda onde. O parágrafo único amplia o alcance. Mesmo sendo propriedade privada, para efeito do CTB também são vias: a praia **aberta** à circulação pública, a via interna de condomínio de **unidades autônomas** e as vias e áreas de estacionamento de estabelecimentos privados de **uso coletivo** (pense em estacionamento de shopping ou de supermercado).",
+      "resumo": [
+        "Vias terrestres: ruas, avenidas, logradouros, caminhos, passagens, estradas e rodovias.",
+        "Uso regulamentado pelo órgão ou entidade com circunscrição.",
+        "Também são vias: praias abertas à circulação pública.",
+        "Também: vias internas de condomínios de unidades autônomas.",
+        "Também: vias e áreas de estacionamento de estabelecimentos privados de uso coletivo."
+      ],
+      "macete": "PCE: Praia aberta, Condomínio de unidades autônomas, Estacionamento de uso coletivo. Os três entram como “via”.",
+      "pegadinhas": [
+        "Só a praia “aberta à circulação pública”.",
+        "O condomínio precisa ser de “unidades autônomas”.",
+        "Propriedade privada não afasta, por si só, a aplicação do CTB.",
+        "O uso é regulamentado pelo órgão com circunscrição sobre a via, e não por qualquer órgão."
+      ],
+      "questoes": [
+        {
+          "id": "a1-q06",
+          "tipo": "ce",
+          "enunciado": "Para os efeitos do CTB, são consideradas vias terrestres as vias internas pertencentes aos condomínios constituídos por unidades autônomas.",
+          "gabarito": "C",
+          "comentario": "Reprodução do parágrafo único do art. 2º, com a redação dada pela Lei nº 13.146/2015.",
+          "dispositivo": "CTB, art. 2º, parágrafo único",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          }
+        },
+        {
+          "id": "a1-q07",
+          "tipo": "ce",
+          "enunciado": "Para os efeitos do CTB, todas as praias são consideradas vias terrestres, independentemente de estarem ou não abertas à circulação pública.",
+          "gabarito": "E",
+          "comentario": "A lei só inclui as praias “abertas à circulação pública”. O uso de “todas” e a retirada da condição tornam o item errado.",
+          "dispositivo": "CTB, art. 2º, parágrafo único",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          }
+        },
+        {
+          "id": "a1-q08",
+          "tipo": "me",
+          "enunciado": "Para os efeitos do CTB, NÃO se enquadra expressamente na regra do parágrafo único do art. 2º, que amplia o conceito de via terrestre:",
+          "opcoes": [
+            "praia aberta à circulação pública.",
+            "via interna de condomínio constituído por unidades autônomas.",
+            "área de estacionamento de estabelecimento privado de uso coletivo.",
+            "via de acesso interno de residência unifamiliar, de uso exclusivo do morador.",
+            "via de estacionamento de estabelecimento privado de uso coletivo."
+          ],
+          "gabarito": "D",
+          "comentario": "O parágrafo único cita praias abertas, vias internas de condomínios de unidades autônomas e vias e áreas de estacionamento de estabelecimentos privados de uso coletivo. O acesso interno de uma residência, de uso exclusivo do morador, não está no rol.",
+          "dispositivo": "CTB, art. 2º, parágrafo único",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          }
+        },
+        {
+          "id": "a1-q29",
+          "tipo": "ce",
+          "enunciado": "Para os efeitos do CTB, as praias abertas à circulação pública são consideradas vias terrestres.",
+          "gabarito": "C",
+          "comentario": "O parágrafo único do art. 2º diz isso literalmente: praias abertas à circulação pública entram no conceito de via terrestre. O que o texto exige é a abertura à circulação pública: praia fechada ou de acesso restrito não está nessa regra.",
+          "dispositivo": "CTB, art. 2º, parágrafo único",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          }
+        },
+        {
+          "id": "a1-q30",
+          "tipo": "ce",
+          "enunciado": "O pátio de estacionamento de um centro comercial, estabelecimento privado de uso coletivo, é considerado via terrestre para os efeitos do CTB.",
+          "gabarito": "C",
+          "comentario": "O parágrafo único do art. 2º inclui \"as vias e áreas de estacionamento de estabelecimentos privados de uso coletivo\". O dono ser particular não tira a área do conceito, porque o uso é coletivo.",
+          "dispositivo": "CTB, art. 2º, parágrafo único",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          }
+        },
+        {
+          "id": "a1-q31",
+          "tipo": "ce",
+          "enunciado": "O CTB considera vias terrestres somente as vias públicas: as vias internas de condomínios de unidades autônomas e os estacionamentos de estabelecimentos privados ficam fora do seu conceito.",
+          "gabarito": "E",
+          "comentario": "O parágrafo único do art. 2º amplia o conceito justamente para incluir as vias internas dos condomínios constituídos por unidades autônomas e as vias e áreas de estacionamento de estabelecimentos privados de uso coletivo, mesmo sendo privadas.",
+          "dispositivo": "CTB, art. 2º, parágrafo único",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          }
+        },
+        {
+          "id": "a1-q32",
+          "tipo": "ce",
+          "enunciado": "O uso das vias terrestres urbanas e rurais é regulamentado pelo órgão ou entidade com circunscrição sobre elas, de acordo com as peculiaridades locais e as circunstâncias especiais.",
+          "gabarito": "C",
+          "comentario": "É a parte final do caput do art. 2º. Quem manda na regulamentação do uso de cada via é o órgão ou entidade com circunscrição sobre ela.",
+          "dispositivo": "CTB, art. 2º, caput",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          }
+        },
+        {
+          "id": "a1-q33",
+          "tipo": "ce",
+          "enunciado": "Segundo o caput do art. 2º do CTB, vias terrestres são apenas as ruas, as avenidas e as rodovias; caminhos e passagens não estão incluídos no conceito.",
+          "gabarito": "E",
+          "comentario": "O caput do art. 2º enumera: ruas, avenidas, logradouros, caminhos, passagens, estradas e rodovias. Caminhos e passagens estão expressamente incluídos, e a lista não se limita a ruas, avenidas e rodovias.",
+          "dispositivo": "CTB, art. 2º, caput",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          }
+        },
+        {
+          "id": "a1-p17",
+          "tipo": "me",
+          "fonte": {
+            "origem": "prova",
+            "texto": "Pref. de Teresina (GCM) 2019 · Nucepe",
+            "conferido": true
+          },
+          "enunciado": "Em relação às disposições preliminares do Código de Trânsito Brasileiro, marque a alternativa INCORRETA.",
+          "opcoes": [
+            "Para os efeitos do referido Código, não são consideradas vias terrestres as praias abertas à circulação pública, as vias internas pertencentes aos condomínios constituídos por unidades autônomas e as vias e áreas de estacionamento de estabelecimentos privados de uso coletivo.",
+            "Os órgãos e entidades de trânsito pertencentes ao Sistema Nacional de Trânsito darão prioridade em suas ações à defesa da vida, nela incluída a preservação da saúde e do meio ambiente.",
+            "O trânsito, em condições seguras, é um direito de todos e dever dos órgãos e entidades componentes do Sistema Nacional de Trânsito, a estes cabendo, no âmbito das respectivas competências, adotar as medidas destinadas a assegurar esse direito.",
+            "Os órgãos e entidades componentes do Sistema Nacional de Trânsito respondem, no âmbito das respectivas competências, objetivamente, por danos causados aos cidadãos em virtude de ação, omissão ou erro na execução e manutenção de programas, projetos e serviços que garantam o exercício do direito do trânsito seguro.",
+            "As disposições do Código são aplicáveis a qualquer veículo, bem como aos proprietários, condutores dos veículos nacionais ou estrangeiros e às pessoas nele expressamente mencionadas."
+          ],
+          "gabarito": "A",
+          "comentario": "Gabarito A (a questão pede a INCORRETA). A A inverte o parágrafo único do art. 2º: praias abertas à circulação pública, vias internas de condomínios de unidades autônomas e vias e áreas de estacionamento de estabelecimentos privados de uso coletivo SÃO vias terrestres. As outras quatro estão certas: B é o art. 1º, § 5º; C o art. 1º, § 2º; D o art. 1º, § 3º; E o art. 3º. Pegadinha: enunciado \"assinale a incorreta\" com cinco cópias da lei, uma delas com um \"não\" colocado onde não existe. Leia cada alternativa procurando negações e palavras como \"somente\", \"apenas\" e \"exclusivamente\".",
+          "dispositivo": "CTB, art. 2º, parágrafo único, e arts. 1º e 3º"
+        },
+        {
+          "id": "a1-p18",
+          "tipo": "me",
+          "fonte": {
+            "origem": "prova",
+            "texto": "Detran-AM 2022 · IBFC",
+            "conferido": true
+          },
+          "enunciado": "As vias terrestres, consideradas no Código Nacional de Trânsito, têm seu uso regulamentado de acordo com as peculiaridades locais e circunstâncias especiais. Não são consideradas como vias terrestres os seguintes locais:",
+          "opcoes": [
+            "praias abertas à circulação pública",
+            "vias internas pertencentes aos condomínios constituídos por unidades autônomas",
+            "vias e áreas de estacionamento de estabelecimentos privados de uso coletivo",
+            "praias fechadas à circulação pública"
+          ],
+          "gabarito": "D",
+          "comentario": "Gabarito D, pela exclusão. O parágrafo único do art. 2º lista o que ENTRA como via terrestre: praia ABERTA à circulação pública (A), vias internas de condomínio de unidades autônomas (B) e vias e áreas de estacionamento de estabelecimento privado de uso coletivo (C). A praia fechada à circulação pública não está na lista, então fica fora do CTB. Pegadinha: a pergunta é \"quais NÃO são\", e três alternativas trazem justamente o que é via. O ponto de decisão é a palavra \"abertas\" x \"fechadas\".",
+          "dispositivo": "CTB, art. 2º, parágrafo único"
+        },
+        {
+          "id": "a1-p19",
+          "tipo": "me",
+          "fonte": {
+            "origem": "prova",
+            "texto": "Detran-AM 2022 · IBFC",
+            "conferido": true
+          },
+          "enunciado": "Tomando-se como referência as disposições contidas no Código de Trânsito Brasileiro (CTB), assinale a alternativa incorreta.",
+          "opcoes": [
+            "Os órgãos do Sistema Nacional de Trânsito respondem, no âmbito das respectivas competências, subjetivamente, por danos causados aos cidadãos em virtude de ação, omissão ou erro na execução e manutenção de programas, projetos e serviços que garantam o exercício do direito do trânsito seguro.",
+            "São consideradas vias terrestres as praias abertas à circulação pública, as vias internas pertencentes aos condomínios constituídos por unidades autônomas e as vias e áreas de estacionamento de estabelecimentos privados de uso coletivo.",
+            "O trânsito, em condições seguras, é um direito de todos e dever dos órgãos e entidades componentes do Sistema Nacional de Trânsito, a estes cabendo, no âmbito das respectivas competências, adotar as medidas destinadas a assegurar esse direito.",
+            "São vias terrestres urbanas e rurais as ruas, as avenidas, os logradouros, os caminhos, as passagens, as estradas e as rodovias, que terão seu uso regulamentado pelo órgão ou entidade com circunscrição sobre elas, de acordo com as peculiaridades locais e as circunstâncias especiais."
+          ],
+          "gabarito": "A",
+          "comentario": "Gabarito A (pede a INCORRETA). A A troca \"objetivamente\" por \"subjetivamente\" no art. 1º, § 3º: os órgãos e entidades do SNT respondem de forma objetiva, sem prova de culpa. As outras três estão certas: B repete o parágrafo único do art. 2º; C repete o art. 1º, § 2º; D repete o caput do art. 2º. Pegadinha: é a troca mais repetida pelas bancas neste assunto. Se a frase fala em responsabilidade dos órgãos do trânsito, procure se a palavra é \"objetivamente\" ou \"subjetivamente\" antes de ler o resto.",
+          "dispositivo": "CTB, art. 1º, §§ 2º e 3º, e art. 2º"
+        },
+        {
+          "id": "a1-q40",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O tráfego de veículos na via interna de um condomínio formado por unidades autônomas é regido exclusivamente pelo regimento do próprio condomínio, por se tratar de propriedade privada.",
+          "gabarito": "E",
+          "comentario": "O parágrafo único do art. 2º coloca as vias internas de condomínios de unidades autônomas entre as vias terrestres. O regimento do condomínio pode criar regras complementares (por exemplo, limite de velocidade menor), mas não afasta o CTB. Pegadinha: o argumento \"é propriedade privada\" parece lógico, mas a lei fez uma exceção expressa para três situações: condomínios, estacionamentos de uso coletivo e praias abertas. A palavra \"exclusivamente\" também costuma indicar erro.",
+          "dispositivo": "CTB, art. 2º, parágrafo único"
+        },
+        {
+          "id": "a1-q41",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O pátio de estacionamento de um posto de combustíveis anexo a um centro comercial, à margem de uma rodovia, é área de estabelecimento privado de uso coletivo. Por isso, o acidente de trânsito ocorrido ali submete-se às normas do CTB, embora a área seja particular.",
+          "gabarito": "C",
+          "comentario": "O parágrafo único do art. 2º considera vias terrestres as vias e áreas de estacionamento de estabelecimentos privados de uso coletivo. Posto de combustíveis e centro comercial recebem o público em geral, então o pátio é uma dessas áreas. O fato de a área ser particular, sozinho, não tira o CTB. Pegadinha: antes de 2016 a lei não trazia essa regra, e muita gente ainda responde \"área particular, não é trânsito\". Hoje o critério é o uso coletivo.",
+          "dispositivo": "CTB, art. 2º, parágrafo único"
+        },
+        {
+          "id": "a1-q53",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "São vias terrestres urbanas e rurais as ruas, as avenidas, os logradouros, os caminhos, as passagens, as estradas e as rodovias, que terão seu uso regulamentado pelo órgão ou entidade com circunscrição sobre elas, de acordo com as peculiaridades locais e as circunstâncias especiais.",
+          "gabarito": "C",
+          "comentario": "Passo a passo: o item copia o art. 2º, caput. A lista de vias está completa (ruas, avenidas, logradouros, caminhos, passagens, estradas e rodovias), e o uso é regulamentado pelo órgão ou entidade COM CIRCUNSCRIÇÃO sobre a via, conforme as peculiaridades locais e as circunstâncias especiais. Está tudo de acordo com a lei, então o item está CERTO. Pegadinha da banca: trocar quem regulamenta (por exemplo, dizer que é sempre o CONTRAN ou a União) ou tirar um item da lista. Quem regulamenta a via é quem tem circunscrição sobre ela.",
+          "dispositivo": "CTB, art. 2º, caput"
+        },
+        {
+          "id": "a1-q54",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Para os efeitos do CTB, são consideradas vias terrestres as praias abertas à circulação pública, as vias internas pertencentes aos condomínios constituídos por unidades autônomas e as vias e áreas de estacionamento de estabelecimentos públicos de uso coletivo.",
+          "gabarito": "E",
+          "comentario": "Passo a passo: o parágrafo único do art. 2º traz três casos. Os dois primeiros estão certos no item (praias abertas à circulação pública e vias internas de condomínios de unidades autônomas). O terceiro foi adulterado: a lei fala em estabelecimentos PRIVADOS de uso coletivo, e o item diz \"públicos\". Por isso está ERRADO. Pegadinha da banca: trocar \"privados\" por \"públicos\". Guarde assim: o CTB quer alcançar a área PARTICULAR que recebe o público em geral (shopping, supermercado, posto de combustíveis).",
+          "dispositivo": "CTB, art. 2º, parágrafo único"
+        }
+      ]
+    },
+    {
+      "id": "a1-b4",
+      "titulo": "Arts. 3º e 4º: a quem vale e onde estão as definições",
+      "incidencia": "media",
+      "lei": {
+        "artigo": "CTB, arts. 3º e 4º",
+        "texto": "Art. 3º As disposições deste Código são aplicáveis a qualquer veículo, bem como aos proprietários, condutores dos veículos nacionais ou estrangeiros e às pessoas nele expressamente mencionadas.\n\nArt. 4º Os conceitos e definições estabelecidos para os efeitos deste Código são os constantes do Anexo I."
+      },
+      "explicacao": "O art. 3º é amplo: qualquer veículo, proprietários e condutores, nacionais ou estrangeiros, e as pessoas que o Código cita expressamente (pedestres, por exemplo). A letra do artigo não faz distinção por nacionalidade. O art. 4º só indica onde buscar o significado das palavras: o **Anexo I**. Na prova, quando o item cita um conceito (via, pista, acostamento, automóvel...), a resposta está no Anexo I, e não no sentido comum da palavra.",
+      "resumo": [
+        "Aplica-se a qualquer veículo, aos proprietários e aos condutores.",
+        "Veículos nacionais ou estrangeiros.",
+        "Alcança também as pessoas nele expressamente mencionadas.",
+        "Conceitos e definições: Anexo I."
+      ],
+      "macete": "Art. 3º = ninguém escapa (qualquer veículo, qualquer nacionalidade). Art. 4º = dúvida de palavra? Vá ao Anexo I.",
+      "pegadinhas": [
+        "Limitar o CTB aos veículos nacionais.",
+        "Dizer que as definições estão em resoluções do CONTRAN: a lei manda para o Anexo I.",
+        "Trocar “Anexo I” por outro anexo."
+      ],
+      "questoes": [
+        {
+          "id": "a1-q09",
+          "tipo": "ce",
+          "enunciado": "As disposições do CTB são aplicáveis a qualquer veículo, bem como a proprietários e condutores dos veículos nacionais ou estrangeiros e às pessoas nele expressamente mencionadas.",
+          "gabarito": "C",
+          "comentario": "É a redação do art. 3º. Não há restrição por nacionalidade do veículo ou do condutor.",
+          "dispositivo": "CTB, art. 3º",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          }
+        },
+        {
+          "id": "a1-q10",
+          "tipo": "me",
+          "enunciado": "Para os efeitos do CTB, os conceitos e definições estabelecidos são os constantes:",
+          "opcoes": [
+            "das resoluções do CONTRAN.",
+            "do Anexo II.",
+            "do Anexo I.",
+            "do Regimento Interno do Sistema Nacional de Trânsito.",
+            "do Manual Brasileiro de Fiscalização de Trânsito."
+          ],
+          "gabarito": "C",
+          "comentario": "O art. 4º remete expressamente os conceitos e definições ao Anexo I do Código.",
+          "dispositivo": "CTB, art. 4º",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          }
+        },
+        {
+          "id": "a1-q42",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "As disposições do CTB não se aplicam aos condutores de veículos estrangeiros que circulem pelo território nacional.",
+          "gabarito": "E",
+          "comentario": "O art. 3º diz que o CTB se aplica a qualquer veículo e aos proprietários e condutores dos veículos \"nacionais ou estrangeiros\". Não existe exceção para estrangeiros. Pegadinha: a banca insere um \"não\" ou um \"ressalvados os estrangeiros\" no texto do art. 3º. Esse artigo é curto e cai com frequência por copiar e colar, trocando só uma expressão.",
+          "dispositivo": "CTB, art. 3º"
+        },
+        {
+          "id": "a1-q43",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "As disposições do CTB alcançam os proprietários e condutores de veículos estrangeiros somente quando estes forem residentes no país.",
+          "gabarito": "E",
+          "comentario": "O art. 3º não pergunta onde mora o condutor: vale para condutores de veículos nacionais ou estrangeiros, residam ou não no país. Acrescentar \"somente quando residentes\" cria uma condição que a lei não tem. Pegadinha: sempre que a banca acrescentar uma exigência (\"desde que\", \"somente se\", \"apenas quando\") a um artigo que não a traz, a frase está errada. Aqui a palavra-chave é \"somente\".",
+          "dispositivo": "CTB, art. 3º"
+        }
+      ]
+    },
+    {
+      "id": "a1-b5",
+      "titulo": "Anexo I: via, pista, acostamento, parada e estacionamento",
+      "incidencia": "alta",
+      "lei": {
+        "artigo": "CTB, Anexo I",
+        "texto": "VIA - superfície por onde transitam veículos, pessoas e animais, compreendendo a pista, a calçada, o acostamento, ilha e canteiro central.\n\nPISTA - parte da via normalmente utilizada para a circulação de veículos, identificada por elementos separadores ou por diferença de nível em relação às calçadas, ilhas ou aos canteiros centrais.\n\nACOSTAMENTO - parte da via diferenciada da pista de rolamento destinada à parada ou estacionamento de veículos, em caso de emergência, e à circulação de pedestres e bicicletas, quando não houver local apropriado para esse fim.\n\nCANTEIRO CENTRAL - obstáculo físico construído como separador de duas pistas de rolamento, eventualmente substituído por marcas viárias (canteiro fictício).\n\nPARADA - imobilização do veículo com a finalidade e pelo tempo estritamente necessário para efetuar embarque ou desembarque de passageiros.\n\nESTACIONAMENTO - imobilização de veículos por tempo superior ao necessário para embarque ou desembarque de passageiros."
+      },
+      "explicacao": "Pense na **via** como a rua inteira: pista, calçada, acostamento, ilha e canteiro central. A **pista** é só a parte por onde os veículos normalmente circulam. Quem confunde via com pista cai na pegadinha clássica. O **acostamento** não é faixa extra de rodagem: é para parada ou estacionamento em **emergência** e, quando não houver local apropriado, para circulação de pedestres e bicicletas. E, para a lei, parada e estacionamento se diferenciam pelo tempo: parada é o tempo estritamente necessário para embarque ou desembarque; passou disso, é estacionamento.",
+      "resumo": [
+        "Via = pista + calçada + acostamento + ilha + canteiro central.",
+        "Pista = parte normalmente usada pelos veículos.",
+        "Acostamento = parada/estacionamento em emergência (e pedestres/bicicletas, sem local apropriado).",
+        "Parada = tempo estritamente necessário para embarque ou desembarque.",
+        "Estacionamento = tempo superior ao necessário para embarque ou desembarque."
+      ],
+      "macete": "VIA é a casa inteira; PISTA é só a sala dos veículos.",
+      "pegadinhas": [
+        "“Via e pista são sinônimos”: errado.",
+        "Acostamento é para emergência, e não para circulação regular.",
+        "A diferença entre parada e estacionamento é o tempo e a finalidade.",
+        "Canteiro central é obstáculo físico entre duas pistas e pode ser fictício (marcas viárias)."
+      ],
+      "questoes": [
+        {
+          "id": "a1-q11",
+          "tipo": "ce",
+          "enunciado": "Para o CTB, os termos via e pista são equivalentes, pois ambos designam a superfície por onde transitam veículos, pessoas e animais, incluídos ilhas e canteiros centrais.",
+          "gabarito": "E",
+          "comentario": "Via é a superfície por onde transitam veículos, pessoas e animais, compreendendo pista, calçada, acostamento, ilha e canteiro central. Pista é apenas a parte da via normalmente utilizada para a circulação de veículos.",
+          "dispositivo": "CTB, Anexo I (via e pista)",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          }
+        },
+        {
+          "id": "a1-q12",
+          "tipo": "me",
+          "enunciado": "Segundo a definição do Anexo I do CTB, o acostamento destina-se:",
+          "opcoes": [
+            "à circulação regular de veículos lentos, para liberar a pista.",
+            "à parada ou estacionamento de veículos em caso de emergência e, quando não houver local apropriado, à circulação de pedestres e bicicletas.",
+            "ao estacionamento regular de veículos de carga.",
+            "à ultrapassagem de veículos em trechos de pista simples.",
+            "ao retorno e à conversão de veículos."
+          ],
+          "gabarito": "B",
+          "comentario": "O Anexo I define acostamento como a parte da via diferenciada da pista, destinada à parada ou estacionamento em emergência e à circulação de pedestres e bicicletas quando não houver local apropriado.",
+          "dispositivo": "CTB, Anexo I (acostamento)",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          }
+        },
+        {
+          "id": "a1-q13",
+          "tipo": "ce",
+          "enunciado": "Parada é a imobilização do veículo com a finalidade e pelo tempo estritamente necessário para embarque ou desembarque de passageiros; a imobilização por tempo superior ao necessário para isso configura estacionamento.",
+          "gabarito": "C",
+          "comentario": "Reproduz as definições de parada e de estacionamento do Anexo I.",
+          "dispositivo": "CTB, Anexo I (parada e estacionamento)",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          }
+        },
+        {
+          "id": "a1-p01",
+          "tipo": "me",
+          "fonte": {
+            "origem": "prova",
+            "texto": "Pref. de Peruíbe 2023 · Vunesp",
+            "conferido": true
+          },
+          "enunciado": "Para efeito do Anexo I do Código de Trânsito Brasileiro, a parte da via diferenciada da pista de rolamento, destinada a parada ou estacionamento de veículos em caso de emergência, trata-se de:",
+          "opcoes": [
+            "acostamento.",
+            "multas.",
+            "legislação.",
+            "normas técnicas.",
+            "valas de acesso."
+          ],
+          "gabarito": "A",
+          "comentario": "O Anexo I define acostamento como a parte da via diferenciada da pista de rolamento, destinada à parada ou estacionamento de veículos em caso de emergência (e à circulação de pedestres e bicicletas, quando não houver local apropriado).",
+          "dispositivo": "CTB, Anexo I (acostamento)"
+        },
+        {
+          "id": "a1-q37",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Um motorista mantém seu automóvel imobilizado por dez minutos, com ele ao volante, apenas esperando um conhecido sair de um prédio. Pelo Anexo I do CTB, essa situação caracteriza estacionamento, e não parada.",
+          "gabarito": "C",
+          "comentario": "O Anexo I define parada como a imobilização pelo tempo estritamente necessário para embarque ou desembarque de passageiros, e estacionamento como a imobilização por tempo superior a esse. Dez minutos esperando alguém passam do tempo de embarcar, então é estacionamento. Estar ou não dentro do carro não muda a classificação. Pegadinha: a banca coloca o motorista \"no volante, de motor ligado\" para induzir a pensar em parada. A lei olha o tempo e a finalidade, não a presença do condutor.",
+          "dispositivo": "CTB, Anexo I (parada e estacionamento)"
+        },
+        {
+          "id": "a1-q56",
+          "tipo": "me",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Para efeito do Anexo I do Código de Trânsito Brasileiro, adotam-se as seguintes definições. Assinale a alternativa correta.",
+          "opcoes": [
+            "ACOSTAMENTO – parte da via diferenciada da pista de atalho destinada à parada ou estacionamento de veículos, em caso de emergência, e à circulação de pedestres e bicicletas, quando não houver local apropriado para esse fim.",
+            "ACOSTAMENTO – parte da via diferenciada da pista de rolamento destinada à parada ou estacionamento de veículos, em caso de emergência, e à circulação de pedestres, mas proibido bicicletas, quando não houver local apropriado para esse fim.",
+            "ACOSTAMENTO – parte da via diferenciada da pista de rolamento destinada à parada ou estacionamento de veículos, em caso de emergência, e à circulação de pedestres e bicicletas, mesmo quando houver local apropriado para esse fim.",
+            "ACOSTAMENTO – parte da via diferenciada da pista de rolamento destinada somente a estacionamento de veículos, em caso de emergência, e à circulação de pedestres e bicicletas, quando não houver local apropriado para esse fim.",
+            "ACOSTAMENTO – parte da via diferenciada da pista de rolamento destinada à parada ou estacionamento de veículos, em caso de emergência, e à circulação de pedestres e bicicletas, quando não houver local apropriado para esse fim."
+          ],
+          "gabarito": "E",
+          "comentario": "Passo a passo: o Anexo I define acostamento como a parte da via diferenciada da pista de rolamento, destinada à parada ou estacionamento de veículos em caso de emergência e à circulação de pedestres e bicicletas, quando não houver local apropriado para esse fim. A alternativa E é a única que copia isso. A A troca \"pista de rolamento\" por \"pista de atalho\". A B proíbe as bicicletas, que a lei permite. A C diz \"mesmo quando houver local apropriado\", o contrário da condição legal. A D diz \"somente estacionamento\", mas a lei fala em parada OU estacionamento. Pegadinha da banca: mudar uma palavra no meio da definição.",
+          "dispositivo": "CTB, Anexo I (acostamento)"
+        }
+      ]
+    },
+    {
+      "id": "a1-b6",
+      "titulo": "Anexo I: via rural, via urbana, rodovia e estrada",
+      "incidencia": "alta",
+      "lei": {
+        "artigo": "CTB, Anexo I",
+        "texto": "VIA RURAL - estradas e rodovias.\n\nVIA URBANA - ruas, avenidas, vielas, ou caminhos e similares abertos à circulação pública, situados na área urbana, caracterizados principalmente por possuírem imóveis edificados ao longo de sua extensão.\n\nRODOVIA - via rural pavimentada.\n\nESTRADA - via rural não pavimentada."
+      },
+      "explicacao": "A conta é curta: **via rural** é o gênero (estradas e rodovias); **rodovia** é a rural **pavimentada**; **estrada** é a rural **não pavimentada**. Na abordagem, isso muda o limite supletivo de velocidade: 60 km/h na estrada, mas 100 ou 110 na rodovia, dependendo da pista. Já a via urbana é caracterizada principalmente por ter imóveis edificados ao longo da extensão, e fica na área urbana.",
+      "resumo": [
+        "Via rural = estradas e rodovias.",
+        "Rodovia = via rural pavimentada.",
+        "Estrada = via rural não pavimentada.",
+        "Via urbana: ruas, avenidas, vielas e similares na área urbana, com imóveis edificados ao longo."
+      ],
+      "macete": "RoDovia tem Asfalto; EStrada é Terra (não pavimentada).",
+      "pegadinhas": [
+        "Inverter rodovia e estrada.",
+        "Chamar de “estrada” a rural pavimentada.",
+        "Achar que a via rural é só a estrada: a rural inclui rodovias e estradas."
+      ],
+      "questoes": [
+        {
+          "id": "a1-q14",
+          "tipo": "ce",
+          "enunciado": "Para o CTB, rodovia é a via rural pavimentada, e estrada é a via rural não pavimentada.",
+          "gabarito": "C",
+          "comentario": "Certo. O Anexo I define as duas vias rurais pela pavimentação: rodovia é a via rural pavimentada; estrada é a via rural não pavimentada. O erro clássico é inverter os dois conceitos. Para guardar: rodovia tem pavimento, estrada não tem.",
+          "dispositivo": "CTB, Anexo I (rodovia e estrada)",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          }
+        },
+        {
+          "id": "a1-q15",
+          "tipo": "ce",
+          "enunciado": "De acordo com o Anexo I do CTB, a expressão via rural alcança apenas as estradas, isto é, as vias não pavimentadas.",
+          "gabarito": "E",
+          "comentario": "O Anexo I diz que via rural são “estradas e rodovias”. O item exclui as rodovias (pavimentadas) e, por isso, está errado.",
+          "dispositivo": "CTB, Anexo I (via rural)",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          }
+        },
+        {
+          "id": "a1-p02",
+          "tipo": "me",
+          "fonte": {
+            "origem": "prova",
+            "texto": "EPC 2023 · Vunesp",
+            "conferido": true
+          },
+          "enunciado": "De acordo com o artigo 60 do Código de Trânsito Brasileiro (CTB), assinale a alternativa que apresenta um tipo de via que é classificada como via rural.",
+          "opcoes": [
+            "Local",
+            "Coletora",
+            "Preferencial",
+            "Rodovia",
+            "Arterial"
+          ],
+          "gabarito": "D",
+          "comentario": "O art. 60, II, divide as vias rurais em rodovias e estradas. Local, coletora e arterial são vias urbanas (art. 60, I). “Preferencial” não é classe de via do art. 60.",
+          "dispositivo": "CTB, art. 60, II"
+        }
+      ]
+    },
+    {
+      "id": "a1-b7",
+      "titulo": "Art. 60: as classes de via e as quatro vias urbanas",
+      "incidencia": "alta",
+      "lei": {
+        "artigo": "CTB, art. 60 e Anexo I",
+        "texto": "Art. 60. As vias abertas à circulação, de acordo com sua utilização, classificam-se em:\n\nI - vias urbanas:\na) via de trânsito rápido;\nb) via arterial;\nc) via coletora;\nd) via local;\n\nII - vias rurais:\na) rodovias;\nb) estradas.\n\nANEXO I\nVIA DE TRÂNSITO RÁPIDO - aquela caracterizada por acessos especiais com trânsito livre, sem interseções em nível, sem acessibilidade direta aos lotes lindeiros e sem travessia de pedestres em nível.\n\nVIA ARTERIAL - aquela caracterizada por interseções em nível, geralmente controlada por semáforo, com acessibilidade aos lotes lindeiros e às vias secundárias e locais, possibilitando o trânsito entre as regiões da cidade.\n\nVIA COLETORA - aquela destinada a coletar e distribuir o trânsito que tenha necessidade de entrar ou sair das vias de trânsito rápido ou arteriais, possibilitando o trânsito dentro das regiões da cidade.\n\nVIA LOCAL - aquela caracterizada por interseções em nível não semaforizadas, destinada apenas ao acesso local ou a áreas restritas."
+      },
+      "explicacao": "São seis classes no total: quatro urbanas e duas rurais (rodovias e estradas). Das urbanas, vá do mais “livre” ao mais “caseiro”. A **via de trânsito rápido** não tem cruzamento em nível, não dá acesso direto aos lotes e não tem travessia de pedestres em nível. A **arterial** tem cruzamentos em nível, geralmente com semáforo, e liga as regiões da cidade. A **coletora** recolhe e distribui o trânsito entre as locais e as rápidas ou arteriais. A **local** é para acesso local ou áreas restritas, com interseções sem semáforo.",
+      "resumo": [
+        "Urbanas: trânsito rápido, arterial, coletora e local.",
+        "Rurais: rodovias e estradas.",
+        "Trânsito rápido: sem interseção em nível, sem acesso direto aos lotes, sem travessia de pedestres em nível.",
+        "Arterial: interseções em nível, geralmente com semáforo.",
+        "Coletora: coleta e distribui o trânsito.",
+        "Local: interseções não semaforizadas, acesso local ou áreas restritas."
+      ],
+      "macete": "Do mais livre ao mais caseiro: Rápida, Arterial, Coletora, Local (80, 60, 40 e 30 km/h sem placa).",
+      "pegadinhas": [
+        "Trânsito rápido NÃO tem interseção em nível nem travessia de pedestres em nível.",
+        "Arterial é “geralmente” controlada por semáforo (não é sempre).",
+        "Local tem interseções NÃO semaforizadas.",
+        "Misturar as funções: quem coleta e distribui é a coletora."
+      ],
+      "questoes": [
+        {
+          "id": "a1-q16",
+          "tipo": "me",
+          "enunciado": "A via caracterizada por acessos especiais com trânsito livre, sem interseções em nível, sem acessibilidade direta aos lotes lindeiros e sem travessia de pedestres em nível é denominada via:",
+          "opcoes": [
+            "arterial.",
+            "coletora.",
+            "local.",
+            "de trânsito rápido.",
+            "rural."
+          ],
+          "gabarito": "D",
+          "comentario": "A alternativa D está certa: a via de trânsito rápido tem acessos especiais, trânsito livre, nenhuma interseção em nível, nenhum acesso direto aos lotes e nenhuma travessia de pedestres em nível (Anexo I). Quem lê “sem interseções em nível” já descarta a arterial, que tem interseções em nível, geralmente com semáforo. A coletora coleta e distribui o trânsito, e a local atende apenas ao acesso local ou a áreas restritas.",
+          "dispositivo": "CTB, art. 60, I, a, e Anexo I",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          }
+        },
+        {
+          "id": "a1-q17",
+          "tipo": "ce",
+          "enunciado": "As vias coletoras destinam-se a coletar e distribuir o trânsito que tenha necessidade de entrar ou sair das vias de trânsito rápido ou arteriais, possibilitando o trânsito dentro das regiões da cidade.",
+          "gabarito": "C",
+          "comentario": "Certo. A via coletora coleta e distribui o trânsito que precisa entrar ou sair das vias de trânsito rápido ou das arteriais, e permite o trânsito dentro das regiões da cidade (Anexo I). Para não confundir: a arterial liga as regiões da cidade entre si; a coletora circula dentro de cada região.",
+          "dispositivo": "CTB, art. 60, I, c, e Anexo I",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          }
+        },
+        {
+          "id": "a1-q18",
+          "tipo": "ce",
+          "enunciado": "Nas vias locais, as interseções em nível são semaforizadas e a função principal é possibilitar o trânsito entre as regiões da cidade.",
+          "gabarito": "E",
+          "comentario": "A via local é caracterizada por interseções em nível não semaforizadas e destina-se apenas ao acesso local ou a áreas restritas. Possibilitar o trânsito entre as regiões da cidade é função da via arterial.",
+          "dispositivo": "CTB, art. 60, I, d, e Anexo I",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          }
+        },
+        {
+          "id": "a1-p03",
+          "tipo": "me",
+          "fonte": {
+            "origem": "prova",
+            "texto": "Pref. de Jaguariúna 2023 · Vunesp",
+            "conferido": true
+          },
+          "enunciado": "As vias urbanas abertas à circulação, de acordo com sua utilização, classificam-se, conforme artigo 60 do CTB, em:",
+          "opcoes": [
+            "especial, conectora, de centro e de bairro.",
+            "especial, conectora, de centro, de bairro e de pedestres.",
+            "de trânsito rápido, arterial, coletora e local.",
+            "expressa, arterial, coletora, local e de pedestres.",
+            "de trânsito rápido, conectora, de bairro, residencial e de pedestres."
+          ],
+          "gabarito": "C",
+          "comentario": "O art. 60, I, lista exatamente quatro vias urbanas: de trânsito rápido, arterial, coletora e local.",
+          "dispositivo": "CTB, art. 60, I"
+        },
+        {
+          "id": "a1-p04",
+          "tipo": "me",
+          "fonte": {
+            "origem": "prova",
+            "texto": "EPC 2023 · Vunesp",
+            "conferido": true
+          },
+          "enunciado": "Via caracterizada por interseções em nível, geralmente controlada por semáforo, com acessibilidade aos lotes lindeiros e às vias secundárias e locais, possibilitando o trânsito entre as regiões da cidade, de acordo com o Anexo I, é denominada:",
+          "opcoes": [
+            "estrada.",
+            "via arterial.",
+            "trânsito rápido.",
+            "coletora.",
+            "rural."
+          ],
+          "gabarito": "B",
+          "comentario": "A alternativa B está certa. O enunciado reproduz a definição de via arterial do Anexo I: interseções em nível, geralmente controlada por semáforo, com acesso aos lotes lindeiros e às vias secundárias e locais, permitindo o trânsito entre as regiões da cidade. A pista-chave é “interseções em nível, geralmente com semáforo”: a via de trânsito rápido não tem interseção em nível, e a coletora atua dentro das regiões, não entre elas.",
+          "dispositivo": "CTB, art. 60, I, b, e Anexo I"
+        },
+        {
+          "id": "a1-p29",
+          "tipo": "me",
+          "fonte": {
+            "origem": "prova",
+            "texto": "Pref. de Guararapes 2023 · Vunesp",
+            "conferido": true
+          },
+          "enunciado": "Via caracterizada por interseções em nível, geralmente controlada por semáforo, com acessibilidade aos lotes lindeiros e às vias secundárias e locais, possibilitando o trânsito entre as regiões da cidade, de acordo com o Anexo I do CTB, é aquela denominada como",
+          "opcoes": [
+            "local.",
+            "transversal.",
+            "perimetral.",
+            "arterial.",
+            "coletora."
+          ],
+          "gabarito": "D",
+          "comentario": "Passo a passo: o Anexo I define via arterial como aquela caracterizada por interseções em nível, geralmente controlada por semáforo, com acessibilidade aos lotes lindeiros e às vias secundárias e locais, possibilitando o trânsito entre as regiões da cidade. As outras quatro vias urbanas: de trânsito rápido (acessos especiais, sem interseções em nível e sem travessia de pedestres em nível), coletora (coleta e distribui o trânsito entre as vias de trânsito rápido ou arteriais e as regiões da cidade) e local (interseções não semaforizadas, só acesso local). \"Transversal\" e \"perimetral\" não são classes do CTB. Resposta D.",
+          "dispositivo": "CTB, Anexo I (via arterial)"
+        },
+        {
+          "id": "a1-p30",
+          "tipo": "me",
+          "fonte": {
+            "origem": "prova",
+            "texto": "Pref. de Jericoacoara 2012 · Fundes",
+            "conferido": true
+          },
+          "enunciado": "De acordo com o Código de Trânsito Brasileiro, via é a superfície por onde transitam veículos, pessoas e animais, compreendendo a pista, a calçada, o acostamento, ilha e canteiro central. Assinale a única opção CORRETA, que classifica a via coletora:",
+          "opcoes": [
+            "Aquela caracterizada por acessos especiais com trânsito livre, sem interseções em nível, sem acessibilidade direta aos lotes lindeiros e sem travessia de pedestres em nível.",
+            "Aquela caracterizada por interseções em nível, geralmente controlada por semáforo, com acessibilidade aos lotes lindeiros e às vias secundárias e locais, possibilitando o trânsito entre as regiões da cidade.",
+            "Aquela destinada a coletar e distribuir o trânsito que tenha necessidade de entrar ou sair das vias de trânsito rápido ou arteriais, possibilitando o trânsito dentro das regiões da cidade.",
+            "Aquela caracterizada por interseções em nível não semaforizadas, destinada apenas ao acesso local ou a áreas restritas."
+          ],
+          "gabarito": "C",
+          "comentario": "Passo a passo: via coletora é aquela destinada a coletar e distribuir o trânsito que tenha necessidade de entrar ou sair das vias de trânsito rápido ou arteriais, possibilitando o trânsito dentro das regiões da cidade (alternativa C). A A descreve a via de trânsito rápido. A B descreve a arterial. A D descreve a via local. Dica de prova: leia as quatro definições na ordem do Anexo I e associe uma palavra-chave a cada uma (acessos especiais; semáforo; coletar e distribuir; só acesso local).",
+          "dispositivo": "CTB, Anexo I (via coletora)"
+        },
+        {
+          "id": "a1-p31",
+          "tipo": "me",
+          "fonte": {
+            "origem": "prova",
+            "texto": "TRT 18ª Região 2023 · FCC",
+            "conferido": true
+          },
+          "enunciado": "De acordo com a Lei nº 9.503/1997, considere: 1. Vias urbanas; 2. Vias rurais; a. Via de trânsito rápido; b. Estradas; c. Via local; d. Rodovias; e. Via coletora. A correta correlação quanto à utilização e à classificação das vias é:",
+          "opcoes": [
+            "1-a − 2-c − 2-b − 1-e − 1-d.",
+            "2-d − 1-c − 1-e − 2-a − 1-b.",
+            "2-b − 2-e − 1-a − 1-c − 1-d.",
+            "2-d − 1-e − 2-b − 2-c − 2-a.",
+            "1-a − 2-b − 1-e − 2-d − 1-c."
+          ],
+          "gabarito": "E",
+          "comentario": "Passo a passo: o art. 60 classifica as vias abertas à circulação. Vias urbanas: de trânsito rápido, arterial, coletora e local. Vias rurais: rodovias e estradas. Associando as letras do enunciado: a (trânsito rápido), c (local) e e (coletora) são urbanas (1); b (estradas) e d (rodovias) são rurais (2). A sequência da alternativa E (1-a, 2-b, 1-e, 2-d, 1-c) respeita isso. As demais colocam uma via urbana como rural ou o contrário. Macete: rural = rodovia (pavimentada) e estrada (não pavimentada).",
+          "dispositivo": "CTB, art. 60"
+        }
+      ]
+    },
+    {
+      "id": "a1-b8",
+      "titulo": "Art. 61: a regra da placa e as velocidades urbanas",
+      "incidencia": "alta",
+      "lei": {
+        "artigo": "CTB, art. 61, caput, § 1º, I, e § 2º",
+        "texto": "Art. 61. A velocidade máxima permitida para a via será indicada por meio de sinalização, obedecidas suas características técnicas e as condições de trânsito.\n\n§ 1º Onde não existir sinalização regulamentadora, a velocidade máxima será de:\n\nI - nas vias urbanas:\na) oitenta quilômetros por hora, nas vias de trânsito rápido:\nb) sessenta quilômetros por hora, nas vias arteriais;\nc) quarenta quilômetros por hora, nas vias coletoras;\nd) trinta quilômetros por hora, nas vias locais;\n\n§ 2º O órgão ou entidade de trânsito ou rodoviário com circunscrição sobre a via poderá regulamentar, por meio de sinalização, velocidades superiores ou inferiores àquelas estabelecidas no parágrafo anterior."
+      },
+      "explicacao": "A regra de ouro: **vale a velocidade da placa**. Os números do CTB são supletivos: só entram **onde não existir sinalização regulamentadora**. Nas vias urbanas sem placa, a escada é 80, 60, 40 e 30 km/h (trânsito rápido, arterial, coletora, local). E o § 2º mostra que o órgão com circunscrição pode regulamentar, por sinalização, velocidades **superiores ou inferiores**, ou seja, para cima ou para baixo.",
+      "resumo": [
+        "A velocidade máxima é a indicada por sinalização.",
+        "Sem sinalização regulamentadora: vale o limite do CTB.",
+        "Urbanas: 80 (trânsito rápido), 60 (arterial), 40 (coletora), 30 (local).",
+        "O órgão com circunscrição pode regulamentar velocidades superiores ou inferiores."
+      ],
+      "macete": "80-60-40-30: Rápida, Arterial, Coletora, Local.",
+      "pegadinhas": [
+        "O limite do CTB só vale se NÃO houver sinalização regulamentadora.",
+        "O órgão pode aumentar OU reduzir, e não apenas reduzir.",
+        "Trocar a ordem dos valores entre as quatro vias.",
+        "Confundir sinalização regulamentadora com sinalização de advertência."
+      ],
+      "questoes": [
+        {
+          "id": "a1-q19",
+          "tipo": "ce",
+          "enunciado": "Em via arterial urbana na qual não exista sinalização regulamentadora de velocidade, a velocidade máxima permitida é de 60 km/h.",
+          "gabarito": "C",
+          "comentario": "O art. 61, § 1º, I, b, fixa 60 km/h nas vias arteriais, onde não houver sinalização regulamentadora.",
+          "dispositivo": "CTB, art. 61, § 1º, I, b",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          }
+        },
+        {
+          "id": "a1-q20",
+          "tipo": "ce",
+          "enunciado": "O órgão ou entidade de trânsito ou rodoviário com circunscrição sobre a via somente pode regulamentar, por meio de sinalização, velocidades inferiores às previstas no § 1º do art. 61 do CTB.",
+          "gabarito": "E",
+          "comentario": "O § 2º permite regulamentar velocidades “superiores ou inferiores” às do § 1º. O advérbio “somente” e a limitação às inferiores tornam o item errado.",
+          "dispositivo": "CTB, art. 61, § 2º",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          }
+        },
+        {
+          "id": "a1-q21",
+          "tipo": "me",
+          "enunciado": "Onde não existir sinalização regulamentadora, a velocidade máxima nas vias urbanas coletoras e nas vias urbanas locais será, respectivamente, de:",
+          "opcoes": [
+            "60 km/h e 40 km/h.",
+            "40 km/h e 30 km/h.",
+            "30 km/h e 40 km/h.",
+            "50 km/h e 30 km/h.",
+            "40 km/h e 20 km/h."
+          ],
+          "gabarito": "B",
+          "comentario": "Pelo art. 61, § 1º, I, c e d, a via coletora tem 40 km/h e a via local, 30 km/h.",
+          "dispositivo": "CTB, art. 61, § 1º, I, c e d",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          }
+        },
+        {
+          "id": "a1-p05",
+          "tipo": "me",
+          "fonte": {
+            "origem": "prova",
+            "texto": "Pref. de Sertãozinho 2023 · Vunesp",
+            "conferido": true
+          },
+          "enunciado": "Ao trafegar por uma via de trânsito rápido que não esteja sinalizada com placa de velocidade máxima permitida, um condutor não poderá ultrapassar a velocidade máxima de:",
+          "opcoes": [
+            "40 km/h",
+            "50 km/h",
+            "60 km/h",
+            "70 km/h",
+            "80 km/h"
+          ],
+          "gabarito": "E",
+          "comentario": "Sem sinalização regulamentadora, a via de trânsito rápido tem máxima de 80 km/h (art. 61, § 1º, I, a).",
+          "dispositivo": "CTB, art. 61, § 1º, I, a"
+        },
+        {
+          "id": "a1-p20",
+          "tipo": "me",
+          "fonte": {
+            "origem": "prova",
+            "texto": "CORE-SP 2019 · Inaz do Pará",
+            "conferido": true
+          },
+          "enunciado": "A velocidade máxima permitida para a via será indicada por meio da sinalização de regulamentação; porém, na ausência desta, o condutor transitando na via de trânsito rápido deve manter a velocidade máxima permitida de:",
+          "opcoes": [
+            "60 km/h.",
+            "110 km/h.",
+            "100 km/h.",
+            "80 km/h.",
+            "90 km/h."
+          ],
+          "gabarito": "D",
+          "comentario": "Gabarito D. Sem placa de velocidade, a via de trânsito rápido tem máxima de 80 km/h, para qualquer veículo (art. 61, § 1º, I, a). Ordem das vias urbanas: trânsito rápido 80, arterial 60, coletora 40, local 30. Por que as outras caem: 110 e 100 são valores das rodovias, para automóveis, camionetas, caminhonetes e motocicletas (pista dupla e simples); 90 é dos \"demais veículos\" nas rodovias; 60 é da arterial e também das estradas. Pegadinha: as alternativas trazem números de outras vias que existem no CTB. A banca coloca os valores certos na via errada.",
+          "dispositivo": "CTB, art. 61, § 1º, I, a"
+        },
+        {
+          "id": "a1-p21",
+          "tipo": "me",
+          "fonte": {
+            "origem": "prova",
+            "texto": "Pref. de Petrolina 2019 · IAUPE",
+            "conferido": true
+          },
+          "enunciado": "O Código de Trânsito Brasileiro (CTB) classifica as vias abertas à circulação em vias urbanas e vias rurais. O CTB determina que a velocidade máxima permitida para a via será indicada por meio de sinalização. Nos casos em que não houver sinalização regulamentadora, o CTB determina a velocidade máxima permitida para as vias. Assinale a alternativa que NÃO está de acordo com o CTB.",
+          "opcoes": [
+            "80 km/h para via rural tipo estrada",
+            "80 km/h para via urbana de trânsito rápido",
+            "60 km/h para via urbana arterial",
+            "40 km/h para via urbana coletora",
+            "30 km/h para via urbana local"
+          ],
+          "gabarito": "A",
+          "comentario": "Gabarito A (pede o que NÃO está de acordo com o CTB). Estrada é via rural NÃO pavimentada, e sem sinalização a máxima é 60 km/h (art. 61, § 1º, II, c), e não 80. As demais estão certas: trânsito rápido 80, arterial 60, coletora 40, local 30 (art. 61, § 1º, I). Pegadinha: o 80 aparece duas vezes (estrada e via de trânsito rápido); só o da via de trânsito rápido é verdadeiro. Também nunca confunda \"rodovia\" (pavimentada, 100 ou 110 conforme pista e veículo) com \"estrada\" (não pavimentada, 60).",
+          "dispositivo": "CTB, art. 61, § 1º, I e II, c"
+        },
+        {
+          "id": "a1-p23",
+          "tipo": "me",
+          "fonte": {
+            "origem": "prova",
+            "texto": "Pref. do Rio de Janeiro 2016",
+            "conferido": true
+          },
+          "enunciado": "De acordo com o Código de Trânsito Brasileiro, a velocidade máxima permitida para uma via será indicada por meio de sinalização, obedecidas suas características técnicas e as condições de trânsito. Contudo, nas vias urbanas coletoras, onde não existir sinalização regulamentadora, a velocidade máxima será de:",
+          "opcoes": [
+            "30 km/h",
+            "40 km/h",
+            "50 km/h",
+            "60 km/h"
+          ],
+          "gabarito": "B",
+          "comentario": "Gabarito B. Via coletora sem sinalização: 40 km/h (art. 61, § 1º, I, c). A sequência é 80, 60, 40, 30 (trânsito rápido, arterial, coletora, local). Por que as outras caem: 30 é da via local, 60 é da arterial, e 50 não existe como limite urbano no CTB. Pegadinha: a banca coloca ao lado do valor certo os dois vizinhos da sequência (30 e 60) e um número \"redondo\" que não existe (50). Decore a sequência em ordem, não os números soltos.",
+          "dispositivo": "CTB, art. 61, § 1º, I, c"
+        },
+        {
+          "id": "a1-p25",
+          "tipo": "me",
+          "fonte": {
+            "origem": "prova",
+            "texto": "TRT 6ª Região 2012 · FCC",
+            "conferido": true
+          },
+          "enunciado": "Em uma via urbana não sinalizada com placas de velocidade máxima permitida e caracterizada como via arterial, o motorista não poderá trafegar com velocidade superior à",
+          "opcoes": [
+            "20 km/h.",
+            "30 km/h.",
+            "60 km/h.",
+            "50 km/h.",
+            "40 km/h."
+          ],
+          "gabarito": "C",
+          "comentario": "Gabarito C. Via arterial sem placa: 60 km/h (art. 61, § 1º, I, b). Pegadinha: as alternativas trazem 20, 30, 40 e 50. Apenas 30 e 40 existem no CTB (via local e coletora); 20 e 50 não aparecem em nenhum limite urbano da lei. Quando a banca coloca números que não existem, decorar a sequência 80-60-40-30 resolve na hora.",
+          "dispositivo": "CTB, art. 61, § 1º, I, b"
+        },
+        {
+          "id": "a1-p28",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "prova",
+            "texto": "PRF 2002 · Cespe/Cebraspe",
+            "conferido": true
+          },
+          "enunciado": "Considere as seguintes situações hipotéticas, envolvendo veículos, velocidades e vias desprovidas de sinalização regulamentadora de velocidade: I) trólebus (ônibus elétrico) transitando a 50 km/h em uma via local; II) motocicleta transitando a 80 km/h em via arterial; III) micro-ônibus transitando a 108 km/h em uma via de trânsito rápido; IV) ônibus transitando a 108 km/h em uma rodovia; V) caminhão transitando a 80 km/h em uma via arterial; VI) camioneta transitando a 95 km/h em uma estrada; VII) automóvel transitando a 100 km/h em uma estrada; VIII) caminhão transitando a 60 km/h em uma via coletora. Com relação às situações descritas acima, julgue o item a seguir, de acordo com o CTB. O tipo de veículo que transita nas vias mencionadas nas situações I, II, III e V é irrelevante para efeito de definição da velocidade máxima permitida.",
+          "gabarito": "C",
+          "comentario": "Gabarito C. Quem faz esse item separa as situações por tipo de via. I (via local), II (arterial), III (via de trânsito rápido) e V (arterial) são todas vias URBANAS. Nas vias urbanas o limite depende só da classe da via (30, 60, 80 e 60 km/h), seja o veículo trólebus, moto, microônibus ou caminhão (art. 61, § 1º, I). A distinção por tipo de veículo só existe nas rodovias (art. 61, § 1º, II, a e b); estrada tem 60 km/h para todos. Pegadinha: a lista traz oito situações e a banca pergunta só sobre quatro. Ignore as outras e olhe o tipo de via das citadas.",
+          "dispositivo": "CTB, art. 61, § 1º, I e II"
+        },
+        {
+          "id": "a1-q44",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Uma via de trânsito rápido pode ter velocidade máxima regulamentada em 100 km/h, desde que o órgão ou entidade com circunscrição sobre a via assim determine por meio de sinalização.",
+          "gabarito": "C",
+          "comentario": "Os 80 km/h da via de trânsito rápido valem apenas \"onde não existir sinalização regulamentadora\". O art. 61, § 2º permite ao órgão ou entidade com circunscrição sobre a via regulamentar, por sinalização, velocidades superiores ou inferiores às do § 1º. Por isso 100 km/h numa via de trânsito rápido sinalizada é possível. Pegadinha: não confunda \"velocidade da lei sem placa\" com \"velocidade máxima possível\". A lei fixa um padrão para quando falta a placa; a placa manda.",
+          "dispositivo": "CTB, art. 61, § 2º"
+        },
+        {
+          "id": "a1-q45",
+          "tipo": "me",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Onde não existir sinalização regulamentadora, considere: I. 30 km/h nas vias locais. II. 40 km/h nas vias arteriais. III. 80 km/h nas vias de trânsito rápido. Segundo o CTB, está correto o que consta APENAS em:",
+          "opcoes": [
+            "I.",
+            "II.",
+            "I e III.",
+            "II e III.",
+            "I, II e III."
+          ],
+          "gabarito": "C",
+          "comentario": "I está certa: via local, 30 km/h. III está certa: via de trânsito rápido, 80 km/h. II está errada: a via arterial tem 60 km/h; os 40 km/h são da via coletora (art. 61, § 1º, I). Gabarito C (I e III). Pegadinha: o item errado usa um número que existe no CTB, mas para outra via. Antes de marcar, confira cada par \"via + número\" com a sequência 80-60-40-30.",
+          "dispositivo": "CTB, art. 61, § 1º, I"
+        },
+        {
+          "id": "a1-p32",
+          "tipo": "me",
+          "fonte": {
+            "origem": "prova",
+            "texto": "GM de São Cristóvão 2023 · Cebraspe",
+            "conferido": true
+          },
+          "enunciado": "De acordo com o Código de Trânsito Brasileiro, a velocidade máxima, onde não existir sinalização regulamentadora, é de",
+          "opcoes": [
+            "sessenta quilômetros por hora nas vias coletoras.",
+            "oitenta quilômetros por hora nas vias de trânsito rápido.",
+            "quarenta quilômetros por hora nas vias arteriais.",
+            "cinquenta quilômetros por hora nas vias locais."
+          ],
+          "gabarito": "B",
+          "comentario": "Passo a passo: onde não houver sinalização regulamentadora, a velocidade máxima nas vias urbanas é de 80 km/h na via de trânsito rápido, 60 km/h na arterial, 40 km/h na coletora e 30 km/h na local (art. 61, § 1º, I). Por isso a B. A A troca coletora por 60; a C chama a arterial de 40 (\"artérias\"); a D inventa 50 km/h na via local. Macete: 80 - 60 - 40 - 30.",
+          "dispositivo": "CTB, art. 61, § 1º, I"
+        }
+      ]
+    },
+    {
+      "id": "a1-b9",
+      "titulo": "Art. 61: a velocidade nas rodovias e estradas",
+      "incidencia": "alta",
+      "lei": {
+        "artigo": "CTB, art. 61, § 1º, II",
+        "texto": "II - nas vias rurais:\n\na) nas rodovias de pista dupla: (Redação dada pela Lei nº 13.281, de 2016)\n1. 110 km/h (cento e dez quilômetros por hora) para automóveis, camionetas, caminhonetes e motocicletas; (Redação dada pela Lei nº 14.440, de 2022)\n2. 90 km/h (noventa quilômetros por hora) para os demais veículos; (Redação dada pela Lei nº 13.281, de 2016)\n3. (revogado);\n\nb) nas rodovias de pista simples: (Redação dada pela Lei nº 13.281, de 2016)\n1. 100 km/h (cem quilômetros por hora) para automóveis, camionetas, caminhonetes e motocicletas; (Redação dada pela Lei nº 14.440, de 2022)\n2. 90 km/h (noventa quilômetros por hora) para os demais veículos; (Incluído pela Lei nº 13.281, de 2016)\n\nc) nas estradas: 60 km/h (sessenta quilômetros por hora). (Incluído pela Lei nº 13.281, de 2016)"
+      },
+      "explicacao": "Aqui é onde o pessoal mais erra. Guarde o quadro: **pista dupla**: 110 para automóveis, camionetas, caminhonetes e motocicletas, e 90 para os demais. **Pista simples**: 100 para esse mesmo grupo, e 90 para os demais. **Estradas**: 60 para todo mundo. Os “demais veículos” são os que não estão no primeiro grupo, como ônibus, microônibus e caminhões (caminhão é o de carga com peso bruto total acima de 3.500 kg; a caminhonete, até 3.500 kg, está no grupo dos 110/100). **Atenção:** a redação dos itens 1 de “a” e de “b” é da Lei nº 14.440/2022. Prova ou livro mais antigo pode trazer outro valor ou outro grupo. Na dúvida, vale sempre o texto atual.",
+      "resumo": [
+        "Pista dupla: 110 km/h (automóveis, camionetas, caminhonetes e motocicletas) e 90 km/h (demais).",
+        "Pista simples: 100 km/h (automóveis, camionetas, caminhonetes e motocicletas) e 90 km/h (demais).",
+        "Estradas: 60 km/h, para qualquer veículo.",
+        "O item 3 da alínea “a” foi revogado."
+      ],
+      "macete": "Pista DUPLA = 110; SIMPLES = 100; DEMAIS = 90 nos dois; ESTRADA = 60 pra todos.",
+      "pegadinhas": [
+        "Dizer que pista simples também é 110.",
+        "Aplicar 110 ou 100 a ônibus e caminhões (são “demais veículos”: 90).",
+        "Dar limites diferentes por veículo nas estradas: é 60 km/h para todos.",
+        "Questões antigas com os valores de antes da Lei nº 14.440/2022.",
+        "Esquecer que o limite só vale sem sinalização regulamentadora."
+      ],
+      "questoes": [
+        {
+          "id": "a1-q22",
+          "tipo": "ce",
+          "enunciado": "Em rodovia de pista simples na qual não exista sinalização regulamentadora de velocidade, a velocidade máxima é de 100 km/h para automóveis, camionetas, caminhonetes e motocicletas e de 90 km/h para os demais veículos.",
+          "gabarito": "C",
+          "comentario": "O art. 61, § 1º, II, b, fixa 100 km/h para automóveis, camionetas, caminhonetes e motocicletas, e 90 km/h para os demais veículos, nas rodovias de pista simples.",
+          "dispositivo": "CTB, art. 61, § 1º, II, b",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          }
+        },
+        {
+          "id": "a1-q23",
+          "tipo": "ce",
+          "enunciado": "Em rodovia de pista dupla sem sinalização regulamentadora de velocidade, motocicletas e caminhões podem trafegar à mesma velocidade máxima, de 110 km/h.",
+          "gabarito": "E",
+          "comentario": "Na pista dupla, 110 km/h vale para automóveis, camionetas, caminhonetes e motocicletas. O caminhão é um dos “demais veículos”, com limite de 90 km/h.",
+          "dispositivo": "CTB, art. 61, § 1º, II, a, 1 e 2",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          }
+        },
+        {
+          "id": "a1-q24",
+          "tipo": "me",
+          "enunciado": "Um ônibus trafega em estrada (via rural não pavimentada) onde não existe sinalização regulamentadora de velocidade. A velocidade máxima permitida para esse veículo é de:",
+          "opcoes": [
+            "90 km/h.",
+            "80 km/h.",
+            "60 km/h.",
+            "50 km/h.",
+            "40 km/h."
+          ],
+          "gabarito": "C",
+          "comentario": "Nas estradas, a velocidade máxima é de 60 km/h, sem distinção de veículo.",
+          "dispositivo": "CTB, art. 61, § 1º, II, c",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          }
+        },
+        {
+          "id": "a1-q25",
+          "tipo": "ce",
+          "enunciado": "Em rodovia de pista dupla sem sinalização regulamentadora, a velocidade máxima de uma caminhonete é a mesma de um automóvel.",
+          "gabarito": "C",
+          "comentario": "Caminhonetes e automóveis estão no mesmo grupo (110 km/h na pista dupla), conforme a redação atual do art. 61, § 1º, II, a, 1.",
+          "dispositivo": "CTB, art. 61, § 1º, II, a, 1",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          }
+        },
+        {
+          "id": "a1-p06",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "prova",
+            "texto": "PRF 2019 · Cebraspe",
+            "conferido": true
+          },
+          "enunciado": "Nas rodovias de pista dupla localizadas em vias rurais, a velocidade máxima permitida para automóveis, camionetas e motocicletas será a mesma.",
+          "gabarito": "C",
+          "comentario": "Na pista dupla, automóveis, camionetas, caminhonetes e motocicletas têm o mesmo limite supletivo (110 km/h). O item cita três desses quatro veículos, e todos estão no mesmo grupo.",
+          "dispositivo": "CTB, art. 61, § 1º, II, a, 1"
+        },
+        {
+          "id": "a1-p13",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "prova",
+            "texto": "PRF 2021 · Cebraspe",
+            "conferido": true
+          },
+          "enunciado": "No que se refere à legislação de trânsito brasileira, julgue o item a seguir. Em rodovias de via dupla de zonas rurais em que não houver sinalização regulamentadora, deve-se aplicar a automóveis, camionetas e motocicletas o mesmo limite máximo de velocidade permitido para transitar.",
+          "gabarito": "C",
+          "comentario": "Automóveis, camionetas, caminhonetes e motocicletas estão no mesmo grupo na pista dupla (110 km/h). A prova repetiu o conceito em 2019 e em 2021: vale decorar o grupo.",
+          "dispositivo": "CTB, art. 61, § 1º, II, a, 1"
+        },
+        {
+          "id": "a1-p07",
+          "tipo": "me",
+          "fonte": {
+            "origem": "prova",
+            "texto": "Pref. de Guararapes 2023 · Vunesp",
+            "conferido": true
+          },
+          "enunciado": "Nas rodovias de pista dupla, não sinalizada com placas que determinem a velocidade máxima permitida, um condutor que estiver conduzindo uma caminhonete não poderá ultrapassar a velocidade máxima de:",
+          "opcoes": [
+            "60 km/h",
+            "80 km/h",
+            "90 km/h",
+            "100 km/h",
+            "110 km/h"
+          ],
+          "gabarito": "E",
+          "comentario": "A caminhonete (carga até 3.500 kg) está no grupo de automóveis, camionetas, caminhonetes e motocicletas: 110 km/h na pista dupla, conforme a redação dada pela Lei nº 14.440/2022.",
+          "dispositivo": "CTB, art. 61, § 1º, II, a, 1"
+        },
+        {
+          "id": "a1-p08",
+          "tipo": "me",
+          "fonte": {
+            "origem": "prova",
+            "texto": "SAME FM 2023 · Vunesp",
+            "conferido": true
+          },
+          "enunciado": "Em uma rodovia de pista dupla, não sinalizada com placa de velocidade máxima permitida, um condutor que esteja conduzindo um micro-ônibus não poderá ultrapassar a velocidade máxima de:",
+          "opcoes": [
+            "50 km/h",
+            "60 km/h",
+            "70 km/h",
+            "80 km/h",
+            "90 km/h"
+          ],
+          "gabarito": "E",
+          "comentario": "O micro-ônibus está entre os “demais veículos”, cujo limite supletivo nas rodovias de pista dupla é de 90 km/h.",
+          "dispositivo": "CTB, art. 61, § 1º, II, a, 2"
+        },
+        {
+          "id": "a1-p09",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "prova",
+            "texto": "MPU 2015 · Cebraspe",
+            "conferido": true
+          },
+          "enunciado": "Considerando a classificação dada pelo CTB às vias abertas à circulação e aos respectivos limites de velocidade, a velocidade máxima em estradas desprovidas de sinalização regulamentadora é de 110 km/h para automóveis, de 90 km/h para ônibus e de 80 km/h para caminhões.",
+          "gabarito": "E",
+          "comentario": "Nas estradas, o limite supletivo é de 60 km/h para qualquer veículo. Os valores do item não correspondem à regra do art. 61, § 1º, II, c.",
+          "dispositivo": "CTB, art. 61, § 1º, II, c"
+        },
+        {
+          "id": "a1-p10",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "prova",
+            "texto": "Corpo de Bombeiros/DF 2005 · Cespe/Cebraspe",
+            "conferido": true
+          },
+          "enunciado": "A velocidade máxima nas estradas do Distrito Federal é de 60 km/h, para quaisquer veículos, salvo se houver sinalização específica que indique velocidade máxima adversa.",
+          "gabarito": "C",
+          "comentario": "A regra supletiva das estradas (60 km/h, para todos) vale onde não houver sinalização regulamentadora; o § 2º do art. 61 permite ao órgão com circunscrição regulamentar velocidade diferente por sinalização.",
+          "dispositivo": "CTB, art. 61, § 1º, II, c, e § 2º"
+        },
+        {
+          "id": "a1-p22",
+          "tipo": "me",
+          "fonte": {
+            "origem": "prova",
+            "texto": "CM Tatuí 2019 · Vunesp",
+            "conferido": true
+          },
+          "enunciado": "Um condutor que estiver conduzindo um caminhão trucado, trafegando por uma rodovia de pista simples não sinalizada com placa de velocidade máxima permitida, não poderá ultrapassar a velocidade máxima de",
+          "opcoes": [
+            "50 km/h.",
+            "60 km/h.",
+            "70 km/h.",
+            "80 km/h.",
+            "90 km/h."
+          ],
+          "gabarito": "E",
+          "comentario": "Gabarito E. Na pista simples, os 100 km/h são só de automóveis, camionetas, caminhonetes e motocicletas. Caminhão é \"demais veículo\", então 90 km/h (art. 61, § 1º, II, b, 2). \"Trucado\" é só uma descrição do caminhão; não muda a regra. Na pista dupla o resultado também seria 90 km/h. Pegadinha: a alternativa de 80 km/h tenta quem lembra do limite da via de trânsito rápido, e a de 60 tenta quem lembra da estrada. Quando a pergunta é sobre caminhão, ônibus ou microônibus em rodovia, a resposta é sempre 90.",
+          "dispositivo": "CTB, art. 61, § 1º, II, b"
+        },
+        {
+          "id": "a1-p24",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "prova",
+            "texto": "STJ 2015 · Cespe/Cebraspe",
+            "conferido": true
+          },
+          "enunciado": "Um servidor do STJ, ocupante do cargo de segurança, foi designado para conduzir veículo utilizado para o transporte de dez magistrados da sede em Brasília – DF para uma cidade X, distantes 500 km uma da outra, em uma rodovia. Considerando essa situação hipotética, julgue o item a seguir de acordo com os dispositivos do CTB. Nos trechos da rodovia em que inexista sinalização regulamentando a velocidade máxima permitida, o condutor do veículo utilizado na viagem deverá observar os limites máximo de 90 km/h e mínimo de 45 km/h.",
+          "gabarito": "C",
+          "comentario": "Gabarito C. Passo a passo: (1) dez passageiros mais o motorista são 11 pessoas; automóvel leva até oito além do condutor (Anexo I), então o veículo é microônibus (até vinte passageiros); (2) microônibus é \"demais veículo\", com 90 km/h tanto na pista simples quanto na dupla (art. 61, § 1º, II); (3) a mínima é a metade da máxima (art. 62): 45 km/h. Pegadinha: a banca não diz qual é o veículo, e o candidato precisa deduzir pela quantidade de passageiros. O item não diz se a pista é simples ou dupla, mas não importa, porque o resultado é igual para os \"demais veículos\".",
+          "dispositivo": "CTB, arts. 61, § 1º, II, e 62, e Anexo I"
+        },
+        {
+          "id": "a1-p26",
+          "tipo": "me",
+          "fonte": {
+            "origem": "prova",
+            "texto": "TRF 2ª Região 2007 · FCC",
+            "conferido": true
+          },
+          "enunciado": "Considere as seguintes afirmativas: I. Onde não existir sinalização regulamentadora, a velocidade máxima para ônibus nas rodovias será de 90 km/h. II. Onde não existir sinalização regulamentadora, a velocidade mínima nas vias urbanas de trânsito rápido não poderá ser inferior a 40 km/h, respeitando as condições operacionais de trânsito e da via. III. Onde não existir sinalização regulamentadora, a velocidade máxima para automóveis nas estradas será de 70 km/h. É correto o que consta em:",
+          "opcoes": [
+            "I, apenas.",
+            "I e II, apenas.",
+            "I e III, apenas.",
+            "II e III, apenas.",
+            "I, II e III."
+          ],
+          "gabarito": "B",
+          "comentario": "Gabarito B. I está certa: ônibus é \"demais veículo\", então 90 km/h nas rodovias (pista simples ou dupla). II está certa, mas exige juntar dois artigos: a máxima na via de trânsito rápido é 80 (art. 61, § 1º, I, a) e a mínima é a metade (art. 62), ou seja, 40 km/h, sempre respeitadas as condições operacionais de trânsito e da via. III está errada: em estrada, a máxima é 60 km/h para qualquer veículo (art. 61, § 1º, II, c), e não 70. Pegadinha: item que cobra a velocidade mínima. Divida por dois a máxima da via.",
+          "dispositivo": "CTB, arts. 61, § 1º, I, a e II, e 62"
+        },
+        {
+          "id": "a1-q46",
+          "tipo": "me",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Em rodovia de pista simples, onde não exista sinalização regulamentadora de velocidade, a velocidade máxima de 100 km/h vale para:",
+          "opcoes": [
+            "caminhões.",
+            "ônibus.",
+            "motocicletas.",
+            "microônibus."
+          ],
+          "gabarito": "C",
+          "comentario": "Na pista simples, os 100 km/h são de automóveis, camionetas, caminhonetes e motocicletas (art. 61, § 1º, II, b, 1). Caminhões, ônibus e microônibus são \"demais veículos\": 90 km/h. Gabarito C (motocicletas). Pegadinha: muita gente acha que moto \"anda menos\" e a joga no grupo dos demais; no CTB, ela fica com os automóveis. Lembre também que a lista inclui a caminhonete desde a Lei 14.440/2022.",
+          "dispositivo": "CTB, art. 61, § 1º, II, b"
+        },
+        {
+          "id": "a1-q47",
+          "tipo": "me",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Em uma rodovia de pista dupla onde não exista sinalização regulamentadora de velocidade máxima, é correto afirmar que a velocidade máxima permitida:",
+          "opcoes": [
+            "para caminhões é de 110 km/h.",
+            "para ônibus é de 100 km/h.",
+            "para microônibus é de 90 km/h.",
+            "para camionetas é de 90 km/h.",
+            "para automóveis é de 100 km/h."
+          ],
+          "gabarito": "C",
+          "comentario": "Na pista dupla, automóveis, camionetas, caminhonetes e motocicletas têm 110 km/h; os demais veículos (caminhões, ônibus, microônibus) têm 90 km/h. A alternativa certa é a C, microônibus a 90. As outras erram: caminhão a 110 (A) e camioneta a 90 (D) trocam os grupos; ônibus a 100 (B) e automóvel a 100 (E) usam o valor da pista simples. Pegadinha: o 100 é valor de pista SIMPLES. Em pista dupla o valor do primeiro grupo é 110.",
+          "dispositivo": "CTB, art. 61, § 1º, II, a"
+        },
+        {
+          "id": "a1-q48",
+          "tipo": "me",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Onde não existir sinalização regulamentadora, considere: I. A velocidade máxima de um ônibus em rodovia de pista simples é de 90 km/h. II. A velocidade mínima em via arterial urbana é de 30 km/h, respeitadas as condições operacionais de trânsito e da via. III. A velocidade máxima de um automóvel em estrada é de 80 km/h. Está correto o que se afirma APENAS em:",
+          "opcoes": [
+            "I.",
+            "I e II.",
+            "I e III.",
+            "II e III.",
+            "I, II e III."
+          ],
+          "gabarito": "B",
+          "comentario": "I está certa: ônibus é \"demais veículo\" e tem 90 km/h na pista simples. II está certa e junta dois artigos: a máxima na arterial é 60 km/h e a mínima é a metade (art. 62), então 30 km/h, respeitadas as condições operacionais de trânsito e da via. III está errada: em estrada, a máxima é 60 km/h, não 80. Gabarito B (I e II). Pegadinha: o item da velocidade mínima. Faça sempre a divisão por dois da máxima.",
+          "dispositivo": "CTB, arts. 61, § 1º, I e II, e 62",
+          "soSimulado": true
+        }
+      ]
+    },
+    {
+      "id": "a1-b10",
+      "titulo": "Art. 62: a velocidade mínima",
+      "incidencia": "alta",
+      "lei": {
+        "artigo": "CTB, art. 62",
+        "texto": "Art. 62. A velocidade mínima não poderá ser inferior à metade da velocidade máxima estabelecida, respeitadas as condições operacionais de trânsito e da via."
+      },
+      "explicacao": "A conta é sempre a **metade da máxima estabelecida**. Se a máxima é 110, a mínima é 55. Se é 100, é 50. Se é 90, é 45. E nas estradas (60), é 30. Mas guarde a segunda parte do artigo: “respeitadas as condições operacionais de trânsito e da via”. Existe ressalva, então afirmações com “em nenhuma hipótese” costumam estar erradas. A base é a velocidade máxima **estabelecida**, seja a da placa, seja a supletiva do CTB.",
+      "resumo": [
+        "Velocidade mínima = metade da máxima estabelecida.",
+        "Exemplos supletivos: 55 (pista dupla, grupo de 110), 50 (pista simples, grupo de 100), 45 (demais veículos, 90) e 30 (estradas).",
+        "Tem ressalva: condições operacionais de trânsito e da via."
+      ],
+      "macete": "Mínima é a METADE: 110→55, 100→50, 90→45, 60→30.",
+      "pegadinhas": [
+        "“Em nenhuma situação” ou “sempre”: o art. 62 tem ressalva.",
+        "Trocar “metade” por outra fração.",
+        "Aplicar a metade à máxima errada (confira o grupo do veículo e o tipo de pista).",
+        "Esquecer que a base é a máxima estabelecida, e não só a supletiva."
+      ],
+      "questoes": [
+        {
+          "id": "a1-q26",
+          "tipo": "ce",
+          "enunciado": "Em rodovia de pista simples sem sinalização regulamentadora, a velocidade mínima para automóveis é de 50 km/h, respeitadas as condições operacionais de trânsito e da via.",
+          "gabarito": "C",
+          "comentario": "A máxima para automóveis em pista simples é 100 km/h (art. 61, § 1º, II, b, 1). A mínima é a metade, 50 km/h, com a ressalva do art. 62.",
+          "dispositivo": "CTB, arts. 61, § 1º, II, b, 1, e 62",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          }
+        },
+        {
+          "id": "a1-q27",
+          "tipo": "ce",
+          "enunciado": "Em nenhuma hipótese é permitido ao condutor trafegar com velocidade inferior à metade da velocidade máxima estabelecida para a via.",
+          "gabarito": "E",
+          "comentario": "O art. 62 admite exceção: a regra é “respeitadas as condições operacionais de trânsito e da via”. A expressão “em nenhuma hipótese” torna o item errado.",
+          "dispositivo": "CTB, art. 62",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          }
+        },
+        {
+          "id": "a1-q28",
+          "tipo": "me",
+          "enunciado": "Em estrada (via rural não pavimentada) sem sinalização regulamentadora, a velocidade mínima de um ônibus, respeitadas as condições operacionais de trânsito e da via, é de:",
+          "opcoes": [
+            "20 km/h.",
+            "30 km/h.",
+            "45 km/h.",
+            "55 km/h.",
+            "60 km/h."
+          ],
+          "gabarito": "B",
+          "comentario": "A máxima nas estradas é 60 km/h (art. 61, § 1º, II, c). A mínima é a metade: 30 km/h (art. 62).",
+          "dispositivo": "CTB, arts. 61, § 1º, II, c, e 62",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          }
+        },
+        {
+          "id": "a1-p11",
+          "tipo": "me",
+          "fonte": {
+            "origem": "prova",
+            "texto": "SAME FM 2023 · Vunesp",
+            "conferido": true
+          },
+          "enunciado": "Sendo uma rodovia sinalizada com placa de velocidade máxima permitida de 80 km/h, e estando a via e o veículo em condições normais de tráfego, um condutor não poderá trafegar com velocidade inferior a:",
+          "opcoes": [
+            "40 km/h",
+            "45 km/h",
+            "50 km/h",
+            "60 km/h",
+            "70 km/h"
+          ],
+          "gabarito": "A",
+          "comentario": "A mínima é a metade da máxima estabelecida (aqui, a da placa): 80 ÷ 2 = 40 km/h (art. 62).",
+          "dispositivo": "CTB, art. 62"
+        },
+        {
+          "id": "a1-p12",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "prova",
+            "texto": "PRF 2004 · Cespe/Cebraspe",
+            "conferido": true
+          },
+          "enunciado": "Considere a seguinte situação hipotética. Joana conduzia sua camioneta em uma rodovia de pista dupla com condições normais de circulação, em um trecho que não apresentava regulamentação de velocidade. Cuidadosa com a carga frágil que transportava — louças de porcelana —, desenvolvia uma velocidade de 50 km/h. Nessa situação, Joana transgrediu o estabelecido no CTB.",
+          "gabarito": "C",
+          "comentario": "Camioneta em pista dupla sem sinalização: máxima de 110 km/h e mínima de 55 km/h. Em condições normais de circulação, 50 km/h está abaixo da mínima, e a cautela com a carga não é a ressalva do art. 62 (que trata das condições operacionais de trânsito e da via).",
+          "dispositivo": "CTB, arts. 61, § 1º, II, a, 1, e 62"
+        },
+        {
+          "id": "a1-p27",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "prova",
+            "texto": "PRF 2002 · Cespe/Cebraspe",
+            "conferido": true
+          },
+          "enunciado": "Considere a seguinte situação hipotética. Fernando conduzia um caminhão por uma rodovia federal com apenas uma faixa de rolamento em cada sentido e, devido à carga excessiva que fora posta no veículo, este não conseguia subir uma determinada ladeira a mais de 35 km/h, apesar de a estrada estar em perfeito estado de conservação e de haver ótimas condições tanto meteorológicas como de tráfego. Gabriel, que conduzia seu automóvel logo atrás do veículo de Fernando, mantinha a mesma velocidade do caminhão, pois a sinalização determinava que era proibido ultrapassar naquele trecho da estrada. Nessa situação, um agente de trânsito que identificasse essa ocorrência, mediante equipamentos idôneos de medição de velocidade, deveria autuar Fernando por desrespeito à velocidade mínima permitida na via, mas não deveria autuar Gabriel.",
+          "gabarito": "C",
+          "comentario": "Gabarito C. Passo a passo: (1) caminhão em rodovia de pista simples: máxima 90 km/h (demais veículos), mínima 45 km/h (art. 62); (2) Fernando estava a 35 km/h só por excesso de carga, ou seja, culpa dele e não das condições da via ou do tráfego, e retardando quem vinha atrás: infração do art. 219 (média, multa); (3) Gabriel estava na mesma velocidade porque estava preso atrás do caminhão e a ultrapassagem era proibida; o próprio art. 219 afasta a infração quando as condições de tráfego não permitem andar mais rápido. Pegadinha: duas pessoas na mesma velocidade, só uma autuada. O que decide é a causa de andar devagar.",
+          "dispositivo": "CTB, arts. 62 e 219"
+        },
+        {
+          "id": "a1-q49",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Em rodovia de pista dupla sem sinalização regulamentadora de velocidade, uma motocicleta que trafega a 50 km/h, sem que as condições operacionais de trânsito ou da via justifiquem, está abaixo da velocidade mínima prevista no art. 62 do CTB.",
+          "gabarito": "C",
+          "comentario": "Em pista dupla, a máxima da motocicleta é 110 km/h (art. 61, § 1º, II, a, 1). A mínima é a metade (art. 62): 55 km/h. A 50 km/h, sem justificativa de trânsito ou da via, está abaixo do mínimo. Pegadinha: a cada tipo de veículo e de via a máxima muda, e a mínima acompanha. Primeiro ache a máxima certa, depois divida por dois.",
+          "dispositivo": "CTB, arts. 61, § 1º, II, a, e 62"
+        },
+        {
+          "id": "a1-q50",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Todo condutor que trafega abaixo da metade da velocidade máxima da via comete a infração do art. 219, ainda que esteja na faixa da direita e não retarde nem obstrua o trânsito.",
+          "gabarito": "E",
+          "comentario": "O art. 62 só dá a regra geral: velocidade mínima é a metade da máxima, respeitadas as condições operacionais. A infração está no art. 219 e só existe quando o condutor está abaixo da metade E retarda ou obstrui o trânsito. Mesmo assim, não há infração se as condições de tráfego e meteorológicas não permitem andar mais rápido, ou se o veículo está na faixa da direita. Pegadinha: \"todo condutor\" e \"ainda que\" são expressões que apagam as exceções da lei. A frase fica errada.",
+          "dispositivo": "CTB, arts. 62 e 219"
+        },
+        {
+          "id": "a1-q55",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "A velocidade mínima não poderá ser inferior à metade da velocidade máxima estabelecida, respeitadas as condições operacionais de trânsito e da via.",
+          "gabarito": "C",
+          "comentario": "Passo a passo: o item reproduz o art. 62: a velocidade mínima não poderá ser inferior à metade da máxima estabelecida, respeitadas as condições operacionais de trânsito e da via. Item CERTO. Atenção: a infração do art. 219 exige, além disso, que o condutor retarde ou obstrua o trânsito, e não se aplica se as condições de tráfego e meteorológicas não permitirem ou se ele estiver na faixa da direita.",
+          "dispositivo": "CTB, art. 62"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+Modelos de e-mail do Prova X · PRF para colar no Supabase
+(Authentication > Emails > Templates, no projeto prova-x-transito)
+
+1) Reset Password (esqueci minha senha)
+   Assunto: Prova X · PRF: crie uma nova senha
+   Corpo (HTML): conteúdo de nova-senha.html
+
+2) Confirm signup (só aparece se "Confirm email" for ligado de novo)
+   Assunto: Prova X · PRF: confirme o seu e-mail
+   Corpo (HTML): conteúdo de confirmar-cadastro.html
+
+As variáveis {{ .ConfirmationURL }} e {{ .Email }} são do Supabase: não mexa nelas.
+
+O NOME de quem envia ("Supabase Auth") só muda com SMTP próprio:
+Authentication > Emails > SMTP Settings > Enable custom SMTP, com "Sender name" = Prova X · PRF.

@@ -1,0 +1,33 @@
+{
+  "titulo": "Prova X · Aula 28 · Capacete (Res. 940/2022) e carga ou bicicleta nas partes externas do veículo (Res. 955/2022)",
+  "modelo": "eleven_v4",
+  "vozes": {
+    "ana": "4NRXT5DGqWzIcL6iVqtF",
+    "pedro": "3ULAAai0IVN00DTWA6vF"
+  },
+  "falas": [
+    { "voz": "ana", "texto": "Bem-vindo ao Prova X. Hoje é a Aula 28, com dois temas: o capacete motociclístico, na Resolução 940 de 2022, e o transporte de carga ou de bicicleta nas partes externas do veículo, na Resolução 955 de 2022." },
+    { "voz": "pedro", "texto": "Começando pelo capacete. A Resolução 940 revogou a 453 de 2013, a 680 de 2017 e a 846 de 2021, e está em vigor desde primeiro de abril de dois mil e vinte e dois. Então a 453 não continua em vigor." },
+    { "voz": "ana", "texto": "Ela se aplica ao condutor e ao passageiro de motocicleta, motoneta, ciclomotor, triciclo e quadriciclo motorizados. Ficam de fora os triciclos e quadriciclos com cabine fechada." },
+    { "voz": "pedro", "texto": "O capacete deve estar afixado à cabeça pela cinta jugular e engate, por debaixo do maxilar inferior. Só apoiado na cabeça não vale. E ele deve ser certificado por organismo acreditado pelo Inmetro." },
+    { "voz": "ana", "texto": "Há uma dispensa de certificação: capacetes com numeração superior a sessenta e quatro, comprados por pessoa física no exterior. Só esses. Não é qualquer capacete importado." },
+    { "voz": "pedro", "texto": "O que o agente confere: a certificação, a fixação, o retrorrefletivo lateral e traseiro, o selo ou etiqueta do Inmetro e o estado geral. O retrorrefletivo e o selo valem para capacetes fabricados a partir de primeiro de agosto de dois mil e sete." },
+    { "voz": "ana", "texto": "Viseira e óculos. O capacete deve ter viseira ou, se não tiver, o condutor usa óculos de proteção em boas condições. Os óculos de proteção permitem o uso simultâneo de óculos corretivos ou de sol. Mas é proibido substituir os óculos de proteção por óculos de sol, corretivos ou de segurança do trabalho, isoladamente." },
+    { "voz": "pedro", "texto": "Em circulação, a viseira ou os óculos dão proteção total aos olhos. Parado, a viseira pode ser levantada, mas deve voltar imediatamente à posição frontal quando o veículo se movimenta. No capacete modular, a queixeira fica abaixada e travada. No escamoteável, travada na posição frontal ou traseira." },
+    { "voz": "ana", "texto": "À noite, a viseira deve ser no padrão cristal, e não fumê. E a película é proibida, tanto na viseira quanto nos óculos de proteção." },
+    { "voz": "pedro", "texto": "As infrações. Artigo cento e sessenta e nove: capacete mal fixado, de tamanho inadequado ou com a queixeira solta. Artigo duzentos e trinta, inciso dez: capacete fora das especificações." },
+    { "voz": "ana", "texto": "Artigo duzentos e quarenta e quatro, inciso um ou dois: sem capacete, ou com capacete não encaixado ou indevido, seja o condutor, seja o passageiro. O inciso um é do condutor, e o dois, do passageiro. Já o artigo duzentos e quarenta e quatro, inciso dez ou onze, é para quem está sem viseira ou sem óculos, ou em desacordo." },
+    { "voz": "pedro", "texto": "O macete: cento e sessenta e nove, mal fixado; duzentos e trinta, inciso dez, fora da especificação; duzentos e quarenta e quatro, incisos um e dois, sem capacete; duzentos e quarenta e quatro, incisos dez e onze, sem viseira ou óculos." },
+    { "voz": "ana", "texto": "Agora a Resolução 955 de 2022, que trata de carga e bicicleta nas partes externas do veículo. Ela revogou a 349 de 2010 e a 589 de 2016, e vale para automóvel, caminhonete, camioneta e utilitário." },
+    { "voz": "pedro", "texto": "Regras gerais. É preciso respeitar o peso máximo do veículo e as especificações e limites de peso do fabricante do veículo e do bagageiro ou suporte. A carga ou a bicicleta deve estar acondicionada, amarrada e ancorada." },
+    { "voz": "ana", "texto": "A carga não pode ocultar luzes e refletores, com uma única exceção: a lanterna de freio elevada. Não pode exceder a largura do veículo, nem se projetar pela frente. E o condutor verifica periodicamente, durante o percurso, a amarração, inclusive o tensionamento." },
+    { "voz": "pedro", "texto": "Na caçamba de caminhonetes e utilitários, a altura da carga é de no máximo duas vezes a largura do veículo. Cuidado: é a largura, e não a altura." },
+    { "voz": "ana", "texto": "Essas cargas não precisam de AET, e a concessão de AET para elas é vedada em qualquer hipótese. Não dá para pedir AET para transportar carga fora do compartimento." },
+    { "voz": "pedro", "texto": "Se a carga indivisível ou a bicicleta encobrir a sinalização ou a placa traseira, usa-se a régua de sinalização e uma segunda placa. A régua tem no mínimo um metro e no máximo a largura do veículo, com faixas retrorrefletivas brancas e vermelhas a quarenta e cinco graus. Ela é dispensada com extensor de caçamba. E só é exigida quando encobre luz ou placa." },
+    { "voz": "ana", "texto": "Carga no teto. Ela vai em bagageiro ou suporte apropriado, afixado à parte superior da carroçaria. A altura máxima é de cinquenta centímetros, já considerando o bagageiro, e a carga não passa do comprimento e da largura da carroçaria." },
+    { "voz": "pedro", "texto": "Carga indivisível além do compartimento só é permitida em caminhonete e utilitário. Sobre o teto, até cinquenta centímetros. Para trás, sinalizada, e à noite com luz vermelha e refletor vermelho. O balanço traseiro é de no máximo sessenta por cento da distância entre eixos. E o compartimento de carga aberto só vale para a carga indivisível que ultrapasse o comprimento da caçamba." },
+    { "voz": "ana", "texto": "Bicicleta. Ela vai na parte posterior externa ou sobre o teto, em dispositivo apropriado ou no gancho de reboque. A bicicleta é carga indivisível, mas, no teto, o limite de cinquenta centímetros não vale para ela. E o dispositivo de bicicletas só pode ser usado para bicicletas, e vem com instruções." },
+    { "voz": "pedro", "texto": "As infrações. Artigo cento e sessenta e nove, a amarração. Artigo duzentos e trinta, inciso quatro, a falta da segunda placa. Artigo duzentos e trinta e um, inciso dois, alínea a, e inciso quatro: derramamento, dimensões, e altura acima de duas vezes a largura. E artigo duzentos e trinta e cinco: projeção frontal ou lateral, e carga indivisível fora do artigo sétimo." },
+    { "voz": "ana", "texto": "Resumindo: no capacete, Inmetro, jugular por debaixo do maxilar, viseira cristal à noite e nada de película. Na carga externa, teto até cinquenta centímetros, balanço de até sessenta por cento do entre-eixos, e bicicleta é carga indivisível. Faça os exercícios. Bons estudos." }
+  ]
+}

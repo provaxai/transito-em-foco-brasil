@@ -1,0 +1,17 @@
+{
+  "titulo": "Prova X · Aula 39 · Calendário de renovação do licenciamento: Resolução 110/2000",
+  "modelo": "eleven_v4",
+  "vozes": {
+    "ana": "4NRXT5DGqWzIcL6iVqtF",
+    "pedro": "3ULAAai0IVN00DTWA6vF"
+  },
+  "falas": [
+    { "voz": "ana", "texto": "Bem-vindo ao Prova X. Hoje é a Aula 39: calendário de renovação do licenciamento, a Resolução 110 de 2000." },
+    { "voz": "pedro", "texto": "A Resolução 110 de 2000 fixa o calendário de renovação do licenciamento anual e revogou a Resolução 95 de 1999. No índice do Contran, consta como em vigor. A 95 foi substituída por causa da incompatibilidade com os prazos do IPVA em alguns Estados." },
+    { "voz": "ana", "texto": "Os Estados e o Distrito Federal estabelecem os prazos conforme o final da placa, respeitados os limites da tabela. Não é a União que fixa o prazo de cada veículo, e o calendário não depende do mês da compra: depende do final da placa." },
+    { "voz": "pedro", "texto": "A tabela. Finais um e dois: até setembro. Finais três, quatro e cinco: até outubro. Finais seis, sete e oito: até novembro. Finais nove e zero: até dezembro. O macete: um e dois, setembro; três, quatro e cinco, outubro; seis, sete e oito, novembro; nove e zero, dezembro." },
+    { "voz": "ana", "texto": "A tabela é o limite final: o Estado não pode fixar prazo depois do limite da tabela. E fora do Estado de registro, os agentes de fiscalização adotam, para autuação, os prazos da resolução, e não o calendário do Estado onde estão." },
+    { "voz": "pedro", "texto": "No Código, o licenciamento anual é feito no Estado ou Distrito Federal de registro, pelo artigo cento e trinta. E o veículo só é licenciado com tributos, encargos e multas quitados, pelo artigo cento e trinta e um, parágrafo segundo." },
+    { "voz": "ana", "texto": "Conduzir veículo que não esteja registrado e devidamente licenciado é o artigo duzentos e trinta, inciso cinco: gravíssima, com multa, apreensão e remoção. Resumindo: um e dois, setembro; três a cinco, outubro; seis a oito, novembro; nove e zero, dezembro. Faça os exercícios. Bons estudos." }
+  ]
+}

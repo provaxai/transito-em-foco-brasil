@@ -1,0 +1,683 @@
+{
+  "id": "aula-11",
+  "numero": 11,
+  "titulo": "Escolares, moto-frete e motorista profissional",
+  "resumoAula": "Os Capítulos XIII e XIII-A do CTB (arts. 136 a 139-B): veículo e condutor de escolares, o moto-frete (com um ponto para conferir na lei atualizada) e um quadro-resumo do motorista profissional, que une o que foi visto nas aulas 3 e 10.",
+  "edital": "Lei nº 9.503/1997 (CTB), Capítulos XIII e XIII-A (arts. 136 a 139-B), com as alterações das Leis nº 12.009/2009, nº 13.103/2015 e nº 14.071/2020 (edital PRF/Cebraspe 2021). As resoluções do CONTRAN sobre transporte de passageiros em veículo de carga (508/2014) e moto-frete constam do edital e ficam para as aulas de resoluções.",
+  "tempoEstimadoMin": 55,
+  "radar": {
+    "baseadoEm": "Questões reais de Legislação de Trânsito do banco do Prova X (PRF 2021, DPE/RO 2015 e outras). O banco traz poucas questões sobre escolares e moto-frete; a maior parte do tema aparece em itens de infração e em resoluções. Amostra, não estatística oficial.",
+    "peso": "Aula de peso 2. Os pontos que mais caem são o perfil do condutor de escolares (21 anos, categoria D, uma gravíssima em 12 meses, curso) e as exigências do veículo (faixa de 40 cm, inspeção semestral). O moto-frete cai em resoluções do CONTRAN; uma medida provisória de 2026 chegou a revogar os incisos I e IV do art. 139-A, mas perdeu a eficácia e eles voltaram a valer.",
+    "pegadinhasClassicas": [
+      "Autorização do veículo de escolares: órgão executivo de trânsito dos Estados e do DF; o Município só soma exigências (art. 139).",
+      "Faixa do escolar: 40 cm (a da auto-escola é de 20 cm); carroçaria amarela inverte as cores.",
+      "Veículo de escolares: inspeção semestral, registrador de velocidade e tempo e cintos em número igual à lotação.",
+      "Condutor de escolares: idade superior a 21 anos, categoria D, no máximo uma gravíssima em 12 meses e curso especializado.",
+      "Categoria B conduzindo escolar: infração gravíssima (art. 162, III).",
+      "Ultrapassar pela direita veículo de escolares parado: gravíssima (art. 200), e não mais “grave”.",
+      "Moto-frete: motocicletas e motonetas; mata-cachorro e corta-pipas; gás de cozinha e água mineral só com side-car.",
+      "Motorista profissional: 5h30 de direção contínua; pausa de 30 minutos (a cada 6 h na carga, a cada 4 h em passageiros), fracionável."
+    ]
+  },
+  "blocos": [
+    {
+      "id": "a11-b1",
+      "titulo": "O veículo de escolares: autorização, faixa e equipamentos (arts. 136 e 137)",
+      "incidencia": "media",
+      "lei": {
+        "artigo": "CTB, arts. 136 e 137",
+        "texto": "Art. 136. Os veículos especialmente destinados à condução coletiva de escolares somente poderão circular nas vias com autorização emitida pelo órgão ou entidade executivos de trânsito dos Estados e do Distrito Federal, exigindo-se, para tanto:\n\nI - registro como veículo de passageiros;\n\nII - inspeção semestral para verificação dos equipamentos obrigatórios e de segurança;\n\nIII - pintura de faixa horizontal na cor amarela, com quarenta centímetros de largura, à meia altura, em toda a extensão das partes laterais e traseira da carroçaria, com o dístico ESCOLAR, em preto, sendo que, em caso de veículo de carroçaria pintada na cor amarela, as cores aqui indicadas devem ser invertidas;\n\nIV - equipamento registrador instantâneo inalterável de velocidade e tempo;\n\nV - lanternas de luz branca, fosca ou amarela dispostas nas extremidades da parte superior dianteira e lanternas de luz vermelha dispostas na extremidade superior da parte traseira;\n\nVI - cintos de segurança em número igual à lotação;\n\nVII - outros requisitos e equipamentos obrigatórios estabelecidos pelo CONTRAN.\n\nArt. 137. A autorização a que se refere o artigo anterior deverá ser afixada na parte interna do veículo, em local visível, com inscrição da lotação permitida, sendo vedada a condução de escolares em número superior à capacidade estabelecida pelo fabricante."
+      },
+      "explicacao": "O transporte escolar tem **uma lista de exigências**, e a banca troca **um número ou um detalhe** por vez. **Quem autoriza** (art. 136): o **órgão executivo de trânsito dos Estados e do DF** (**e não o Município**; o art. 139 só diz que o Município pode **somar** exigências). **Os sete requisitos:** **(I) registro como veículo de passageiros**; **(II) inspeção semestral** (**a cada 6 meses**) dos equipamentos obrigatórios e de segurança; **(III) faixa horizontal amarela de 40 cm**, à meia altura, **nas laterais e na traseira**, com o dístico **ESCOLAR em preto** (se a carroçaria já for amarela, **as cores se invertem**); **(IV) registrador instantâneo inalterável de velocidade e tempo** (o **tacógrafo** que você viu na Aula 8); **(V) lanternas** **brancas, foscas ou amarelas** no alto da **dianteira** e **vermelhas** no alto da **traseira**; **(VI) cintos de segurança em número igual à lotação**; e **(VII) outros requisitos do CONTRAN**. **Atenção ao número:** a faixa do escolar tem **40 cm**, e a da **auto-escola** (Aula 10) tem **20 cm**. **Art. 137:** a **autorização fica afixada na parte interna**, **em local visível**, **com a lotação permitida**, e **é vedado levar mais escolares do que a capacidade do fabricante**. **Ligação com a Aula 12:** dirigir **sem portar** essa autorização é **infração gravíssima** (**multa cinco vezes** e **remoção do veículo**), pelo **art. 230, XX**.",
+      "resumo": [
+        "Autorização: órgão executivo de trânsito dos Estados e do DF.",
+        "Requisitos: registro como veículo de passageiros; inspeção semestral; faixa amarela de 40 cm com ESCOLAR em preto; registrador instantâneo de velocidade e tempo; lanternas; cintos em número igual à lotação; outros requisitos do CONTRAN.",
+        "Carroçaria amarela: cores da faixa e do dístico invertidas.",
+        "Autorização afixada na parte interna, em local visível, com a lotação permitida.",
+        "Vedado transportar escolares acima da capacidade do fabricante.",
+        "Conduzir sem portar a autorização de escolares: infração gravíssima, multa cinco vezes e remoção do veículo (art. 230, XX)."
+      ],
+      "macete": "ESCOLAR: faixa de 40 cm, inspeção SEMESTRAL, tacógrafo, cinto para TODOS. (Auto-escola: faixa de 20 cm.) A autorização vem do ESTADO/DF.",
+      "pegadinhas": [
+        "Atribuir a autorização ao Município.",
+        "Trocar inspeção semestral por anual.",
+        "Trocar a largura da faixa (40 cm) pela da auto-escola (20 cm).",
+        "Dizer que a carroçaria amarela repete as mesmas cores da faixa (elas se invertem).",
+        "Esquecer o registrador instantâneo de velocidade e tempo entre os requisitos.",
+        "Dizer que cintos de segurança bastam para parte dos escolares (devem ser em número igual à lotação)."
+      ],
+      "questoes": [
+        {
+          "id": "a11-q01",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Os veículos especialmente destinados à condução coletiva de escolares somente poderão circular nas vias com autorização emitida pelo órgão ou entidade executivos de trânsito dos Municípios e do Distrito Federal.",
+          "gabarito": "E",
+          "comentario": "Errado. O item trocou “dos Estados” por “dos Municípios”; o correto é “dos Estados”. Os veículos especialmente destinados à condução coletiva de escolares só podem circular nas vias com autorização emitida pelo órgão ou entidade executivos de trânsito dos Estados e do DF (art. 136, caput). Quem autoriza é o órgão estadual ou distrital. A autorização exige os requisitos dos incisos I a VII: registro como veículo de passageiros, inspeção semestral, faixa e dístico, registrador, lanternas, cintos de segurança e outros requisitos do CONTRAN.",
+          "dispositivo": "CTB, art. 136"
+        },
+        {
+          "id": "a11-q02",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "A autorização para circulação do veículo de escolares é emitida pelo órgão executivo de trânsito do Município.",
+          "gabarito": "E",
+          "comentario": "Pelo art. 136, a autorização é emitida pelo órgão executivo de trânsito dos Estados e do DF. O art. 139 apenas preserva a competência municipal de aplicar exigências de seus regulamentos.",
+          "dispositivo": "CTB, arts. 136 e 139"
+        },
+        {
+          "id": "a11-q03",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Para circular, o veículo de escolares deve estar registrado como veículo de passageiros e passar por inspeção semestral para verificação dos equipamentos obrigatórios e de segurança.",
+          "gabarito": "C",
+          "comentario": "Certo. Para circular, o veículo de escolares deve estar registrado como veículo de passageiros (art. 136, I) e passar por inspeção semestral para verificação dos equipamentos obrigatórios e de segurança (inciso II). A periodicidade é semestral. O moto-frete também tem inspeção semestral (art. 139-A, IV).",
+          "dispositivo": "CTB, art. 136, I e II"
+        },
+        {
+          "id": "a11-q04",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O veículo de escolares deve passar por inspeção anual para verificação dos equipamentos obrigatórios e de segurança.",
+          "gabarito": "E",
+          "comentario": "Errado. A inspeção do veículo de escolares é semestral, e não anual (art. 136, II). O item trocou “semestral” por “anual”. Guarde: escolar e moto-frete têm inspeção semestral.",
+          "dispositivo": "CTB, art. 136, II"
+        },
+        {
+          "id": "a11-q05",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O veículo de escolares deve ter faixa horizontal amarela, com quarenta centímetros de largura, à meia altura, nas laterais e na traseira da carroçaria, com o dístico ESCOLAR em preto; se a carroçaria for amarela, as cores são invertidas.",
+          "gabarito": "C",
+          "comentario": "Certo. O veículo de escolares deve ter faixa horizontal amarela, com 40 cm de largura, à meia altura, em toda a extensão das partes laterais e traseira da carroçaria, com o dístico ESCOLAR em preto; se a carroçaria já é amarela, as cores se invertem (art. 136, III). O número cobrado é 40 cm. Compare: o veículo de auto-escola leva faixa amarela de 20 cm (art. 154).",
+          "dispositivo": "CTB, art. 136, III"
+        },
+        {
+          "id": "a11-q06",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "A faixa horizontal do veículo de escolares tem vinte centímetros de largura.",
+          "gabarito": "E",
+          "comentario": "A faixa do veículo de escolares tem 40 cm (art. 136, III). Os 20 cm são da faixa dos veículos de auto-escola (art. 154).",
+          "dispositivo": "CTB, art. 136, III, e art. 154"
+        },
+        {
+          "id": "a11-q07",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O veículo de escolares deve possuir equipamento registrador instantâneo inalterável de velocidade e tempo e cintos de segurança em número igual à lotação.",
+          "gabarito": "C",
+          "comentario": "Certo. O veículo de escolares deve ter o equipamento registrador instantâneo inalterável de velocidade e tempo (art. 136, IV) e cintos de segurança em número igual à lotação (inciso VI). O registrador também é obrigatório para os veículos de transporte e de condução escolar pelo art. 105, II.",
+          "dispositivo": "CTB, art. 136, IV e VI"
+        },
+        {
+          "id": "a11-q08",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "A autorização para condução de escolares deverá ser afixada na parte interna do veículo, em local visível, com inscrição da lotação permitida, sendo vedada a condução de escolares em número superior à capacidade estabelecida pelo fabricante.",
+          "gabarito": "C",
+          "comentario": "Certo. A autorização do transporte escolar deve ser afixada na parte interna do veículo, em local visível, com a inscrição da lotação permitida, e é vedado conduzir escolares em número superior à capacidade estabelecida pelo fabricante (art. 137). São duas regras: autorização visível dentro do veículo e lotação limitada pelo fabricante.",
+          "dispositivo": "CTB, art. 137"
+        },
+        {
+          "id": "a11-q09",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Conduzir veículo sem portar a autorização para condução de escolares, na forma do art. 136, é infração gravíssima, punida com multa (dez vezes) e medida administrativa de remoção do veículo.",
+          "gabarito": "E",
+          "comentario": "Errado. O item trocou “cinco vezes” por “dez vezes”; o correto é “cinco vezes”. Conduzir veículo sem portar a autorização para condução de escolares, na forma do art. 136, é infração gravíssima (7 pontos), com multa (cinco vezes) e medida administrativa de remoção do veículo (art. 230, XX). O valor da multa é cinco vezes.",
+          "dispositivo": "CTB, art. 230, XX"
+        },
+        {
+          "id": "a11-q93",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Os veículos especialmente destinados à condução coletiva de escolares somente poderão circular nas vias com autorização do órgão executivo de trânsito dos Estados e do Distrito Federal, exigindo-se, entre outros requisitos, faixa horizontal amarela de vinte centímetros de largura, à meia altura, em toda a extensão das partes laterais e traseira da carroçaria, com o dístico ESCOLAR, em preto.",
+          "gabarito": "E",
+          "comentario": "Passo a passo: o art. 136, III, exige faixa horizontal amarela de QUARENTA centímetros de largura, à meia altura, em toda a extensão das laterais e da traseira, com o dístico ESCOLAR em preto (se o veículo for amarelo, as cores se invertem). O item diz vinte centímetros, que é a largura da faixa dos veículos de auto-escola (art. 154). ERRADO. Pegadinha da banca: trocar uma medida pela de outro artigo.",
+          "dispositivo": "CTB, art. 136, III"
+        },
+        {
+          "id": "a11-q97",
+          "tipo": "me",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Com relação aos veículos especialmente destinados à condução de escolares, é INCORRETO asseverar que será exigido para a circulação destes:",
+          "opcoes": [
+            "registro como veículo de passageiros.",
+            "inspeção anual para verificação dos equipamentos obrigatórios e de segurança.",
+            "equipamento registrador instantâneo inalterável de velocidade e tempo.",
+            "lanternas de luz branca, fosca ou amarela, dispostas nas extremidades da parte superior dianteira, e lanternas de luz vermelha dispostas na extremidade superior da parte traseira.",
+            "cintos de segurança em número igual à lotação."
+          ],
+          "gabarito": "B",
+          "comentario": "Passo a passo: o art. 136, II, exige inspeção SEMESTRAL (a cada seis meses) para verificação dos equipamentos obrigatórios e de segurança dos veículos de escolares, e não anual. As demais alternativas copiam os incisos I, IV, V e VI: registro como veículo de passageiros, tacógrafo (registrador instantâneo inalterável de velocidade e tempo), lanternas branca/amarela na frente e vermelha atrás e cintos em número igual à lotação. Resposta B.",
+          "dispositivo": "CTB, art. 136, II"
+        }
+      ]
+    },
+    {
+      "id": "a11-b2",
+      "titulo": "O condutor de escolares e a competência municipal (arts. 138 e 139)",
+      "incidencia": "alta",
+      "lei": {
+        "artigo": "CTB, arts. 138 e 139",
+        "texto": "Art. 138. O condutor de veículo destinado à condução de escolares deve satisfazer os seguintes requisitos:\n\nI - ter idade superior a vinte e um anos;\n\nII - ser habilitado na categoria D;\n\nIV - não ter cometido mais de uma infração gravíssima nos 12 (doze) últimos meses;\n\nV - ser aprovado em curso especializado, nos termos da regulamentação do CONTRAN.\n\nArt. 139. O disposto neste Capítulo não exclui a competência municipal de aplicar as exigências previstas em seus regulamentos, para o transporte de escolares."
+      },
+      "explicacao": "O art. 138 é **o “perfil do motorista de escolar”**: **(I) idade superior a 21 anos**, **(II) habilitação na categoria D**, **(IV) no máximo uma infração gravíssima nos últimos 12 meses** e **(V) curso especializado** na forma do CONTRAN (o inciso III foi vetado). Isso combina com o **art. 145** da **Aula 10**, que **lista o condutor de escolares** entre quem precisa de **21 anos, 2 anos na B (ou 1 na C) para a categoria D, curso especializado e curso de prática veicular em situação de risco**. **O erro mais comum da banca:** aceitar **categoria B** para o **veículo de escolares**: **é categoria D** (a **categoria D** é a que habilita para passageiros acima de **8 lugares**, e o **art. 138** exige **D** para o escolar, sem ressalva). Quem conduz com **CNH de categoria diferente** comete **infração gravíssima** (**art. 162, III**: multa **duas vezes** e **retenção do veículo** até apresentação de condutor habilitado). O **art. 139** é **o contrapeso federativo**: o Capítulo **não exclui** a competência do **Município** de **aplicar as exigências dos seus regulamentos** para o transporte de escolares: **o Município pode exigir mais**, **mas não menos** que o CTB. Outra **pegadinha de ultrapassagem**: **ultrapassar pela direita veículo de escolares parado** para embarque ou desembarque, salvo refúgio de segurança, é **infração gravíssima** (art. 200), **hoje**: provas antigas dão “grave”.",
+      "resumo": [
+        "Condutor de escolares: idade superior a 21 anos; habilitação na categoria D; no máximo uma infração gravíssima nos últimos 12 meses; curso especializado (regulamento do CONTRAN).",
+        "O veículo de escolares exige categoria D, e não B.",
+        "Conduzir com habilitação de categoria diferente: infração gravíssima (art. 162, III), multa (duas vezes) e retenção do veículo.",
+        "Município mantém competência de aplicar as exigências de seus regulamentos para o transporte de escolares.",
+        "Ultrapassar pela direita veículo de escolares parado para embarque ou desembarque, sem refúgio de segurança: infração gravíssima (art. 200)."
+      ],
+      "macete": "Escolar = 21 anos + D + no máximo UMA gravíssima em 12 meses + CURSO. Habilitação B no escolar: GRAVÍSSIMA. Ultrapassar escolar parado pela direita: GRAVÍSSIMA.",
+      "pegadinhas": [
+        "Dizer que a habilitação na categoria B basta para conduzir veículo de escolares.",
+        "Trocar “categoria D” por “categoria E” ou “C”.",
+        "Dizer que o condutor de escolares pode ter qualquer número de infrações gravíssimas.",
+        "Dizer que o Capítulo exclui a competência municipal de impor exigências.",
+        "Usar a classificação antiga (“grave”) para a ultrapassagem pela direita de veículo de escolares parado.",
+        "Esquecer o curso especializado entre os requisitos."
+      ],
+      "questoes": [
+        {
+          "id": "a11-p01",
+          "tipo": "me",
+          "fonte": {
+            "origem": "prova",
+            "texto": "DPE/RO 2015 · FGV",
+            "conferido": true
+          },
+          "enunciado": "Antônio, portador de habilitação na categoria B, conduz veículo de transporte escolar, com o propósito de levar estudantes da escola pública para conhecer a Defensoria Pública do Estado. A conduta de Antônio, segundo o CTB, é:",
+          "opcoes": [
+            "lícita, uma vez que contribui para ampliar o conhecimento da população de instituição essencial à Justiça.",
+            "vedada pelo CTB, caracterizando-se como infração leve.",
+            "vedada pelo CTB, caracterizando-se como infração média.",
+            "vedada pelo CTB, caracterizando-se como infração gravíssima.",
+            "lícita, uma vez que o veículo é oficial, não se sujeitando ao CTB."
+          ],
+          "gabarito": "D",
+          "comentario": "O condutor de escolares deve ser habilitado na categoria D (art. 138, II). Conduzir com habilitação de categoria diferente da do veículo é infração gravíssima (art. 162, III).",
+          "dispositivo": "CTB, arts. 138, II, e 162, III"
+        },
+        {
+          "id": "a11-p02",
+          "tipo": "me",
+          "fonte": {
+            "origem": "prova",
+            "texto": "DPE/RO 2015 · FGV (adaptada à lei atual)",
+            "conferido": true
+          },
+          "enunciado": "Veículo de transporte escolar encontra-se parado para desembarque de alunos do ensino público. Carlos ultrapassa-o pela direita, não havendo refúgio de segurança para o pedestre. Considerando a redação atual do CTB, essa infração caracteriza-se como:",
+          "opcoes": [
+            "leve, com penalidade de multa.",
+            "média, com penalidade de multa.",
+            "grave, com penalidade de multa.",
+            "leve, com penalidade de duas vezes o valor da multa.",
+            "gravíssima, com penalidade de multa."
+          ],
+          "gabarito": "E",
+          "comentario": "Na prova original (2015), o gabarito era “grave”. Hoje o art. 200 classifica a ultrapassagem pela direita de veículo de transporte coletivo ou de escolares, parado para embarque ou desembarque, como infração gravíssima, com penalidade de multa.",
+          "dispositivo": "CTB, art. 200"
+        },
+        {
+          "id": "a11-q10",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O condutor de veículo destinado à condução de escolares deve ter idade superior a vinte e um anos e ser habilitado na categoria D.",
+          "gabarito": "C",
+          "comentario": "Certo. O condutor de veículo de escolares deve ter mais de vinte e um anos e ser habilitado na categoria D (art. 138, I e II). Os dois pontos a guardar são mais de 21 anos e categoria D. Entre os demais requisitos do art. 138 estão não ter cometido mais de uma infração gravíssima nos últimos 12 meses (IV) e ser aprovado em curso especializado (V).",
+          "dispositivo": "CTB, art. 138, I e II"
+        },
+        {
+          "id": "a11-q11",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O condutor de veículo destinado à condução de escolares pode ser habilitado na categoria B, desde que o veículo transporte até 15 alunos.",
+          "gabarito": "E",
+          "comentario": "Errado. O condutor de veículo de escolares deve ter categoria D, sem ressalva por número de alunos (art. 138, II). O item inventou uma exceção para a categoria B com até 15 alunos, que não existe na lei.",
+          "dispositivo": "CTB, art. 138, II"
+        },
+        {
+          "id": "a11-q12",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O condutor de veículo destinado à condução de escolares não pode ter cometido mais de uma infração gravíssima nos últimos 22 meses.",
+          "gabarito": "E",
+          "comentario": "Errado. O item trocou “12 meses” por “22 meses”; o correto é “12 meses”. O condutor de veículo de escolares não pode ter cometido mais de uma infração gravíssima nos últimos 12 meses (art. 138, IV). É a mesma exigência feita para as categorias C, D e E (arts. 143, § 1º, e 145, III): no máximo uma gravíssima em 12 meses.",
+          "dispositivo": "CTB, art. 138, IV"
+        },
+        {
+          "id": "a11-q13",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O condutor de veículo destinado à condução de escolares deve ser aprovado em curso especializado, nos termos da regulamentação do CONTRAN.",
+          "gabarito": "C",
+          "comentario": "Certo. O condutor de veículo de escolares deve ser aprovado em curso especializado, nos termos da regulamentação do CONTRAN (art. 138, V). Entre os requisitos do art. 138 estão ter mais de 21 anos, ser habilitado na categoria D e não ter cometido mais de uma infração gravíssima nos últimos 12 meses.",
+          "dispositivo": "CTB, art. 138, V"
+        },
+        {
+          "id": "a11-q14",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O disposto no Capítulo do CTB sobre a condução de escolares exclui a competência municipal de aplicar as exigências previstas em seus regulamentos para o transporte de escolares.",
+          "gabarito": "E",
+          "comentario": "O art. 139 diz que o Capítulo não exclui essa competência municipal.",
+          "dispositivo": "CTB, art. 139"
+        },
+        {
+          "id": "a11-q15",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Dirigir veículo com Carteira Nacional de Habilitação de categoria diferente da do veículo que esteja conduzindo é infração gravíssima, com multa (oito vezes) e retenção do veículo até a apresentação de condutor habilitado.",
+          "gabarito": "E",
+          "comentario": "Errado. O item trocou “duas vezes” por “oito vezes”; o correto é “duas vezes”. Dirigir veículo com CNH de categoria diferente da do veículo que se conduz é infração gravíssima, com multa (duas vezes) e retenção do veículo até a apresentação de condutor habilitado (art. 162, III). Compare: dirigir sem CNH (art. 162, I) é gravíssima com multa de três vezes.",
+          "dispositivo": "CTB, art. 162, III"
+        },
+        {
+          "id": "a11-q94",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O condutor de veículo destinado à condução de escolares deve satisfazer, entre outros, os seguintes requisitos: ser habilitado na categoria D e não ter cometido mais de uma infração gravíssima nos 12 últimos meses.",
+          "gabarito": "C",
+          "comentario": "Passo a passo: o art. 138 exige do condutor de escolares: idade superior a 21 anos, habilitação na categoria D, não ter cometido mais de uma infração gravíssima nos 12 últimos meses e aprovação em curso especializado. O item cita dois requisitos corretos. CERTO.",
+          "dispositivo": "CTB, art. 138"
+        }
+      ]
+    },
+    {
+      "id": "a11-b3",
+      "titulo": "Moto-frete: autorização, equipamentos e cargas proibidas (arts. 139-A e 139-B)",
+      "incidencia": "media",
+      "lei": {
+        "artigo": "CTB, arts. 139-A e 139-B",
+        "texto": "Art. 139-A. As motocicletas e motonetas destinadas ao transporte remunerado de mercadorias – moto-frete – somente poderão circular nas vias com autorização emitida pelo órgão ou entidade executivo de trânsito dos Estados e do Distrito Federal, exigindo-se, para tanto:\n\nI – registro como veículo da categoria de aluguel;\n\nII – instalação de protetor de motor mata-cachorro, fixado no chassi do veículo, destinado a proteger o motor e a perna do condutor em caso de tombamento, nos termos de regulamentação do Conselho Nacional de Trânsito – Contran;\n\nIII – instalação de aparador de linha antena corta-pipas, nos termos de regulamentação do Contran;\n\nIV – inspeção semestral para verificação dos equipamentos obrigatórios e de segurança.\n\n§ 1º A instalação ou incorporação de dispositivos para transporte de cargas deve estar de acordo com a regulamentação do Contran.\n\n§ 2º É proibido o transporte de combustíveis, produtos inflamáveis ou tóxicos e de galões nos veículos de que trata este artigo, com exceção do gás de cozinha e de galões contendo água mineral, desde que com o auxílio de side-car, nos termos de regulamentação do Contran.\n\nArt. 139-B. O disposto neste Capítulo não exclui a competência municipal ou estadual de aplicar as exigências previstas em seus regulamentos para as atividades de moto-frete no âmbito de suas circunscrições."
+      },
+      "explicacao": "**Situação dos incisos I e IV (conferida em 01/11/2026):** em **19/05/2026**, a **Medida Provisória 1.360/2026** revogou os **incisos I e IV** do art. 139-A. **A MP não foi votada no prazo (até 15/09/2026) e perdeu a eficácia**; por isso os dois incisos **voltaram a valer**. O texto do Planalto ainda mostra a anotação “Revogado pela Medida Provisória nº 1.360, de 2026 — Vigência encerrada”, e é isso que ela significa. A Constituição **proíbe reeditar, na mesma sessão legislativa, MP que perdeu a eficácia por decurso de prazo** (art. 62, § 10): qualquer mudança nova depende de lei.\n\n**Exigências hoje, nos quatro incisos:** **(I) registro como veículo da categoria de ALUGUEL; (II) protetor de motor “mata-cachorro”; (III) aparador de linha “antena corta-pipas”; (IV) inspeção SEMESTRAL** dos equipamentos obrigatórios e de segurança.\n\n**O moto-frete** (**motocicletas e motonetas** para **transporte remunerado de mercadorias**) **só circula com autorização do órgão executivo de trânsito dos Estados e do DF** — o **moto-frete** (**motocicletas e motonetas** para **transporte remunerado de mercadorias**) **só circula com autorização do órgão executivo de trânsito dos Estados e do DF**. Exigências: **protetor de motor “mata-cachorro”** fixado no chassi, para proteger **o motor e a perna do condutor em tombamento**, e **aparador de linha “antena corta-pipas”**, **nos termos do CONTRAN**. Os **dispositivos para carga** seguem a regulamentação do CONTRAN (§ 1º). **Proibido transportar combustíveis, inflamáveis, tóxicos e galões**, **exceto gás de cozinha e galões de água mineral**, **só com o auxílio de side-car** (§ 2º). E o **art. 139-B** repete a lógica federativa: **Município ou Estado** podem **aplicar exigências de seus regulamentos** para o moto-frete em sua circunscrição.",
+      "resumo": [
+        "Moto-frete: motocicletas e motonetas para transporte remunerado de mercadorias.",
+        "Autorização: órgão executivo de trânsito dos Estados e do DF.",
+        "Exigências do art. 139-A: registro como veículo da categoria de aluguel (I), mata-cachorro (II), corta-pipas (III) e inspeção semestral (IV).",
+        "Protetor de motor mata-cachorro fixado no chassi e aparador de linha antena corta-pipas, conforme regulamentação do CONTRAN.",
+        "Dispositivos para transporte de cargas: conforme regulamentação do CONTRAN.",
+        "Proibido transportar combustíveis, produtos inflamáveis ou tóxicos e galões; exceção: gás de cozinha e galões de água mineral, com side-car.",
+        "Competência municipal ou estadual de aplicar exigências de seus regulamentos não é excluída.",
+        "A MP 1.360/2026 revogou os incisos I e IV, mas perdeu a eficácia em setembro de 2026 por falta de votação: os incisos voltaram a valer."
+      ],
+      "macete": "MOTO-FRETE: ALUGUEL + mata-cachorro (perna e motor) + corta-pipas (antena) + inspeção SEMESTRAL. Gás de cozinha e água mineral: só com SIDE-CAR. A MP que tirou aluguel e inspeção CADUCOU.",
+      "pegadinhas": [
+        "Dizer que o moto-frete vale para qualquer veículo de carga (é para motocicletas e motonetas).",
+        "Dizer que o gás de cozinha pode ser transportado sem side-car.",
+        "Dizer que todos os combustíveis e produtos inflamáveis podem ser levados, desde que embalados.",
+        "Atribuir a autorização ao Município (é o órgão estadual ou do DF).",
+        "Dizer que o Capítulo exclui a competência municipal ou estadual.",
+        "Dizer que o moto-frete está dispensado de registro como aluguel e de inspeção semestral por causa da MP 1.360/2026 (a MP perdeu a eficácia e os incisos I e IV voltaram a valer)."
+      ],
+      "questoes": [
+        {
+          "id": "a11-q16",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "As motocicletas e motonetas destinadas ao transporte remunerado de mercadorias somente poderão circular nas vias com autorização emitida pelo órgão ou entidade executivo de trânsito dos Municípios e do Distrito Federal.",
+          "gabarito": "E",
+          "comentario": "Errado. O item trocou “dos Estados” por “dos Municípios”; o correto é “dos Estados”. Motocicletas e motonetas usadas no transporte remunerado de mercadorias (moto-frete) só circulam com autorização do órgão ou entidade executivo de trânsito dos Estados e do DF (art. 139-A, caput). Os veículos do moto-frete são motocicletas e motonetas, e a autorização é estadual ou distrital.",
+          "dispositivo": "CTB, art. 139-A"
+        },
+        {
+          "id": "a11-q17",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "A atividade de moto-frete abrange o transporte remunerado de mercadorias por automóveis de carga leves.",
+          "gabarito": "E",
+          "comentario": "Errado. O moto-frete é o transporte remunerado de mercadorias por motocicletas e motonetas (art. 139-A, caput), e não por automóveis de carga leves. O item trocou o tipo de veículo.",
+          "dispositivo": "CTB, art. 139-A"
+        },
+        {
+          "id": "a11-q18",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Para o moto-frete, exige-se a instalação de protetor de motor mata-cachorro, fixado no chassi do veículo, destinado a proteger o motor e a perna do condutor em caso de tombamento, nos termos de regulamentação do CONTRAN.",
+          "gabarito": "C",
+          "comentario": "Certo. O moto-frete exige o protetor de motor mata-cachorro, fixado no chassi do veículo, que protege o motor e a perna do condutor em caso de tombamento (art. 139-A, II). É um dos requisitos da autorização, junto com o registro na categoria de aluguel, o aparador de linha e a inspeção semestral.",
+          "dispositivo": "CTB, art. 139-A, II"
+        },
+        {
+          "id": "a11-q19",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Para o moto-frete, exige-se a instalação de aparador de linha antena corta-pipas, nos termos de regulamentação do CONTRAN.",
+          "gabarito": "C",
+          "comentario": "Certo. O moto-frete exige a instalação de aparador de linha antena corta-pipas, nos termos da regulamentação do Contran (art. 139-A, III). São dois equipamentos de proteção: o mata-cachorro (protege motor e perna) e o aparador de linha (corta-pipas).",
+          "dispositivo": "CTB, art. 139-A, III"
+        },
+        {
+          "id": "a11-q20",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "A instalação ou incorporação de dispositivos para transporte de cargas nas motocicletas de moto-frete deve estar de acordo com a regulamentação do CONTRAN.",
+          "gabarito": "C",
+          "comentario": "Certo. A instalação ou incorporação de dispositivos para transporte de cargas nas motocicletas de moto-frete deve seguir a regulamentação do Contran (art. 139-A, § 1º). Quem regulamenta é o Contran.",
+          "dispositivo": "CTB, art. 139-A, § 1º"
+        },
+        {
+          "id": "a11-q21",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "É proibido o transporte de combustíveis, produtos inflamáveis ou tóxicos e de galões nos veículos de moto-frete, com exceção do gás de cozinha e de galões contendo água mineral, desde que com o auxílio de side-car.",
+          "gabarito": "C",
+          "comentario": "Certo. No moto-frete é proibido transportar combustíveis, produtos inflamáveis ou tóxicos e galões, com exceção do gás de cozinha e de galões contendo água mineral, desde que com o auxílio de side-car, nos termos da regulamentação do Contran (art. 139-A, § 2º). A exceção só vale para gás de cozinha e água mineral, e com side-car.",
+          "dispositivo": "CTB, art. 139-A, § 2º"
+        },
+        {
+          "id": "a11-q22",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O transporte de gás de cozinha em moto-frete é permitido em qualquer situação, dispensado o uso de side-car.",
+          "gabarito": "E",
+          "comentario": "A exceção do § 2º exige o auxílio de side-car, nos termos da regulamentação do CONTRAN.",
+          "dispositivo": "CTB, art. 139-A, § 2º"
+        },
+        {
+          "id": "a11-q23",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O disposto no Capítulo do moto-frete não exclui a competência municipal ou estadual de aplicar as exigências previstas em seus regulamentos para as atividades de moto-frete no âmbito de suas circunscrições.",
+          "gabarito": "C",
+          "comentario": "Certo. O capítulo do moto-frete não exclui a competência municipal ou estadual de aplicar as exigências previstas em seus regulamentos para as atividades de moto-frete nas respectivas circunscrições (art. 139-B). Para o transporte de escolares, o art. 139 dá a mesma ressalva à competência municipal.",
+          "dispositivo": "CTB, art. 139-B"
+        },
+        {
+          "id": "a11-q90",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Para o moto-frete, exige-se o registro do veículo como veículo da categoria de aluguel.",
+          "gabarito": "C",
+          "comentario": "Art. 139-A, I, do CTB. O inciso voltou a valer porque a MP 1.360/2026, que o havia revogado, perdeu a eficácia.",
+          "dispositivo": "CTB, art. 139-A, I"
+        },
+        {
+          "id": "a11-q91",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Para o moto-frete, exige-se inspeção semestral para verificação dos equipamentos obrigatórios e de segurança.",
+          "gabarito": "C",
+          "comentario": "Art. 139-A, IV, do CTB, restabelecido com a perda de eficácia da MP 1.360/2026.",
+          "dispositivo": "CTB, art. 139-A, IV"
+        },
+        {
+          "id": "a11-q92",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Por força da Medida Provisória 1.360/2026, que se encontra em vigor, o moto-frete está dispensado do registro como veículo de aluguel e da inspeção semestral.",
+          "gabarito": "E",
+          "comentario": "A MP não foi votada no prazo (até 15/09/2026) e perdeu a eficácia; os incisos I e IV do art. 139-A voltaram a valer.",
+          "dispositivo": "CTB, art. 139-A, I e IV"
+        },
+        {
+          "id": "a11-q95",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "As motocicletas e motonetas destinadas ao transporte remunerado de mercadorias (moto-frete) somente poderão circular nas vias com autorização emitida pelo órgão executivo de trânsito dos Estados e do Distrito Federal, exigindo-se, entre outros requisitos, a inspeção anual para verificação dos equipamentos obrigatórios e de segurança.",
+          "gabarito": "E",
+          "comentario": "Passo a passo: no moto-frete (art. 139-A) exigem-se registro na categoria aluguel, protetor de motor (mata-cachorro), aparador de linha (antena corta-pipas) e inspeção SEMESTRAL dos equipamentos obrigatórios e de segurança. O item diz inspeção anual. ERRADO. Pegadinha da banca: trocar semestral por anual.",
+          "dispositivo": "CTB, art. 139-A, IV"
+        },
+        {
+          "id": "a11-q96",
+          "tipo": "me",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Segundo o CTB, um dos equipamentos obrigatórios é o(os):",
+          "opcoes": [
+            "pneu para chuva.",
+            "rádio toca-fitas.",
+            "farol de milha.",
+            "encosto de cabeça.",
+            "bancos dianteiros."
+          ],
+          "gabarito": "D",
+          "comentario": "Passo a passo: o art. 105, II, inclui o encosto de cabeça, para todos os tipos de veículos automotores, entre os equipamentos obrigatórios (alternativa D). Pneu para chuva, rádio toca-fitas, farol de milha e bancos dianteiros não constam da lista. Além do encosto, o art. 105 traz cinto de segurança, air bag frontal para condutor e passageiro dianteiro, e dispositivo de controle de emissão de gases e ruído, entre outros.",
+          "dispositivo": "CTB, art. 105, II"
+        },
+        {
+          "id": "a11-q98",
+          "tipo": "me",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "As motocicletas e motonetas destinadas ao transporte remunerado de mercadorias (moto-frete) somente poderão circular nas vias com autorização emitida pelo órgão ou entidade executivo de trânsito dos Estados e do Distrito Federal, exigindo-se, para tanto, EXCETO:",
+          "opcoes": [
+            "instalação de aparador de linha antena corta-pipas, nos termos de regulamentação do Contran.",
+            "inspeção semestral para verificação dos equipamentos obrigatórios e de segurança.",
+            "inspeção semestral para verificação das condições para transporte de combustíveis, produtos inflamáveis ou tóxicos e de galões.",
+            "instalação de protetor de motor mata-cachorro, fixado no chassi do veículo, destinado a proteger o motor e a perna do condutor em caso de tombamento.",
+            "registro como veículo da categoria de aluguel."
+          ],
+          "gabarito": "C",
+          "comentario": "Passo a passo: o art. 139-A exige para o moto-frete: registro como veículo de aluguel, protetor de motor (mata-cachorro), aparador de linha (antena corta-pipas) e inspeção semestral dos equipamentos obrigatórios e de segurança. A C inventa uma inspeção para transportar combustíveis, produtos inflamáveis ou tóxicos e galões: esse transporte é PROIBIDO (art. 139-A, § 2º), com a exceção do gás de cozinha e dos galões de água mineral, com side-car, na forma do CONTRAN. Resposta C.",
+          "dispositivo": "CTB, art. 139-A"
+        }
+      ]
+    },
+    {
+      "id": "a11-b4",
+      "titulo": "Motorista profissional: quadro-resumo do que vale para quem dirige por ofício",
+      "incidencia": "alta",
+      "lei": {
+        "artigo": "CTB, arts. 67-A, 67-C (partes), 147 (§§ 3º e 5º), 148-A (caput) e 150",
+        "texto": "Art. 67-A. O disposto neste Capítulo aplica-se aos motoristas profissionais:\n\nI - de transporte rodoviário coletivo de passageiros;\n\nII - de transporte rodoviário de cargas.\n\nArt. 67-C. É vedado ao motorista profissional dirigir por mais de 5 (cinco) horas e meia ininterruptas veículos de transporte rodoviário coletivo de passageiros ou de transporte rodoviário de cargas.\n\n§ 1º Serão observados 30 (trinta) minutos para descanso dentro de cada 6 (seis) horas na condução de veículo de transporte de carga, sendo facultado o seu fracionamento e o do tempo de direção desde que não ultrapassadas 5 (cinco) horas e meia contínuas no exercício da condução.\n\n§ 1º-A. Serão observados 30 (trinta) minutos para descanso a cada 4 (quatro) horas na condução de veículo rodoviário de passageiros, sendo facultado o seu fracionamento e o do tempo de direção.\n\nArt. 147, § 3º O exame previsto no § 2º incluirá avaliação psicológica preliminar e complementar sempre que a ele se submeter o condutor que exerce atividade remunerada ao veículo, incluindo-se esta avaliação para os demais candidatos apenas no exame referente à primeira habilitação.\n\nArt. 147, § 5º O condutor que exerce atividade remunerada ao veículo terá essa informação incluída na sua Carteira Nacional de Habilitação, conforme especificações do Conselho Nacional de Trânsito – Contran.\n\nArt. 148-A. Os condutores das categorias C, D e E deverão comprovar resultado negativo em exame toxicológico para a obtenção e a renovação da Carteira Nacional de Habilitação.\n\nArt. 150. Ao renovar os exames previstos no artigo anterior, o condutor que não tenha curso de direção defensiva e primeiros socorros deverá a eles ser submetido, conforme normatização do CONTRAN.\n\nParágrafo único. A empresa que utiliza condutores contratados para operar a sua frota de veículos é obrigada a fornecer curso de direção defensiva, primeiros socorros e outros conforme normatização do CONTRAN."
+      },
+      "explicacao": "Esse bloco **junta o que está espalhado** nas **Aulas 3 e 10** e **fecha o tema “motorista profissional”**, que a PRF **fiscaliza todo dia** nas rodovias. **Quem é** (art. 67-A): o motorista profissional de **transporte rodoviário coletivo de passageiros** e de **transporte rodoviário de cargas**. **Tempo de direção** (art. 67-C): **proibido dirigir mais de 5h30 ininterruptas**; **carga**: **30 minutos de descanso dentro de cada 6 horas**, **fracionáveis**, desde que **não passe de 5h30 contínuas**; **passageiros**: **30 minutos a cada 4 horas**, também **fracionáveis**. **O que a lei exige do condutor profissional na habilitação:** **exame toxicológico** nas categorias **C, D e E** (art. 148-A, **Aula 10**); **avaliação psicológica** na **primeira habilitação** e **em toda renovação de quem exerce atividade remunerada ao veículo** (art. 147, § 3º); a informação de **“atividade remunerada”** **consta na CNH** (§ 5º); e **cursos de direção defensiva e primeiros socorros** (art. 150), que a **empresa que usa condutores contratados** é **obrigada a fornecer**. **Como cai na prova:** a banca **troca 5h30 por 6h30** (a PRF 2021 fez isso), **troca “30 minutos por 6 horas” por “20 minutos”**, ou **esquece o fracionamento**. Lembre também que, no **art. 67-C, § 3º**, o descanso de **11 horas em 24 horas** foi alterado pela **ADI 5322** (**Aula 3**). Para **escolares**, o condutor tem regra própria (art. 138), vista no bloco anterior.",
+      "resumo": [
+        "Motorista profissional: transporte rodoviário coletivo de passageiros e transporte rodoviário de cargas.",
+        "Vedado dirigir mais de 5h30 ininterruptas.",
+        "Carga: 30 minutos de descanso dentro de cada 6 horas, fracionável, sem passar de 5h30 contínuas.",
+        "Passageiros: 30 minutos a cada 4 horas, fracionável.",
+        "Toxicológico: C, D e E (obtenção e renovação).",
+        "Avaliação psicológica: primeira habilitação de todos; em toda renovação, para quem exerce atividade remunerada ao veículo; informação consta na CNH.",
+        "Cursos de direção defensiva e primeiros socorros: empresa que usa condutores contratados deve fornecê-los."
+      ],
+      "macete": "PROFISSIONAL: 5h30 no máximo, pausa de 30 min (carga: a cada 6 h; passageiros: a cada 4 h), toxicológico em C/D/E, psicológico na renovação e “atividade remunerada” escrita na CNH.",
+      "pegadinhas": [
+        "Trocar 5h30 por 6h ou 6h30 horas ininterruptas.",
+        "Dizer que a pausa do condutor de passageiros é de 20 minutos (é 30).",
+        "Dizer que a pausa não pode ser fracionada.",
+        "Dizer que o exame toxicológico vale só para D e E (vale para C também).",
+        "Dizer que a avaliação psicológica é feita em toda renovação de qualquer condutor.",
+        "Dizer que o curso de direção defensiva é facultativo para a empresa que contrata condutores."
+      ],
+      "questoes": [
+        {
+          "id": "a11-q24",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O Capítulo do CTB sobre o motorista profissional aplica-se aos motoristas de transporte rodoviário coletivo de passageiros e aos de transporte rodoviário de cargas.",
+          "gabarito": "C",
+          "comentario": "Certo. O capítulo do motorista profissional (arts. 67-A a 67-E) se aplica aos motoristas de transporte rodoviário coletivo de passageiros e aos de transporte rodoviário de cargas (art. 67-A, I e II). Os dois grupos são o de passageiros e o de cargas.",
+          "dispositivo": "CTB, art. 67-A"
+        },
+        {
+          "id": "a11-q25",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "É vedado ao motorista profissional dirigir por mais de cinco horas e meia ininterruptas veículos de transporte rodoviário coletivo de passageiros ou de transporte rodoviário de cargas.",
+          "gabarito": "C",
+          "comentario": "Certo. O motorista profissional não pode dirigir mais de 5 horas e meia ininterruptas veículos de transporte rodoviário coletivo de passageiros ou de cargas (art. 67-C, caput). O limite de 5h30 vale para a condução contínua, e as pausas de 30 minutos dos §§ 1º e 1º-A existem para respeitá-lo.",
+          "dispositivo": "CTB, art. 67-C"
+        },
+        {
+          "id": "a11-q26",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Na condução de veículo rodoviário de passageiros, serão observados 20 minutos de descanso a cada 4 horas, sendo facultado o fracionamento do descanso e do tempo de direção.",
+          "gabarito": "E",
+          "comentario": "O art. 67-C, § 1º-A, prevê 30 minutos de descanso a cada 4 horas.",
+          "dispositivo": "CTB, art. 67-C, § 1º-A"
+        },
+        {
+          "id": "a11-q27",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Na condução de veículo de transporte de carga, serão observados 90 minutos de descanso dentro de cada 6 horas, sendo facultado o fracionamento do descanso e do tempo de direção, desde que não ultrapassadas cinco horas e meia contínuas no exercício da condução.",
+          "gabarito": "E",
+          "comentario": "Errado. O item trocou “30 minutos” por “90 minutos”; o correto é “30 minutos”. No transporte de carga, são 30 minutos de descanso dentro de cada 6 horas, e o descanso e o tempo de direção podem ser fracionados, desde que não se ultrapassem 5 horas e meia contínuas de condução (art. 67-C, § 1º). Cargas: 6 horas; passageiros: 4 horas (§ 1º-A).",
+          "dispositivo": "CTB, art. 67-C, § 1º"
+        },
+        {
+          "id": "a11-q28",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O condutor que exerce atividade remunerada ao veículo terá essa informação incluída na sua Carteira Nacional de Habilitação, conforme especificações do CONTRAN.",
+          "gabarito": "C",
+          "comentario": "Certo. O condutor que exerce atividade remunerada ao veículo tem essa informação incluída na sua CNH, conforme as especificações do Contran (art. 147, § 5º). Também por isso, o exame de aptidão física e mental dele inclui avaliação psicológica preliminar e complementar (§ 3º).",
+          "dispositivo": "CTB, art. 147, § 5º"
+        },
+        {
+          "id": "a11-q29",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Na renovação do exame de aptidão física e mental, a avaliação psicológica é exigida do condutor que exerce atividade remunerada ao veículo, e dos demais candidatos apenas no exame da primeira habilitação.",
+          "gabarito": "C",
+          "comentario": "Certo. O exame de aptidão física e mental inclui avaliação psicológica preliminar e complementar sempre que o fizer condutor que exerce atividade remunerada ao veículo; para os demais candidatos, a avaliação psicológica entra apenas no exame da primeira habilitação (art. 147, § 3º).",
+          "dispositivo": "CTB, art. 147, § 3º"
+        },
+        {
+          "id": "a11-q30",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Os condutores das categorias D e E, mas não os da categoria C, deverão comprovar resultado negativo em exame toxicológico para a obtenção e a renovação da CNH.",
+          "gabarito": "E",
+          "comentario": "Errado. O exame toxicológico vale para as categorias C, D e E, e não só para D e E (art. 148-A, caput). O item deixou a categoria C de fora. Para a categoria C também se exige resultado negativo na obtenção e na renovação da CNH.",
+          "dispositivo": "CTB, art. 148-A"
+        },
+        {
+          "id": "a11-q31",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "A empresa que utiliza condutores contratados para operar a sua frota de veículos é obrigada a fornecer curso de direção defensiva, primeiros socorros e outros conforme normatização do CONTRAN.",
+          "gabarito": "C",
+          "comentario": "Certo. A empresa que usa condutores contratados para operar a sua frota é obrigada a fornecer curso de direção defensiva, primeiros socorros e outros, conforme a normatização do Contran (art. 150, parágrafo único). A obrigação é da empresa, e não do motorista.",
+          "dispositivo": "CTB, art. 150, parágrafo único"
+        }
+      ]
+    }
+  ]
+}

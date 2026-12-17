@@ -1,0 +1,24 @@
+{
+  "titulo": "Prova X · Aula 54 · Veículos novos antes do registro, ATV e remonta: Resolução 911/2022",
+  "modelo": "eleven_v4",
+  "vozes": {
+    "ana": "4NRXT5DGqWzIcL6iVqtF",
+    "pedro": "3ULAAai0IVN00DTWA6vF"
+  },
+  "falas": [
+    { "voz": "ana", "texto": "Bem-vindo ao Prova X. Hoje é a Aula 54: Resolução Contran 911 de 2022, veículos novos antes do registro, ATV e remonta." },
+    { "voz": "pedro", "texto": "A Resolução 911 revogou as Resoluções 4 de 1998, 28 de 1998, 269 de 2008, 554 de 2015, 686 de 2017 e 698 de 2017, e vale desde primeiro de abril de dois mil e vinte e dois. Ela permite o trânsito de veículos novos antes do registro, de usados incompletos antes da transferência, e a remonta de novos." },
+    { "voz": "ana", "texto": "Veículos inacabados e usados incompletos só circulam de dia, nunca à noite, entre fabricante, concessionário, revendedor, encarroçador, complementador final, posto alfandegário, cliente final ou local de transporte. Inacabado é chassi ou plataforma que precisa de complementação. Usado incompleto já foi registrado e licenciado, mas precisa ser complementado para a transferência." },
+    { "voz": "pedro", "texto": "Ao cliente final, o veículo novo porta obrigatoriamente o DANFe ou documento alfandegário, e circula da origem ao município de destino por quinze dias consecutivos, e trinta dias na Região Norte. Não são trinta dias em todo o país." },
+    { "voz": "ana", "texto": "O prazo conta da data de saída. Na compra eletrônica, da entrega efetiva. Sem data de saída, da emissão. Não conta da data da compra. Na doação, vale o município do instrumento de doação, cuja cópia acompanha o veículo." },
+    { "voz": "pedro", "texto": "Veículos consignados a concessionários e adquiridos por entidades só transportam cargas próprias e pessoas com vínculo empregatício. Entre estabelecimentos interligados vale o mesmo prazo, com DANFe. No regime tributário especial, só do pátio interno ao externo, até dez quilômetros, com relação de produção com o chassi." },
+    { "voz": "ana", "texto": "O veículo novo acabado pode transportar passageiros ou cargas de forma remunerada antes do primeiro registro, com a ATV, obtida pelo comprador final, e não pelo fabricante, no órgão do Estado ou Distrito Federal de origem." },
+    { "voz": "pedro", "texto": "A ATV vale quinze dias consecutivos da emissão, prorrogáveis por igual período, pelo mesmo órgão, por força maior. É emitida em duas vias, e a primeira é portada no veículo. Só autoriza o percurso entre o município de aquisição e o município de destino do registro. É vedado o transporte remunerado em veículos novos inacabados." },
+    { "voz": "ana", "texto": "Remonta. O conjunto não pode passar de dois vírgula sessenta metros de largura, quatro vírgula quarenta de altura e quatorze metros de comprimento, com excesso traseiro de no máximo três metros. A montagem exige projeto de engenheiro mecânico. O transportador leva para-choque traseiro especial ancorado no seu chassi e todos os equipamentos obrigatórios do Anexo dois." },
+    { "voz": "pedro", "texto": "Sem cabine ou com cabine incompleta, o condutor usa capacete motociclístico com viseira ou óculos. É vedado o trânsito com chuva, neblina ou cerração e à noite." },
+    { "voz": "ana", "texto": "Para exportação, os veículos circulam do fabricante à fronteira ou ao local de embarque, após comunicação com cinco dias úteis de antecedência, e não quarenta e oito horas, portando o DANFe ou a fatura do fabricante." },
+    { "voz": "pedro", "texto": "As infrações. O descumprimento gera os artigos cento e sessenta e nove, cento e oitenta e sete, inciso um, duzentos e trinta, incisos cinco, nove e dez, e duzentos e trinta e dois, conforme o caso, sem afastar outras penalidades. O cento e sessenta e nove é para o condutor do inacabado sem cabine que usa capacete de forma irregular ou capacete que não seja motociclístico. O cento e oitenta e sete, inciso um, é para inacabado ou remonta à noite." },
+    { "voz": "ana", "texto": "O duzentos e trinta, inciso cinco, é para veículo fora do prazo de registro, sem documento fiscal, em desacordo com a finalidade ou fora do itinerário. O duzentos e trinta e dois é para quem não porta os documentos exigidos. É proibido o trânsito do veículo novo antes do registro para finalidade diferente das previstas." },
+    { "voz": "pedro", "texto": "Pode-se dispensar pneu sobressalente, macaco e chave de roda em ônibus e micro-ônibus, caminhões de lixo e de concreto, blindados de valores e veículos com pneus que rodam sem ar ou enchimento emergencial. Inacabados sem os equipamentos mínimos do Anexo dois, e sem cumprir a resolução, devem ser transportados embarcados. Resumindo: quinze dias, trinta no Norte; ATV, quinze dias; remonta, dois vírgula sessenta de largura, quatro vírgula quarenta de altura, e quatorze de comprimento; exportação, cinco dias úteis. Faça os exercícios. Bons estudos." }
+  ]
+}

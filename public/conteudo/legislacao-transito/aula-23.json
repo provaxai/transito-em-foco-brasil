@@ -1,0 +1,2275 @@
+{
+  "id": "aula-23",
+  "numero": 23,
+  "titulo": "Sinalização vertical de regulamentação: Resolução 973/2022 e MBST Vol. I (antiga Res. 160/2004)",
+  "resumoAula": "O Regulamento de Sinalização Viária (Res. CONTRAN 973/2022) e o Volume I do Manual de Sinalização: função, forma e cores das placas, e cada sinal de regulamentação (R-1 a R-40) com o que significa, onde vale e a infração do CTB em que se enquadra.",
+  "edital": "O edital PRF/Cebraspe nº 1/2021 cita a Resolução CONTRAN nº 160/2004 (sinalização), revogada pela Resolução CONTRAN nº 973/2022 (Regulamento de Sinalização Viária), em vigor desde 1º de agosto de 2022. Texto lido: DOU de 25/07/2022 (arts. 1º a 11) e o Volume I do MBST (Sinalização Vertical de Regulamentação, edição CONTRAN 2022, site do órgão máximo executivo de trânsito da União). Esta aula cobre apenas o Volume I; os demais volumes têm aula própria: II (Aula 24), III (Aula 40), IV (Aula 25), V (Aula 26), VI (Aula 41), VII (Aula 42), VIII (Aula 43) e IX (Aula 44). As figuras do manual foram acrescentadas depois da publicação. As posições e distâncias de colocação das placas foram lidas só nos itens mais cobráveis; confira o manual para o restante.",
+  "tempoEstimadoMin": 120,
+  "radar": {
+    "baseadoEm": "Texto da Resolução 973/2022 (arts. 1º a 11) e do Volume I do MBST (capítulos 2 e 3, sinais R-1 a R-40, tabelas de velocidade e distâncias entre placas), conferido com o texto do CTB para os artigos de enquadramento. Todas as questões são inéditas.",
+    "peso": "Aula de peso 3. A banca gosta de ligar a placa à infração (R-1 e art. 208; R-2 e art. 215, II; R-4 e art. 207; R-5 e art. 206, I; R-7 e art. 203; R-8 e art. 185, I; R-6a, b, c e art. 181) e de cobrar forma e cores (R-1 octogonal vermelha; R-2 triangular; resto circular com fundo branco).",
+    "pegadinhasClassicas": [
+      "Res. 160/2004 revogada pela 973/2022; o Regulamento tem 9 volumes (I regulamentação, II advertência, III indicação, IV horizontal).",
+      "Forma e cor: padrão circular, fundo branco, orla e tarja vermelhas, símbolo preto; exceções R-1 (octogonal, vermelho) e R-2 (triangular).",
+      "R-1 e R-2 não admitem informação complementar; R-2 manda reduzir ou parar se necessário.",
+      "R-4 proíbe a conversão (art. 207) e não o retorno; R-5 proíbe o retorno (art. 206, I) e não a conversão.",
+      "R-19 em múltiplos de 10; distâncias entre placas 1 km e 10 km (até 80 km/h) e 2 km e 15 km (acima de 80); infração art. 218 (acima) e 219 (abaixo da metade).",
+      "Art. 181: XVII (R-6b, grave), XVIII (R-6a, média) e XIX (R-6c, grave); parar com R-6c é art. 182, X.",
+      "Art. 231: IV nas dimensões (R-15, R-16 e R-18) e V no peso (R-14 e R-17)."
+    ]
+  },
+  "blocos": [
+    {
+      "id": "a23-b1",
+      "titulo": "Regulamento de Sinalização Viária: Res. CONTRAN 973/2022 (arts. 1º a 11)",
+      "incidencia": "alta",
+      "lei": {
+        "artigo": "Res. CONTRAN 973/2022, arts. 1º a 10",
+        "texto": "Art. 1º Esta Resolução institui o Regulamento de Sinalização Viária, com o objetivo de estabelecer as especificações e requisitos técnicos a serem adotados em todo o território nacional, por todos os órgãos e entidades do Sistema Nacional de Trânsito (SNT), quando da implementação das soluções adotadas pela Engenharia de Tráfego e Sinalização.\n\nArt. 2º Este Regulamento é constituído pelos volumes do Manual Brasileiro de Sinalização de Trânsito (MBST), os quais dispõem, especificamente, acerca das seguintes modalidades de sinalização:\n\nMBST Volume I - Sinalização Vertical de Regulamentação (Anexo I);\n\nMBST Volume II - Sinalização Vertical de Advertência (Anexo II);\n\nMBST Volume III - Sinalização Vertical de Indicação (Anexo III);\n\nMBST Volume IV - Sinalização Horizontal (Anexo IV);\n\nMBST Volume V - Sinalização Semafórica (Anexo V);\n\nMBST Volume VI - Dispositivos auxiliares (Anexo VI);\n\nMBST Volume VII - Sinalização Temporária (Anexo VII);\n\nMBST Volume VIII - Sinalização Cicloviária (Anexo VIII); e\n\nMBST Volume IX - Sinalização de cruzamento rodoferroviário (Anexo IX).\n\nArt. 3º O órgão ou entidade executivo de trânsito ou rodoviário interessado em submeter à análise do CONTRAN a utilização de sinalização de trânsito não prevista no CTB, em caráter experimental e por período prefixado, nos termos do § 2º do art. 80 do CTB, deve encaminhar solicitação ao órgão máximo executivo de trânsito da União contendo:\n\nI - requerimento descrevendo a finalidade, aplicabilidade e vantagens da sinalização experimental;\n\nII - descrição detalhada do projeto, com desenhos e/ou imagens;\n\nIII - estatística sobre ocorrência de acidentes antes da implantação da sinalização;\n\nIV - informação detalhada do local em que a sinalização experimental será implantada;\n\nV - período em que a sinalização será utilizada em caráter excepcional; e\n\nVI - termo de responsabilidade por eventuais danos causados pela sinalização.\n\nArt. 5º O órgão máximo executivo de trânsito da União deve autorizar o uso, testes, ou a proibição da utilização da sinalização de trânsito experimental.\n\n§ 1º A autorização de que trata o caput é conferida a título precário, mediante portaria específica contendo o local de utilização da sinalização e o prazo determinado.\n\n§ 2º Durante o período de experiência da sinalização de trânsito de que trata este Capítulo, o requerente deve fornecer ao órgão máximo executivo de trânsito da União relatórios técnicos, em periodicidade por ele definida, contendo, minimamente, a evolução das estatísticas de acidentes de trânsito no local de implantação, a satisfação dos usuários e a avaliação de desempenho do uso da sinalização.\n\nArt. 6º Não é permitida a implantação de sinalização de trânsito experimental antes da autorização de uso expedida pelo órgão máximo executivo de trânsito da União.\n\nArt. 7º Concluído o período experimental, o órgão máximo executivo de trânsito da União deve remeter ao CONTRAN os resultados obtidos para avaliação da viabilidade de utilização perene da sinalização de trânsito proposta.\n\nArt. 8º As disposições contidas no presente Regulamento aplicam-se a todas as soluções de Engenharia de Tráfego e Sinalização implementadas a partir de 1º de agosto de 2022.\n\nParágrafo único. As soluções de Engenharia de Tráfego e Sinalização implementadas até 31 de julho de 2022 que não atenderem às especificações do presente Regulamento deverão ser substituídas ou adequadas até 31 de julho de 2025.\n\nArt. 9º Os Anexos desta Resolução encontram-se disponíveis no sítio eletrônico do órgão máximo executivo de trânsito da União.\n\nArt. 10. Ficam revogados:\n\nI - o art. 12, o inciso III do art. 14 e o Anexo II da Resolução CONTRAN nº 585, de 23 de março de 2016; e\n\nII - as Resoluções CONTRAN: nº 31/1998; nº 38/1998; nº 160/2004; nº 180/2005; nº 236/2007; nº 243/2007; nº 348/2010; nº 483/2014; nº 486/2014; nº 550/2015; nº 600/2016; nº 601/2016; nº 690/2017; nº 704/2017; nº 857/2021; nº 873/2021; e nº 874/2021.\n\nArt. 11. Esta Resolução entra em vigor em 1º de agosto de 2022."
+      },
+      "explicacao": "**Situação do edital:** o edital da PRF de 2021 cita a **Resolução CONTRAN 160/2004**, mas ela foi **revogada pela Resolução 973/2022** (art. 10, II), **em vigor desde 1º de agosto de 2022** (art. 11). Esta aula ensina a norma atual.\n\n**O que ela faz (art. 1º):** **institui o Regulamento de Sinalização Viária**, com **especificações e requisitos técnicos** que valem **em todo o território nacional** para **todos os órgãos e entidades do SNT**.\n\n**De que é feito (art. 2º):** dos **9 volumes do Manual Brasileiro de Sinalização de Trânsito (MBST)**, que são os **Anexos I a IX**: **I** vertical de regulamentação; **II** vertical de advertência; **III** vertical de indicação; **IV** horizontal; **V** semafórica; **VI** dispositivos auxiliares; **VII** temporária; **VIII** cicloviária; **IX** cruzamento rodoferroviário.\n\n**Sinalização experimental (arts. 3º a 7º):** o órgão que quiser usar **sinalização não prevista no CTB**, **em caráter experimental e por período prefixado** (base: **art. 80, § 2º, do CTB**), pede ao **órgão máximo executivo de trânsito da União**, com **seis itens**: requerimento (finalidade, aplicabilidade e vantagens); projeto detalhado; **estatística de acidentes antes**; local; período; **termo de responsabilidade** por danos. A autorização é **a título precário**, por **portaria** com **local e prazo** (art. 5º, § 1º), e o requerente entrega **relatórios técnicos** (acidentes, satisfação dos usuários e desempenho). **Antes da autorização, é proibido implantar** (art. 6º). **Ao final, o órgão remete ao CONTRAN os resultados** para avaliar o uso permanente (art. 7º).\n\n**Prazos (art. 8º):** vale para as soluções implementadas **a partir de 1º/8/2022**. As **anteriores (até 31/7/2022)** que não atendessem deveriam ser **substituídas ou adequadas até 31/7/2025** (prazo já encerrado). **Os anexos ficam no site do órgão máximo executivo de trânsito da União** (art. 9º).\n\n**O que foi revogado (art. 10):** o **art. 12, o inciso III do art. 14 e o Anexo II da Res. 585/2016**, e **17 resoluções**, entre elas a **160/2004**.\n\nA **ordem de prevalência** dos sinais (agente, semáforo, sinais, normas) está no **art. 89 do CTB** (**Aula 7**).",
+      "resumo": [
+        "A Res. 973/2022 institui o Regulamento de Sinalização Viária e está em vigor desde 1º de agosto de 2022.",
+        "Revogou a Res. 160/2004 (a do edital de 2021) e outras 16 resoluções, além de trechos da Res. 585/2016.",
+        "O Regulamento é formado pelos 9 volumes do MBST (Anexos I a IX); o Vol. I trata da sinalização vertical de regulamentação.",
+        "Sinalização experimental: pedido ao órgão máximo executivo de trânsito da União, autorização precária por portaria, com local e prazo.",
+        "Proibido implantar a sinalização experimental antes da autorização; ao fim, os resultados vão ao CONTRAN.",
+        "Soluções anteriores a 1º/8/2022 fora do padrão tinham até 31/7/2025 para se adequar.",
+        "Os Anexos ficam disponíveis no site do órgão máximo executivo de trânsito da União."
+      ],
+      "macete": "973/2022 = REGULAMENTO de sinalização, 9 VOLUMES (I regulamentação, II advertência, III indicação, IV horizontal, V semafórica, VI dispositivos, VII temporária, VIII ciclo, IX ferroviário). Experimental: PEDIDO → PORTARIA PRECÁRIA → relatórios → CONTRAN. Antes da autorização: PROIBIDO.",
+      "pegadinhas": [
+        "Dizer que a Res. 160/2004 continua em vigor (foi revogada pela 973/2022).",
+        "Trocar os volumes: advertência é o Vol. II e indicação é o Vol. III; horizontal é o IV; semafórica, o V.",
+        "Dizer que a sinalização experimental pode ser implantada e depois regularizada (é proibida antes da autorização).",
+        "Dizer que a autorização experimental é definitiva (é a título precário, com local e prazo na portaria).",
+        "Dizer que quem autoriza a sinalização experimental é o Detran estadual (é o órgão máximo executivo de trânsito da União)."
+      ],
+      "questoes": [
+        {
+          "id": "a23-q01",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "A Resolução CONTRAN nº 973/2022 instituiu o Regulamento de Sinalização Viária, com especificações e requisitos técnicos a serem adotados em todo o território nacional por todos os órgãos e entidades do Sistema Nacional de Trânsito.",
+          "gabarito": "C",
+          "comentario": "Certo. A Resolução CONTRAN nº 973/2022 institui o Regulamento de Sinalização Viária, com as especificações e requisitos técnicos a serem seguidos em todo o território nacional por todos os órgãos e entidades do Sistema Nacional de Trânsito (art. 1º).",
+          "dispositivo": "Res. 973/2022, art. 1º"
+        },
+        {
+          "id": "a23-q02",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O Regulamento de Sinalização Viária é constituído por sete volumes do Manual Brasileiro de Sinalização de Trânsito.",
+          "gabarito": "E",
+          "comentario": "Errado. O Regulamento é constituído por nove volumes do Manual Brasileiro de Sinalização de Trânsito (MBST), dos Anexos I a IX, e não por sete (art. 2º). Eles vão de I (regulamentação) a IX (cruzamento rodoferroviário).",
+          "dispositivo": "Res. 973/2022, art. 2º"
+        },
+        {
+          "id": "a23-q03",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O Volume IV do Manual Brasileiro de Sinalização de Trânsito trata da sinalização vertical.",
+          "gabarito": "E",
+          "comentario": "Errado. O item trocou “sinalização horizontal” por “sinalização vertical”; o correto é “sinalização horizontal”. (Res. 973/2022, art. 2º).",
+          "dispositivo": "Res. 973/2022, art. 2º"
+        },
+        {
+          "id": "a23-q04",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O Volume III do Manual Brasileiro de Sinalização de Trânsito trata da sinalização vertical de advertência.",
+          "gabarito": "E",
+          "comentario": "Errado. O Volume III do MBST trata da sinalização vertical de indicação, e a de advertência é o Volume II (art. 2º). Ordem útil: I regulamentação, II advertência, III indicação, IV horizontal, V semafórica, VI dispositivos auxiliares, VII temporária, VIII cicloviária, IX rodoferroviária.",
+          "dispositivo": "Res. 973/2022, art. 2º"
+        },
+        {
+          "id": "a23-q05",
+          "tipo": "me",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O volume do Manual Brasileiro de Sinalização de Trânsito que trata dos dispositivos auxiliares é o:",
+          "opcoes": [
+            "Volume IV.",
+            "Volume V.",
+            "Volume VI.",
+            "Volume VII.",
+            "Volume VIII."
+          ],
+          "gabarito": "C",
+          "comentario": "Art. 2º: Volume VI, Dispositivos auxiliares (Anexo VI). O V é a semafórica, o VII é a temporária e o VIII é a cicloviária.",
+          "dispositivo": "Res. 973/2022, art. 2º"
+        },
+        {
+          "id": "a23-q06",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "A Resolução CONTRAN nº 160/2004, citada no edital de 2021, foi revogada pela Resolução CONTRAN nº 973/2022.",
+          "gabarito": "C",
+          "comentario": "Certo. A Resolução CONTRAN nº 160/2004, citada no edital de 2021, foi revogada pela Resolução nº 973/2022 (art. 10, II). Quem estuda pela norma de 2004 está desatualizado: vale o Regulamento de 2022.",
+          "dispositivo": "Res. 973/2022, art. 10"
+        },
+        {
+          "id": "a23-q07",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "A autorização do uso de sinalização experimental é conferida a título precário, mediante portaria específica que contenha o local de utilização e o prazo determinado.",
+          "gabarito": "C",
+          "comentario": "Certo. A autorização de uso de sinalização experimental é concedida a título precário, mediante portaria específica com o local de utilização e o prazo determinado (art. 5º, § 1º). É precária (revogável) e tem prazo.",
+          "dispositivo": "Res. 973/2022, art. 5º, § 1º"
+        },
+        {
+          "id": "a23-q08",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "É permitido implantar a sinalização de trânsito experimental antes da autorização do órgão máximo executivo de trânsito da União, desde que o requerente apresente os relatórios técnicos depois.",
+          "gabarito": "E",
+          "comentario": "Art. 6º: não é permitida a implantação antes da autorização de uso.",
+          "dispositivo": "Res. 973/2022, art. 6º"
+        },
+        {
+          "id": "a23-q09",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Concluído o período experimental, o órgão máximo executivo de trânsito dos Estados remete ao CONTRAN os resultados obtidos para avaliar a viabilidade de uso perene da sinalização proposta.",
+          "gabarito": "E",
+          "comentario": "Errado. O item trocou “da União” por “dos Estados”; o correto é “da União”. (Res. 973/2022, art. 7º).",
+          "dispositivo": "Res. 973/2022, art. 7º"
+        },
+        {
+          "id": "a23-q10",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "As soluções de engenharia de tráfego e sinalização implementadas até 31 de julho de 2022 que não atendessem ao Regulamento deveriam ser substituídas ou adequadas até 31 de julho de 2025.",
+          "gabarito": "C",
+          "comentario": "Certo. As soluções de engenharia de tráfego e sinalização implementadas até 31 de julho de 2022 que não atendessem ao Regulamento deveriam ser substituídas ou adequadas até 31 de julho de 2025 (art. 8º, parágrafo único). O Regulamento vale para as soluções implementadas a partir de 1º de agosto de 2022 (caput), e o prazo de adequação já terminou.",
+          "dispositivo": "Res. 973/2022, art. 8º"
+        },
+        {
+          "id": "a23-q11",
+          "tipo": "me",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Segundo o art. 3º da Resolução CONTRAN nº 973/2022, NÃO é um dos itens que a solicitação de uso de sinalização experimental deve conter:",
+          "opcoes": [
+            "requerimento descrevendo finalidade, aplicabilidade e vantagens.",
+            "estatística sobre a ocorrência de acidentes antes da implantação.",
+            "termo de responsabilidade por eventuais danos causados pela sinalização.",
+            "comprovante de recolhimento de taxa de análise do projeto.",
+            "período em que a sinalização será utilizada em caráter excepcional."
+          ],
+          "gabarito": "D",
+          "comentario": "Os seis itens do art. 3º são: requerimento, descrição do projeto, estatística de acidentes antes, local, período e termo de responsabilidade. Não há taxa na lista.",
+          "dispositivo": "Res. 973/2022, art. 3º"
+        }
+      ]
+    },
+    {
+      "id": "a23-b2",
+      "titulo": "Sinalização vertical de regulamentação: função, princípios, grupos, forma e cores (MBST Vol. I, caps. 2 e 3)",
+      "incidencia": "alta",
+      "lei": {
+        "artigo": "MBST Vol. I (Anexo I da Res. CONTRAN 973/2022), itens 2 e 3",
+        "texto": "A sinalização vertical de regulamentação tem por finalidade transmitir aos usuários as condições, proibições, obrigações ou restrições no uso das vias urbanas e rurais. Assim, o desrespeito aos sinais de regulamentação constitui infrações, previstas no capítulo XV do Código de Trânsito Brasileiro - CTB.\n\nA sinalização vertical é classificada segundo sua função, que pode ser de: Regulamentar as obrigações, limitações, proibições ou restrições que governam o uso da via; Advertir os condutores sobre condições com potencial risco existentes na via ou nas suas proximidades; Indicar direções, localizações, pontos de interesse turístico ou de serviços e transmitir mensagens educativas.\n\nAs mensagens dos sinais de regulamentação são imperativas e seu desrespeito constitui infração, conforme capítulo XV do CTB. As formas, cores e dimensões que formam os sinais de regulamentação são objeto de resolução do CONTRAN e devem ser rigorosamente seguidos.\n\nNeste manual os 57 (cinquenta e sete) sinais de regulamentação estão agregados em 8 (oito) grupos, alguns também em subgrupos: 1. Preferência de passagem; 2. Velocidade; 3. Sentido de Circulação; 4. Movimentos de circulação (4.1 Proibidos; 4.2 Obrigatórios); 5. Normas especiais de circulação (5.1 Controle de faixas de tráfego; 5.2 Restrições de trânsito por espécie e categoria de veículo; 5.3 Modos de operação); 6. Controle das características dos veículos que transitam na via; 7. Estacionamento; 8. Trânsito de pedestres e ciclistas.\n\nSendo necessário acrescentar informações para complementar os sinais de regulamentação, como período de validade, características e uso do veículo, condições de estacionamento, além de outras, deve ser utilizada uma placa adicional ou incorporada à placa principal, formando um só conjunto, na forma retangular, com as mesmas cores do sinal de regulamentação. Não se admite acrescentar informação complementar para os sinais R-1 - “Parada Obrigatória” e R-2 - “Dê a Preferência”.\n\nA maioria dos sinais de regulamentação tem validade no ponto em que está implantado ou a partir deste ponto.\n\nA forma padrão do sinal de regulamentação é a circular, e as cores são vermelha, preta e branca. Constituem exceção, quanto à forma, os sinais R-1 – “Parada Obrigatória” e R-2 “Dê a Preferência”. Sinais de obrigação/proibição/restrição: fundo branco, símbolo preto, tarja vermelha, orla vermelha, letras pretas. R-1: fundo vermelho, orla interna branca, orla externa vermelha, letras brancas. R-2: fundo branco, orla vermelha.\n\nCor vermelha (Munsell 7,5 R 4/14): fundo do sinal R-1; orla e tarja dos sinais de regulamentação em geral. Cor preta (N 0,5): símbolos e legendas. Cor branca (N 9,5): fundo de sinais de regulamentação; letras do sinal R-1.\n\nDimensões mínimas - sinais de forma circular: via urbana, diâmetro 0,40 m; rural (estrada), 0,50 m; rural (rodovia), 0,75 m; áreas protegidas por legislação especial, 0,30 m. R-1 (octogonal), lado mínimo: urbana 0,25 m; estrada 0,35 m; rodovia 0,40 m. R-2 (triangular), lado mínimo: urbana e estrada 0,75 m; rodovia 0,90 m.\n\nNas rodovias ou vias de trânsito rápido, não dotadas de iluminação pública as placas devem ser retrorrefletivas, luminosas ou iluminadas. Em vias urbanas recomenda-se que as placas de “Parada Obrigatória” (R-1), “Dê a Preferência” (R-2) e de “Velocidade Máxima” (R-19) sejam, no mínimo, retrorrefletivas.\n\nEm função do comprometimento com a segurança da via, não deve ser utilizada tinta brilhante ou películas retrorrefletivas do tipo “esferas expostas”. O verso da placa deverá ser na cor preta, fosca ou semifosca."
+      },
+      "explicacao": "**Para que serve:** a sinalização vertical de regulamentação **transmite condições, proibições, obrigações ou restrições** de uso da via. **O desrespeito é infração do Capítulo XV do CTB** (por isso cada sinal traz o seu “enquadramento”). **As mensagens são imperativas.**\n\n**As três funções da sinalização vertical:** **regulamentar** (obrigações, limitações, proibições, restrições); **advertir** (riscos na via ou perto dela, como escolas e passagens de pedestres); **indicar** (direções, locais, pontos turísticos e de serviços, mensagens educativas).\n\n**Sete princípios** da sinalização de trânsito: **legalidade** (seguir o CTB e a legislação), **suficiência** (só o necessário), **padronização** (situações iguais, sinalização igual), **clareza** (mensagem objetiva), **precisão e confiabilidade** (corresponder à situação real), **visibilidade e legibilidade** (vista a distância e lida a tempo) e **manutenção e conservação** (limpa, fixada e visível).\n\n**57 sinais em 8 grupos:** **preferência de passagem; velocidade; sentido de circulação; movimentos de circulação (proibidos e obrigatórios); normas especiais de circulação (controle de faixas, restrições por espécie e categoria, modos de operação); controle das características dos veículos; estacionamento; pedestres e ciclistas.**\n\n**Informação complementar:** vai em **placa adicional ou incorporada**, **retangular**, com **as mesmas cores** do sinal. **Não se admite para o R-1 e o R-2.**\n\n**Abrangência:** a maioria vale **no ponto em que está e a partir dele**.\n\n**Forma e cores:** forma padrão **circular**; **exceções: R-1 (octogonal) e R-2 (triangular)**. Cores: **vermelha, preta e branca**. **Regra geral: fundo BRANCO, orla e tarja VERMELHAS, símbolo e letras PRETOS.** **R-1:** fundo **vermelho**, orla interna **branca**, orla externa vermelha, letras **brancas**. **R-2:** fundo **branco**, orla **vermelha**.\n\n**Dimensões mínimas (circular, diâmetro):** **urbana 0,40 m; estrada 0,50 m; rodovia 0,75 m; áreas protegidas 0,30 m.** **R-1 (lado):** urbana **0,25 m**; estrada 0,35 m; rodovia 0,40 m. **R-2 (lado):** urbana e estrada **0,75 m**; rodovia **0,90 m**.\n\n**Material e visibilidade:** em **rodovias e vias de trânsito rápido sem iluminação pública**, as placas devem ser **retrorrefletivas, luminosas ou iluminadas**. Em **vias urbanas**, **recomenda-se** que **R-1, R-2 e R-19** sejam, **no mínimo, retrorrefletivas**. **Não** se usa **tinta brilhante** nem **película de esferas expostas**. **O verso é preto, fosco ou semifosco.**\n\n**Formas e cores são fixadas por resolução do CONTRAN** e devem ser seguidas **rigorosamente**.",
+      "resumo": [
+        "Regulamentação transmite condições, proibições, obrigações e restrições; o desrespeito é infração do Capítulo XV do CTB.",
+        "Funções da sinalização vertical: regulamentar, advertir e indicar.",
+        "São 57 sinais de regulamentação em 8 grupos (preferência, velocidade, sentido, movimentos, normas especiais, características dos veículos, estacionamento, pedestres e ciclistas).",
+        "Informação complementar: placa adicional retangular, mesmas cores; não se admite para R-1 e R-2.",
+        "Forma padrão circular; exceções: R-1 (octogonal) e R-2 (triangular). Fundo branco, orla e tarja vermelhas, símbolos e letras pretos.",
+        "R-1: fundo vermelho, orla interna branca, letras brancas. R-2: fundo branco, orla vermelha.",
+        "Diâmetro mínimo: urbana 0,40 m; estrada 0,50 m; rodovia 0,75 m.",
+        "Rodovias e vias de trânsito rápido sem iluminação pública: placas retrorrefletivas, luminosas ou iluminadas.",
+        "Proibidos: tinta brilhante e película de esferas expostas; verso preto fosco ou semifosco."
+      ],
+      "macete": "REGULAMENTAÇÃO = redonda, FUNDO BRANCO, borda e tarja VERMELHAS, desenho PRETO. Exceções: R-1 (PARE, octógono vermelho) e R-2 (triângulo, borda vermelha). Info complementar: retangular, mesmas cores, NUNCA em R-1 e R-2. Diâmetro mínimo: 40 (cidade) / 50 (estrada) / 75 (rodovia).",
+      "pegadinhas": [
+        "Dizer que o fundo dos sinais de regulamentação em geral é vermelho (é branco; vermelho é o fundo só do R-1).",
+        "Dizer que a forma de todos os sinais de regulamentação é circular (R-1 é octogonal e R-2 é triangular).",
+        "Dizer que o R-1 aceita informação complementar (não se admite para R-1 e R-2).",
+        "Dizer que a informação complementar é circular ou de outra cor (é retangular, com as mesmas cores do sinal).",
+        "Dizer que a sinalização vertical tem só duas funções (são três: regulamentar, advertir e indicar).",
+        "Dizer que o verso da placa deve ser branco ou brilhante (é preto, fosco ou semifosco)."
+      ],
+      "questoes": [
+        {
+          "id": "a23-q12",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "A sinalização horizontal de regulamentação tem por finalidade transmitir aos usuários as condições, proibições, obrigações ou restrições no uso das vias urbanas e rurais.",
+          "gabarito": "E",
+          "comentario": "Errado. O item trocou “sinalização vertical” por “sinalização horizontal”; o correto é “sinalização vertical”. (MBST Vol. I (Anexo I da Res. CONTRAN 973/2022), 3.1).",
+          "dispositivo": "MBST Vol. I (Anexo I da Res. CONTRAN 973/2022), 3.1"
+        },
+        {
+          "id": "a23-q13",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O desrespeito aos sinais de regulamentação constitui infração prevista no Capítulo XV do CTB.",
+          "gabarito": "C",
+          "comentario": "Certo. Os sinais de regulamentação transmitem condições, proibições, obrigações ou restrições, e desrespeitá-los constitui infração prevista no Capítulo XV do CTB (MBST Vol. I, item 3.1). Suas mensagens são imperativas.",
+          "dispositivo": "MBST Vol. I (Anexo I da Res. CONTRAN 973/2022), 3.1"
+        },
+        {
+          "id": "a23-q14",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "A sinalização horizontal é classificada, segundo sua função, em regulamentação, advertência e indicação.",
+          "gabarito": "E",
+          "comentario": "Errado. O item trocou “sinalização vertical” por “sinalização horizontal”; o correto é “sinalização vertical”. (MBST Vol. I (Anexo I da Res. CONTRAN 973/2022), cap. 2).",
+          "dispositivo": "MBST Vol. I (Anexo I da Res. CONTRAN 973/2022), cap. 2"
+        },
+        {
+          "id": "a23-q15",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Os sinais de regulamentação estão agregados em oito grupos, entre eles preferência de passagem, velocidade, sentido de circulação, estacionamento e trânsito de pedestres e ciclistas.",
+          "gabarito": "C",
+          "comentario": "Certo. Os 57 sinais de regulamentação estão agregados em 8 grupos: preferência de passagem, velocidade, sentido de circulação, movimentos de circulação, normas especiais de circulação, controle das características dos veículos, estacionamento e trânsito de pedestres e ciclistas (MBST Vol. I, item 3.3).",
+          "dispositivo": "MBST Vol. I (Anexo I da Res. CONTRAN 973/2022), 3.3"
+        },
+        {
+          "id": "a23-q16",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "A forma padrão do sinal de regulamentação é a circular, e constituem exceção quanto à forma os sinais R-1 (Parada facultativa) e R-2 (Dê a preferência).",
+          "gabarito": "E",
+          "comentario": "Errado. O item trocou “obrigatória” por “facultativa”; o correto é “obrigatória”. (MBST Vol. I (Anexo I da Res. CONTRAN 973/2022), 3.6).",
+          "dispositivo": "MBST Vol. I (Anexo I da Res. CONTRAN 973/2022), 3.6"
+        },
+        {
+          "id": "a23-q17",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Nos sinais de regulamentação em geral, o fundo é vermelho, a orla e a tarja são brancas e o símbolo é preto.",
+          "gabarito": "E",
+          "comentario": "O fundo é branco; orla e tarja são vermelhas; símbolo e letras pretos. O fundo vermelho é do R-1.",
+          "dispositivo": "MBST Vol. I (Anexo I da Res. CONTRAN 973/2022), 3.6"
+        },
+        {
+          "id": "a23-q18",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "No sinal R-1, o fundo é vermelho, a orla interna é branca e as letras são brancas; no R-2, o fundo é branco e a orla é vermelha.",
+          "gabarito": "C",
+          "comentario": "Certo. No sinal R-1 (Parada obrigatória), o fundo é vermelho, a orla interna é branca e as letras são brancas. No R-2 (Dê a preferência), o fundo é branco e a orla é vermelha (MBST Vol. I, item 3.6). A forma padrão dos sinais de regulamentação é circular, e R-1 e R-2 são as exceções de forma.",
+          "dispositivo": "MBST Vol. I (Anexo I da Res. CONTRAN 973/2022), 3.6"
+        },
+        {
+          "id": "a23-q19",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "A informação complementar dos sinais de regulamentação deve ser colocada em placa adicional ou incorporada à placa principal, de forma retangular, com as mesmas cores do sinal.",
+          "gabarito": "C",
+          "comentario": "Certo. A informação complementar dos sinais de regulamentação vai em placa adicional ou incorporada à placa principal, formando um só conjunto, de forma retangular e com as mesmas cores do sinal (MBST Vol. I, item 3.4). Não se admite informação complementar para R-1 e R-2.",
+          "dispositivo": "MBST Vol. I (Anexo I da Res. CONTRAN 973/2022), 3.4"
+        },
+        {
+          "id": "a23-q20",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Admite-se informação complementar para o sinal R-1, desde que seja do tipo horário ou espécie de veículo.",
+          "gabarito": "E",
+          "comentario": "Item 3.4: não se admite informação complementar para R-1 e R-2.",
+          "dispositivo": "MBST Vol. I (Anexo I da Res. CONTRAN 973/2022), 3.4"
+        },
+        {
+          "id": "a23-q21",
+          "tipo": "me",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O diâmetro mínimo dos sinais de regulamentação de forma circular em via urbana e em rodovia é, respectivamente:",
+          "opcoes": [
+            "0,30 m e 0,50 m.",
+            "0,40 m e 0,75 m.",
+            "0,50 m e 0,75 m.",
+            "0,40 m e 1,00 m.",
+            "0,75 m e 1,00 m."
+          ],
+          "gabarito": "B",
+          "comentario": "Item 3.7: urbana 0,40 m; estrada 0,50 m; rodovia 0,75 m; áreas protegidas 0,30 m.",
+          "dispositivo": "MBST Vol. I (Anexo I da Res. CONTRAN 973/2022), 3.7"
+        },
+        {
+          "id": "a23-q22",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Nas rodovias ou vias de trânsito rápido não dotadas de iluminação pública, as placas de regulamentação devem ser retrorrefletivas, luminosas ou iluminadas.",
+          "gabarito": "C",
+          "comentario": "Certo. Nas rodovias ou vias de trânsito rápido não dotadas de iluminação pública, as placas devem ser retrorrefletivas, luminosas ou iluminadas (MBST Vol. I, item 3.9). Em vias urbanas, recomenda-se que R-1, R-2 e R-19 sejam, no mínimo, retrorrefletivas.",
+          "dispositivo": "MBST Vol. I (Anexo I da Res. CONTRAN 973/2022), 3.9"
+        },
+        {
+          "id": "a23-q23",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Para a confecção das placas, pode-se usar tinta brilhante ou película retrorrefletiva do tipo esferas expostas, desde que o verso seja preto.",
+          "gabarito": "E",
+          "comentario": "Item 3.10: não deve ser utilizada tinta brilhante nem película de esferas expostas. O verso é preto, fosco ou semifosco.",
+          "dispositivo": "MBST Vol. I (Anexo I da Res. CONTRAN 973/2022), 3.10"
+        },
+        {
+          "id": "a23-q24",
+          "tipo": "me",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Entre os sete princípios da sinalização de trânsito do Volume I, NÃO se inclui:",
+          "opcoes": [
+            "legalidade.",
+            "suficiência.",
+            "padronização.",
+            "rotatividade.",
+            "manutenção e conservação."
+          ],
+          "gabarito": "D",
+          "comentario": "Os princípios são legalidade, suficiência, padronização, clareza, precisão e confiabilidade, visibilidade e legibilidade, e manutenção e conservação.",
+          "dispositivo": "MBST Vol. I (Anexo I da Res. CONTRAN 973/2022), 2.1"
+        },
+        {
+          "id": "a23-q25",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "As formas, cores e dimensões dos sinais de regulamentação podem ser livremente definidas por cada órgão ou entidade executivo de trânsito, conforme a necessidade local.",
+          "gabarito": "E",
+          "comentario": "São objeto de resolução do CONTRAN e devem ser rigorosamente seguidos (item 3.2).",
+          "dispositivo": "MBST Vol. I (Anexo I da Res. CONTRAN 973/2022), 3.2"
+        },
+        {
+          "id": "a23-q26",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O fundo do sinal R-2 (Dê a preferência) é vermelho, com letras brancas.",
+          "gabarito": "E",
+          "comentario": "O fundo do R-2 é branco, com orla vermelha. O fundo vermelho com letras brancas é do R-1.",
+          "dispositivo": "MBST Vol. I (Anexo I da Res. CONTRAN 973/2022), 3.6"
+        }
+      ],
+      "figuras": [
+        {
+          "src": "/conteudo/legislacao-transito/img/mbst1/p015_1.webp",
+          "legenda": "Forma padrão do sinal de regulamentação: circular, fundo branco, orla vermelha e símbolo preto. Sem tarja: obrigação ou restrição.",
+          "alt": "Forma padrão do sinal de regulamentação: circular, fundo branco, orla vermelha e símbolo preto. Sem tarja: obrigação ou restrição."
+        },
+        {
+          "src": "/conteudo/legislacao-transito/img/mbst1/p015_2.webp",
+          "legenda": "Com tarja diagonal vermelha: proibição.",
+          "alt": "Com tarja diagonal vermelha: proibição."
+        },
+        {
+          "src": "/conteudo/legislacao-transito/img/mbst1/p015_3.webp",
+          "legenda": "Forma octogonal: exclusiva do R-1, Parada Obrigatória.",
+          "alt": "Forma octogonal: exclusiva do R-1, Parada Obrigatória."
+        },
+        {
+          "src": "/conteudo/legislacao-transito/img/mbst1/p015_4.webp",
+          "legenda": "Forma triangular (vértice para baixo): exclusiva do R-2, Dê a Preferência.",
+          "alt": "Forma triangular (vértice para baixo): exclusiva do R-2, Dê a Preferência."
+        }
+      ]
+    },
+    {
+      "id": "a23-b3",
+      "titulo": "Preferência de passagem: R-1 (Parada obrigatória) e R-2 (Dê a preferência)",
+      "incidencia": "alta",
+      "lei": {
+        "artigo": "MBST Vol. I (Anexo I da Res. CONTRAN 973/2022), item 4.1",
+        "texto": "Sinal Parada obrigatória R-1. Significado: Assinala ao condutor que deve parar seu veículo antes de entrar ou cruzar a via/pista.\n\nPrincípios de utilização: O sinal R-1 deve ser utilizado quando se deseja reforçar ou alterar a regra geral de direito de passagem prevista no art. 29, inciso III, do CTB. Seu uso deve se restringir às situações em que a parada de veículos for realmente necessária, sendo insuficiente ou perigosa a simples redução da velocidade.\n\nPosicionamento na via: A placa deve ser colocada no lado direito da via/pista, o mais próximo possível do ponto de parada do veículo. Em vias urbanas, a placa deve ser colocada no máximo a 10,0 m do prolongamento do meio-fio ou do bordo da pista transversal. Em vias rurais, a placa deve ser colocada no mínimo a 1,5 m, e no máximo a 15,0 m do prolongamento do meio-fio ou do bordo da pista transversal.\n\nRelacionamento com outras sinalizações: Poderá vir acompanhado por linha de retenção e/ou pela legenda “PARE”. Quando não for possível garantir a distância de visibilidade do sinal R-1, deve ser colocada antes uma placa contendo o sinal A-15 “Parada Obrigatória” à frente. Enquadramento: O desrespeito ao sinal R-1 caracteriza infração prevista no art. 208 do CTB.\n\nSinal Dê a preferência R-2. Significado: Assinala ao condutor a obrigatoriedade de dar preferência de passagem ao veículo que circula na via em que vai entrar ou cruzar, devendo para tanto reduzir a velocidade ou parar seu veículo, se necessário.\n\nPrincípios de utilização: O sinal R-2 deve ser utilizado para controlar o fluxo que vai entrar em uma via com preferência de passagem somente se houver boa intervisibilidade entre os veículos que se aproximam e quando ocorrer uma ou mais das condições abaixo: uso do sinal R-1 “Parada Obrigatória” for considerado demasiado restritivo; se deseja alterar a regra de direito de passagem, estabelecida no art. 29, Inciso III do CTB; nos acessos às vias que têm preferência de passagem, de forma a garantir o fluxo contínuo dos veículos da via preferencial.\n\nEnquadramento: O desrespeito ao sinal R-2 caracteriza infração prevista no art. 215, inciso II, do CTB."
+      },
+      "explicacao": "**R-1, Parada obrigatória:** **o condutor deve PARAR antes de entrar ou cruzar a via/pista.** Serve para **reforçar ou alterar a regra geral de preferência do art. 29, III, do CTB** (em cruzamento sem sinalização, tem preferência o que vem pela **direita**, quem está na **rodovia** ou quem circula na **rotatória**). Só se usa quando **a parada for realmente necessária**, isto é, quando **reduzir a velocidade seria insuficiente ou perigoso**.\n\n**Onde fica o R-1:** no **lado direito**, **o mais perto possível do ponto de parada**. **Urbana: no máximo 10 m** do prolongamento do meio-fio ou do bordo da pista transversal. **Rural: no mínimo 1,5 m e no máximo 15 m.** Pode ser **repetida à esquerda** ou **suspensa** em pistas de sentido único. **Pode vir com linha de retenção e/ou a legenda “PARE”.** Se não houver distância de visibilidade, **antes** vai o **A-15 (parada obrigatória à frente)**.\n\n**Infração do R-1:** **art. 208 do CTB** (**avançar o sinal vermelho do semáforo ou o de parada obrigatória**: gravíssima).\n\n**R-2, Dê a preferência:** o condutor deve **dar preferência ao veículo que circula na via em que vai entrar ou cruzar**, **reduzindo a velocidade ou parando, SE NECESSÁRIO**. **Diferença para o R-1: no R-2 a parada não é sempre obrigatória.** Só se usa **com boa intervisibilidade** entre os veículos, quando o R-1 seria **restritivo demais**, para **alterar a regra do art. 29, III**, ou nos **acessos a vias preferenciais**, para garantir o **fluxo contínuo**.\n\n**Infração do R-2:** **art. 215, II, do CTB** (**deixar de dar preferência nas interseções com sinalização de regulamentação de Dê a Preferência**: grave).\n\n**Forma e cor (lembrando o item anterior):** **R-1 octogonal**, fundo vermelho, letras brancas; **R-2 triangular**, fundo branco, orla vermelha. **Nenhum dos dois admite informação complementar.**",
+      "resumo": [
+        "R-1 (Parada obrigatória): parar antes de entrar ou cruzar a via/pista; octogonal, fundo vermelho, letras brancas.",
+        "R-2 (Dê a preferência): dar preferência a quem circula na via em que vai entrar ou cruzar, reduzindo ou parando se necessário; triangular, fundo branco, orla vermelha.",
+        "Ambos servem para reforçar ou alterar a regra geral de preferência do art. 29, III, do CTB.",
+        "R-1 só quando a parada é realmente necessária; R-2 só com boa intervisibilidade.",
+        "R-1 no lado direito, o mais perto possível do ponto de parada: urbana até 10 m; rural de 1,5 m a 15 m.",
+        "R-1 pode ter linha de retenção e/ou legenda PARE; sem visibilidade, é antecedido do A-15.",
+        "Infração do R-1: art. 208 (gravíssima). Infração do R-2: art. 215, II (grave).",
+        "Nenhum dos dois admite informação complementar."
+      ],
+      "macete": "R-1 = PARE (octógono) → art. 208. R-2 = DÊ A PREFERÊNCIA (triângulo) → art. 215, II. R-1: PARA SEMPRE. R-2: reduz ou para SE NECESSÁRIO. Nenhum aceita informação complementar.",
+      "pegadinhas": [
+        "Dizer que no R-2 a parada é sempre obrigatória (é reduzir ou parar se necessário).",
+        "Dizer que o R-1 é triangular ou que o R-2 é octogonal (R-1 octogonal, R-2 triangular).",
+        "Trocar os artigos: R-1 é o art. 208; R-2 é o art. 215, II.",
+        "Dizer que o R-1 admite complemento como “exceto ônibus” (não admite informação complementar).",
+        "Dizer que o R-2 pode ser usado mesmo sem boa intervisibilidade (só com boa intervisibilidade).",
+        "Dizer que o R-1 vale como regra geral em toda interseção (serve para reforçar ou alterar a regra do art. 29, III)."
+      ],
+      "questoes": [
+        {
+          "id": "a23-q27",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O sinal R-1 assinala ao condutor que deve parar o veículo antes de entrar ou cruzar a via ou pista.",
+          "gabarito": "C",
+          "comentario": "Certo. O R-1 (Parada obrigatória) assinala ao condutor que deve parar o veículo antes de entrar ou cruzar a via ou pista (MBST Vol. I, R-1). O R-2 é diferente: manda dar a preferência, reduzindo a velocidade ou parando só se necessário.",
+          "dispositivo": "MBST Vol. I (Anexo I da Res. CONTRAN 973/2022), R-1"
+        },
+        {
+          "id": "a23-q28",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O sinal R-1 deve ser utilizado para reforçar ou alterar a regra geral de direito de passagem prevista no art. 29, inciso III, do CTB.",
+          "gabarito": "C",
+          "comentario": "Certo. O R-1 é usado para reforçar ou alterar a regra geral de direito de passagem do art. 29, III, do CTB, restrito às situações em que parar seja realmente necessário, por ser insuficiente ou perigosa a simples redução da velocidade (MBST Vol. I, R-1).",
+          "dispositivo": "MBST Vol. I (Anexo I da Res. CONTRAN 973/2022), R-1"
+        },
+        {
+          "id": "a23-q29",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O desrespeito ao sinal R-1 caracteriza a infração prevista no art. 208 do CTB.",
+          "gabarito": "C",
+          "comentario": "Certo. O desrespeito ao R-1 (Parada obrigatória) é infração do art. 208 do CTB (MBST Vol. I, R-1). Para o R-2 (Dê a preferência), é o art. 215, II.",
+          "dispositivo": "MBST Vol. I (Anexo I da Res. CONTRAN 973/2022), R-1"
+        },
+        {
+          "id": "a23-q30",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O desrespeito ao sinal R-2 caracteriza a infração prevista no art. 215, inciso II, do CTB.",
+          "gabarito": "C",
+          "comentario": "Certo. O desrespeito ao R-2 (Dê a preferência) é infração do art. 215, II, do CTB (MBST Vol. I, R-2). Quem inverte os dois (R-1 no art. 215 e R-2 no art. 208) erra.",
+          "dispositivo": "MBST Vol. I (Anexo I da Res. CONTRAN 973/2022), R-2"
+        },
+        {
+          "id": "a23-q31",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Diante do sinal R-2, o condutor é obrigado a parar o veículo em qualquer situação, mesmo que a via preferencial esteja livre.",
+          "gabarito": "E",
+          "comentario": "O R-2 manda dar a preferência, reduzindo a velocidade ou parando se necessário.",
+          "dispositivo": "MBST Vol. I (Anexo I da Res. CONTRAN 973/2022), R-2"
+        },
+        {
+          "id": "a23-q32",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O sinal R-2 deve ser utilizado somente se houver boa intervisibilidade entre os veículos que se aproximam.",
+          "gabarito": "C",
+          "comentario": "Certo. O R-2 só deve ser usado se houver boa intervisibilidade entre os veículos que se aproximam, e quando ocorrer ao menos uma condição, como o R-1 ser demasiado restritivo, a vontade de alterar a regra do art. 29, III, ou os acessos a vias preferenciais (MBST Vol. I, R-2).",
+          "dispositivo": "MBST Vol. I (Anexo I da Res. CONTRAN 973/2022), R-2"
+        },
+        {
+          "id": "a23-q33",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O sinal R-1 pode receber informação complementar, como a exceção de determinadas categorias de veículos.",
+          "gabarito": "E",
+          "comentario": "Não se admite informação complementar para R-1 e R-2 (item 3.4).",
+          "dispositivo": "MBST Vol. I (Anexo I da Res. CONTRAN 973/2022), 3.4"
+        },
+        {
+          "id": "a23-q34",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Em via urbana, a placa R-1 deve ser colocada no lado direito, o mais próximo possível do ponto de parada, no máximo a 12 metros do prolongamento do meio-fio ou do bordo da pista transversal.",
+          "gabarito": "E",
+          "comentario": "Errado. O item trocou “10 metros” por “12 metros”; o correto é “10 metros”. (MBST Vol. I (Anexo I da Res. CONTRAN 973/2022), R-1).",
+          "dispositivo": "MBST Vol. I (Anexo I da Res. CONTRAN 973/2022), R-1"
+        },
+        {
+          "id": "a23-q35",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Em via rural, a placa R-1 deve ser colocada no mínimo a 2,0 m e no máximo a 15 m do prolongamento do meio-fio ou do bordo da pista transversal.",
+          "gabarito": "E",
+          "comentario": "Errado. O item trocou “1,5 m” por “2,0 m”; o correto é “1,5 m”. (MBST Vol. I (Anexo I da Res. CONTRAN 973/2022), R-1).",
+          "dispositivo": "MBST Vol. I (Anexo I da Res. CONTRAN 973/2022), R-1"
+        },
+        {
+          "id": "a23-q36",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Quando não for possível garantir a distância de visibilidade do sinal R-1, deve ser colocada antes dele uma placa A-15 (Parada obrigatória à frente).",
+          "gabarito": "C",
+          "comentario": "Certo. Se não for possível garantir a distância de visibilidade do R-1, deve-se colocar antes dele uma placa A-15 (Parada obrigatória à frente), de advertência (MBST Vol. I, R-1). O R-1 pode vir com linha de retenção e/ou a legenda “PARE”.",
+          "dispositivo": "MBST Vol. I (Anexo I da Res. CONTRAN 973/2022), R-1"
+        },
+        {
+          "id": "a23-q37",
+          "tipo": "me",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Sobre os sinais R-1 e R-2, assinale a alternativa correta.",
+          "opcoes": [
+            "O R-1 é triangular e o R-2 é octogonal.",
+            "O R-1 é octogonal, de fundo vermelho e letras brancas, e o R-2 é triangular, de fundo branco e orla vermelha.",
+            "Ambos admitem informação complementar em placa retangular.",
+            "O R-2 obriga sempre à parada completa do veículo.",
+            "O R-1 é fundamentado no art. 215, II, do CTB."
+          ],
+          "gabarito": "B",
+          "comentario": "As demais estão erradas: R-1 é octogonal e R-2 triangular; nenhum admite complemento; o R-2 manda reduzir ou parar se necessário; o R-1 é art. 208.",
+          "dispositivo": "MBST Vol. I (Anexo I da Res. CONTRAN 973/2022), 3.6 e 4.1"
+        },
+        {
+          "id": "a23-q38",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O art. 208 do CTB trata de avançar o sinal vermelho do semáforo ou o de parada obrigatória, infração grave.",
+          "gabarito": "E",
+          "comentario": "Errado. O item trocou a gravidade: o correto é “gravíssima”, e não “grave”. (CTB, art. 208).",
+          "dispositivo": "CTB, art. 208"
+        },
+        {
+          "id": "a23-q39",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O desrespeito ao sinal R-1 caracteriza infração do art. 215, inciso II, do CTB, e o desrespeito ao R-2, do art. 208.",
+          "gabarito": "E",
+          "comentario": "Errado. O item trocou os artigos. O desrespeito ao R-1 (Parada obrigatória) é infração do art. 208 do CTB, e o desrespeito ao R-2 (Dê a preferência) é do art. 215, II (MBST Vol. I, R-1 e R-2).",
+          "dispositivo": "MBST Vol. I (Anexo I da Res. CONTRAN 973/2022), R-1 e R-2"
+        },
+        {
+          "id": "a23-q40",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Diante do sinal R-2, o condutor deve parar o veículo e só então cruzar a via preferencial, em todos os casos.",
+          "gabarito": "E",
+          "comentario": "Deve dar a preferência, reduzindo a velocidade ou parando se necessário.",
+          "dispositivo": "MBST Vol. I (Anexo I da Res. CONTRAN 973/2022), R-2"
+        }
+      ],
+      "figuras": [
+        {
+          "src": "/conteudo/legislacao-transito/img/mbst1/p029_1.webp",
+          "legenda": "R-1, Parada Obrigatória.",
+          "alt": "R-1, Parada Obrigatória."
+        },
+        {
+          "src": "/conteudo/legislacao-transito/img/mbst1/p032_1.webp",
+          "legenda": "R-2, Dê a Preferência, com a placa adicional da mensagem.",
+          "alt": "R-2, Dê a Preferência, com a placa adicional da mensagem."
+        }
+      ]
+    },
+    {
+      "id": "a23-b4",
+      "titulo": "Velocidade máxima permitida: sinal R-19, distâncias entre placas e redução de velocidade",
+      "incidencia": "alta",
+      "lei": {
+        "artigo": "MBST Vol. I (Anexo I da Res. CONTRAN 973/2022), item 4.2",
+        "texto": "Sinal Velocidade máxima permitida R-19. Significado: Regulamenta o limite máximo de velocidade em que o veículo pode circular na pista ou faixa, válido a partir do ponto onde o sinal é colocado.\n\nPrincípios de utilização: O sinal R-19 deve ser utilizado: em vias em que haja necessidade de informar ao usuário a velocidade máxima regulamentada; em vias fiscalizadas com equipamentos medidores de velocidade, conforme critérios técnicos estabelecidos em legislação específica; quando estudos de engenharia indicarem a necessidade e/ou a possibilidade de regulamentar velocidade menor ou maior do que as estabelecidas no artigo 61 do CTB.\n\nA velocidade regulamentada para a via deve sempre ter valores múltiplos de 10. A velocidade indicada vale a partir do local onde estiver colocada a placa, até onde houver outra que a modifique, ou enquanto a distância percorrida não for superior ao intervalo estabelecido na tabela de “Distâncias Máximas entre Placas R-19” (tabela 3), passando a valer as velocidades definidas de acordo com o artigo 61 do CTB. Pode vir acompanhada de informação complementar tal como espécie de veículo, condições climáticas (neblina, pista molhada).\n\nTabela 1 (vias urbanas): Via de trânsito rápido, 2 ou mais faixas por sentido: 80 ou 90 km/h. Via arterial, 2 ou mais faixas: 60 ou 70; 1 faixa: 50 ou 60. Via coletora: 40 ou 50. Via local: 30 ou 40.\n\nTabela 2 (vias rurais), autos, motos e camionetes / caminhões, ônibus e demais veículos: Rodovia, pista dupla em área rural: 90 a 120 / 80 ou 90. Rodovia, pista simples com sentido único em área rural (2 ou mais faixas): 100 a 120 / 80 ou 90. Rodovia, pista simples com sentido duplo em área rural: 80 a 110 / 70 ou 80. Estrada, pista simples em área rural: 50 a 70 / 40 a 70. Trechos de vias rurais inseridos em áreas urbanas, com características operacionais similares às de vias urbanas, devem ser classificados como urbanos e a velocidade definida com base na Tabela 1.\n\nPosicionamento na via: A placa deve ser colocada à direita da via/pista, perpendicular ao sentido de tráfego. Em vias com 3 ou mais faixas de trânsito por sentido, deve-se também colocar a placa do lado esquerdo da via. A placa pode ser utilizada suspensa sobre a pista.\n\nTabela 3 - Distâncias máximas entre placas R-19: velocidade regulamentada inferior ou igual a 80 km/h: vias urbanas 1,0 km, vias rurais 10,0 km. Velocidade superior a 80 km/h: vias urbanas 2,0 km, vias rurais 15,0 km.\n\nEnquadramento: O desrespeito ao sinal R-19 caracteriza infração prevista no: Art. 218 do CTB, quando a velocidade praticada for superior a máxima permitida; Art. 219 do CTB, quando a velocidade praticada for inferior a metade da velocidade máxima permitida.\n\nProcedimentos para regulamentar a redução de velocidade: A redução do valor da velocidade regulamentada para um trecho, em relação ao trecho imediatamente anterior, deve ser feita com base em estudos de engenharia. É obrigatória a colocação de placa após o trecho crítico, estabelecendo a velocidade máxima permitida para o trecho subsequente da via. Para elaboração da tabela de distância de percepção/reação e frenagem são adotados: tempo de percepção e reação de 2,5 segundos e frenagem constante e igual a 2,79 m/s². Distância de legibilidade (DL): placa de diâmetro 1,20 m, 200 m; 1,00 m, 160 m; 0,75 m, 120 m; 0,50 m, 80 m. Sempre que a redução de velocidade for superior a 30 km/h e a distância de percepção/reação e frenagem for maior que 100 metros, deve-se utilizar placas de regulamentação com valores intermediários de redução de velocidade."
+      },
+      "explicacao": "**O que é o R-19:** regulamenta **o limite máximo de velocidade** da pista ou faixa, **válido a partir do ponto onde a placa está**. É o sinal que **vale para o radar e a fiscalização** (usa-se em vias fiscalizadas por medidores, pela legislação específica de fiscalização, como você viu na **Aula 20**).\n\n**Regras de ouro:** **a velocidade regulamentada é sempre múltiplo de 10.** Vale **até outra placa que a modifique** ou **enquanto a distância percorrida não passar do máximo da Tabela 3**; depois disso, **passam a valer as velocidades do art. 61 do CTB** (onde não há sinalização). **Pode ter informação complementar** (espécie de veículo, neblina, pista molhada).\n\n**Tabela 3, distâncias máximas entre placas R-19:** **até 80 km/h: 1 km na via urbana e 10 km na rural.** **Acima de 80 km/h: 2 km na urbana e 15 km na rural.**\n\n**Diretrizes de velocidade, vias urbanas (Tabela 1):** **trânsito rápido 80 ou 90**; **arterial** 60 ou 70 (2 ou mais faixas) e **50 ou 60 (1 faixa)**; **coletora 40 ou 50**; **local 30 ou 40**.\n\n**Vias rurais (Tabela 2):** **rodovia de pista dupla: 90 a 120 (autos, motos e camionetes) e 80 ou 90 (caminhões, ônibus e demais)**; **pista simples de sentido único, 2 ou mais faixas: 100 a 120 e 80 ou 90**; **pista simples de sentido duplo: 80 a 110 e 70 ou 80**; **estrada: 50 a 70 e 40 a 70**. **Trecho rural dentro de área urbana com característica de via urbana segue a Tabela 1.**\n\n**Posição:** à **direita**, perpendicular ao fluxo. **Em vias com 3 ou mais faixas por sentido, também à esquerda.** Pode ser **suspensa**.\n\n**Infração (enquadramento):** **art. 218** (velocidade **acima** da permitida) e **art. 219** (velocidade **abaixo da metade** da máxima permitida, retardando ou obstruindo o trânsito).\n\n**Reduzir velocidade:** exige **estudo de engenharia** e **é obrigatória uma placa após o trecho crítico** informando a velocidade do trecho seguinte. O cálculo usa **2,5 s de percepção e reação** e **frenagem de 2,79 m/s²**. **Distância de legibilidade (DL):** **0,50 m → 80 m; 0,75 m → 120 m; 1,00 m → 160 m; 1,20 m → 200 m.** Se a distância necessária passa a DL, usam-se **velocidades intermediárias** ou **placa maior**. **Redução de mais de 30 km/h com distância acima de 100 m: placas intermediárias, mesmo que a legibilidade esteja garantida.**\n\n**Atenção:** o manual cita o **art. 61, § 1º**, do CTB para os limites **sem sinalização** (urbanas: **80, 60, 40 e 30 km/h**, por tipo de via; rurais, conforme o tipo de rodovia ou estrada). Veja a **Aula 1**.",
+      "resumo": [
+        "R-19 regulamenta a velocidade máxima da pista ou faixa, a partir do ponto onde está a placa.",
+        "A velocidade regulamentada é sempre múltiplo de 10.",
+        "Vale até outra placa ou até a distância máxima da Tabela 3; depois valem os limites do art. 61 do CTB.",
+        "Distâncias máximas entre placas: até 80 km/h, 1 km (urbana) e 10 km (rural); acima de 80, 2 km e 15 km.",
+        "Diretrizes urbanas: trânsito rápido 80 ou 90; arterial 60 ou 70 (ou 50 ou 60 com 1 faixa); coletora 40 ou 50; local 30 ou 40.",
+        "Rodovia de pista dupla rural: 90 a 120 (autos, motos, camionetes) e 80 ou 90 (demais).",
+        "Infração: art. 218 (acima da máxima) e art. 219 (abaixo da metade da máxima).",
+        "Redução de velocidade exige estudo de engenharia e placa após o trecho crítico; usa 2,5 s de percepção e reação e frenagem de 2,79 m/s².",
+        "Em vias com 3 ou mais faixas por sentido, a placa R-19 vai também à esquerda."
+      ],
+      "macete": "R-19: múltiplo de 10. Distâncias entre placas: ≤80 → 1 km (cidade) / 10 km (rural); >80 → 2 km / 15 km. Infração: 218 = ACIMA; 219 = ABAIXO DA METADE. Tempo de reação 2,5 s. Diâmetro 0,50 → 80 m; 0,75 → 120 m; 1,00 → 160 m; 1,20 → 200 m.",
+      "pegadinhas": [
+        "Dizer que a velocidade do R-19 pode ser qualquer número inteiro (sempre múltiplo de 10).",
+        "Dizer que o R-19 vale por tempo indeterminado, sem limite de distância (vale até outra placa ou até a distância da Tabela 3).",
+        "Trocar as distâncias: até 80 km/h é 1 km urbano e 10 km rural; acima de 80 é 2 km e 15 km.",
+        "Dizer que a velocidade abaixo da máxima é infração do art. 218 (art. 218 é acima; o art. 219 é abaixo da metade).",
+        "Dizer que a redução de velocidade dispensa estudo de engenharia (exige).",
+        "Dizer que não é preciso placa após o trecho crítico (é obrigatória)."
+      ],
+      "questoes": [
+        {
+          "id": "a23-q41",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O sinal R-19 regulamenta o limite máximo de velocidade em que o veículo pode circular na pista ou faixa, válido a partir do ponto onde o sinal é colocado.",
+          "gabarito": "C",
+          "comentario": "Certo. O R-19 regulamenta o limite máximo de velocidade em que o veículo pode circular na pista ou faixa, válido a partir do ponto onde o sinal é colocado (MBST Vol. I, R-19). A velocidade vale até outra placa que a modifique ou até a distância máxima entre placas da Tabela 3.",
+          "dispositivo": "MBST Vol. I (Anexo I da Res. CONTRAN 973/2022), R-19"
+        },
+        {
+          "id": "a23-q42",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "A velocidade regulamentada pelo sinal R-19 deve sempre ter valores múltiplos de 10.",
+          "gabarito": "C",
+          "comentario": "Certo. A velocidade regulamentada pelo R-19 deve sempre ter valores múltiplos de 10 (MBST Vol. I, R-19). Por isso se vê 30, 40, 60, 80, 100 km/h, e não 45 ou 75.",
+          "dispositivo": "MBST Vol. I (Anexo I da Res. CONTRAN 973/2022), R-19"
+        },
+        {
+          "id": "a23-q43",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "A velocidade indicada pelo R-19 vale até onde houver outra placa que a modifique ou enquanto a distância percorrida não for superior à estabelecida na tabela de distâncias máximas entre placas.",
+          "gabarito": "C",
+          "comentario": "Depois disso, passam a valer as velocidades definidas conforme o art. 61 do CTB.",
+          "dispositivo": "MBST Vol. I (Anexo I da Res. CONTRAN 973/2022), R-19"
+        },
+        {
+          "id": "a23-q44",
+          "tipo": "me",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Segundo a tabela de distâncias máximas entre placas R-19, para velocidade regulamentada superior a 80 km/h, a distância máxima é de:",
+          "opcoes": [
+            "1 km na via urbana e 10 km na via rural.",
+            "2 km na via urbana e 10 km na via rural.",
+            "2 km na via urbana e 15 km na via rural.",
+            "1 km na via urbana e 15 km na via rural.",
+            "5 km tanto na via urbana quanto na rural."
+          ],
+          "gabarito": "C",
+          "comentario": "Tabela 3: até 80 km/h, 1 km e 10 km; acima de 80 km/h, 2 km e 15 km.",
+          "dispositivo": "MBST Vol. I (Anexo I da Res. CONTRAN 973/2022), R-19, Tabela 3"
+        },
+        {
+          "id": "a23-q45",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Em vias com três ou mais faixas de trânsito por sentido, a placa R-19 deve ser colocada também do lado direito da via.",
+          "gabarito": "E",
+          "comentario": "Errado. O item trocou “lado esquerdo” por “lado direito”; o correto é “lado esquerdo”. (MBST Vol. I (Anexo I da Res. CONTRAN 973/2022), R-19).",
+          "dispositivo": "MBST Vol. I (Anexo I da Res. CONTRAN 973/2022), R-19"
+        },
+        {
+          "id": "a23-q46",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O sinal R-19 pode vir acompanhado de informação complementar, como espécie de veículo ou condições climáticas (neblina, pista molhada).",
+          "gabarito": "C",
+          "comentario": "Certo. O R-19 pode vir acompanhado de informação complementar, como espécie de veículo ou condições climáticas (neblina, pista molhada) (MBST Vol. I, R-19). Daí existir limite diferente para veículos leves e pesados.",
+          "dispositivo": "MBST Vol. I (Anexo I da Res. CONTRAN 973/2022), R-19"
+        },
+        {
+          "id": "a23-q47",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O desrespeito ao sinal R-19 caracteriza infração do art. 218 do CTB quando a velocidade praticada for superior à máxima permitida e do art. 219 quando for inferior à metade da velocidade máxima permitida.",
+          "gabarito": "C",
+          "comentario": "Certo. O desrespeito ao R-19 é infração do art. 218 do CTB quando a velocidade praticada for superior à máxima permitida, e do art. 219 quando for inferior à metade da velocidade máxima permitida (MBST Vol. I, R-19).",
+          "dispositivo": "MBST Vol. I (Anexo I da Res. CONTRAN 973/2022), R-19"
+        },
+        {
+          "id": "a23-q48",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Pelas diretrizes básicas do Volume I, a velocidade máxima a regulamentar em via urbana coletora é de 60 ou 70 km/h.",
+          "gabarito": "E",
+          "comentario": "Via coletora: 40 ou 50 km/h. 60 ou 70 é a arterial com 2 ou mais faixas.",
+          "dispositivo": "MBST Vol. I (Anexo I da Res. CONTRAN 973/2022), R-19, Tabela 1"
+        },
+        {
+          "id": "a23-q49",
+          "tipo": "me",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Segundo a Tabela 1 do Volume I, a velocidade máxima a regulamentar em via arterial urbana com uma faixa de trânsito por sentido é de:",
+          "opcoes": [
+            "30 ou 40 km/h.",
+            "40 ou 50 km/h.",
+            "50 ou 60 km/h.",
+            "60 ou 70 km/h.",
+            "80 ou 90 km/h."
+          ],
+          "gabarito": "C",
+          "comentario": "Arterial com 1 faixa: 50 ou 60. Com 2 ou mais faixas: 60 ou 70.",
+          "dispositivo": "MBST Vol. I (Anexo I da Res. CONTRAN 973/2022), R-19, Tabela 1"
+        },
+        {
+          "id": "a23-q50",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Nas diretrizes do Volume I, a rodovia de pista dupla em área rural admite velocidade de 90 a 360 km/h para autos, motos e camionetes e de 80 ou 90 km/h para caminhões, ônibus e demais veículos.",
+          "gabarito": "E",
+          "comentario": "Errado. O item trocou “120 km/h” por “360 km/h”; o correto é “120 km/h”. (MBST Vol. I (Anexo I da Res. CONTRAN 973/2022), R-19, Tabela 2).",
+          "dispositivo": "MBST Vol. I (Anexo I da Res. CONTRAN 973/2022), R-19, Tabela 2"
+        },
+        {
+          "id": "a23-q51",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "A redução do valor da velocidade regulamentada para um trecho pode ser feita sem estudos de engenharia, bastando sinalizar a placa R-19 no início do trecho.",
+          "gabarito": "E",
+          "comentario": "Deve ser feita com base em estudos de engenharia, e é obrigatória placa após o trecho crítico.",
+          "dispositivo": "MBST Vol. I (Anexo I da Res. CONTRAN 973/2022), R-19"
+        },
+        {
+          "id": "a23-q52",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Para elaborar a tabela de distâncias de redução de velocidade, adotam-se tempo de percepção e reação de 3,0 segundos e frenagem constante de 2,79 m/s².",
+          "gabarito": "E",
+          "comentario": "Errado. O item trocou “2,5 segundos” por “3,0 segundos”; o correto é “2,5 segundos”. (MBST Vol. I (Anexo I da Res. CONTRAN 973/2022), R-19).",
+          "dispositivo": "MBST Vol. I (Anexo I da Res. CONTRAN 973/2022), R-19"
+        },
+        {
+          "id": "a23-q53",
+          "tipo": "me",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Para sinal R-19 de diâmetro 0,75 m, a distância de legibilidade considerada no cálculo de redução de velocidade é de:",
+          "opcoes": [
+            "80 m.",
+            "100 m.",
+            "120 m.",
+            "160 m.",
+            "200 m."
+          ],
+          "gabarito": "C",
+          "comentario": "DL: 0,50 m → 80 m; 0,75 m → 120 m; 1,00 m → 160 m; 1,20 m → 200 m.",
+          "dispositivo": "MBST Vol. I (Anexo I da Res. CONTRAN 973/2022), R-19, Tabela DL"
+        },
+        {
+          "id": "a23-q54",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Em via rural, quando a velocidade regulamentada pelo R-19 for de até 80 km/h, a distância máxima entre placas é de 15 km.",
+          "gabarito": "E",
+          "comentario": "É de 10 km. Os 15 km valem para velocidade superior a 80 km/h.",
+          "dispositivo": "MBST Vol. I (Anexo I da Res. CONTRAN 973/2022), R-19, Tabela 3"
+        },
+        {
+          "id": "a23-q55",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "A placa R-19 deve ser colocada somente do lado esquerdo da via, perpendicular ao sentido de tráfego.",
+          "gabarito": "E",
+          "comentario": "Deve ser colocada à direita; do lado esquerdo também apenas em vias com três ou mais faixas por sentido (ou se estudos indicarem).",
+          "dispositivo": "MBST Vol. I (Anexo I da Res. CONTRAN 973/2022), R-19"
+        },
+        {
+          "id": "a23-q56",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Pelas diretrizes básicas do Volume I, a velocidade a regulamentar em via local urbana é de 50 ou 60 km/h.",
+          "gabarito": "E",
+          "comentario": "Errado. Nas vias urbanas, a Tabela 1 do R-19 indica para via local 30 ou 40 km/h, e não 50 ou 60. A velocidade de 50 ou 60 km/h é da via arterial de uma faixa; a coletora tem 40 ou 50 (MBST Vol. I, R-19, Tabela 1).",
+          "dispositivo": "MBST Vol. I (Anexo I da Res. CONTRAN 973/2022), R-19, Tabela 1",
+          "soSimulado": true
+        },
+        {
+          "id": "a23-q57",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Sempre que a redução de velocidade for superior a 30 km/h e a distância de percepção, reação e frenagem for maior que 100 m, dispensa-se o uso de placas intermediárias se a distância de legibilidade estiver garantida.",
+          "gabarito": "E",
+          "comentario": "Devem ser usadas placas com valores intermediários mesmo que a distância de legibilidade esteja garantida.",
+          "dispositivo": "MBST Vol. I (Anexo I da Res. CONTRAN 973/2022), R-19",
+          "soSimulado": true
+        }
+      ],
+      "figuras": [
+        {
+          "src": "/conteudo/legislacao-transito/img/mbst1/p035_1.webp",
+          "legenda": "R-19, Velocidade Máxima Permitida (exemplo: 80 km/h).",
+          "alt": "R-19, Velocidade Máxima Permitida (exemplo: 80 km/h)."
+        },
+        {
+          "src": "/conteudo/legislacao-transito/img/mbst1/p042_1.webp",
+          "legenda": "Redução de velocidade: distância de percepção, reação e frenagem (Dp) e distância de reserva (Dr) até o trecho crítico.",
+          "alt": "Redução de velocidade: distância de percepção, reação e frenagem (Dp) e distância de reserva (Dr) até o trecho crítico."
+        }
+      ]
+    },
+    {
+      "id": "a23-b5",
+      "titulo": "Sentido de circulação e movimentos: R-24a, R-28, R-33, R-3, R-4, R-5, R-24b, R-25 e R-26",
+      "incidencia": "alta",
+      "lei": {
+        "artigo": "MBST Vol. I (Anexo I da Res. CONTRAN 973/2022), itens 4.3 e 4.4",
+        "texto": "R-24a, Sentido de circulação da via ou pista. Assinala ao condutor que a via/pista sinalizada tem sentido único de circulação. Enquadramento: O desrespeito ao sinal R-24a caracteriza infração prevista no art. 186, inciso II, do CTB.\n\nR-28, Duplo sentido de circulação. Assinala ao condutor do veículo que a via de sentido único de circulação passa a ser de sentido duplo, após o ponto em que o sinal estiver colocado. O sinal R-28 deve ser antecedido pelo sinal A-25 “Mão dupla adiante”. Enquadramento: O desrespeito ao sinal R-28 caracteriza infração prevista no art. 186, inciso I, do CTB.\n\nR-33, Sentido de circulação na rotatória. Assinala ao condutor do veículo a obrigatoriedade do movimento no sentido anti-horário em rotatória. O sinal R-33 deve ser utilizado em rotatórias com raio inferior a 12,0 m ou demarcadas por sinalização horizontal. Enquadramento: art. 186, inciso II, do CTB.\n\nR-3, Sentido proibido. Assinala ao condutor a proibição de seguir em frente ou entrar na pista ou área restringida pelo sinal. Enquadramento: art. 186, inciso II, do CTB, quando determinar contramão de direção à frente; art. 187, inciso I, do CTB, quando vir acompanhado de informação complementar determinando circulação não permitida a espécie e/ou categoria de veículo.\n\nR-4a, Proibido virar à esquerda (e R-4b, à direita). Assinala ao condutor do veículo a proibição de realizar o movimento de conversão. A proibição expressa pelo sinal R-4a não implica em proibição de retorno. Quando se pretende proibir os dois movimentos (conversão e retorno) à esquerda é necessário utilizar os sinais R-4a e R-5a. O sinal R-4a não pode ser utilizado para regulamentar o sentido de circulação da via/pista. Enquadramento: art. 207 do CTB.\n\nR-5a, Proibido retornar à esquerda (e R-5b, à direita). Assinala ao condutor do veículo a proibição de retornar. O sinal R-5a deve ser utilizado em vias com duplo sentido de circulação com mais de uma pista. A proibição expressa pelo sinal R-5a não implica em proibição de conversão à esquerda. Enquadramento: art. 206, inciso I, do CTB.\n\nR-24b, Passagem obrigatória. Assinala ao condutor do veículo que existe um obstáculo e que a passagem é obrigatoriamente feita à direita/esquerda do mesmo. Enquadramento: art. 186, inciso II, do CTB.\n\nR-25a (Vire à esquerda), R-25b (Vire à direita), R-25c (Siga em frente ou à esquerda), R-25d (Siga em frente ou à direita) e R-26 (Siga em frente). O sinal deve ser utilizado em interseções, quando for necessário assinalar ao condutor do veículo o movimento permitido, nas situações em que houver necessidade de reforçar a mensagem dos sinais de movimento de circulação proibidos, obrigatórios ou de restrição de trânsito por espécie e categoria de veículo. Não pode ser utilizado para regulamentar o sentido de circulação da via/pista. Enquadramento: Art. 187 do CTB, quando acompanhado de informação complementar determinando circulação não permitida a espécie e/ou categoria de veículo; Art. 207 do CTB, quando a infração for relativa à conversão (R-25a: conversão à direita; R-25b: conversão à esquerda; R-25c: conversão à direita; R-25d: conversão à esquerda; R-26: conversão à esquerda ou à direita)."
+      },
+      "explicacao": "**Sentido de circulação (grupo 3):**\n\n**R-24a:** a via ou pista tem **sentido único**. **Infração: art. 186, II** (contramão em via com sinalização de sentido único: **gravíssima**).\n\n**R-28:** a via de sentido único **passa a ter sentido duplo**, após o ponto da placa. Vem **antecedido do A-25 (“Mão dupla adiante”)**. **Infração: art. 186, I** (contramão em via de duplo sentido: **grave**).\n\n**R-33:** **obrigatoriedade de circular no sentido anti-horário na rotatória**. Usa-se em **rotatórias com raio menor que 12 m** ou **demarcadas por sinalização horizontal**. **Infração: art. 186, II.**\n\n**Movimentos proibidos (4.1):**\n\n**R-3, Sentido proibido:** proíbe **seguir em frente ou entrar** na pista ou área. Infração: **art. 186, II** (quando determina contramão) e **art. 187, I** (quando o complemento restringe **espécie ou categoria** de veículo, em local ou horário não permitido).\n\n**R-4a e R-4b, proibido virar à esquerda e à direita:** proíbem **a conversão**. **Não proíbem o retorno.** Para proibir os dois, usa-se **R-4 mais R-5**. Não servem para regulamentar **sentido** de circulação. **Infração: art. 207** (conversão em local proibido: **grave**).\n\n**R-5a e R-5b, proibido retornar à esquerda e à direita:** proíbem **o retorno** e **não proíbem a conversão**. O **R-5a** é usado em vias de **duplo sentido com mais de uma pista**, no **canteiro central**; o **R-5b**, em vias com canteiro central e sentido duplo **oposto à regra geral (mão inglesa)**. **Infração: art. 206, I** (retorno em local proibido pela sinalização: **gravíssima**).\n\n**Movimentos obrigatórios (4.2):**\n\n**R-24b, passagem obrigatória:** há um **obstáculo** (ilha separadora ou canalizadora, refúgio de pedestres, bifurcação) e a passagem é **obrigatoriamente pelo lado indicado**. **Infração: art. 186, II.**\n\n**R-25a, R-25b, R-25c, R-25d e R-26:** **vire à esquerda; vire à direita; siga em frente ou à esquerda; siga em frente ou à direita; siga em frente.** São sinais de **reforço** das proibições ou restrições, **assinalam o movimento permitido** e **não regulamentam o sentido da via**. **Infração: art. 207** (a conversão **oposta** ao permitido) e **art. 187** (quando o complemento restringe espécie ou categoria). Exemplo: no **R-25c** (siga em frente ou à esquerda), converter **à direita** é infração do **art. 207**; no **R-25a** (vire à esquerda), é a conversão **à direita**.",
+      "resumo": [
+        "R-24a: sentido único (art. 186, II). R-28: passa a duplo sentido, antecedido do A-25 (art. 186, I). R-33: rotatória no sentido anti-horário (art. 186, II).",
+        "R-33 vale para rotatórias com raio menor que 12 m ou demarcadas por sinalização horizontal.",
+        "R-3: sentido proibido (art. 186, II; ou art. 187, I quando o complemento restringe espécie ou categoria).",
+        "R-4a e R-4b proíbem a conversão, não o retorno; infração do art. 207.",
+        "R-5a e R-5b proíbem o retorno, não a conversão; infração do art. 206, I.",
+        "Para proibir conversão e retorno juntos, usam-se R-4 e R-5.",
+        "R-24b: passagem obrigatória pelo lado indicado, por causa de obstáculo (art. 186, II).",
+        "R-25a, R-25b, R-25c, R-25d e R-26: movimentos permitidos, de reforço; não regulamentam sentido de circulação."
+      ],
+      "macete": "R-4 = CONVERSÃO proibida (art. 207). R-5 = RETORNO proibido (art. 206, I). Um NÃO proíbe o outro. Sentido: 24a (único) e R-3 (proibido) → 186, II; R-28 (duplo) → 186, I. R-33 = rotatória ANTI-HORÁRIO.",
+      "pegadinhas": [
+        "Dizer que o R-4 também proíbe o retorno (proíbe só a conversão; para os dois, R-4 e R-5).",
+        "Trocar os artigos: conversão proibida é art. 207; retorno proibido é art. 206, I.",
+        "Dizer que o R-28 se enquadra no art. 186, II (é o art. 186, I).",
+        "Dizer que o R-33 manda circular no sentido horário (é anti-horário).",
+        "Dizer que o R-25 serve para regulamentar o sentido de circulação da via (não serve).",
+        "Dizer que o R-5a é usado em via de sentido único (é usado em via de duplo sentido com mais de uma pista)."
+      ],
+      "questoes": [
+        {
+          "id": "a23-q58",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O sinal R-24a assinala ao condutor que a via ou pista sinalizada tem sentido único de circulação, e seu desrespeito caracteriza infração prevista no art. 186, inciso II, do CTB.",
+          "gabarito": "C",
+          "comentario": "Certo. O R-24a (Sentido de circulação da via ou pista) assinala que a via ou pista tem sentido único de circulação, e seu desrespeito é infração do art. 186, II, do CTB (MBST Vol. I, R-24a). O art. 186, II, trata de transitar na contramão de direção em via de sentido único.",
+          "dispositivo": "MBST Vol. I (Anexo I da Res. CONTRAN 973/2022), R-24a"
+        },
+        {
+          "id": "a23-q59",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O desrespeito ao sinal R-28 (Duplo sentido de circulação) caracteriza infração prevista no art. 186, inciso II, do CTB.",
+          "gabarito": "E",
+          "comentario": "Errado. O desrespeito ao R-28 (Duplo sentido de circulação) é infração do art. 186, I, do CTB, e não do inciso II (MBST Vol. I, R-28). O inciso II é o do R-24a e do R-33.",
+          "dispositivo": "MBST Vol. I (Anexo I da Res. CONTRAN 973/2022), R-28"
+        },
+        {
+          "id": "a23-q60",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O sinal R-28 deve ser antecedido pelo sinal de advertência A-25 (Mão dupla adiante).",
+          "gabarito": "C",
+          "comentario": "Certo. O R-28 (Duplo sentido de circulação) deve ser antecedido pelo sinal de advertência A-25 (Mão dupla adiante) (MBST Vol. I, R-28). Ele indica que a via de sentido único passa a ter duplo sentido adiante.",
+          "dispositivo": "MBST Vol. I (Anexo I da Res. CONTRAN 973/2022), R-28"
+        },
+        {
+          "id": "a23-q61",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O sinal R-33 assinala a obrigatoriedade de movimento no sentido horário na rotatória.",
+          "gabarito": "E",
+          "comentario": "Errado. O R-33 (Sentido de circulação na rotatória) assinala a obrigatoriedade do movimento no sentido anti-horário, e não no horário (MBST Vol. I, R-33). Ele é usado em rotatórias com raio inferior a 12,0 m ou demarcadas por sinalização horizontal.",
+          "dispositivo": "MBST Vol. I (Anexo I da Res. CONTRAN 973/2022), R-33"
+        },
+        {
+          "id": "a23-q62",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O sinal R-33 deve ser utilizado em rotatórias com raio inferior a 36,0 m ou demarcadas por sinalização horizontal.",
+          "gabarito": "E",
+          "comentario": "Errado. O item trocou “12,0 m” por “36,0 m”; o correto é “12,0 m”. (MBST Vol. I (Anexo I da Res. CONTRAN 973/2022), R-33).",
+          "dispositivo": "MBST Vol. I (Anexo I da Res. CONTRAN 973/2022), R-33"
+        },
+        {
+          "id": "a23-q63",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O sinal R-3 (Sentido proibido), quando acompanhado de informação complementar que proíbe a circulação de determinada espécie ou categoria de veículo, tem a infração enquadrada no art. 187, inciso I, do CTB.",
+          "gabarito": "C",
+          "comentario": "Certo. O R-3 (Sentido proibido), quando traz informação complementar que proíbe a circulação de espécie ou categoria de veículo, enquadra-se no art. 187, I, do CTB. Sem esse complemento, e determinando contramão de direção à frente, o enquadramento é o art. 186, II (MBST Vol. I, R-3).",
+          "dispositivo": "MBST Vol. I (Anexo I da Res. CONTRAN 973/2022), R-3"
+        },
+        {
+          "id": "a23-q64",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "A proibição expressa pelo sinal R-4a (Proibido virar à esquerda) implica também a proibição do retorno à esquerda.",
+          "gabarito": "E",
+          "comentario": "Não implica. Para proibir os dois movimentos, usam-se R-4a e R-5a.",
+          "dispositivo": "MBST Vol. I (Anexo I da Res. CONTRAN 973/2022), R-4a"
+        },
+        {
+          "id": "a23-q65",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O desrespeito aos sinais R-4a e R-4b caracteriza infração prevista no art. 207 do CTB.",
+          "gabarito": "C",
+          "comentario": "Certo. O desrespeito ao R-4a e ao R-4b (Proibido virar à esquerda ou à direita) é infração do art. 207 do CTB (MBST Vol. I, R-4). A proibição de virar não implica a de retornar: para proibir os dois movimentos, usam-se R-4a e R-5a.",
+          "dispositivo": "MBST Vol. I (Anexo I da Res. CONTRAN 973/2022), R-4a e R-4b"
+        },
+        {
+          "id": "a23-q66",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O desrespeito aos sinais R-5a e R-5b caracteriza infração prevista no art. 206, inciso I, do CTB.",
+          "gabarito": "C",
+          "comentario": "Certo. O desrespeito ao R-5a e ao R-5b (Proibido retornar à esquerda ou à direita) é infração do art. 206, I, do CTB (MBST Vol. I, R-5). Retorno é art. 206, e conversão é art. 207.",
+          "dispositivo": "MBST Vol. I (Anexo I da Res. CONTRAN 973/2022), R-5a e R-5b"
+        },
+        {
+          "id": "a23-q67",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O sinal R-5a deve ser utilizado em vias com duplo sentido de circulação com mais de uma pista, quando for necessário proibir o retorno à esquerda.",
+          "gabarito": "C",
+          "comentario": "Certo. O R-5a (Proibido retornar à esquerda) deve ser usado em vias com duplo sentido de circulação com mais de uma pista (MBST Vol. I, R-5a). A proibição de retornar não implica a de converter à esquerda.",
+          "dispositivo": "MBST Vol. I (Anexo I da Res. CONTRAN 973/2022), R-5a"
+        },
+        {
+          "id": "a23-q68",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O sinal R-4a pode ser utilizado para regulamentar o sentido de circulação da via ou pista.",
+          "gabarito": "E",
+          "comentario": "O R-4a não pode ser utilizado para regulamentar o sentido de circulação.",
+          "dispositivo": "MBST Vol. I (Anexo I da Res. CONTRAN 973/2022), R-4a"
+        },
+        {
+          "id": "a23-q69",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O sinal R-24b (Passagem facultativa) indica a existência de um obstáculo e que a passagem é obrigatoriamente feita pelo lado assinalado, como em ilha separadora, refúgio de pedestres ou bifurcação.",
+          "gabarito": "E",
+          "comentario": "Errado. O item trocou “obrigatória” por “facultativa”; o correto é “obrigatória”. (MBST Vol. I (Anexo I da Res. CONTRAN 973/2022), R-24b).",
+          "dispositivo": "MBST Vol. I (Anexo I da Res. CONTRAN 973/2022), R-24b"
+        },
+        {
+          "id": "a23-q70",
+          "tipo": "me",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Diante do sinal R-25c (Siga em frente ou à esquerda), o condutor que converter à direita pratica a infração do:",
+          "opcoes": [
+            "art. 186, inciso I, do CTB.",
+            "art. 186, inciso II, do CTB.",
+            "art. 206, inciso I, do CTB.",
+            "art. 207 do CTB.",
+            "art. 208 do CTB."
+          ],
+          "gabarito": "D",
+          "comentario": "Enquadramento do R-25c: art. 207 quando a infração for relativa à conversão à direita.",
+          "dispositivo": "MBST Vol. I (Anexo I da Res. CONTRAN 973/2022), R-25c"
+        },
+        {
+          "id": "a23-q71",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Os sinais R-25a, R-25b, R-25c, R-25d e R-26 não podem ser utilizados para regulamentar o sentido de circulação da via ou pista.",
+          "gabarito": "C",
+          "comentario": "Certo. Os sinais R-25a, R-25b, R-25c, R-25d e R-26 (Vire, Siga em frente...) não podem ser usados para regulamentar o sentido de circulação da via ou pista (MBST Vol. I, R-25 e R-26). Servem em interseções, para assinalar o movimento permitido e reforçar proibições.",
+          "dispositivo": "MBST Vol. I (Anexo I da Res. CONTRAN 973/2022), R-25 e R-26"
+        },
+        {
+          "id": "a23-q72",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "A proibição do sinal R-5a (Proibido retornar à esquerda) implica também a proibição da conversão à esquerda.",
+          "gabarito": "E",
+          "comentario": "Não implica. Para proibir os dois movimentos, usam-se R-5a e R-4a.",
+          "dispositivo": "MBST Vol. I (Anexo I da Res. CONTRAN 973/2022), R-5a"
+        },
+        {
+          "id": "a23-q73",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O desrespeito ao sinal R-33 (Sentido de circulação na rotatória) caracteriza infração do art. 186, inciso I, do CTB.",
+          "gabarito": "E",
+          "comentario": "Errado. O desrespeito ao R-33 (Sentido de circulação na rotatória) é infração do art. 186, II, do CTB, e não do inciso I (MBST Vol. I, R-33). O inciso I é o do R-28 (Duplo sentido de circulação).",
+          "dispositivo": "MBST Vol. I (Anexo I da Res. CONTRAN 973/2022), R-33",
+          "soSimulado": true
+        }
+      ],
+      "figuras": [
+        {
+          "src": "/conteudo/legislacao-transito/img/mbst1/p051_1.webp",
+          "legenda": "R-24a, Sentido de Circulação da Via ou Pista.",
+          "alt": "R-24a, Sentido de Circulação da Via ou Pista."
+        },
+        {
+          "src": "/conteudo/legislacao-transito/img/mbst1/p056_1.webp",
+          "legenda": "R-28, Duplo Sentido de Circulação.",
+          "alt": "R-28, Duplo Sentido de Circulação."
+        },
+        {
+          "src": "/conteudo/legislacao-transito/img/mbst1/p058_2.webp",
+          "legenda": "R-33, Sentido de Circulação na Rotatória.",
+          "alt": "R-33, Sentido de Circulação na Rotatória."
+        },
+        {
+          "src": "/conteudo/legislacao-transito/img/mbst1/p060_1.webp",
+          "legenda": "R-3, Sentido Proibido.",
+          "alt": "R-3, Sentido Proibido."
+        },
+        {
+          "src": "/conteudo/legislacao-transito/img/mbst1/p063_1.webp",
+          "legenda": "R-4a, Proibido Virar à Esquerda.",
+          "alt": "R-4a, Proibido Virar à Esquerda."
+        },
+        {
+          "src": "/conteudo/legislacao-transito/img/mbst1/p065_1.webp",
+          "legenda": "R-4b, Proibido Virar à Direita.",
+          "alt": "R-4b, Proibido Virar à Direita."
+        },
+        {
+          "src": "/conteudo/legislacao-transito/img/mbst1/p067_1.webp",
+          "legenda": "R-5a, Proibido Retornar à Esquerda.",
+          "alt": "R-5a, Proibido Retornar à Esquerda."
+        },
+        {
+          "src": "/conteudo/legislacao-transito/img/mbst1/p069_1.webp",
+          "legenda": "R-5b, Proibido Retornar à Direita.",
+          "alt": "R-5b, Proibido Retornar à Direita."
+        },
+        {
+          "src": "/conteudo/legislacao-transito/img/mbst1/p071_1.webp",
+          "legenda": "R-24b, Passagem Obrigatória.",
+          "alt": "R-24b, Passagem Obrigatória."
+        },
+        {
+          "src": "/conteudo/legislacao-transito/img/mbst1/p073_1.webp",
+          "legenda": "R-25a, Vire à Esquerda.",
+          "alt": "R-25a, Vire à Esquerda."
+        },
+        {
+          "src": "/conteudo/legislacao-transito/img/mbst1/p075_1.webp",
+          "legenda": "R-25b, Vire à Direita.",
+          "alt": "R-25b, Vire à Direita."
+        },
+        {
+          "src": "/conteudo/legislacao-transito/img/mbst1/p077_1.webp",
+          "legenda": "R-25c, Siga em Frente ou à Esquerda.",
+          "alt": "R-25c, Siga em Frente ou à Esquerda."
+        },
+        {
+          "src": "/conteudo/legislacao-transito/img/mbst1/p080_1.webp",
+          "legenda": "R-25d, Siga em Frente ou à Direita.",
+          "alt": "R-25d, Siga em Frente ou à Direita."
+        },
+        {
+          "src": "/conteudo/legislacao-transito/img/mbst1/p083_1.webp",
+          "legenda": "R-26, Siga em Frente.",
+          "alt": "R-26, Siga em Frente."
+        }
+      ]
+    },
+    {
+      "id": "a23-b6",
+      "titulo": "Controle de faixas: R-7 (ultrapassar), R-8a e R-8b (mudar de faixa), R-23 e R-27",
+      "incidencia": "alta",
+      "lei": {
+        "artigo": "MBST Vol. I (Anexo I da Res. CONTRAN 973/2022), item 4.5.1",
+        "texto": "R-7, Proibido ultrapassar. Assinala ao condutor do veículo que é proibido realizar o movimento de ultrapassagem no trecho regulamentado, pela(s) faixa(s) destinada(s) ao sentido oposto de circulação. O sinal R-7 deve ser utilizado onde as condições de distância de visibilidade, traçado, ocorrência de obstáculos, ou qualquer outra condição de segurança e/ou fluidez, não permitam a ultrapassagem segura dos veículos. Pode vir acompanhado da informação complementar “Término”. O sinal R-7 tem validade a partir do ponto onde é colocado até o ponto em que as marcações na pista indiquem a possibilidade de ultrapassagem, ou houver sinal R-7 com informação complementar “Término”. Em trechos extensos de ultrapassagem proibida, a colocação da placa pode ser repetida a intervalos de 500 m. Deve vir acompanhado de linha de divisão de fluxos opostos – contínua amarela, sempre que possível.\n\nEnquadramento do R-7: Art. 203, inciso I, do CTB, se for relativa a curvas, aclives e declives, sem visibilidade suficiente; Art. 203, inciso III, se for relativa a pontes, viadutos ou túneis; Art. 203, inciso IV, se for relativa a parada em fila junto a sinais luminosos, porteiras, cancelas, cruzamentos ou qualquer outro impedimento à livre circulação; Art. 203, inciso V, onde houver marcação viária longitudinal de divisão de fluxos opostos do tipo linha dupla contínua ou simples contínua amarela.\n\nR-8a, Proibido mudar de faixa ou pista de trânsito da esquerda para a direita. R-8b, Proibido mudar de faixa ou pista de trânsito da direita para a esquerda. Devem ser utilizados sempre que a transposição de faixa ou pista for prejudicial à segurança e/ou fluidez do tráfego: em via com sentido único de circulação, com canteiro central ou divisores de pista; em pistas com duas ou mais faixas no mesmo sentido; necessidade de reforçar a sinalização horizontal de proibição de transposição (linha de divisão de fluxos de mesmo sentido – contínua branca). A placa R-8a deve ser colocada do lado direito e a R-8b do lado esquerdo da via/pista. Enquadramento: art. 185, inciso I, do CTB.\n\nR-23, Conserve-se à direita. Assinala ao condutor do veículo a obrigatoriedade de manter-se à direita da pista, deixando livre a(s) faixa(s) da esquerda. Enquadramento: art. 185, inciso I, do CTB.\n\nR-27, Ônibus, caminhões e veículos de grande porte, mantenham-se à direita. Assinala ao condutor de ônibus, caminhões e veículos de grande porte a obrigação de circular pela(s) faixa(s) da direita. Pode ser utilizado em trechos de aclive, com faixa de trânsito adicional, e em vias de faixas múltiplas no mesmo sentido, com fluxo significativo de veículos. Em vias urbanas de trânsito rápido recomenda-se a colocação de uma placa a cada 1000 m e nas demais vias, a cada 500 m. Em vias rurais recomenda-se a colocação de uma placa a cada 1000 m. Enquadramento: art. 185, inciso I, do CTB."
+      },
+      "explicacao": "**R-7, Proibido ultrapassar:** proíbe a ultrapassagem **no trecho regulamentado, pela(s) faixa(s) do sentido oposto** (isto é, **ultrapassagem pela contramão**). Reforça **a linha de divisão de fluxos opostos contínua amarela**; usa-se onde **a visibilidade, o traçado ou obstáculos** não permitem ultrapassagem segura. **Vale do ponto onde está até onde a marcação no pavimento voltar a permitir ou até outro R-7 com “Término”.** Em trechos longos, **a placa pode ser repetida a cada 500 m**.\n\n**Infração do R-7:** **art. 203 do CTB** (ultrapassar pela contramão: **gravíssima**, multa **cinco vezes**), **no inciso conforme o local**: **I** curvas, aclives e declives **sem visibilidade suficiente**; **III** **pontes, viadutos ou túneis**; **IV** **parado em fila** junto a sinais luminosos, porteiras, cancelas, cruzamentos ou outro impedimento; **V** onde há **linha dupla contínua ou simples contínua amarela**.\n\n**R-8a e R-8b, proibido mudar de faixa ou pista:** **R-8a: da esquerda para a direita; R-8b: da direita para a esquerda.** Usam-se em **via de sentido único com canteiro central ou divisores**, em **pistas com duas ou mais faixas no mesmo sentido** e para **reforçar a linha contínua branca** (divisão de fluxos de mesmo sentido). **A placa R-8a fica no lado direito; a R-8b, no lado esquerdo.** **Infração: art. 185, I** (deixar de conservar o veículo **na faixa a ele destinada pela sinalização de regulamentação**: **média**).\n\n**R-23, Conserve-se à direita:** o condutor deve **manter-se à direita**, **deixando livre a faixa da esquerda**. **Infração: art. 185, I.**\n\n**R-27, ônibus, caminhões e veículos de grande porte, mantenham-se à direita:** usado em **aclives com faixa adicional** e em **vias de faixas múltiplas com fluxo significativo**. Placa **a cada 1000 m** em vias urbanas de trânsito rápido e em vias rurais, e **a cada 500 m** nas demais vias urbanas. **Infração: art. 185, I.**\n\n**Resumo dos artigos:** **R-7 → 203**; **R-8, R-23 e R-27 → 185, I**.",
+      "resumo": [
+        "R-7 proíbe a ultrapassagem pela(s) faixa(s) do sentido oposto; reforça a linha contínua amarela; repetido a cada 500 m em trechos extensos.",
+        "Infração do R-7: art. 203 do CTB (I curvas, aclives e declives sem visibilidade; III pontes, viadutos e túneis; IV parado em fila; V linha dupla contínua ou simples contínua amarela).",
+        "R-8a proíbe mudar de faixa da esquerda para a direita (placa à direita); R-8b, da direita para a esquerda (placa à esquerda).",
+        "R-8 reforça a linha de divisão de fluxos de mesmo sentido, contínua branca.",
+        "R-23: manter-se à direita, deixando livre a faixa da esquerda.",
+        "R-27: ônibus, caminhões e veículos de grande porte mantêm-se à direita (aclive com faixa adicional ou faixas múltiplas).",
+        "Infração de R-8, R-23 e R-27: art. 185, I, do CTB."
+      ],
+      "macete": "R-7 (ultrapassar) → ART. 203. R-8a (esq→dir), R-8b (dir→esq), R-23 e R-27 → ART. 185, I. R-8a: placa na DIREITA; R-8b: placa na ESQUERDA. Linha amarela = R-7; linha branca contínua = R-8.",
+      "pegadinhas": [
+        "Dizer que o R-7 proíbe toda e qualquer ultrapassagem, inclusive pela faixa do mesmo sentido (é pela(s) faixa(s) do sentido oposto).",
+        "Trocar R-8a com R-8b (a: esquerda para a direita; b: direita para a esquerda).",
+        "Dizer que a infração de R-8, R-23 e R-27 é do art. 203 (é o art. 185, I).",
+        "Dizer que o R-7 reforça a linha contínua branca (reforça a linha contínua amarela; a branca é do R-8).",
+        "Dizer que o R-23 manda manter-se à esquerda (manda manter-se à direita, deixando livre a esquerda).",
+        "Dizer que o R-27 vale para todos os veículos (é para ônibus, caminhões e veículos de grande porte)."
+      ],
+      "questoes": [
+        {
+          "id": "a23-q74",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O sinal R-7 assinala que é proibido realizar a ultrapassagem no trecho regulamentado pela(s) faixa(s) destinada(s) ao sentido oposto de circulação.",
+          "gabarito": "C",
+          "comentario": "Certo. O R-7 (Proibido ultrapassar) assinala que é proibido ultrapassar no trecho regulamentado pela(s) faixa(s) destinada(s) ao sentido oposto de circulação (MBST Vol. I, R-7). É a ultrapassagem usando a faixa da contramão.",
+          "dispositivo": "MBST Vol. I (Anexo I da Res. CONTRAN 973/2022), R-7"
+        },
+        {
+          "id": "a23-q75",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O sinal R-7 deve vir acompanhado, sempre que possível, de linha de divisão de fluxos opostos contínua amarela.",
+          "gabarito": "C",
+          "comentario": "Certo. O R-7 deve vir acompanhado, sempre que possível, de linha de divisão de fluxos opostos contínua amarela (MBST Vol. I, R-7). Em trechos extensos, a placa pode ser repetida a cada 500 m.",
+          "dispositivo": "MBST Vol. I (Anexo I da Res. CONTRAN 973/2022), R-7"
+        },
+        {
+          "id": "a23-q76",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O sinal R-7 tem validade a partir do ponto onde é colocado até o ponto em que as marcações na pista indiquem a possibilidade de ultrapassagem ou até outro R-7 com a informação complementar “Término”.",
+          "gabarito": "C",
+          "comentario": "Certo. O R-7 vale do ponto onde é colocado até o ponto em que as marcações na pista indiquem a possibilidade de ultrapassagem, ou até um R-7 com a informação complementar “Término” (MBST Vol. I, R-7).",
+          "dispositivo": "MBST Vol. I (Anexo I da Res. CONTRAN 973/2022), R-7"
+        },
+        {
+          "id": "a23-q77",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Em trechos extensos de ultrapassagem proibida, a placa R-7 pode ser repetida a intervalos de 250 m.",
+          "gabarito": "E",
+          "comentario": "Errado. O item trocou “500 m” por “250 m”; o correto é “500 m”. (MBST Vol. I (Anexo I da Res. CONTRAN 973/2022), R-7).",
+          "dispositivo": "MBST Vol. I (Anexo I da Res. CONTRAN 973/2022), R-7"
+        },
+        {
+          "id": "a23-q78",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O desrespeito ao sinal R-7 relativo a pontes, viadutos ou túneis deve ser enquadrado no art. 203, inciso III, do CTB.",
+          "gabarito": "C",
+          "comentario": "Certo. O desrespeito ao R-7 relativo a pontes, viadutos ou túneis é enquadrado no art. 203, III, do CTB (MBST Vol. I, R-7). O inciso I é para curvas, aclives e declives sem visibilidade suficiente, o IV é para parada em fila, e o V é para marcação de linha contínua.",
+          "dispositivo": "MBST Vol. I (Anexo I da Res. CONTRAN 973/2022), R-7"
+        },
+        {
+          "id": "a23-q79",
+          "tipo": "me",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O desrespeito ao sinal R-7 em local onde há marcação viária longitudinal de linha dupla contínua amarela deve ser enquadrado no art. 203 do CTB, inciso:",
+          "opcoes": [
+            "I.",
+            "II.",
+            "III.",
+            "IV.",
+            "V."
+          ],
+          "gabarito": "E",
+          "comentario": "Art. 203, V: onde houver marcação longitudinal de divisão de fluxos opostos do tipo linha dupla contínua ou simples contínua amarela.",
+          "dispositivo": "MBST Vol. I (Anexo I da Res. CONTRAN 973/2022), R-7"
+        },
+        {
+          "id": "a23-q80",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O sinal R-8a proíbe a mudança de faixa ou pista da direita para a esquerda, e o R-8b, da esquerda para a direita.",
+          "gabarito": "E",
+          "comentario": "Está invertido: R-8a é da esquerda para a direita; R-8b é da direita para a esquerda.",
+          "dispositivo": "MBST Vol. I (Anexo I da Res. CONTRAN 973/2022), R-8a e R-8b"
+        },
+        {
+          "id": "a23-q81",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O sinal R-8 reforça a sinalização vertical de proibição de transposição, representada pela linha de divisão de fluxos de mesmo sentido, contínua branca.",
+          "gabarito": "E",
+          "comentario": "Errado. O item trocou “sinalização horizontal” por “sinalização vertical”; o correto é “sinalização horizontal”. (MBST Vol. I (Anexo I da Res. CONTRAN 973/2022), R-8a e R-8b).",
+          "dispositivo": "MBST Vol. I (Anexo I da Res. CONTRAN 973/2022), R-8a e R-8b"
+        },
+        {
+          "id": "a23-q82",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O desrespeito aos sinais R-8a, R-8b, R-23 e R-27 caracteriza infração prevista no art. 185, inciso I, do CTB.",
+          "gabarito": "C",
+          "comentario": "Certo. O desrespeito aos sinais R-8a, R-8b (proibido mudar de faixa), R-23 (Conserve-se à direita) e R-27 (veículos de grande porte à direita) é infração do art. 185, I, do CTB (MBST Vol. I, R-8, R-23 e R-27). Todos tratam de manter-se na faixa correta.",
+          "dispositivo": "MBST Vol. I (Anexo I da Res. CONTRAN 973/2022), R-8, R-23 e R-27"
+        },
+        {
+          "id": "a23-q83",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O sinal R-23 (Conserve-se à direita) assinala a obrigatoriedade de manter-se à direita da pista, deixando livre a faixa da esquerda.",
+          "gabarito": "C",
+          "comentario": "Certo. O R-23 (Conserve-se à direita) assinala a obrigatoriedade de manter-se à direita da pista, deixando livre a faixa da esquerda (MBST Vol. I, R-23).",
+          "dispositivo": "MBST Vol. I (Anexo I da Res. CONTRAN 973/2022), R-23"
+        },
+        {
+          "id": "a23-q84",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O sinal R-27 destina-se a disciplinar a transposição e a ultrapassagem de ônibus, caminhões e veículos de grande porte, podendo ser usado em trechos de aclive com faixa de trânsito adicional.",
+          "gabarito": "C",
+          "comentario": "Certo. O R-27 disciplina a transposição e a ultrapassagem de ônibus, caminhões e veículos de grande porte, obrigando-os a circular pela(s) faixa(s) da direita, e pode ser usado em trechos de aclive com faixa adicional (MBST Vol. I, R-27).",
+          "dispositivo": "MBST Vol. I (Anexo I da Res. CONTRAN 973/2022), R-27"
+        },
+        {
+          "id": "a23-q85",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O desrespeito ao sinal R-7 é sempre enquadrado no art. 185, inciso I, do CTB.",
+          "gabarito": "E",
+          "comentario": "O R-7 é enquadrado no art. 203, no inciso conforme o local. O art. 185, I, é de R-8, R-23 e R-27.",
+          "dispositivo": "MBST Vol. I (Anexo I da Res. CONTRAN 973/2022), R-7"
+        },
+        {
+          "id": "a23-q86",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O sinal R-8a deve ser colocado no lado esquerdo da via ou pista, e o R-8b, no lado direito.",
+          "gabarito": "E",
+          "comentario": "Errado. A placa R-8a (proibido mudar de faixa da esquerda para a direita) fica do lado direito da via ou pista, e a R-8b (da direita para a esquerda) fica do lado esquerdo (MBST Vol. I, R-8). O item inverteu os lados.",
+          "dispositivo": "MBST Vol. I (Anexo I da Res. CONTRAN 973/2022), R-8a e R-8b"
+        },
+        {
+          "id": "a23-q87",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O sinal R-7 é utilizado para reforçar a linha de divisão de fluxos de mesmo sentido, contínua branca.",
+          "gabarito": "E",
+          "comentario": "O R-7 reforça a linha de divisão de fluxos opostos, contínua amarela. A linha contínua branca é reforçada pelo R-8.",
+          "dispositivo": "MBST Vol. I (Anexo I da Res. CONTRAN 973/2022), R-7 e R-8"
+        }
+      ],
+      "figuras": [
+        {
+          "src": "/conteudo/legislacao-transito/img/mbst1/p085_1.webp",
+          "legenda": "R-7, Proibido Ultrapassar.",
+          "alt": "R-7, Proibido Ultrapassar."
+        },
+        {
+          "src": "/conteudo/legislacao-transito/img/mbst1/p088_1.webp",
+          "legenda": "R-8a, Proibido Mudar de Faixa ou Pista de Trânsito da Esquerda para a Direita.",
+          "alt": "R-8a, Proibido Mudar de Faixa ou Pista de Trânsito da Esquerda para a Direita."
+        },
+        {
+          "src": "/conteudo/legislacao-transito/img/mbst1/p090_1.webp",
+          "legenda": "R-8b, Proibido Mudar de Faixa ou Pista de Trânsito da Direita para a Esquerda.",
+          "alt": "R-8b, Proibido Mudar de Faixa ou Pista de Trânsito da Direita para a Esquerda."
+        },
+        {
+          "src": "/conteudo/legislacao-transito/img/mbst1/p092_2.webp",
+          "legenda": "R-23, Conserve-se à Direita.",
+          "alt": "R-23, Conserve-se à Direita."
+        },
+        {
+          "src": "/conteudo/legislacao-transito/img/mbst1/p094_1.webp",
+          "legenda": "R-27, Ônibus, Caminhões e Veículos de Grande Porte, Mantenha-se à Direita.",
+          "alt": "R-27, Ônibus, Caminhões e Veículos de Grande Porte, Mantenha-se à Direita."
+        }
+      ]
+    },
+    {
+      "id": "a23-b7",
+      "titulo": "Restrições por espécie de veículo, circulação exclusiva e modos de operação (R-9 a R-13, R-32, R-34, R-37 a R-40, R-20 a R-22)",
+      "incidencia": "media",
+      "lei": {
+        "artigo": "MBST Vol. I (Anexo I da Res. CONTRAN 973/2022), itens 4.5.2 e 4.5.3",
+        "texto": "Subgrupo de restrições de trânsito por espécie e categoria de veículo. Contém os sinais que assinalam ao condutor as restrições de trânsito por espécie e categoria de veículo.\n\nR-9, Proibido trânsito de caminhões; R-10, Proibido trânsito de veículos automotores; R-11, Proibido trânsito de veículos de tração animal; R-13, Proibido trânsito de tratores e máquinas de obras; R-37, Proibido trânsito de motocicletas, motonetas e ciclomotores; R-38, Proibido trânsito de ônibus; R-40, Trânsito proibido a carros de mão. Enquadramento: o desrespeito a esses sinais caracteriza infração prevista no art. 187, inciso I, do CTB. Quando utilizado para regulamentar a proibição em determinada(s) faixa(s), deve vir acompanhado de informação complementar. O sinal R-10 pode ser utilizado associado a informação complementar “EXCETO...”, ou “PERMITIDO...” liberando o trânsito a determinada espécie ou categoria de veículo.\n\nR-12, Proibido trânsito de bicicletas. Assinala ao ciclista a proibição de transitar de bicicleta a partir do ponto sinalizado na área, via/pista ou faixa. Enquadramento: Art. 187, inciso I, quando se tratar de faixa/pista; Art. 255, quando se tratar de passeio.\n\nR-32, Circulação exclusiva de ônibus. Assinala ao condutor do veículo que a área, via/pista ou faixa(s) é de circulação exclusiva de ônibus. Enquadramento: Art. 184, inciso I, do CTB, quando se tratar de faixa/pista da direita; Art. 184, inciso II, do CTB, quando se tratar de faixa/pista da esquerda.\n\nR-39, Circulação exclusiva de caminhão. Enquadramento: Art. 184, inciso I, do CTB, quando se tratar de faixa/pista da direita; Art. 184, inciso II, do CTB, quando se tratar de faixa/pista da esquerda; Art. 187 do CTB, quando se tratar de áreas de circulação restrita.\n\nR-34, Circulação exclusiva de bicicletas. Assinala que a área, trecho de via/pista ou faixa(s) é de circulação exclusiva de bicicletas. Enquadramento: art. 193 do CTB.\n\nSubgrupo de modos de operação. R-20, Proibido acionar buzina ou sinal sonoro. Assinala ao condutor do veículo que é proibido acionar a buzina ou qualquer outro tipo de sinal sonoro, no local regulamentado. Enquadramento: art. 227, inciso IV, do CTB.\n\nR-21, Alfândega. Assinala ao condutor do veículo a presença de uma repartição alfandegária, onde a parada é obrigatória. O sinal R-21 deve ser antecedido de sinalização de advertência A-15 “Parada obrigatória”. Enquadramento: art. 208 do CTB.\n\nR-22, Uso obrigatório de corrente. Assinala ao condutor de veículos que a partir do ponto sinalizado é obrigatório o uso de correntes atreladas às rodas do veículo. Essa obrigação se refere ao par de rodas motrizes. O sinal R-22 deve ser utilizado em vias não pavimentadas onde ocorram dificuldades de passagem, como atoleiro, terreno encharcado, etc., e em regiões com ocorrência de neve. Enquadramento: art. 230, inciso IX, do CTB."
+      },
+      "explicacao": "**Restrições por espécie e categoria (subgrupo 5.2):** **R-9** caminhões; **R-10** veículos automotores; **R-11** veículos de tração animal; **R-12** bicicletas; **R-13** tratores e máquinas de obras; **R-37** motocicletas, motonetas e ciclomotores; **R-38** ônibus; **R-40** carros de mão. Todos **valem a partir do ponto onde estão** (alguns até o “Término” ou a característica física da via) e **podem ter horário, dia da semana e seta de controle de faixa**. **Para proibir só em determinada faixa, é obrigatória informação complementar.** O **R-10** pode ter **“EXCETO…”** ou **“PERMITIDO…”**.\n\n**Infração dessas proibições: art. 187, I, do CTB** (transitar em locais e horários não permitidos pela regulamentação, **para todos os tipos de veículos**: **média**). **Exceção do R-12:** em **faixa ou pista** é o **art. 187, I**; **em passeio** é o **art. 255** (conduzir bicicleta em passeio onde não é permitido).\n\n**Circulação exclusiva (R-32, R-34, R-39):** **R-32 ônibus; R-34 bicicletas; R-39 caminhão.** **R-32 e R-39:** o manual enquadra no **art. 184, I** (faixa ou pista da **direita**) ou **art. 184, II** (da **esquerda**); o **R-39** também no **art. 187** em **áreas de circulação restrita**. **R-34:** **art. 193** (transitar em ciclovias, calçadas etc.: **gravíssima, multa três vezes**). **Observação:** o **inciso III do art. 184** trata especificamente da faixa ou via de **trânsito exclusivo de transporte público coletivo**.\n\n**Modos de operação (5.3):**\n\n**R-20, proibido acionar buzina ou sinal sonoro:** usado onde o uso do solo exige **baixo ruído** (por exemplo, **área hospitalar**). **Infração: art. 227, IV** (usar buzina em locais e horários proibidos pela sinalização: **leve**).\n\n**R-21, alfândega:** **parada obrigatória** na repartição alfandegária, **antecedido do A-15**. **Infração: art. 208** (parada obrigatória: gravíssima).\n\n**R-22, uso obrigatório de corrente:** correntes **no par de rodas motrizes**, em **vias não pavimentadas** com atoleiro ou terreno encharcado e em **regiões com neve**; é acompanhado de **“Término”** no fim da obrigação. **Infração: art. 230, IX** (conduzir **sem equipamento obrigatório** ou com ele ineficiente).",
+      "resumo": [
+        "R-9 caminhões; R-10 automotores; R-11 tração animal; R-12 bicicletas; R-13 tratores e máquinas de obras; R-37 motos, motonetas e ciclomotores; R-38 ônibus; R-40 carros de mão.",
+        "Infração dessas proibições: art. 187, I; R-12 em passeio: art. 255.",
+        "Para proibir só em determinada faixa, é obrigatória informação complementar; R-10 pode ter “EXCETO” ou “PERMITIDO”.",
+        "R-32 (exclusiva de ônibus) e R-39 (exclusiva de caminhão): art. 184, I (faixa da direita) ou II (faixa da esquerda); R-39 também art. 187 em áreas de circulação restrita.",
+        "R-34 (exclusiva de bicicletas): art. 193.",
+        "R-20 (buzina): art. 227, IV. R-21 (alfândega): parada obrigatória, art. 208, antecedido do A-15.",
+        "R-22 (corrente): no par de rodas motrizes; vias não pavimentadas ou com neve; art. 230, IX."
+      ],
+      "macete": "Proibido por tipo de veículo (R-9, 10, 11, 12, 13, 37, 38, 40) → ART. 187, I. Bicicleta no PASSEIO → 255. Exclusivas: R-32/R-39 → 184; R-34 → 193. R-20 buzina → 227, IV. R-21 alfândega → 208 (PARA). R-22 corrente → 230, IX.",
+      "pegadinhas": [
+        "Dizer que a infração do R-9 é do art. 184 (R-9 proíbe caminhões e é art. 187, I; o art. 184 é de faixa exclusiva).",
+        "Dizer que o R-12 em passeio é art. 187, I (é o art. 255).",
+        "Dizer que o R-34 se enquadra no art. 184 (é o art. 193).",
+        "Dizer que o R-21 admite apenas redução de velocidade (a parada é obrigatória; art. 208).",
+        "Dizer que a corrente do R-22 vale para todas as rodas (é o par de rodas motrizes).",
+        "Dizer que o R-20 se enquadra no art. 229 ou 228 (é o art. 227, IV)."
+      ],
+      "questoes": [
+        {
+          "id": "a23-q88",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O desrespeito aos sinais R-9 (Proibido trânsito de caminhões), R-10, R-11, R-13, R-37, R-38 e R-40 caracteriza infração prevista no art. 187, inciso I, do CTB.",
+          "gabarito": "C",
+          "comentario": "Certo. O desrespeito aos sinais de restrição de trânsito por espécie e categoria de veículo (R-9 caminhões, R-10 automotores, R-11 tração animal, R-13 tratores e máquinas de obras, R-37 motocicletas e similares, R-38 ônibus e R-40 carros de mão) é infração do art. 187, I, do CTB (MBST Vol. I, item 4.5.2).",
+          "dispositivo": "MBST Vol. I (Anexo I da Res. CONTRAN 973/2022), 4.5.2"
+        },
+        {
+          "id": "a23-q89",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O desrespeito ao sinal R-12 (Proibido trânsito de bicicletas) caracteriza infração do art. 187, inciso I, do CTB quando se tratar de faixa ou pista, e do art. 255 quando se tratar de passeio.",
+          "gabarito": "C",
+          "comentario": "Certo. O desrespeito ao R-12 (Proibido trânsito de bicicletas) é infração do art. 187, I, do CTB quando se tratar de faixa ou pista, e do art. 255 quando se tratar de passeio (MBST Vol. I, R-12).",
+          "dispositivo": "MBST Vol. I (Anexo I da Res. CONTRAN 973/2022), R-12"
+        },
+        {
+          "id": "a23-q90",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O sinal R-10 pode ser utilizado associado à informação complementar “EXCETO...” ou “PERMITIDO...”, liberando o trânsito a determinada espécie ou categoria de veículo.",
+          "gabarito": "C",
+          "comentario": "Certo. O R-10 (Proibido trânsito de veículos automotores) pode vir associado a informação complementar “EXCETO...” ou “PERMITIDO...”, liberando o trânsito a determinada espécie ou categoria de veículo (MBST Vol. I, R-10).",
+          "dispositivo": "MBST Vol. I (Anexo I da Res. CONTRAN 973/2022), R-10"
+        },
+        {
+          "id": "a23-q91",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Quando um sinal de proibição por espécie de veículo é utilizado para regulamentar a restrição em determinada faixa, dispensa-se a informação complementar.",
+          "gabarito": "E",
+          "comentario": "Quando utilizado para determinada(s) faixa(s), deve vir acompanhado de informação complementar.",
+          "dispositivo": "MBST Vol. I (Anexo I da Res. CONTRAN 973/2022), 4.5.2"
+        },
+        {
+          "id": "a23-q92",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O sinal R-37 assinala a proibição de trânsito de motocicletas, motonetas e ciclomotores.",
+          "gabarito": "C",
+          "comentario": "Certo. O R-37 é o sinal de “Proibido trânsito de motocicletas, motonetas e ciclomotores” (MBST Vol. I, R-37). Não confundir com o R-9 (caminhões) e o R-38 (ônibus).",
+          "dispositivo": "MBST Vol. I (Anexo I da Res. CONTRAN 973/2022), R-37"
+        },
+        {
+          "id": "a23-q93",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O sinal R-38 proíbe o trânsito de caminhões, e o R-9 proíbe o trânsito de ônibus.",
+          "gabarito": "E",
+          "comentario": "Errado. O item inverteu os sinais: o R-9 proíbe o trânsito de caminhões, e o R-38 proíbe o trânsito de ônibus (MBST Vol. I, R-9 e R-38).",
+          "dispositivo": "MBST Vol. I (Anexo I da Res. CONTRAN 973/2022), R-9 e R-38"
+        },
+        {
+          "id": "a23-q94",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O sinal R-32 (Circulação exclusiva de ônibus) tem a infração enquadrada no art. 184, inciso I, do CTB quando se tratar de faixa ou pista da direita e no inciso II quando se tratar de faixa ou pista da esquerda.",
+          "gabarito": "C",
+          "comentario": "Certo. O desrespeito ao R-32 (Circulação exclusiva de ônibus) é infração do art. 184, I, do CTB quando se tratar de faixa ou pista da direita, e do art. 184, II, quando se tratar de faixa ou pista da esquerda (MBST Vol. I, R-32).",
+          "dispositivo": "MBST Vol. I (Anexo I da Res. CONTRAN 973/2022), R-32"
+        },
+        {
+          "id": "a23-q95",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O desrespeito ao sinal R-34 (Circulação exclusiva de bicicletas) caracteriza infração prevista no art. 193 do CTB.",
+          "gabarito": "C",
+          "comentario": "Certo. O desrespeito ao R-34 (Circulação exclusiva de bicicletas) é infração do art. 193 do CTB (MBST Vol. I, R-34).",
+          "dispositivo": "MBST Vol. I (Anexo I da Res. CONTRAN 973/2022), R-34"
+        },
+        {
+          "id": "a23-q96",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O sinal R-39 (Circulação exclusiva de caminhão) também pode ser enquadrado no art. 187 do CTB quando se tratar de áreas de circulação restrita.",
+          "gabarito": "C",
+          "comentario": "Certo. O R-39 (Circulação exclusiva de caminhão) é enquadrado no art. 184, I (faixa ou pista da direita) ou II (da esquerda), e também no art. 187 do CTB quando se tratar de áreas de circulação restrita (MBST Vol. I, R-39).",
+          "dispositivo": "MBST Vol. I (Anexo I da Res. CONTRAN 973/2022), R-39"
+        },
+        {
+          "id": "a23-q97",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O sinal R-20 assinala a proibição de acionar buzina ou qualquer sinal sonoro no local regulamentado, e seu desrespeito caracteriza infração do art. 227, inciso IV, do CTB.",
+          "gabarito": "C",
+          "comentario": "Certo. O R-20 assinala a proibição de acionar buzina ou qualquer outro sinal sonoro no local regulamentado, e seu desrespeito é infração do art. 227, IV, do CTB (MBST Vol. I, R-20).",
+          "dispositivo": "MBST Vol. I (Anexo I da Res. CONTRAN 973/2022), R-20"
+        },
+        {
+          "id": "a23-q98",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O sinal R-21 (Alfândega) assinala a presença de repartição alfandegária onde a parada é facultativa, e deve ser antecedido do sinal de advertência A-15 (Parada obrigatória).",
+          "gabarito": "E",
+          "comentario": "Errado. O item trocou “obrigatória” por “facultativa”; o correto é “obrigatória”. (MBST Vol. I (Anexo I da Res. CONTRAN 973/2022), R-21).",
+          "dispositivo": "MBST Vol. I (Anexo I da Res. CONTRAN 973/2022), R-21"
+        },
+        {
+          "id": "a23-q99",
+          "tipo": "me",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O desrespeito ao sinal R-21 (Alfândega) caracteriza infração prevista no art.:",
+          "opcoes": [
+            "181 do CTB.",
+            "187 do CTB.",
+            "208 do CTB.",
+            "215 do CTB.",
+            "230 do CTB."
+          ],
+          "gabarito": "C",
+          "comentario": "Enquadramento do R-21: art. 208, o mesmo da parada obrigatória.",
+          "dispositivo": "MBST Vol. I (Anexo I da Res. CONTRAN 973/2022), R-21"
+        },
+        {
+          "id": "a23-q100",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O sinal R-22 (Uso obrigatório de corrente) refere-se ao uso de correntes nas quatro rodas do veículo e seu desrespeito caracteriza infração do art. 230, inciso IX, do CTB.",
+          "gabarito": "E",
+          "comentario": "A obrigação refere-se ao par de rodas motrizes. O enquadramento (art. 230, IX) está correto.",
+          "dispositivo": "MBST Vol. I (Anexo I da Res. CONTRAN 973/2022), R-22"
+        },
+        {
+          "id": "a23-q101",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O sinal R-22 deve ser utilizado em vias não pavimentadas onde ocorram dificuldades de passagem, como atoleiro ou terreno encharcado, e em regiões com ocorrência de neve.",
+          "gabarito": "C",
+          "comentario": "Certo. O R-22 (Uso obrigatório de corrente) deve ser usado em vias não pavimentadas onde ocorram dificuldades de passagem, como atoleiro ou terreno encharcado, e em regiões com ocorrência de neve (MBST Vol. I, R-22). A obrigação refere-se ao par de rodas motrizes, e o enquadramento é o art. 230, IX.",
+          "dispositivo": "MBST Vol. I (Anexo I da Res. CONTRAN 973/2022), R-22"
+        },
+        {
+          "id": "a23-q102",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O desrespeito ao sinal R-9 (Proibido trânsito de caminhões) caracteriza infração do art. 184 do CTB.",
+          "gabarito": "E",
+          "comentario": "Errado. O desrespeito ao R-9 (Proibido trânsito de caminhões) é infração do art. 187, I, do CTB, e não do art. 184 (MBST Vol. I, R-9). O art. 184 é o das faixas de circulação exclusiva (R-32 e R-39).",
+          "dispositivo": "MBST Vol. I (Anexo I da Res. CONTRAN 973/2022), R-9"
+        },
+        {
+          "id": "a23-q103",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O desrespeito ao sinal R-34 (Circulação exclusiva de bicicletas) caracteriza infração do art. 184, inciso I, do CTB.",
+          "gabarito": "E",
+          "comentario": "Errado. O desrespeito ao R-34 (Circulação exclusiva de bicicletas) é infração do art. 193 do CTB, e não do art. 184, I (MBST Vol. I, R-34). O art. 184 é o das faixas exclusivas de ônibus e de caminhão.",
+          "dispositivo": "MBST Vol. I (Anexo I da Res. CONTRAN 973/2022), R-34",
+          "soSimulado": true
+        },
+        {
+          "id": "a23-q104",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O desrespeito ao sinal R-12 (Proibido trânsito de bicicletas) em passeio é enquadrado no art. 187, inciso I, do CTB.",
+          "gabarito": "E",
+          "comentario": "Em passeio, o enquadramento é o art. 255. O art. 187, I, vale para faixa ou pista.",
+          "dispositivo": "MBST Vol. I (Anexo I da Res. CONTRAN 973/2022), R-12",
+          "soSimulado": true
+        }
+      ],
+      "figuras": [
+        {
+          "src": "/conteudo/legislacao-transito/img/mbst1/p097_1.webp",
+          "legenda": "R-9, Proibido Trânsito de Caminhões.",
+          "alt": "R-9, Proibido Trânsito de Caminhões."
+        },
+        {
+          "src": "/conteudo/legislacao-transito/img/mbst1/p099_1.webp",
+          "legenda": "R-10, Proibido Trânsito de Veículos Automotores.",
+          "alt": "R-10, Proibido Trânsito de Veículos Automotores."
+        },
+        {
+          "src": "/conteudo/legislacao-transito/img/mbst1/p101_1.webp",
+          "legenda": "R-11, Proibido Trânsito de Veículos de Tração Animal.",
+          "alt": "R-11, Proibido Trânsito de Veículos de Tração Animal."
+        },
+        {
+          "src": "/conteudo/legislacao-transito/img/mbst1/p103_1.webp",
+          "legenda": "R-12, Proibido Trânsito de Bicicletas.",
+          "alt": "R-12, Proibido Trânsito de Bicicletas."
+        },
+        {
+          "src": "/conteudo/legislacao-transito/img/mbst1/p107_1.webp",
+          "legenda": "R-32, Circulação Exclusiva de Ônibus.",
+          "alt": "R-32, Circulação Exclusiva de Ônibus."
+        },
+        {
+          "src": "/conteudo/legislacao-transito/img/mbst1/p109_1.webp",
+          "legenda": "R-34, Circulação Exclusiva de Bicicletas.",
+          "alt": "R-34, Circulação Exclusiva de Bicicletas."
+        },
+        {
+          "src": "/conteudo/legislacao-transito/img/mbst1/p111_1.webp",
+          "legenda": "R-37, Proibido Trânsito de Motocicletas, Motonetas e Ciclomotores.",
+          "alt": "R-37, Proibido Trânsito de Motocicletas, Motonetas e Ciclomotores."
+        },
+        {
+          "src": "/conteudo/legislacao-transito/img/mbst1/p113_1.webp",
+          "legenda": "R-38, Proibido Trânsito de Ônibus.",
+          "alt": "R-38, Proibido Trânsito de Ônibus."
+        },
+        {
+          "src": "/conteudo/legislacao-transito/img/mbst1/p115_1.webp",
+          "legenda": "R-39, Circulação Exclusiva de Caminhão.",
+          "alt": "R-39, Circulação Exclusiva de Caminhão."
+        },
+        {
+          "src": "/conteudo/legislacao-transito/img/mbst1/p117_1.webp",
+          "legenda": "R-40, Trânsito Proibido a Carros de Mão.",
+          "alt": "R-40, Trânsito Proibido a Carros de Mão."
+        },
+        {
+          "src": "/conteudo/legislacao-transito/img/mbst1/p118_1.webp",
+          "legenda": "R-20, Proibido Acionar Buzina ou Sinal Sonoro.",
+          "alt": "R-20, Proibido Acionar Buzina ou Sinal Sonoro."
+        },
+        {
+          "src": "/conteudo/legislacao-transito/img/mbst1/p119_1.webp",
+          "legenda": "R-21, Alfândega.",
+          "alt": "R-21, Alfândega."
+        },
+        {
+          "src": "/conteudo/legislacao-transito/img/mbst1/p120_1.webp",
+          "legenda": "R-22, Uso Obrigatório de Corrente.",
+          "alt": "R-22, Uso Obrigatório de Corrente."
+        }
+      ]
+    },
+    {
+      "id": "a23-b8",
+      "titulo": "Controle das características dos veículos: R-14 a R-18 (peso, altura, largura, peso por eixo e comprimento)",
+      "incidencia": "media",
+      "lei": {
+        "artigo": "MBST Vol. I (Anexo I da Res. CONTRAN 973/2022), item 4.4 (Controle das Características dos Veículos que Transitam na Via)",
+        "texto": "Este grupo de sinais destina-se a regulamentar e controlar os veículos que transitam na via, garantindo as condições de segurança e de fluidez do trânsito. Refere-se ao grupo de sinais que restringe o trânsito de veículos com características determinadas por limitação da área, via/pista ou faixa específica. As limitações de peso, largura, altura, comprimento, e peso por eixo devem ser estabelecidos por estudos de engenharia.\n\nR-14, Peso bruto total máximo permitido. Regulamenta o peso bruto total máximo permitido a um veículo para transitar na área, via/pista ou faixa. O sinal R-14 deve ser antecedido pelo sinal de advertência A-46 “Peso Bruto Total Limitado”. Enquadramento: art. 231, inciso V, do CTB.\n\nR-15, Altura máxima permitida. Regulamenta a altura máxima permitida a um veículo para transitar na área, via/pista ou faixa. Deve-se adotar uma margem de segurança ao estabelecer a altura máxima permitida para os veículos. A medida indicada deve apresentar apenas uma casa decimal. O sinal R-15 deve ser antecedido pelo sinal de advertência A-37 “Altura limitada”. Enquadramento: art. 231, inciso IV, do CTB.\n\nR-16, Largura máxima permitida. Regulamenta a largura máxima permitida do veículo para transitar na área ou via/pista. Deve-se adotar uma margem de segurança ao estabelecer a largura máxima permitida para os veículos. A medida indicada deve apresentar apenas uma casa decimal. O sinal R-16 deve ser antecedido pelo sinal de advertência A-38 “Largura limitada”. Enquadramento: art. 231, inciso IV, do CTB.\n\nR-17, Peso máximo permitido por eixo. Regulamenta o peso máximo permitido por eixo do veículo para transitar na área, via/pista ou faixa. O sinal R-17 deve ser antecedido pelo sinal de advertência A-47 “Peso limitado por eixo”. Enquadramento: art. 231, inciso V, do CTB.\n\nR-18, Comprimento máximo permitido. Regulamenta o comprimento máximo permitido do veículo ou combinação de veículo para transitar na área, via/pista. O sinal R-18 deve ser utilizado para proibir o trânsito de veículos cujo comprimento total acima do indicado é incompatível com as condições geométricas da via ou do local, em geral curvas verticais ou horizontais acentuadas. O sinal R-18 deve ser antecedido pelo sinal de advertência A-48 “Comprimento limitado”. Enquadramento: art. 231, inciso IV, do CTB.\n\nCada um desses sinais deve vir antecedido de sinalização de advertência informando sobre a restrição à frente e/ou placa de orientação indicando rotas alternativas, podendo vir acompanhado de mensagem complementar tal como: “SAÍDA A m”, “SAÍDA →”, “ÚLTIMA SAÍDA”, “ÚLTIMA SAÍDA A m”, “ÚLTIMA SAÍDA →”."
+      },
+      "explicacao": "**Ideia do grupo:** sinais que **restringem o trânsito de veículos com certas características** (peso, altura, largura, comprimento). **Os limites são definidos por estudos de engenharia.**\n\n**R-14, peso bruto total máximo permitido:** proíbe veículo com **PBT acima do indicado** (estrutura da via ou **obra de arte** não suporta). Antecedido do **A-46**. **Infração: art. 231, V** (excesso de peso: **média**, multa mais um valor por **200 kg ou fração** de excesso).\n\n**R-15, altura máxima permitida:** proíbe veículo **mais alto** que o indicado (obras, pontes, viadutos, túneis, passarelas). **Adota-se margem de segurança** e a medida tem **uma casa decimal**. Antecedido do **A-37**. **Infração: art. 231, IV** (dimensões **ou da carga** acima dos limites legais ou **da sinalização**, sem autorização: **grave**, com **retenção para regularização**).\n\n**R-16, largura máxima permitida:** **margem de segurança** e **uma casa decimal**; antecedido do **A-38**; **art. 231, IV**.\n\n**R-17, peso máximo permitido por eixo:** limite de **peso por eixo**; antecedido do **A-47**; **art. 231, V**.\n\n**R-18, comprimento máximo permitido:** do **veículo ou da combinação de veículos**, por causa de **curvas verticais ou horizontais acentuadas**; antecedido do **A-48**; **art. 231, IV**.\n\n**Regra de memória das placas de advertência que antecedem:** **A-46 (PBT), A-37 (altura), A-38 (largura), A-47 (peso por eixo), A-48 (comprimento)**. Podem trazer mensagem complementar **“SAÍDA A m”, “ÚLTIMA SAÍDA”** etc., para o condutor **sair da rota**.\n\n**Resumo dos artigos:** **peso (R-14 e R-17) → 231, V**; **dimensões (R-15, R-16 e R-18) → 231, IV.** Você viu o art. 231 e os limites de peso e dimensões nas **Aulas 12 e 19**.",
+      "resumo": [
+        "Limites de peso, largura, altura, comprimento e peso por eixo são definidos por estudos de engenharia.",
+        "R-14 PBT máximo (antecedido do A-46); R-17 peso por eixo (A-47): art. 231, V.",
+        "R-15 altura (A-37); R-16 largura (A-38); R-18 comprimento (A-48): art. 231, IV.",
+        "Altura e largura: adotar margem de segurança e indicar a medida com uma casa decimal.",
+        "R-18 é usado por causa de curvas verticais ou horizontais acentuadas.",
+        "Antes de cada sinal, sinalização de advertência e/ou placa de rota alternativa, com mensagens como “SAÍDA A m” e “ÚLTIMA SAÍDA”."
+      ],
+      "macete": "Peso (R-14 PBT, R-17 eixo) → 231, V. Medidas (R-15 altura, R-16 largura, R-18 comprimento) → 231, IV. Advertências: A-46 PBT, A-37 altura, A-38 largura, A-47 eixo, A-48 comprimento. Altura e largura: UMA casa decimal.",
+      "pegadinhas": [
+        "Dizer que R-15, R-16 e R-18 se enquadram no art. 231, V (é o art. 231, IV; o inciso V é de excesso de peso).",
+        "Dizer que o R-17 é de peso bruto total (é peso por eixo; o PBT é o R-14).",
+        "Dizer que a altura do R-15 é indicada com duas casas decimais (apenas uma).",
+        "Trocar as advertências: A-37 é altura; A-38 é largura; A-46 é PBT; A-47 é peso por eixo; A-48 é comprimento.",
+        "Dizer que o R-18 trata de largura da carga (é comprimento do veículo ou da combinação)."
+      ],
+      "questoes": [
+        {
+          "id": "a23-q105",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Os limites de peso, largura, altura, comprimento e peso por eixo a serem regulamentados devem ser estabelecidos por estudos de engenharia.",
+          "gabarito": "C",
+          "comentario": "Certo. Os limites de peso, largura, altura, comprimento e peso por eixo devem ser estabelecidos por estudos de engenharia (MBST Vol. I, item 4.4). A restrição não nasce de decisão arbitrária.",
+          "dispositivo": "MBST Vol. I (Anexo I da Res. CONTRAN 973/2022), 4.4"
+        },
+        {
+          "id": "a23-q106",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O sinal R-14 regulamenta o peso bruto total máximo permitido ao veículo para transitar na área, via ou faixa, e deve ser antecedido do sinal de advertência A-46.",
+          "gabarito": "C",
+          "comentario": "Certo. O R-14 regulamenta o peso bruto total máximo permitido ao veículo para transitar na área, via ou faixa, e deve ser antecedido pelo sinal de advertência A-46 (Peso Bruto Total Limitado) (MBST Vol. I, R-14).",
+          "dispositivo": "MBST Vol. I (Anexo I da Res. CONTRAN 973/2022), R-14"
+        },
+        {
+          "id": "a23-q107",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O desrespeito aos sinais R-14 (peso bruto total) e R-17 (peso por eixo) caracteriza infração prevista no art. 231, inciso V, do CTB.",
+          "gabarito": "C",
+          "comentario": "Certo. O desrespeito ao R-14 (peso bruto total) e ao R-17 (peso por eixo) é infração do art. 231, V, do CTB (MBST Vol. I, R-14 e R-17). Os sinais de peso levam ao inciso V, e os de dimensão (altura, largura e comprimento), ao inciso IV.",
+          "dispositivo": "MBST Vol. I (Anexo I da Res. CONTRAN 973/2022), R-14 e R-17"
+        },
+        {
+          "id": "a23-q108",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O desrespeito aos sinais R-15 (altura), R-16 (largura) e R-18 (comprimento) caracteriza infração prevista no art. 231, inciso IV, do CTB.",
+          "gabarito": "C",
+          "comentario": "Certo. O desrespeito ao R-15 (altura), ao R-16 (largura) e ao R-18 (comprimento) é infração do art. 231, IV, do CTB (MBST Vol. I, R-15, R-16 e R-18).",
+          "dispositivo": "MBST Vol. I (Anexo I da Res. CONTRAN 973/2022), R-15, R-16 e R-18"
+        },
+        {
+          "id": "a23-q109",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O sinal R-15 deve ser antecedido pelo sinal de advertência A-37 (Altura limitada), e o R-16, pelo A-38 (Largura limitada).",
+          "gabarito": "C",
+          "comentario": "Certo. O R-15 (Altura máxima permitida) deve ser antecedido do A-37 (Altura limitada), e o R-16 (Largura máxima permitida), do A-38 (Largura limitada) (MBST Vol. I, R-15 e R-16). Cada sinal de restrição tem o de advertência que o antecede.",
+          "dispositivo": "MBST Vol. I (Anexo I da Res. CONTRAN 973/2022), R-15 e R-16"
+        },
+        {
+          "id": "a23-q110",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "No sinal R-15, a medida indicada deve apresentar duas casas decimais, para maior precisão.",
+          "gabarito": "E",
+          "comentario": "Errado. No R-15, a medida indicada deve apresentar apenas uma casa decimal, e não duas (MBST Vol. I, R-15). A mesma regra vale para o R-16 (largura máxima).",
+          "dispositivo": "MBST Vol. I (Anexo I da Res. CONTRAN 973/2022), R-15"
+        },
+        {
+          "id": "a23-q111",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Ao estabelecer a altura máxima do R-15 e a largura máxima do R-16, deve-se adotar uma margem de segurança.",
+          "gabarito": "C",
+          "comentario": "Certo. Ao estabelecer a altura máxima do R-15 e a largura máxima do R-16, deve-se adotar uma margem de segurança (MBST Vol. I, R-15 e R-16).",
+          "dispositivo": "MBST Vol. I (Anexo I da Res. CONTRAN 973/2022), R-15 e R-16"
+        },
+        {
+          "id": "a23-q112",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O sinal R-17 regulamenta o peso bruto total máximo do veículo e é antecedido do sinal A-46.",
+          "gabarito": "E",
+          "comentario": "O R-17 regulamenta o peso máximo por eixo e é antecedido do A-47 (Peso limitado por eixo).",
+          "dispositivo": "MBST Vol. I (Anexo I da Res. CONTRAN 973/2022), R-17"
+        },
+        {
+          "id": "a23-q113",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O sinal R-18 (Comprimento máximo permitido) é utilizado, em geral, por causa de curvas verticais ou horizontais acentuadas, e deve ser antecedido do A-48 (Comprimento limitado).",
+          "gabarito": "C",
+          "comentario": "Certo. O R-18 (Comprimento máximo permitido) é usado para proibir o trânsito de veículos de comprimento total incompatível com a geometria da via, em geral curvas verticais ou horizontais acentuadas, e deve ser antecedido do A-48 (Comprimento limitado) (MBST Vol. I, R-18).",
+          "dispositivo": "MBST Vol. I (Anexo I da Res. CONTRAN 973/2022), R-18"
+        },
+        {
+          "id": "a23-q114",
+          "tipo": "me",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O sinal R-16 regulamenta a:",
+          "opcoes": [
+            "altura máxima permitida.",
+            "largura máxima permitida.",
+            "peso máximo por eixo.",
+            "comprimento máximo permitido.",
+            "peso bruto total máximo permitido."
+          ],
+          "gabarito": "B",
+          "comentario": "R-14 PBT; R-15 altura; R-16 largura; R-17 peso por eixo; R-18 comprimento.",
+          "dispositivo": "MBST Vol. I (Anexo I da Res. CONTRAN 973/2022), R-16"
+        },
+        {
+          "id": "a23-q115",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Os sinais desse grupo podem vir acompanhados de mensagem complementar como “ÚLTIMA SAÍDA” ou “SAÍDA A m”, indicando ao condutor onde sair da rota restrita.",
+          "gabarito": "C",
+          "comentario": "Certo. Os sinais de R-14 a R-18 devem vir antecedidos de advertência sobre a restrição e/ou de placa de orientação com rotas alternativas, e podem vir com mensagens complementares como “SAÍDA A m”, “ÚLTIMA SAÍDA” e “ÚLTIMA SAÍDA A m” (MBST Vol. I, R-14 a R-18).",
+          "dispositivo": "MBST Vol. I (Anexo I da Res. CONTRAN 973/2022), R-14 a R-18"
+        },
+        {
+          "id": "a23-q116",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O desrespeito ao sinal R-15 (Altura máxima permitida) caracteriza infração do art. 231, inciso V, do CTB.",
+          "gabarito": "E",
+          "comentario": "O R-15 é enquadrado no art. 231, inciso IV. O inciso V é de excesso de peso (R-14 e R-17).",
+          "dispositivo": "MBST Vol. I (Anexo I da Res. CONTRAN 973/2022), R-15"
+        },
+        {
+          "id": "a23-q117",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O sinal R-18 (Comprimento máximo permitido) deve ser antecedido pelo sinal de advertência A-47.",
+          "gabarito": "E",
+          "comentario": "O R-18 é antecedido do A-48 (Comprimento limitado). O A-47 é de peso limitado por eixo.",
+          "dispositivo": "MBST Vol. I (Anexo I da Res. CONTRAN 973/2022), R-18"
+        }
+      ],
+      "figuras": [
+        {
+          "src": "/conteudo/legislacao-transito/img/mbst1/p121_1.webp",
+          "legenda": "R-14, Peso Bruto Total Máximo Permitido.",
+          "alt": "R-14, Peso Bruto Total Máximo Permitido."
+        },
+        {
+          "src": "/conteudo/legislacao-transito/img/mbst1/p123_1.webp",
+          "legenda": "R-15, Altura Máxima Permitida.",
+          "alt": "R-15, Altura Máxima Permitida."
+        },
+        {
+          "src": "/conteudo/legislacao-transito/img/mbst1/p125_1.webp",
+          "legenda": "R-16, Largura Máxima Permitida.",
+          "alt": "R-16, Largura Máxima Permitida."
+        },
+        {
+          "src": "/conteudo/legislacao-transito/img/mbst1/p127_3.webp",
+          "legenda": "R-17, Peso Máximo Permitido por Eixo.",
+          "alt": "R-17, Peso Máximo Permitido por Eixo."
+        },
+        {
+          "src": "/conteudo/legislacao-transito/img/mbst1/p129_2.webp",
+          "legenda": "R-18, Comprimento Máximo Permitido.",
+          "alt": "R-18, Comprimento Máximo Permitido."
+        }
+      ]
+    },
+    {
+      "id": "a23-b9",
+      "titulo": "Estacionamento (R-6a, R-6b, R-6c) e trânsito de pedestres e ciclistas (R-29 a R-31, R-35 e R-36)",
+      "incidencia": "alta",
+      "lei": {
+        "artigo": "MBST Vol. I (Anexo I da Res. CONTRAN 973/2022), itens 4.5 (Estacionamento) e 4.6 (Pedestres e Ciclistas)",
+        "texto": "R-6a, Proibido estacionar. Assinala ao condutor que é proibido o estacionamento de veículos. Pode vir acompanhado de informação complementar, tal como espécie e categoria de veículo, horário, dia da semana, permissão para carga e descarga, delimitação de determinado trecho de via/pista, “Início”, “Término”, ”Na Linha Amarela”. Quando o sinal R-6a não se aplicar por todo período de 24h, deve vir acompanhado de horário de restrição. O sinal R-6a tem validade ao longo da face de quadra ou do trecho sinalizado, antes e após a placa que contém o sinal. Enquadramento: art. 181, inciso XVIII, do CTB.\n\nR-6b, Estacionamento regulamentado. Assinala ao condutor que é permitido o estacionamento de veículos. Deve ser utilizado para regulamentar as condições específicas de estacionamento de veículos, através de informação complementar, e para permitir o estacionamento em locais que têm, como regra geral, a proibição de estacionamento e/ou parada, nos seguintes casos: viadutos e pontes; ao lado de canteiros centrais, gramados ou jardins públicos; acostamentos; área de cruzamento: interseção em T, entroncamento e confluências. Pode vir acompanhada de informação complementar tal como “Início”, “Término” e “Na Linha Branca”. Enquadramento: art. 181, inciso XVII, do CTB.\n\nR-6c, Proibido parar e estacionar. Assinala ao condutor que é proibido a parada e estacionamento de veículos. Deve ser utilizado em locais onde, por motivos de segurança e/ou fluidez do tráfego, é necessário que se impeça a parada e o estacionamento de veículos, como por exemplo: vias de trânsito rápido; aproximação de interseções críticas; vias com problemas de capacidade; curvas verticais e/ou horizontais acentuadas; limitações físicas da via. Enquadramento: Art. 181, inciso XIX, do CTB, se a infração for relativa a estacionamento; Art. 182, inciso X, do CTB, se a infração for relativa a parada.\n\nEm vias rurais, o R-6a deve ser colocado conforme critérios de visibilidade, respeitando-se uma distância mínima entre placas de 100,0 m.\n\nR-29, Proibido trânsito de pedestres. Assinala ao pedestre a proibição de transitar na via ou área com restrição. Enquadramento: art. 254, inciso VI, do CTB.\n\nR-30, Pedestre, ande pela esquerda. Assinala ao pedestre a obrigatoriedade de andar pelo lado esquerdo da área ou via. R-31, Pedestre, ande pela direita. Assinala ao pedestre a obrigatoriedade de andar pelo lado direito da área ou via. Devem ser utilizados para ordenar o fluxo de pedestres em locais que apresentem problemas de segurança ao trânsito destes tais como: inexistência ou insuficiência de calçada em vias, pontes, viadutos ou túneis; em situações de obras e obstáculos; em eventos especiais. Enquadramento: art. 254, inciso VI, do CTB.\n\nR-35a, Ciclista, transite à esquerda. R-35b, Ciclista, transite à direita. Assinalam ao ciclista a obrigatoriedade de transitar pelo lado esquerdo (ou direito) da área, via/pista. Enquadramento: art. 187, inciso I, do CTB.\n\nR-36a, Ciclistas à esquerda, pedestres à direita. R-36b, Pedestres à esquerda, ciclistas à direita. Regulamentam o lado da circulação de ciclistas e pedestres na faixa, via/pista ou passeio. Enquadramento: Art. 187, inciso I, do CTB, quando a bicicleta transitar na pista em local e horário(s) não permitido(s); Art. 254, inciso VI, do CTB, quando praticado por pedestres; Art. 255 do CTB, quando conduzir bicicleta em passeios onde não seja permitido pela sinalização."
+      },
+      "explicacao": "**Estacionamento (grupo 7), as três placas:**\n\n**R-6a, Proibido estacionar:** proíbe **estacionar** (ele **não proíbe a parada**; quem proíbe parar e estacionar é o R-6c). Complementos: **espécie e categoria, horário, dia da semana, carga e descarga, trecho, “Início”, “Término”, “Na Linha Amarela”**. Se **não vale 24 horas**, **tem de trazer o horário**. **Infração: art. 181, XVIII** (**média**).\n\n**R-6b, Estacionamento regulamentado:** **permite** estacionar, **com condições** (categoria, carga e descarga, tempo, forma de cobrança, posição na via, motos, bicicletas, pessoa com deficiência). **Também libera o estacionamento** onde a regra geral é proibir: **viadutos e pontes**, **ao lado de canteiros e jardins**, **acostamentos** e **áreas de cruzamento**. Complemento **“Na Linha Branca”**. **Infração: art. 181, XVII** (estacionar **em desacordo com as condições** regulamentadas: **grave**).\n\n**R-6c, Proibido parar e estacionar:** proíbe **parar e estacionar**, em **vias de trânsito rápido**, **aproximação de interseções críticas**, vias com problemas de capacidade, **curvas acentuadas** e limitações físicas. **Infração:** **art. 181, XIX** (**estacionar**: **grave**) ou **art. 182, X** (**parar**: **média**).\n\n**Validade:** as três valem **ao longo da face de quadra ou do trecho sinalizado, antes e depois da placa**. Em **vias rurais**, o R-6a respeita **distância mínima de 100 m** entre placas. Marca no meio-fio: **linha amarela contínua** reforça **R-6a e R-6c**; **linha branca** (contínua ou tracejada) reforça **R-6b**.\n\n**Pedestres:** **R-29** proíbe o trânsito de pedestres; **R-30** (ande pela **esquerda**) e **R-31** (ande pela **direita**) ordenam o fluxo onde **falta ou é insuficiente a calçada**, em **obras e obstáculos** e em **eventos especiais**. **Infração: art. 254, VI** (desobedecer à **sinalização específica**: **leve**, multa de **50%** da leve).\n\n**Ciclistas:** **R-35a** (transite à **esquerda**) e **R-35b** (à **direita**): **art. 187, I.** **R-36a** (ciclistas à esquerda, pedestres à direita) e **R-36b** (pedestres à esquerda, ciclistas à direita): **ciclista na pista em local ou horário não permitido: art. 187, I**; **pedestre: art. 254, VI**; **bicicleta em passeio onde não é permitido: art. 255** (média).",
+      "resumo": [
+        "R-6a proíbe estacionar (art. 181, XVIII); R-6b regulamenta ou permite estacionar (art. 181, XVII); R-6c proíbe parar e estacionar (art. 181, XIX para estacionar; art. 182, X para parar).",
+        "R-6a e R-6c: se não valem 24 horas, trazem o horário; linha amarela contínua reforça; “Na Linha Amarela”.",
+        "R-6b pode liberar estacionamento em viadutos, pontes, ao lado de canteiros e jardins, acostamentos e áreas de cruzamento; “Na Linha Branca”.",
+        "Estacionamento: validade ao longo da face de quadra ou do trecho, antes e após a placa; vias rurais: R-6a com mínimo de 100 m entre placas.",
+        "R-29 (proíbe pedestres), R-30 (ande pela esquerda), R-31 (ande pela direita): art. 254, VI.",
+        "R-35a e R-35b (ciclista à esquerda ou à direita): art. 187, I.",
+        "R-36a e R-36b: ciclista na pista, art. 187, I; pedestre, art. 254, VI; bicicleta em passeio proibido, art. 255."
+      ],
+      "macete": "R-6a (estacionar) = 181, XVIII (média). R-6b (regulamentado) = 181, XVII (grave). R-6c = 181, XIX (grave) para ESTACIONAR e 182, X (média) para PARAR. Pedestre desobedecendo placa = 254, VI. Ciclista na pista fora de local/horário = 187, I; bicicleta no passeio proibido = 255.",
+      "pegadinhas": [
+        "Trocar os incisos do art. 181: XVII é R-6b, XVIII é R-6a e XIX é R-6c.",
+        "Dizer que o R-6a proíbe também a parada (proíbe só o estacionamento; o R-6c proíbe parar e estacionar).",
+        "Dizer que o R-6b só serve para proibir (assinala que é permitido estacionar, com condições).",
+        "Dizer que o R-6c, quando o condutor para, é do art. 181, XIX (parar é art. 182, X; estacionar é art. 181, XIX).",
+        "Dizer que o pedestre que desobedece ao R-29 comete infração do art. 255 (é o art. 254, VI).",
+        "Dizer que o R-6a não precisa de horário mesmo quando não vale 24 h (deve vir com o horário de restrição)."
+      ],
+      "questoes": [
+        {
+          "id": "a23-q118",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O sinal R-6a (Proibido estacionar) tem seu desrespeito enquadrado no art. 181, inciso XVIII, do CTB.",
+          "gabarito": "C",
+          "comentario": "Certo. O desrespeito ao R-6a (Proibido estacionar) é infração do art. 181, XVIII, do CTB (MBST Vol. I, R-6a). Se a restrição não vale por 24 horas, a placa traz o horário.",
+          "dispositivo": "MBST Vol. I (Anexo I da Res. CONTRAN 973/2022), R-6a"
+        },
+        {
+          "id": "a23-q119",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O desrespeito ao sinal R-6b (Estacionamento regulamentado) caracteriza infração prevista no art. 181, inciso XVII, do CTB.",
+          "gabarito": "C",
+          "comentario": "Certo. O desrespeito ao R-6b (Estacionamento regulamentado) é infração do art. 181, XVII, do CTB (MBST Vol. I, R-6b). O R-6b é a placa que permite estacionar, mas sob condições.",
+          "dispositivo": "MBST Vol. I (Anexo I da Res. CONTRAN 973/2022), R-6b"
+        },
+        {
+          "id": "a23-q120",
+          "tipo": "me",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Estacionar em local proibido pelo sinal R-6c (Proibido parar e estacionar) caracteriza infração do art. 181 do CTB, inciso:",
+          "opcoes": [
+            "XVI.",
+            "XVII.",
+            "XVIII.",
+            "XIX.",
+            "XX."
+          ],
+          "gabarito": "D",
+          "comentario": "Art. 181, XIX (grave). Se a infração for de parada, é o art. 182, X.",
+          "dispositivo": "MBST Vol. I (Anexo I da Res. CONTRAN 973/2022), R-6c"
+        },
+        {
+          "id": "a23-q121",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Se a infração ao sinal R-6c for relativa a parada, o enquadramento é o art. 182, inciso X, do CTB.",
+          "gabarito": "C",
+          "comentario": "Certo. Para o R-6c (Proibido parar e estacionar), o enquadramento é o art. 181, XIX, se a infração for relativa a estacionamento, e o art. 182, X, se for relativa a parada (MBST Vol. I, R-6c).",
+          "dispositivo": "MBST Vol. I (Anexo I da Res. CONTRAN 973/2022), R-6c"
+        },
+        {
+          "id": "a23-q122",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O sinal R-6a proíbe a parada e o estacionamento de veículos.",
+          "gabarito": "E",
+          "comentario": "O R-6a proíbe o estacionamento. A proibição de parar e estacionar é do R-6c.",
+          "dispositivo": "MBST Vol. I (Anexo I da Res. CONTRAN 973/2022), R-6a e R-6c"
+        },
+        {
+          "id": "a23-q123",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Quando o sinal R-6a não se aplicar por todo o período de 72 horas, deve vir acompanhado de horário de restrição.",
+          "gabarito": "E",
+          "comentario": "Errado. O item trocou “24 horas” por “72 horas”; o correto é “24 horas”. (MBST Vol. I (Anexo I da Res. CONTRAN 973/2022), R-6a).",
+          "dispositivo": "MBST Vol. I (Anexo I da Res. CONTRAN 973/2022), R-6a"
+        },
+        {
+          "id": "a23-q124",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O sinal R-6b pode ser utilizado para permitir o estacionamento em locais que têm, como regra geral, proibição de estacionamento e/ou parada, como acostamentos e viadutos e pontes.",
+          "gabarito": "C",
+          "comentario": "Certo. O R-6b pode ser usado para permitir o estacionamento em locais que têm, como regra geral, a proibição de estacionar e/ou parar, como viadutos e pontes, ao lado de canteiros centrais, gramados ou jardins públicos, acostamentos e áreas de cruzamento (MBST Vol. I, R-6b).",
+          "dispositivo": "MBST Vol. I (Anexo I da Res. CONTRAN 973/2022), R-6b"
+        },
+        {
+          "id": "a23-q125",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Os sinais R-6a, R-6b e R-6c têm validade ao longo da face de quadra ou do trecho sinalizado, antes e após a placa que contém o sinal.",
+          "gabarito": "C",
+          "comentario": "Certo. Os sinais R-6a, R-6b e R-6c valem ao longo da face de quadra ou do trecho sinalizado, antes e depois da placa que contém o sinal (MBST Vol. I, R-6a, R-6b e R-6c). Isso difere da maioria dos sinais de regulamentação, que valem a partir do ponto em que estão.",
+          "dispositivo": "MBST Vol. I (Anexo I da Res. CONTRAN 973/2022), R-6a, R-6b e R-6c"
+        },
+        {
+          "id": "a23-q126",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Em vias rurais, as placas R-6a devem respeitar a distância mínima de 25 metros entre si.",
+          "gabarito": "E",
+          "comentario": "Errado. O item trocou “100 metros” por “25 metros”; o correto é “100 metros”. (MBST Vol. I (Anexo I da Res. CONTRAN 973/2022), R-6a).",
+          "dispositivo": "MBST Vol. I (Anexo I da Res. CONTRAN 973/2022), R-6a"
+        },
+        {
+          "id": "a23-q127",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O desrespeito aos sinais R-29, R-30 e R-31, praticado por pedestres, caracteriza infração prevista no art. 254, inciso VI, do CTB.",
+          "gabarito": "C",
+          "comentario": "Certo. O desrespeito aos sinais R-29 (Proibido trânsito de pedestres), R-30 (Pedestre, ande pela esquerda) e R-31 (Pedestre, ande pela direita), pelos pedestres, é infração do art. 254, VI, do CTB (MBST Vol. I, R-29, R-30 e R-31).",
+          "dispositivo": "MBST Vol. I (Anexo I da Res. CONTRAN 973/2022), R-29, R-30 e R-31"
+        },
+        {
+          "id": "a23-q128",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Os sinais R-30 e R-31 devem ser utilizados para ordenar o fluxo de pedestres em locais com inexistência ou insuficiência de calçada, em situações de obras e obstáculos e em eventos especiais.",
+          "gabarito": "C",
+          "comentario": "Certo. O R-30 e o R-31 são usados para ordenar o fluxo de pedestres em locais com problemas de segurança, como inexistência ou insuficiência de calçada em vias, pontes, viadutos ou túneis, situações de obras e obstáculos e eventos especiais (MBST Vol. I, R-30 e R-31).",
+          "dispositivo": "MBST Vol. I (Anexo I da Res. CONTRAN 973/2022), R-30 e R-31"
+        },
+        {
+          "id": "a23-q129",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O desrespeito aos sinais R-35a e R-35b (Ciclista, transite à esquerda ou à direita) caracteriza infração prevista no art. 187, inciso I, do CTB.",
+          "gabarito": "C",
+          "comentario": "Certo. O desrespeito ao R-35a e ao R-35b (Ciclista, transite à esquerda ou à direita) é infração do art. 187, I, do CTB (MBST Vol. I, R-35).",
+          "dispositivo": "MBST Vol. I (Anexo I da Res. CONTRAN 973/2022), R-35a e R-35b"
+        },
+        {
+          "id": "a23-q130",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Conduzir bicicleta em passeio onde a sinalização R-36 não permite caracteriza infração do art. 255 do CTB, e o pedestre que desobedece ao R-36 comete infração do art. 254, inciso VI.",
+          "gabarito": "C",
+          "comentario": "Certo. Para o R-36 (lado de circulação de ciclistas e pedestres), conduzir bicicleta em passeio onde a sinalização não permite é infração do art. 255 do CTB, e o pedestre que desobedece à sinalização comete infração do art. 254, VI. Se a bicicleta transita na pista em local ou horário não permitido, o enquadramento é o art. 187, I (MBST Vol. I, R-36).",
+          "dispositivo": "MBST Vol. I (Anexo I da Res. CONTRAN 973/2022), R-36a e R-36b"
+        },
+        {
+          "id": "a23-q131",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O desrespeito ao sinal R-6b caracteriza infração do art. 181, inciso XVIII, do CTB, e o desrespeito ao R-6a, do inciso XVII.",
+          "gabarito": "E",
+          "comentario": "Errado. O item trocou os incisos. O desrespeito ao R-6a (Proibido estacionar) é do art. 181, XVIII, e o desrespeito ao R-6b (Estacionamento regulamentado) é do art. 181, XVII (MBST Vol. I, R-6a e R-6b).",
+          "dispositivo": "MBST Vol. I (Anexo I da Res. CONTRAN 973/2022), R-6a e R-6b"
+        },
+        {
+          "id": "a23-q132",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O condutor que apenas para o veículo em local sinalizado com R-6c (Proibido parar e estacionar) comete a infração do art. 181, inciso XIX, do CTB.",
+          "gabarito": "E",
+          "comentario": "Parar em local de R-6c é o art. 182, inciso X. O art. 181, XIX, é para estacionar.",
+          "dispositivo": "MBST Vol. I (Anexo I da Res. CONTRAN 973/2022), R-6c"
+        },
+        {
+          "id": "a23-q133",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O pedestre que desrespeita o sinal R-29 (Proibido trânsito de pedestres) comete a infração do art. 255 do CTB.",
+          "gabarito": "E",
+          "comentario": "É o art. 254, inciso VI. O art. 255 trata de conduzir bicicleta em passeio proibido.",
+          "dispositivo": "MBST Vol. I (Anexo I da Res. CONTRAN 973/2022), R-29",
+          "soSimulado": true
+        }
+      ],
+      "figuras": [
+        {
+          "src": "/conteudo/legislacao-transito/img/mbst1/p131_1.webp",
+          "legenda": "R-6a, Proibido Estacionar.",
+          "alt": "R-6a, Proibido Estacionar."
+        },
+        {
+          "src": "/conteudo/legislacao-transito/img/mbst1/p137_1.webp",
+          "legenda": "R-6b, Estacionamento Regulamentado.",
+          "alt": "R-6b, Estacionamento Regulamentado."
+        },
+        {
+          "src": "/conteudo/legislacao-transito/img/mbst1/p141_2.webp",
+          "legenda": "R-6c, Proibido Parar e Estacionar.",
+          "alt": "R-6c, Proibido Parar e Estacionar."
+        },
+        {
+          "src": "/conteudo/legislacao-transito/img/mbst1/p145_1.webp",
+          "legenda": "R-30, Pedestre, Ande pela Esquerda.",
+          "alt": "R-30, Pedestre, Ande pela Esquerda."
+        },
+        {
+          "src": "/conteudo/legislacao-transito/img/mbst1/p146_1.webp",
+          "legenda": "R-31, Pedestre, Ande pela Direita.",
+          "alt": "R-31, Pedestre, Ande pela Direita."
+        },
+        {
+          "src": "/conteudo/legislacao-transito/img/mbst1/p147_1.webp",
+          "legenda": "R-35a, Ciclista, Transite à Esquerda.",
+          "alt": "R-35a, Ciclista, Transite à Esquerda."
+        },
+        {
+          "src": "/conteudo/legislacao-transito/img/mbst1/p148_1.webp",
+          "legenda": "R-35b, Ciclista, Transite à Direita.",
+          "alt": "R-35b, Ciclista, Transite à Direita."
+        },
+        {
+          "src": "/conteudo/legislacao-transito/img/mbst1/p149_1.webp",
+          "legenda": "R-36a, Ciclistas à Esquerda, Pedestres à Direita.",
+          "alt": "R-36a, Ciclistas à Esquerda, Pedestres à Direita."
+        },
+        {
+          "src": "/conteudo/legislacao-transito/img/mbst1/p150_1.webp",
+          "legenda": "R-36b, Pedestres à Esquerda, Ciclistas à Direita.",
+          "alt": "R-36b, Pedestres à Esquerda, Ciclistas à Direita."
+        }
+      ]
+    }
+  ]
+}

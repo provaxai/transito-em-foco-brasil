@@ -1,0 +1,1663 @@
+{
+  "id": "aula-19",
+  "numero": 19,
+  "titulo": "Pesos, dimensões e fixação de cargas: Resoluções 882/2021 (antiga 210) e 552/2015",
+  "resumoAula": "A Resolução CONTRAN 882/2021, que revogou a 210/2006: limite regulamentar, definições, dimensões, limites de peso por veículo e por eixo, AET e AE, fiscalização na balança com as tolerâncias de 5% e 12,5%, cálculo da multa e infrações do CTB; e a Resolução 552/2015, sobre a amarração das cargas.",
+  "edital": "O edital PRF/Cebraspe nº 1/2021 cita as Resoluções CONTRAN nº 210/2006 e nº 552/2015. A 210 foi revogada a partir de 3 de janeiro de 2022 pela Resolução CONTRAN nº 882/2021, ensinada aqui; a 552 segue em vigor e foi lida com as alterações das Resoluções 631/2016 (carroçaria de madeira) e 676/2017 (art. 11, art. 13, “e” e Anexo). Texto da 882: DOU de 24/12/2021 (lidos os arts. 1º a 11, 13, 14, 17 e 49 a 60; os capítulos V a IX, sobre combinações de carga, ônibus articulados e viagens internacionais, e os anexos não foram estudados). Texto da 552: PDF do gov.br (no Anexo, só os itens 3.1.1 e 5 foram alterados pelas resoluções posteriores). ATUALIZAÇÃO: o texto de 2021 foi conferido com as alterações posteriores da 882: Deliberação 250/2021 (arts. 17 e 19), Res. 994/2023 (art. 4º: largura e comprimento de tratores), Deliberação 270/2023, aprovada pela Res. 1.005/2024 (art. 4º, III, “e”: 19,30 m) e Res. 1.015/2024 (art. 6º, §§ 3º e 4º). Os capítulos V a IX (arts. 18 a 48) estão na Aula 51.",
+  "tempoEstimadoMin": 120,
+  "radar": {
+    "baseadoEm": "Texto das Resoluções 882/2021 (parcial) e 552/2015 com as alterações das Resoluções 631/2016 e 676/2017. O banco do Prova X não foi usado como fonte de questões reais para esta aula; todas as questões são inéditas.",
+    "peso": "Aula de peso 3. A 882 é muito cobrada em números: 29 t, 45 t, 57 t, tolerâncias de 5% e 12,5%, 2,60 m, 4,40 m, 14 m, 19,30 m e 19,80 m. A 552 cobra o dobro do peso, quatro terminais e a proibição de cordas.",
+    "pegadinhasClassicas": [
+      "A Res. 210/2006 foi revogada pela 882/2021; vale o menor dos limites (limite regulamentar).",
+      "Sem AET: largura 2,60 m, altura 4,40 m; comprimento 14,00 m (não articulado), 19,30 m (cavalo e semirreboque; era 18,60 m) e 19,80 m (reboque, mais de duas unidades, articulado de passageiros).",
+      "Pesos: PBT 29 t; semirreboque 45 t, 54,5 t ou 58,5 t; caminhão e reboque 45 t ou 57 t; eixo isolado 6 t e 10 t; conjuntos 12 t, 17 t, 15 t e 25,5 t.",
+      "Balança: tolerâncias de 5% (PBT/PBTC) e de 12,5% (eixo); nenhuma tolerância sobre o peso declarado na nota fiscal; multa só sobre o que passa da tolerância; transbordo; sanar não afasta a multa.",
+      "Multa: uma única média; acréscimos somados; frações de 200 kg arredondadas para cima. CMT: 600 kg, 1.000 kg e 500 kg.",
+      "AET: sem AET é 231, IV; não porta é 232; vencida ou em desacordo é 231, VI; excesso de peso é 231, V; excesso de CMT é 231, X.",
+      "Amarração (552, com as alterações de 2016 e 2017): resistência de 2 vezes o peso; pelo menos 4 terminais; cordas só para a lona; carroçaria de madeira exige fixadores metálicos e perfis nas travessas; sider sem contenção; condutor reaperta."
+    ]
+  },
+  "blocos": [
+    {
+      "id": "a19-b1",
+      "titulo": "Quem manda no peso: o limite regulamentar e as definições (arts. 2º e 3º)",
+      "incidencia": "alta",
+      "lei": {
+        "artigo": "Res. CONTRAN 882/2021, arts. 2º e 3º (trechos)",
+        "texto": "Art. 2º Nenhum veículo ou combinação de veículos poderá transitar com peso bruto total (PBT), com peso bruto total combinado (PBTC) ou com peso bruto transmitido por eixo, superior ao fixado pelo fabricante, nem ultrapassar a capacidade máxima de tração (CMT) da unidade tratora.\n\nParágrafo único. Havendo divergência entre os limites de que trata o caput, deverá ser obedecido o menor deles, considerado limite regulamentar.\n\nArt. 3º Para o disposto nesta Resolução, considera-se:\n\nI - caminhão: veículo automotor destinado ao transporte de carga com PBT acima de 3.500 quilogramas, podendo tracionar ou arrastar outro veículo, respeitada a capacidade máxima de tração;\n\nII - caminhão-trator: veículo automotor destinado a tracionar ou arrastar outro;\n\nIII - Capacidade Máxima de Tração (CMT): peso máximo que a unidade de tração é capaz de tracionar, indicado pelo fabricante, baseado em condições sobre suas limitações de geração e multiplicação de momento de força e resistência dos elementos que compõem a transmissão;\n\nIV - lotação: carga útil máxima, incluindo condutor e passageiros, que o veículo transporta, expressa em quilogramas para os veículos de carga, ou número de pessoas, para os veículos de passageiros;\n\nV - Peso Bruto Total (PBT): peso máximo que o veículo transmite ao pavimento, constituído da soma da tara mais a lotação;\n\nVI - Peso Bruto Total Combinado (PBTC): peso máximo transmitido ao pavimento pela combinação de um caminhão-trator mais o seu semirreboque, ou do caminhão mais o seu reboque ou reboques;\n\nVII - limite legal: pesos e capacidades máximas estabelecidos nesta Resolução, observado limite estabelecido pela sinalização da via;\n\nVIII - limite técnico: pesos e capacidades máximas informados pelo fabricante, importador, transformador ou implementador;\n\nIX - Autorização Especial de Trânsito (AET): documento em formato eletrônico ou não, emitido única e exclusivamente pelos OEER, ao veículo ou à combinação de veículos e/ou carga que não se enquadrem nos limites de peso e dimensões;\n\nX - Autorização Específica (AE): documento em formato eletrônico ou não, emitido única e exclusivamente pelos OEER, ao veículo de transporte coletivo de passageiros, ou ao veículo e a CVC, utilizados no transporte de carga autorizados pelo CONTRAN à circulação até o sucateamento, que não se enquadre nos limites de peso e dimensões;\n\nXI - limite regulamentar: menor valor entre o limite legal e o limite técnico e, para veículos portadores de AET ou AE, o menor valor entre o limite autorizado e o limite técnico;\n\nXII - limite autorizado: pesos e capacidades máximas e dimensões estabelecidas na AET ou AE, expedida pela autoridade com circunscrição sobre a via;\n\n(...)\n\nXV - tara: peso próprio do veículo, acrescido dos pesos da carroceria e equipamento, do combustível, das ferramentas e acessórios, da roda sobressalente, do extintor de incêndio e do fluido de arrefecimento, expresso em quilogramas;\n\nXVI - veículo articulado: combinação de veículos acoplados, sendo um deles automotor;\n\n(...)\n\nXXII - Combinação de Veículos para Transporte de Carga (CVC): combinação de veículos destinados ao transporte de carga formado por veículo de tração, de carga ou especiais, mais seu(s) semirreboque(s) e/ou reboque(s);\n\nXXIII - Órgão ou Entidade Executivo Rodoviário da União, dos Estados, dos Municípios ou do Distrito Federal (OEER): órgão com circunscrição sobre a via, cujas competências são estabelecidas no Código de Trânsito Brasileiro (CTB)."
+      },
+      "explicacao": "**Aviso importante:** a **Resolução CONTRAN 210/2006**, que está no edital da PRF de 2021, **foi REVOGADA a partir de 3 de janeiro de 2022 pela Resolução 882/2021**. Esta aula ensina **a norma vigente** e avisa onde a regra antiga caía. **Regra-mãe (art. 2º):** **nenhum veículo ou combinação pode transitar com PBT, PBTC ou peso por eixo SUPERIOR AO FIXADO PELO FABRICANTE, nem ultrapassar a CMT da unidade tratora**. **Se os limites divergem, vale o MENOR, “limite regulamentar” (parágrafo único)**. **Mnemônico: “o menor manda”**. **Definições (art. 3º), as que mais caem:** **caminhão: veículo automotor de carga com PBT ACIMA DE 3.500 kg**, que pode tracionar outro (respeitada a CMT); **caminhão-trator: destinado a tracionar ou arrastar outro**; **CMT: peso máximo que a unidade de tração é capaz de tracionar, indicado pelo FABRICANTE**; **lotação: carga útil máxima, INCLUINDO condutor e passageiros** (em kg para veículos de carga; em número de pessoas para passageiros); **PBT = tara + lotação** (o peso máximo que o veículo transmite ao pavimento); **PBTC: peso máximo transmitido ao pavimento pela combinação (caminhão-trator + semirreboque, ou caminhão + reboque)**; **tara: peso próprio, com carroceria e equipamento, combustível, ferramentas e acessórios, roda sobressalente, extintor e fluido de arrefecimento**. **Três limites:** **limite LEGAL (o da resolução, observada a sinalização da via); limite TÉCNICO (do fabricante, importador, transformador ou implementador); limite REGULAMENTAR (o MENOR entre o legal e o técnico; para quem tem AET ou AE, o menor entre o AUTORIZADO e o técnico)**. **Autorização Especial de Trânsito (AET): emitida ÚNICA e exclusivamente pelos OEER, ao veículo ou combinação e/ou carga que NÃO se enquadram nos limites de peso e dimensões; Autorização Específica (AE): para transporte coletivo de passageiros ou veículo/CVC de carga autorizados à circulação até o SUCATEAMENTO**. **CVC (Combinação de Veículos para Transporte de Carga):** veículo de tração, de carga ou especial, **mais semirreboque(s) e/ou reboque(s)**. **OEER:** órgão ou entidade executivo rodoviário **com circunscrição sobre a via** (da União, Estados, Municípios ou DF).",
+      "resumo": [
+        "A Res. 210/2006 foi revogada pela Res. 882/2021 (a partir de 3 de janeiro de 2022).",
+        "Nenhum veículo pode exceder PBT, PBTC ou peso por eixo fixados pelo fabricante, nem a CMT da unidade tratora.",
+        "Havendo divergência entre limites, vale o menor, o limite regulamentar.",
+        "Caminhão: veículo automotor de carga com PBT acima de 3.500 kg.",
+        "CMT: peso máximo que a unidade de tração pode tracionar, indicado pelo fabricante.",
+        "PBT é tara mais lotação; PBTC é o peso máximo da combinação.",
+        "Limite legal, limite técnico e limite regulamentar (o menor dos dois; com AET ou AE, o menor entre o autorizado e o técnico).",
+        "AET e AE são emitidas exclusivamente pelos OEER."
+      ],
+      "macete": "O MENOR MANDA (limite regulamentar). PBT = TARA + LOTAÇÃO. Caminhão: acima de 3.500 kg. AET = só o órgão da via emite.",
+      "pegadinhas": [
+        "Dizer que a Res. 210/2006 continua em vigor (foi revogada pela 882/2021).",
+        "Dizer que, havendo divergência entre os limites, vale o maior (vale o menor, o limite regulamentar).",
+        "Dizer que o caminhão é o veículo de carga com PBT acima de 3.000 kg ou 4.536 kg (é acima de 3.500 kg).",
+        "Dizer que a lotação não inclui o condutor (inclui condutor e passageiros).",
+        "Dizer que a CMT é fixada pelo CONTRAN (é indicada pelo fabricante).",
+        "Dizer que a AET pode ser emitida por qualquer órgão de trânsito (só pelos OEER, com circunscrição sobre a via).",
+        "Trocar PBT (um veículo) por PBTC (combinação)."
+      ],
+      "questoes": [
+        {
+          "id": "a19-q01",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "A Resolução CONTRAN nº 210/2006, que estabelecia os limites de pesos e dimensões, foi revogada, a partir de 3 de janeiro de 2022, pela Resolução CONTRAN nº 882/2021.",
+          "gabarito": "C",
+          "comentario": "O índice oficial de resoluções do CONTRAN registra a revogação da 210 pela 882/21, a partir de 03/01/2022.",
+          "dispositivo": "Res. 882/2021"
+        },
+        {
+          "id": "a19-q02",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Nenhum veículo ou combinação de veículos poderá transitar com PBT, PBTC ou peso bruto transmitido por eixo superior ao fixado pelo fabricante, nem ultrapassar a capacidade máxima de tração (CMT) da unidade tratora.",
+          "gabarito": "C",
+          "comentario": "Certo. Nenhum veículo ou combinação pode transitar com PBT, PBTC ou peso por eixo acima do fixado pelo fabricante, nem ultrapassar a capacidade máxima de tração (CMT) da unidade tratora (art. 2º, caput). Se houver divergência entre esses limites, vale o menor deles, que é o limite regulamentar (parágrafo único).",
+          "dispositivo": "Res. 882/2021, art. 2º"
+        },
+        {
+          "id": "a19-q03",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Havendo divergência entre os limites de PBT, PBTC, peso por eixo e CMT, deve ser obedecido o maior deles, considerado limite regulamentar.",
+          "gabarito": "E",
+          "comentario": "Deve ser obedecido o menor deles, considerado limite regulamentar (art. 2º, parágrafo único).",
+          "dispositivo": "Res. 882/2021, art. 2º, parágrafo único"
+        },
+        {
+          "id": "a19-q04",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Caminhão é o veículo automotor destinado ao transporte de carga com PBT acima de 10.500 quilogramas, podendo tracionar ou arrastar outro veículo, respeitada a capacidade máxima de tração.",
+          "gabarito": "E",
+          "comentario": "Errado. O item trocou “3.500 quilogramas” por “10.500 quilogramas”; o correto é “3.500 quilogramas”. (Res. 882/2021, art. 3º, I).",
+          "dispositivo": "Res. 882/2021, art. 3º, I"
+        },
+        {
+          "id": "a19-q05",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "A capacidade máxima de tração (CMT) é o peso máximo que a unidade de tração é capaz de tracionar, indicado pelo fabricante.",
+          "gabarito": "C",
+          "comentario": "Certo. A capacidade máxima de tração (CMT) é o peso máximo que a unidade de tração é capaz de tracionar, indicado pelo fabricante (art. 3º, III). Quem define o valor é o fabricante, com base nas limitações da transmissão.",
+          "dispositivo": "Res. 882/2021, art. 3º, III"
+        },
+        {
+          "id": "a19-q06",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O Peso Bruto Total (PBT) é o peso máximo que o veículo transmite ao pavimento, constituído da soma da tara mais a lotação.",
+          "gabarito": "C",
+          "comentario": "Certo. O Peso Bruto Total (PBT) é o peso máximo que o veículo transmite ao pavimento, formado pela soma da tara com a lotação (art. 3º, V). Tara é o peso do veículo vazio, com os equipamentos e fluidos; lotação é a carga útil máxima, incluindo condutor e passageiros.",
+          "dispositivo": "Res. 882/2021, art. 3º, V"
+        },
+        {
+          "id": "a19-q07",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O Peso Bruto Total Combinado (PBTC) é o peso máximo transmitido ao pavimento pela combinação de um caminhão-trator mais o seu semirreboque, ou do caminhão mais o seu reboque ou reboques.",
+          "gabarito": "C",
+          "comentario": "Certo. O Peso Bruto Total Combinado (PBTC) é o peso máximo transmitido ao pavimento pela combinação de um caminhão-trator mais seu semirreboque, ou do caminhão mais seu reboque ou reboques (art. 3º, VI). PBT é de um veículo só; PBTC é de uma combinação.",
+          "dispositivo": "Res. 882/2021, art. 3º, VI"
+        },
+        {
+          "id": "a19-q08",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "A lotação dos veículos de carga corresponde à carga útil máxima, excluídos o condutor e os passageiros.",
+          "gabarito": "E",
+          "comentario": "A lotação é a carga útil máxima, incluindo condutor e passageiros (art. 3º, IV).",
+          "dispositivo": "Res. 882/2021, art. 3º, IV"
+        },
+        {
+          "id": "a19-q09",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Limite regulamentar é o menor valor entre o limite legal e o limite técnico e, para veículos portadores de AET ou AE, o menor valor entre o limite autorizado e o limite técnico.",
+          "gabarito": "C",
+          "comentario": "Certo. O limite regulamentar é o menor valor entre o limite legal e o limite técnico. Para veículos com AET ou AE, é o menor valor entre o limite autorizado e o limite técnico (art. 3º, XI). Em qualquer caso, vale o mais restritivo.",
+          "dispositivo": "Res. 882/2021, art. 3º, XI"
+        },
+        {
+          "id": "a19-q10",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "A Autorização Especial de Trânsito (AET) é emitida única e exclusivamente pelos órgãos ou entidades executivos rodoviários com circunscrição sobre a via, ao veículo, combinação e/ou carga que não se enquadrem nos limites de peso e dimensões.",
+          "gabarito": "C",
+          "comentario": "Certo. A AET (Autorização Especial de Trânsito) é emitida única e exclusivamente pelos órgãos ou entidades executivos rodoviários (OEER), com circunscrição sobre a via, ao veículo, à combinação e/ou à carga que não se enquadrem nos limites de peso e dimensões (art. 3º, IX e XXIII). Nenhum outro órgão pode emiti-la.",
+          "dispositivo": "Res. 882/2021, art. 3º, IX"
+        },
+        {
+          "id": "a19-q11",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "A tara é o peso próprio do veículo, acrescido dos pesos da carroceria e equipamento, do combustível, das ferramentas e acessórios, da roda sobressalente, do extintor de incêndio e do fluido de arrefecimento, expresso em quilogramas.",
+          "gabarito": "C",
+          "comentario": "Certo. A tara é o peso próprio do veículo, somado ao da carroceria e do equipamento, do combustível, das ferramentas e acessórios, da roda sobressalente, do extintor de incêndio e do fluido de arrefecimento, em quilogramas (art. 3º, XV). A tara é o veículo vazio e pronto para rodar, sem carga.",
+          "dispositivo": "Res. 882/2021, art. 3º, XV"
+        },
+        {
+          "id": "a19-q12",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "A Combinação de Veículos para Transporte de Carga (CVC) é formada por veículo de tração, de carga ou especiais, mais seu(s) semirreboque(s) e/ou reboque(s).",
+          "gabarito": "C",
+          "comentario": "Certo. A CVC (Combinação de Veículos para Transporte de Carga) é formada por veículo de tração, de carga ou especiais, mais seu(s) semirreboque(s) e/ou reboque(s) (art. 3º, XXII).",
+          "dispositivo": "Res. 882/2021, art. 3º, XXII"
+        }
+      ]
+    },
+    {
+      "id": "a19-b2",
+      "titulo": "Dimensões sem AET: largura, altura, comprimento e balanço traseiro (art. 4º)",
+      "incidencia": "alta",
+      "lei": {
+        "artigo": "Res. CONTRAN 882/2021, art. 4º (com as alterações da Res. CONTRAN 994/2023 e da Deliberação CONTRAN 270/2023, aprovada pela Res. 1.005/2024)",
+        "texto": "Art. 4º As dimensões regulamentares para veículos, com ou sem carga, que não necessitam de AET ou AE, são as seguintes:\n\nI - largura máxima:\n\na) 2,80 m, para os tratores destinados a puxar ou arrastar maquinaria de qualquer natureza ou a executar trabalhos agrícolas e de construção, de pavimentação ou guindastes (máquinas de elevação); e\n\nb) 2,60 m, para os demais veículos;\n\nII - altura máxima: 4,40 m;\n\nIII - comprimento total:\n\na) veículos não-articulados: máximo de 14,00 m;\n\nb) veículos não-articulados de transporte coletivo urbano de passageiros que possuam 3º eixo de apoio direcional: máximo de 15 m;\n\nc) veículos não-articulados de característica rodoviária para o transporte coletivo de passageiros, na configuração de chassi 8X2: máximo de 15 m;\n\nd) veículos articulados de transporte coletivo de passageiros: máximo 19,80 m;\n\ne) veículos articulados com duas unidades, do tipo caminhão-trator e semirreboque: máximo de 19,30 m;\n\nf) veículos articulados com duas unidades do tipo caminhão ou ônibus e reboque: máximo de 19,80 m; e\n\ng) veículos articulados com mais de duas unidades: máximo de 19,80 m; e\n\nh) tratores destinados a puxar ou arrastar maquinaria de qualquer natureza ou a executar trabalhos agrícolas e de construção, de pavimentação ou guindastes (máquinas de elevação): máximo de 15 m.\n\n§ 1º O comprimento total é aquele medido do ponto mais avançado de sua extremidade dianteira ao ponto mais avançado de sua extremidade traseira, incluídos todos os acessórios para os quais não esteja prevista exceção.\n\n§ 2º Os limites para o comprimento do balanço traseiro de veículos de transporte de passageiros e de cargas são os seguintes:\n\nI - nos veículos não-articulados de transporte de carga, até 60% da distância entre os 2 eixos, não podendo exceder a 3,50 m;\n\nII - nos reboques e semirreboques, até 3,50 m;\n\nIII - nos veículos não-articulados de transporte de passageiros:\n\na) com motor traseiro: até 62% da distância entre eixos;\n\nb) com motor central: até 66% da distância entre eixos;\n\nc) com motor dianteiro: até 71% da distância entre eixos.\n\n§ 3º A distância entre eixos, prevista no § 2º, será medida de centro a centro das rodas dos eixos dos extremos do veículo.\n\n§ 4º O balanço dianteiro dos semirreboques deve obedecer à NBR NM ISO 1726.\n\n§ 5º A medição do comprimento dos veículos do tipo guindaste deverá tomar como base a ponta da lança e o suporte dos contrapesos.\n\n§ 6º Os equipamentos e dispositivos definidos no Anexo I desta Resolução não devem ser considerados na determinação da largura, do comprimento total e do balanço traseiro do veículo.\n\n§ 7º A protusão total dos dispositivos e equipamentos referidos no Anexo I pode exceder em até 100 mm a largura do veículo.\n\n§ 8º Não é permitido o registro e licenciamento de veículos cujas dimensões excedam às fixadas neste artigo, salvo nova configuração regulamentada pelo CONTRAN."
+      },
+      "explicacao": "**Largura e altura (incisos I e II):** **largura máxima 2,60 m (2,80 m para TRATORES agrícolas, de obra, de pavimentação e guindastes); altura máxima 4,40 m**, **com ou sem carga**, para quem **não precisa de AET ou AE**. **Comprimento total (inciso III), a tabela que a banca explora:** **(a) veículo NÃO articulado: 14,00 m; (b) não articulado de transporte coletivo URBANO com 3º eixo direcional: 15 m; (c) não articulado de característica RODOVIÁRIA para passageiros, chassi 8x2: 15 m; (d) ARTICULADO de transporte coletivo de passageiros: 19,80 m; (e) articulado de DUAS unidades, caminhão-trator + SEMIRREBOQUE: 19,30 m; (f) articulado de duas unidades, caminhão ou ônibus + REBOQUE: 19,80 m; (g) articulado com MAIS DE DUAS unidades: 19,80 m; (h) TRATOR (agrícola, de obra, de pavimentação, guindaste): 15 m**. **Mnemônico: “14, 15, 15 / 19,80 passageiros / 19,30 semirreboque / 19,80 reboque e 3+ unidades / 15 trator”**. **A regra do cavalo + carreta é 19,30 m desde a Deliberação CONTRAN 270/2023 (antes era 18,60 m, valor do texto original de 2021 que ainda aparece em materiais antigos); a banca pode trocar por 19,80 m ou usar o 18,60 antigo.** **Atualizações: a Res. 994/2023 (em vigor desde 3/7/2023) criou a largura de 2,80 m e o comprimento de 15 m para tratores; a Deliberação 270/2023 (aprovada pela Res. 1.005/2024) fixou os 19,30 m.** **Como se mede (§ 1º):** **do ponto mais avançado da frente ao ponto mais avançado de trás, incluídos os acessórios sem exceção prevista**; **guindaste: da ponta da lança ao suporte dos contrapesos (§ 5º)**. **Balanço traseiro (§ 2º):** **veículo não articulado de CARGA: até 60% da distância entre os 2 eixos, sem passar de 3,50 m; REBOQUES e SEMIRREBOQUES: até 3,50 m; passageiros não articulados: motor TRASEIRO até 62%; motor CENTRAL até 66%; motor DIANTEIRO até 71% da distância entre eixos**; **a distância entre eixos é medida de CENTRO a CENTRO das rodas dos eixos dos extremos (§ 3º)**. **Equipamentos do Anexo I (espelhos, por exemplo) NÃO entram no cálculo da largura, do comprimento e do balanço (§ 6º); a protusão total pode exceder a largura em até 100 mm (§ 7º)**. **Registro (§ 8º):** **não se registra veículo com dimensões acima das fixadas, salvo nova configuração regulamentada pelo CONTRAN**. **Comparação com a Aula 16:** **a CTV/CTVP (Res. 735) tem seus limites próprios com AET: 14,00 m (simples) e até 23,00 m**.",
+      "resumo": [
+        "Sem AET ou AE: largura máxima 2,60 m (2,80 m para tratores agrícolas, de obra, de pavimentação e guindastes) e altura máxima 4,40 m.",
+        "Comprimento: não articulados 14,00 m; urbano com 3º eixo direcional 15 m; rodoviário de passageiros 8x2 15 m; articulado de passageiros 19,80 m; caminhão-trator e semirreboque 19,30 m; trator 15 m; caminhão ou ônibus e reboque 19,80 m; mais de duas unidades 19,80 m.",
+        "Comprimento total: da extremidade dianteira mais avançada à traseira mais avançada, incluindo acessórios sem exceção.",
+        "Balanço traseiro: carga não articulada até 60% da distância entre eixos e no máximo 3,50 m; reboques e semirreboques até 3,50 m; passageiros 62%, 66% ou 71% conforme o motor.",
+        "Equipamentos do Anexo I não entram nas dimensões; protusão de até 100 mm na largura.",
+        "Não se registra veículo com dimensões acima das fixadas."
+      ],
+      "macete": "LARGURA 2,60 (tratores 2,80) / ALTURA 4,40. COMPRIMENTO: 14 (simples); 19,30 (cavalo + semirreboque; era 18,60); 15 (trator); 19,80 (reboque, 3+ unidades, articulado de passageiros). BALANÇO: 60% e 3,50 m (carga); 62-66-71% (motor traseiro-central-dianteiro).",
+      "pegadinhas": [
+        "Dizer que a altura máxima é 4,50 m (é 4,40 m).",
+        "Dizer que cavalo mecânico com semirreboque pode ter 19,80 m (é 19,30 m desde a Deliberação 270/2023; o 18,60 m é o valor antigo).",
+        "Dizer que veículo não articulado pode ter 15 m em qualquer caso (só urbano com 3º eixo direcional, ou rodoviário de passageiros 8x2).",
+        "Trocar as porcentagens de balanço do motor (62% traseiro, 66% central, 71% dianteiro).",
+        "Dizer que o balanço traseiro de carga pode passar de 3,50 m desde que respeite 60% (os dois limites valem: até 60%, sem exceder 3,50 m).",
+        "Dizer que os espelhos retrovisores entram no cálculo da largura (equipamentos do Anexo I não entram).",
+        "Dizer que a distância entre eixos é medida de ponta a ponta do veículo (é de centro a centro das rodas dos eixos dos extremos).",
+        "Dizer que a largura máxima de 2,60 m vale para todos os veículos (para tratores agrícolas, de obra, de pavimentação e guindastes é 2,80 m)."
+      ],
+      "questoes": [
+        {
+          "id": "a19-p01",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "prova",
+            "texto": "PRF 2021 · Cebraspe",
+            "conferido": true
+          },
+          "enunciado": "Com relação a limites de peso e dimensões para a circulação de veículos em vias públicas, excetuadas as condições para a emissão das autorizações especiais de trânsito, julgue o item subsequente. O comprimento máximo permitido para a circulação de veículos não articulados em vias públicas é de 14,00 metros.",
+          "gabarito": "C",
+          "comentario": "O comprimento máximo de veículos não articulados que dispensam AET ou AE é de 14,00 m.",
+          "dispositivo": "Res. CONTRAN 882/2021, art. 4º"
+        },
+        {
+          "id": "a19-p03",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "prova",
+            "texto": "PRF 2021 · Cebraspe",
+            "conferido": true
+          },
+          "enunciado": "Com relação a limites de peso e dimensões para a circulação de veículos em vias públicas, excetuadas as condições para a emissão das autorizações especiais de trânsito, julgue o item subsequente. A largura máxima autorizada para a circulação de veículos em via pública, com ou sem carga, é de 2,50 metros.",
+          "gabarito": "E",
+          "comentario": "A largura máxima é de 2,60 m (2,80 m só para tratores e guindastes), e não 2,50 m.",
+          "dispositivo": "Res. CONTRAN 882/2021, art. 4º, I"
+        },
+        {
+          "id": "a19-q13",
+          "tipo": "me",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Segundo a Resolução CONTRAN nº 882/2021, a altura máxima dos veículos que não necessitam de AET ou AE é de:",
+          "opcoes": [
+            "4,00 m.",
+            "4,20 m.",
+            "4,40 m.",
+            "4,50 m.",
+            "4,95 m."
+          ],
+          "gabarito": "C",
+          "comentario": "Art. 4º, II: altura máxima de 4,40 m. A largura máxima é de 2,60 m (inciso I).",
+          "dispositivo": "Res. 882/2021, art. 4º, II"
+        },
+        {
+          "id": "a19-q14",
+          "tipo": "me",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O comprimento máximo de um veículo articulado de duas unidades, do tipo caminhão-trator e semirreboque, sem AET, é de:",
+          "opcoes": [
+            "14,00 m.",
+            "15,00 m.",
+            "19,30 m.",
+            "19,80 m.",
+            "23,00 m."
+          ],
+          "gabarito": "C",
+          "comentario": "Art. 4º, III, “e”, na redação da Deliberação CONTRAN 270/2023: 19,30 m (no texto original de 2021 era 18,60 m). Os 19,80 m são para caminhão ou ônibus e reboque, ou combinações de mais de duas unidades.",
+          "dispositivo": "Res. 882/2021, art. 4º, III, “e” (Del. 270/2023)"
+        },
+        {
+          "id": "a19-q15",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "A largura máxima dos veículos em geral, com ou sem carga, que não necessitam de AET ou AE é de 3,12 m (exceto os tratores agrícolas, de obra e de pavimentação e os guindastes, que podem ter 2,80 m).",
+          "gabarito": "E",
+          "comentario": "Errado. O item trocou “2,60 m” por “3,12 m”; o correto é “2,60 m”. (Res. 882/2021, art. 4º, I (Res. 994/2023)).",
+          "dispositivo": "Res. 882/2021, art. 4º, I (Res. 994/2023)"
+        },
+        {
+          "id": "a19-q16",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O comprimento total máximo dos veículos não articulados é de 28,00 m.",
+          "gabarito": "E",
+          "comentario": "Errado. O item trocou “14,00 m” por “28,00 m”; o correto é “14,00 m”. (Res. 882/2021, art. 4º, III, “a”).",
+          "dispositivo": "Res. 882/2021, art. 4º, III, “a”"
+        },
+        {
+          "id": "a19-q17",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O comprimento máximo dos veículos não articulados de transporte coletivo urbano de passageiros que possuam 3º eixo de apoio direcional é de 25 m.",
+          "gabarito": "E",
+          "comentario": "Errado. O item trocou “15 m” por “25 m”; o correto é “15 m”. (Res. 882/2021, art. 4º, III, “b”).",
+          "dispositivo": "Res. 882/2021, art. 4º, III, “b”"
+        },
+        {
+          "id": "a19-q18",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O comprimento máximo dos veículos articulados de transporte coletivo de passageiros é de 29,70 m.",
+          "gabarito": "E",
+          "comentario": "Errado. O item trocou “19,80 m” por “29,70 m”; o correto é “19,80 m”. (Res. 882/2021, art. 4º, III, “d”).",
+          "dispositivo": "Res. 882/2021, art. 4º, III, “d”"
+        },
+        {
+          "id": "a19-q19",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O comprimento máximo dos veículos articulados com duas unidades do tipo caminhão ou ônibus e reboque, e dos articulados com mais de duas unidades, é de 29,70 m.",
+          "gabarito": "E",
+          "comentario": "Errado. O item trocou “19,80 m” por “29,70 m”; o correto é “19,80 m”. (Res. 882/2021, art. 4º, III, “f” e “g”).",
+          "dispositivo": "Res. 882/2021, art. 4º, III, “f” e “g”"
+        },
+        {
+          "id": "a19-q20",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O comprimento total é medido do ponto mais avançado de sua extremidade dianteira ao ponto mais avançado de sua extremidade traseira, incluídos todos os acessórios para os quais não esteja prevista exceção.",
+          "gabarito": "C",
+          "comentario": "Certo. O comprimento total é medido do ponto mais avançado da extremidade dianteira ao ponto mais avançado da extremidade traseira, incluídos todos os acessórios para os quais não esteja prevista exceção (art. 4º, § 1º). Os equipamentos do Anexo I ficam de fora dessa medição (§ 6º).",
+          "dispositivo": "Res. 882/2021, art. 4º, § 1º"
+        },
+        {
+          "id": "a19-q21",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Nos veículos não articulados de transporte de carga, o balanço traseiro pode ir até 70% da distância entre os dois eixos, não podendo exceder 3,50 m.",
+          "gabarito": "E",
+          "comentario": "Errado. O item trocou “60%” por “70%”; o correto é “60%”. (Res. 882/2021, art. 4º, § 2º, I).",
+          "dispositivo": "Res. 882/2021, art. 4º, § 2º, I"
+        },
+        {
+          "id": "a19-q22",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Nos reboques e semirreboques, o balanço traseiro pode ser de até 4,20 m.",
+          "gabarito": "E",
+          "comentario": "Errado. O item trocou “3,50 m” por “4,20 m”; o correto é “3,50 m”. (Res. 882/2021, art. 4º, § 2º, II).",
+          "dispositivo": "Res. 882/2021, art. 4º, § 2º, II"
+        },
+        {
+          "id": "a19-q23",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Nos veículos não articulados de transporte de passageiros, o balanço traseiro é de até 124% da distância entre eixos com motor traseiro, 66% com motor central e 71% com motor dianteiro.",
+          "gabarito": "E",
+          "comentario": "Errado. O item trocou “62%” por “124%”; o correto é “62%”. (Res. 882/2021, art. 4º, § 2º, III).",
+          "dispositivo": "Res. 882/2021, art. 4º, § 2º, III"
+        },
+        {
+          "id": "a19-q24",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "A distância entre eixos, para o cálculo do balanço traseiro, é medida de ponta a ponta do veículo.",
+          "gabarito": "E",
+          "comentario": "É medida de centro a centro das rodas dos eixos dos extremos do veículo (art. 4º, § 3º).",
+          "dispositivo": "Res. 882/2021, art. 4º, § 3º"
+        },
+        {
+          "id": "a19-q25",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Os equipamentos e dispositivos definidos no Anexo I da resolução não devem ser considerados na determinação da largura, do comprimento total e do balanço traseiro do veículo, e sua protusão total pode exceder em até 100 mm a largura do veículo.",
+          "gabarito": "C",
+          "comentario": "Certo. Os equipamentos e dispositivos do Anexo I não entram na medição da largura, do comprimento total e do balanço traseiro (art. 4º, § 6º), e a protusão total deles pode exceder em até 100 mm a largura do veículo (§ 7º).",
+          "dispositivo": "Res. 882/2021, art. 4º, §§ 6º e 7º"
+        },
+        {
+          "id": "a19-q26",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Não é permitido o registro e licenciamento de veículos cujas dimensões excedam as fixadas no art. 4º, salvo nova configuração regulamentada pelo CONTRAN.",
+          "gabarito": "C",
+          "comentario": "Certo. Não se permite registrar e licenciar veículos cujas dimensões excedam as do art. 4º, salvo nova configuração regulamentada pelo CONTRAN (art. 4º, § 8º). O limite vale já na origem, no registro do veículo.",
+          "dispositivo": "Res. 882/2021, art. 4º, § 8º",
+          "soSimulado": true
+        },
+        {
+          "id": "a19-q300",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Os tratores destinados a puxar ou arrastar maquinaria agrícola ou de construção podem ter largura de até 2,24 m sem AET ou AE.",
+          "gabarito": "E",
+          "comentario": "Errado. O item trocou “2,80 m” por “2,24 m”; o correto é “2,80 m”. (Res. 882/2021, art. 4º, I, “a”).",
+          "dispositivo": "Res. 882/2021, art. 4º, I, “a”",
+          "soSimulado": true
+        },
+        {
+          "id": "a19-q301",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O comprimento máximo dos tratores destinados a trabalhos agrícolas, de construção ou pavimentação, sem AET ou AE, é de 19,80 m.",
+          "gabarito": "E",
+          "comentario": "Errado. O comprimento máximo dos tratores destinados a puxar maquinaria ou a trabalhos agrícolas, de construção, de pavimentação ou guindastes, sem AET ou AE, é de 15 m (art. 4º, III, h). Os 19,80 m valem para veículos articulados de transporte coletivo (alínea d), para caminhão ou ônibus com reboque (alínea f) e para articulados com mais de duas unidades (alínea g).",
+          "dispositivo": "Res. 882/2021, art. 4º, III, “h”",
+          "soSimulado": true
+        },
+        {
+          "id": "a19-q302",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Desde a Deliberação CONTRAN 270/2023, o comprimento máximo do veículo articulado de duas unidades (caminhão-trator e semirreboque), sem AET, é de 23,16 m, e não mais 18,60 m.",
+          "gabarito": "E",
+          "comentario": "Errado. O item trocou “19,30 m” por “23,16 m”; o correto é “19,30 m”. (Res. 882/2021, art. 4º, III, “e”).",
+          "dispositivo": "Res. 882/2021, art. 4º, III, “e”",
+          "soSimulado": true
+        },
+        {
+          "id": "a19-q303",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "A largura máxima de 2,80 m vale para todos os veículos de carga, e não apenas para tratores.",
+          "gabarito": "E",
+          "comentario": "Para os demais veículos a largura máxima continua sendo 2,60 m.",
+          "dispositivo": "Res. 882/2021, art. 4º, I, “b”",
+          "soSimulado": true
+        }
+      ]
+    },
+    {
+      "id": "a19-b3",
+      "titulo": "Os limites de peso: PBT, PBTC e peso por eixo (arts. 6º a 9º)",
+      "incidencia": "alta",
+      "lei": {
+        "artigo": "Res. CONTRAN 882/2021, arts. 6º a 9º",
+        "texto": "Art. 6º Os limites máximos de PBT, PBTC e peso bruto transmitido por eixo de veículo, nas superfícies das vias públicas, são:\n\nI - PBT ou PBTC, respeitada a CMT da unidade tratora:\n\na) PBT para veículo não articulado: 29 t;\n\nb) peso combinado de veículos com reboque ou semirreboque, exceto caminhões: 39,5 t;\n\nc) PBTC para combinações de veículos articulados com duas unidades, do tipo caminhão-trator e semirreboque, e comprimento total inferior a 16 m: 45 t;\n\nd) PBTC para combinações de veículos articulados com duas unidades, do tipo caminhão-trator e semirreboque com eixos em tandem triplo e comprimento total superior a 16 m: 54,5 t;\n\ne) PBTC para combinações de veículos articulados com duas unidades, do tipo caminhão-trator e semirreboque com eixos distanciados, e comprimento total igual ou superior a 16 m: 54,5 t;\n\nf) PBTC para combinações de veículos articulados com duas unidades, do tipo caminhão-trator e semirreboque com quatro eixos, sendo um conjunto de eixos traseiros em tandem triplo e um eixo dele distanciado, com comprimento total igual ou superior a 17,5 m: 58,5 t;\n\ng) PBTC para combinações de veículos com duas unidades, do tipo caminhão e reboque, e comprimento inferior a 17,5 m: 45 t;\n\nh) PBTC para combinações de veículos articulados com duas unidades, do tipo caminhão e reboque, e comprimento igual ou superior a 17,5 m: 57 t;\n\ni) PBTC para combinações de veículos articulados com mais de duas unidades e comprimento inferior a 17,5 m: 45 t; e\n\nj) para a CVC com mais de duas unidades, incluída a unidade tratora, o PBTC poderá ser de até 57 t, desde que cumpridos os seguintes requisitos: 1 - máximo de 7 eixos; 2 - comprimento máximo de 19,8 m e mínimo de 17,5 m; 3 - unidade tratora do tipo caminhão-trator; 4 - estar equipada com sistema de freios conjugados entre si e com a unidade tratora, nos termos estabelecidos pelo CONTRAN; 5 - o acoplamento dos veículos rebocados deve ser do tipo automático conforme NBR 11410 e deve estar reforçado com correntes ou cabos de aço de segurança; e 6 - o acoplamento dos veículos articulados com pino-rei e quinta roda deve obedecer ao disposto na NBR NM ISO 337, NBR NM ISO 4086 e NBR NM ISO 3842.\n\nII - peso bruto por eixo isolado de dois pneumáticos: 6 t;\n\nIII - peso bruto por eixo isolado de quatro pneumáticos: 10 t;\n\nIV - peso bruto por conjunto de dois eixos direcionais ou autodirecionais, com distância entre eixos de no mínimo 1,20 m, independentemente da distância do primeiro eixo traseiro, dotados de dois pneumáticos cada: 12 t;\n\nV - peso bruto por conjunto de dois eixos em tandem, quando a distância entre os dois planos verticais, que contenham os centros das rodas, for superior a 1,20 m e inferior ou igual a 2,40 m: 17 t;\n\nVI - peso bruto por conjunto de dois eixos não em tandem, quando a distância entre os dois planos verticais, que contenham os centros das rodas, for superior a 1,20 m e inferior ou igual a 2,40 m: 15 t;\n\nVII - peso bruto por conjunto de três eixos em tandem, aplicável somente a semirreboque, quando a distância entre os três planos verticais, que contenham os centros das rodas, for superior a 1,20 m e inferior ou igual a 2,40 m: 25,5 t;\n\nVIII - peso bruto por conjunto de dois eixos, sendo um dotado de quatro pneumáticos e outro de dois pneumáticos interligados por suspensão especial, quando a distância entre os dois planos verticais que contenham os centros das rodas for: a) inferior ou igual a 1,20 m: 9 t; b) superior a 1,20 m e inferior ou igual a 2,40 m: 13,5 t.\n\n§ 1º O limite máximo de PBTC da combinação de veículos disciplinada na alínea f do inciso I do caput é reduzido para 48,5 t, se os veículos: I - não forem originalmente fabricados para essa configuração, munidos do respectivo Certificado de Adequação à Legislação de Trânsito (CAT), expedido pelo órgão máximo executivo de trânsito da União; ou II - no caso de veículos modificados, não atenderem os requisitos técnicos específicos de inspeção estabelecidos pelo CONTRAN.\n\n§ 2º O limite de que trata o § 1º será de 54,5 t, se a CVC for tracionada por veículo dotado de dois eixos direcionais.\n\nArt. 7º Os veículos de característica rodoviária para transporte coletivo de passageiros terão os seguintes limites máximos de PBT e peso bruto transmitido por eixo nas superfícies das vias públicas:\n\nI - peso bruto por eixo: a) eixo simples dotado de 2 pneumáticos: 7 t; b) eixo simples dotado de 4 pneumáticos: 11 t; c) eixo duplo dotado de 6 pneumáticos: 14,5 t; d) eixo duplo dotado de 8 pneumáticos: 18 t; e) dois eixos direcionais, com distância entre eixos de no mínimo 1,20 m, dotados de 2 (dois) pneumáticos cada: 13 t.\n\nII - PBT: somatório dos limites individuais dos eixos descritos no inciso I.\n\nParágrafo único. Não se aplicam as disposições deste artigo aos veículos de característica urbana para transporte coletivo de passageiros.\n\nArt. 8º Os limites de peso bruto por eixo e por conjunto de eixos, estabelecidos nos artigos 6º e 7º, só prevalecem se todos os pneumáticos de um mesmo conjunto de eixos forem da mesma rodagem e calçarem rodas no mesmo diâmetro.\n\nParágrafo único. A soma da capacidade máxima de carga dos pneumáticos instalados no respectivo eixo ou conjunto de eixos prevalece sobre os limites de peso bruto por eixo e por conjunto de eixos de que trata o caput.\n\nArt. 9º Considera-se eixos em tandem 2 ou mais eixos que constituam um conjunto integral de suspensão, com distribuição de peso entre eles, podendo qualquer deles ser ou não motriz.\n\n§ 1º Quando em um conjunto de 2 ou mais eixos a distância entre os dois planos verticais paralelos, que contenham os centros das rodas for superior a 2,40 m, cada eixo será considerado como se fosse distanciado.\n\n§ 2º Em qualquer par de eixos ou conjunto de 3 eixos em tandem, com 4 pneumáticos em cada, com os respectivos limites legais de 17 t e 25,5 t, a diferença de PBT entre os eixos mais próximos não deverá exceder a 1,7 t.\n\n§ 3º (incluído pela Res. CONTRAN 1.015/2024) Observadas as disposições do art. 8º, o limite máximo de peso bruto por eixo isolado de dois pneumáticos de que trata o inciso II é de 7 toneladas para o eixo dianteiro dos veículos movidos a: I - Gás Natural Veicular (GNV), Gás Natural Liquefeito (GNL) e/ou biometano; II - propulsão híbrida, híbrida plug-in e elétrica; e III - hidrogênio e célula de combustível.\n\n§ 4º (incluído pela Res. CONTRAN 1.015/2024) Para os veículos do § 3º fica permitido o acréscimo de 1 t (uma tonelada) no PBT ou PBTC de que trata o inciso I do caput."
+      },
+      "explicacao": "**Atenção:** **esse é o bloco dos NÚMEROS, e todos caem.** **Limites por veículo ou combinação (art. 6º, I), sempre respeitada a CMT:** **(a) PBT de veículo NÃO articulado: 29 t; (b) peso combinado de veículos com reboque ou semirreboque, exceto caminhões: 39,5 t; (c) cavalo + semirreboque com comprimento INFERIOR a 16 m: 45 t; (d) semirreboque com eixos em TANDEM TRIPLO e comprimento SUPERIOR a 16 m: 54,5 t; (e) semirreboque com eixos DISTANCIADOS e comprimento IGUAL OU SUPERIOR a 16 m: 54,5 t; (f) semirreboque de QUATRO eixos (conjunto em tandem triplo + um eixo distanciado), comprimento igual ou superior a 17,5 m: 58,5 t; (g) caminhão + REBOQUE com comprimento INFERIOR a 17,5 m: 45 t; (h) caminhão + reboque com comprimento IGUAL OU SUPERIOR a 17,5 m: 57 t; (i) articulados com MAIS DE DUAS unidades e comprimento inferior a 17,5 m: 45 t; (j) CVC com mais de duas unidades: até 57 t, se cumpridos seis requisitos (máximo 7 eixos; comprimento entre 17,5 m e 19,8 m; unidade tratora do tipo caminhão-trator; freios conjugados; acoplamento automático reforçado; pino-rei e quinta roda conforme as normas ABNT)**. **O 58,5 t da letra “f” cai para 48,5 t se o veículo não foi fabricado para a configuração com CAT, ou se modificado não atende aos requisitos de inspeção (§ 1º); e vai a 54,5 t se a CVC for tracionada por veículo com DOIS eixos direcionais (§ 2º)**. **Pesos por eixo (art. 6º, II a VIII):** **eixo isolado de 2 pneus: 6 t; de 4 pneus: 10 t; conjunto de DOIS EIXOS DIRECIONAIS (distância mínima de 1,20 m, 2 pneus cada): 12 t; DOIS eixos em TANDEM (distância entre 1,20 m e 2,40 m): 17 t; DOIS eixos NÃO em tandem (1,20 a 2,40 m): 15 t; TRÊS eixos em tandem, só semirreboque: 25,5 t; dois eixos (um de 4 pneus e outro de 2, com suspensão especial): 9 t (até 1,20 m) ou 13,5 t (1,20 a 2,40 m)**. **Mnemônico: “6 e 10 isolado; 12, 17, 15 e 25,5 para conjuntos”**. **Ônibus rodoviário (art. 7º):** **eixo simples com 2 pneus: 7 t; com 4 pneus: 11 t; eixo duplo com 6 pneus: 14,5 t; com 8 pneus: 18 t; dois eixos direcionais de 2 pneus: 13 t; o PBT é a SOMA dos limites dos eixos; não vale para ônibus urbano**. **Art. 8º:** **os limites por eixo só valem se todos os pneus do conjunto são da MESMA RODAGEM e calçam rodas do MESMO DIÂMETRO; a soma da capacidade de carga dos pneus PREVALECE sobre os limites**. **Tandem (art. 9º): 2 ou mais eixos de conjunto integral de suspensão com distribuição de peso; se a distância passa de 2,40 m, cada eixo é considerado DISTANCIADO (§ 1º); nos pares de 17 t e nos conjuntos de 3 eixos de 25,5 t com 4 pneus em cada, a diferença de peso entre os eixos mais próximos não pode exceder 1,7 t (§ 2º)**. **Atualização (Res. 1.015/2024, art. 6º, §§ 3º e 4º):** **o eixo DIANTEIRO isolado de dois pneus pode chegar a 7 t (e não 6 t) nos veículos movidos a GNV, GNL e/ou biometano, híbridos, híbridos plug-in, elétricos, e a hidrogênio e célula de combustível; esses veículos podem ter ainda +1 t no PBT ou no PBTC do inciso I; vale o art. 8º (soma da capacidade dos pneus).**",
+      "resumo": [
+        "PBT de veículo não articulado: 29 t; combinação com reboque ou semirreboque (exceto caminhões): 39,5 t.",
+        "Cavalo e semirreboque: 45 t (menos de 16 m); 54,5 t (tandem triplo acima de 16 m ou eixos distanciados a partir de 16 m); 58,5 t (quatro eixos, 17,5 m ou mais).",
+        "Caminhão e reboque: 45 t (menos de 17,5 m); 57 t (17,5 m ou mais). Mais de duas unidades: 45 t (menos de 17,5 m); CVC até 57 t com seis requisitos.",
+        "A alínea “f” (58,5 t) cai para 48,5 t sem CAT ou sem requisitos de inspeção, e vai a 54,5 t se tracionada por veículo com dois eixos direcionais.",
+        "Eixo isolado: 6 t (2 pneus) e 10 t (4 pneus). Dois eixos direcionais: 12 t. Tandem duplo: 17 t. Dois eixos não em tandem: 15 t. Tandem triplo (semirreboque): 25,5 t.",
+        "Ônibus rodoviário: 7 t, 11 t, 14,5 t, 18 t e 13 t; PBT é a soma dos limites dos eixos; não vale para ônibus urbano.",
+        "Limites por eixo só valem com pneus da mesma rodagem e rodas do mesmo diâmetro; a capacidade dos pneus prevalece.",
+        "Tandem: distância acima de 2,40 m torna cada eixo distanciado; diferença entre eixos próximos não excede 1,7 t.",
+        "Eixo dianteiro isolado de dois pneus: 7 t (em vez de 6 t) para veículos a GNV, GNL, biometano, híbridos, elétricos e a hidrogênio; esses veículos ganham mais 1 t no PBT ou PBTC (Res. 1.015/2024)."
+      ],
+      "macete": "PBT 29 t. COMBINAÇÕES: 39,5 / 45 / 54,5 / 58,5 (semirreboque); 45 / 57 (caminhão + reboque); CVC 57 t. EIXOS: 6 e 10 (isolado); 12 (direcionais); 17 (tandem); 15 (não tandem); 25,5 (3 eixos).",
+      "pegadinhas": [
+        "Dizer que o PBT de veículo não articulado é 30 t (é 29 t).",
+        "Dizer que o cavalo com semirreboque de menos de 16 m pode ter 54,5 t (é 45 t).",
+        "Dizer que caminhão com reboque de 17,5 m ou mais é 45 t (é 57 t).",
+        "Trocar 17 t (tandem duplo) por 15 t (dois eixos não em tandem).",
+        "Dizer que o eixo isolado de 4 pneus tem limite de 12 t (é 10 t).",
+        "Dizer que o limite de tandem triplo, 25,5 t, vale para caminhão (aplica-se somente a semirreboque).",
+        "Dizer que os limites por eixo valem com pneus de rodagens diferentes (só prevalecem com a mesma rodagem e o mesmo diâmetro).",
+        "Dizer que os limites de eixo do art. 7º valem para ônibus urbano (não valem)."
+      ],
+      "questoes": [
+        {
+          "id": "a19-p02",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "prova",
+            "texto": "PRF 2021 · Cebraspe",
+            "conferido": true
+          },
+          "enunciado": "Com relação a limites de peso e dimensões para a circulação de veículos em vias públicas, excetuadas as condições para a emissão das autorizações especiais de trânsito, julgue o item subsequente. Cumpridos os requisitos legais, para a combinação de veículos de carga com mais de duas unidades, incluída a unidade tratora, o peso bruto total deve ser de até 60 toneladas.",
+          "gabarito": "E",
+          "comentario": "Na combinação de veículos de carga com mais de duas unidades, o PBTC é de 45 t (comprimento inferior a 17,5 m) ou, cumpridos os requisitos da CVC, de até 57 t. O limite de 60 t não existe na regra geral (acima disso só com AET).",
+          "dispositivo": "Res. CONTRAN 882/2021, arts. 6º a 9º"
+        },
+        {
+          "id": "a19-q27",
+          "tipo": "me",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O peso bruto total (PBT) máximo de um veículo não articulado, nas superfícies das vias públicas, segundo a Resolução CONTRAN nº 882/2021, é de:",
+          "opcoes": [
+            "23 t.",
+            "25 t.",
+            "29 t.",
+            "39,5 t.",
+            "45 t."
+          ],
+          "gabarito": "C",
+          "comentario": "Alternativa C. O PBT máximo de veículo não articulado é de 29 t (art. 6º, I, a). Os 39,5 t são o peso combinado de veículos com reboque ou semirreboque, exceto caminhões (alínea b), e os 45 t são um PBTC de combinação (alíneas c, g e i).",
+          "dispositivo": "Res. 882/2021, art. 6º, I, “a”"
+        },
+        {
+          "id": "a19-q28",
+          "tipo": "me",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O PBTC máximo de uma combinação de caminhão-trator e semirreboque, com duas unidades e comprimento total inferior a 16 m, é de:",
+          "opcoes": [
+            "39,5 t.",
+            "45 t.",
+            "48,5 t.",
+            "54,5 t.",
+            "57 t."
+          ],
+          "gabarito": "B",
+          "comentario": "Alternativa B. Para combinação articulada de duas unidades (caminhão-trator e semirreboque) com comprimento total inferior a 16 m, o PBTC máximo é de 45 t (art. 6º, I, c). Com eixos em tandem triplo e comprimento superior a 16 m, o limite sobe para 54,5 t (alínea d).",
+          "dispositivo": "Res. 882/2021, art. 6º, I, “c”"
+        },
+        {
+          "id": "a19-q29",
+          "tipo": "me",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O peso bruto máximo por conjunto de dois eixos em tandem, quando a distância entre os planos verticais que contêm os centros das rodas for superior a 1,20 m e inferior ou igual a 2,40 m, é de:",
+          "opcoes": [
+            "12 t.",
+            "15 t.",
+            "17 t.",
+            "20 t.",
+            "25,5 t."
+          ],
+          "gabarito": "C",
+          "comentario": "Art. 6º, V: 17 t. Os dois eixos não em tandem têm 15 t (inciso VI).",
+          "dispositivo": "Res. 882/2021, art. 6º, V"
+        },
+        {
+          "id": "a19-q30",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O peso combinado de veículos com reboque ou semirreboque, exceto caminhões, tem limite de 39,5 t.",
+          "gabarito": "C",
+          "comentario": "Certo. O peso combinado de veículos com reboque ou semirreboque, exceto caminhões, tem limite de 39,5 t (art. 6º, I, b). Todos os limites do inciso I valem respeitada a CMT da unidade tratora.",
+          "dispositivo": "Res. 882/2021, art. 6º, I, “b”"
+        },
+        {
+          "id": "a19-q31",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O PBTC das combinações de caminhão-trator e semirreboque com eixos em tandem triplo e comprimento total superior a 26 m é de 54,5 t.",
+          "gabarito": "E",
+          "comentario": "Errado. O item trocou “16 m” por “26 m”; o correto é “16 m”. (Res. 882/2021, art. 6º, I, “d”).",
+          "dispositivo": "Res. 882/2021, art. 6º, I, “d”"
+        },
+        {
+          "id": "a19-q32",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O PBTC da combinação de caminhão-trator e semirreboque com quatro eixos, com comprimento igual ou superior a 26,2 m, é de 58,5 t, reduzido para 48,5 t se os veículos não forem originalmente fabricados para essa configuração, com o respectivo CAT.",
+          "gabarito": "E",
+          "comentario": "Errado. O item trocou “17,5 m” por “26,2 m”; o correto é “17,5 m”. (Res. 882/2021, art. 6º, I, “f”, e § 1º).",
+          "dispositivo": "Res. 882/2021, art. 6º, I, “f”, e § 1º"
+        },
+        {
+          "id": "a19-q33",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O PBTC de combinação de caminhão e reboque com comprimento igual ou superior a 17,5 m é de 45 t.",
+          "gabarito": "E",
+          "comentario": "Com comprimento igual ou superior a 17,5 m o limite é de 57 t; os 45 t valem para comprimento inferior a 17,5 m (art. 6º, I, “g” e “h”).",
+          "dispositivo": "Res. 882/2021, art. 6º, I, “g” e “h”"
+        },
+        {
+          "id": "a19-q34",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "A CVC com mais de duas unidades pode ter PBTC de até 57 t, desde que tenha no máximo 7 eixos, comprimento entre 26,2 m e 19,8 m e unidade tratora do tipo caminhão-trator, entre outros requisitos.",
+          "gabarito": "E",
+          "comentario": "Errado. O item trocou “17,5 m” por “26,2 m”; o correto é “17,5 m”. (Res. 882/2021, art. 6º, I, “j”).",
+          "dispositivo": "Res. 882/2021, art. 6º, I, “j”"
+        },
+        {
+          "id": "a19-q35",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O peso bruto por eixo isolado de dois pneumáticos é de 6 t, e o de eixo isolado de quatro pneumáticos é de 10 t.",
+          "gabarito": "C",
+          "comentario": "Certo. O peso bruto por eixo isolado de dois pneumáticos é de 6 t (art. 6º, II), e o de eixo isolado de quatro pneumáticos é de 10 t (inciso III). O dobro de pneumáticos aumenta o limite de 6 t para 10 t, e não para 12 t.",
+          "dispositivo": "Res. 882/2021, art. 6º, II e III"
+        },
+        {
+          "id": "a19-q36",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O peso bruto por conjunto de dois eixos direcionais, com distância entre eixos de no mínimo 1,44 m, dotados de dois pneumáticos cada, é de 12 t.",
+          "gabarito": "E",
+          "comentario": "Errado. O item trocou “1,20 m” por “1,44 m”; o correto é “1,20 m”. (Res. 882/2021, art. 6º, IV).",
+          "dispositivo": "Res. 882/2021, art. 6º, IV"
+        },
+        {
+          "id": "a19-q37",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O peso bruto por conjunto de três eixos em tandem, aplicável somente a semirreboque, é de 25,5 t.",
+          "gabarito": "C",
+          "comentario": "Certo. O peso bruto por conjunto de três eixos em tandem, aplicável somente a semirreboque, é de 25,5 t, quando a distância entre os três planos verticais que contêm os centros das rodas for superior a 1,20 m e igual ou inferior a 2,40 m (art. 6º, VII). Para dois eixos em tandem, o limite é de 17 t (inciso V).",
+          "dispositivo": "Res. 882/2021, art. 6º, VII"
+        },
+        {
+          "id": "a19-q38",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Os limites de peso por eixo do art. 7º, para veículos de transporte coletivo de passageiros, aplicam-se também aos veículos de característica urbana.",
+          "gabarito": "E",
+          "comentario": "O parágrafo único do art. 7º exclui os veículos de característica urbana.",
+          "dispositivo": "Res. 882/2021, art. 7º, parágrafo único"
+        },
+        {
+          "id": "a19-q39",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Nos veículos rodoviários de passageiros, o eixo simples dotado de 2 pneumáticos tem limite de 7 t, e o PBT é o somatório dos limites individuais dos eixos.",
+          "gabarito": "C",
+          "comentario": "Certo. Nos veículos rodoviários de passageiros, o eixo simples com 2 pneumáticos tem limite de 7 t, e o PBT é a soma dos limites individuais dos eixos (art. 7º, I, a, e II). A regra geral do art. 6º, II, para eixo isolado de dois pneumáticos é de 6 t, e por isso o item vale só para esses veículos.",
+          "dispositivo": "Res. 882/2021, art. 7º"
+        },
+        {
+          "id": "a19-q40",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Os limites de peso por eixo só prevalecem se todos os pneumáticos de um mesmo conjunto de eixos forem da mesma rodagem e calçarem rodas no mesmo diâmetro, e a soma da capacidade máxima dos pneumáticos prevalece sobre esses limites.",
+          "gabarito": "C",
+          "comentario": "Certo. Os limites de peso por eixo só prevalecem se todos os pneumáticos de um mesmo conjunto de eixos tiverem a mesma rodagem e calçarem rodas do mesmo diâmetro, e a soma da capacidade máxima dos pneumáticos prevalece sobre esses limites (art. 8º e parágrafo único). Se os pneus não aguentam, o limite menor é que vale.",
+          "dispositivo": "Res. 882/2021, art. 8º"
+        },
+        {
+          "id": "a19-q41",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Quando, em um conjunto de eixos, a distância entre os planos verticais que contêm os centros das rodas for superior a 2,90 m, cada eixo será considerado como se fosse distanciado.",
+          "gabarito": "E",
+          "comentario": "Errado. O item trocou “2,40 m” por “2,90 m”; o correto é “2,40 m”. (Res. 882/2021, art. 9º, § 1º).",
+          "dispositivo": "Res. 882/2021, art. 9º, § 1º",
+          "soSimulado": true
+        },
+        {
+          "id": "a19-q304",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Segundo a Res. CONTRAN 882/2021, com a redação da Res. 1.015/2024, o eixo dianteiro isolado de dois pneumáticos dos veículos elétricos pode ter até 7 t.",
+          "gabarito": "C",
+          "comentario": "Certo. Pela redação dada pela Res. 1.015/2024, o eixo dianteiro isolado de dois pneumáticos dos veículos elétricos pode ter até 7 t (art. 6º, § 3º, II). A regra geral para eixo isolado de dois pneumáticos é de 6 t (art. 6º, II).",
+          "dispositivo": "Res. 882/2021, art. 6º, § 3º",
+          "soSimulado": true
+        },
+        {
+          "id": "a19-q305",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Os veículos movidos a GNV, elétricos e híbridos podem ter acréscimo de 2 t no PBT ou PBTC.",
+          "gabarito": "E",
+          "comentario": "Errado. O acréscimo permitido no PBT ou PBTC para os veículos movidos a GNV, elétricos e híbridos é de 1 t, e não de 2 t (art. 6º, § 4º).",
+          "dispositivo": "Res. 882/2021, art. 6º, § 4º",
+          "soSimulado": true
+        },
+        {
+          "id": "a19-q306",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O limite de 7 t no eixo dianteiro dos veículos a GNV e elétricos se aplica sem considerar a capacidade de carga dos pneumáticos.",
+          "gabarito": "E",
+          "comentario": "Devem ser observadas as disposições do art. 8º; a soma da capacidade máxima de carga dos pneus prevalece.",
+          "dispositivo": "Res. 882/2021, art. 6º, § 3º c/c art. 8º",
+          "soSimulado": true
+        }
+      ]
+    },
+    {
+      "id": "a19-b4",
+      "titulo": "Passou do limite? AET, AE e as exceções históricas (arts. 10, 11, 13, 14 e 17)",
+      "incidencia": "media",
+      "lei": {
+        "artigo": "Res. CONTRAN 882/2021, arts. 10, 11, 13, 14 e 17 (trechos)",
+        "texto": "Art. 10. Não será permitido registro e licenciamento de veículos com limites de peso excedentes aos fixados nesta Resolução.\n\nArt. 11. Ao veículo ou à combinação de veículos utilizados no transporte de carga que não se enquadre nos limites de peso e dimensões estabelecidos nesta Resolução, poderá ser concedida, pelo OEER, AET com prazo certo, válida para cada viagem ou por período, atendidas as medidas de segurança regulamentadas pelo CONTRAN.\n\nParágrafo único. A AET também pode ser concedida quando a carga não atende aos limites de dimensões de que trata esta Resolução.\n\nArt. 13. Os veículos em circulação, com dimensões excedentes aos limites fixados no art. 4º, registrados e licenciados até 13 de novembro de 1996, poderão circular até seu sucateamento, mediante AE e segundo os seguintes critérios:\n\nI - para veículos que tenham como dimensões máximas até 20 m de comprimento; até 2,86 m de largura; e até 4,40 m de altura, será concedida AE, de forma definitiva, fornecida pelo OEER, devidamente visada pelo proprietário do veículo ou seu representante credenciado, podendo circular durante as 24 horas do dia, com validade até o seu sucateamento, e que conterá os seguintes dados: a) nome e endereço do proprietário do veículo; b) cópia do Certificado de Registro e Licenciamento do Veículo (CRLV) ou apresentação do CRLV-e; e c) desenho do veículo, suas dimensões e excessos.\n\n(...)\n\nArt. 14. Para os veículos registrados e licenciados até 13 de novembro de 1996, com balanço traseiro superior a 3,5 m e limitado a 4,2 m, respeitados os 60% da distância entre os eixos, será concedida AE fornecida pela autoridade com circunscrição sobre a via, com validade máxima de 1 ano e renovada até o sucateamento do veículo.\n\nArt. 17. Excepcionalmente será concedida AET para as CVC com PBTC de até 74 t e comprimento inferior a 25 m, desde que suas unidades tracionadas tenham sido registradas até 03 de fevereiro de 2006, respeitadas as restrições impostas pelos OEER.\n\n§ 1º A concessão da AET de que trata o caput é condicionada à apresentação de laudo técnico atestando as condições de estabilidade e de segurança da CVC, elaborado e assinado por profissional de engenharia qualificado e legalmente habilitado a assumir a responsabilidade técnica, acompanhado da respectiva Anotação de Responsabilidade Técnica (ART) emitida junto ao órgão de registro profissional competente.\n\n§ 2º Para os veículos de transporte de animais vivos (VTAV - boiadeiros) articulados (Romeu e Julieta) com até 25 m: I - fica permitida a concessão de AET; e II - isenta-se o requisito da data de registro as unidades tracionadas de que trata o caput deste parágrafo; e\n\nIII - fica permitida autorização para trânsito diuturno (inciso incluído pela Deliberação CONTRAN 250/2021).\n\n§ 3º Para CVC cujo comprimento seja de no máximo 19,80 m, o trânsito será diuturno."
+      },
+      "explicacao": "**O que fazer com o veículo ou a carga que passam dos limites?** **Registro (art. 10):** **não se registra nem se licencia veículo com limites de peso excedentes aos fixados**. **AET (art. 11):** **ao veículo ou combinação de CARGA que não se enquadre nos limites de peso e dimensões, o OEER pode conceder AET “com PRAZO CERTO”, válida para CADA VIAGEM ou por PERÍODO, atendidas as medidas de segurança do CONTRAN**; **também pode ser concedida quando a CARGA não atende aos limites de DIMENSÕES (parágrafo único)**. **Veículos antigos (art. 13):** **os registrados e licenciados até 13 DE NOVEMBRO DE 1996 com dimensões acima do art. 4º podem circular até o SUCATEAMENTO, mediante AE**; **se têm até 20 m de comprimento, 2,86 m de largura e 4,40 m de altura, a AE é DEFINITIVA, fornecida pelo OEER, visada pelo proprietário, circula 24 HORAS por dia, com validade até o sucateamento, e traz: nome e endereço do proprietário, cópia do CRLV (ou CRLV-e) e desenho do veículo com dimensões e excessos**. **Balanço traseiro (art. 14):** **veículos licenciados até 13/11/1996 com balanço traseiro acima de 3,5 m e até 4,2 m (respeitados os 60% da distância entre eixos) recebem AE com validade MÁXIMA de 1 ANO, renovada até o sucateamento**. **CVC grandes (art. 17):** **AET excepcional para CVC com PBTC de até 74 t e comprimento inferior a 25 m, desde que as unidades tracionadas tenham sido registradas até 3 de fevereiro de 2006, respeitadas as restrições dos OEER**; **exige laudo técnico de engenheiro, com ART (§ 1º)**; **boiadeiros articulados (Romeu e Julieta) até 25 m: AET permitida, sem o requisito da data e com autorização para trânsito DIUTURNO (§ 2º, I a III; o inciso III veio da Deliberação 250/2021)**; **CVC de até 19,80 m: trânsito DIUTURNO, isto é, dia e noite (§ 3º)**. **Você viu na Aula 16 a AET da CTV/CTVP (validade de 1 ano); aqui a AET é “por viagem ou por período”.** **Na prova, repare em qual norma a questão pede.**",
+      "resumo": [
+        "Não se registra nem se licencia veículo com limites de peso excedentes.",
+        "AET para transporte de carga fora dos limites de peso e dimensões: com prazo certo, por viagem ou por período, e também quando só a carga excede as dimensões.",
+        "Veículos registrados e licenciados até 13/11/1996 com dimensões acima do limite: AE até o sucateamento; até 20 m, 2,86 m e 4,40 m a AE é definitiva e vale 24 horas.",
+        "Balanço traseiro entre 3,5 m e 4,2 m (veículos até 13/11/1996): AE de validade máxima de 1 ano, renovável até o sucateamento.",
+        "CVC de até 74 t e menos de 25 m, unidades tracionadas registradas até 03/02/2006: AET excepcional, com laudo de engenheiro e ART.",
+        "Boiadeiros articulados de até 25 m: AET permitida, sem o requisito da data.",
+        "CVC de até 19,80 m: trânsito diuturno."
+      ],
+      "macete": "AET: prazo certo, VIAGEM ou PERÍODO. VELHOS (até 13/11/1996): AE até a sucata; 20 m × 2,86 m × 4,40 m = definitiva, 24 h. CVC até 74 t e < 25 m: unidades registradas até 03/02/2006 + laudo e ART.",
+      "pegadinhas": [
+        "Dizer que o veículo com peso excedente pode ser registrado se tiver AET (o registro é vedado).",
+        "Dizer que a AET para carga fora dos limites é por prazo indeterminado (é com prazo certo, por viagem ou por período).",
+        "Dizer que a AET só é concedida quando o veículo excede (também quando só a carga excede as dimensões).",
+        "Trocar 13 de novembro de 1996 por outra data.",
+        "Dizer que a AE dos veículos antigos de até 20 m é anual (é definitiva, até o sucateamento).",
+        "Dizer que o trânsito da CVC de até 19,80 m é só diurno (é diuturno).",
+        "Esquecer o laudo técnico e a ART para a AET das CVC de até 74 t."
+      ],
+      "questoes": [
+        {
+          "id": "a19-q42",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Não será permitido registro e licenciamento de veículos com limites de peso excedentes aos fixados na Resolução CONTRAN nº 882/2021.",
+          "gabarito": "C",
+          "comentario": "Certo. Não é permitido registrar e licenciar veículos com limites de peso acima dos fixados na resolução (art. 10). O mesmo ocorre com as dimensões, no art. 4º, § 8º.",
+          "dispositivo": "Res. 882/2021, art. 10"
+        },
+        {
+          "id": "a19-q43",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Ao veículo ou à combinação de veículos de carga que não se enquadre nos limites de peso e dimensões poderá ser concedida, pelo OEER, AET com prazo certo, válida para cada viagem ou por período.",
+          "gabarito": "C",
+          "comentario": "Certo. Ao veículo ou combinação de veículos de carga que não se enquadre nos limites de peso e dimensões, o OEER pode conceder AET com prazo certo, válida para cada viagem ou por período, atendidas as medidas de segurança do CONTRAN (art. 11, caput). A concessão é possível (“poderá”), e não obrigatória.",
+          "dispositivo": "Res. 882/2021, art. 11"
+        },
+        {
+          "id": "a19-q44",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "A AET também pode ser concedida quando a carga não atende aos limites de dimensões da resolução.",
+          "gabarito": "C",
+          "comentario": "Certo. A AET também pode ser concedida quando a carga não atende aos limites de dimensões da resolução (art. 11, parágrafo único). Ou seja, o excesso pode ser do veículo ou da própria carga.",
+          "dispositivo": "Res. 882/2021, art. 11, parágrafo único"
+        },
+        {
+          "id": "a19-q45",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "A AET concedida ao veículo de carga que excede os limites de peso e dimensões tem prazo indeterminado, vigorando até o sucateamento do veículo.",
+          "gabarito": "E",
+          "comentario": "A AET do art. 11 é com prazo certo, por viagem ou por período. A validade até o sucateamento é característica da AE dos veículos antigos (art. 13).",
+          "dispositivo": "Res. 882/2021, arts. 11 e 13"
+        },
+        {
+          "id": "a19-q46",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Os veículos registrados e licenciados até 13 de novembro de 1996 com dimensões excedentes aos limites do art. 4º poderão circular até seu sucateamento, mediante AE.",
+          "gabarito": "C",
+          "comentario": "Certo. Veículos registrados e licenciados até 13 de novembro de 1996, com dimensões acima dos limites do art. 4º, podem circular até o sucateamento, mediante AE (Autorização Específica) (art. 13, caput). Há critérios de dimensão e de dados exigidos na AE.",
+          "dispositivo": "Res. 882/2021, art. 13"
+        },
+        {
+          "id": "a19-q47",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Para veículos com até 10 m de comprimento, até 2,86 m de largura e até 4,40 m de altura, a AE do art. 13 é definitiva, com validade até o sucateamento, e permite circular durante as 24 horas do dia.",
+          "gabarito": "E",
+          "comentario": "Errado. O item trocou “20 m” por “10 m”; o correto é “20 m”. (Res. 882/2021, art. 13, I).",
+          "dispositivo": "Res. 882/2021, art. 13, I"
+        },
+        {
+          "id": "a19-q48",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Para veículos registrados e licenciados até 13 de novembro de 1996 com balanço traseiro superior a 5,2 m e limitado a 4,2 m, respeitados os 60% da distância entre eixos, será concedida AE com validade máxima de 1 ano, renovada até o sucateamento.",
+          "gabarito": "E",
+          "comentario": "Errado. O item trocou “3,5 m” por “5,2 m”; o correto é “3,5 m”. (Res. 882/2021, art. 14).",
+          "dispositivo": "Res. 882/2021, art. 14"
+        },
+        {
+          "id": "a19-q49",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Excepcionalmente será concedida AET para as CVC com PBTC de até 74 t e comprimento inferior a 35 m, desde que suas unidades tracionadas tenham sido registradas até 3 de fevereiro de 2006.",
+          "gabarito": "E",
+          "comentario": "Errado. O item trocou “25 m” por “35 m”; o correto é “25 m”. (Res. 882/2021, art. 17).",
+          "dispositivo": "Res. 882/2021, art. 17"
+        },
+        {
+          "id": "a19-q50",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "A concessão da AET para as CVC de até 74 t depende de laudo técnico assinado por profissional de engenharia habilitado, acompanhado de ART.",
+          "gabarito": "C",
+          "comentario": "Certo. A AET para CVC com PBTC de até 74 t (e comprimento inferior a 25 m, com unidades tracionadas registradas até 03/02/2006) exige laudo técnico sobre estabilidade e segurança, elaborado e assinado por engenheiro habilitado, com a respectiva ART (art. 17, § 1º).",
+          "dispositivo": "Res. 882/2021, art. 17, § 1º"
+        },
+        {
+          "id": "a19-q51",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Para CVC cujo comprimento seja de no máximo 29,70 m, o trânsito será diuturno.",
+          "gabarito": "E",
+          "comentario": "Errado. O item trocou “19,80 m” por “29,70 m”; o correto é “19,80 m”. (Res. 882/2021, art. 17, § 3º).",
+          "dispositivo": "Res. 882/2021, art. 17, § 3º"
+        },
+        {
+          "id": "a19-q307",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Para os veículos de transporte de animais vivos (boiadeiros) articulados de até 100 m, a resolução permite a autorização para trânsito diuturno.",
+          "gabarito": "E",
+          "comentario": "Errado. O item trocou “25 m” por “100 m”; o correto é “25 m”. (Res. 882/2021, art. 17, § 2º, III).",
+          "dispositivo": "Res. 882/2021, art. 17, § 2º, III"
+        }
+      ]
+    },
+    {
+      "id": "a19-b5",
+      "titulo": "Pesagem e tolerâncias: 5%, 12,5%, transbordo e a conta da multa (arts. 49 a 59)",
+      "incidencia": "alta",
+      "lei": {
+        "artigo": "Res. CONTRAN 882/2021, arts. 49 a 59",
+        "texto": "Art. 49. A fiscalização de peso dos veículos deve ser feita por equipamento de pesagem ou, na impossibilidade, pela verificação de documento fiscal ou de transporte.\n\n§ 1º Os equipamentos fixos ou portáteis utilizados na pesagem de veículos devem ter seu modelo aprovado pelo INMETRO, de acordo com a legislação metrológica em vigor.\n\n§ 2º A fiscalização em equipamento de pesagem, devidamente aferida e certificada pelo INMETRO, deverá prevalecer em relação à fiscalização por verificação do peso lançado em documento fiscal ou de transporte.\n\n§ 3º A fiscalização dos limites de peso dos veículos por meio do peso declarado na Nota Fiscal, Conhecimento, Manifesto de carga ou outros documentos que contenham o peso da carga declarado, poderá ser feita em qualquer tempo ou local, não sendo admitida qualquer tolerância sobre o peso declarado.\n\n§ 4º O documento de fiscal deverá possuir declaração do peso em kg.\n\n§ 5º A ausência do peso da carga no documento fiscal pode ensejar o encaminhamento do veículo para aferição em equipamento de pesagem ou a apresentação de documento fiscal substituto com a respectiva informação.\n\nArt. 50. Na fiscalização de peso dos veículos por equipamento de pesagem serão admitidas as seguintes tolerâncias:\n\nI - 5% sobre os limites de PBT ou PBTC; e\n\nII - 12,5% sobre os limites de peso bruto transmitido por eixo de veículos à superfície das vias públicas.\n\n§ 1º Os veículos ou combinação de veículos com PBT ou PBTC regulamentar igual ou inferior a 50 t devem ser fiscalizados apenas quanto aos limites de PBT ou PBTC, observada a tolerância prevista no inciso I do caput.\n\n§ 2º O veículo de que trata o § 1º que ultrapassar a tolerância máxima sobre o limite do PBT ou PBTC também será fiscalizado quanto ao excesso de peso por eixo, aplicando-se as penalidades cumulativamente, respeitadas as tolerâncias máximas previstas nos incisos I e II do caput.\n\n§ 3º No carregamento dos veículos, a tolerância máxima prevista neste artigo não pode ser incorporada aos limites de peso previstos em regulamentação do CONTRAN.\n\nArt. 51. Cabe ao transportador atender aos limites técnicos e legais de resistência dos eixos do veículo.\n\nArt. 52. Quando o peso verificado for igual ou inferior ao PBT ou PBTC estabelecido para o veículo, acrescido da tolerância de 5%, mas ocorrer excesso de peso em algum dos eixos ou conjunto de eixos, aplicar-se-á multa somente sobre a parcela que exceder essa tolerância.\n\n§ 1º A carga deverá ser remanejada ou deverá ser efetuado transbordo, de modo que os excessos por eixo sejam eliminados.\n\n§ 2º As disposições previstas no caput não se aplicam aos veículos de que trata o § 1º do art. 50.\n\nArt. 53. Quando o peso verificado estiver acima do PBT ou PBTC estabelecido para o veículo, acrescido da tolerância de 5%, aplicar-se-á a multa somente sobre a parcela que exceder essa tolerância.\n\nParágrafo único. Deverá ser efetuado o transbordo do excesso que ultrapassar a tolerância.\n\nArt. 54. O veículo só poderá prosseguir viagem após sanadas as irregularidades, observadas as condições de segurança.\n\n§ 1º A critério do agente, avaliados os riscos e as condições de segurança, poderá ser dispensado o remanejamento ou transbordo de produtos perigosos, produtos perecíveis, cargas vivas e passageiros.\n\n§ 2º Nos casos em que não for dispensado o remanejamento ou transbordo da carga, o veículo deverá ser recolhido ao depósito, sendo liberado somente após sanada a irregularidade e pagas todas as despesas de remoção e estada.\n\n§ 3º O saneamento da irregularidade não impede a aplicação da multa cabível.\n\nArt. 55. Na fiscalização de peso por eixo ou conjunto de eixos, independentemente da natureza da carga, o veículo poderá prosseguir viagem sem remanejamento ou transbordo, desde que os excessos aferidos em cada eixo ou conjunto de eixos sejam simultaneamente inferiores a 12,5% do menor valor entre os pesos e capacidades máximos estabelecidos pelo Contran e os pesos e capacidades indicados pelo fabricante ou importador, nos termos do art. 100 do CTB.\n\nParágrafo único. A tolerância para fins de remanejamento ou transbordo de que trata o caput não será cumulativa aos limites estabelecidos no art. 50 desta Resolução.\n\nArt. 56. Para fins dos §§ 4º e 6º do art. 257 do CTB, considera-se embarcador o remetente ou expedidor da carga, mesmo se o frete for a pagar.\n\nArt. 57. O cálculo do valor da multa de excesso de peso se dará nos termos do inciso V, e respectivas alíneas, do art. 231 do CTB.\n\n§ 1º Mesmo que haja excessos simultâneos nos pesos por eixo ou conjunto de eixos e no PBT ou PBTC, a multa para infração de natureza média prevista no inciso V do art. 231 do CTB será aplicada uma única vez.\n\n§ 2º Quando houver excessos tanto no peso por eixo quanto no PBT ou PBTC, os valores dos acréscimos à multa serão calculados isoladamente e somados entre si, sendo adicionado ao resultado o valor inicial referente à infração de natureza média.\n\n§ 3º O valor do acréscimo à multa será calculado nos seguintes termos:\n\nI - enquadrar o excesso total de acordo com o disposto nas alíneas do inciso V do art. 231 do CTB;\n\nII - dividir o excesso total por 200 kg, arredondando-se o valor para o inteiro superior, resultando na quantidade de frações; e\n\nIII - multiplicar o resultado de frações pelo valor previsto para a faixa do excesso indicada no inciso I.\n\nArt. 58. As infrações por excesso da CMT de que trata o inciso X do art. 231 do CTB serão aplicadas, a depender da relação entre o excesso de peso apurado e a CMT, da seguinte forma:\n\nI - até 600 kg: infração média, com valor conforme definido no CTB;\n\nII - entre 601 kg e 1.000 kg: infração grave, com valor conforme definido no CTB; e\n\nIII - acima de 1.000 kg: infração gravíssima, com valor conforme definido no CTB, aplicado a cada 500 kg ou fração de excesso de peso apurado.\n\nArt. 59. Nas fiscalizações realizadas com o uso de instrumentos ou equipamentos de aferição de peso de veículos, deve ser assegurado o acesso à documentação comprobatória de atendimento à legislação metrológica."
+      },
+      "explicacao": "Esse é **o bloco que o PRF usa na balança** e que **mais cai de toda a Resolução 882**. **Como se fiscaliza (art. 49):** **por EQUIPAMENTO DE PESAGEM ou, se impossível, pela verificação de DOCUMENTO FISCAL ou de transporte**; **os equipamentos têm modelo aprovado pelo INMETRO (§ 1º)**; **a pesagem em equipamento aferido e certificado PREVALECE sobre o peso lançado no documento fiscal (§ 2º)**; **pelo peso declarado na nota fiscal, conhecimento ou manifesto, a fiscalização pode ser feita em QUALQUER TEMPO OU LOCAL, SEM qualquer tolerância (§ 3º)**; **o documento deve declarar o peso em KG (§ 4º)**; **sem o peso no documento, o veículo pode ser levado a pesagem ou apresentar documento substituto (§ 5º)**. **Tolerâncias (art. 50):** **5% sobre os limites de PBT ou PBTC; 12,5% sobre os limites de peso por EIXO**. **Veículos com PBT/PBTC regulamentar de até 50 t: fiscalizados apenas quanto ao PBT/PBTC (§ 1º); se passarem da tolerância, também são fiscalizados quanto aos EIXOS, com penalidades cumulativas (§ 2º)**. **A tolerância NÃO pode ser incorporada ao carregamento (§ 3º): o transportador não pode “carregar já contando com os 5%”**. **Multa e transbordo (arts. 52 e 53):** **se o PBT/PBTC está dentro dos 5%, mas há excesso em eixo, a multa incide SÓ SOBRE A PARCELA que excede a tolerância, e a carga é remanejada ou transbordada para eliminar os excessos por eixo (§ 1º); se o peso passa do PBT/PBTC mais 5%, a multa incide só sobre a parcela acima da tolerância, e se faz o TRANSBORDO do excesso que ultrapassar a tolerância**. **Prosseguir viagem (art. 54):** **só depois de sanadas as irregularidades, com segurança**; **a critério do agente, pode-se dispensar remanejamento/transbordo de produtos PERIGOSOS, PERECÍVEIS, CARGAS VIVAS e PASSAGEIROS (§ 1º)**; **se não dispensado, o veículo é RECOLHIDO ao depósito até sanar a irregularidade e pagar remoção e estada (§ 2º)**; **sanar não impede a multa (§ 3º)**. **Art. 55:** **por EIXO, o veículo pode prosseguir sem remanejar se os excessos em cada eixo forem SIMULTANEAMENTE inferiores a 12,5% do menor valor entre o limite do CONTRAN e o do fabricante; essa tolerância não se soma à do art. 50**. **Art. 56:** **embarcador é o REMETENTE ou EXPEDIDOR da carga, mesmo se o frete for a pagar**. **Conta da multa (art. 57):** **mesmo com excessos simultâneos no eixo e no PBT/PBTC, a infração MÉDIA do art. 231, V, é aplicada UMA ÚNICA VEZ; os acréscimos (por eixo e por PBT/PBTC) são calculados isoladamente, SOMADOS, e acrescidos ao valor inicial da média; o acréscimo é: enquadrar o excesso total nas alíneas do art. 231, V; DIVIDIR por 200 kg, arredondando PARA CIMA; multiplicar pelo valor da faixa**. **Excesso de CMT (art. 58, art. 231, X):** **até 600 kg: média; de 601 a 1.000 kg: grave; acima de 1.000 kg: gravíssima, a cada 500 kg ou fração**. **Art. 59:** **nas fiscalizações com instrumentos de pesagem, deve-se assegurar acesso à documentação de conformidade metrológica**.",
+      "resumo": [
+        "Pesagem em equipamento aprovado pelo INMETRO ou, na impossibilidade, verificação do documento fiscal; a balança aferida prevalece.",
+        "Pelo peso declarado em documento fiscal, a fiscalização pode ocorrer em qualquer tempo ou local, sem tolerância; o peso deve estar em kg.",
+        "Tolerâncias na pesagem: 5% sobre PBT/PBTC e 12,5% sobre o peso por eixo.",
+        "Veículos com PBT/PBTC regulamentar de até 50 t: só PBT/PBTC; se passarem da tolerância, também por eixo, com penalidades cumulativas.",
+        "A tolerância não pode ser incorporada ao carregamento.",
+        "Multa só sobre a parcela que exceder a tolerância; remanejamento ou transbordo do excesso.",
+        "Só prossegue viagem após sanar; dispensa possível para perigosos, perecíveis, cargas vivas e passageiros; sem dispensa, depósito até sanar e pagar remoção e estada; sanar não impede a multa.",
+        "Prossegue sem remanejar se os excessos por eixo forem simultaneamente inferiores a 12,5% do menor limite.",
+        "Embarcador: remetente ou expedidor, mesmo com frete a pagar.",
+        "Multa: média aplicada uma só vez; acréscimos calculados por frações de 200 kg arredondadas para cima e somados.",
+        "Excesso de CMT: até 600 kg média; 601 a 1.000 kg grave; acima de 1.000 kg gravíssima a cada 500 kg ou fração."
+      ],
+      "macete": "TOLERÂNCIA: 5% (PBT/PBTC) e 12,5% (eixo). Documento fiscal: SEM tolerância. Multa: só sobre o que passa da tolerância. Frações de 200 kg, ARREDONDA PRA CIMA. CMT: 600 / 1.000 / 500 kg.",
+      "pegadinhas": [
+        "Dizer que a tolerância de 5% vale também para o peso declarado na nota fiscal (não se admite tolerância sobre o peso declarado).",
+        "Trocar as tolerâncias (5% é do PBT/PBTC; 12,5% é do eixo).",
+        "Dizer que a multa incide sobre todo o excesso de peso (incide só sobre a parcela que excede a tolerância).",
+        "Dizer que a tolerância pode ser usada no carregamento (não pode ser incorporada).",
+        "Dizer que o veículo pode prosseguir viagem pagando a multa, sem remanejar ou transbordar (só após sanadas as irregularidades, salvo dispensa para perigosos, perecíveis, cargas vivas e passageiros).",
+        "Dizer que sanar a irregularidade afasta a multa (não impede a multa).",
+        "Dizer que o embarcador é o destinatário da carga (é o remetente ou expedidor, mesmo com frete a pagar).",
+        "Dizer que as frações de 200 kg são arredondadas para baixo (arredonda-se para o inteiro superior).",
+        "Dizer que, com excessos simultâneos no eixo e no PBT, aplicam-se duas multas médias (aplica-se uma única média, com acréscimos somados)."
+      ],
+      "questoes": [
+        {
+          "id": "a19-p04",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "prova",
+            "texto": "PRF 2021 · Cebraspe (adaptada à lei atual)",
+            "conferido": true
+          },
+          "enunciado": "No que concerne a campanha educativa de trânsito e fiscalização de peso dos veículos por balança rodoviária, julgue o item que se segue. Em rodovias federais, na fiscalização de peso dos veículos por balança rodoviária, é admitida a tolerância de 12,5 % sobre os limites de peso regulamentares por eixo de veículos transmitidos à superfície das vias públicas.",
+          "gabarito": "C",
+          "comentario": "A Res. 882/2021 admite tolerância de 5% sobre o PBT ou PBTC e de 12,5% sobre o peso por eixo na pesagem por equipamento. Na prova de 2021, pela norma da época, o gabarito foi \"errado\"; pela regra atual, o item está certo.",
+          "dispositivo": "Res. CONTRAN 882/2021, art. 50, II"
+        },
+        {
+          "id": "a19-p05",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "prova",
+            "texto": "PRF 2021 · Cebraspe",
+            "conferido": true
+          },
+          "enunciado": "No que concerne a campanha educativa de trânsito e fiscalização de peso dos veículos por balança rodoviária, julgue o item que se segue. Excetuados os produtos perigosos e a critério do policial rodoviário federal, desde que observadas as condições de segurança, produtos perecíveis e cargas vivas podem ser dispensados do remanejamento ou transbordo em caso de excesso de peso veicular.",
+          "gabarito": "E",
+          "comentario": "A critério do agente, avaliados os riscos e as condições de segurança, pode ser dispensado o remanejamento ou o transbordo de produtos perigosos, produtos perecíveis, cargas vivas e passageiros. O item erra ao tirar os produtos perigosos dessa possibilidade.",
+          "dispositivo": "Res. CONTRAN 882/2021, art. 54, § 1º"
+        },
+        {
+          "id": "a19-q52",
+          "tipo": "me",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Na fiscalização de peso por equipamento de pesagem, a tolerância admitida sobre os limites de peso bruto transmitido por eixo é de:",
+          "opcoes": [
+            "2,5%.",
+            "5%.",
+            "7,5%.",
+            "10%.",
+            "12,5%."
+          ],
+          "gabarito": "E",
+          "comentario": "Art. 50, II: 12,5% sobre os limites por eixo. A tolerância de 5% é sobre o PBT ou PBTC (inciso I).",
+          "dispositivo": "Res. 882/2021, art. 50, II"
+        },
+        {
+          "id": "a19-q53",
+          "tipo": "me",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Na fiscalização de peso por equipamento de pesagem, a tolerância admitida sobre os limites de PBT ou PBTC é de:",
+          "opcoes": [
+            "2,5%.",
+            "5%.",
+            "7,5%.",
+            "10%.",
+            "12,5%."
+          ],
+          "gabarito": "B",
+          "comentario": "Alternativa B. Na fiscalização por equipamento de pesagem, a tolerância sobre os limites de PBT ou PBTC é de 5% (art. 50, I). Os 12,5% são a tolerância sobre o peso por eixo (inciso II).",
+          "dispositivo": "Res. 882/2021, art. 50, I"
+        },
+        {
+          "id": "a19-q54",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "A fiscalização de peso dos veículos deve ser feita por equipamento de pesagem ou, na impossibilidade, pela verificação de documento fiscal ou de transporte.",
+          "gabarito": "C",
+          "comentario": "Certo. A fiscalização de peso é feita por equipamento de pesagem ou, na impossibilidade, pela verificação do documento fiscal ou de transporte (art. 49, caput). A pesagem é a regra, e o documento é o subsidiário.",
+          "dispositivo": "Res. 882/2021, art. 49"
+        },
+        {
+          "id": "a19-q55",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Os equipamentos fixos ou portáteis utilizados na pesagem devem ter seu modelo aprovado pelo INMETRO, e a fiscalização em equipamento aferido e certificado prevalece sobre a verificação do peso lançado em documento fiscal.",
+          "gabarito": "C",
+          "comentario": "Certo. Os equipamentos fixos ou portáteis de pesagem devem ter o modelo aprovado pelo INMETRO (art. 49, § 1º), e a fiscalização feita em equipamento aferido e certificado prevalece sobre a verificação do peso lançado em documento fiscal ou de transporte (§ 2º). Pelo documento declarado, não se admite tolerância (§ 3º).",
+          "dispositivo": "Res. 882/2021, art. 49, §§ 1º e 2º"
+        },
+        {
+          "id": "a19-q56",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Na fiscalização pelo peso declarado em Nota Fiscal ou Manifesto de carga, admite-se a tolerância de 5% sobre o peso declarado.",
+          "gabarito": "E",
+          "comentario": "Não é admitida qualquer tolerância sobre o peso declarado (art. 49, § 3º).",
+          "dispositivo": "Res. 882/2021, art. 49, § 3º"
+        },
+        {
+          "id": "a19-q57",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Os veículos ou combinações com PBT ou PBTC regulamentar igual ou inferior a 50 t devem ser fiscalizados apenas quanto aos limites de PBT ou PBTC, mas, se ultrapassarem a tolerância máxima, também serão fiscalizados quanto ao excesso por eixo, com penalidades cumulativas.",
+          "gabarito": "C",
+          "comentario": "Certo. Veículos ou combinações com PBT ou PBTC regulamentar igual ou inferior a 50 t são fiscalizados apenas quanto ao PBT ou PBTC, com a tolerância de 5% (art. 50, § 1º). Se passarem da tolerância máxima, também são fiscalizados quanto ao excesso por eixo, com penalidades cumulativas (§ 2º).",
+          "dispositivo": "Res. 882/2021, art. 50, §§ 1º e 2º"
+        },
+        {
+          "id": "a19-q58",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "No carregamento dos veículos, a tolerância máxima da fiscalização pode ser incorporada aos limites de peso previstos em regulamentação do CONTRAN.",
+          "gabarito": "E",
+          "comentario": "A tolerância não pode ser incorporada aos limites (art. 50, § 3º).",
+          "dispositivo": "Res. 882/2021, art. 50, § 3º"
+        },
+        {
+          "id": "a19-q59",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Quando o peso verificado estiver acima do PBT ou PBTC acrescido da tolerância de 4%, a multa é aplicada somente sobre a parcela que exceder essa tolerância, devendo ser efetuado o transbordo do excesso.",
+          "gabarito": "E",
+          "comentario": "Errado. O item trocou “5%” por “4%”; o correto é “5%”. (Res. 882/2021, art. 53).",
+          "dispositivo": "Res. 882/2021, art. 53"
+        },
+        {
+          "id": "a19-q60",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O veículo só poderá prosseguir viagem após sanadas as irregularidades, mas, a critério do agente, poderá ser dispensado o remanejamento ou transbordo de produtos perigosos, perecíveis, cargas vivas e passageiros.",
+          "gabarito": "C",
+          "comentario": "Certo. O veículo só prossegue viagem depois de sanadas as irregularidades, observadas as condições de segurança (art. 54, caput). A critério do agente, avaliados os riscos, pode ser dispensado o remanejamento ou transbordo de produtos perigosos, perecíveis, cargas vivas e passageiros (§ 1º).",
+          "dispositivo": "Res. 882/2021, art. 54"
+        },
+        {
+          "id": "a19-q61",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Não dispensado o remanejamento ou transbordo, o veículo é recolhido ao depósito e liberado somente após sanada a irregularidade e pagas as despesas de remoção e estada.",
+          "gabarito": "C",
+          "comentario": "Certo. Se o remanejamento ou transbordo não for dispensado, o veículo é recolhido ao depósito e só é liberado depois de sanada a irregularidade e pagas todas as despesas de remoção e estada (art. 54, § 2º). O custo fica com o infrator.",
+          "dispositivo": "Res. 882/2021, art. 54, § 2º"
+        },
+        {
+          "id": "a19-q62",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O saneamento da irregularidade de excesso de peso afasta a aplicação da multa cabível.",
+          "gabarito": "E",
+          "comentario": "O saneamento da irregularidade não impede a aplicação da multa cabível (art. 54, § 3º).",
+          "dispositivo": "Res. 882/2021, art. 54, § 3º"
+        },
+        {
+          "id": "a19-q63",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Para fins do art. 257, §§ 4º e 6º, do CTB, considera-se embarcador o remetente ou expedidor da carga, mesmo se o frete for a pagar.",
+          "gabarito": "C",
+          "comentario": "Certo. Para os fins do art. 257, §§ 4º e 6º, do CTB, considera-se embarcador o remetente ou expedidor da carga, mesmo se o frete for a pagar (art. 56). O embarcador é quem despacha a carga, e não quem paga o frete.",
+          "dispositivo": "Res. 882/2021, art. 56"
+        },
+        {
+          "id": "a19-q64",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Havendo excessos simultâneos no peso por eixo e no PBT ou PBTC, a multa de natureza média do art. 231, V, do CTB é aplicada uma única vez, somando-se os acréscimos calculados isoladamente.",
+          "gabarito": "C",
+          "comentario": "Certo. Havendo excessos simultâneos no peso por eixo e no PBT ou PBTC, a multa de natureza média do art. 231, V, do CTB é aplicada uma única vez, somando-se os acréscimos calculados isoladamente (art. 57, §§ 1º e 2º). Não há duas multas: é uma só, com acréscimos somados.",
+          "dispositivo": "Res. 882/2021, art. 57, §§ 1º e 2º"
+        },
+        {
+          "id": "a19-q65",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Para calcular o acréscimo à multa de excesso de peso, divide-se o excesso total por 50 kg, arredondando-se o valor para o inteiro superior, e multiplica-se o número de frações pelo valor da faixa de excesso.",
+          "gabarito": "E",
+          "comentario": "Errado. O item trocou “200 kg” por “50 kg”; o correto é “200 kg”. (Res. 882/2021, art. 57, § 3º).",
+          "dispositivo": "Res. 882/2021, art. 57, § 3º",
+          "soSimulado": true
+        },
+        {
+          "id": "a19-q66",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O excesso de CMT de até 300 kg configura infração média; de 601 a 1.000 kg, infração grave; e acima de 1.000 kg, infração gravíssima, aplicada a cada 500 kg ou fração de excesso.",
+          "gabarito": "E",
+          "comentario": "Errado. O item trocou “600 kg” por “300 kg”; o correto é “600 kg”. (Res. 882/2021, art. 58).",
+          "dispositivo": "Res. 882/2021, art. 58",
+          "soSimulado": true
+        }
+      ]
+    },
+    {
+      "id": "a19-b6",
+      "titulo": "As infrações do CTB ligadas a pesos e dimensões (art. 60)",
+      "incidencia": "media",
+      "lei": {
+        "artigo": "Res. CONTRAN 882/2021, art. 60",
+        "texto": "Art. 60. O descumprimento do disposto nesta Resolução sujeita o infrator, conforme o caso, independentemente de outras penalidades, às seguintes sanções previstas no CTB:\n\nI - art. 187, inciso I: quando o(s) veículo(s) e/ou cargas estiverem com pesos ou dimensões superiores aos limites estabelecidos legalmente e existir restrição de tráfego referente ao local e/ou horário, não constante na AET ou AE, imposta pelo órgão com circunscrição sobre a via;\n\nII - art. 230, incisos IX e X: quando o veículo transitar em desacordo com as especificações do Capítulo VI;\n\nIII - art. 230, inciso XXI: quando o veículo de transporte de carga transitar sem as inscrições das informações previstas no anexo VI;\n\nIV - art. 231, inciso IV: quando o(s) veículo(s) tratados nesta Resolução e/ou cargas transitarem sem a autorização especial expedida pelo órgão com circunscrição sobre a via para atender as condições dos limites de pesos e dimensões;\n\nV - art. 231, inciso V: quando o veículo ou CVC transitar com excesso de peso, respeitadas as tolerâncias descritas nesta Resolução;\n\nVI - art. 231, inciso VI: quando os veículos tratados nesta Resolução estiverem com suas dimensões superiores aos limites estabelecidos legalmente e transitarem em desacordo com AET ou AE já expedida;\n\nVII - art. 231, inciso VI: quando os veículos tratados nesta Resolução estiverem com suas dimensões superiores aos limites estabelecidos legalmente, e a AET ou AE estiver vencida;\n\nVIII - art. 231, inciso VII: quando o veículo ultrapassar a lotação quanto ao excesso de passageiros;\n\nIX - art. 231, inciso X: quando o veículo ou a combinação de veículo transitar excedendo a capacidade máxima de tração;\n\nX - art. 232: quando os veículos de que trata essa Resolução transitarem com suas dimensões superiores aos limites estabelecidos sem portar AET ou AE regularmente expedida;\n\nXI - art. 235: quando a carga ultrapassar os limites laterais, posterior e/ou anterior do(s) veículo(s), ainda que não ultrapasse os limites regulamentares estabelecidos nesta Resolução;\n\nXII - art. 237: quando transitar em desacordo com as especificações de tração previstas no art. 19 desta Resolução;\n\nXIII - art. 237: quando transitar sem as inscrições dos dados técnicos, os veículos de tração e transporte coletivo de passageiro ou nos casos de incorreção dos dados técnicos ou em desacordo com as especificações estabelecidas no Anexo VI;\n\nXIV - art. 237: quando os veículos ou combinação de veículos estiverem com suas dimensões superiores aos limites estabelecidos legalmente e a sinalização especial de advertência na traseira não tiver sido instalada ou não atender aos requisitos previstos; ou\n\nXV - art. 239: quando retirar do local veículo legalmente retido para regularização, sem permissão da autoridade competente ou de seus agentes.\n\nParágrafo único. As situações infracionais descritas neste Capítulo não afastam a possibilidade de aplicações de outras penalidades previstas no CTB."
+      },
+      "explicacao": "O **art. 60 é o “mapa” entre a resolução e as infrações do CTB** (**você viu esses artigos na Aula 12**). **Gatilhos:** **Art. 187, I: pesos/dimensões acima do limite E restrição de tráfego (local ou horário) imposta pelo órgão da via e não constante da AET/AE. Art. 230, IX e X: veículo fora das especificações do Capítulo VI. Art. 230, XXI: veículo de carga SEM as inscrições do Anexo VI. Art. 231, IV: SEM a AET exigida. Art. 231, V: EXCESSO DE PESO (respeitadas as tolerâncias). Art. 231, VI: dimensões acima do limite e transitando em desacordo com a AET/AE, ou com AET/AE VENCIDA. Art. 231, VII: excesso de passageiros. Art. 231, X: excesso da CMT. Art. 232: dimensões acima do limite SEM PORTAR a AET/AE regularmente expedida. Art. 235: CARGA ultrapassa os limites laterais, posterior ou anterior, ainda que não ultrapasse os limites regulamentares. Art. 237: desacordo com as especificações de tração do art. 19, ou sem as inscrições dos dados técnicos, ou sem a sinalização especial de advertência traseira. Art. 239: retirar do local veículo legalmente retido para regularização, sem permissão**. **Duas distinções que caem:** **231, IV (não houve AET) x 232 (há AET, mas não porta) x 231, VI (AET vencida ou em desacordo)**. **O parágrafo único: essas infrações não afastam outras penalidades do CTB.**",
+      "resumo": [
+        "Art. 187, I: excesso de peso/dimensão com restrição de local ou horário não constante da AET/AE.",
+        "Art. 230, IX e X: veículo fora das especificações do Capítulo VI; art. 230, XXI: sem as inscrições do Anexo VI.",
+        "Art. 231, IV: sem AET. Art. 231, V: excesso de peso. Art. 231, VI: AET/AE vencida ou em desacordo. Art. 231, VII: excesso de passageiros. Art. 231, X: excesso de CMT.",
+        "Art. 232: dimensões acima do limite sem portar a AET/AE.",
+        "Art. 235: carga ultrapassa os limites do veículo.",
+        "Art. 237: tração em desacordo, sem inscrições técnicas, ou sem sinalização traseira.",
+        "Art. 239: retirar veículo retido para regularização sem permissão."
+      ],
+      "macete": "SEM AET = 231, IV. NÃO PORTA = 232. VENCIDA/DESACORDO = 231, VI. PESO = 231, V. CMT = 231, X. PASSAGEIROS = 231, VII. CARGA PRA FORA = 235.",
+      "pegadinhas": [
+        "Trocar o art. 231, IV (sem AET) pelo art. 232 (não porta a AET).",
+        "Dizer que AET vencida é art. 231, IV (é o inciso VI).",
+        "Dizer que o excesso de peso é infração do art. 231, VII (o VII é passageiros; o excesso de peso é o inciso V).",
+        "Dizer que o excesso de CMT é o art. 231, V (é o inciso X).",
+        "Dizer que o art. 235 só vale se a carga ultrapassar os limites regulamentares (vale ainda que não ultrapasse).",
+        "Dizer que as infrações do art. 60 impedem outras penalidades do CTB (não afastam)."
+      ],
+      "questoes": [
+        {
+          "id": "a19-q67",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O veículo que transitar com excesso de peso, respeitadas as tolerâncias da resolução, sujeita-se ao art. 231, inciso V, do CTB.",
+          "gabarito": "C",
+          "comentario": "Certo. O veículo ou CVC que transitar com excesso de peso, respeitadas as tolerâncias da resolução, sujeita-se ao art. 231, V, do CTB (art. 60, V). A tolerância é de 5% sobre PBT ou PBTC e de 12,5% sobre o peso por eixo (art. 50).",
+          "dispositivo": "Res. 882/2021, art. 60, V"
+        },
+        {
+          "id": "a19-q68",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O veículo que transitar excedendo a capacidade máxima de tração sujeita-se ao art. 231, inciso X, do CTB.",
+          "gabarito": "C",
+          "comentario": "Certo. Transitar excedendo a capacidade máxima de tração (CMT) leva ao art. 231, X, do CTB (art. 60, IX). É um dos limites do art. 2º, ao lado do PBT, do PBTC e do peso por eixo.",
+          "dispositivo": "Res. 882/2021, art. 60, IX"
+        },
+        {
+          "id": "a19-q69",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O veículo com dimensões acima dos limites legais que transitar sem a autorização especial expedida pelo órgão com circunscrição sobre a via sujeita-se ao art. 231, inciso IV, do CTB.",
+          "gabarito": "C",
+          "comentario": "Certo. Veículo que transita sem a autorização especial expedida pelo órgão com circunscrição sobre a via, para atender às condições dos limites de pesos e dimensões, sujeita-se ao art. 231, IV, do CTB (art. 60, IV). Se tem a AET mas não a porta, cai no art. 232 (inciso X).",
+          "dispositivo": "Res. 882/2021, art. 60, IV"
+        },
+        {
+          "id": "a19-q70",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O veículo com dimensões superiores aos limites e AET vencida sujeita-se ao art. 231, inciso IV, do CTB.",
+          "gabarito": "E",
+          "comentario": "Com AET vencida aplica-se o art. 231, inciso VI (art. 60, VII).",
+          "dispositivo": "Res. 882/2021, art. 60, VII"
+        },
+        {
+          "id": "a19-q71",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O veículo com dimensões superiores aos limites legais que transitar sem portar a AET ou AE regularmente expedida sujeita-se ao art. 232 do CTB.",
+          "gabarito": "C",
+          "comentario": "Certo. Veículo com dimensões acima dos limites que transita sem portar a AET ou AE regularmente expedida sujeita-se ao art. 232 do CTB (art. 60, X). Sem autorização expedida é o art. 231, IV; com autorização expedida mas não portada é o art. 232.",
+          "dispositivo": "Res. 882/2021, art. 60, X"
+        },
+        {
+          "id": "a19-q72",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O excesso de passageiros sujeita o infrator ao art. 231, inciso VII, do CTB.",
+          "gabarito": "C",
+          "comentario": "Certo. O veículo que ultrapassa a lotação, quanto ao excesso de passageiros, sujeita-se ao art. 231, VII, do CTB (art. 60, VIII). Excesso de peso é inciso V, e excesso de tração é inciso X.",
+          "dispositivo": "Res. 882/2021, art. 60, VIII"
+        },
+        {
+          "id": "a19-q73",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "A carga que ultrapassar os limites laterais, posterior ou anterior do veículo sujeita o infrator ao art. 235 do CTB, ainda que não ultrapasse os limites regulamentares da resolução.",
+          "gabarito": "C",
+          "comentario": "Certo. A carga que ultrapassa os limites laterais, posterior ou anterior do veículo leva ao art. 235 do CTB, ainda que não ultrapasse os limites regulamentares da resolução (art. 60, XI). O excesso aqui é da carga em relação ao veículo, e não do veículo em relação aos limites.",
+          "dispositivo": "Res. 882/2021, art. 60, XI"
+        },
+        {
+          "id": "a19-q74",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Retirar do local veículo legalmente retido para regularização, sem permissão da autoridade competente, sujeita o infrator ao art. 239 do CTB.",
+          "gabarito": "C",
+          "comentario": "Certo. Retirar do local, sem permissão da autoridade competente ou de seus agentes, veículo legalmente retido para regularização sujeita o infrator ao art. 239 do CTB (art. 60, XV). O parágrafo único lembra que essas situações não afastam outras penalidades do CTB.",
+          "dispositivo": "Res. 882/2021, art. 60, XV"
+        },
+        {
+          "id": "a19-q75",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "As situações infracionais do Capítulo XI afastam a aplicação de outras penalidades previstas no CTB.",
+          "gabarito": "E",
+          "comentario": "O parágrafo único do art. 60 diz que não afastam a possibilidade de outras penalidades do CTB.",
+          "dispositivo": "Res. 882/2021, art. 60, parágrafo único"
+        }
+      ]
+    },
+    {
+      "id": "a19-b7",
+      "titulo": "Amarração da carga: cintas, correntes, cordas e pontos de ancoragem (Res. 552/2015)",
+      "incidencia": "alta",
+      "lei": {
+        "artigo": "Res. CONTRAN 552/2015, arts. 1º a 11 e 13 (com as alterações das Res. 631/2016 e 676/2017)",
+        "texto": "Art. 1º Esta Resolução fixa os requisitos mínimos de segurança para o transporte de cargas em veículos de carga.\n\nParágrafo único. As disposições contidas nesta Resolução aplicam-se também aos veículos registrados como especiais ou mistos utilizados no transporte de cargas.\n\nArt. 2º Só poderão transitar nas vias terrestres do território nacional abertas à circulação, transportando cargas, veículos que atendam aos requisitos previstos nesta Resolução.\n\nParágrafo único. As disposições deste artigo não se aplicam ao transporte de cargas que tenham regulamentação específica ou aquele realizado em veículo dedicado a transportar determinado tipo de carga, o qual possua sistemas específicos de contenção, como por exemplo, as cargas indivisíveis.\n\nArt. 3º Todas as cargas transportadas, conforme seu tipo, devem estar devidamente amarradas, ancoradas e acondicionadas no compartimento de carga ou superfície de carregamento do veículo, de modo a prevenir movimentos relativos durante todas as condições de operação esperadas no transcorrer da viagem, como: manobras bruscas, solavancos, curvas, frenagens ou desacelerações repentinas.\n\nArt. 4º Devem ser utilizados dispositivos de amarração, como cintas têxteis, correntes ou cabos de aço, com resistência total à ruptura por tração de, no mínimo, 2 (duas) vezes o peso da carga, bem como dispositivos adicionais como: barras de contenção, trilhos, malhas, redes, calços, mantas de atrito, separadores, bloqueadores, protetores, etc., além de pontos de amarração adequados e em número suficiente.\n\n§ 1º Os dispositivos de amarração devem estar em bom estado e serem dotados de mecanismo de tensionamento, quando aplicável, que possa ser verificado e reapertado manual ou automaticamente durante o trajeto.\n\n§ 2º É responsabilidade do condutor verificar periodicamente durante o percurso o tensionamento dos dispositivos de fixação, e reapertá-los quando necessário.\n\n§ 3º Fica proibida a utilização de cordas como dispositivo de amarração de carga, sendo permitido o seu uso exclusivamente para fixação da lona de cobertura, quando exigível.\n\n§ 4º As carroçarias de madeira deverão obedecer aos seguintes requisitos: (Redação dada pela Resolução CONTRAN nº 631/2016)\n\nI - As carroçarias novas deverão ser construídas com madeira de alta densidade e alta resistência, ter obrigatoriamente fixadores metálicos de perfil U que comprovadamente resistam às forças solicitadas, conforme estabelecido no item 3.3 do Anexo desta Resolução, não podendo ser considerados pontos de fixação as guardas laterais e piso, se estes pontos de amarração não estiverem em contato com travessas ou o chassi.\n\nII - Para os veículos em circulação, deverão ser adicionados aos dispositivos de amarração perfis metálicos em “L” ou “U” nos pontos de fixação, fixados nas travessas da estrutura por parafusos, de modo a permitir a soldagem do gancho nesse perfil e a garantir a resistência necessária.\n\n§ 5º Na inexistência de pontos de amarração adequados, ou em número suficiente, fica permitida a fixação dos dispositivos de amarração no próprio chassi do veículo.\n\nArt. 5º Os veículos do tipo prancha ou carroceria aberta, transportando equipamento(s), máquina(s), veículo(s) ou qualquer outro tipo de carga fracionada, deverão amarrar cada unidade de carga com correntes, cintas têxteis, cabos de aço ou combinação entre esses tipos, ancorados nos pontos de amarração da estrutura metálica da carroceria e/ou do próprio chassi, em pelo menos 4 (quatro) terminais de amarração.\n\nArt. 6º Nos veículos do tipo carroceria aberta, com guardas laterais rebatíveis, no caso de haver espaço entre a carga e as guardas laterais, os dispositivos de amarração devem ser tensionados pelo lado interno das guardas laterais.\n\n§ 1º Fica proibida a passagem dos dispositivos pelo lado externo das guardas laterais.\n\n§ 2º Excetuam-se os casos em que a carga ocupa todo o espaço interno da carroceria, estando apoiada ou próxima das guardas laterais ou dos seus fueiros, impedindo a passagem dos dispositivos de amarração por dentro das guardas. Neste caso, os dispositivos de amarração podem passar pelo lado externo das guardas.\n\n§ 3º Os pontos de amarração não podem estar fixados exclusivamente no piso de madeira, e sim fixados na parte metálica da carroceria ou no próprio chassi.\n\nArt. 7º Para as cargas que não ocuparem toda a carroceria no sentido longitudinal, restando espaços vazios nos painéis traseiro e frontal, devem ser previstos pelo transportador, além dos dispositivos de amarração, outros dispositivos diagonais que impeçam os movimentos para frente e para trás da carga.\n\nArt. 8º No veículo cujo painel frontal seja utilizado como batente dianteiro, o painel frontal deve ter resistência suficiente para absorver os esforços previstos nas rodovias e adequados ao tipo de carga a que se destinam.\n\nParágrafo único. Neste caso, fica proibida a circulação de veículos cuja carga ultrapasse a altura do painel frontal e exista a possibilidade de deslizamento longitudinal da parte da carga que está acima do painel frontal.\n\nArt. 9º Nos veículos do tipo baú lonado (tipo \"sider\"), as lonas laterais não podem ser consideradas como estrutura de contenção da carga, devendo existir pontos de amarração em número suficiente.\n\nArt. 10. Nos veículos com carroceria inteiramente fechada (furgão carga geral, baú isotérmico, baú frigorífico, etc.), as paredes podem ser consideradas como estrutura de contenção, sendo opcional a existência de pontos de amarração internos.\n\nArt. 11. Os veículos abrangidos por esta resolução, fabricados ou encarroçados a partir de 1º de janeiro de 2017, deverão possuir pontos de amarração de acordo com as especificações do Anexo, além de observar os demais requisitos previstos nesta Resolução. (Redação dada pela Resolução CONTRAN nº 676/2017)\n\nArt. 13. O não cumprimento do disposto nesta Resolução implicará, conforme o caso, na aplicação das seguintes sanções previstas no CTB:\n\na) Art. 169: quando transitar com os dispositivos de fixação sem estar devidamente tensionados;\n\nb) Art. 230, inciso IX: quando for constatada falta dos dispositivos obrigatórios de fixação, fabricados para amarração de cargas, ou mecanismo de tensionamento (quando aplicável); quando portar os dispositivos obrigatórios de fixação, em mau estado de conservação; quando utilizar cordas como dispositivo de amarração de carga, em substituição aos dispositivos de fixação previstos nesta Resolução;\n\nc) Art. 230, inciso X: quando utilizar a passagem dos dispositivos de fixação pelo lado externo das guardas laterais nos veículos do tipo carroceria aberta, com guardas laterais rebatíveis; quando utilizar os dispositivos de fixação com os pontos de ancoragem não fixados nas travessas da estrutura da carroceria, ou com os pontos de ancoragem em desacordo com os requisitos do Anexo I;\n\nd) Art. 235: quando transportar carga ultrapassando a altura do painel frontal, existindo a possibilidade de deslizamento longitudinal da parte da carga que está acima do painel frontal;\n\ne) Art. 237: quando for constatada a ausência da placa ou adesivo de identificação contendo o Nome e CNPJ do fabricante dos pontos de amarração, prevista no item 5 do Anexo 1. (Redação dada pela Resolução CONTRAN nº 676/2017)"
+      },
+      "explicacao": "**Situação:** a **Resolução 552/2015 segue em vigor** e foi **alterada pelas Resoluções 631/2016 e 676/2017**, que **já estão incorporadas** neste bloco. **Atenção:** a redação **original** do § 4º do art. 4º (“proibido amarrar em pontos de madeira”) **foi substituída pela 631/2016**; quem estudou por material antigo erra aqui.\n\n**Âmbito (arts. 1º e 2º):** vale para **veículos de carga**, inclusive os registrados como **especiais ou mistos** usados para carga. **Só podem transitar com carga os veículos que atendam aos requisitos.** **Não se aplica** a cargas com **regulamentação específica** ou a veículo **dedicado** a determinado tipo de carga, com sistemas próprios de contenção (ex.: cargas **indivisíveis**).\n\n**Regra de ouro (art. 3º):** toda carga deve estar **amarrada, ancorada e acondicionada** no compartimento de carga ou na superfície de carregamento, de modo a **prevenir movimentos** em **manobras bruscas, solavancos, curvas, frenagens ou desacelerações repentinas**.\n\n**Dispositivos (art. 4º):** **cintas têxteis, correntes ou cabos de aço**, com resistência total à ruptura por tração de **no mínimo 2 vezes o peso da carga**, mais dispositivos adicionais (barras, trilhos, malhas, redes, calços, mantas de atrito...) e **pontos de amarração adequados e em número suficiente**.\n\n**Parágrafos do art. 4º:** § 1º: dispositivos em **bom estado**, com mecanismo de **tensionamento** que possa ser verificado e reapertado. § 2º: é **responsabilidade do condutor** verificar o tensionamento **durante o percurso** e reapertar. § 3º: **cordas são proibidas** como amarração (só para a **lona** de cobertura, se exigível). § 5º: sem pontos adequados ou em número suficiente, pode-se fixar **no próprio chassi**.\n\n**§ 4º, carroçaria de madeira (redação da 631/2016):** **carroçaria nova**: madeira de **alta densidade e alta resistência**, com **fixadores metálicos de perfil U** que resistam às forças (item 3.3 do Anexo); **as guardas laterais e o piso NÃO valem como pontos de fixação se não estiverem em contato com travessas ou com o chassi**. **Veículo em circulação**: devem ser **adicionados perfis metálicos em “L” ou “U”** nos pontos de fixação, **fixados nas travessas por parafusos**, para permitir **soldar o gancho** no perfil e garantir a resistência.\n\n**Prancha ou carroceria aberta (art. 5º):** cada unidade de carga amarrada com correntes, cintas, cabos de aço ou combinação, em **pelo menos 4 terminais de amarração**.\n\n**Guardas laterais rebatíveis (art. 6º):** havendo espaço entre a carga e as guardas, os dispositivos são tensionados pelo **lado interno**; **é proibida a passagem pelo lado externo** (exceto quando a carga ocupa todo o espaço interno e impede a passagem por dentro). Os pontos de amarração **não podem ficar só no piso de madeira**: ficam na parte **metálica** da carroceria ou no **chassi**.\n\n**Espaços vazios (art. 7º):** além da amarração, **dispositivos diagonais** que impeçam o movimento para frente e para trás.\n\n**Painel frontal como batente (art. 8º):** deve ter resistência suficiente; **é proibida a circulação com carga acima da altura do painel frontal** se houver possibilidade de deslizamento longitudinal.\n\n**Baú lonado “sider” (art. 9º):** as **lonas laterais não contam** como contenção; precisa de pontos de amarração em número suficiente. **Carroceria inteiramente fechada (art. 10):** as **paredes** valem como contenção; pontos internos são **opcionais**.\n\n**Pontos de amarração de fábrica (art. 11, redação da 676/2017):** veículos **fabricados ou encarroçados a partir de 1º de janeiro de 2017** devem ter **pontos de amarração** conforme o **Anexo**. **Anexo 1 (veículos com PBT acima de 3,5 t):** no mínimo **4 pontos** (2 de cada lado) se a zona de carga tem até **2.200 mm**; no mínimo **6** se passa disso; distância entre pontos adjacentes de até **1.200 mm** (até **1.500 mm** sobre os eixos); a até **500 mm** da parede dianteira ou traseira; a no máximo **250 mm** das paredes laterais. **Item 3.1.1 (676/2017):** os pontos ficam na plataforma de carga e, **quando a parede dianteira é usada para apoiar a carga, também nela**.\n\n**Identificação (Anexo, item 5, redação da 676/2017):** placa ou adesivo com **nome e CNPJ do fabricante dos pontos de amarração** e a frase “Veículo com pontos de ancoragem para amarração de carga de acordo com a Resolução CONTRAN nº 552, de 17 de setembro de 2015”.\n\n**Infrações (art. 13):** **art. 169**: dispositivos sem tensionamento; **art. 230, IX**: falta de dispositivos obrigatórios ou de tensionamento, dispositivos em mau estado, **uso de cordas**; **art. 230, X**: passagem pelo lado externo das guardas, pontos de ancoragem fora das travessas da estrutura ou em desacordo com o Anexo; **art. 235**: carga acima do painel frontal com possibilidade de deslizamento; **art. 237**: ausência da placa ou adesivo do fabricante dos **pontos de amarração**.",
+      "resumo": [
+        "A Res. 552/2015 segue em vigor, alterada pelas Res. 631/2016 (carroçaria de madeira) e 676/2017 (art. 11, art. 13, e, e Anexo).",
+        "Vale para veículos de carga, inclusive especiais ou mistos usados para carga; não se aplica a cargas com regulamentação específica ou veículo dedicado com contenção própria.",
+        "A carga deve estar amarrada, ancorada e acondicionada para prevenir movimentos em manobras bruscas, solavancos, curvas e frenagens.",
+        "Dispositivos de amarração: resistência total à ruptura de no mínimo 2 vezes o peso da carga; pontos adequados e em número suficiente.",
+        "O condutor verifica o tensionamento durante o percurso e reaperta; cordas são proibidas (só para a lona); sem pontos adequados, fixa-se no chassi.",
+        "Carroçaria de madeira nova: madeira de alta densidade e fixadores metálicos em perfil U; guardas laterais e piso só valem como pontos de fixação em contato com travessas ou chassi. Em circulação: perfis metálicos em L ou U fixados nas travessas por parafusos.",
+        "Prancha ou carroceria aberta: cada unidade de carga em pelo menos 4 terminais de amarração.",
+        "Guardas laterais rebatíveis: tensionar pelo lado interno; proibida a passagem pelo lado externo (com exceção).",
+        "Sider: lonas laterais não são contenção; furgão e baú fechado: paredes são contenção.",
+        "Veículos fabricados ou encarroçados a partir de 1º/1/2017: pontos de amarração conforme o Anexo; infrações nos arts. 169, 230 IX e X, 235 e 237 do CTB."
+      ],
+      "macete": "AMARRAÇÃO: 2× o PESO da carga. Prancha: 4 TERMINAIS. CORDA: só lona. Madeira: só com PERFIL METÁLICO nas travessas. Sider: LONA NÃO conta. Furgão: PAREDE conta. Condutor: CONFERE e REAPERTA.",
+      "pegadinhas": [
+        "Dizer que a resistência mínima à ruptura é igual ao peso da carga (é de no mínimo duas vezes).",
+        "Dizer que cordas podem ser usadas para amarrar a carga (só para a lona de cobertura).",
+        "Dizer que a Res. 552 proíbe qualquer amarração em carroçaria de madeira, como no texto original (a 631/2016 passou a exigir fixadores metálicos e perfis nas travessas).",
+        "Dizer que guardas laterais e piso de madeira valem sempre como pontos de fixação (só se estiverem em contato com travessas ou chassi).",
+        "Dizer que a verificação do tensionamento é do órgão fiscalizador (é responsabilidade do condutor, periodicamente).",
+        "Dizer que prancha exige 2 terminais por unidade de carga (são pelo menos 4).",
+        "Dizer que a lona do sider serve de contenção (não serve).",
+        "Dizer que, no furgão fechado, são obrigatórios pontos de amarração internos (são opcionais).",
+        "Dizer que a passagem dos dispositivos pelo lado externo das guardas é a regra (a regra é pelo lado interno)."
+      ],
+      "questoes": [
+        {
+          "id": "a19-p06",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "prova",
+            "texto": "PRF 2021 · Cebraspe",
+            "conferido": true
+          },
+          "enunciado": "Acerca dos requisitos mínimos de segurança para o transporte de cargas em veículos, julgue o próximo item. Para a amarração de carga, é proibida a utilização de cordas, sendo permitido o seu uso exclusivamente para a fixação da lona de cobertura, quando necessário.",
+          "gabarito": "C",
+          "comentario": "É proibido usar cordas como dispositivo de amarração de carga; elas só podem ser usadas para fixar a lona de cobertura, quando exigível.",
+          "dispositivo": "Res. CONTRAN 552/2015, art. 4º, § 3º"
+        },
+        {
+          "id": "a19-p07",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "prova",
+            "texto": "PRF 2021 · Cebraspe",
+            "conferido": true
+          },
+          "enunciado": "Acerca dos requisitos mínimos de segurança para o transporte de cargas em veículos, julgue o próximo item. Quando não há pontos de amarração adequados ou em número suficiente, pode-se realizar a fixação dos dispositivos de amarração no próprio chassi do veículo.",
+          "gabarito": "C",
+          "comentario": "Se não há pontos de amarração adequados ou em número suficiente, é permitido fixar os dispositivos de amarração no próprio chassi do veículo.",
+          "dispositivo": "Res. CONTRAN 552/2015, art. 4º, § 5º"
+        },
+        {
+          "id": "a19-p08",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "prova",
+            "texto": "PRF 2021 · Cebraspe",
+            "conferido": true
+          },
+          "enunciado": "Acerca dos requisitos mínimos de segurança para o transporte de cargas em veículos, julgue o próximo item. Para a amarração da carga, devem ser utilizadas cintas têxteis, correntes ou cabos de aço, com resistência total à ruptura por tração de, no mínimo, 1,50 vez o peso da carga.",
+          "gabarito": "E",
+          "comentario": "Os dispositivos de amarração (cintas têxteis, correntes ou cabos de aço) devem ter resistência total à ruptura por tração de no mínimo 2 vezes o peso da carga, e não 1,50 vez.",
+          "dispositivo": "Res. CONTRAN 552/2015, art. 4º, caput"
+        },
+        {
+          "id": "a19-q76",
+          "tipo": "me",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Segundo a Resolução CONTRAN nº 552/2015, os dispositivos de amarração (cintas têxteis, correntes ou cabos de aço) devem ter resistência total à ruptura por tração de, no mínimo:",
+          "opcoes": [
+            "a metade do peso da carga.",
+            "o peso da carga.",
+            "1,5 vez o peso da carga.",
+            "2 vezes o peso da carga.",
+            "5 vezes o peso da carga."
+          ],
+          "gabarito": "D",
+          "comentario": "Alternativa D. Os dispositivos de amarração (cintas têxteis, correntes ou cabos de aço) devem ter resistência total à ruptura por tração de, no mínimo, 2 vezes o peso da carga (Res. 552/2015, art. 4º, caput). O peso da carga sozinho não basta.",
+          "dispositivo": "Res. 552/2015, art. 4º"
+        },
+        {
+          "id": "a19-q77",
+          "tipo": "me",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Nos veículos do tipo prancha ou carroceria aberta, cada unidade de carga fracionada deve ser amarrada em, pelo menos:",
+          "opcoes": [
+            "2 terminais de amarração.",
+            "3 terminais de amarração.",
+            "4 terminais de amarração.",
+            "6 terminais de amarração.",
+            "8 terminais de amarração."
+          ],
+          "gabarito": "C",
+          "comentario": "Alternativa C. Nos veículos do tipo prancha ou carroceria aberta, cada unidade de carga fracionada deve ser amarrada em pelo menos 4 terminais de amarração, com correntes, cintas têxteis, cabos de aço ou combinação deles (Res. 552/2015, art. 5º).",
+          "dispositivo": "Res. 552/2015, art. 5º"
+        },
+        {
+          "id": "a19-q78",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Todas as cargas transportadas devem estar devidamente amarradas, ancoradas e acondicionadas no compartimento de carga ou superfície de carregamento, de modo a prevenir movimentos relativos em manobras bruscas, solavancos, curvas, frenagens ou desacelerações repentinas.",
+          "gabarito": "C",
+          "comentario": "Certo. Todas as cargas devem estar amarradas, ancoradas e acondicionadas no compartimento de carga ou superfície de carregamento, de modo a prevenir movimentos relativos em manobras bruscas, solavancos, curvas, frenagens ou desacelerações repentinas (Res. 552/2015, art. 3º). A amarração precisa aguentar as condições normais esperadas da viagem.",
+          "dispositivo": "Res. 552/2015, art. 3º"
+        },
+        {
+          "id": "a19-q79",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "É responsabilidade do condutor verificar periodicamente, durante o percurso, o tensionamento dos dispositivos de fixação e reapertá-los quando necessário.",
+          "gabarito": "C",
+          "comentario": "Certo. É responsabilidade do condutor verificar periodicamente, durante o percurso, o tensionamento dos dispositivos de fixação e reapertá-los quando necessário (Res. 552/2015, art. 4º, § 2º). A verificação não termina na saída: é feita no trajeto.",
+          "dispositivo": "Res. 552/2015, art. 4º, § 2º"
+        },
+        {
+          "id": "a19-q80",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "É permitida a utilização de cordas como dispositivo de amarração de carga, desde que tenham resistência total à ruptura de duas vezes o peso da carga.",
+          "gabarito": "E",
+          "comentario": "Fica proibida a utilização de cordas como dispositivo de amarração de carga, sendo permitido o seu uso exclusivamente para fixação da lona de cobertura (art. 4º, § 3º).",
+          "dispositivo": "Res. 552/2015, art. 4º, § 3º"
+        },
+        {
+          "id": "a19-q82",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Na inexistência de pontos de amarração adequados, ou em número suficiente, é permitida a fixação dos dispositivos de amarração no próprio chassi do veículo.",
+          "gabarito": "C",
+          "comentario": "Certo. Se não houver pontos de amarração adequados, ou em número suficiente, é permitido fixar os dispositivos de amarração no próprio chassi do veículo (Res. 552/2015, art. 4º, § 5º).",
+          "dispositivo": "Res. 552/2015, art. 4º, § 5º"
+        },
+        {
+          "id": "a19-q83",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Nos veículos de carroceria aberta com guardas laterais rebatíveis, havendo espaço entre a carga e as guardas, os dispositivos de amarração devem ser tensionados pelo lado interno das guardas, sendo proibida a passagem pelo lado externo, ressalvado o caso em que a carga ocupa todo o espaço interno.",
+          "gabarito": "C",
+          "comentario": "Certo. Em carroceria aberta com guardas laterais rebatíveis, havendo espaço entre a carga e as guardas, os dispositivos de amarração devem ser tensionados pelo lado interno das guardas, e é proibido passá-los pelo lado externo, salvo quando a carga ocupa todo o espaço interno (Res. 552/2015, art. 6º, caput, §§ 1º e 2º).",
+          "dispositivo": "Res. 552/2015, art. 6º"
+        },
+        {
+          "id": "a19-q84",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Para as cargas que não ocuparem toda a carroceria no sentido longitudinal, devem ser previstos, além dos dispositivos de amarração, outros dispositivos diagonais que impeçam os movimentos para frente e para trás da carga.",
+          "gabarito": "C",
+          "comentario": "Certo. Para cargas que não ocupam toda a carroceria no sentido longitudinal, devem ser previstos, além dos dispositivos de amarração, outros dispositivos diagonais que impeçam os movimentos da carga para frente e para trás (Res. 552/2015, art. 7º).",
+          "dispositivo": "Res. 552/2015, art. 7º"
+        },
+        {
+          "id": "a19-q85",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Quando o painel frontal é utilizado como batente dianteiro, é proibida a circulação do veículo cuja carga ultrapasse a altura do painel frontal e exista a possibilidade de deslizamento longitudinal da parte da carga que está acima dele.",
+          "gabarito": "C",
+          "comentario": "Certo. Quando o painel frontal é usado como batente dianteiro, é proibido circular com carga acima da altura do painel frontal se houver possibilidade de deslizamento longitudinal da parte da carga que está acima dele (Res. 552/2015, art. 8º, parágrafo único). A infração é a do art. 235 do CTB (art. 13, d).",
+          "dispositivo": "Res. 552/2015, art. 8º, parágrafo único"
+        },
+        {
+          "id": "a19-q86",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Nos veículos tipo baú lonado (sider), as lonas laterais podem ser consideradas como estrutura de contenção da carga.",
+          "gabarito": "E",
+          "comentario": "As lonas laterais não podem ser consideradas estrutura de contenção, devendo existir pontos de amarração em número suficiente (art. 9º).",
+          "dispositivo": "Res. 552/2015, art. 9º"
+        },
+        {
+          "id": "a19-q87",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Nos veículos com carroceria inteiramente fechada, as paredes podem ser consideradas como estrutura de contenção, sendo opcional a existência de pontos de amarração internos.",
+          "gabarito": "C",
+          "comentario": "Certo. Nos veículos de carroceria inteiramente fechada, as paredes podem ser consideradas como estrutura de contenção, e os pontos de amarração internos são opcionais (Res. 552/2015, art. 10). A carroceria fechada já contém a carga.",
+          "dispositivo": "Res. 552/2015, art. 10"
+        },
+        {
+          "id": "a19-q88",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O uso de cordas como dispositivo de amarração de carga, em substituição aos dispositivos previstos na resolução, sujeita o infrator ao art. 230, inciso IX, do CTB.",
+          "gabarito": "C",
+          "comentario": "Certo. Usar cordas como dispositivo de amarração de carga, no lugar dos dispositivos previstos, sujeita o infrator ao art. 230, IX, do CTB (Res. 552/2015, art. 13, b). O uso de cordas só é permitido para fixar a lona de cobertura, quando exigível (art. 4º, § 3º).",
+          "dispositivo": "Res. 552/2015, art. 13, “b”"
+        },
+        {
+          "id": "a19-q89",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Transportar carga ultrapassando a altura do painel frontal, existindo a possibilidade de deslizamento longitudinal, sujeita o infrator ao art. 235 do CTB.",
+          "gabarito": "C",
+          "comentario": "Certo. Transportar carga acima da altura do painel frontal, havendo possibilidade de deslizamento longitudinal, sujeita o infrator ao art. 235 do CTB (Res. 552/2015, art. 13, d).",
+          "dispositivo": "Res. 552/2015, art. 13, “d”",
+          "soSimulado": true
+        },
+        {
+          "id": "a19-q90",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "As carroçarias de madeira novas devem ser construídas com madeira de alta densidade e alta resistência e ter obrigatoriamente fixadores metálicos de perfil U que comprovadamente resistam às forças solicitadas.",
+          "gabarito": "C",
+          "comentario": "Certo. As carroçarias de madeira novas devem ser construídas com madeira de alta densidade e alta resistência e ter obrigatoriamente fixadores metálicos de perfil U, que comprovadamente resistam às forças solicitadas (Res. 552/2015, art. 4º, § 4º, I, na redação da Res. 631/2016). As guardas laterais e o piso não contam como pontos de fixação se não estiverem em contato com travessas ou o chassi.",
+          "dispositivo": "Res. 552/2015, art. 4º, § 4º, I",
+          "soSimulado": true
+        },
+        {
+          "id": "a19-q91",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Nas carroçarias de madeira novas, as guardas laterais e o piso podem ser considerados pontos de fixação mesmo que esses pontos de amarração não estejam em contato com travessas ou com o chassi.",
+          "gabarito": "E",
+          "comentario": "Não podem ser considerados pontos de fixação se não estiverem em contato com travessas ou o chassi (art. 4º, § 4º, I).",
+          "dispositivo": "Res. 552/2015, art. 4º, § 4º, I",
+          "soSimulado": true
+        },
+        {
+          "id": "a19-q92",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Para os veículos em circulação com carroçaria de madeira, devem ser adicionados aos dispositivos de amarração perfis metálicos em L ou U nos pontos de fixação, fixados nas travessas da estrutura por parafusos, de modo a permitir a soldagem do gancho nesse perfil.",
+          "gabarito": "C",
+          "comentario": "Certo. Para veículos em circulação com carroçaria de madeira, devem ser adicionados aos dispositivos de amarração perfis metálicos em “L” ou “U” nos pontos de fixação, presos às travessas da estrutura por parafusos, de modo a permitir a soldagem do gancho nesse perfil e garantir a resistência necessária (Res. 552/2015, art. 4º, § 4º, II). Para os novos, a exigência é o fixador metálico de perfil U (inciso I).",
+          "dispositivo": "Res. 552/2015, art. 4º, § 4º, II",
+          "soSimulado": true
+        },
+        {
+          "id": "a19-q93",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Pela redação atual da Res. 552/2015, é proibida a utilização de qualquer dispositivo de amarração em carroçaria de madeira.",
+          "gabarito": "E",
+          "comentario": "O texto original tinha essa proibição, mas o § 4º foi reescrito pela Res. 631/2016, que passou a exigir fixadores metálicos e perfis nas travessas.",
+          "dispositivo": "Res. 552/2015, art. 4º, § 4º",
+          "soSimulado": true
+        },
+        {
+          "id": "a19-q94",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Os veículos abrangidos pela resolução, fabricados ou encarroçados a partir de 1º de janeiro de 2017, deverão possuir pontos de amarração de acordo com as especificações do Anexo.",
+          "gabarito": "C",
+          "comentario": "Certo. Os veículos abrangidos pela resolução, fabricados ou encarroçados a partir de 1º de janeiro de 2017, devem possuir pontos de amarração de acordo com as especificações do Anexo (Res. 552/2015, art. 11, na redação da Res. 676/2017). A exigência vale para os de fabricação mais nova.",
+          "dispositivo": "Res. 552/2015, art. 11",
+          "soSimulado": true
+        },
+        {
+          "id": "a19-q95",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "A ausência da placa ou adesivo de identificação com o nome e o CNPJ do fabricante dos pontos de amarração sujeita o infrator ao art. 237 do CTB.",
+          "gabarito": "C",
+          "comentario": "Certo. A falta da placa ou adesivo de identificação, com o nome e o CNPJ do fabricante dos pontos de amarração, sujeita o infrator ao art. 237 do CTB (Res. 552/2015, art. 13, e, na redação da Res. 676/2017).",
+          "dispositivo": "Res. 552/2015, art. 13, “e”",
+          "soSimulado": true
+        }
+      ]
+    }
+  ]
+}

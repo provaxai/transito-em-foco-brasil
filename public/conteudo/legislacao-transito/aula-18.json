@@ -1,0 +1,1512 @@
+{
+  "id": "aula-18",
+  "numero": 18,
+  "titulo": "Resolução 810/2020: classificação de danos",
+  "resumoAula": "A Resolução CONTRAN nº 810/2020, com as alterações da Resolução 851/2021: como a autoridade classifica o dano do veículo acidentado (pequena, média ou grande monta), a contagem por quantidade de itens (automóveis e motos) ou pelo item mais grave (caminhões e ônibus), o ofício, a restrição administrativa, o desbloqueio, a baixa, o recurso de reenquadramento e a venda de veículos sinistrados.",
+  "edital": "Resolução CONTRAN nº 810, de 15 de dezembro de 2020 (item do edital PRF/Cebraspe nº 1/2021), alterada pela Resolução CONTRAN nº 851, de 8 de abril de 2021 (em vigor desde 3 de maio de 2021). O índice oficial do CONTRAN, de 28/10/2026, não mostra revogação da 810. Texto da 810: DOU de 24/12/2020 (os anexos têm desenhos ilustrativos que não foram transcritos); texto da 851 lido no site do governo.",
+  "tempoEstimadoMin": 100,
+  "radar": {
+    "baseadoEm": "Texto integral da Resolução 810/2020 (DOU) e da Resolução 851/2021. O banco do Prova X só tem 4 itens de uma prova “PRF 2021” sem banca registrada sobre essa resolução; eles foram usados apenas como pista (60 dias do ofício, 10 dias úteis da restrição, 15 dias úteis do recurso, pequena monta com no máximo um item) e conferidos com o texto. Todas as questões desta aula são inéditas.",
+    "peso": "Aula de peso 3, com números que se confundem: 60 dias (ofício), 10 dias úteis (restrição e atendimento à requisição), 15 dias úteis (recurso), 90 dias (protocolo do recurso), 60 dias (silêncio = aprovação tácita) e os limiares 1-6 (carros) e 0-4 (motos).",
+    "pegadinhasClassicas": [
+      "Anexo I (carros): pequena monta com no máximo 1 item; média de 2 a 6; grande com mais de 6. Anexo II (motos): pequena só com zero; média de 1 a 4; grande com mais de 4.",
+      "Anexos III e IV (caminhões, utilitários de chassi, ônibus): vale o item de maior gravidade (M ou G); cabine e carroceria não passam de média monta; grande monta no chassi sucateia o veículo todo.",
+      "Item NA (não avaliado) conta como danificado.",
+      "Ofício do BAT ao Detran do registro: 60 dias da data do acidente. Restrição administrativa: 10 dias úteis após receber. Circulação proibida (art. 230, VIII).",
+      "Desbloqueio da média monta: só no Detran do registro; CRV/CLA, nota fiscal, CSV de ITL e vistoria; marca Sinistrado/DMM permanece até a baixa.",
+      "Grande monta: irrecuperável, com baixa.",
+      "Recurso: engenheiro e ART, veículo nas mesmas condições do pós-acidente, 90 dias do BAT, decisão em 15 dias úteis, requisição atendida em 10 dias úteis, 60 dias de silêncio = aprovação tácita.",
+      "Venda de sinistrado: seguradoras (média ou grande); empresas de compra e venda só média monta; Res. 851: revogou o § 3º do art. 14, deu nova redação ao § 5º e criou os §§ 9º a 11."
+    ]
+  },
+  "blocos": [
+    {
+      "id": "a18-b1",
+      "titulo": "O que a resolução faz e quem classifica o dano (arts. 1º a 3º)",
+      "incidencia": "alta",
+      "lei": {
+        "artigo": "Res. CONTRAN 810/2020, arts. 1º a 3º",
+        "texto": "Art. 1º Esta Resolução dispõe sobre a classificação de danos e os procedimentos para a regularização, a transferência e a baixa dos veículos envolvidos em acidentes.\n\n§ 1º Para fins desta Resolução, considera-se veículo sinistrado todo aquele envolvido em ocorrência de acidente de trânsito, dano ou qualquer outro evento que ocasione avaria em uma ou mais partes do veículo.\n\n§ 2º Os órgãos ou entidades com circunscrição sobre a via poderão disponibilizar em seu sítio eletrônico na rede mundial de computadores o acesso a formulário ou outro meio eletrônico que possibilite o registro de acidentes de trânsito sem vítimas por meio de declaração do próprio cidadão, o qual mediante validação pela autoridade de trânsito ou seu agente poderá substituir a lavratura do Boletim de Ocorrência de Acidente de Trânsito (BAT).\n\nArt. 2º O veículo envolvido em acidente deve ser avaliado pela autoridade de trânsito ou seu agente, na esfera das suas competências estabelecidas pelo CTB, e ter seu dano classificado conforme estabelecido nesta Resolução.\n\n§ 1º Para automóveis e para camionetas, caminhonetes e utilitários com estrutura em monobloco, a classificação do dano deve ser realizada conforme estabelecido no Anexo I desta Resolução.\n\n§ 2º Para motocicletas, motonetas, ciclomotores, triciclos e quadriciclos, a classificação do dano deve ser realizada conforme estabelecido no Anexo II desta Resolução.\n\n§ 3º Para reboques e semirreboques, para camionetas, caminhonetes e utilitários com estrutura em chassis, e para caminhões e caminhões-trator, a classificação do dano deve ser realizada conforme estabelecido no Anexo III desta Resolução.\n\n§ 4º Para ônibus e micro-ônibus, a classificação do dano deve ser realizada conforme estabelecido no Anexo IV desta Resolução.\n\n§ 5º O cumprimento dos procedimentos previstos nesta Resolução não dispensa o registro completo do acidente no BAT.\n\n§ 6º Os danos de veículos indenizados integralmente que não tenham sido objeto do relatório de avarias pela autoridade competente devem ser, no momento da transferência para o nome da companhia seguradora, classificados nos termos desta Resolução, mediante regulamentação do órgão executivo de trânsito do Estado ou Distrito Federal, responsável pela transferência.\n\n§ 7º No caso de combinações de veículos, a análise de danos deve ser realizada individualmente para cada veículo registrado.\n\nArt. 3º Concomitantemente à lavratura do BAT, a autoridade de trânsito ou seu agente deve avaliar o dano sofrido pelo veículo no acidente, enquadrando-o em uma das categorias a seguir e assinalar o respectivo campo no \"Relatório de Avarias\" constante em cada um dos anexos mencionados no art. 2º:\n\nI - dano de pequena monta (DPM) ou sem dano;\n\nII - dano de média monta (DMM); e\n\nIII - dano de grande monta (DGM).\n\n§ 1º Devem ser anexadas ao BAT imagens das laterais direita e esquerda, da frente e da traseira do veículo acidentado, salvo se justificada a impossibilidade de juntada de imagens.\n\n§ 2º A impossibilidade de juntada das imagens previstas no § 1º deve ser justificada.\n\n§ 3º Quando, em virtude de circunstâncias excepcionais, a autoridade de trânsito ou seu agente não conseguirem verificar se um componente do veículo foi danificado no acidente, esse componente deve ser assinalado na coluna não avaliado (\"NA\") do respectivo \"Relatório de Avarias\" e sua pontuação deve ser considerada no cômputo geral da avaliação do veículo, justificando-se no campo \"observações\" do relatório as razões pela qual ele não pôde ser avaliado.\n\n§ 4º Em atendimento ao § 2º do art. 1º do CTB, para efeito de segurança no trânsito, um componente assinalado como não avaliado (\"NA\") deve ser considerado como danificado e computado na avaliação geral do veículo.\n\n§ 5º A avaliação deve ser feita levando em consideração:\n\nI - os danos provocados diretamente pela dinâmica do acidente;\n\nII - os danos advindos do atendimento ao acidente, tais como resgate, remoção, desobstrução da via, entre outros; e\n\nIII - outros danos preexistentes, sem relação direta com o acidente.\n\n§ 6º Os danos previstos no inciso III do § 5º devem ser identificados adicionalmente no campo observações do relatório de avarias.\n\n§ 7º As imagens devem ser obtidas e a avaliação deve ser realizada preferencialmente quando os veículos estiverem em condições adequadas de análise, especialmente, após o destombamento, socorro e desencarceramento de vítimas, entre outros."
+      },
+      "explicacao": "Essa resolução responde a uma pergunta prática: **depois de um acidente, o veículo ainda pode circular?** Quem decide é **a autoridade de trânsito ou seu agente (por exemplo, o PRF no BAT)**, que **classifica o dano em três níveis**: **DPM (dano de pequena monta) ou sem dano; DMM (dano de média monta); DGM (dano de grande monta)**. **Veículo sinistrado (art. 1º, § 1º):** **todo veículo envolvido em acidente de trânsito, dano ou qualquer evento que ocasione avaria em uma ou mais partes**. **Acidente sem vítimas (§ 2º):** **o órgão da via PODE disponibilizar formulário eletrônico em que o próprio cidadão registra o acidente; com validação da autoridade ou do agente, ele PODE substituir o BAT**. **Qual anexo usar (art. 2º):** **Anexo I: automóveis, camionetas, caminhonetes e utilitários de MONOBLOCO; Anexo II: motocicletas, motonetas, ciclomotores, triciclos e quadriciclos; Anexo III: reboques, semirreboques, camionetas/caminhonetes/utilitários com estrutura em CHASSI, caminhões e caminhões-trator; Anexo IV: ônibus e micro-ônibus**. **Mnemônico: 4 anexos = 4 famílias de veículos**. **Pontos de prova:** **o cumprimento dos procedimentos NÃO dispensa o registro completo do acidente no BAT (§ 5º)**; **em combinações de veículos, a análise é individual para cada veículo registrado (§ 7º)**; **os danos de veículos indenizados integralmente (sem relatório de avarias) são classificados na transferência para a seguradora (§ 6º)**. **Quando e como se avalia (art. 3º):** **concomitantemente à lavratura do BAT, com o “Relatório de Avarias” de cada anexo**; **devem ser anexadas ao BAT imagens das laterais direita e esquerda, da frente e da traseira, salvo impossibilidade justificada (§§ 1º e 2º)**. **Componente “NA” (não avaliado):** **assinala-se NA quando, por circunstâncias excepcionais, não se consegue verificar o dano; ele conta no cômputo e é considerado DANIFICADO, “para efeito de segurança no trânsito”, em atendimento ao art. 1º, § 2º, do CTB** (§§ 3º e 4º; **a banca pergunta se NA conta como danificado: CONTA**). **A avaliação considera (§ 5º):** **(I) danos provocados diretamente pela dinâmica do acidente; (II) danos advindos do ATENDIMENTO ao acidente (resgate, remoção, desobstrução da via); (III) outros danos PREEXISTENTES, sem relação direta com o acidente**; **os preexistentes devem ser identificados também no campo “observações” (§ 6º)**. **Ideal (§ 7º):** **fazer a avaliação preferencialmente quando o veículo está em condições adequadas, especialmente após destombamento, socorro e desencarceramento das vítimas**.",
+      "resumo": [
+        "A resolução trata da classificação dos danos e da regularização, transferência e baixa de veículos envolvidos em acidentes.",
+        "Categorias: DPM (pequena monta ou sem dano), DMM (média monta) e DGM (grande monta).",
+        "Veículo sinistrado: envolvido em acidente de trânsito, dano ou qualquer evento que cause avaria em uma ou mais partes.",
+        "Anexo I: automóveis e utilitários de monobloco. Anexo II: motos, motonetas, ciclomotores, triciclos e quadriciclos. Anexo III: reboques, semirreboques, utilitários de chassi, caminhões e caminhões-trator. Anexo IV: ônibus e micro-ônibus.",
+        "O registro eletrônico pelo cidadão de acidente sem vítimas, validado pela autoridade ou agente, pode substituir o BAT.",
+        "O Relatório de Avarias não dispensa o registro completo do acidente no BAT.",
+        "Avaliação concomitante à lavratura do BAT, com imagens das laterais, frente e traseira.",
+        "Componente não avaliado (NA) é computado e considerado danificado.",
+        "Avalia-se o dano da dinâmica do acidente, do atendimento ao acidente e os preexistentes (que vão em observações)."
+      ],
+      "macete": "4 ANEXOS = 4 FAMÍLIAS: carro/monobloco, moto, caminhão/chassi/reboque, ônibus. NA = conta como DANIFICADO. BAT NÃO é dispensado. Combinação: um relatório POR VEÍCULO.",
+      "pegadinhas": [
+        "Dizer que o Relatório de Avarias dispensa o BAT (não dispensa).",
+        "Trocar os anexos (moto no Anexo I, ônibus no Anexo III).",
+        "Dizer que o componente NA não conta na avaliação (conta, como danificado).",
+        "Dizer que, em combinações de veículos, avalia-se o conjunto como um só veículo (é individual para cada veículo registrado).",
+        "Dizer que só se consideram danos causados pela dinâmica do acidente (também os do atendimento ao acidente e os preexistentes, estes identificados em observações).",
+        "Dizer que o formulário eletrônico do cidadão serve para acidentes com vítimas (é para acidentes sem vítimas).",
+        "Dizer que as imagens do veículo são facultativas em qualquer caso (são obrigatórias, salvo impossibilidade justificada)."
+      ],
+      "questoes": [
+        {
+          "id": "a18-q01",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Para os fins da Resolução CONTRAN nº 810/2020, considera-se veículo sinistrado todo aquele envolvido em ocorrência de acidente de trânsito, dano ou qualquer outro evento que ocasione avaria em uma ou mais partes do veículo.",
+          "gabarito": "C",
+          "comentario": "Certo. Veículo sinistrado é todo aquele envolvido em ocorrência de acidente de trânsito, dano ou qualquer outro evento que cause avaria em uma ou mais partes do veículo (art. 1º, § 1º). O conceito é amplo: não exige colisão com vítima, basta o evento que avarie o veículo.",
+          "dispositivo": "Res. 810/2020, art. 1º, § 1º"
+        },
+        {
+          "id": "a18-q02",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Os órgãos ou entidades com circunscrição sobre a via poderão disponibilizar formulário eletrônico para o registro, por declaração do próprio cidadão, de acidentes de trânsito sem vítimas, o qual, validado pela autoridade ou agente, poderá substituir a lavratura do BAT.",
+          "gabarito": "C",
+          "comentario": "Certo. Os órgãos ou entidades com circunscrição sobre a via podem disponibilizar formulário eletrônico para registro de acidentes sem vítimas por declaração do próprio cidadão. Validado pela autoridade de trânsito ou seu agente, o formulário pode substituir o BAT (art. 1º, § 2º). Vale só para acidentes sem vítimas e depende de validação.",
+          "dispositivo": "Res. 810/2020, art. 1º, § 2º"
+        },
+        {
+          "id": "a18-q03",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O formulário eletrônico de registro pelo próprio cidadão pode ser usado para acidentes com vítimas, desde que validado pelo agente.",
+          "gabarito": "E",
+          "comentario": "O § 2º do art. 1º trata de acidentes de trânsito sem vítimas.",
+          "dispositivo": "Res. 810/2020, art. 1º, § 2º"
+        },
+        {
+          "id": "a18-q04",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Para automóveis e para camionetas, caminhonetes e utilitários com estrutura em monobloco, a classificação do dano deve ser realizada conforme o Anexo I da resolução.",
+          "gabarito": "C",
+          "comentario": "Certo. Para automóveis e para camionetas, caminhonetes e utilitários com estrutura em monobloco, a classificação do dano segue o Anexo I (art. 2º, § 1º). Os de estrutura em chassi vão para o Anexo III (§ 3º).",
+          "dispositivo": "Res. 810/2020, art. 2º, § 1º"
+        },
+        {
+          "id": "a18-q05",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Para motocicletas, motonetas, ciclomotores, triciclos e quadriciclos, a classificação do dano deve ser realizada conforme o Anexo III.",
+          "gabarito": "E",
+          "comentario": "Para esses veículos vale o Anexo II. O Anexo III é de reboques, semirreboques, utilitários de chassi, caminhões e caminhões-trator.",
+          "dispositivo": "Res. 810/2020, art. 2º, §§ 2º e 3º"
+        },
+        {
+          "id": "a18-q06",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Para ônibus e micro-ônibus, a classificação do dano deve ser realizada conforme o Anexo IV.",
+          "gabarito": "C",
+          "comentario": "Certo. Para ônibus e micro-ônibus, a classificação do dano segue o Anexo IV (art. 2º, § 4º). Cada anexo cobre um grupo: I (automóveis e utilitários em monobloco), II (motocicletas e similares), III (reboques, caminhões e utilitários em chassi) e IV (ônibus).",
+          "dispositivo": "Res. 810/2020, art. 2º, § 4º"
+        },
+        {
+          "id": "a18-q07",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O cumprimento dos procedimentos da resolução dispensa o registro completo do acidente no BAT.",
+          "gabarito": "E",
+          "comentario": "O art. 2º, § 5º, diz que o cumprimento dos procedimentos não dispensa o registro completo do acidente no BAT.",
+          "dispositivo": "Res. 810/2020, art. 2º, § 5º"
+        },
+        {
+          "id": "a18-q08",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "No caso de combinações de veículos, a análise de danos deve ser realizada individualmente para cada veículo registrado.",
+          "gabarito": "C",
+          "comentario": "Certo. Nas combinações de veículos, a análise de danos é feita individualmente para cada veículo registrado (art. 2º, § 7º). Cada unidade da combinação tem seu próprio relatório.",
+          "dispositivo": "Res. 810/2020, art. 2º, § 7º"
+        },
+        {
+          "id": "a18-q09",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "A autoridade de trânsito ou seu agente deve avaliar o dano sofrido pelo veículo concomitantemente à lavratura do BAT, enquadrando-o em dano de pequena monta (ou sem dano), de média monta ou de grande monta.",
+          "gabarito": "C",
+          "comentario": "Certo. A autoridade de trânsito ou seu agente avalia o dano do veículo junto com a lavratura do BAT e o enquadra em dano de pequena monta (ou sem dano), de média monta ou de grande monta (art. 3º, caput). O resultado vai no campo do Relatório de Avarias do anexo correspondente.",
+          "dispositivo": "Res. 810/2020, art. 3º"
+        },
+        {
+          "id": "a18-q10",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Devem ser anexadas ao BAT imagens das laterais direita e esquerda, da frente e da traseira do veículo acidentado, salvo se justificada a impossibilidade de juntada.",
+          "gabarito": "C",
+          "comentario": "Certo. Devem ser anexadas ao BAT imagens das laterais direita e esquerda, da frente e da traseira do veículo acidentado, salvo se justificada a impossibilidade de juntada (art. 3º, §§ 1º e 2º). A impossibilidade precisa ser justificada, e não apenas alegada.",
+          "dispositivo": "Res. 810/2020, art. 3º, §§ 1º e 2º"
+        },
+        {
+          "id": "a18-q11",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Um componente assinalado como não avaliado (NA) não é computado na avaliação geral do veículo.",
+          "gabarito": "E",
+          "comentario": "O componente NA deve ser considerado como danificado e computado na avaliação geral do veículo (art. 3º, §§ 3º e 4º).",
+          "dispositivo": "Res. 810/2020, art. 3º, §§ 3º e 4º"
+        },
+        {
+          "id": "a18-q12",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "A avaliação deve levar em consideração os danos provocados pela dinâmica do acidente, os advindos do atendimento ao acidente, como resgate e remoção, e outros danos preexistentes, sem relação direta com o acidente, estes identificados no campo observações.",
+          "gabarito": "C",
+          "comentario": "Certo. A avaliação considera os danos provocados pela dinâmica do acidente e os advindos do atendimento (como resgate e remoção), e também os danos preexistentes sem relação direta com o acidente, que são identificados no campo “observações”. O item descreve três origens de dano possíveis, e só as duas primeiras decorrem do acidente.",
+          "dispositivo": "Res. 810/2020, art. 3º, §§ 5º e 6º"
+        }
+      ]
+    },
+    {
+      "id": "a18-b2",
+      "titulo": "Contagem de itens: automóveis (Anexo I) e motocicletas (Anexo II)",
+      "incidencia": "alta",
+      "lei": {
+        "artigo": "Res. CONTRAN 810/2020, Anexos I e II (classificação)",
+        "texto": "ANEXO I - PROCEDIMENTO PARA REGISTRO E CLASSIFICAÇÃO DE DANOS EM AUTOMÓVEIS, CAMIONETAS, CAMINHONETES E UTILITÁRIOS, COM ESTRUTURA EM MONOBLOCO\n\n3.2. A classificação do dano na categoria \"pequena monta ou sem dano\" dar-se-á quando o total de itens assinalados na coluna \"SIM\" somados aos da coluna \"NA\" for no máximo 1 (um) item.\n\n3.3 A classificação do dano na categoria \"média monta\" dar-se-á quando o total de itens assinalados na coluna \"SIM\" somados aos da coluna \"NA\" for superior a 1 (um) não superior a 6 (seis) itens.\n\n3.4. A classificação do dano na categoria \"grande monta\" dar-se-á quando o total de itens assinalados na coluna \"SIM\" somados aos da coluna \"NA\" for superior a 6 (seis) itens, o que implica também na classificação do veículo como irrecuperável.\n\nItens do Relatório de Avarias (22): 1 Painel corta-fogo; 2 Longarina dianteira esquerda; 3 Caixa de roda dianteira esquerda; 4 Estrutura da soleira esquerda; 5 Air Bags Frontais; 6 Air Bags Laterais; 7 Estrutura da coluna dianteira esquerda; 8 Estrutura da coluna central esquerda; 9 Estrutura da coluna traseira esquerda; 10 Caixa de roda traseira esquerda; 11 Assoalho central esquerdo; 12 Longarina traseira esquerda; 13 Assoalho porta malas ou caçamba; 14 Longarina traseira direita; 15 Caixa de roda traseira direita; 16 Estrutura da coluna traseira direita; 17 Estrutura da soleira direita; 18 Estrutura da coluna central direita; 19 Estrutura da coluna dianteira direita; 20 Assoalho central direito; 21 Caixa de roda dianteira direita; 22 Longarina dianteira direita.\n\nANEXO II - PROCEDIMENTO PARA REGISTRO E CLASSIFICAÇÃO DE DANOS EM MOTOCICLETAS, MOTONETAS, CICLOMOTORES, TRICICLOS E QUADRICICLOS\n\n3.2. A classificação do dano na categoria \"pequena monta ou sem dano\" dar-se-á quando o total dos itens assinalados nas colunas \"SIM\" e \"NA\" for igual a zero;\n\n3.3. A classificação do dano na categoria \"média monta\" dar-se-á quando o total de itens assinalados nas colunas \"SIM\", somados aos da coluna \"NA\" for de 1 (um) a 4 (quatro) itens;\n\n3.4. A classificação do dano na categoria \"grande monta\" dar-se-á quando o total de itens assinalados na coluna \"SIM\" somados ao da coluna \"NA\" for superior a 4 (quatro) itens, o que implica também na classificação do veículo como irrecuperável.\n\nItens do Relatório de Avarias (6): 1 Mesa superior da suspensão dianteira; 2 Mesa inferior da suspensão dianteira; 3 Coluna de direção; 4 Chassi; 5 Garfo traseiro; 6 Eixo traseiro (triciclo e quadriciclo)."
+      },
+      "explicacao": "Nos **Anexos I e II a conta é por QUANTIDADE de itens danificados** (SIM + NA). **Automóveis, camionetas, caminhonetes e utilitários de monobloco (Anexo I): são 22 itens de estrutura e segurança passiva** (painel corta-fogo, longarinas, caixas de roda, soleiras, colunas, assoalhos e air bags). **Regra: (a) 0 ou 1 item (SIM + NA): PEQUENA MONTA ou sem dano; (b) de 2 a 6 itens: MÉDIA MONTA; (c) MAIS de 6 itens (7 ou mais): GRANDE MONTA, e o veículo é IRRECUPERÁVEL**. **Atenção:** **a pergunta do Anexo I cai de “pequena monta com no máximo DOIS itens”: ERRADO (é no máximo UM)**. **Motocicletas, motonetas, ciclomotores, triciclos e quadriciclos (Anexo II): são só 6 itens** (mesa superior e inferior da suspensão dianteira, coluna de direção, chassi, garfo traseiro e eixo traseiro, este para triciclo e quadriciclo). **Regra: (a) ZERO itens: pequena monta ou sem dano; (b) de 1 a 4 itens: média monta; (c) MAIS de 4 itens (5 ou mais): grande monta, e irrecuperável**. **Comparação que cai:** **no carro, UM item danificado ainda é pequena monta; na moto, UM item já é média monta**. **Lembre:** **item NA entra na soma (SIM + NA)**. **Mnemônico dos limiares:** **carro: 1-6-7+ (pequena até 1; média até 6; grande a partir de 7); moto: 0-4-5+ (pequena só com zero; média até 4; grande a partir de 5)**.",
+      "resumo": [
+        "Anexo I (automóveis e utilitários de monobloco): 22 itens; pequena monta com 0 ou 1 item (SIM + NA); média monta de 2 a 6 itens; grande monta com mais de 6 itens.",
+        "Anexo II (motos, motonetas, ciclomotores, triciclos e quadriciclos): 6 itens; pequena monta só com zero; média monta de 1 a 4; grande monta com mais de 4.",
+        "Em ambos, o dano de grande monta implica classificação do veículo como irrecuperável.",
+        "O item NA entra na soma."
+      ],
+      "macete": "CARRO: até 1 = pequena; 2 a 6 = média; 7+ = grande. MOTO: 0 = pequena; 1 a 4 = média; 5+ = grande. NA conta.",
+      "pegadinhas": [
+        "Dizer que o carro com até dois itens é dano de pequena monta (é no máximo um).",
+        "Trocar os limites do carro (1-6) pelos da moto (0-4).",
+        "Dizer que a moto com um item danificado é pequena monta (é média monta).",
+        "Dizer que grande monta no carro começa com 6 itens (começa em mais de 6, isto é, 7).",
+        "Dizer que o item NA não entra na soma.",
+        "Dizer que o dano de grande monta não leva à classificação de irrecuperável."
+      ],
+      "questoes": [
+        {
+          "id": "a18-q13",
+          "tipo": "me",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Em um automóvel de monobloco, o Relatório de Avarias do Anexo I da Resolução CONTRAN nº 810/2020 registra 3 itens assinalados como SIM e 1 item como NA. Pela resolução, o dano é classificado como:",
+          "opcoes": [
+            "sem dano.",
+            "dano de pequena monta.",
+            "dano de média monta.",
+            "dano de grande monta, com classificação de irrecuperável.",
+            "dano que depende de laudo de engenheiro para ser classificado."
+          ],
+          "gabarito": "C",
+          "comentario": "SIM + NA = 4 itens, que é superior a 1 e não superior a 6: média monta (Anexo I, 3.3).",
+          "dispositivo": "Res. 810/2020, Anexo I, 3.3"
+        },
+        {
+          "id": "a18-q14",
+          "tipo": "me",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Em uma motocicleta, o Relatório de Avarias do Anexo II registra 1 item assinalado como SIM (o chassi) e nenhum NA. Pela resolução, o dano é classificado como:",
+          "opcoes": [
+            "sem dano.",
+            "dano de pequena monta.",
+            "dano de média monta.",
+            "dano de grande monta.",
+            "dano a ser definido pela seguradora."
+          ],
+          "gabarito": "C",
+          "comentario": "No Anexo II, pequena monta só se o total de SIM e NA é zero. De 1 a 4 itens, é média monta (3.3).",
+          "dispositivo": "Res. 810/2020, Anexo II, 3.3"
+        },
+        {
+          "id": "a18-q15",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "No Anexo I, a classificação do dano na categoria pequena monta ou sem dano dá-se quando o total de itens assinalados nas colunas SIM e NA for, no máximo, um item.",
+          "gabarito": "C",
+          "comentario": "Certo. No Anexo I, o dano é de pequena monta ou sem dano quando o total de itens nas colunas SIM e NA, somados, for no máximo 1 (item 3.2). Com 2 ou mais já deixa de ser pequena monta.",
+          "dispositivo": "Res. 810/2020, Anexo I, 3.2"
+        },
+        {
+          "id": "a18-q16",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "No Anexo I, a classificação do dano na categoria pequena monta ou sem dano dá-se quando o total de itens assinalados nas colunas SIM e NA for, no máximo, dois itens.",
+          "gabarito": "E",
+          "comentario": "O limite do Anexo I para pequena monta é de, no máximo, um item (3.2).",
+          "dispositivo": "Res. 810/2020, Anexo I, 3.2"
+        },
+        {
+          "id": "a18-q17",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "No Anexo I, a classificação do dano na categoria média monta dá-se quando o total de itens SIM mais NA for superior a um e não superior a seis.",
+          "gabarito": "C",
+          "comentario": "Certo. No Anexo I, o dano é de média monta quando o total de itens SIM mais NA for superior a 1 e não superior a 6, ou seja, de 2 a 6 itens (item 3.3). Passando de 6 vira grande monta.",
+          "dispositivo": "Res. 810/2020, Anexo I, 3.3"
+        },
+        {
+          "id": "a18-q18",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "No Anexo I, a classificação do dano na categoria grande monta dá-se quando o total de itens SIM mais NA for superior a seis, o que implica também a classificação do veículo como irrecuperável.",
+          "gabarito": "C",
+          "comentario": "Certo. No Anexo I, o dano é de grande monta quando o total de itens SIM mais NA for superior a 6, o que implica também classificar o veículo como irrecuperável (item 3.4). O Anexo I tem 22 itens no Relatório de Avarias.",
+          "dispositivo": "Res. 810/2020, Anexo I, 3.4"
+        },
+        {
+          "id": "a18-q19",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O Relatório de Avarias do Anexo I (automóveis e utilitários de monobloco) tem 22 itens de componentes e peças estruturais ou de segurança passiva.",
+          "gabarito": "C",
+          "comentario": "O relatório do Anexo I lista 22 itens, de painel corta-fogo a longarina dianteira direita.",
+          "dispositivo": "Res. 810/2020, Anexo I"
+        },
+        {
+          "id": "a18-q20",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "No Anexo II, a classificação do dano na categoria pequena monta ou sem dano dá-se quando o total dos itens assinalados nas colunas SIM e NA for igual a zero.",
+          "gabarito": "C",
+          "comentario": "Certo. No Anexo II (motocicletas, motonetas, ciclomotores, triciclos e quadriciclos), o dano é de pequena monta ou sem dano quando o total de itens SIM e NA for igual a zero (item 3.2). É mais rigoroso que o Anexo I, que tolera 1 item.",
+          "dispositivo": "Res. 810/2020, Anexo II, 3.2"
+        },
+        {
+          "id": "a18-q21",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "No Anexo II, a classificação do dano na categoria média monta dá-se quando o total de itens SIM mais NA for de um a quatro.",
+          "gabarito": "C",
+          "comentario": "Certo. No Anexo II, o dano é de média monta quando o total de itens SIM mais NA for de 1 a 4 (item 3.3). Compare com o Anexo I, em que a média monta vai de 2 a 6 itens.",
+          "dispositivo": "Res. 810/2020, Anexo II, 3.3"
+        },
+        {
+          "id": "a18-q22",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "No Anexo II, a classificação do dano na categoria grande monta dá-se quando o total de itens SIM mais NA for superior a quatro, o que implica também a classificação do veículo como irrecuperável.",
+          "gabarito": "C",
+          "comentario": "Certo. No Anexo II, o dano é de grande monta quando o total de itens SIM mais NA for superior a 4, o que implica também classificar o veículo como irrecuperável (item 3.4). O Relatório de Avarias do Anexo II tem 6 itens.",
+          "dispositivo": "Res. 810/2020, Anexo II, 3.4"
+        },
+        {
+          "id": "a18-q23",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "No Anexo II, os itens avaliados são a mesa superior e a mesa inferior da suspensão dianteira, a coluna de direção, o chassi, o garfo traseiro e o eixo traseiro (este em triciclos e quadriciclos).",
+          "gabarito": "C",
+          "comentario": "Certo. Os itens do Relatório de Avarias do Anexo II são: mesa superior da suspensão dianteira, mesa inferior da suspensão dianteira, coluna de direção, chassi, garfo traseiro e eixo traseiro, este último só em triciclo e quadriciclo. São 6 itens, contra 22 do Anexo I.",
+          "dispositivo": "Res. 810/2020, Anexo II"
+        },
+        {
+          "id": "a18-q24",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Em motocicletas, assim como em automóveis, o veículo com apenas um item danificado ainda é classificado como dano de pequena monta.",
+          "gabarito": "E",
+          "comentario": "No Anexo II a pequena monta exige zero item danificado; um item já é média monta. No Anexo I (automóveis) um item ainda é pequena monta.",
+          "dispositivo": "Res. 810/2020, Anexos I e II"
+        }
+      ]
+    },
+    {
+      "id": "a18-b3",
+      "titulo": "Caminhões, reboques e utilitários de chassi: vale o item mais grave (Anexo III)",
+      "incidencia": "alta",
+      "lei": {
+        "artigo": "Res. CONTRAN 810/2020, Anexo III (trechos)",
+        "texto": "ANEXO III - PROCEDIMENTO PARA REGISTRO E CLASSIFICAÇÃO DO DANO EM REBOQUES E SEMIRREBOQUES, CAMINHÕES E CAMINHÕES-TRATORES, ALÉM DE CAMIONETAS, CAMINHONETES E UTILITÁRIOS COM ESTRUTURA EM CHASSI\n\n3.1 Categorias de danos:\n\na) Dano de pequena monta ou sem dano: quando não houver nenhum item assinalado nas colunas \"SIM\" ou \"NA\";\n\nb) Dano de média monta: quando o item de maior gravidade assinalado nas colunas \"SIM\" ou \"NA\" for de categoria M (Média Monta);\n\nc) Dano de grande monta: quando o item de maior gravidade assinalado nas colunas \"SIM\" ou \"NA\", for de categoria G (Grande Monta).\n\n3.2 Considera-se que \"dano de pequena monta ou sem dano\" é o menos grave e \"dano de grande monta\" é o de maior gravidade.\n\n3.3 A classificação do dano do veículo se baseará no item de maior gravidade assinalado nas colunas \"SIM\" ou \"NA\". Por exemplo, se dentre os itens assinalados nas colunas \"SIM\" ou \"NA\" existirem três itens cuja gravidade é \"M\" (média monta) e um item de gravidade \"G\" (grande monta), no campo \"DANO\" deve ser assinalado o item \"GRANDE MONTA\", pois o item de maior gravidade tem categoria \"G\".\n\n4. Devem ser avaliadas separadamente as avarias ocorridas na cabine e/ou carroceria e as avarias ocorridas no chassi do veículo.\n\n4.1 A classificação \"Dano de Grande Monta\" não se aplica à cabine e à carroceria.\n\n4.2 A classificação \"Dano de Grande Monta\" no chassi acarreta, obrigatoriamente, no sucateamento do veículo como um todo.\n\nRelatório de Avarias - itens e valor: 1 Cabine com avarias na estrutura, afetando coluna(s) dianteiras ou traseira(s), painel corta-fogo, soleira ou assoalho (M); 2 Carroceria com avarias na estrutura das laterais ou do teto atingindo o compartimento de carga, ou com deformação vertical ou lateral afetando o compartimento de carga, ou afetando os componentes de união da base da carroceria com o chassis (M); 3 Para-choque traseiro danificado, não se aplica em camionetas, caminhonetes e utilitários (M); 4 Dano em qualquer componente do Sistema de Suspensão (M); 5 Avaria em qualquer um dos eixos (M); 6 Dano em qualquer componente do Sistema de Freios (M); 7 Chassi com deformação torcional menor ou igual à altura da longarina (M); 8 Chassi com deformação vertical menor ou igual à altura da longarina (M); 9 Chassi com deformação lateral menor ou igual à distância interna entre as longarinas (M); 10 Chassi com deformação torcional maior que a altura da longarina (G); 11 Chassi com deformação vertical maior que a altura da longarina (G); 12 Chassi com deformação lateral maior que a distância interna entre as longarinas (G); 13 Chassi com região termicamente afetada com dimensão menor ou igual a 2/3 do comprimento do chassi (M); 14 Chassi afetado termicamente na região onde está fixada a suspensão (M); 15 Chassi com região termicamente afetada com dimensão maior que 2/3 do comprimento do chassi (G); 16 Air bags, se existir (M).\n\nM: item que individualmente implica em Dano de Média Monta. G: item que individualmente implica em Dano de Grande Monta."
+      },
+      "explicacao": "Nos **veículos pesados e de chassi (Anexo III)** **não se conta QUANTIDADE de itens: vale o ITEM MAIS GRAVE**. **Cada item do relatório já vem classificado: “M” (implica, sozinho, dano de MÉDIA monta) ou “G” (implica, sozinho, dano de GRANDE monta)**. **Regra: (a) nenhum item SIM ou NA: pequena monta ou sem dano; (b) o item mais grave é M: MÉDIA monta; (c) o item mais grave é G: GRANDE monta**. **Exemplo da própria resolução: 3 itens “M” e 1 item “G” = GRANDE MONTA**, porque **a classificação vem do item de maior gravidade**. **Cabine/carroceria e chassi são avaliados SEPARADAMENTE (item 4):** **(4.1) “dano de grande monta” NÃO se aplica à cabine e à carroceria**; **(4.2) dano de grande monta no CHASSI acarreta, obrigatoriamente, o SUCATEAMENTO do veículo como um todo**. **Itens “M” (média monta):** **cabine com estrutura afetada (colunas, painel corta-fogo, soleira, assoalho); carroceria com avaria na estrutura atingindo o compartimento de carga; para-choque traseiro (não vale em camionetas, caminhonetes e utilitários); QUALQUER componente da suspensão; QUALQUER eixo; QUALQUER componente de freios; chassi com deformação (torcional, vertical ou lateral) ATÉ o limite; chassi com região termicamente afetada de até 2/3 do comprimento; chassi afetado termicamente onde fixa a suspensão; air bags (se existir)**. **Itens “G” (grande monta):** **chassi com deformação MAIOR que o limite: torcional ou vertical maior que a ALTURA DA LONGARINA; lateral maior que a DISTÂNCIA INTERNA entre as longarinas; chassi com região termicamente afetada MAIOR que 2/3 do comprimento**. **Só há quatro itens “G”, todos no chassi**: **por isso a carroceria e a cabine não passam de média monta**. **Medidas (item 8):** **deformação torcional e vertical: deslocamento (Y) comparado com a altura da longarina (H); lateral: deslocamento (X) comparado com a distância interna original entre as longarinas (L)**. **Até o limite = média monta; acima = grande monta**. **Na região frontal do chassi, de menor seção, admite-se a mesma deformação vertical (nota)**.",
+      "resumo": [
+        "Anexo III: classifica-se pelo item de maior gravidade assinalado em SIM ou NA (M ou G).",
+        "Sem item assinalado: pequena monta ou sem dano.",
+        "Cabine/carroceria e chassi são avaliados separadamente.",
+        "Dano de grande monta não se aplica à cabine e à carroceria.",
+        "Grande monta no chassi acarreta o sucateamento do veículo como um todo.",
+        "Itens G: chassi com deformação torcional ou vertical maior que a altura da longarina; lateral maior que a distância interna entre as longarinas; região termicamente afetada maior que 2/3 do comprimento do chassi.",
+        "Itens M: cabine ou carroceria com estrutura afetada, para-choque traseiro, suspensão, eixos, freios, deformações do chassi até o limite, calor até 2/3 do chassi ou na fixação da suspensão, air bags."
+      ],
+      "macete": "ANEXO III = o ITEM MAIS GRAVE manda (3 M + 1 G = GRANDE). Cabine e carroceria: no máximo MÉDIA. Chassi G = SUCATA. Limites: altura da longarina (torção e vertical), distância entre longarinas (lateral), 2/3 (calor).",
+      "pegadinhas": [
+        "Dizer que nos caminhões a classificação é por quantidade de itens (é pelo item de maior gravidade).",
+        "Dizer que três itens de média monta somam grande monta (continua média monta; só um item G dá grande monta).",
+        "Dizer que a cabine ou a carroceria pode ser classificada como grande monta (não se aplica).",
+        "Dizer que dano de grande monta no chassi só leva à sucata do chassi (leva ao sucateamento do veículo todo).",
+        "Dizer que qualquer dano em suspensão, eixo ou freio é grande monta (é média monta).",
+        "Trocar o limite térmico de 2/3 por 1/2 ou 3/4.",
+        "Aplicar o item do para-choque traseiro às camionetas, caminhonetes e utilitários (não se aplica a eles)."
+      ],
+      "questoes": [
+        {
+          "id": "a18-q25",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "No Anexo III, a classificação do dano do veículo se baseará no item de maior gravidade assinalado nas colunas SIM ou NA.",
+          "gabarito": "C",
+          "comentario": "Certo. No Anexo III, a classificação do dano se baseia no item de maior gravidade assinalado nas colunas SIM ou NA (item 3.3). Não se soma a quantidade de itens, como nos Anexos I e II.",
+          "dispositivo": "Res. 810/2020, Anexo III, 3.3"
+        },
+        {
+          "id": "a18-q26",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Em um caminhão com três itens assinalados como M (média monta) e um item assinalado como G (grande monta), o dano deve ser classificado como grande monta.",
+          "gabarito": "C",
+          "comentario": "Certo. É o exemplo da própria resolução: se entre os itens assinalados houver três de gravidade M e um de gravidade G, o dano é de grande monta, pois o item de maior gravidade tem categoria G (Anexo III, item 3.3). Vale o item mais grave, e não a maioria.",
+          "dispositivo": "Res. 810/2020, Anexo III, 3.3"
+        },
+        {
+          "id": "a18-q27",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "No Anexo III, um caminhão com sete itens assinalados como M, sem nenhum G, tem dano de grande monta pela soma dos itens.",
+          "gabarito": "E",
+          "comentario": "A classificação segue o item de maior gravidade; sete itens M, sem G, resultam em média monta.",
+          "dispositivo": "Res. 810/2020, Anexo III, 3.3"
+        },
+        {
+          "id": "a18-q28",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Nos veículos do Anexo III, quando não houver nenhum item assinalado nas colunas SIM ou NA, o dano é de pequena monta ou sem dano.",
+          "gabarito": "C",
+          "comentario": "Certo. No Anexo III, o dano é de pequena monta ou sem dano quando não houver nenhum item assinalado nas colunas SIM ou NA (item 3.1, a). Basta um item M para virar média monta.",
+          "dispositivo": "Res. 810/2020, Anexo III, 3.1"
+        },
+        {
+          "id": "a18-q29",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Devem ser avaliadas separadamente as avarias ocorridas na cabine e/ou carroceria e as avarias ocorridas no chassi do veículo.",
+          "gabarito": "C",
+          "comentario": "Certo. No Anexo III, as avarias da cabine e/ou carroceria e as do chassi devem ser avaliadas separadamente (item 4). O mesmo vale para ônibus, em que se separam carroceria e chassi (Anexo IV, item 4).",
+          "dispositivo": "Res. 810/2020, Anexo III, 4"
+        },
+        {
+          "id": "a18-q30",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "A classificação dano de grande monta não se aplica à cabine e à carroceria.",
+          "gabarito": "C",
+          "comentario": "Certo. A classificação “dano de grande monta” não se aplica à cabine e à carroceria (Anexo III, item 4.1). O grande monta vem do chassi: no relatório, só itens do chassi têm categoria G.",
+          "dispositivo": "Res. 810/2020, Anexo III, 4.1"
+        },
+        {
+          "id": "a18-q31",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "A classificação dano de grande monta no chassi acarreta, obrigatoriamente, o sucateamento do veículo como um todo.",
+          "gabarito": "C",
+          "comentario": "Certo. Dano de grande monta no chassi acarreta obrigatoriamente o sucateamento do veículo como um todo (Anexo III, item 4.2). Mesmo que a cabine e a carroceria estejam boas, o veículo inteiro é sucateado.",
+          "dispositivo": "Res. 810/2020, Anexo III, 4.2"
+        },
+        {
+          "id": "a18-q32",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O dano em qualquer componente do sistema de freios de um caminhão implica, individualmente, dano de grande monta.",
+          "gabarito": "E",
+          "comentario": "Errado. Dano em qualquer componente do Sistema de Freios é item de categoria M, que individualmente implica dano de média monta (item 6 do Relatório de Avarias do Anexo III). Grande monta só vem de itens G, como as grandes deformações do chassi.",
+          "dispositivo": "Res. 810/2020, Anexo III, relatório, item 6"
+        },
+        {
+          "id": "a18-q33",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Chassi com deformação torcional maior que a altura da longarina implica dano de grande monta.",
+          "gabarito": "C",
+          "comentario": "Certo. Chassi com deformação torcional maior que a altura da longarina é item de categoria G, que individualmente implica dano de grande monta (item 10 do Relatório de Avarias do Anexo III). Com deformação torcional menor ou igual à altura da longarina, o item é M (item 7).",
+          "dispositivo": "Res. 810/2020, Anexo III, 8.1.2"
+        },
+        {
+          "id": "a18-q34",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Chassi com deformação lateral menor ou igual à distância interna entre as longarinas implica, no mínimo, dano de média monta.",
+          "gabarito": "C",
+          "comentario": "Certo. Chassi com deformação lateral menor ou igual à distância interna entre as longarinas é item de categoria M, ou seja, implica ao menos dano de média monta (item 9 do Relatório de Avarias do Anexo III). Se a deformação lateral for maior que essa distância, o item passa a G (item 12).",
+          "dispositivo": "Res. 810/2020, Anexo III, 8.3.1"
+        },
+        {
+          "id": "a18-q35",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Chassi com região termicamente afetada com dimensão menor que 2/3 do comprimento do chassi implica dano de grande monta.",
+          "gabarito": "E",
+          "comentario": "Errado. O item trocou “maior que” por “menor que”; o correto é “maior que”. (Res. 810/2020, Anexo III, relatório, item 15).",
+          "dispositivo": "Res. 810/2020, Anexo III, relatório, item 15"
+        },
+        {
+          "id": "a18-q36",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O dano no para-choque traseiro é item de classificação M também nas camionetas, caminhonetes e utilitários com estrutura em chassi.",
+          "gabarito": "E",
+          "comentario": "O item do para-choque traseiro não se aplica em camionetas, caminhonetes e utilitários.",
+          "dispositivo": "Res. 810/2020, Anexo III, relatório, item 3"
+        }
+      ]
+    },
+    {
+      "id": "a18-b4",
+      "titulo": "Ônibus e micro-ônibus: carroceria, chassi e planos de referência (Anexo IV)",
+      "incidencia": "media",
+      "lei": {
+        "artigo": "Res. CONTRAN 810/2020, Anexo IV (trechos)",
+        "texto": "ANEXO IV - PROCEDIMENTO PARA REGISTRO E CLASSIFICAÇÃO DO DANO EM ÔNIBUS E MICRO-ÔNIBUS\n\n3.1 Categorias de danos:\n\na) Dano de pequena monta ou sem dano: quando não houver nenhum item assinalado nas colunas \"SIM\" ou \"NA\";\n\nb) Dano de média monta: quando o item de maior gravidade assinalado nas colunas \"SIM\" ou \"NA\" for de categoria M (média monta);\n\nc) Dano de grande monta: quando o item de maior gravidade assinalado nas colunas \"SIM\" ou \"NA\", for de categoria G (grande monta).\n\n3.3 A classificação do dano do veículo se baseará no item de maior gravidade assinalado nas colunas \"SIM\" ou \"NA\". Por exemplo, se dentre os itens assinalados nas colunas \"SIM\" ou \"NA\" existirem sete itens de gravidade \"M\" (média monta) e nenhum item com gravidade \"G\" (grande monta), no campo \"DANO\" deve ser assinalado o item \"MÉDIA MONTA\", pois o item de maior gravidade tem categoria \"M\".\n\n4. Devem ser avaliadas separadamente as avarias ocorridas na carroceria e as avarias ocorridas no chassi do veículo.\n\n4.1 A classificação \"dano de grande monta\" não se aplica à carroceria.\n\n4.2 A classificação \"dano de grande monta\" no chassi acarreta, obrigatoriamente, o sucateamento do veículo como um todo, incluindo a carroceria.\n\nIDENTIFICAÇÃO DOS PLANOS DE REFERÊNCIA - Notas: 1. O plano de referência do peitoril/janela indicado na figura 1 mantém-se como referência também no caso de veículos com dois andares. 2. No caso de ônibus articulados e biarticulados, a análise deve ser feita para cada unidade.\n\nRelatório de Avarias - itens e valor: 1 Avaria na estrutura das laterais ou do teto afetando o posto do condutor (M); 2 Avaria na estrutura afetando a coluna \"B\" da carroceria (M); 3 Avaria na estrutura afetando qualquer ponto de fixação das poltronas/bancos (M); 4 Avarias na estrutura das laterais ou do teto atingindo o compartimento interno dos passageiros podendo ultrapassar o plano que passa pela linha de referência do peitoril (parte inferior das janelas) (M); 5 Estrutura com deformação vertical, que afete o compartimento dos passageiros e/ou os componentes de união da base da carroceria com o chassi (M); 6 Estrutura com deformação lateral, que afete o compartimento dos passageiros e/ou os componentes de união da base da carroceria com o chassi (M); 7 Região da carroceria e/ou do chassi termicamente afetada com dimensão menor ou igual a 2/3 do comprimento do chassi (M); 8 Chassi com deformação torcional menor ou igual à altura da longarina (M); 9 Chassi com deformação vertical menor ou igual à altura da longarina (M); 10 Chassi com deformação lateral menor ou igual à distância interna entre as longarinas (M); 11 Chassi com deformação torcional maior que a altura da longarina (G); 12 Chassi com deformação vertical maior que a altura da longarina (G); 13 Chassi com deformação lateral maior que a distância interna entre as longarinas (G); 14 Chassi afetado termicamente na região onde está fixada a suspensão (M); 15 Dano em qualquer componente do Sistema de Suspensão (M); 16 Avaria em qualquer um dos eixos (M); 17 Dano em qualquer componente do Sistema de Freios (M); 18 Região do chassis termicamente afetada com dimensão maior que a 2/3 do comprimento do chassi (G)."
+      },
+      "explicacao": "O **Anexo IV (ônibus e micro-ônibus) segue a mesma lógica do Anexo III: vale o ITEM MAIS GRAVE (M ou G)**. **Exemplo da resolução: SETE itens “M” e nenhum “G” = MÉDIA MONTA** (**a banca adora trocar por “grande monta”**). **Carroceria e chassi são avaliados SEPARADAMENTE (item 4):** **(4.1) “grande monta” NÃO se aplica à carroceria; (4.2) grande monta no CHASSI acarreta o SUCATEAMENTO do veículo como um todo, INCLUINDO a carroceria**. **São 18 itens.** **Os itens “M” de carroceria protegem o interior: avaria na estrutura das laterais ou do teto afetando o POSTO DO CONDUTOR; a COLUNA “B”; qualquer ponto de fixação das POLTRONAS/BANCOS; laterais ou teto atingindo o COMPARTIMENTO DOS PASSAGEIROS (podendo ultrapassar o plano de referência do PEITORIL, a parte inferior das janelas); deformação VERTICAL ou LATERAL da estrutura que afete o compartimento dos passageiros e/ou a união da base da carroceria com o chassi; região da carroceria/chassi termicamente afetada de até 2/3 do comprimento do chassi**. **Os itens do chassi repetem o Anexo III:** **deformações até o limite = M; acima = G (torcional e vertical: altura da longarina; lateral: distância interna entre as longarinas); calor na fixação da suspensão = M; suspensão, eixos, freios = M; região térmica acima de 2/3 = G**. **Notas dos planos de referência:** **(1) o plano de referência do peitoril/janela vale também para veículos de DOIS ANDARES; (2) em ônibus ARTICULADOS e BIARTICULADOS, a análise é feita para CADA UNIDADE**. **Só há quatro itens “G”, todos no chassi.**",
+      "resumo": [
+        "Anexo IV: classificação pelo item de maior gravidade (M ou G); sete itens M e nenhum G resultam em média monta.",
+        "Carroceria e chassi são avaliados separadamente.",
+        "Grande monta não se aplica à carroceria.",
+        "Grande monta no chassi acarreta o sucateamento de todo o veículo, incluindo a carroceria.",
+        "Itens M de carroceria: posto do condutor, coluna B, fixação de poltronas, compartimento de passageiros, deformações vertical ou lateral, calor até 2/3.",
+        "Itens G: chassi com deformação maior que o limite ou com região térmica maior que 2/3 do comprimento.",
+        "Planos de referência valem também para veículos de dois andares; em articulados e biarticulados, a análise é por unidade."
+      ],
+      "macete": "ÔNIBUS = como o caminhão: o MAIS GRAVE manda. 7 M sem G = MÉDIA. Carroceria nunca é G. Chassi G = sucata de TUDO (carroceria incluída). Articulado = uma análise por unidade.",
+      "pegadinhas": [
+        "Dizer que sete itens de média monta resultam em grande monta (resulta em média monta).",
+        "Dizer que a carroceria do ônibus pode ser classificada como grande monta (não se aplica).",
+        "Dizer que o dano grande no chassi sucateia só o chassi (sucateia o veículo como um todo, incluindo a carroceria).",
+        "Dizer que, em ônibus articulado, avalia-se o conjunto como um só veículo (a análise é para cada unidade).",
+        "Dizer que o plano de referência do peitoril não vale para ônibus de dois andares (vale).",
+        "Dizer que a avaria na coluna B é grande monta (é média monta)."
+      ],
+      "questoes": [
+        {
+          "id": "a18-q37",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "No Anexo IV, se entre os itens assinalados nas colunas SIM ou NA existirem sete itens de gravidade M e nenhum de gravidade G, o dano é classificado como média monta.",
+          "gabarito": "C",
+          "comentario": "Certo. É o exemplo do Anexo IV: se entre os itens assinalados houver sete de gravidade M e nenhum G, o dano é de média monta, pois o item de maior gravidade tem categoria M (item 3.3). Quantidade de itens M não eleva a classificação para grande monta.",
+          "dispositivo": "Res. 810/2020, Anexo IV, 3.3"
+        },
+        {
+          "id": "a18-q38",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "No Anexo IV, sete itens de gravidade M somam, necessariamente, dano de grande monta.",
+          "gabarito": "E",
+          "comentario": "A classificação segue o item de maior gravidade; sem item G o dano é de média monta (Anexo IV, 3.3).",
+          "dispositivo": "Res. 810/2020, Anexo IV, 3.3"
+        },
+        {
+          "id": "a18-q39",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Devem ser avaliadas separadamente as avarias ocorridas na carroceria e as ocorridas no chassi do ônibus ou micro-ônibus.",
+          "gabarito": "C",
+          "comentario": "Certo. No Anexo IV, as avarias da carroceria e as do chassi do ônibus ou micro-ônibus são avaliadas separadamente (item 4).",
+          "dispositivo": "Res. 810/2020, Anexo IV, 4"
+        },
+        {
+          "id": "a18-q40",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "A classificação dano de grande monta não se aplica à carroceria do ônibus.",
+          "gabarito": "C",
+          "comentario": "Certo. A classificação “dano de grande monta” não se aplica à carroceria do ônibus (Anexo IV, item 4.1). Na lista do Relatório de Avarias, os itens G são todos do chassi (itens 11, 12, 13 e 18).",
+          "dispositivo": "Res. 810/2020, Anexo IV, 4.1"
+        },
+        {
+          "id": "a18-q41",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "A classificação dano de grande monta no chassi do ônibus acarreta, obrigatoriamente, o sucateamento do veículo como um todo, incluindo a carroceria.",
+          "gabarito": "C",
+          "comentario": "Certo. Dano de grande monta no chassi acarreta obrigatoriamente o sucateamento do veículo como um todo, incluindo a carroceria (Anexo IV, item 4.2). Aqui o texto deixa expresso que a carroceria também é sucateada.",
+          "dispositivo": "Res. 810/2020, Anexo IV, 4.2"
+        },
+        {
+          "id": "a18-q42",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Avaria na estrutura que afete a coluna B da carroceria do ônibus é item de gravidade M.",
+          "gabarito": "C",
+          "comentario": "Certo. Avaria na estrutura que afete a coluna “B” da carroceria é item de gravidade M (item 2 do Relatório de Avarias do Anexo IV). Sozinha, essa avaria leva à média monta.",
+          "dispositivo": "Res. 810/2020, Anexo IV, relatório, item 2"
+        },
+        {
+          "id": "a18-q43",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Avaria na estrutura que afete qualquer ponto de fixação das poltronas ou bancos é item de gravidade G.",
+          "gabarito": "E",
+          "comentario": "Errado. Avaria na estrutura que afete qualquer ponto de fixação das poltronas ou bancos é item de gravidade M, e não G (item 3 do Relatório de Avarias do Anexo IV). Os itens G do Anexo IV são só os de chassi: deformação torcional, vertical ou lateral maior que o limite e região termicamente afetada maior que 2/3 do comprimento.",
+          "dispositivo": "Res. 810/2020, Anexo IV, relatório, item 3"
+        },
+        {
+          "id": "a18-q44",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Chassi de ônibus com deformação vertical maior que a altura da longarina é item de gravidade G.",
+          "gabarito": "C",
+          "comentario": "Certo. Chassi de ônibus com deformação vertical maior que a altura da longarina é item de gravidade G (item 12 do Relatório de Avarias do Anexo IV). Com deformação vertical menor ou igual à altura da longarina, o item é M (item 9).",
+          "dispositivo": "Res. 810/2020, Anexo IV, relatório, item 12"
+        },
+        {
+          "id": "a18-q45",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O plano de referência do peitoril ou da janela mantém-se como referência também no caso de veículos com dois andares.",
+          "gabarito": "C",
+          "comentario": "Certo. O plano de referência do peitoril ou da janela, indicado na figura 1, mantém-se como referência também em veículos de dois andares (Anexo IV, nota 1 dos planos de referência). A nota 2 trata dos articulados e biarticulados.",
+          "dispositivo": "Res. 810/2020, Anexo IV, notas"
+        },
+        {
+          "id": "a18-q46",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "No caso de ônibus articulados e biarticulados, a análise deve ser feita para cada unidade.",
+          "gabarito": "C",
+          "comentario": "Certo. No caso de ônibus articulados e biarticulados, a análise é feita para cada unidade (Anexo IV, nota 2 dos planos de referência). A lógica é a mesma das combinações de veículos, avaliadas uma a uma.",
+          "dispositivo": "Res. 810/2020, Anexo IV, notas"
+        }
+      ]
+    },
+    {
+      "id": "a18-b5",
+      "titulo": "Do BAT ao bloqueio: ofício em 60 dias, restrição em 10 dias úteis e circulação proibida (arts. 4º a 6º)",
+      "incidencia": "alta",
+      "lei": {
+        "artigo": "Res. CONTRAN 810/2020, arts. 4º a 6º",
+        "texto": "Art. 4º Em caso de danos de média monta ou grande monta, o órgão ou entidade fiscalizadora de trânsito responsável pelo BAT deve, em até 60 (sessenta) dias da data do acidente, expedir ofício acompanhado dos registros que possibilitaram a classificação do dano ao órgão executivo de trânsito do Estado ou do Distrito Federal responsável pelo registro do veículo, conforme modelo constante do Anexo V desta Resolução.\n\n§ 1º O envio da documentação prevista no caput deve ser por meio eletrônico previamente definido entre os órgãos, excepcionalmente admitido o meio postal.\n\n§ 2º O ofício previsto no caput deve conter, de forma visível, o nome e a matrícula da autoridade de trânsito, do agente de fiscalização que o emitiu ou de seu superior hierárquico, sendo, dispensável a assinatura se os sistemas permitirem autenticidade dos registros.\n\nArt. 5º O órgão executivo de trânsito do Estado ou do Distrito Federal em que o veículo estiver registrado deve incluir a restrição administrativa no cadastro em até 10 (dez) dias úteis após o recebimento da documentação citada no art. 4º.\n\n§ 1º A restrição administrativa será registrada na Base de Índice Nacional (BIN) pertencente ao sistema de Registro Nacional de Veículos Automotores (RENAVAM), contendo a data do sinistro, o tipo de dano classificado, o órgão executivo de trânsito do Estado ou do Distrito Federal responsável pela inclusão e, se for o caso, número do BAT e o órgão fiscalizador responsável pela ocorrência.\n\n§ 2º Enquanto perdurar a restrição administrativa imposta pelo órgão ou entidade executiva de trânsito do Estado ou do Distrito Federal, é proibida a circulação do veículo nas vias públicas, sob pena de infringir o disposto no inciso VIII do art. 230 do CTB.\n\n§ 3º Os órgãos e entidades pertencentes ao Sistema Nacional de Trânsito (SNT) poderão celebrar acordo de cooperação, ou outros tipos de ajustes, que possibilite o registro da monta diretamente pelo responsável pelo atendimento do acidente.\n\nArt. 6º Imediatamente após o lançamento da restrição administrativa à circulação do veículo, o órgão executivo de trânsito do Estado ou do Distrito Federal deve notificar o proprietário, conforme modelo previsto no Anexo VI desta Resolução, informando-o sobre as providências para a regularização ou baixa do veículo."
+      },
+      "explicacao": "Aqui está **a “linha do tempo” do dano de média ou grande monta**. **Passo 1 (art. 4º): o PRF/órgão fiscalizador responsável pelo BAT tem 60 DIAS, da data do acidente, para expedir OFÍCIO com os registros que permitiram a classificação (modelo do Anexo V) ao órgão executivo de trânsito do Estado/DF onde o veículo está REGISTRADO**. **O envio é por meio eletrônico (excepcionalmente, postal) (§ 1º)**; **o ofício traz nome e matrícula visíveis da autoridade/agente (ou superior), sendo dispensável a assinatura se o sistema garantir a autenticidade (§ 2º)**. **Só vale para DMM e DGM**: **a pequena monta não gera ofício**. **Passo 2 (art. 5º): o órgão do Estado/DF do registro inclui a RESTRIÇÃO ADMINISTRATIVA no cadastro em até 10 DIAS ÚTEIS após receber a documentação** (**a banca troca por 15 dias úteis, prazo que é do recurso, art. 9º**). **A restrição fica na BIN (Base de Índice Nacional) do RENAVAM e traz: data do sinistro, tipo de dano, órgão responsável pela inclusão e, se houver, nº do BAT e órgão fiscalizador (§ 1º)**. **Consequência (§ 2º):** **enquanto durar a restrição é PROIBIDA a circulação do veículo, “sob pena de infringir o art. 230, VIII, do CTB”** (**inspeção de segurança veicular obrigatória, que você viu na Aula 12**). **§ 3º:** **os órgãos do SNT podem celebrar acordo de cooperação para que o registro da monta seja feito diretamente por quem atende ao acidente**. **Passo 3 (art. 6º):** **imediatamente após lançar a restrição, o órgão do Estado/DF NOTIFICA O PROPRIETÁRIO (modelo do Anexo VI) sobre as providências de regularização ou baixa**. **Anexos V e VI são MODELOS DE OFÍCIO:** **o V (do órgão fiscalizador para o Detran) e o VI (do Detran para o proprietário, comunicando o bloqueio)**.",
+      "resumo": [
+        "Danos de média ou grande monta: o órgão responsável pelo BAT expede ofício ao órgão executivo do Estado/DF do registro em até 60 dias da data do acidente (Anexo V).",
+        "Envio eletrônico, excepcionalmente postal; o ofício traz nome e matrícula, e a assinatura é dispensável se os sistemas garantirem autenticidade.",
+        "O órgão do registro inclui a restrição administrativa em até 10 dias úteis após receber a documentação.",
+        "A restrição é lançada na BIN/RENAVAM, com data do sinistro, tipo de dano, órgão e, se houver, nº do BAT e órgão fiscalizador.",
+        "Enquanto durar a restrição, é proibida a circulação do veículo (art. 230, VIII, do CTB).",
+        "Após lançar a restrição, o órgão notifica o proprietário (Anexo VI)."
+      ],
+      "macete": "OFÍCIO: 60 DIAS (do acidente). RESTRIÇÃO: 10 DIAS ÚTEIS (após receber). Restrição = proibido circular (230, VIII). Depois do bloqueio, notifica o dono (Anexo VI).",
+      "pegadinhas": [
+        "Dizer que o ofício vale também para dano de pequena monta (é para média e grande monta).",
+        "Dizer que o prazo do ofício é de 30 ou de 90 dias (é de 60 dias da data do acidente).",
+        "Dizer que a restrição é incluída em 15 dias úteis (são 10 dias úteis; 15 é o prazo do recurso).",
+        "Dizer que o ofício é enviado ao órgão do local do acidente (é ao órgão executivo do Estado/DF do registro).",
+        "Dizer que o veículo com restrição pode circular até o conserto (é proibido).",
+        "Dizer que o ofício exige sempre assinatura (é dispensável se os sistemas permitirem autenticidade dos registros).",
+        "Dizer que o proprietário só fica sabendo do bloqueio ao tentar licenciar (o órgão deve notificá-lo imediatamente após lançar a restrição)."
+      ],
+      "questoes": [
+        {
+          "id": "a18-q47",
+          "tipo": "me",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Segundo a Resolução CONTRAN nº 810/2020, em caso de danos de média monta ou grande monta, o órgão fiscalizador responsável pelo BAT deve expedir ofício com os registros da classificação do dano ao órgão executivo de trânsito do registro do veículo em até:",
+          "opcoes": [
+            "10 dias úteis da data do acidente.",
+            "15 dias úteis da data do acidente.",
+            "30 dias da data do acidente.",
+            "60 dias da data do acidente.",
+            "90 dias da data do acidente."
+          ],
+          "gabarito": "D",
+          "comentario": "Alternativa D. Em caso de dano de média ou grande monta, o órgão fiscalizador responsável pelo BAT expede ofício, com os registros da classificação, ao órgão executivo de trânsito do registro do veículo em até 60 dias da data do acidente (art. 4º, caput). Os 10 dias úteis são outro prazo: o do registro da restrição administrativa pelo órgão do registro, após receber o ofício (art. 5º).",
+          "dispositivo": "Res. 810/2020, art. 4º"
+        },
+        {
+          "id": "a18-q48",
+          "tipo": "me",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Recebida a documentação do órgão fiscalizador, o órgão executivo de trânsito do Estado ou do Distrito Federal em que o veículo está registrado deve incluir a restrição administrativa no cadastro em até:",
+          "opcoes": [
+            "5 dias úteis.",
+            "10 dias úteis.",
+            "15 dias úteis.",
+            "30 dias corridos.",
+            "60 dias corridos."
+          ],
+          "gabarito": "B",
+          "comentario": "Art. 5º, caput: em até 10 dias úteis após o recebimento da documentação.",
+          "dispositivo": "Res. 810/2020, art. 5º"
+        },
+        {
+          "id": "a18-q49",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O ofício de comunicação de dano de média ou de grande monta segue o modelo do Anexo V e é dirigido ao órgão executivo de trânsito do Estado ou do Distrito Federal responsável pelo registro do veículo.",
+          "gabarito": "C",
+          "comentario": "Certo. O ofício de comunicação de dano de média ou grande monta segue o modelo do Anexo V e vai ao órgão executivo de trânsito do Estado ou do DF responsável pelo registro do veículo (art. 4º, caput). O Anexo VI é o modelo da notificação ao proprietário (art. 6º).",
+          "dispositivo": "Res. 810/2020, art. 4º"
+        },
+        {
+          "id": "a18-q50",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O ofício do art. 4º também deve ser expedido nos casos de dano de pequena monta, para fins de registro estatístico.",
+          "gabarito": "E",
+          "comentario": "Errado. O ofício do art. 4º só é exigido nos casos de dano de média monta ou grande monta. Para dano de pequena monta ou sem dano não há ofício nem restrição administrativa, e a resolução não prevê ofício “para fins estatísticos”.",
+          "dispositivo": "Res. 810/2020, art. 4º"
+        },
+        {
+          "id": "a18-q51",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O envio da documentação ao órgão do registro deve ser por meio eletrônico previamente definido entre os órgãos, excepcionalmente admitido o meio postal.",
+          "gabarito": "C",
+          "comentario": "Certo. O envio da documentação ao órgão do registro é feito por meio eletrônico previamente definido entre os órgãos, e só excepcionalmente se admite o meio postal (art. 4º, § 1º). O correio é exceção, e não regra.",
+          "dispositivo": "Res. 810/2020, art. 4º, § 1º"
+        },
+        {
+          "id": "a18-q52",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O ofício deve conter, de forma visível, o nome e a matrícula da autoridade de trânsito ou do agente que o emitiu ou de seu superior hierárquico, sendo dispensável a assinatura se os sistemas permitirem autenticidade dos registros.",
+          "gabarito": "C",
+          "comentario": "Certo. O ofício deve trazer, de forma visível, o nome e a matrícula da autoridade de trânsito, do agente que o emitiu ou de seu superior hierárquico, e a assinatura é dispensável se os sistemas permitirem a autenticidade dos registros (art. 4º, § 2º).",
+          "dispositivo": "Res. 810/2020, art. 4º, § 2º"
+        },
+        {
+          "id": "a18-q53",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "A restrição administrativa será registrada na Base de Índice Nacional (BIN) pertencente ao RENAVAM, contendo a data do sinistro, o tipo de dano classificado e o órgão responsável pela inclusão, entre outros dados.",
+          "gabarito": "C",
+          "comentario": "Certo. A restrição administrativa é registrada na Base de Índice Nacional (BIN), do Renavam, com a data do sinistro, o tipo de dano classificado, o órgão executivo de trânsito responsável pela inclusão e, se for o caso, o número do BAT e o órgão fiscalizador responsável pela ocorrência (art. 5º, § 1º).",
+          "dispositivo": "Res. 810/2020, art. 5º, § 1º"
+        },
+        {
+          "id": "a18-q54",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Enquanto perdurar a restrição administrativa, é proibida a circulação do veículo nas vias públicas, sob pena de infringir o disposto no inciso VIII do art. 230 do CTB.",
+          "gabarito": "C",
+          "comentario": "Certo. Enquanto durar a restrição administrativa, é proibida a circulação do veículo nas vias públicas, sob pena de infringir o art. 230, VIII, do CTB (art. 5º, § 2º). O prazo para o órgão do registro incluir a restrição é de até 10 dias úteis após receber a documentação (art. 5º, caput).",
+          "dispositivo": "Res. 810/2020, art. 5º, § 2º"
+        },
+        {
+          "id": "a18-q55",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Os órgãos e entidades do SNT poderão celebrar acordo de cooperação que possibilite o registro da monta diretamente pelo responsável pelo atendimento do acidente.",
+          "gabarito": "C",
+          "comentario": "Certo. Os órgãos e entidades do Sistema Nacional de Trânsito podem celebrar acordo de cooperação, ou outros ajustes, que permita registrar a monta diretamente pelo responsável pelo atendimento do acidente (art. 5º, § 3º). É uma faculdade (“poderão”), e não um dever.",
+          "dispositivo": "Res. 810/2020, art. 5º, § 3º"
+        },
+        {
+          "id": "a18-q56",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Imediatamente após o lançamento da restrição administrativa, o órgão executivo de trânsito do Estado ou do Distrito Federal deve notificar o proprietário, conforme o Anexo VI, informando-o sobre as providências para a regularização ou baixa do veículo.",
+          "gabarito": "C",
+          "comentario": "Certo. Imediatamente depois de lançar a restrição administrativa, o órgão executivo de trânsito do Estado ou do DF notifica o proprietário, conforme o modelo do Anexo VI, informando as providências para regularização ou baixa do veículo (art. 6º).",
+          "dispositivo": "Res. 810/2020, art. 6º"
+        },
+        {
+          "id": "a18-q96",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Em caso de danos de média ou grande monta, o órgão ou entidade fiscalizadora de trânsito responsável pelo BAT deve expedir ofício ao órgão executivo de trânsito do Estado ou do Distrito Federal em que o veículo estiver registrado, em até 30 dias da data do acidente.",
+          "gabarito": "E",
+          "comentario": "Errado. O item trocou “60 dias” por “30 dias”; o correto é “60 dias”. (Res. CONTRAN 810/2020, art. 4º).",
+          "dispositivo": "Res. CONTRAN 810/2020, art. 4º"
+        },
+        {
+          "id": "a18-q97",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "No caso de prejuízo de média ou grande monta, o órgão executivo de trânsito do Estado ou do Distrito Federal em que o veículo estiver registrado deve incluir a restrição administrativa no cadastro em até 15 dias úteis após o recebimento da documentação.",
+          "gabarito": "E",
+          "comentario": "Passo a passo: o órgão do registro inclui a restrição administrativa no cadastro em até 10 DIAS ÚTEIS após receber a documentação (e não 15). Os 15 dias úteis são o prazo para apreciar o recurso de reenquadramento. ERRADO. Pegadinha da banca: trocar os prazos de um instituto pelo de outro.",
+          "dispositivo": "Res. CONTRAN 810/2020, art. 5º"
+        }
+      ]
+    },
+    {
+      "id": "a18-b6",
+      "titulo": "Desbloqueio da média monta e baixa da grande monta (arts. 7º, 8º e 10)",
+      "incidencia": "alta",
+      "lei": {
+        "artigo": "Res. CONTRAN 810/2020, arts. 7º, 8º e 10",
+        "texto": "Art. 7º O desbloqueio do veículo que tenha sofrido dano de média monta, com a emissão de novos Certificado de Registro de Veículos (CRV) e Certificado de Licenciamento Anual (CLA), só pode ser realizado pelo órgão ou entidade executivo de trânsito do Estado ou do Distrito Federal no qual o veículo esteja registrado.\n\n§ 1º Considera-se desbloqueio do veículo a retirada da restrição administrativa existente no cadastro do veículo de que trata o § 1º do art. 5º.\n\n§ 2º Deve ser exigido para desbloqueio de veículo com dano de média monta:\n\nI - CRV e CLA originais do veículo, RG, CPF ou CNPJ e comprovante de residência ou domicílio do proprietário, sendo aceitos os documentos emitidos em meio digital;\n\nII - comprovação do serviço executado e das peças utilizadas, mediante apresentação da nota fiscal de serviço da oficina reparadora ou declaração do proprietário, acompanhada da(s) nota(s) fiscal (is) das peças utilizadas;\n\nIII - Certificado de Segurança Veicular (CSV) expedido por Instituição Técnica Licenciada (ITL), devidamente licenciada pelo órgão máximo executivo de trânsito da União e acreditada pelo Instituto Nacional de Metrologia, Qualidade e Tecnologia (INMETRO); e\n\nIV - comprovação da autenticidade da identificação do veículo mediante vistoria do órgão executivo de trânsito dos Estados ou do Distrito Federal ou entidade por ele autorizada.\n\n§ 3º O órgão executivo de trânsito dos Estados ou do Distrito Federal no qual está registrado o veículo com dano de média monta, de posse dos documentos previstos no parágrafo anterior, deve fazer constar no campo \"observações\" do CRV/CLA o número do CSV e a palavra \"Sinistrado\" ou a sigla \"DMM\", que deverá permanecer no documento e no cadastro do veículo na BIN mesmo após eventuais transferências de propriedade, município ou Unidade da Federação (UF), até a baixa definitiva do veículo.\n\n§ 4º O desbloqueio do veículo ficará ainda vinculado à emissão de um novo CRV, no qual já estarão inseridas as informações relativas ao sinistro descritas no § 3º.\n\n§ 5º Os documentos previstos nos parágrafos anteriores devem ser incorporados ao prontuário do veículo.\n\n§ 6º Caso não ocorra a recuperação do veículo, seu proprietário deve providenciar a baixa do registro do veículo junto ao órgão de trânsito de seu registro, de acordo com o art. 126 do CTB e regulamentação complementar.\n\n§ 7º Caso o veículo sofra acidente em UF distinta daquela na qual está registrado, é facultada ao proprietário do veículo ou seu representante legal a obtenção dos documentos citados nos incisos III e IV deste artigo no próprio local onde o veículo se encontra.\n\n§ 8º O órgão executivo de trânsito dos Estados ou do Distrito Federal que realizar vistoria em veículo registrado em outra UF deve comunicar formalmente sua realização ao órgão executivo de trânsito da UF onde o veículo está registrado.\n\nArt. 8º O veículo enquadrado na categoria \"dano de grande monta\" deve ser classificado como \"irrecuperável\" pelo órgão executivo de trânsito dos Estados ou do Distrito Federal que detiver seu registro, devendo ser executada a baixa do seu cadastro na forma estabelecida na Resolução CONTRAN nº 11, 23 de janeiro de 1998, bem como pelo CTB.\n\nArt. 10. Caso o sinistro ocorra em UF distinta daquela na qual o veículo está registrado, é facultado ao seu proprietário, para efeito de baixa definitiva, entregar a comprovação de inutilização do chassi e placas no órgão executivo de trânsito onde o veículo se encontra, de acordo com o art. 126 do CTB e regulamentação complementar, que encaminhará a Certidão de Entrega da inutilização do chassi e das placas para o órgão executivo de trânsito da UF onde o veículo estiver registrado, que promoverá a baixa definitiva."
+      },
+      "explicacao": "**Dano de MÉDIA monta (DMM): o veículo pode voltar a circular, mas só depois do “desbloqueio” (art. 7º).** **O desbloqueio é a retirada da restrição administrativa (§ 1º) e só pode ser feito pelo órgão executivo de trânsito do Estado/DF onde o veículo está REGISTRADO**, com **emissão de novos CRV e CLA**. **Documentos exigidos (§ 2º, quatro itens):** **(I) CRV e CLA originais, RG, CPF ou CNPJ e comprovante de residência (aceitos documentos digitais); (II) comprovação do serviço e das peças: nota fiscal da OFICINA REPARADORA ou declaração do proprietário, junto com as notas das peças; (III) CSV (Certificado de Segurança Veicular), expedido por ITL (Instituição Técnica Licenciada), licenciada pelo órgão máximo executivo de trânsito da União e acreditada pelo INMETRO; (IV) comprovação da autenticidade da identificação do veículo por VISTORIA do órgão executivo de trânsito ou de entidade autorizada**. **O CRV/CLA traz no campo “observações” o número do CSV e a palavra “SINISTRADO” ou a sigla “DMM” (§ 3º)**, **marca que permanece no documento e na BIN mesmo após transferências de propriedade, município ou UF, ATÉ A BAIXA DEFINITIVA do veículo**. **O desbloqueio fica vinculado à emissão de NOVO CRV (§ 4º)**; **os documentos vão para o PRONTUÁRIO do veículo (§ 5º)**; **se o veículo não for recuperado, o proprietário providencia a BAIXA (art. 126 do CTB) (§ 6º)**. **Acidente em outra UF (§§ 7º e 8º):** **o proprietário PODE (é facultado) obter o CSV e a vistoria (incisos III e IV) no próprio local onde o veículo está; o órgão que fez a vistoria comunica formalmente o órgão da UF do registro**. **Dano de GRANDE monta (art. 8º):** **o veículo é classificado como IRRECUPERÁVEL pelo órgão do registro, com BAIXA do cadastro (Res. CONTRAN 11/1998 e CTB)**. **Art. 10 (acidente em outra UF):** **para a baixa definitiva, é facultado ao proprietário entregar a comprovação de INUTILIZAÇÃO do chassi e das placas no órgão do local; ele encaminha a certidão ao órgão da UF do registro, que promove a BAIXA DEFINITIVA**. **Resumo:** **DMM = conserta e desbloqueia (marca “Sinistrado/DMM” para sempre); DGM = irrecuperável e baixa**.",
+      "resumo": [
+        "Desbloqueio do veículo de média monta: só pelo órgão executivo de trânsito do Estado/DF do registro, com novos CRV e CLA.",
+        "Documentos: CRV e CLA originais com documentos do proprietário; nota fiscal da oficina ou declaração com notas das peças; CSV de ITL; vistoria de identificação.",
+        "O CRV/CLA recebe o número do CSV e a expressão Sinistrado ou DMM, mantida até a baixa definitiva, mesmo após transferências.",
+        "Os documentos são incorporados ao prontuário do veículo.",
+        "Veículo não recuperado: baixa do registro (art. 126 do CTB).",
+        "Acidente em outra UF: o proprietário pode obter o CSV e a vistoria no local; a vistoria é comunicada ao órgão do registro.",
+        "Grande monta: veículo irrecuperável, com baixa do cadastro (Res. 11/1998 e CTB).",
+        "Baixa definitiva com sinistro em outra UF: certidão de inutilização do chassi e das placas enviada ao órgão do registro."
+      ],
+      "macete": "DMM: DESBLOQUEIO só no Detran do REGISTRO; 4 documentos (CRV/CLA+docs, nota fiscal, CSV, vistoria); marca \"SINISTRADO/DMM\" PARA SEMPRE. DGM: IRRECUPERÁVEL = BAIXA.",
+      "pegadinhas": [
+        "Dizer que o desbloqueio pode ser feito por qualquer Detran (só o do registro).",
+        "Dizer que o veículo de média monta volta a circular sem o CSV (o CSV é exigido).",
+        "Dizer que a expressão Sinistrado ou DMM é apagada após a primeira transferência (permanece até a baixa definitiva).",
+        "Dizer que o veículo de grande monta pode ser recuperado e desbloqueado (é irrecuperável, com baixa).",
+        "Dizer que, com o acidente em outra UF, o proprietário é obrigado a obter o CSV e a vistoria no local (é facultado).",
+        "Dizer que o CSV é expedido por qualquer oficina (é expedido por ITL licenciada pelo órgão máximo executivo da União e acreditada pelo INMETRO).",
+        "Dizer que a baixa depende de quitação de débitos (a resolução não traz essa exigência; o CTB, no art. 126, § 2º, diz que débitos não impedem a baixa)."
+      ],
+      "questoes": [
+        {
+          "id": "a18-q57",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O desbloqueio do veículo que tenha sofrido dano de média monta, com a emissão de novos CRV e CLA, só pode ser realizado pelo órgão executivo de trânsito do Estado ou do Distrito Federal no qual o veículo esteja registrado.",
+          "gabarito": "C",
+          "comentario": "Certo. O desbloqueio do veículo com dano de média monta, com emissão de novos CRV e CLA, só pode ser feito pelo órgão executivo de trânsito do Estado ou do DF onde o veículo está registrado (art. 7º, caput). Só há exceção para obter o CSV e a vistoria de identificação em outra UF, em caso de acidente fora do local do registro (§ 7º).",
+          "dispositivo": "Res. 810/2020, art. 7º"
+        },
+        {
+          "id": "a18-q58",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Considera-se desbloqueio do veículo a retirada da restrição administrativa existente no cadastro do veículo.",
+          "gabarito": "C",
+          "comentario": "Certo. Desbloqueio é a retirada da restrição administrativa existente no cadastro do veículo (art. 7º, § 1º), restrição essa registrada na BIN nos termos do art. 5º, § 1º.",
+          "dispositivo": "Res. 810/2020, art. 7º, § 1º"
+        },
+        {
+          "id": "a18-q59",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Para o desbloqueio de veículo com dano de média monta, deve ser exigido o Certificado de Segurança Veicular (CSV) expedido por Instituição Técnica Licenciada (ITL), licenciada pelo órgão máximo executivo de trânsito dos Estados e acreditada pelo INMETRO.",
+          "gabarito": "E",
+          "comentario": "Errado. O item trocou “da União” por “dos Estados”; o correto é “da União”. (Res. 810/2020, art. 7º, § 2º, III).",
+          "dispositivo": "Res. 810/2020, art. 7º, § 2º, III"
+        },
+        {
+          "id": "a18-q60",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Para o desbloqueio de veículo com dano de média monta, deve ser exigida comprovação do serviço executado e das peças utilizadas, mediante nota fiscal de serviço da oficina reparadora ou declaração do proprietário, acompanhada das notas fiscais das peças.",
+          "gabarito": "C",
+          "comentario": "Certo. Para desbloquear veículo com dano de média monta, exige-se comprovação do serviço executado e das peças utilizadas, por nota fiscal de serviço da oficina reparadora ou declaração do proprietário acompanhada das notas fiscais das peças (art. 7º, § 2º, II). A declaração do proprietário só vale junto com as notas das peças.",
+          "dispositivo": "Res. 810/2020, art. 7º, § 2º, II"
+        },
+        {
+          "id": "a18-q61",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Para o desbloqueio de veículo com dano de média monta, deve ser exigida a comprovação da autenticidade da identificação do veículo mediante vistoria do órgão executivo de trânsito ou de entidade por ele autorizada.",
+          "gabarito": "C",
+          "comentario": "Certo. O desbloqueio de veículo com dano de média monta exige comprovação da autenticidade da identificação do veículo mediante vistoria do órgão executivo de trânsito dos Estados ou do DF, ou de entidade por ele autorizada (art. 7º, § 2º, IV). Também se exige o Certificado de Segurança Veicular (CSV) de ITL (inciso III).",
+          "dispositivo": "Res. 810/2020, art. 7º, § 2º, IV"
+        },
+        {
+          "id": "a18-q62",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O CRV/CLA do veículo com dano de média monta desbloqueado deve conter, no campo observações, o número do CSV e a palavra Sinistrado ou a sigla DMM, que permanece mesmo após transferências, até a baixa definitiva do veículo.",
+          "gabarito": "C",
+          "comentario": "Certo. Cumpridos os requisitos, o órgão registra no campo “observações” do CRV/CLA o número do CSV e a palavra “Sinistrado” ou a sigla “DMM”. A anotação permanece no documento e na BIN mesmo depois de transferências de propriedade, município ou UF, até a baixa definitiva (art. 7º, § 3º). A marca de sinistrado acompanha o veículo para sempre.",
+          "dispositivo": "Res. 810/2020, art. 7º, § 3º"
+        },
+        {
+          "id": "a18-q63",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "A expressão Sinistrado ou DMM no CRV é retirada do documento após a primeira transferência de propriedade do veículo.",
+          "gabarito": "E",
+          "comentario": "A marca permanece no documento e no cadastro na BIN mesmo após transferências, até a baixa definitiva (art. 7º, § 3º).",
+          "dispositivo": "Res. 810/2020, art. 7º, § 3º"
+        },
+        {
+          "id": "a18-q64",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Caso o veículo sofra acidente em UF distinta daquela em que está registrado, é facultado ao proprietário obter o CSV e a vistoria de identificação no próprio local onde o veículo se encontra.",
+          "gabarito": "C",
+          "comentario": "Certo. Se o veículo sofrer acidente em UF diferente da do registro, o proprietário (ou representante legal) pode obter o CSV e a vistoria de identificação no próprio local onde o veículo está (art. 7º, § 7º). É faculdade dele, e o órgão que fizer a vistoria deve comunicar formalmente o órgão do registro (§ 8º).",
+          "dispositivo": "Res. 810/2020, art. 7º, § 7º"
+        },
+        {
+          "id": "a18-q65",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O veículo enquadrado na categoria dano de grande monta deve ser classificado como irrecuperável pelo órgão executivo de trânsito que detiver seu registro, com a baixa do cadastro.",
+          "gabarito": "C",
+          "comentario": "Certo. O veículo com dano de grande monta é classificado como “irrecuperável” pelo órgão executivo de trânsito dos Estados ou do DF que detiver seu registro, com a baixa do cadastro na forma da regulamentação e do CTB (art. 8º). O irrecuperável não é desbloqueado: é baixado.",
+          "dispositivo": "Res. 810/2020, art. 8º"
+        },
+        {
+          "id": "a18-q66",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Caso não ocorra a recuperação do veículo de média monta, seu proprietário deve providenciar a baixa do registro junto ao órgão de trânsito de seu registro, de acordo com o art. 126 do CTB.",
+          "gabarito": "C",
+          "comentario": "Certo. Se o veículo de média monta não for recuperado, o proprietário deve providenciar a baixa do registro junto ao órgão de trânsito do registro, de acordo com o art. 126 do CTB e regulamentação complementar (art. 7º, § 6º).",
+          "dispositivo": "Res. 810/2020, art. 7º, § 6º"
+        },
+        {
+          "id": "a18-q67",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Se o sinistro ocorrer em UF distinta daquela do registro, é facultado ao proprietário, para a baixa definitiva, entregar a comprovação de inutilização do chassi e das placas no órgão executivo de trânsito onde o veículo se encontra, que encaminhará a certidão ao órgão do registro.",
+          "gabarito": "C",
+          "comentario": "Certo. Se o sinistro ocorrer em UF diferente da do registro, o proprietário pode, para a baixa definitiva, entregar a comprovação de inutilização do chassi e das placas no órgão executivo de trânsito onde o veículo está, de acordo com o art. 126 do CTB (art. 10). É uma faculdade (“é facultado”), e não obrigação.",
+          "dispositivo": "Res. 810/2020, art. 10"
+        }
+      ]
+    },
+    {
+      "id": "a18-b7",
+      "titulo": "Recurso para baixar a classificação: 90 dias, 15 dias úteis e silêncio (art. 9º)",
+      "incidencia": "alta",
+      "lei": {
+        "artigo": "Res. CONTRAN 810/2020, art. 9º",
+        "texto": "Art. 9º O proprietário do veículo, ou seu representante legal, classificado com \"dano de grande monta\" ou \"dano de média monta\" poderá apresentar recurso para reenquadramento do dano na categoria imediatamente inferior, sendo necessário, para tanto, o atendimento às seguintes exigências:\n\nI - ser realizada nova avaliação técnica por profissional engenheiro legalmente habilitado e apresentado o respectivo laudo;\n\nII - o veículo deve estar nas mesmas condições em que se encontrava após o acidente;\n\nIII - a avaliação deve ser feita conforme os critérios de classificação de danos constantes desta Resolução e seus anexos;\n\nIV - o laudo deve estar acompanhado de imagens ilustrativas do veículo mostrando as partes danificadas e as seguintes vistas: a) frontal; b) traseira; c) lateral direita; d) lateral esquerda; e) a 45º mostrando dianteira e lateral esquerda; f) a 45º mostrando dianteira e lateral direita; g) a 45º mostrando traseira e lateral esquerda; e h) a 45º mostrando traseira e lateral direita.\n\nV - o laudo deve estar acompanhado de Anotação de Responsabilidade Técnica (ART) devidamente preenchida e assinada pelo engenheiro e pelo proprietário do veículo ou seu representante legal; e\n\nVI - o laudo e demais documentos devem ser apresentados ao órgão executivo de trânsito dos Estados ou do Distrito Federal que detiver o registro do veículo no prazo máximo de 90 (noventa) dias, a contar da data da lavratura do BAT, salvo caso fortuito ou força maior devidamente comprovados.\n\n§ 1º O órgão executivo de trânsito dos Estados ou do Distrito Federal que detiver o registro do veículo deve apreciar o recurso no prazo de 15 (quinze) dias úteis, podendo requisitar a apresentação do veículo para avaliação própria ou por entidade por ele reconhecida.\n\n§ 2º A não apresentação do veículo para avaliação na forma e prazo previstos no § 1º implica o indeferimento do recurso.\n\n§ 3º A requisição tratada no § 1º deste artigo interrompe o prazo de apreciação e deve ser atendida pelo proprietário no prazo de 10 (dez) dias úteis.\n\n§ 4º Em caso de deferimento do recurso, com o reenquadramento do dano para média monta, o desbloqueio do veículo fica sujeito aos procedimentos descritos no art. 7º desta Resolução.\n\n§ 5º Transcorrido o prazo de 60 (sessenta) dias para análise do recurso de que tratam os §§ 1º e 2º, o silêncio da autoridade competente importará aprovação tácita para todos os efeitos, do recurso.\n\n§ 6º Desde que atendidas as exigências estabelecidas nos incisos I ao VI do caput, nos casos de itens de peças e componentes assinalados com a opção \"NA\" é possível o reenquadramento do dano do item e posterior reavaliação do somatório para a classificação da categoria de monta do veículo, inclusive para reenquadramento para \"dano de pequena monta\"."
+      },
+      "explicacao": "O **recurso do art. 9º é o “pedido de reclassificação”**. **Quem pode:** **o proprietário (ou representante legal) de veículo classificado com DANO DE GRANDE MONTA ou DE MÉDIA MONTA**. **O que pede:** **o reenquadramento do dano na CATEGORIA IMEDIATAMENTE INFERIOR** (**grande → média; média → pequena**). **Exigências (seis incisos):** **(I) NOVA avaliação técnica por ENGENHEIRO legalmente habilitado, com laudo; (II) o veículo deve estar NAS MESMAS CONDIÇÕES em que ficou após o acidente (não pode ter sido consertado); (III) avaliação pelos critérios desta resolução e anexos; (IV) laudo com imagens das partes danificadas, em OITO vistas: frontal, traseira, lateral direita, lateral esquerda e quatro a 45º (dianteira/lateral esquerda; dianteira/lateral direita; traseira/lateral esquerda; traseira/lateral direita); (V) ART (Anotação de Responsabilidade Técnica) assinada pelo engenheiro e pelo proprietário; (VI) apresentação ao órgão do REGISTRO em até 90 DIAS, contados da data da lavratura do BAT, salvo caso fortuito ou força maior comprovados**. **Prazos que a banca troca:** **o órgão aprecia o recurso em 15 DIAS ÚTEIS (§ 1º) e pode requisitar a apresentação do veículo; a requisição INTERROMPE o prazo e o proprietário atende em 10 DIAS ÚTEIS (§ 3º); a não apresentação do veículo implica INDEFERIMENTO (§ 2º); decorridos 60 DIAS para a análise, o SILÊNCIO importa APROVAÇÃO TÁCITA para todos os efeitos (§ 5º)**. **Deferido o recurso, com reenquadramento para média monta, o desbloqueio segue o art. 7º (§ 4º)**. **§ 6º (itens NA):** **atendidas as exigências, itens marcados NA podem ser reenquadrados, e a classificação é refeita, inclusive para pequena monta**. **Armadilhas:** **“10 dias úteis para apreciar” é ERRADO (são 15; 10 dias úteis é o prazo do proprietário para apresentar o veículo requisitado)**; **“15 dias úteis para incluir a restrição” é ERRADO (são 10, art. 5º)**.",
+      "resumo": [
+        "Recurso de reenquadramento: proprietário de veículo de grande ou média monta, para a categoria imediatamente inferior.",
+        "Exige nova avaliação por engenheiro, veículo nas mesmas condições do pós-acidente, critérios da resolução, laudo com oito vistas, ART e apresentação em até 90 dias do BAT.",
+        "O órgão do registro aprecia o recurso em 15 dias úteis e pode requisitar o veículo.",
+        "Não apresentar o veículo requisitado implica indeferimento; a requisição interrompe o prazo e deve ser atendida em 10 dias úteis.",
+        "Deferido o reenquadramento para média monta, aplica-se o art. 7º (desbloqueio).",
+        "Decorridos 60 dias sem análise, o silêncio é aprovação tácita.",
+        "Itens NA podem ser reenquadrados, inclusive para pequena monta."
+      ],
+      "macete": "RECURSO: 90 dias (para protocolar, do BAT) → 15 dias úteis (para o Detran decidir) → 10 dias úteis (para o dono levar o carro) → 60 dias (silêncio = APROVA).",
+      "pegadinhas": [
+        "Dizer que o órgão aprecia o recurso em 10 dias úteis (são 15 dias úteis; 10 dias úteis é o prazo do proprietário para atender à requisição).",
+        "Dizer que o silêncio do órgão após 60 dias significa indeferimento (significa aprovação tácita).",
+        "Dizer que o veículo pode ser consertado antes da nova avaliação (deve estar nas mesmas condições do pós-acidente).",
+        "Dizer que o laudo pode ser assinado por qualquer profissional técnico (engenheiro legalmente habilitado, com ART).",
+        "Dizer que o recurso pode reenquadrar de grande monta direto para pequena monta (para a categoria imediatamente inferior).",
+        "Dizer que o prazo de 90 dias conta da notificação do proprietário (conta da lavratura do BAT).",
+        "Dizer que a não apresentação do veículo requisitado não gera consequência (implica indeferimento)."
+      ],
+      "questoes": [
+        {
+          "id": "a18-q68",
+          "tipo": "me",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O órgão executivo de trânsito do Estado ou do Distrito Federal que detiver o registro do veículo deve apreciar o recurso de reenquadramento do dano no prazo de:",
+          "opcoes": [
+            "5 dias úteis.",
+            "10 dias úteis.",
+            "15 dias úteis.",
+            "30 dias corridos.",
+            "90 dias corridos."
+          ],
+          "gabarito": "C",
+          "comentario": "Art. 9º, § 1º: 15 dias úteis. O prazo de 10 dias úteis é o do proprietário para atender à requisição de apresentação do veículo (§ 3º).",
+          "dispositivo": "Res. 810/2020, art. 9º, §§ 1º e 3º"
+        },
+        {
+          "id": "a18-q69",
+          "tipo": "me",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O laudo e demais documentos do recurso de reenquadramento do dano devem ser apresentados ao órgão executivo de trânsito que detiver o registro do veículo no prazo máximo de:",
+          "opcoes": [
+            "30 dias, contados da notificação ao proprietário.",
+            "60 dias, contados da data do acidente.",
+            "90 dias, a contar da data da lavratura do BAT.",
+            "120 dias, a contar do bloqueio.",
+            "180 dias, a contar da restrição."
+          ],
+          "gabarito": "C",
+          "comentario": "Art. 9º, VI: 90 dias a contar da data da lavratura do BAT, salvo caso fortuito ou força maior comprovados.",
+          "dispositivo": "Res. 810/2020, art. 9º, VI"
+        },
+        {
+          "id": "a18-q70",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O proprietário de veículo classificado com dano de grande monta ou de média monta poderá apresentar recurso para reenquadramento do dano na categoria imediatamente inferior.",
+          "gabarito": "C",
+          "comentario": "Certo. O proprietário do veículo com dano de grande ou média monta, ou seu representante legal, pode apresentar recurso para reenquadrar o dano na categoria imediatamente inferior (art. 9º, caput). O reenquadramento é só um degrau: de grande para média, ou de média para pequena.",
+          "dispositivo": "Res. 810/2020, art. 9º"
+        },
+        {
+          "id": "a18-q71",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O recurso de reenquadramento exige nova avaliação técnica por profissional engenheiro legalmente habilitado, com laudo acompanhado de ART assinada pelo engenheiro e pelo proprietário.",
+          "gabarito": "C",
+          "comentario": "Certo. O recurso exige nova avaliação técnica por profissional engenheiro legalmente habilitado, com o laudo (inciso I), acompanhado da ART preenchida e assinada pelo engenheiro e pelo proprietário do veículo ou representante legal (inciso V) (art. 9º). O prazo para apresentar laudo e documentos é de 90 dias da lavratura do BAT (inciso VI).",
+          "dispositivo": "Res. 810/2020, art. 9º, I e V"
+        },
+        {
+          "id": "a18-q72",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Para o recurso de reenquadramento, o veículo deve estar nas mesmas condições em que se encontrava após o acidente.",
+          "gabarito": "C",
+          "comentario": "Certo. Para o recurso, o veículo deve estar nas mesmas condições em que se encontrava após o acidente (art. 9º, II). Se já foi consertado, a avaliação deixa de refletir o dano original.",
+          "dispositivo": "Res. 810/2020, art. 9º, II"
+        },
+        {
+          "id": "a18-q73",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O laudo deve ser acompanhado de imagens do veículo nas vistas frontal, traseira, lateral direita, lateral esquerda e em quatro ângulos de 45 graus.",
+          "gabarito": "C",
+          "comentario": "Certo. O laudo vem com imagens ilustrativas das partes danificadas, nas vistas frontal, traseira, lateral direita, lateral esquerda e em quatro ângulos de 45º: dianteira e lateral esquerda, dianteira e lateral direita, traseira e lateral esquerda e traseira e lateral direita (art. 9º, IV, a a h). São 8 vistas ao todo.",
+          "dispositivo": "Res. 810/2020, art. 9º, IV"
+        },
+        {
+          "id": "a18-q74",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O órgão do registro pode requisitar a apresentação do veículo para avaliação própria ou por entidade por ele reconhecida, e a não apresentação na forma e prazo previstos implica o indeferimento do recurso.",
+          "gabarito": "C",
+          "comentario": "Certo. O órgão do registro, ao apreciar o recurso, pode requisitar a apresentação do veículo para avaliação própria ou por entidade por ele reconhecida, e a não apresentação do veículo na forma e no prazo previstos leva ao indeferimento do recurso (art. 9º, §§ 1º e 2º). A requisição interrompe o prazo de apreciação e deve ser atendida em 10 dias úteis (§ 3º).",
+          "dispositivo": "Res. 810/2020, art. 9º, §§ 1º e 2º"
+        },
+        {
+          "id": "a18-q75",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "A requisição de apresentação do veículo interrompe o prazo de apreciação e deve ser atendida pelo proprietário no prazo de 5 dias úteis.",
+          "gabarito": "E",
+          "comentario": "Errado. O item trocou “10 dias” por “5 dias”; o correto é “10 dias”. (Res. 810/2020, art. 9º, § 3º).",
+          "dispositivo": "Res. 810/2020, art. 9º, § 3º"
+        },
+        {
+          "id": "a18-q76",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Transcorrido o prazo de 60 dias para análise do recurso, o silêncio da autoridade importará indeferimento do recurso.",
+          "gabarito": "E",
+          "comentario": "O § 5º diz que o silêncio da autoridade importará aprovação tácita, para todos os efeitos, do recurso.",
+          "dispositivo": "Res. 810/2020, art. 9º, § 5º"
+        },
+        {
+          "id": "a18-q77",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Em caso de deferimento do recurso, com o reenquadramento do dano para média monta, o desbloqueio do veículo fica sujeito aos procedimentos descritos no art. 7º.",
+          "gabarito": "C",
+          "comentario": "Certo. Se o recurso for deferido e o dano reenquadrado para média monta, o desbloqueio do veículo fica sujeito aos procedimentos do art. 7º (art. 9º, § 4º). Ou seja, ele só volta a circular depois de cumpridas as exigências de desbloqueio da média monta.",
+          "dispositivo": "Res. 810/2020, art. 9º, § 4º"
+        },
+        {
+          "id": "a18-q78",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Atendidas as exigências do art. 9º, os itens marcados com NA podem ser reenquadrados, e o somatório reavaliado, inclusive para reenquadramento para dano de pequena monta.",
+          "gabarito": "C",
+          "comentario": "Certo. Atendidas as exigências do art. 9º (incisos I a VI), os itens assinalados como “NA” podem ser reenquadrados, e o somatório é reavaliado para a classificação de monta do veículo, inclusive para pequena monta (art. 9º, § 6º). “NA” é o componente não avaliado por circunstância excepcional, e seus pontos contam no cômputo geral.",
+          "dispositivo": "Res. 810/2020, art. 9º, § 6º"
+        },
+        {
+          "id": "a18-q98",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O proprietário do veículo, ou seu representante legal, classificado com dano de grande monta ou de média monta poderá apresentar recurso para reenquadramento do dano na categoria imediatamente inferior. O órgão executivo de trânsito do Estado ou do Distrito Federal que detiver o registro do veículo deve apreciar o recurso no prazo de 10 dias úteis.",
+          "gabarito": "E",
+          "comentario": "Passo a passo: o recurso de reenquadramento (para a categoria imediatamente inferior) deve ser apresentado em até 90 dias do BAT e apreciado pelo órgão do registro em 15 DIAS ÚTEIS, e não em 10. Os 10 dias úteis são o prazo do proprietário para atender à requisição de apresentação do veículo. Se o órgão ficar em silêncio por 60 dias, há aprovação tácita. ERRADO.",
+          "dispositivo": "Res. CONTRAN 810/2020, art. 9º"
+        }
+      ]
+    },
+    {
+      "id": "a18-b8",
+      "titulo": "Casos especiais: veículo ainda sem cadastro, roubo e furto, veículos transportados (arts. 11 a 13)",
+      "incidencia": "media",
+      "lei": {
+        "artigo": "Res. CONTRAN 810/2020, arts. 11 a 13",
+        "texto": "Art. 11. As disposições contidas nesta Resolução também se aplicam aos veículos que sofreram acidentes antes de serem cadastrados, cabendo o envio de ofício com a documentação com a classificação de danos ao órgão máximo executivo de trânsito da União, para bloqueio administrativo no pré-cadastro da BIN e demais procedimentos daí decorrentes.\n\nArt. 12. Veículos objetos de roubo ou furto que tenham sofrido avarias em itens pontuáveis dos relatórios contidos nos anexos desta Resolução também estão sujeitos às disposições nela contidas, devendo ser elaborados boletim de ocorrência policial e o BAT, encaminhando-os ao órgão executivo de trânsito dos Estados ou do Distrito Federal que detiver o registro do veículo.\n\nArt. 13. Aplica-se o disposto nesta Resolução aos veículos transportados, envolvidos em acidentes de trânsito durante o transporte, nos quais deverá ser realizado relatório de avarias individualmente e independente do relatório de avarias do veículo transportador."
+      },
+      "explicacao": "Três artigos curtos que **ampliam o alcance da resolução**. **Art. 11 (veículo ainda NÃO cadastrado):** **a resolução também vale para o veículo que sofreu o acidente ANTES de ser cadastrado (por exemplo, um zero-quilômetro acidentado no transporte)**. **Nesse caso, o ofício com a classificação vai ao ÓRGÃO MÁXIMO EXECUTIVO DE TRÂNSITO DA UNIÃO (a Senatran), e não ao Detran, para o bloqueio administrativo no PRÉ-CADASTRO da BIN**. **Art. 12 (roubo ou furto):** **veículos roubados ou furtados que tenham sofrido avarias em itens “pontuáveis” dos relatórios também estão sujeitos à resolução**, devendo ser elaborados **o boletim de ocorrência POLICIAL e o BAT**, **encaminhados ao órgão executivo do Estado/DF do registro**. **Art. 13 (veículos TRANSPORTADOS):** **a resolução se aplica aos veículos transportados (por exemplo, os carros de uma “cegonha” — Aula 16), envolvidos em acidente durante o transporte**; **faz-se relatório de avarias INDIVIDUAL e INDEPENDENTE do relatório do veículo transportador**. **Em síntese:** **cada veículo tem o seu relatório; a classificação do caminhão cegonha não “contamina” a dos carros que levava**.",
+      "resumo": [
+        "A resolução também vale para veículos que sofreram acidente antes de serem cadastrados: ofício com a classificação ao órgão máximo executivo de trânsito da União, para bloqueio no pré-cadastro da BIN.",
+        "Veículos roubados ou furtados com avarias em itens pontuáveis: boletim de ocorrência policial e BAT, encaminhados ao órgão executivo do Estado/DF do registro.",
+        "Veículos transportados em acidente durante o transporte: relatório de avarias individual, independente do relatório do veículo transportador."
+      ],
+      "macete": "SEM CADASTRO: ofício vai à UNIÃO (pré-cadastro da BIN). ROUBO/FURTO: BO policial + BAT ao Detran do registro. TRANSPORTADO: relatório PRÓPRIO, separado do caminhão.",
+      "pegadinhas": [
+        "Dizer que o veículo acidentado antes do cadastro está fora da resolução (também se aplica; o ofício vai à União).",
+        "Dizer que, para veículo sem cadastro, o ofício vai ao Detran do Estado (vai ao órgão máximo executivo de trânsito da União).",
+        "Dizer que o veículo roubado ou furtado avariado é dispensado do BAT (devem ser elaborados o BO policial e o BAT).",
+        "Dizer que o relatório de avarias do veículo transportado é feito junto com o do veículo transportador (é individual e independente)."
+      ],
+      "questoes": [
+        {
+          "id": "a18-q79",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "As disposições da resolução também se aplicam aos veículos que sofreram acidentes antes de serem cadastrados, cabendo o envio do ofício com a classificação de danos ao órgão máximo executivo de trânsito dos Estados, para bloqueio administrativo no pré-cadastro da BIN.",
+          "gabarito": "E",
+          "comentario": "Errado. O item trocou “da União” por “dos Estados”; o correto é “da União”. (Res. 810/2020, art. 11).",
+          "dispositivo": "Res. 810/2020, art. 11"
+        },
+        {
+          "id": "a18-q80",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "No caso de veículo acidentado antes de ser cadastrado, o ofício com a classificação de danos deve ser enviado ao órgão executivo de trânsito do Estado onde ocorreu o acidente.",
+          "gabarito": "E",
+          "comentario": "O ofício vai ao órgão máximo executivo de trânsito da União (art. 11).",
+          "dispositivo": "Res. 810/2020, art. 11"
+        },
+        {
+          "id": "a18-q81",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Veículos objetos de roubo ou furto que tenham sofrido avarias em itens pontuáveis dos relatórios estão sujeitos à resolução, devendo ser elaborados o boletim de ocorrência policial e o BAT.",
+          "gabarito": "C",
+          "comentario": "Certo. Veículos de roubo ou furto que tenham sofrido avarias em itens pontuáveis dos relatórios dos anexos também estão sujeitos à resolução, devendo ser elaborados o boletim de ocorrência policial e o BAT, encaminhados ao órgão executivo de trânsito do Estado ou do DF do registro (art. 12).",
+          "dispositivo": "Res. 810/2020, art. 12"
+        },
+        {
+          "id": "a18-q82",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Aplica-se a resolução aos veículos transportados, envolvidos em acidente durante o transporte, devendo ser realizado relatório de avarias individualmente e independente do relatório do veículo transportador.",
+          "gabarito": "C",
+          "comentario": "Certo. A resolução também se aplica aos veículos transportados que se envolvam em acidente durante o transporte, com relatório de avarias feito individualmente e independente do relatório do veículo transportador (art. 13). Transportado e transportador são avaliados separadamente.",
+          "dispositivo": "Res. 810/2020, art. 13"
+        },
+        {
+          "id": "a18-q83",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Nos acidentes com veículos transportados, basta um único relatório de avarias, feito para o veículo transportador.",
+          "gabarito": "E",
+          "comentario": "O art. 13 exige relatório individual e independente para cada veículo transportado.",
+          "dispositivo": "Res. 810/2020, art. 13"
+        }
+      ]
+    },
+    {
+      "id": "a18-b9",
+      "titulo": "Vender o veículo sinistrado: seguradoras, empresas de compra e venda e a Res. 851/2021 (arts. 14 a 17)",
+      "incidencia": "media",
+      "lei": {
+        "artigo": "Res. CONTRAN 810/2020, arts. 14 a 17 (com a redação da Res. 851/2021)",
+        "texto": "Art. 14. O veículo classificado com dano de média ou grande monta poderá ter sua propriedade transferida somente para as companhias seguradoras, nos casos de acidentes em que, por força da indenização, se opere a sub-rogação nos direitos de propriedade.\n\n§ 1º As seguradoras e os proprietários dos veículos não segurados poderão transferir a propriedade do veículo classificado com danos de média monta para empresas ou entidades privadas cuja atividade principal seja a compra e venda de veículos sinistrados, exclusivamente mediante apresentação do CRV, com a Autorização para Transferência de Propriedade de Veículo (ATPV) devidamente preenchida, sendo vedada a circulação do veículo em vias terrestres, conforme disposto no CTB.\n\n§ 2º A circulação do veículo somente será autorizada quando cumprido o disposto no art. 7º.\n\n§ 3º (Revogado pelo art. 3º da Resolução CONTRAN nº 851/2021.)\n\n§ 4º O veículo sinistrado somente será transferido à companhia seguradora ou às empresas e entidades de compra e venda de veículos sinistrados mediante apresentação:\n\nI - do relatório de avarias;\n\nII - das imagens do veículo acidentado;\n\nIII - do CRV;\n\nIV - da documentação referente ao processo de indenização, em caso de veículo segurado; e\n\nV - do BAT, se houver.\n\n§ 5º O registro da transferência de propriedade de veículo sinistrado para a companhia seguradora ou para as empresas e entidades privadas de compra e venda de veículos sinistrados deve observar o prazo previsto no § 1º do art. 123 do CTB. (Redação dada pela Resolução CONTRAN nº 851/2021.)\n\n§ 6º A transferência de propriedade prevista no § 5º deve ser precedida de vistoria para verificar somente os itens de identificação do veículo.\n\n§ 7º A verificação dos equipamentos e itens de segurança do veículo sinistrado será dispensada na vistoria prevista no § 6º e somente será exigida para o cumprimento do disposto no inciso III do § 2º do art. 7º.\n\n§ 8º No ato da transferência de propriedade prevista no § 5º, será emitido o CRV com a informação de que o veículo encontra-se proibido de circular nas vias públicas, até a adoção das providências previstas no art. 7º.\n\n§ 9º Os órgãos ou entidades executivos de trânsito dos Estados e do Distrito Federal devem realizar, até 1º de novembro de 2021, as adequações necessárias em seus sistemas de registro de veículos para possibilitar o fiel cumprimento das disposições de que trata este artigo. (Incluído pela Resolução CONTRAN nº 851/2021.)\n\n§ 10. Para a realização de transações de transferência de propriedade prevista no § 5º do art. 14, é imprescindível que as adequações necessárias nos sistemas de registro de veículos dos órgãos ou entidades executivos de trânsito dos Estados e do Distrito Federal previstas no § 9º tenham sido realizadas. (Incluído pela Resolução CONTRAN nº 851/2021.)\n\n§ 11. As transações de transferência de propriedade realizadas entre unidades federativas distintas somente poderão ser realizadas se atendida a exigência prevista nos §§ 9º e 10 pelos órgãos ou entidades executivos de trânsito de origem e de destino do registro do veículo. (Incluído pela Resolução CONTRAN nº 851/2021.)\n\nArt. 15. Os relatórios de avarias eventualmente existentes em estoque, e os sistemas de registro de BAT deverão ser adequados em até 1 (um) ano após a publicação desta Resolução.\n\nArt. 16. Fica revogada a Resolução CONTRAN nº 544, de 19 de agosto de 2015.\n\nArt. 17. Esta Resolução entra em vigor em 4 de janeiro de 2021. (Redação dada pela Resolução CONTRAN nº 851/2021.)\n\nParágrafo único. O disposto no art. 14 entra em vigor em 3 de maio de 2021. (Redação dada pela Resolução CONTRAN nº 851/2021.)"
+      },
+      "explicacao": "Esse bloco trata de **quem pode comprar o veículo sinistrado** e **foi o que a Resolução 851/2021 alterou**. **Regra geral (art. 14, caput):** **veículo de MÉDIA ou GRANDE monta só pode ter a propriedade transferida PARA AS COMPANHIAS SEGURADORAS**, **nos casos em que, por força da indenização, ocorre a SUB-ROGAÇÃO nos direitos de propriedade** (**o seguro paga e fica com o carro**). **§ 1º:** **seguradoras e proprietários de veículos NÃO segurados podem transferir o veículo de MÉDIA monta (só média) para EMPRESAS ou entidades privadas cuja atividade PRINCIPAL seja a compra e venda de veículos sinistrados, exclusivamente com o CRV e a ATPV preenchida, sendo VEDADA a circulação**. **Circulação só depois do art. 7º (§ 2º)**. **Documentos para transferir (§ 4º):** **(I) relatório de avarias; (II) imagens do veículo acidentado; (III) CRV; (IV) documentação do processo de indenização, se segurado; (V) BAT, se houver**. **§ 3º foi REVOGADO pela 851/2021** (**ele proibia a comercialização ou comunicação de venda pelas empresas para terceiros antes de cumprido o art. 7º**; ). **§ 5º (nova redação da 851):** **o registro da transferência para a seguradora ou para as empresas de compra e venda de sinistrados deve observar o prazo do § 1º do art. 123 do CTB: 30 DIAS** (**a redação original da 810 citava “inciso I do art. 123”, que não tem prazo**). **§ 6º:** **a transferência é precedida de vistoria só dos ITENS DE IDENTIFICAÇÃO**; **§ 7º: a verificação de equipamentos e itens de segurança é DISPENSADA nessa vistoria e só será exigida para o desbloqueio (art. 7º, § 2º, III)**. **§ 8º:** **no ato da transferência, é emitido o CRV com a informação de que o veículo está PROIBIDO de circular, até as providências do art. 7º**. **Novidades da 851 (§§ 9º a 11):** **os Detrans (Estados e DF) devem adequar seus sistemas até 1º de novembro de 2021 (§ 9º); sem essa adequação, a transferência do § 5º não pode ser feita (§ 10); transferências entre UFs só se os dois órgãos (origem e destino) tiverem adequado os sistemas (§ 11)**. **Final (arts. 15 a 17):** **relatórios de avarias em estoque e sistemas de BAT: adequação em até 1 ANO após a publicação (art. 15)**; **revoga a Res. 544/2015 (art. 16)**; **vigência: 4 de janeiro de 2021, e o art. 14 em 3 de MAIO de 2021 (após a 851; a redação original dizia 1º de junho de 2021)**.",
+      "resumo": [
+        "Veículo de média ou grande monta só pode ser transferido para seguradoras, nos casos de sub-rogação por indenização.",
+        "Média monta pode ser transferida por seguradoras e proprietários não segurados a empresas cuja atividade principal é compra e venda de veículos sinistrados, com CRV e ATPV, vedada a circulação.",
+        "Documentos para a transferência: relatório de avarias, imagens, CRV, documentação da indenização (se segurado) e BAT, se houver.",
+        "Res. 851/2021: revogou o § 3º do art. 14; deu nova redação ao § 5º (prazo do § 1º do art. 123 do CTB: 30 dias); incluiu os §§ 9º, 10 e 11 (adequação dos sistemas dos Detrans).",
+        "Vistoria da transferência verifica só os itens de identificação; equipamentos e segurança só no desbloqueio.",
+        "O CRV emitido na transferência informa que o veículo está proibido de circular até as providências do art. 7º.",
+        "Adequação dos relatórios e sistemas de BAT: até 1 ano da publicação; revogada a Res. 544/2015.",
+        "Vigência: 4 de janeiro de 2021; art. 14: 3 de maio de 2021 (redação da 851)."
+      ],
+      "macete": "SINISTRADO só vai para SEGURADORA (sub-rogação); média monta também para EMPRESA de compra e venda (sem circular). Registro em 30 DIAS (art. 123, § 1º, CTB). 851: revogou § 3º, mexeu no § 5º, criou §§ 9–11. Art. 14 vale desde 3/5/2021.",
+      "pegadinhas": [
+        "Dizer que qualquer pessoa pode comprar veículo de grande monta (só seguradoras, por sub-rogação).",
+        "Dizer que a venda a empresas de sinistrados vale para grande monta (o § 1º fala em média monta).",
+        "Dizer que o veículo de média monta pode circular logo após a transferência (circulação só após cumprido o art. 7º).",
+        "Dizer que o § 3º do art. 14 continua em vigor (foi revogado pela Res. 851/2021).",
+        "Dizer que o prazo do registro da transferência é de 60 dias (observa o § 1º do art. 123 do CTB: 30 dias).",
+        "Dizer que a vistoria da transferência verifica equipamentos e itens de segurança (só a identificação; a segurança fica para o desbloqueio).",
+        "Dizer que o art. 14 entrou em vigor em 1º de junho de 2021 (a Res. 851 alterou para 3 de maio de 2021)."
+      ],
+      "questoes": [
+        {
+          "id": "a18-q84",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O veículo classificado com dano de média ou grande monta poderá ter sua propriedade transferida somente para as companhias seguradoras, nos casos de acidentes em que, por força da indenização, se opere a sub-rogação nos direitos de propriedade.",
+          "gabarito": "C",
+          "comentario": "Certo. O veículo com dano de média ou grande monta só pode ter a propriedade transferida para as companhias seguradoras, nos acidentes em que, por força da indenização, ocorra sub-rogação nos direitos de propriedade (art. 14, caput). A exceção para empresas de compra e venda de sinistrados, no § 1º, vale só para o dano de média monta.",
+          "dispositivo": "Res. 810/2020, art. 14"
+        },
+        {
+          "id": "a18-q85",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "As seguradoras e os proprietários de veículos não segurados poderão transferir a propriedade do veículo com dano de média monta para empresas cuja atividade principal seja a compra e venda de veículos sinistrados, sendo vedada a circulação do veículo.",
+          "gabarito": "C",
+          "comentario": "Certo. As seguradoras e os proprietários de veículos não segurados podem transferir a propriedade do veículo de média monta para empresas ou entidades privadas cuja atividade principal seja a compra e venda de veículos sinistrados, exclusivamente com CRV e ATPV preenchida, e é vedada a circulação do veículo (art. 14, § 1º). Esse caminho não vale para grande monta, classificada como irrecuperável.",
+          "dispositivo": "Res. 810/2020, art. 14, § 1º"
+        },
+        {
+          "id": "a18-q86",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O veículo com dano de grande monta pode ser transferido pelo proprietário a empresas de compra e venda de veículos sinistrados, desde que não circule.",
+          "gabarito": "E",
+          "comentario": "O § 1º do art. 14 trata do veículo com dano de média monta. O de grande monta, por ser irrecuperável, vai para baixa.",
+          "dispositivo": "Res. 810/2020, arts. 8º e 14, § 1º"
+        },
+        {
+          "id": "a18-q87",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O veículo sinistrado somente será transferido à seguradora ou às empresas de compra e venda de sinistrados mediante apresentação do relatório de avarias, das imagens do veículo, do CRV, da documentação da indenização (se segurado) e do BAT, se houver.",
+          "gabarito": "C",
+          "comentario": "Certo. O veículo sinistrado só é transferido à seguradora ou às empresas e entidades de compra e venda de sinistrados mediante apresentação do relatório de avarias, das imagens do veículo acidentado, do CRV, da documentação do processo de indenização (se segurado) e do BAT, se houver (art. 14, § 4º, I a V). São cinco documentos, e o BAT só “se houver”.",
+          "dispositivo": "Res. 810/2020, art. 14, § 4º"
+        },
+        {
+          "id": "a18-q88",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "A Resolução CONTRAN nº 851/2021 revogou o § 3º do art. 14 da Resolução 810/2020.",
+          "gabarito": "C",
+          "comentario": "Certo. A Resolução CONTRAN nº 851/2021 revogou o § 3º do art. 14 da Resolução 810/2020 (art. 3º da Res. 851/2021). A mesma Resolução 851/2021 deu nova redação ao § 5º do art. 14 e ao art. 17, e incluiu os §§ 9º a 11.",
+          "dispositivo": "Res. 851/2021, art. 3º"
+        },
+        {
+          "id": "a18-q89",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Pela redação dada pela Resolução 851/2021, o registro da transferência de propriedade de veículo sinistrado para a seguradora ou para as empresas de compra e venda de sinistrados deve observar o prazo previsto no § 1º do art. 123 do CTB.",
+          "gabarito": "C",
+          "comentario": "Art. 14, § 5º, com a redação da Res. 851/2021. O § 1º do art. 123 do CTB fixa o prazo de 30 dias para a transferência.",
+          "dispositivo": "Res. 810/2020, art. 14, § 5º; CTB, art. 123, § 1º"
+        },
+        {
+          "id": "a18-q90",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "A vistoria que precede a transferência de propriedade do veículo sinistrado verifica somente os itens de identificação, sendo dispensada a verificação de equipamentos e itens de segurança.",
+          "gabarito": "C",
+          "comentario": "Certo. A vistoria que precede a transferência de propriedade do veículo sinistrado verifica somente os itens de identificação do veículo (art. 14, § 6º). A verificação dos equipamentos e itens de segurança é dispensada nessa vistoria, e só é exigida para o desbloqueio do art. 7º, § 2º, III (§ 7º).",
+          "dispositivo": "Res. 810/2020, art. 14, §§ 6º e 7º"
+        },
+        {
+          "id": "a18-q91",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "No ato da transferência de propriedade do veículo sinistrado, será emitido o CRV com a informação de que o veículo está proibido de circular nas vias públicas até a adoção das providências do art. 7º.",
+          "gabarito": "C",
+          "comentario": "Certo. No ato da transferência de propriedade do veículo sinistrado, é emitido o CRV com a informação de que o veículo está proibido de circular nas vias públicas até a adoção das providências do art. 7º (art. 14, § 8º). A proibição de circular fica registrada no próprio documento.",
+          "dispositivo": "Res. 810/2020, art. 14, § 8º"
+        },
+        {
+          "id": "a18-q92",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Os órgãos executivos de trânsito dos Municípios e do Distrito Federal devem realizar, até 1º de novembro de 2021, as adequações necessárias em seus sistemas de registro de veículos para o fiel cumprimento do art. 14.",
+          "gabarito": "E",
+          "comentario": "Errado. O item trocou “dos Estados” por “dos Municípios”; o correto é “dos Estados”. (Res. 810/2020, art. 14, § 9º).",
+          "dispositivo": "Res. 810/2020, art. 14, § 9º"
+        },
+        {
+          "id": "a18-q93",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "As transferências de propriedade entre unidades federativas distintas somente poderão ser realizadas se os órgãos de trânsito de origem e de destino do registro tiverem realizado as adequações dos sistemas.",
+          "gabarito": "C",
+          "comentario": "Certo. As transferências de propriedade entre unidades federativas distintas só podem ser feitas se os órgãos de trânsito de origem e de destino do registro tiverem feito as adequações de sistema previstas nos §§ 9º e 10 (art. 14, § 11, incluído pela Res. 851/2021). Os dois lados precisam estar adequados.",
+          "dispositivo": "Res. 810/2020, art. 14, § 11"
+        },
+        {
+          "id": "a18-q94",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Os relatórios de avarias existentes em estoque e os sistemas de registro de BAT deverão ser adequados em até 3 anos após a publicação da resolução.",
+          "gabarito": "E",
+          "comentario": "Errado. O item trocou “1 ano” por “3 anos”; o correto é “1 ano”. (Res. 810/2020, art. 15).",
+          "dispositivo": "Res. 810/2020, art. 15"
+        },
+        {
+          "id": "a18-q95",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Com a redação dada pela Resolução 851/2021, o art. 14 da Resolução 810/2020 passou a vigorar a partir de 1º de junho de 2021.",
+          "gabarito": "E",
+          "comentario": "O parágrafo único do art. 17, com a redação da Res. 851/2021, fixa a vigência do art. 14 em 3 de maio de 2021.",
+          "dispositivo": "Res. 810/2020, art. 17, parágrafo único"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,2008 @@
+{
+  "id": "aula-49",
+  "numero": 49,
+  "titulo": "Resolução CONTRAN 918/2022: aplicação de multas, arrecadação e repasse",
+  "resumoAula": "A Resolução CONTRAN nº 918/2022, que consolida os procedimentos para aplicação das multas de trânsito, a arrecadação e o repasse dos valores: AIT e formas de lavratura, notificação da autuação, indicação do condutor, responsabilidade do proprietário, defesa, advertência por escrito, notificação da penalidade, edital, recursos, valor da multa (80%, 60%, juros e SELIC), FUNSET, pagamento por cartão e contagem de prazos.",
+  "edital": "O edital PRF/Cebraspe nº 1/2021 cita a Resolução CONTRAN nº 619/2016 (multas, arrecadação e repasse). Ela foi revogada pela Resolução CONTRAN nº 918/2022 (art. 38, V), que consolidou o assunto e vigora desde 1º de abril de 2022 (art. 40); por isso a aula ensina a 918/2022, que é a regra em vigor. Onde a Aula 47 menciona a Res. 619/2016, leia-se hoje a Res. 918/2022. O texto lido é a versão COMPILADA publicada no site do órgão máximo executivo de trânsito da União, que já traz a alteração da Res. 991/2023 (arts. 25 e 27, conforme a redação indicada no próprio texto). O índice do CONTRAN lista outras alterações da 918/2022; não verifiquei uma a uma, e a aula segue o texto compilado. Ficaram de fora desta aula, sem cobrança nas questões: os arts. 11, §§ 5º a 7º; 32, §§ 2º e 3º (dados do proprietário anterior); 34 e 35 (remissão a regulamentação específica e autuações em que a responsabilidade não é do proprietário ou condutor). A Aula 14 ensina os arts. 280 a 290-A do CTB; esta aula é o procedimento da Resolução. Em caso de conflito, prevalece a lei.",
+  "tempoEstimadoMin": 60,
+  "radar": {
+    "baseadoEm": "Texto compilado da Resolução CONTRAN nº 918/2022 (site do órgão máximo executivo de trânsito da União) e arts. 257, 280, 281, 282, 284 e 320 do CTB. Todas as questões são inéditas.",
+    "peso": "Aula de peso 3. Pegam: prazo de 30 dias para a NA e arquivamento do AIT, prazo de defesa de 30 dias, indicação do condutor e responsabilidade do proprietário, 180 e 360 dias da NP, descontos de 20% e 40%, juros de 1% e SELIC, 5% ao FUNSET, parcelamento por cartão e contagem de prazos.",
+    "pegadinhas": [
+      "NA em até 30 dias do cometimento; sem isso, o AIT é arquivado; NP em até 180 dias (360 com defesa prévia em tempo).",
+      "Defesa: prazo mínimo de 30 dias; indicação do condutor exige formulário sem rasuras e com assinaturas originais.",
+      "Proprietário responde se não indicar, se indicar errado ou se não houver comunicação de venda registrada.",
+      "Até o vencimento: 80%; 60% com notificação eletrônica, sem defesa nem recurso e reconhecendo a infração; depois: ×1,01 e depois SELIC.",
+      "FUNSET 5%, recolhido pelo órgão arrecadador; rede bancária só à vista e integral; parcelamento só por cartão de crédito.",
+      "Prazos em dias consecutivos, excluindo o 1º e incluindo o último; vencimento em dia sem expediente prorroga até o 1º dia útil."
+    ]
+  },
+  "blocos": [
+    {
+      "id": "a49-b1",
+      "titulo": "Definições, auto de infração de trânsito (AIT), formas de lavratura e AIT que vale como notificação (Res. 918/2022, arts. 1º a 3º)",
+      "incidencia": "alta",
+      "lei": {
+        "artigo": "Res. CONTRAN 918/2022, arts. 1º a 3º (texto compilado, com a alteração da Res. 991/2023)",
+        "texto": "Ementa: Consolida as normas sobre procedimentos para a aplicação das multas por infrações, a arrecadação e o repasse dos valores arrecadados, nos termos do Código de Trânsito Brasileiro (CTB). Art. 1º Esta Resolução consolida as normas sobre os procedimentos para a aplicação das multas por infrações, a arrecadação e o repasse dos valores arrecadados, nos termos do inciso VIII do art. 12 do CTB.\n\nArt. 2º Para os fins previstos nesta Resolução, entende-se por: I - Auto de Infração de Trânsito (AIT): documento que dá início ao processo administrativo para imposição de punição, em decorrência de alguma infração à legislação de trânsito; II - Notificação da Autuação (NA): procedimento que dá ciência ao proprietário do veículo de que foi cometida uma infração de trânsito com seu veículo; III - Notificação da Penalidade (NP): procedimento que dá ciência da imposição de penalidade, bem como indica o valor da cobrança da multa de trânsito; IV - órgão autuador: órgão ou entidade competente para autuar o proprietário ou condutor pelo cometimento de infração de trânsito, julgar a defesa da autuação e aplicar as penalidades de multa de trânsito; e V - órgão arrecadador: órgão ou entidade que efetua a cobrança e o recebimento da multa de trânsito, de sua competência ou de terceiros, sendo responsável pelo repasse dos 5% (cinco por cento) do valor da multa de trânsito à conta do Fundo Nacional de Segurança e Educação de Trânsito (FUNSET), de que trata o § 1º do art. 320 do CTB.\n\nArt. 3º Constatada a infração pela autoridade de trânsito ou por seu agente, ou ainda comprovada sua ocorrência por aparelho eletrônico ou por equipamento audiovisual, reações químicas ou qualquer outro meio tecnológico disponível, previamente regulamentado pelo CONTRAN, será lavrado o AIT, que deverá conter os dados mínimos definidos pelo art. 280 do CTB e em regulamentação específica. § 1º O AIT poderá ser lavrado pela autoridade de trânsito ou por seu agente: I - por anotação em documento próprio; II - por registro em talão eletrônico isolado ou acoplado a equipamento de detecção de infração regulamentado pelo CONTRAN, atendido o procedimento definido pelo órgão máximo executivo de trânsito da União; ou III - por registro em sistema eletrônico de processamento de dados, quando a infração for comprovada por equipamento de detecção provido de registrador de imagem, regulamentado pelo CONTRAN. § 2º O órgão autuador, sempre que possível, deverá imprimir o AIT lavrado nas formas previstas nos incisos II e III do § 1º para início do processo administrativo previsto no Capítulo XVIII do CTB, sendo dispensada a assinatura da autoridade ou de seu agente. § 3º O registro da infração, referido no inciso III do § 1º, será referendado por autoridade de trânsito, ou seu agente, que será identificado no AIT. § 4º Sempre que possível, o condutor será identificado no momento da lavratura do AIT. § 5º O AIT valerá como NA quando for assinado pelo condutor e este for o proprietário do veículo ou o principal condutor previamente identificado, desde que conste a data do término do prazo para a apresentação da defesa da autuação, nos termos do art. 281-A do CTB. § 6º O talão eletrônico previsto no inciso II do § 1º constitui-se de sistema informatizado (software) instalado em equipamentos preparados para esse fim ou no próprio sistema de registro de infrações do órgão autuador, na forma disciplinada pelo órgão máximo executivo de trânsito da União."
+      },
+      "explicacao": "**Situação do edital:** o edital cita a **Res. 619/2016** (multas, arrecadação e repasse); ela foi **revogada pela Res. 918/2022** (art. 38, V), que **consolidou** o assunto, **vigente desde 1º de abril de 2022** (art. 40). **A aula usa o texto COMPILADO do site do órgão máximo, que já traz a alteração da Res. 991/2023. A Aula 14 ensina o CTB (arts. 280 a 290-A); esta aula ensina o procedimento da Resolução.**\n\n**OBJETO (art. 1º):** **procedimentos para APLICAÇÃO DAS MULTAS, ARRECADAÇÃO e REPASSE dos valores (CTB, art. 12, VIII).**\n\n**DEFINIÇÕES (art. 2º), CINCO:**\n\n**AIT: documento que DÁ INÍCIO ao PROCESSO ADMINISTRATIVO para imposição de punição.** **NA (Notificação da Autuação): dá CIÊNCIA ao PROPRIETÁRIO de que foi cometida infração com o veículo dele.** **NP (Notificação da Penalidade): dá ciência da IMPOSIÇÃO de penalidade e indica o VALOR da multa.** **ÓRGÃO AUTUADOR: competente para AUTUAR, JULGAR a defesa e APLICAR a multa.** **ÓRGÃO ARRECADADOR: COBRA e RECEBE a multa, de sua competência ou de TERCEIROS, e REPASSA 5% ao FUNSET (CTB, art. 320, § 1º).**\n\n**LAVRATURA DO AIT (art. 3º):** **infração constatada pela AUTORIDADE ou AGENTE, ou comprovada por APARELHO ELETRÔNICO, EQUIPAMENTO AUDIOVISUAL, REAÇÕES QUÍMICAS ou outro meio tecnológico PREVIAMENTE REGULAMENTADO pelo CONTRAN; o AIT leva os DADOS MÍNIMOS do ART. 280 do CTB.** **TRÊS FORMAS (§ 1º): I ANOTAÇÃO em documento próprio; II TALÃO ELETRÔNICO (isolado ou acoplado a equipamento de detecção); III REGISTRO em SISTEMA ELETRÔNICO quando a infração for comprovada por equipamento com REGISTRADOR DE IMAGEM.** **O órgão autuador, sempre que possível, IMPRIME o AIT das formas II e III, e a ASSINATURA da autoridade ou agente é DISPENSADA (§ 2º).** **O registro eletrônico por imagem é REFERENDADO por autoridade ou agente, que é IDENTIFICADO no AIT (§ 3º).** **Sempre que possível, o CONDUTOR é IDENTIFICADO na lavratura (§ 4º).**\n\n**AIT QUE VALE COMO NA (§ 5º):** **quando o AIT é ASSINADO PELO CONDUTOR e ele é o PROPRIETÁRIO ou o PRINCIPAL CONDUTOR previamente identificado, DESDE QUE conste a DATA DO TÉRMINO DO PRAZO DE DEFESA (CTB, art. 281-A).** **TALÃO ELETRÔNICO (§ 6º): software em equipamentos preparados ou no próprio sistema do órgão autuador, conforme o órgão máximo executivo da União.**",
+      "resumo": [
+        "A Res. 918/2022 consolida os procedimentos de aplicação das multas, arrecadação e repasse, revoga a 619/2016 e vigora desde 1º de abril de 2022.",
+        "AIT dá início ao processo; NA dá ciência da infração ao proprietário; NP dá ciência da penalidade e do valor da multa.",
+        "Órgão autuador autua, julga a defesa e aplica a multa; órgão arrecadador cobra, recebe e repassa 5% ao FUNSET.",
+        "O AIT pode ser lavrado por anotação em documento próprio, talão eletrônico ou sistema eletrônico, quando há equipamento com registrador de imagem.",
+        "No registro eletrônico, a assinatura da autoridade ou agente é dispensada; o registro por imagem é referendado por autoridade ou agente identificado no AIT.",
+        "O AIT assinado pelo condutor vale como NA, se ele for o proprietário ou o principal condutor previamente identificado e constar a data final da defesa.",
+        "O AIT leva os dados mínimos do art. 280 do CTB; sempre que possível identifica-se o condutor na lavratura."
+      ],
+      "macete": "AIT = inicia o processo · NA = ciência ao PROPRIETÁRIO · NP = penalidade + VALOR. Autuador: autua · julga · aplica multa. Arrecadador: cobra · recebe · repassa 5% ao FUNSET. 3 formas: documento próprio · TALÃO ELETRÔNICO · sistema eletrônico (registrador de imagem). AIT = NA se: condutor assinou + é proprietário/principal condutor + consta data final da defesa.",
+      "pegadinhas": [
+        "Dizer que o AIT é a notificação da penalidade (o AIT inicia o processo; a NP dá ciência da penalidade).",
+        "Dizer que a NA é enviada ao condutor infrator em qualquer caso (é dirigida ao proprietário do veículo).",
+        "Dizer que o órgão arrecadador repassa 10% ao FUNSET (5%).",
+        "Dizer que o AIT eletrônico exige sempre assinatura do agente (a assinatura é dispensada nos AIT impressos das formas II e III).",
+        "Dizer que o AIT assinado pelo condutor sempre vale como NA (só se ele for o proprietário ou o principal condutor previamente identificado e constar a data final da defesa).",
+        "Dizer que o registro da infração por imagem dispensa a identificação de quem referendou (a autoridade ou agente é identificado no AIT).",
+        "Dizer que a Res. 918/2022 mantém a Res. 619/2016 (revogou-a)."
+      ],
+      "questoes": [
+        {
+          "id": "a49-q001",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "A Resolução 918/2022 consolida as normas sobre os procedimentos para aplicação das multas por infrações, a arrecadação e o repasse dos valores arrecadados.",
+          "gabarito": "C",
+          "comentario": "Certo. O art. 1º diz que a resolução consolida as normas sobre os procedimentos de aplicação das multas, a arrecadação e o repasse dos valores, com base no art. 12, VIII, do CTB.",
+          "dispositivo": "Res. CONTRAN 918/2022, art. 1º"
+        },
+        {
+          "id": "a49-q002",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "A Resolução 918/2022 revogou, entre outras, a Resolução 619/2016.",
+          "gabarito": "C",
+          "comentario": "Certo. O art. 38, V revoga, entre outras, a Resolução 619/2016. A 918/2022 passou a ser a norma que reúne esse procedimento.",
+          "dispositivo": "Res. CONTRAN 918/2022, art. 38, V"
+        },
+        {
+          "id": "a49-q003",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "A Resolução 918/2022 entrou em vigor em 1º de abril de 2022.",
+          "gabarito": "C",
+          "comentario": "Certo. Pelo art. 40, a Resolução 918/2022 entrou em vigor em 1º de abril de 2022.",
+          "dispositivo": "Res. CONTRAN 918/2022, art. 40"
+        },
+        {
+          "id": "a49-q004",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O Auto de Infração de Trânsito é o documento que dá início ao processo administrativo para imposição de punição.",
+          "gabarito": "C",
+          "comentario": "Certo. Art. 2º, I: o AIT é o documento que inicia o processo administrativo para impor punição por infração à legislação de trânsito. É o primeiro passo, antes das notificações.",
+          "dispositivo": "Res. CONTRAN 918/2022, art. 2º, I"
+        },
+        {
+          "id": "a49-q005",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "A Notificação da Autuação dá ciência ao proprietário do veículo de que foi cometida uma infração de trânsito com seu veículo.",
+          "gabarito": "C",
+          "comentario": "Certo. Art. 2º, II: a Notificação da Autuação (NA) comunica ao proprietário que o veículo dele foi usado numa infração. Ela vem antes da penalidade.",
+          "dispositivo": "Res. CONTRAN 918/2022, art. 2º, II"
+        },
+        {
+          "id": "a49-q006",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "A Notificação da Penalidade dá ciência da imposição da penalidade e indica o valor da cobrança da multa.",
+          "gabarito": "C",
+          "comentario": "Certo. Art. 2º, III: a Notificação da Penalidade (NP) comunica que a penalidade foi imposta e indica o valor a cobrar. Vem depois da NA e da análise da defesa.",
+          "dispositivo": "Res. CONTRAN 918/2022, art. 2º, III"
+        },
+        {
+          "id": "a49-q007",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "A Notificação da Penalidade é o documento que inicia o processo administrativo de trânsito.",
+          "gabarito": "E",
+          "comentario": "Quem inicia o processo é o AIT; a NP dá ciência da penalidade e do valor da multa.",
+          "dispositivo": "Res. CONTRAN 918/2022, art. 2º, I e III"
+        },
+        {
+          "id": "a49-q008",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O órgão autuador é o competente para autuar, julgar a defesa da autuação e aplicar a penalidade de multa.",
+          "gabarito": "C",
+          "comentario": "Certo. Art. 2º, IV: o órgão autuador autua, julga a defesa da autuação e aplica a multa. O órgão que apenas cobra e recebe é o arrecadador.",
+          "dispositivo": "Res. CONTRAN 918/2022, art. 2º, IV"
+        },
+        {
+          "id": "a49-q009",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O órgão arrecadador efetua a cobrança e o recebimento da multa, de sua competência ou de terceiros, e é responsável pelo repasse de 15% do valor ao FUNSET.",
+          "gabarito": "E",
+          "comentario": "Errado. O item trocou “5%” por “15%”; o correto é “5%”. (Res. CONTRAN 918/2022, art. 2º, V).",
+          "dispositivo": "Res. CONTRAN 918/2022, art. 2º, V"
+        },
+        {
+          "id": "a49-q010",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O órgão arrecadador repassa 10% do valor da multa ao FUNSET.",
+          "gabarito": "E",
+          "comentario": "Errado. O repasse ao FUNSET é de 5% do valor da multa (art. 2º, V), e não 10%. A conta é o § 1º do art. 320 do CTB.",
+          "dispositivo": "Res. CONTRAN 918/2022, art. 2º, V"
+        },
+        {
+          "id": "a49-q011",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "A infração pode ser comprovada por aparelho eletrônico, equipamento audiovisual, reações químicas ou outro meio tecnológico previamente regulamentado pelo CONTRAN.",
+          "gabarito": "C",
+          "comentario": "Certo. O art. 3º aceita como prova da infração aparelho eletrônico, equipamento audiovisual, reações químicas ou outro meio tecnológico, desde que previamente regulamentado pelo CONTRAN.",
+          "dispositivo": "Res. CONTRAN 918/2022, art. 3º"
+        },
+        {
+          "id": "a49-q012",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O AIT deve conter os dados mínimos definidos no art. 280 do CTB e em regulamentação específica.",
+          "gabarito": "C",
+          "comentario": "Certo. Art. 3º: o AIT precisa trazer os dados mínimos do art. 280 do CTB e os previstos em regulamentação específica.",
+          "dispositivo": "Res. CONTRAN 918/2022, art. 3º"
+        },
+        {
+          "id": "a49-q013",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O AIT pode ser lavrado por anotação em documento próprio, por talão eletrônico ou por registro em sistema eletrônico quando a infração for comprovada por equipamento com registrador de imagem.",
+          "gabarito": "C",
+          "comentario": "Certo. Art. 3º, § 1º: o AIT pode ser lavrado por anotação em documento próprio, por talão eletrônico ou por registro em sistema eletrônico, este quando a infração é comprovada por equipamento com registrador de imagem.",
+          "dispositivo": "Res. CONTRAN 918/2022, art. 3º, § 1º"
+        },
+        {
+          "id": "a49-q014",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O AIT só pode ser lavrado em documento próprio, em papel, assinado pelo agente.",
+          "gabarito": "E",
+          "comentario": "Pode também ser lavrado por talão eletrônico ou por sistema eletrônico de processamento de dados.",
+          "dispositivo": "Res. CONTRAN 918/2022, art. 3º, § 1º"
+        },
+        {
+          "id": "a49-q015",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O órgão autuador deve imprimir, sempre que possível, o AIT lavrado por talão eletrônico ou sistema eletrônico, sendo dispensada a assinatura da autoridade ou do agente.",
+          "gabarito": "C",
+          "comentario": "Certo. Art. 3º, § 2º: sempre que possível, o órgão imprime o AIT lavrado por talão eletrônico ou sistema eletrônico, e nesses casos não é preciso a assinatura da autoridade ou do agente.",
+          "dispositivo": "Res. CONTRAN 918/2022, art. 3º, § 2º"
+        },
+        {
+          "id": "a49-q016",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O registro da infração por equipamento com registrador de imagem é referendado por autoridade de trânsito ou seu agente, que será identificado no AIT.",
+          "gabarito": "C",
+          "comentario": "Certo. Art. 3º, § 3º: o registro feito por equipamento com registrador de imagem é referendado por autoridade de trânsito ou agente, que fica identificado no AIT. A máquina registra, mas uma pessoa confirma.",
+          "dispositivo": "Res. CONTRAN 918/2022, art. 3º, § 3º",
+          "soSimulado": true
+        },
+        {
+          "id": "a49-q017",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Sempre que possível, o condutor será identificado no momento da lavratura do AIT.",
+          "gabarito": "C",
+          "comentario": "Certo. Art. 3º, § 4º: sempre que possível o condutor é identificado na hora da lavratura do AIT. A expressão \"sempre que possível\" mostra que não é exigência absoluta.",
+          "dispositivo": "Res. CONTRAN 918/2022, art. 3º, § 4º",
+          "soSimulado": true
+        },
+        {
+          "id": "a49-q018",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O AIT vale como NA quando assinado pelo condutor, sendo ele o proprietário do veículo ou o principal condutor previamente identificado, e constando a data do término do prazo para a defesa da autuação.",
+          "gabarito": "C",
+          "comentario": "Certo. Art. 3º, § 5º: o AIT vale como NA se o condutor o assinar e for o proprietário ou o principal condutor já identificado, e se constar a data final do prazo de defesa (art. 281-A do CTB). Se faltar um desses requisitos, a NA precisa ser expedida.",
+          "dispositivo": "Res. CONTRAN 918/2022, art. 3º, § 5º",
+          "soSimulado": true
+        },
+        {
+          "id": "a49-q019",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Qualquer AIT assinado pelo condutor vale como NA, mesmo que ele não seja o proprietário nem o principal condutor.",
+          "gabarito": "E",
+          "comentario": "Só vale como NA se o condutor for o proprietário ou o principal condutor previamente identificado, e constar a data final da defesa.",
+          "dispositivo": "Res. CONTRAN 918/2022, art. 3º, § 5º",
+          "soSimulado": true
+        },
+        {
+          "id": "a49-q020",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O talão eletrônico é sistema informatizado instalado em equipamentos preparados para esse fim ou no próprio sistema de registro de infrações do órgão autuador.",
+          "gabarito": "C",
+          "comentario": "Certo. Art. 3º, § 6º: o talão eletrônico é um sistema informatizado (software), instalado em equipamentos próprios ou no sistema de registro de infrações do órgão autuador.",
+          "dispositivo": "Res. CONTRAN 918/2022, art. 3º, § 6º",
+          "soSimulado": true
+        },
+        {
+          "id": "a49-q021",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "A infração só pode ser registrada se houver agente presente, vedado o registro por equipamento eletrônico.",
+          "gabarito": "E",
+          "comentario": "Pode ser comprovada por aparelho eletrônico, equipamento audiovisual ou outro meio tecnológico regulamentado.",
+          "dispositivo": "Res. CONTRAN 918/2022, art. 3º",
+          "soSimulado": true
+        },
+        {
+          "id": "a49-q022",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O AIT valerá como NA para qualquer condutor que o assine, bastando a assinatura.",
+          "gabarito": "E",
+          "comentario": "É preciso também que seja o proprietário ou principal condutor identificado e que conste a data final da defesa.",
+          "dispositivo": "Res. CONTRAN 918/2022, art. 3º, § 5º",
+          "soSimulado": true
+        },
+        {
+          "id": "a49-q023",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O órgão autuador é o que efetua a cobrança e o recebimento da multa e repassa os 5% ao FUNSET.",
+          "gabarito": "E",
+          "comentario": "Isso é o órgão arrecadador; o autuador autua, julga a defesa e aplica a multa.",
+          "dispositivo": "Res. CONTRAN 918/2022, art. 2º, IV e V",
+          "soSimulado": true
+        },
+        {
+          "id": "a49-q024",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O órgão arrecadador é o competente para julgar a defesa da autuação e aplicar a penalidade de multa.",
+          "gabarito": "E",
+          "comentario": "Errado. Julgar a defesa e aplicar a multa é do órgão autuador (art. 2º, IV). O arrecadador (art. 2º, V) cobra, recebe e repassa os 5% ao FUNSET.",
+          "dispositivo": "Res. CONTRAN 918/2022, art. 2º, IV e V",
+          "soSimulado": true
+        },
+        {
+          "id": "a49-q025",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "A Notificação da Autuação dá ciência ao condutor, e não ao proprietário, de que foi cometida infração.",
+          "gabarito": "E",
+          "comentario": "Errado. A NA dá ciência ao proprietário do veículo (art. 2º, II), e não ao condutor. Por isso o proprietário recebe a notificação mesmo quando outra pessoa dirigia.",
+          "dispositivo": "Res. CONTRAN 918/2022, art. 2º, II",
+          "soSimulado": true
+        },
+        {
+          "id": "a49-q026",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O registro da infração por equipamento com registrador de imagem dispensa o referendo de autoridade de trânsito ou de seu agente.",
+          "gabarito": "E",
+          "comentario": "O registro é referendado por autoridade de trânsito ou seu agente, que será identificado no AIT.",
+          "dispositivo": "Res. CONTRAN 918/2022, art. 3º, § 3º",
+          "soSimulado": true
+        },
+        {
+          "id": "a49-q027",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "A Resolução 918/2022 foi revogada pela Resolução 619/2016.",
+          "gabarito": "E",
+          "comentario": "Errado. A relação é inversa: a Res. 918/2022 revogou a 619/2016 (art. 38, V). A norma mais nova é que revoga a anterior.",
+          "dispositivo": "Res. CONTRAN 918/2022, art. 38, V",
+          "soSimulado": true
+        }
+      ]
+    },
+    {
+      "id": "a49-b2",
+      "titulo": "Notificação da autuação, identificação do condutor infrator, responsabilidade do proprietário e defesa da autuação (arts. 4º a 9º)",
+      "incidencia": "alta",
+      "lei": {
+        "artigo": "Res. CONTRAN 918/2022, arts. 4º a 9º; CTB, arts. 257, §§ 7º e 8º, 280, 281, 281-A e 282",
+        "texto": "Art. 4º Com exceção do disposto no § 5º do art. 3º, após a verificação da regularidade e da consistência do AIT, o órgão autuador expedirá, no prazo máximo de 30 (trinta) dias contados da data do cometimento da infração, a NA dirigida ao proprietário do veículo, na qual deverão constar os dados mínimos definidos no art. 280 do CTB. § 1º A não expedição da NA no prazo previsto no caput ensejará o arquivamento do AIT. § 2º Na NA constará a data do término do prazo para a apresentação da defesa da autuação pelo proprietário do veículo, principal condutor ou pelo condutor infrator devidamente identificado, que não será inferior a 30 (trinta) dias, contados da data de expedição da NA ou publicação por edital, observado o disposto no art. 14. § 3º A autoridade de trânsito poderá utilizar meios tecnológicos para verificação da regularidade e da consistência do AIT. § 4º Os dados do condutor identificado no AIT deverão constar na NA, observada a regulamentação específica. § 5º Torna-se obrigatória a atualização imediata da base nacional, por parte dos órgãos e entidades executivos de trânsito dos Estados e do Distrito Federal, sempre que houver alteração dos dados cadastrais do veículo e do condutor. § 6º Para as NA expedidas antes de 12 de abril de 2021, o prazo de que trata o § 2º não será inferior a 15 (quinze) dias.\n\nSeção I — Da identificação do condutor infrator. Art. 5º Caso o condutor do veículo seja o responsável pela infração, não seja o proprietário ou o principal condutor do veículo e não seja identificado no ato do cometimento da infração, o proprietário ou principal condutor do veículo deverá indicar o real condutor infrator, por meio de formulário de identificação do condutor infrator, que acompanhará a NA e deverá conter, no mínimo: I - identificação do órgão autuador; II - campos para o preenchimento da identificação do condutor infrator: nome e números de registro dos documentos de habilitação, identificação e CPF; III - campo para a assinatura do proprietário do veículo; IV - campo para a assinatura do condutor infrator; V - placa do veículo e número do AIT; VI - data do término do prazo para a identificação do condutor infrator e interposição da defesa da autuação; VII - esclarecimento das consequências da não identificação do condutor infrator, nos termos dos §§ 7º e 8º do art. 257 do CTB; VIII - esclarecimento de que a indicação do condutor infrator somente será acatada e produzirá efeitos legais se o formulário estiver corretamente preenchido, sem rasuras, com assinaturas originais do condutor e do proprietário do veículo; IX - endereço para entrega do formulário; e X - esclarecimento sobre a responsabilidade nas esferas penal, cível e administrativa, pela veracidade das informações e dos documentos fornecidos.\n\n§ 1º Na impossibilidade da coleta da assinatura do condutor infrator, além do preenchimento das informações, deverá ser anexado ao formulário: I - para veículo registrado em nome de órgão ou entidade da administração pública direta ou indireta da União, dos Estados, do Distrito Federal ou dos Municípios, ofício do representante legal do órgão ou entidade, identificando o condutor infrator, acompanhado de cópia de documento que comprove a condução do veículo no momento da infração; ou II - para veículo registrado em nome das demais pessoas jurídicas, cópia de documento onde conste cláusula de responsabilidade por infrações cometidas pelo condutor e comprove a posse do veículo no momento da infração, com, no mínimo: identificação do veículo, do proprietário e do condutor; cláusula de responsabilidade pelas infrações; e período em que o veículo esteve na posse do condutor. § 2º No caso de identificação de condutor infrator em que a situação se enquadre nas condutas previstas nos incisos do art. 162 do CTB, sem prejuízo das demais sanções, serão lavrados os respectivos AIT: I - ao proprietário do veículo, por infração ao art. 163 do CTB, exceto se o condutor for o proprietário; e II - ao condutor indicado, ou ao proprietário que não indicá-lo no prazo estabelecido, pela infração cometida de acordo com as condutas previstas nos incisos do art. 162.\n\n§ 3º Ocorrendo a situação do § 2º, o prazo para expedição da NA de que trata o inciso II do parágrafo único do art. 281 do CTB será contado a partir: I - da data do protocolo do formulário de identificação do condutor infrator junto ao órgão autuador; ou II - do prazo final para indicação. § 4º Em se tratando de condutor estrangeiro, deverão ser apresentadas cópias dos documentos previstos em legislação específica. § 5º O formulário poderá ser substituído por outro documento, desde que contenha as informações mínimas exigidas. § 6º Os órgãos e entidades de trânsito deverão registrar as indicações de condutor no RENACH, administrado pelo órgão máximo executivo de trânsito da União, que disponibilizará os registros de forma a possibilitar o acompanhamento e averiguações das reincidências e irregularidades nas indicações, articulando-se com outros órgãos da Administração Pública. § 7º Constatada irregularidade na indicação do condutor infrator, capaz de configurar ilícito penal, a autoridade de trânsito deverá comunicar o fato à autoridade competente. § 8º Para fins de indicação do condutor infrator, o principal condutor equipara-se ao proprietário do veículo.\n\nSeção II — Da responsabilidade do proprietário. Art. 6º O proprietário do veículo será considerado responsável pela infração cometida, respeitado o disposto no § 2º do art. 5º, nas seguintes situações: I - caso não haja identificação do condutor infrator até o término do prazo fixado na NA; II - caso a identificação seja feita em desacordo com o estabelecido no art. 5º; ou III - caso não haja registro de comunicação de venda à época da infração. Art. 7º Ocorrendo a hipótese prevista no art. 6º e sendo o proprietário do veículo pessoa jurídica, será imposta multa, nos termos do § 8º do art. 257 do CTB, expedindo-se a NP ao proprietário do veículo, nos termos de regulamentação específica. Art. 8º No caso de veículo objeto de penhor ou de contrato de arrendamento mercantil, comodato, aluguel ou arrendamento não vinculado ao financiamento do veículo, o possuidor, regularmente constituído e devidamente registrado no órgão ou entidade executivo de trânsito do Estado ou do DF, equipara-se ao proprietário do veículo. Parágrafo único. As notificações somente deverão ser enviadas ao possuidor no caso de contrato com vigência igual ou superior a 180 (cento e oitenta) dias.\n\nSeção III — Da defesa da autuação. Art. 9º Interposta a defesa da autuação, nos termos do § 2º do art. 4º, caberá à autoridade competente apreciá-la, inclusive quanto ao mérito. § 1º Acolhida a defesa da autuação, o AIT será cancelado, seu registro será arquivado e a autoridade de trânsito comunicará o fato ao proprietário do veículo. § 2º Caso a defesa prévia seja indeferida ou não seja apresentada no prazo estabelecido, será aplicada a penalidade e expedida notificação ao proprietário do veículo ou ao infrator, no prazo máximo de 180 (cento e oitenta) dias, contado da data do cometimento da infração, por remessa postal ou por qualquer outro meio tecnológico hábil que assegure a ciência da imposição da penalidade. § 3º Em caso de apresentação da defesa prévia em tempo hábil, o prazo previsto no § 2º será de 360 (trezentos e sessenta) dias."
+      },
+      "explicacao": "**NOTIFICAÇÃO DA AUTUAÇÃO (art. 4º):**\n\n**PRAZO: o órgão autuador expede a NA ao PROPRIETÁRIO em no MÁXIMO 30 DIAS contados da data do COMETIMENTO da infração, depois de verificar a REGULARIDADE e a CONSISTÊNCIA do AIT.** **EXCEÇÃO: o AIT que já vale como NA (art. 3º, § 5º).** **NÃO expedir a NA no prazo = ARQUIVAMENTO DO AIT (§ 1º).** **PRAZO DE DEFESA: a NA traz a data final, que NÃO é inferior a 30 DIAS contados da EXPEDIÇÃO da NA ou da PUBLICAÇÃO por EDITAL (§ 2º).** **Para NA expedidas ANTES de 12/4/2021: NÃO inferior a 15 DIAS (§ 6º).** **Podem defender-se o proprietário, o principal condutor ou o condutor infrator devidamente identificado.** **A autoridade pode usar MEIOS TECNOLÓGICOS para verificar a regularidade (§ 3º); os dados do condutor identificado vão na NA (§ 4º); os órgãos estaduais e do DF devem ATUALIZAR IMEDIATAMENTE a base nacional quando mudam dados do veículo ou do condutor (§ 5º).**\n\n**INDICAÇÃO DO CONDUTOR (art. 5º):** **quando o responsável é o condutor, que NÃO é proprietário nem principal condutor e NÃO foi identificado na hora, o PROPRIETÁRIO ou PRINCIPAL CONDUTOR deve INDICAR o real condutor por FORMULÁRIO, que ACOMPANHA a NA.** **O formulário traz: órgão autuador; NOME, REGISTRO DA HABILITAÇÃO, IDENTIDADE e CPF do condutor; ASSINATURA do PROPRIETÁRIO e do CONDUTOR; PLACA e Nº DO AIT; DATA FINAL; as CONSEQUÊNCIAS da não indicação (CTB, art. 257, §§ 7º e 8º); aviso de que só vale se estiver PREENCHIDO CORRETAMENTE, SEM RASURAS, com ASSINATURAS ORIGINAIS; ENDEREÇO de entrega; responsabilidade PENAL, CÍVEL e ADMINISTRATIVA pela veracidade.**\n\n**SEM A ASSINATURA DO CONDUTOR (§ 1º):** **veículo de ÓRGÃO PÚBLICO: OFÍCIO do representante legal + cópia de documento que comprove a CONDUÇÃO.** **Veículo de OUTRA PESSOA JURÍDICA: cópia de documento com CLÁUSULA DE RESPONSABILIDADE por infrações e prova da POSSE no momento (identificação do veículo, do proprietário e do condutor, cláusula e PERÍODO de posse).**\n\n**CONDUTAS DO ART. 162 (§ 2º):** **dirigir sem habilitação e afins: lavram-se DOIS AIT: ao PROPRIETÁRIO, pelo ART. 163 do CTB (exceto se o condutor for o proprietário), e ao CONDUTOR INDICADO (ou ao proprietário que NÃO indicou no prazo) pelo ART. 162.** **PRAZO DA NA nesse caso (§ 3º): conta do PROTOCOLO do formulário ou do PRAZO FINAL para indicação.** **Condutor ESTRANGEIRO: cópias dos documentos da legislação específica (§ 4º).** **Indicações registradas no RENACH (§ 6º); irregularidade que configure ILÍCITO PENAL: comunicar à autoridade competente (§ 7º); o PRINCIPAL CONDUTOR EQUIPARA-SE ao proprietário (§ 8º).**\n\n**RESPONSABILIDADE DO PROPRIETÁRIO (arts. 6º a 8º):** **o proprietário responde quando: I NÃO há identificação do condutor até o fim do prazo da NA; II a identificação é FEITA EM DESACORDO com o art. 5º; III NÃO há REGISTRO DE COMUNICAÇÃO DE VENDA à época da infração.** **Proprietário PESSOA JURÍDICA: MULTA nos termos do CTB, art. 257, § 8º, com NP (art. 7º).** **POSSUIDOR EQUIPARADO AO PROPRIETÁRIO: veículo em PENHOR, ARRENDAMENTO MERCANTIL, COMODATO, ALUGUEL ou arrendamento sem vínculo com financiamento, desde que o possuidor esteja REGISTRADO no órgão estadual ou do DF; as notificações só vão a ele se o contrato tiver vigência igual ou superior a 180 DIAS (art. 8º).**\n\n**DEFESA DA AUTUAÇÃO (art. 9º):** **a autoridade aprecia a defesa, INCLUSIVE QUANTO AO MÉRITO.** **ACOLHIDA: AIT CANCELADO, registro ARQUIVADO e comunicação ao proprietário.** **INDEFERIDA ou NÃO apresentada no prazo: aplica-se a penalidade e expede-se a notificação em no MÁXIMO 180 DIAS contados do COMETIMENTO, por remessa postal ou meio tecnológico que assegure a ciência.** **Com DEFESA PRÉVIA em tempo hábil: 360 DIAS.**",
+      "resumo": [
+        "A NA ao proprietário é expedida em até 30 dias do cometimento da infração; sem isso, o AIT é arquivado.",
+        "O prazo de defesa na NA não é inferior a 30 dias, contados da expedição ou da publicação por edital (15 dias para NA expedidas antes de 12/4/2021).",
+        "O proprietário ou principal condutor indica o real condutor por formulário que acompanha a NA, com dados do condutor, assinaturas originais e sem rasuras.",
+        "Sem assinatura do condutor: órgão público, ofício e prova da condução; outra pessoa jurídica, cláusula de responsabilidade e prova da posse.",
+        "Condutas do art. 162 do CTB: AIT ao proprietário pelo art. 163 (exceto se for o condutor) e ao condutor indicado pelo art. 162.",
+        "O proprietário responde se não houver identificação no prazo, se a identificação for irregular ou se não houver registro de comunicação de venda.",
+        "Possuidor registrado (penhor, arrendamento, comodato, aluguel) equipara-se ao proprietário; notificações só se o contrato tiver 180 dias ou mais.",
+        "Defesa apreciada inclusive quanto ao mérito; indeferida, a notificação da penalidade sai em até 180 dias (360 com defesa prévia em tempo)."
+      ],
+      "macete": "NA: até 30 DIAS do cometimento · senão ARQUIVA o AIT. Defesa: ≥30 dias (antes de 12/4/21: ≥15). INDICAÇÃO: formulário · sem rasura · assinaturas originais · órgão público = ofício; PJ = cláusula + posse. Art. 162 → AIT ao proprietário (163) + ao condutor (162). PROPRIETÁRIO responde: não indicou · indicou errado · sem comunicação de venda. POSSUIDOR = proprietário (contrato ≥180 dias). NP: 180 dias (360 com defesa prévia).",
+      "pegadinhas": [
+        "Dizer que o prazo para expedir a NA é de 180 dias (180 dias é o prazo da notificação da penalidade; a NA é em 30 dias).",
+        "Dizer que a NA não expedida em 30 dias apenas gera multa para o órgão (gera arquivamento do AIT).",
+        "Dizer que o prazo de defesa é de 15 dias, para qualquer NA (30 dias; 15 dias só para NA expedidas antes de 12/4/2021).",
+        "Dizer que a indicação do condutor vale mesmo com rasura (só vale preenchida corretamente, sem rasuras, com assinaturas originais).",
+        "Dizer que, no veículo de órgão público, basta a assinatura do condutor ou um ofício sem prova da condução (ofício e cópia de documento que comprove a condução).",
+        "Dizer que o proprietário só responde se o condutor não for identificado (também se a identificação for irregular ou se não houver comunicação de venda).",
+        "Dizer que o possuidor com contrato de 90 dias recebe as notificações (só contratos com vigência igual ou superior a 180 dias).",
+        "Dizer que a defesa prévia é analisada só quanto à forma (a autoridade a aprecia inclusive quanto ao mérito).",
+        "Dizer que, na defesa prévia apresentada em tempo, o prazo da NP é de 180 dias (é de 360 dias)."
+      ],
+      "questoes": [
+        {
+          "id": "a49-q028",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O órgão autuador expedirá a NA ao proprietário do veículo no prazo máximo de 60 dias contados da data do cometimento da infração.",
+          "gabarito": "E",
+          "comentario": "Errado. O item trocou “30 dias” por “60 dias”; o correto é “30 dias”. (Res. CONTRAN 918/2022, art. 4º).",
+          "dispositivo": "Res. CONTRAN 918/2022, art. 4º"
+        },
+        {
+          "id": "a49-q029",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "A não expedição da NA no prazo de 15 dias enseja o arquivamento do AIT.",
+          "gabarito": "E",
+          "comentario": "Errado. O item trocou “30 dias” por “15 dias”; o correto é “30 dias”. (Res. CONTRAN 918/2022, art. 4º, § 1º).",
+          "dispositivo": "Res. CONTRAN 918/2022, art. 4º, § 1º"
+        },
+        {
+          "id": "a49-q030",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "A não expedição da NA em 30 dias apenas atrasa o processo, sem arquivar o AIT.",
+          "gabarito": "E",
+          "comentario": "Errado. Se a NA não for expedida em 30 dias da data da infração, o AIT é arquivado (art. 4º, § 1º). Esse prazo tem consequência: a infração não pode mais ser cobrada.",
+          "dispositivo": "Res. CONTRAN 918/2022, art. 4º, § 1º"
+        },
+        {
+          "id": "a49-q031",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O prazo para expedir a NA é de 180 dias contados da data da infração.",
+          "gabarito": "E",
+          "comentario": "O prazo da NA é de 30 dias; 180 dias é o prazo máximo da notificação da penalidade.",
+          "dispositivo": "Res. CONTRAN 918/2022, art. 4º e art. 9º, § 2º"
+        },
+        {
+          "id": "a49-q032",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "A NA traz a data final da defesa, que não será inferior a 90 dias contados da expedição da NA ou da publicação por edital.",
+          "gabarito": "E",
+          "comentario": "Errado. O item trocou “30 dias” por “90 dias”; o correto é “30 dias”. (Res. CONTRAN 918/2022, art. 4º, § 2º).",
+          "dispositivo": "Res. CONTRAN 918/2022, art. 4º, § 2º"
+        },
+        {
+          "id": "a49-q033",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Para as NA expedidas antes de 12 de abril de 2021, o prazo de defesa não será inferior a 45 dias.",
+          "gabarito": "E",
+          "comentario": "Errado. O item trocou “15 dias” por “45 dias”; o correto é “15 dias”. (Res. CONTRAN 918/2022, art. 4º, § 6º).",
+          "dispositivo": "Res. CONTRAN 918/2022, art. 4º, § 6º"
+        },
+        {
+          "id": "a49-q034",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O prazo mínimo de defesa é de 15 dias para todas as NA, inclusive as expedidas hoje.",
+          "gabarito": "E",
+          "comentario": "Hoje é no mínimo 30 dias; 15 dias só valem para NA expedidas antes de 12/4/2021.",
+          "dispositivo": "Res. CONTRAN 918/2022, art. 4º, §§ 2º e 6º"
+        },
+        {
+          "id": "a49-q035",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Os órgãos estaduais e do DF devem atualizar imediatamente a base nacional sempre que houver alteração dos dados cadastrais do veículo e do condutor.",
+          "gabarito": "C",
+          "comentario": "Certo. Art. 4º, § 5º: os órgãos executivos de trânsito dos Estados e do DF devem atualizar imediatamente a base nacional sempre que mudarem os dados cadastrais do veículo ou do condutor. Cadastro velho atrapalha a notificação.",
+          "dispositivo": "Res. CONTRAN 918/2022, art. 4º, § 5º"
+        },
+        {
+          "id": "a49-q036",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Quando o responsável não é o proprietário nem o principal condutor e não foi identificado na hora, o proprietário ou principal condutor deve indicar o real condutor, por formulário que acompanha a NA.",
+          "gabarito": "C",
+          "comentario": "Certo. Art. 5º: se o responsável pela infração não for o proprietário nem o principal condutor e não foi identificado na hora, o proprietário ou o principal condutor deve apontar o real condutor, em formulário que acompanha a NA.",
+          "dispositivo": "Res. CONTRAN 918/2022, art. 5º"
+        },
+        {
+          "id": "a49-q037",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O formulário de identificação do condutor deve ter campos para a assinatura do proprietário e do condutor infrator, a placa do veículo e o número do AIT.",
+          "gabarito": "C",
+          "comentario": "Certo. O art. 5º exige no formulário campos para a assinatura do proprietário e do condutor infrator, placa do veículo e número do AIT, entre outros itens.",
+          "dispositivo": "Res. CONTRAN 918/2022, art. 5º"
+        },
+        {
+          "id": "a49-q038",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "A indicação do condutor só é acatada se o formulário estiver corretamente preenchido, sem rasuras, com assinaturas originais do condutor e do proprietário.",
+          "gabarito": "C",
+          "comentario": "Certo. Art. 5º, VIII: a indicação só produz efeitos se o formulário estiver corretamente preenchido, sem rasuras e com as assinaturas originais do condutor e do proprietário.",
+          "dispositivo": "Res. CONTRAN 918/2022, art. 5º, VIII"
+        },
+        {
+          "id": "a49-q039",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "A indicação do condutor é acatada ainda que o formulário tenha rasuras, desde que o proprietário assine.",
+          "gabarito": "E",
+          "comentario": "Exige formulário sem rasuras e com assinaturas originais do condutor e do proprietário.",
+          "dispositivo": "Res. CONTRAN 918/2022, art. 5º, VIII"
+        },
+        {
+          "id": "a49-q040",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Para veículo de órgão da administração pública, na impossibilidade da assinatura do condutor, anexa-se ofício do representante legal identificando o condutor e cópia de documento que comprove a condução.",
+          "gabarito": "C",
+          "comentario": "Certo. Art. 5º, § 1º, I: se o condutor não puder assinar e o veículo for de órgão da administração pública, anexa-se ofício do representante legal que o identifica, com cópia de documento que comprove a condução no momento da infração.",
+          "dispositivo": "Res. CONTRAN 918/2022, art. 5º, § 1º, I"
+        },
+        {
+          "id": "a49-q041",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Para veículo de outras pessoas jurídicas, na impossibilidade da assinatura do condutor, anexa-se documento com cláusula de responsabilidade por infrações e prova da posse do veículo no momento da infração.",
+          "gabarito": "C",
+          "comentario": "Certo. Art. 5º, § 1º, II: se o veículo for de outra pessoa jurídica e o condutor não puder assinar, anexa-se documento com cláusula de responsabilidade por infrações e que comprove a posse do veículo na hora da infração.",
+          "dispositivo": "Res. CONTRAN 918/2022, art. 5º, § 1º, II"
+        },
+        {
+          "id": "a49-q042",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Nas condutas do art. 162 do CTB, lavra-se AIT ao proprietário por infração ao art. 163, exceto se o condutor for o proprietário, e ao condutor indicado pela infração do art. 162.",
+          "gabarito": "C",
+          "comentario": "Certo. Art. 5º, § 2º: nas condutas do art. 162 do CTB (dirigir sem habilitação), lavra-se AIT ao proprietário pelo art. 163 (entregar a direção a quem não pode), exceto se o condutor era o proprietário, e ao condutor indicado pelo art. 162.",
+          "dispositivo": "Res. CONTRAN 918/2022, art. 5º, § 2º"
+        },
+        {
+          "id": "a49-q043",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Nas condutas do art. 162, o proprietário que não indicar o condutor no prazo responde pela infração do art. 162.",
+          "gabarito": "C",
+          "comentario": "Certo. Art. 5º, § 2º, II: nas condutas do art. 162, o proprietário que não indicar o condutor no prazo responde ele próprio pela infração do art. 162.",
+          "dispositivo": "Res. CONTRAN 918/2022, art. 5º, § 2º, II",
+          "soSimulado": true
+        },
+        {
+          "id": "a49-q044",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O prazo para expedição da NA nesse caso conta do protocolo do formulário de identificação ou do prazo final para indicação.",
+          "gabarito": "C",
+          "comentario": "Certo. Art. 5º, § 3º: no caso do art. 162, o prazo de expedição da NA conta do protocolo do formulário de identificação ou do prazo final para a indicação, e não da data da infração.",
+          "dispositivo": "Res. CONTRAN 918/2022, art. 5º, § 3º",
+          "soSimulado": true
+        },
+        {
+          "id": "a49-q045",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Os órgãos de trânsito registram as indicações de condutor no RENACH.",
+          "gabarito": "C",
+          "comentario": "Certo. Art. 5º, § 6º: os órgãos de trânsito registram no RENACH as indicações de condutor infrator.",
+          "dispositivo": "Res. CONTRAN 918/2022, art. 5º, § 6º",
+          "soSimulado": true
+        },
+        {
+          "id": "a49-q046",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Constatada irregularidade na indicação do condutor capaz de configurar ilícito penal, a autoridade de trânsito deve comunicar o fato à autoridade competente.",
+          "gabarito": "C",
+          "comentario": "Certo. Art. 5º, § 7º: se a indicação do condutor tiver irregularidade capaz de configurar ilícito penal, a autoridade de trânsito comunica o fato à autoridade competente. Informar condutor falso pode ser crime.",
+          "dispositivo": "Res. CONTRAN 918/2022, art. 5º, § 7º",
+          "soSimulado": true
+        },
+        {
+          "id": "a49-q047",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Para fins de indicação do condutor infrator, o principal condutor equipara-se ao proprietário do veículo.",
+          "gabarito": "C",
+          "comentario": "Certo. Art. 5º, § 8º: para indicar o condutor infrator, o principal condutor equivale ao proprietário do veículo. Ele pode fazer a indicação como se fosse o dono.",
+          "dispositivo": "Res. CONTRAN 918/2022, art. 5º, § 8º",
+          "soSimulado": true
+        },
+        {
+          "id": "a49-q048",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O proprietário é considerado responsável pela infração se não houver identificação do condutor até o término do prazo fixado na NA.",
+          "gabarito": "C",
+          "comentario": "Certo. Art. 6º, I: o proprietário é considerado responsável pela infração se o condutor não for identificado até o fim do prazo fixado na NA.",
+          "dispositivo": "Res. CONTRAN 918/2022, art. 6º, I",
+          "soSimulado": true
+        },
+        {
+          "id": "a49-q049",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O proprietário é considerado responsável se a identificação for feita em desacordo com o art. 5º ou se não houver registro de comunicação de venda à época da infração.",
+          "gabarito": "C",
+          "comentario": "Certo. Art. 6º, II e III: o proprietário também responde se a identificação for feita em desacordo com o art. 5º ou se não houver registro de comunicação de venda à época da infração.",
+          "dispositivo": "Res. CONTRAN 918/2022, art. 6º, II e III",
+          "soSimulado": true
+        },
+        {
+          "id": "a49-q050",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O proprietário só é responsável pela infração se o condutor não for identificado; indicação irregular o isenta.",
+          "gabarito": "E",
+          "comentario": "Também responde se a identificação for feita em desacordo com o art. 5º ou se não houver comunicação de venda registrada.",
+          "dispositivo": "Res. CONTRAN 918/2022, art. 6º",
+          "soSimulado": true
+        },
+        {
+          "id": "a49-q051",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Sendo o proprietário pessoa jurídica, será imposta multa nos termos do art. 257, § 8º, do CTB, expedindo-se a NP ao proprietário.",
+          "gabarito": "C",
+          "comentario": "Certo. Art. 7º: sendo o proprietário pessoa jurídica, a multa segue o art. 257, § 8º, do CTB, e a NP é expedida ao proprietário.",
+          "dispositivo": "Res. CONTRAN 918/2022, art. 7º",
+          "soSimulado": true
+        },
+        {
+          "id": "a49-q052",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "No veículo objeto de penhor, arrendamento mercantil, comodato ou aluguel, o possuidor regularmente registrado equipara-se ao proprietário.",
+          "gabarito": "C",
+          "comentario": "Certo. Art. 8º: em veículo objeto de penhor, arrendamento mercantil, comodato ou aluguel, o possuidor regularmente registrado equivale ao proprietário para esses efeitos.",
+          "dispositivo": "Res. CONTRAN 918/2022, art. 8º",
+          "soSimulado": true
+        },
+        {
+          "id": "a49-q053",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "As notificações só são enviadas ao possuidor se o contrato tiver vigência igual ou superior a 360 dias.",
+          "gabarito": "E",
+          "comentario": "Errado. O item trocou “180 dias” por “360 dias”; o correto é “180 dias”. (Res. CONTRAN 918/2022, art. 8º, p. único).",
+          "dispositivo": "Res. CONTRAN 918/2022, art. 8º, p. único",
+          "soSimulado": true
+        },
+        {
+          "id": "a49-q054",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "As notificações são enviadas ao possuidor em qualquer contrato de aluguel, mesmo de poucos dias.",
+          "gabarito": "E",
+          "comentario": "Só no caso de contrato com vigência igual ou superior a 180 dias.",
+          "dispositivo": "Res. CONTRAN 918/2022, art. 8º, p. único",
+          "soSimulado": true
+        },
+        {
+          "id": "a49-q055",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Interposta a defesa da autuação, cabe à autoridade apreciá-la inclusive quanto ao mérito.",
+          "gabarito": "C",
+          "comentario": "Certo. Art. 9º: apresentada a defesa da autuação, a autoridade a aprecia inclusive quanto ao mérito, e não só quanto à forma.",
+          "dispositivo": "Res. CONTRAN 918/2022, art. 9º",
+          "soSimulado": true
+        },
+        {
+          "id": "a49-q056",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Acolhida a defesa, o AIT é cancelado, seu registro é arquivado e o proprietário é comunicado.",
+          "gabarito": "C",
+          "comentario": "Certo. Art. 9º, § 1º: acolhida a defesa, o AIT é cancelado, o registro é arquivado e o proprietário é comunicado.",
+          "dispositivo": "Res. CONTRAN 918/2022, art. 9º, § 1º",
+          "soSimulado": true
+        },
+        {
+          "id": "a49-q057",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Indeferida a defesa prévia ou não apresentada no prazo, aplica-se a penalidade e expede-se a notificação em até 360 dias contados do cometimento da infração.",
+          "gabarito": "E",
+          "comentario": "Errado. O item trocou “180 dias” por “360 dias”; o correto é “180 dias”. (Res. CONTRAN 918/2022, art. 9º, § 2º).",
+          "dispositivo": "Res. CONTRAN 918/2022, art. 9º, § 2º",
+          "soSimulado": true
+        },
+        {
+          "id": "a49-q058",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Em caso de defesa prévia apresentada em tempo hábil, o prazo para a notificação da penalidade é de 720 dias.",
+          "gabarito": "E",
+          "comentario": "Errado. O item trocou “360 dias” por “720 dias”; o correto é “360 dias”. (Res. CONTRAN 918/2022, art. 9º, § 3º).",
+          "dispositivo": "Res. CONTRAN 918/2022, art. 9º, § 3º",
+          "soSimulado": true
+        },
+        {
+          "id": "a49-q059",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Em caso de defesa prévia apresentada em tempo hábil, o prazo para a notificação da penalidade é de 180 dias, como sem defesa.",
+          "gabarito": "E",
+          "comentario": "Errado. Com defesa prévia apresentada em tempo hábil, o prazo para a notificação da penalidade é de 360 dias (art. 9º, § 3º). Sem defesa são 180 dias.",
+          "dispositivo": "Res. CONTRAN 918/2022, art. 9º, § 3º",
+          "soSimulado": true
+        },
+        {
+          "id": "a49-q060",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O órgão autuador expedirá a NA ao proprietário no prazo máximo de 60 dias contados do cometimento da infração.",
+          "gabarito": "E",
+          "comentario": "Errado. O prazo máximo para expedir a NA ao proprietário é de 30 dias, contados do cometimento da infração (art. 4º), e não de 60.",
+          "dispositivo": "Res. CONTRAN 918/2022, art. 4º",
+          "soSimulado": true
+        },
+        {
+          "id": "a49-q061",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O prazo de defesa da NA conta-se da data do cometimento da infração.",
+          "gabarito": "E",
+          "comentario": "O prazo, não inferior a 30 dias, conta da expedição da NA ou da publicação por edital.",
+          "dispositivo": "Res. CONTRAN 918/2022, art. 4º, § 2º",
+          "soSimulado": true
+        },
+        {
+          "id": "a49-q062",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Para veículo de pessoa jurídica privada, na impossibilidade da assinatura do condutor, basta um ofício do representante legal, sem outro documento.",
+          "gabarito": "E",
+          "comentario": "Exige cópia de documento com cláusula de responsabilidade por infrações e prova da posse do veículo; o ofício é a regra do veículo de órgão público.",
+          "dispositivo": "Res. CONTRAN 918/2022, art. 5º, § 1º",
+          "soSimulado": true
+        },
+        {
+          "id": "a49-q063",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Nas condutas do art. 162, o AIT ao proprietário por infração ao art. 163 é lavrado inclusive quando o condutor é o próprio proprietário.",
+          "gabarito": "E",
+          "comentario": "Errado. O AIT ao proprietário pelo art. 163 não é lavrado quando o condutor é o próprio proprietário (art. 5º, § 2º, I). Entregar a direção a quem não pode pressupõe duas pessoas diferentes.",
+          "dispositivo": "Res. CONTRAN 918/2022, art. 5º, § 2º, I",
+          "soSimulado": true
+        },
+        {
+          "id": "a49-q064",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Para fins de indicação do condutor infrator, o principal condutor não se equipara ao proprietário do veículo.",
+          "gabarito": "E",
+          "comentario": "Errado. Para indicar o condutor infrator, o principal condutor se equipara ao proprietário (art. 5º, § 8º).",
+          "dispositivo": "Res. CONTRAN 918/2022, art. 5º, § 8º",
+          "soSimulado": true
+        },
+        {
+          "id": "a49-q065",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "A autoridade aprecia a defesa da autuação apenas quanto à forma, sem examinar o mérito.",
+          "gabarito": "E",
+          "comentario": "Errado. A autoridade aprecia a defesa inclusive quanto ao mérito (art. 9º), e não apenas quanto à forma.",
+          "dispositivo": "Res. CONTRAN 918/2022, art. 9º",
+          "soSimulado": true
+        }
+      ]
+    },
+    {
+      "id": "a49-b3",
+      "titulo": "Advertência por escrito, notificação da penalidade de multa e notificação por edital (arts. 10 a 14)",
+      "incidencia": "alta",
+      "lei": {
+        "artigo": "Res. CONTRAN 918/2022, arts. 10 a 14; CTB, arts. 267, 282, 284",
+        "texto": "Capítulo III — Da penalidade de advertência por escrito. Art. 10. Em se tratando de infrações de natureza leve ou média, a autoridade de trânsito deverá aplicar a penalidade de advertência por escrito, nos termos do art. 267 do CTB, na qual deverão constar os dados mínimos definidos no art. 280 do CTB e em regulamentação específica. § 1º A aplicação da penalidade de advertência por escrito deverá ser registrada no prontuário do infrator depois de encerrada a instância administrativa de julgamento de infrações e penalidades. § 2º O órgão máximo executivo de trânsito da União deverá disponibilizar transação específica para registro da penalidade de advertência por escrito no RENACH e no RENAVAM, bem como acesso às informações contidas no prontuário dos condutores e veículos para consulta dos órgãos e entidades do SNT. § 3º A penalidade de advertência por escrito deverá ser enviada ao infrator, no endereço constante em seu prontuário ou por sistema de notificação eletrônica, se disponível. § 4º A aplicação da penalidade de advertência por escrito não implicará em registro de pontuação no prontuário do infrator. § 5º A notificação devolvida por desatualização do endereço do infrator junto ao órgão ou entidade executivo de trânsito responsável pelo seu prontuário será considerada válida para todos os efeitos. § 6º Na hipótese de notificação por meio eletrônico, se disponível, o proprietário ou o condutor autuado será considerado notificado 30 (trinta) dias após a inclusão da informação no sistema eletrônico. § 7º Os órgãos e entidades executivos de trânsito dos Estados e do DF deverão registrar e atualizar os registros de infrações e os dados dos condutores nas bases de informações do órgão máximo executivo de trânsito da União. § 8º É nula a penalidade de multa aplicada quando o infrator se enquadrar nos requisitos estabelecidos no art. 267 do CTB.\n\nArt. 11. Para as infrações cometidas antes de 12 de abril de 2021, a penalidade de advertência por escrito poderá ser imposta à infração de natureza leve ou média, passível de ser punida com multa, não sendo reincidente o infrator, na mesma infração, nos últimos 12 (doze) meses, quando, considerando o prontuário do infrator, a autoridade entender esta providência como mais educativa. § 1º Até a data do término do prazo para a apresentação da defesa da autuação, o proprietário do veículo, ou o condutor infrator devidamente identificado, poderá requerer à autoridade de trânsito a aplicação da penalidade de advertência por escrito de que trata o caput. § 2º Não cabe recurso à JARI da decisão da autoridade que aplicar a penalidade de advertência por escrito solicitada com base no § 1º, exceto se essa solicitação for concomitante à apresentação de defesa da autuação. § 3º Para fins de análise da reincidência, deverá ser considerada apenas a infração referente à qual foi encerrada a instância administrativa. § 4º Caso a autoridade de trânsito não entenda como medida mais educativa a aplicação da advertência por escrito, aplicará a penalidade de multa. §§ 5º a 7º (transação específica no RENACH e RENAVAM, documento do prontuário e aplicação por solicitação da parte até a disponibilização das providências).\n\nCapítulo IV — Da notificação da penalidade de multa. Art. 12. A NP de multa deverá conter: I - os dados mínimos definidos no art. 280 do CTB e em regulamentação específica; II - a comunicação do não acolhimento da defesa da autuação ou da solicitação de aplicação da penalidade de advertência por escrito; III - o valor da multa e a informação quanto ao desconto previsto no art. 284 do CTB; IV - a data do término para apresentação de recurso, que será a mesma data para pagamento da multa, conforme §§ 4º e 5º do art. 282 do CTB; V - campo para a autenticação eletrônica, regulamentado pelo órgão máximo executivo de trânsito da União; e VI - instruções para apresentação de recurso, nos termos dos arts. 286 e 287 do CTB. Parágrafo único. O órgão autuador deverá utilizar documento próprio para arrecadação de multa que contenha as características estabelecidas pelo órgão máximo executivo de trânsito da União. Art. 13. Até a data de vencimento expressa na NP de multa ou enquanto permanecer o efeito suspensivo sobre o AIT, não incidirá qualquer restrição, inclusive para fins de licenciamento e transferência, nos arquivos do órgão ou entidade executivo de trânsito responsável pelo registro do veículo.\n\nCapítulo V — Da notificação por edital. Art. 14. Esgotadas as tentativas para notificar o infrator ou o proprietário do veículo por meio postal ou pessoal, as notificações de que trata esta Resolução serão realizadas por edital publicado em diário oficial, na forma da lei, respeitados o disposto no § 1º do art. 282 do CTB e os prazos prescricionais previstos na Lei nº 9.873/1999. § 1º Os editais, de acordo com sua natureza, deverão conter, no mínimo: I - edital da NA: a) cabeçalho com identificação do órgão autuador e do tipo de notificação; b) instruções e prazo para apresentação de defesa da autuação; e c) lista com a placa do veículo, número do AIT, data da infração e código da infração com desdobramento; II - edital da NP de advertência por escrito: a) cabeçalho; b) instruções e prazo para interposição de recurso; e c) lista com placa, número do AIT, data da infração, código da infração com desdobramento e número de registro do documento de habilitação do infrator; III - edital da NP de multa: a) cabeçalho; b) instruções e prazo para interposição de recurso e pagamento; e c) lista com placa, número do AIT, data da infração, código da infração com desdobramento e valor da multa. § 2º É facultado ao órgão autuador publicar extrato resumido de edital no Diário Oficial, com as informações das alíneas \"a\" e \"b\", sendo obrigatória a publicação da íntegra do edital no seu sítio eletrônico na Internet. § 3º As publicações serão válidas para todos os efeitos, não isentando o órgão autuador de disponibilizar as informações das notificações, quando solicitado. § 4º As notificações enviadas eletronicamente dispensam a publicação por edital."
+      },
+      "explicacao": "**ADVERTÊNCIA POR ESCRITO (arts. 10 e 11):**\n\n**REGRA ATUAL (art. 10): infração LEVE ou MÉDIA: a autoridade DEVE aplicar a advertência por escrito (CTB, art. 267), com os dados mínimos do art. 280.** **Registrada no PRONTUÁRIO só DEPOIS de encerrada a instância administrativa (§ 1º); transação específica no RENACH e no RENAVAM (§ 2º); enviada ao endereço do PRONTUÁRIO ou por notificação ELETRÔNICA (§ 3º); NÃO gera PONTOS (§ 4º).** **Notificação DEVOLVIDA por endereço desatualizado: VÁLIDA (§ 5º).** **Notificação ELETRÔNICA: considera-se notificado 30 DIAS depois da INCLUSÃO no sistema (§ 6º).** **É NULA a MULTA aplicada quando o infrator se enquadra nos requisitos do art. 267 do CTB (§ 8º).**\n\n**REGRA ANTERIOR A 12/4/2021 (art. 11):** **a advertência PODIA ser imposta à infração leve ou média passível de multa, se o infrator NÃO fosse REINCIDENTE na MESMA infração nos ÚLTIMOS 12 MESES e a autoridade entendesse mais EDUCATIVO.** **O proprietário ou condutor identificado podia REQUERER a advertência ATÉ o fim do prazo de defesa (§ 1º).** **NÃO cabe recurso à JARI da decisão que aplicar a advertência solicitada, EXCETO se o pedido foi junto com a defesa (§ 2º).** **Para a reincidência conta só a infração com instância JÁ ENCERRADA (§ 3º); se não for educativo, aplica-se a MULTA (§ 4º).**\n\n**NOTIFICAÇÃO DA PENALIDADE DE MULTA (art. 12), SEIS ITENS:** **I dados do art. 280; II comunicação do NÃO ACOLHIMENTO da defesa (ou do pedido de advertência); III VALOR da multa e o DESCONTO do art. 284; IV DATA FINAL DO RECURSO, que é a MESMA data do PAGAMENTO (CTB, art. 282, §§ 4º e 5º); V campo de AUTENTICAÇÃO ELETRÔNICA; VI instruções do RECURSO (CTB, arts. 286 e 287).** **Documento próprio de arrecadação com as características do órgão máximo da União (parágrafo único).**\n\n**SEM RESTRIÇÃO (art. 13):** **ATÉ o vencimento da NP ou ENQUANTO houver EFEITO SUSPENSIVO sobre o AIT, NÃO incide restrição nos arquivos do órgão de registro do veículo, INCLUSIVE para LICENCIAMENTO e TRANSFERÊNCIA.**\n\n**EDITAL (art. 14):** **só ESGOTADAS as tentativas por POSTAL ou PESSOAL; publicado em DIÁRIO OFICIAL; respeita o CTB, art. 282, § 1º, e os prazos da Lei 9.873/1999.** **EDITAL DA NA: cabeçalho, instruções e prazo de DEFESA, lista (PLACA, Nº DO AIT, DATA, CÓDIGO da infração).** **EDITAL DA NP DE ADVERTÊNCIA: cabeçalho, instruções e prazo de RECURSO, lista com os mesmos dados MAIS o REGISTRO DA HABILITAÇÃO do infrator.** **EDITAL DA NP DE MULTA: cabeçalho, instruções e prazo de RECURSO e PAGAMENTO, lista com PLACA, AIT, DATA, CÓDIGO e VALOR da multa.** **Pode publicar EXTRATO resumido no Diário Oficial; a ÍNTEGRA no SÍTIO ELETRÔNICO é OBRIGATÓRIA (§ 2º).** **Notificação ENVIADA ELETRONICAMENTE dispensa edital (§ 4º).**",
+      "resumo": [
+        "Hoje, infração leve ou média leva advertência por escrito nos termos do art. 267 do CTB; ela é registrada após encerrada a instância, não gera pontos e a multa aplicada em desacordo é nula.",
+        "Notificação eletrônica: considera-se notificado 30 dias após a inclusão no sistema; notificação devolvida por endereço desatualizado é válida.",
+        "Antes de 12/4/2021, a advertência dependia de não reincidência em 12 meses e do juízo de ser mais educativa, e podia ser requerida até o fim do prazo de defesa.",
+        "A NP de multa traz dados do art. 280, não acolhimento da defesa, valor e desconto, data do recurso igual à do pagamento, autenticação eletrônica e instruções de recurso.",
+        "Até o vencimento da NP ou enquanto houver efeito suspensivo, não há restrição, nem para licenciamento ou transferência.",
+        "O edital só é usado depois de esgotadas as tentativas postal e pessoal; é publicado em diário oficial e, na íntegra, no sítio eletrônico do órgão.",
+        "Edital da NA: prazo de defesa; edital da NP de advertência: recurso e registro da habilitação; edital da NP de multa: recurso, pagamento e valor.",
+        "Notificação enviada eletronicamente dispensa edital."
+      ],
+      "macete": "ADVERTÊNCIA: leve/média · art. 267 CTB · sem PONTOS · registrada após fim da instância · multa em desacordo = NULA · eletrônica: 30 DIAS após inclusão. Antes de 12/4/21: não reincidente 12 meses + educativa + requerer até o fim da defesa. NP: valor+desconto · recurso = pagamento (mesma data) · autenticação eletrônica. Sem restrição até vencer ou com efeito suspensivo. EDITAL: só depois de postal/pessoal · íntegra no SÍTIO · eletrônica dispensa.",
+      "pegadinhas": [
+        "Dizer que a advertência por escrito gera pontos (não implica registro de pontuação).",
+        "Dizer que a advertência é aplicada só quando a autoridade acha educativa (hoje a autoridade deve aplicá-la às infrações leves ou médias, nos termos do art. 267; o juízo de ser educativo era da regra anterior a 12/4/2021).",
+        "Dizer que a notificação devolvida por endereço desatualizado é inválida (é válida para todos os efeitos).",
+        "Dizer que a notificação eletrônica vale no mesmo dia da inclusão (30 dias após a inclusão).",
+        "Dizer que a data do recurso e a do pagamento da NP são diferentes (é a mesma data).",
+        "Dizer que, antes do vencimento da NP, o veículo já fica com restrição para licenciamento (não incide restrição até o vencimento ou enquanto houver efeito suspensivo).",
+        "Dizer que o edital pode ser usado sem tentar o envio postal (só depois de esgotadas as tentativas postal e pessoal).",
+        "Dizer que basta o extrato no Diário Oficial (é obrigatória a íntegra no sítio eletrônico).",
+        "Dizer que o edital é obrigatório mesmo para notificação eletrônica (a notificação enviada eletronicamente dispensa edital)."
+      ],
+      "questoes": [
+        {
+          "id": "a49-q066",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Em se tratando de infrações de natureza leve ou média, a autoridade de trânsito deve aplicar a penalidade de advertência por escrito, nos termos do art. 267 do CTB.",
+          "gabarito": "C",
+          "comentario": "Certo. Art. 10: nas infrações leves ou médias, a autoridade deve aplicar a advertência por escrito, nos termos do art. 267 do CTB, com os dados mínimos do art. 280. As infrações graves e gravíssimas ficam de fora.",
+          "dispositivo": "Res. CONTRAN 918/2022, art. 10"
+        },
+        {
+          "id": "a49-q067",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "A advertência por escrito é registrada no prontuário do infrator depois de encerrada a instância administrativa de julgamento.",
+          "gabarito": "C",
+          "comentario": "Certo. Art. 10, § 1º: a advertência por escrito só é registrada no prontuário depois de encerrada a instância administrativa de julgamento.",
+          "dispositivo": "Res. CONTRAN 918/2022, art. 10, § 1º"
+        },
+        {
+          "id": "a49-q068",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "A advertência por escrito é enviada ao infrator no endereço constante em seu prontuário ou por sistema de notificação eletrônica, se disponível.",
+          "gabarito": "C",
+          "comentario": "Certo. Art. 10, § 3º: a advertência vai ao infrator no endereço do prontuário ou pelo sistema de notificação eletrônica, se houver.",
+          "dispositivo": "Res. CONTRAN 918/2022, art. 10, § 3º"
+        },
+        {
+          "id": "a49-q069",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "A aplicação da advertência por escrito implica o registro de pontuação no prontuário do infrator.",
+          "gabarito": "E",
+          "comentario": "Errado. A advertência por escrito não gera pontuação no prontuário (art. 10, § 4º). Essa é uma vantagem em relação à multa, que pontua.",
+          "dispositivo": "Res. CONTRAN 918/2022, art. 10, § 4º"
+        },
+        {
+          "id": "a49-q070",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "A notificação devolvida por desatualização do endereço no órgão responsável pelo prontuário é considerada válida para todos os efeitos.",
+          "gabarito": "C",
+          "comentario": "Certo. Art. 10, § 5º: a notificação devolvida por endereço desatualizado no órgão do prontuário é válida para todos os efeitos. Cabe ao condutor manter o endereço atualizado.",
+          "dispositivo": "Res. CONTRAN 918/2022, art. 10, § 5º"
+        },
+        {
+          "id": "a49-q071",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Na notificação eletrônica, o proprietário ou condutor é considerado notificado 60 dias após a inclusão da informação no sistema.",
+          "gabarito": "E",
+          "comentario": "Errado. O item trocou “30 dias” por “60 dias”; o correto é “30 dias”. (Res. CONTRAN 918/2022, art. 10, § 6º).",
+          "dispositivo": "Res. CONTRAN 918/2022, art. 10, § 6º"
+        },
+        {
+          "id": "a49-q072",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Na notificação eletrônica, o infrator é considerado notificado no mesmo dia da inclusão da informação no sistema.",
+          "gabarito": "E",
+          "comentario": "Errado. Na notificação eletrônica, o infrator é considerado notificado 30 dias após a inclusão da informação no sistema (art. 10, § 6º), e não no mesmo dia.",
+          "dispositivo": "Res. CONTRAN 918/2022, art. 10, § 6º"
+        },
+        {
+          "id": "a49-q073",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "É nula a penalidade de multa aplicada quando o infrator se enquadrar nos requisitos do art. 267 do CTB.",
+          "gabarito": "C",
+          "comentario": "Certo. Art. 10, § 8º: é nula a multa aplicada a infrator que se enquadre nos requisitos do art. 267 do CTB. Se o caso era de advertência, a multa não vale.",
+          "dispositivo": "Res. CONTRAN 918/2022, art. 10, § 8º"
+        },
+        {
+          "id": "a49-q074",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Para infrações cometidas antes de 12 de abril de 2021, a advertência podia ser imposta quando o infrator não fosse reincidente, na mesma infração, nos últimos 6 meses, e a autoridade entendesse a providência como mais educativa.",
+          "gabarito": "E",
+          "comentario": "Errado. O item trocou “12 meses” por “6 meses”; o correto é “12 meses”. (Res. CONTRAN 918/2022, art. 11).",
+          "dispositivo": "Res. CONTRAN 918/2022, art. 11"
+        },
+        {
+          "id": "a49-q075",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Para as infrações anteriores a 12 de abril de 2021, o proprietário ou condutor identificado podia requerer a advertência até a data do término do prazo de defesa.",
+          "gabarito": "C",
+          "comentario": "Certo. Art. 11, § 1º: para infrações anteriores a 12 de abril de 2021, o proprietário ou condutor identificado podia pedir a advertência até a data final do prazo de defesa.",
+          "dispositivo": "Res. CONTRAN 918/2022, art. 11, § 1º"
+        },
+        {
+          "id": "a49-q076",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Da decisão que aplicar a advertência solicitada com base no art. 11, § 1º, não cabe recurso à CETRAN, exceto se a solicitação for concomitante à defesa da autuação.",
+          "gabarito": "E",
+          "comentario": "Errado. O item trocou “JARI” por “CETRAN”; o correto é “JARI”. (Res. CONTRAN 918/2022, art. 11, § 2º).",
+          "dispositivo": "Res. CONTRAN 918/2022, art. 11, § 2º"
+        },
+        {
+          "id": "a49-q077",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Para a análise da reincidência da regra anterior, considera-se apenas a infração cuja instância administrativa foi encerrada.",
+          "gabarito": "C",
+          "comentario": "Certo. Art. 11, § 3º: na análise de reincidência para a advertência, conta apenas a infração cuja instância administrativa já terminou. Infração ainda em discussão não torna o condutor reincidente.",
+          "dispositivo": "Res. CONTRAN 918/2022, art. 11, § 3º"
+        },
+        {
+          "id": "a49-q078",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Se a autoridade não entender a advertência como medida mais educativa, aplicará a penalidade de multa.",
+          "gabarito": "C",
+          "comentario": "Certo. Art. 11, § 4º: se a autoridade entender que a advertência não é a medida mais educativa, aplica a multa.",
+          "dispositivo": "Res. CONTRAN 918/2022, art. 11, § 4º"
+        },
+        {
+          "id": "a49-q079",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "A advertência por escrito é obrigatória, nos termos da Resolução, apenas depois que o infrator a requerer em defesa.",
+          "gabarito": "E",
+          "comentario": "Hoje a autoridade deve aplicá-la às infrações leves ou médias, nos termos do art. 267 do CTB; a lógica de requerimento é da regra anterior a 12/4/2021.",
+          "dispositivo": "Res. CONTRAN 918/2022, arts. 10 e 11"
+        },
+        {
+          "id": "a49-q080",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "A NP de multa deve conter os dados mínimos do art. 280 do CTB, o valor da multa e a informação do desconto do art. 284.",
+          "gabarito": "C",
+          "comentario": "Certo. Art. 12, I e III: a NP de multa traz os dados mínimos do art. 280 do CTB, o valor da multa e a informação sobre o desconto do art. 284.",
+          "dispositivo": "Res. CONTRAN 918/2022, art. 12, I e III"
+        },
+        {
+          "id": "a49-q081",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "A NP de multa deve comunicar o não acolhimento da defesa da autuação ou da solicitação de advertência por escrito.",
+          "gabarito": "C",
+          "comentario": "Certo. Art. 12, II: a NP de multa comunica que a defesa da autuação, ou o pedido de advertência por escrito, não foi acolhido.",
+          "dispositivo": "Res. CONTRAN 918/2022, art. 12, II",
+          "soSimulado": true
+        },
+        {
+          "id": "a49-q082",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "A data do término para apresentação de recurso, na NP de multa, é a mesma data para pagamento da multa.",
+          "gabarito": "C",
+          "comentario": "Certo. Art. 12, IV: a data final para recorrer é a mesma data de pagamento da multa na NP. O condutor decide se paga ou recorre dentro do mesmo prazo.",
+          "dispositivo": "Res. CONTRAN 918/2022, art. 12, IV",
+          "soSimulado": true
+        },
+        {
+          "id": "a49-q083",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Na NP de multa, o prazo de pagamento termina antes do prazo para recorrer.",
+          "gabarito": "E",
+          "comentario": "Errado. Na NP de multa, o fim do prazo de recurso coincide com a data de pagamento (art. 12, IV). O pagamento não termina antes.",
+          "dispositivo": "Res. CONTRAN 918/2022, art. 12, IV",
+          "soSimulado": true
+        },
+        {
+          "id": "a49-q084",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "A NP de multa deve ter campo para autenticação eletrônica e instruções para apresentação de recurso, conforme os arts. 286 e 287 do CTB.",
+          "gabarito": "C",
+          "comentario": "Certo. Art. 12, V e VI: a NP traz campo para autenticação eletrônica e instruções para recorrer, conforme os arts. 286 e 287 do CTB.",
+          "dispositivo": "Res. CONTRAN 918/2022, art. 12, V e VI",
+          "soSimulado": true
+        },
+        {
+          "id": "a49-q085",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Até a data de vencimento da NP ou enquanto permanecer o efeito suspensivo sobre o AIT, não incide restrição, inclusive para licenciamento e transferência.",
+          "gabarito": "C",
+          "comentario": "Certo. Art. 13: até a data de vencimento da NP, ou enquanto durar o efeito suspensivo sobre o AIT, não incide restrição, inclusive para licenciamento e transferência do veículo.",
+          "dispositivo": "Res. CONTRAN 918/2022, art. 13",
+          "soSimulado": true
+        },
+        {
+          "id": "a49-q086",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Emitida a NP de multa, o veículo fica impedido de licenciamento e transferência mesmo antes do vencimento.",
+          "gabarito": "E",
+          "comentario": "Até o vencimento da NP ou enquanto houver efeito suspensivo, não incide restrição.",
+          "dispositivo": "Res. CONTRAN 918/2022, art. 13",
+          "soSimulado": true
+        },
+        {
+          "id": "a49-q087",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Esgotadas as tentativas de notificar por meio postal ou pessoal, as notificações são feitas por edital publicado em diário oficial.",
+          "gabarito": "C",
+          "comentario": "Certo. Art. 14: só depois de esgotadas as tentativas de notificar por via postal ou pessoal as notificações são feitas por edital, publicado em diário oficial.",
+          "dispositivo": "Res. CONTRAN 918/2022, art. 14",
+          "soSimulado": true
+        },
+        {
+          "id": "a49-q088",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O edital da NA deve conter cabeçalho, instruções e prazo para apresentação de defesa e lista com placa, número do AIT, data e código da infração.",
+          "gabarito": "C",
+          "comentario": "Certo. Art. 14, § 1º, I: o edital da NA traz cabeçalho, instruções e prazo para apresentar defesa, e uma lista com placa, número do AIT, data e código da infração.",
+          "dispositivo": "Res. CONTRAN 918/2022, art. 14, § 1º, I",
+          "soSimulado": true
+        },
+        {
+          "id": "a49-q089",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O edital da NP de advertência por escrito traz também o número de registro do documento de habilitação do infrator.",
+          "gabarito": "C",
+          "comentario": "Certo. Art. 14, § 1º, II, c: o edital da NP de advertência por escrito inclui, na lista, o número de registro do documento de habilitação do infrator.",
+          "dispositivo": "Res. CONTRAN 918/2022, art. 14, § 1º, II",
+          "soSimulado": true
+        },
+        {
+          "id": "a49-q090",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O edital da NP de multa traz instruções e prazo de recurso e pagamento e a lista com o valor da multa.",
+          "gabarito": "C",
+          "comentario": "Certo. Art. 14, § 1º, III: o edital da NP de multa traz instruções e prazo para recurso e pagamento, e a lista com o valor da multa.",
+          "dispositivo": "Res. CONTRAN 918/2022, art. 14, § 1º, III",
+          "soSimulado": true
+        },
+        {
+          "id": "a49-q091",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O órgão autuador pode publicar apenas o extrato resumido do edital no Diário Oficial, mas deve publicar a íntegra no seu sítio eletrônico.",
+          "gabarito": "C",
+          "comentario": "Certo. Art. 14, § 2º: o Diário Oficial recebe só o extrato resumido do edital, mas a íntegra deve estar no sítio eletrônico do órgão autuador.",
+          "dispositivo": "Res. CONTRAN 918/2022, art. 14, § 2º",
+          "soSimulado": true
+        },
+        {
+          "id": "a49-q092",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Basta publicar o extrato do edital no Diário Oficial, sendo facultativa a publicação da íntegra na internet.",
+          "gabarito": "E",
+          "comentario": "É obrigatória a publicação da íntegra no sítio eletrônico do órgão autuador.",
+          "dispositivo": "Res. CONTRAN 918/2022, art. 14, § 2º",
+          "soSimulado": true
+        },
+        {
+          "id": "a49-q093",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "As notificações enviadas eletronicamente dispensam a publicação por edital.",
+          "gabarito": "C",
+          "comentario": "Certo. Art. 14, § 4º: as notificações enviadas eletronicamente dispensam a publicação por edital.",
+          "dispositivo": "Res. CONTRAN 918/2022, art. 14, § 4º",
+          "soSimulado": true
+        },
+        {
+          "id": "a49-q094",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "A advertência por escrito é registrada no prontuário do infrator logo após a lavratura do AIT, antes de encerrada a instância administrativa.",
+          "gabarito": "E",
+          "comentario": "O registro ocorre depois de encerrada a instância administrativa de julgamento.",
+          "dispositivo": "Res. CONTRAN 918/2022, art. 10, § 1º",
+          "soSimulado": true
+        },
+        {
+          "id": "a49-q095",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "A regra de advertência por escrito do art. 10 alcança as infrações de natureza grave.",
+          "gabarito": "E",
+          "comentario": "Errado. A advertência por escrito do art. 10 alcança infrações leves ou médias, e não as graves.",
+          "dispositivo": "Res. CONTRAN 918/2022, art. 10",
+          "soSimulado": true
+        },
+        {
+          "id": "a49-q096",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "A notificação devolvida por desatualização do endereço do infrator no órgão do prontuário é nula.",
+          "gabarito": "E",
+          "comentario": "Errado. A notificação devolvida por endereço desatualizado no órgão do prontuário é válida para todos os efeitos (art. 10, § 5º), e não nula.",
+          "dispositivo": "Res. CONTRAN 918/2022, art. 10, § 5º",
+          "soSimulado": true
+        },
+        {
+          "id": "a49-q097",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "A NP de multa dispensa a informação sobre o desconto previsto no art. 284 do CTB.",
+          "gabarito": "E",
+          "comentario": "A NP deve conter o valor da multa e a informação do desconto do art. 284.",
+          "dispositivo": "Res. CONTRAN 918/2022, art. 12, III",
+          "soSimulado": true
+        },
+        {
+          "id": "a49-q098",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O edital pode ser usado desde logo, sem que se tente antes a notificação por meio postal ou pessoal.",
+          "gabarito": "E",
+          "comentario": "Errado. O edital só vale depois de esgotadas as tentativas de notificar por meio postal ou pessoal (art. 14). Ele é a última opção.",
+          "dispositivo": "Res. CONTRAN 918/2022, art. 14",
+          "soSimulado": true
+        },
+        {
+          "id": "a49-q099",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O edital da NA traz as instruções e o prazo para interposição de recurso.",
+          "gabarito": "E",
+          "comentario": "O edital da NA traz o prazo para a apresentação de defesa da autuação; o recurso é do edital da NP.",
+          "dispositivo": "Res. CONTRAN 918/2022, art. 14, § 1º, I",
+          "soSimulado": true
+        }
+      ]
+    },
+    {
+      "id": "a49-b4",
+      "titulo": "Recursos, valor da multa (20% e 40% de desconto, juros e SELIC), arrecadação, FUNSET, cartão e disposições finais (arts. 15 a 40)",
+      "incidencia": "alta",
+      "lei": {
+        "artigo": "Res. CONTRAN 918/2022, arts. 15 a 40 (texto compilado, com a Res. 991/2023); CTB, arts. 284, 285 a 290 e 320",
+        "texto": "Capítulo VI — Dos recursos administrativos. Art. 15. Aplicadas as penalidades de que trata esta Resolução, caberá recurso em primeira instância na forma dos artigos 285, 286 e 287 do CTB, que serão julgados pelas JARI que funcionam junto ao órgão autuador, respeitado o disposto no § 2º do art. 11. Art. 16. Das decisões da JARI caberá recurso em segunda instância na forma dos arts. 288 e 289 do CTB. Art. 17. O recorrente deverá ser informado das decisões dos recursos de que tratam os arts. 15 e 16. Parágrafo único. No caso de deferimento do recurso de que trata o art. 15, o recorrente deverá ser informado se a autoridade recorrer da decisão. Art. 18. Somente depois de esgotados os recursos de que tratam os arts. 15 e 16, as penalidades aplicadas poderão ser cadastradas no RENACH.\n\nCapítulo VII — Do valor para pagamento da multa. Art. 19. Sujeitam-se ao disposto no § 4º do art. 284 do CTB apenas os autos de infrações lavrados a partir de 1º de novembro de 2016. Art. 20. Para pagamento da multa até a data de vencimento indicada na NP, será cobrado o valor equivalente a 80% (oitenta por cento) do valor original da multa, conforme caput do art. 284 do CTB: valor original x 0,80 = valor a pagar. Art. 21. Quando o infrator optar pelo recebimento da NP pelo sistema de notificação eletrônica e opte por não apresentar defesa prévia nem recurso, reconhecendo o cometimento da infração, conforme previsto no § 1º do art. 284 do CTB, poderá efetuar o pagamento da multa pelo valor equivalente a 60% (sessenta por cento) do seu valor original, em qualquer fase do processo, até o vencimento da multa: valor original x 0,60 = valor a pagar. Art. 22. Para quitação da multa no período compreendido entre a data imediata após o vencimento e o último dia do mês seguinte ao do vencimento, será cobrado o valor original da multa acrescido de juros relativos ao mês de pagamento, no percentual de 1% (um por cento): valor original x 1,01 = valor corrigido a pagar.\n\nArt. 23. Para quitação da multa após o mês subsequente ao do vencimento, será cobrado o valor original da multa, acrescido da variação mensal da taxa referencial do Sistema Especial de Liquidação e de Custódia (SELIC), definida pelo somatório dos percentuais mensais, não capitalizados, divulgados para o período entre o mês subsequente ao do vencimento e o mês anterior ao do pagamento, inclusive, e adicionado ainda o percentual de 1% (um por cento) relativo a juros do mês de pagamento, qualquer que seja o dia desse mês considerado: fator multiplicador = 1,01 + (Σ percentuais mensais da SELIC do período); valor original x fator multiplicador = valor a pagar. § 1º O cálculo do acréscimo de mora e o valor atualizado devido serão mantidos pelo órgão arrecadador, que aplicará a variação mensal acumulada da SELIC, com duas casas decimais, desprezadas as demais sem arredondamento. § 2º O cálculo adicional de juros de mora, não capitalizado, com índice fixo de 1%, relativo ao acréscimo do mês de pagamento, será também mantido pelo órgão arrecadador, válido até o último dia útil do mês de pagamento. § 3º O devedor será orientado por texto na NP sobre a validade do documento para fins de pagamento, cujo prazo coincide com o vencimento indicado, após o que deverá consultar o órgão autuador e/ou arrecadador. § 4º Interposto recurso no prazo legal, se julgado improcedente, a incidência de juros de mora deverá ser considerada a partir do encerramento da instância administrativa. § 5º A interposição do recurso fora do prazo legal ensejará a cobrança de juros de mora a partir do vencimento da NP.\n\nCapítulo VIII — Da arrecadação das multas e do repasse dos valores. Art. 24. Os órgãos e entidades executivos de trânsito e executivos rodoviários dos Estados, do Distrito Federal e dos Municípios, integrantes do SNT, para arrecadarem multas de trânsito de sua competência ou de terceiros, deverão utilizar o documento próprio de arrecadação de multas de trânsito estabelecido pelo órgão máximo executivo de trânsito da União, com vistas a garantir o repasse automático dos valores relativos ao FUNSET. § 1º O recolhimento do percentual de 5% do valor arrecadado com as multas de trânsito à conta do FUNSET é de responsabilidade do órgão de trânsito arrecadador. § 2º O pagamento das multas de trânsito será efetuado na rede bancária arrecadadora. § 3º O recebimento de multas pela rede arrecadadora será feito exclusivamente à vista e de forma integral, podendo ser realizado parcelamento, por meio de cartão de crédito, por conta e risco de instituições integrantes do Sistema de Pagamentos Brasileiro (SPB). Art. 25. Os órgãos autuadores da União, para arrecadarem multas de trânsito de sua competência, devem utilizar a Guia de Recolhimento da União (GRU) do tipo Cobrança ou a plataforma digital PagTesouro (redação da Res. 991/2023). Parágrafo único. O recolhimento dos 5% ao FUNSET pelos órgãos autuadores da União dar-se-á na forma estabelecida pela STN. Art. 26. Os demais órgãos arrecadadores e recolhedores de valores à conta do FUNSET deverão prestar informações ao órgão máximo executivo de trânsito da União até o 20º (vigésimo) dia do mês subsequente ao da arrecadação.\n\nArt. 27. Os órgãos arrecadadores poderão firmar, sem ônus para si, acordos e parcerias técnico-operacionais para viabilizar o pagamento de multas de trânsito com cartões de débito ou crédito, com a imediata regularização da situação do veículo (redação da Res. 991/2023). § 1º Deverão solicitar autorização ao órgão máximo executivo de trânsito da União. § 2º A autorização é expedida por ofício ao dirigente máximo da entidade solicitante. § 3º Poderão promover a habilitação, por contratação ou credenciamento, de empresas credenciadoras (adquirentes), subcredenciadoras (subadquirentes) ou facilitadoras. § 4º As empresas deverão estar previamente credenciadas pelo órgão máximo executivo de trânsito da União e autorizadas por instituição credenciadora supervisionada pelo BACEN, sem restrição de bandeiras, e apresentar os planos de pagamento, possibilitando conhecer previamente os custos adicionais. § 5º Os encargos e diferenças do parcelamento via cartão de crédito ficam a cargo do titular do cartão. § 6º Relatórios mensais ao órgão máximo executivo de trânsito da União com o montante arrecadado, para controle dos repasses ao FUNSET. § 7º Na ausência de prestação de contas, o órgão máximo poderá suspender a autorização. § 8º O parcelamento poderá englobar uma ou mais multas vinculadas ao veículo. § 9º A aprovação e efetivação do parcelamento pela operadora libera o licenciamento do veículo e a emissão do CRLV-e. § 10. O pagamento parcelado de multas já vencidas deverá ser acrescido de juros de mora (SELIC), conforme os arts. 22 e 23. § 11. O valor total do parcelamento, excluída a taxa do cartão, é receita arrecadada para o art. 320 do CTB e fato gerador do repasse ao FUNSET. § 12. Ficam excluídos do parcelamento: I - as multas inscritas em dívida ativa; II - os parcelamentos inscritos em cobrança administrativa; III - os veículos licenciados em outras Unidades da Federação; e IV - as multas de outros órgãos autuadores que não autorizam o parcelamento ou arrecadação por cartão. § 13. O órgão autuador é o competente para autorizar o parcelamento, em caráter facultativo, podendo delegar na forma do art. 25 do CTB. § 14. O órgão máximo executivo de trânsito da União autoriza e fiscaliza as operações e credencia as empresas. § 15. O credenciamento de pessoas jurídicas será feito exclusivamente pelo órgão máximo executivo de trânsito da União, após comprovação de: I - habilitação jurídica; II - regularidade fiscal e trabalhista; III - qualificação econômico-financeira; e IV - qualificação técnica.\n\nCapítulo IX — Das disposições finais. Art. 28. Veículos registrados em nome de missões diplomáticas, repartições consulares de carreira ou representações de organismos internacionais e de seus integrantes: as notificações serão enviadas ao endereço do registro do veículo junto ao órgão executivo de trânsito do Estado ou do DF e comunicadas ao Ministério das Relações Exteriores. Art. 29. A contagem dos prazos para apresentação de condutor e interposição da defesa da autuação e dos recursos será em dias consecutivos, excluindo-se o dia da notificação ou publicação por meio de edital, e incluindo-se o dia do vencimento. Parágrafo único. Considera-se prorrogado o prazo até o 1º dia útil se o vencimento cair em feriado, sábado, domingo, em dia que não houver expediente ou este for encerrado antes da hora normal. Art. 30. A expedição das notificações se caracterizará: I - pela entrega da notificação pelo órgão autuador à empresa responsável por seu envio, quando utilizada a remessa postal; ou II - pelo envio eletrônico da notificação, quando utilizado sistema de notificação eletrônica. Art. 31. No caso de falha nas notificações, a autoridade de trânsito poderá refazer o ato, observados os prazos prescricionais.\n\nArt. 32. A NA e a NP deverão ser encaminhadas à pessoa física ou jurídica que conste como proprietária do veículo na data da infração. § 1º Caso o AIT não conste no prontuário do veículo na data do registro da transferência de propriedade, o proprietário atual será considerado comunicado quando do envio, pelo órgão executivo de trânsito, do extrato para pagamento do IPVA e demais débitos vinculados ao veículo, ou quando do vencimento do prazo de licenciamento anual. § 4º Após efetuar a venda do veículo, caso haja AIT em seu nome, o proprietário na data da infração deverá providenciar atualização de seu endereço junto ao órgão de registro do veículo. § 5º Caso não seja providenciada a atualização, a notificação devolvida por esse motivo será considerada válida para todos os efeitos. Art. 33. É facultado antecipar o pagamento do valor correspondente à multa, junto ao órgão autuador, em qualquer fase do processo administrativo, sem prejuízo da continuidade dos procedimentos. Parágrafo único. Se o pagamento foi antecipado, a NP deverá ser expedida com a informação de que a multa se encontra paga, com a indicação do prazo para interposição do recurso e sem código de barras para pagamento.\n\nArt. 36. Aplicam-se os prazos prescricionais previstos na Lei nº 9.873/1999. Parágrafo único. O órgão máximo executivo de trânsito da União definirá os procedimentos para aplicação uniforme. Art. 37. O órgão máximo executivo de trânsito da União está autorizado a expedir normas complementares. Art. 38. Ficam revogadas as Resoluções CONTRAN: nº 156/2004; nº 424/2012; nº 442/2013; nº 574/2015; nº 619/2016; nº 697/2017; nº 736/2018; e nº 845/2021. Art. 39. Fica revogada a Deliberação CONTRAN nº 115/2011. Art. 40. Esta Resolução entra em vigor em 1º de abril de 2022."
+      },
+      "explicacao": "**RECURSOS (arts. 15 a 18):** **1ª instância: JARI, que funciona JUNTO AO ÓRGÃO AUTUADOR (CTB, arts. 285 a 287); 2ª instância: CTB, arts. 288 e 289.** **O recorrente é INFORMADO das decisões; se o recurso for DEFERIDO na 1ª instância, é informado SE A AUTORIDADE RECORRER.** **SÓ DEPOIS de esgotados os recursos as penalidades podem ser CADASTRADAS NO RENACH (art. 18).**\n\n**VALOR DA MULTA (arts. 19 a 23):** **o desconto do § 4º do art. 284 do CTB vale só para AIT lavrados a partir de 1º de NOVEMBRO de 2016 (art. 19).** **ATÉ O VENCIMENTO da NP: 80% do valor (valor × 0,80), isto é, 20% de DESCONTO (art. 20).** **NOTIFICAÇÃO ELETRÔNICA + NÃO apresentar defesa prévia nem recurso + RECONHECER a infração: 60% do valor (valor × 0,60), isto é, 40% de DESCONTO, em QUALQUER FASE do processo, ATÉ O VENCIMENTO (art. 21; CTB, art. 284, § 1º).** **DEPOIS do vencimento até o ÚLTIMO DIA DO MÊS SEGUINTE: valor + 1% de juros do mês de pagamento (valor × 1,01) (art. 22).** **APÓS o mês seguinte ao vencimento: valor × (1,01 + soma dos percentuais mensais da SELIC), sem capitalização, do mês SEGUINTE ao vencimento até o mês ANTERIOR ao do pagamento, mais 1% do mês do pagamento, QUALQUER que seja o dia (art. 23).** **O órgão arrecadador mantém o cálculo, com DUAS casas decimais, desprezadas as demais SEM arredondamento (§ 1º).** **Recurso no prazo legal julgado IMPROCEDENTE: juros a partir do ENCERRAMENTO da instância administrativa (§ 4º); recurso FORA DO PRAZO: juros a partir do VENCIMENTO da NP (§ 5º).**\n\n**ARRECADAÇÃO E REPASSE (arts. 24 a 27):** **os órgãos usam o DOCUMENTO PRÓPRIO de arrecadação do órgão máximo da União, para garantir o REPASSE AUTOMÁTICO ao FUNSET.** **5% do valor arrecadado vão ao FUNSET, e o recolhimento é do ÓRGÃO ARRECADADOR.** **Pagamento na REDE BANCÁRIA, EXCLUSIVAMENTE À VISTA e INTEGRAL; parcelamento só por CARTÃO DE CRÉDITO, por conta e risco das instituições do SPB (art. 24).** **Órgãos autuadores da UNIÃO: GRU Cobrança ou PagTesouro (art. 25).** **Informações ao órgão máximo da União até o 20º DIA do MÊS SEGUINTE ao da arrecadação (art. 26).**\n\n**CARTÃO DE CRÉDITO OU DÉBITO (art. 27):** **parcerias SEM ÔNUS para o órgão; AUTORIZAÇÃO do órgão máximo da União por OFÍCIO; empresas CREDENCIADAS por ele e autorizadas por instituição supervisionada pelo BACEN, SEM restrição de bandeiras, mostrando os CUSTOS adicionais; ENCARGOS do parcelamento: do TITULAR do cartão; RELATÓRIOS MENSAIS ao órgão máximo; sem prestação de contas, pode SUSPENDER a autorização; o parcelamento pode ter UMA OU MAIS multas do veículo; aprovado, LIBERA o LICENCIAMENTO e o CRLV-e; multas VENCIDAS parceladas levam JUROS SELIC (arts. 22 e 23); o total sem a taxa do cartão é RECEITA ARRECADADA (CTB, art. 320) e FATO GERADOR do FUNSET.** **EXCLUÍDAS do parcelamento: multas em DÍVIDA ATIVA; parcelamentos em COBRANÇA ADMINISTRATIVA; veículos licenciados em OUTRAS UFs; multas de órgãos que NÃO autorizam.** **O órgão AUTUADOR autoriza o parcelamento, em caráter FACULTATIVO.** **O CREDENCIAMENTO das empresas é EXCLUSIVO do órgão máximo da União, após comprovar habilitação JURÍDICA, regularidade FISCAL e TRABALHISTA, qualificação ECONÔMICO-FINANCEIRA e TÉCNICA.**\n\n**DISPOSIÇÕES FINAIS (arts. 28 a 40):** **MISSÕES DIPLOMÁTICAS e organismos internacionais: notificações ao endereço do registro do veículo e comunicação ao MINISTÉRIO DAS RELAÇÕES EXTERIORES (art. 28).** **PRAZOS em DIAS CONSECUTIVOS, EXCLUINDO o dia da notificação ou do edital e INCLUINDO o do vencimento; se cair em feriado, sábado, domingo ou dia sem expediente, PRORROGA até o 1º DIA ÚTIL (art. 29).** **EXPEDIÇÃO da notificação: ENTREGA à empresa de correios ou ENVIO ELETRÔNICO (art. 30).** **Falha na notificação: a autoridade pode REFAZER o ato, respeitada a prescrição (art. 31).** **NA e NP vão a quem era PROPRIETÁRIO NA DATA DA INFRAÇÃO (art. 32); quem vendeu deve ATUALIZAR o endereço, senão a notificação devolvida VALE.** **Pode ANTECIPAR O PAGAMENTO em qualquer fase, sem prejuízo do processo; a NP sai informando que está PAGA, com prazo de recurso e SEM código de barras (art. 33).** **Prescrição: Lei 9.873/1999 (art. 36).** **Revoga 8 resoluções (156/2004, 424/2012, 442/2013, 574/2015, 619/2016, 697/2017, 736/2018 e 845/2021) e a Deliberação 115/2011 (arts. 38 e 39); vigência: 1º de abril de 2022 (art. 40).**",
+      "resumo": [
+        "O recurso de 1ª instância é julgado pela JARI junto ao órgão autuador (CTB, arts. 285 a 287); a 2ª instância segue os arts. 288 e 289; a penalidade só é cadastrada no RENACH depois de esgotados os recursos.",
+        "Até o vencimento da NP, a multa sai por 80% (20% de desconto); com notificação eletrônica, sem defesa nem recurso e reconhecendo a infração, 60% (40% de desconto) em qualquer fase até o vencimento.",
+        "Depois do vencimento até o último dia do mês seguinte: valor × 1,01; após isso: valor × (1,01 + soma da SELIC mensal do período).",
+        "Recurso improcedente no prazo: juros desde o encerramento da instância; recurso fora do prazo: juros desde o vencimento da NP.",
+        "O órgão arrecadador repassa 5% ao FUNSET, usando o documento próprio de arrecadação; pagamento à vista e integral na rede bancária; parcelamento só por cartão, por conta e risco das instituições do SPB.",
+        "Cartão: autorização do órgão máximo da União por ofício, empresas credenciadas por ele, encargos por conta do titular, relatórios mensais; o parcelamento aprovado libera o licenciamento e o CRLV-e.",
+        "Prazos contam em dias consecutivos, excluindo o dia da notificação e incluindo o do vencimento; vencendo em dia sem expediente, prorroga até o 1º dia útil.",
+        "NA e NP vão ao proprietário na data da infração; é facultado antecipar o pagamento em qualquer fase; a resolução revoga a 619/2016 e vigora desde 1º/4/2022."
+      ],
+      "macete": "VALOR: até vencer = 80% (20% desc.) · eletrônica + sem defesa/recurso + reconhece = 60% (40% desc.) · após vencer até fim do mês seguinte = ×1,01 · depois = ×(1,01 + ΣSELIC). Juros: recurso improcedente = fim da instância · fora do prazo = vencimento. FUNSET 5% · arrecadador recolhe · informa até o dia 20. Cartão: autoriza a UNIÃO (ofício) · encargo do titular · exclui dívida ativa e outras UFs. Prazo: dias consecutivos · exclui 1º, inclui o último · prorroga até o 1º dia útil.",
+      "pegadinhas": [
+        "Dizer que o desconto de 20% vale para infrações de qualquer data (o § 4º do art. 284 vale para autos lavrados a partir de 1º/11/2016).",
+        "Dizer que o desconto de 40% vale para qualquer infrator que pague (exige notificação eletrônica, sem defesa prévia nem recurso, reconhecendo a infração).",
+        "Dizer que o pagamento com 40% de desconto só pode ser feito antes de abrir o processo (pode ser em qualquer fase, até o vencimento).",
+        "Dizer que, no primeiro mês após o vencimento, se aplica a SELIC (aplica-se 1% de juros; a SELIC vem depois).",
+        "Dizer que os juros de recurso intempestivo contam do encerramento da instância (contam do vencimento da NP).",
+        "Dizer que o repasse ao FUNSET é de 10% ou que é do órgão autuador (5%, pelo órgão arrecadador).",
+        "Dizer que a rede bancária pode receber a multa parcelada (exclusivamente à vista e integral; o parcelamento é por cartão de crédito).",
+        "Dizer que o parcelamento por cartão alcança multas em dívida ativa (excluídas) ou de veículos licenciados em outra UF (excluídos).",
+        "Dizer que o parcelamento aprovado não libera o licenciamento (aprovação e efetivação liberam o licenciamento e o CRLV-e).",
+        "Dizer que o prazo vencendo no sábado termina no sábado (prorroga até o 1º dia útil).",
+        "Dizer que a NA e a NP vão ao proprietário atual, sempre (vão a quem era proprietário na data da infração)."
+      ],
+      "questoes": [
+        {
+          "id": "a49-q100",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O recurso de primeira instância é julgado pelas CETRAN que funcionam junto ao órgão autuador.",
+          "gabarito": "E",
+          "comentario": "Errado. O item trocou “JARI” por “CETRAN”; o correto é “JARI”. (Res. CONTRAN 918/2022, art. 15).",
+          "dispositivo": "Res. CONTRAN 918/2022, art. 15"
+        },
+        {
+          "id": "a49-q101",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Das decisões da CETRAN cabe recurso em segunda instância, na forma dos arts. 288 e 289 do CTB.",
+          "gabarito": "E",
+          "comentario": "Errado. O item trocou “JARI” por “CETRAN”; o correto é “JARI”. (Res. CONTRAN 918/2022, art. 16).",
+          "dispositivo": "Res. CONTRAN 918/2022, art. 16"
+        },
+        {
+          "id": "a49-q102",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "No caso de deferimento do recurso de primeira instância, o recorrente deve ser informado se a autoridade recorrer da decisão.",
+          "gabarito": "C",
+          "comentario": "Certo. Art. 17, parágrafo único: se o recurso de 1ª instância for deferido, o recorrente deve ser informado caso a autoridade recorra da decisão.",
+          "dispositivo": "Res. CONTRAN 918/2022, art. 17, p. único"
+        },
+        {
+          "id": "a49-q103",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Somente depois de esgotados os recursos as penalidades aplicadas podem ser cadastradas no RENACH.",
+          "gabarito": "C",
+          "comentario": "Certo. Art. 18: as penalidades só podem ser cadastradas no RENACH depois de esgotados os recursos de 1ª e 2ª instâncias. Enquanto se pode recorrer, a penalidade não afeta o prontuário.",
+          "dispositivo": "Res. CONTRAN 918/2022, art. 18"
+        },
+        {
+          "id": "a49-q104",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "As penalidades podem ser cadastradas no RENACH logo após a decisão da autoridade, mesmo havendo recurso possível.",
+          "gabarito": "E",
+          "comentario": "Errado. O cadastro no RENACH só ocorre depois de esgotados os recursos (art. 18). A decisão da autoridade, sozinha, não basta.",
+          "dispositivo": "Res. CONTRAN 918/2022, art. 18"
+        },
+        {
+          "id": "a49-q105",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Sujeitam-se ao § 4º do art. 284 do CTB apenas os autos de infração lavrados a partir de 1º de novembro de 2016.",
+          "gabarito": "C",
+          "comentario": "Certo. Art. 19: o § 4º do art. 284 do CTB (descontos de pagamento) alcança apenas autos de infração lavrados a partir de 1º de novembro de 2016.",
+          "dispositivo": "Res. CONTRAN 918/2022, art. 19"
+        },
+        {
+          "id": "a49-q106",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Para pagamento até a data de vencimento indicada na NP, cobra-se 320% do valor original da multa.",
+          "gabarito": "E",
+          "comentario": "Errado. O item trocou “80%” por “320%”; o correto é “80%”. (Res. CONTRAN 918/2022, art. 20).",
+          "dispositivo": "Res. CONTRAN 918/2022, art. 20"
+        },
+        {
+          "id": "a49-q107",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O infrator que opta pela notificação eletrônica, não apresenta defesa prévia nem recurso e reconhece a infração pode pagar 180% do valor original, em qualquer fase do processo, até o vencimento.",
+          "gabarito": "E",
+          "comentario": "Errado. O item trocou “60%” por “180%”; o correto é “60%”. (Res. CONTRAN 918/2022, art. 21).",
+          "dispositivo": "Res. CONTRAN 918/2022, art. 21"
+        },
+        {
+          "id": "a49-q108",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O desconto de 40% (pagamento de 60%) vale para qualquer infrator que pague a multa até o vencimento.",
+          "gabarito": "E",
+          "comentario": "Exige optar pela notificação eletrônica, não apresentar defesa prévia nem recurso e reconhecer a infração.",
+          "dispositivo": "Res. CONTRAN 918/2022, art. 21"
+        },
+        {
+          "id": "a49-q109",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Entre o dia seguinte ao vencimento e o último dia do mês seguinte, cobra-se o valor original acrescido de 3% de juros, ou seja, valor original × 1,01.",
+          "gabarito": "E",
+          "comentario": "Errado. O item trocou “1%” por “3%”; o correto é “1%”. (Res. CONTRAN 918/2022, art. 22).",
+          "dispositivo": "Res. CONTRAN 918/2022, art. 22"
+        },
+        {
+          "id": "a49-q110",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Após o mês subsequente ao do vencimento, o valor é o original multiplicado por 1,01 mais a soma dos percentuais mensais da SELIC do período.",
+          "gabarito": "C",
+          "comentario": "Certo. Art. 23: depois do mês seguinte ao do vencimento, o valor é o original multiplicado por 1,01 (1% de juros do mês de pagamento) mais a soma dos percentuais mensais da SELIC do período.",
+          "dispositivo": "Res. CONTRAN 918/2022, art. 23"
+        },
+        {
+          "id": "a49-q111",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Logo no primeiro mês após o vencimento, a multa já é atualizada pela soma da SELIC.",
+          "gabarito": "E",
+          "comentario": "No período até o último dia do mês seguinte ao do vencimento incide apenas o juro de 1%.",
+          "dispositivo": "Res. CONTRAN 918/2022, arts. 22 e 23"
+        },
+        {
+          "id": "a49-q112",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O percentual de 6% de juros do mês de pagamento é cobrado qualquer que seja o dia do mês considerado.",
+          "gabarito": "E",
+          "comentario": "Errado. O item trocou “1%” por “6%”; o correto é “1%”. (Res. CONTRAN 918/2022, art. 23).",
+          "dispositivo": "Res. CONTRAN 918/2022, art. 23"
+        },
+        {
+          "id": "a49-q113",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O índice obtido e o montante atualizado são definidos com duas casas decimais, desprezadas as demais sem arredondamento.",
+          "gabarito": "C",
+          "comentario": "Certo. Art. 23, § 1º: o índice e o valor atualizado têm duas casas decimais, e as demais são desprezadas sem arredondamento. Corta-se, e não se arredonda.",
+          "dispositivo": "Res. CONTRAN 918/2022, art. 23, § 1º"
+        },
+        {
+          "id": "a49-q114",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Interposto o recurso no prazo legal e julgado improcedente, os juros de mora contam a partir do encerramento da instância administrativa.",
+          "gabarito": "C",
+          "comentario": "Certo. Art. 23, § 4º: se o recurso foi feito no prazo e julgado improcedente, os juros de mora contam do encerramento da instância administrativa.",
+          "dispositivo": "Res. CONTRAN 918/2022, art. 23, § 4º"
+        },
+        {
+          "id": "a49-q115",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "A interposição do recurso fora do prazo legal enseja a cobrança de juros de mora a partir do vencimento da NP.",
+          "gabarito": "C",
+          "comentario": "Certo. Art. 23, § 5º: o recurso fora do prazo legal faz os juros de mora contarem a partir do vencimento da NP. Recorrer tarde não suspende a mora.",
+          "dispositivo": "Res. CONTRAN 918/2022, art. 23, § 5º",
+          "soSimulado": true
+        },
+        {
+          "id": "a49-q116",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "No recurso fora do prazo, os juros contam a partir do encerramento da instância administrativa.",
+          "gabarito": "E",
+          "comentario": "Errado. No recurso fora do prazo, os juros contam do vencimento da NP (art. 23, § 5º). A contagem a partir do encerramento da instância é a do recurso feito no prazo.",
+          "dispositivo": "Res. CONTRAN 918/2022, art. 23, § 5º",
+          "soSimulado": true
+        },
+        {
+          "id": "a49-q117",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Os órgãos arrecadadores devem usar o documento próprio de arrecadação estabelecido pelo órgão máximo executivo de trânsito da União, para garantir o repasse automático ao FUNSET.",
+          "gabarito": "C",
+          "comentario": "Certo. Art. 24: os órgãos arrecadadores devem usar o documento de arrecadação definido pelo órgão máximo executivo de trânsito da União, o que garante o repasse automático ao FUNSET.",
+          "dispositivo": "Res. CONTRAN 918/2022, art. 24",
+          "soSimulado": true
+        },
+        {
+          "id": "a49-q118",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O recolhimento de 15% do valor arrecadado à conta do FUNSET é de responsabilidade do órgão arrecadador.",
+          "gabarito": "E",
+          "comentario": "Errado. O item trocou “5%” por “15%”; o correto é “5%”. (Res. CONTRAN 918/2022, art. 24, § 1º).",
+          "dispositivo": "Res. CONTRAN 918/2022, art. 24, § 1º",
+          "soSimulado": true
+        },
+        {
+          "id": "a49-q119",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O recolhimento de 5% ao FUNSET é de responsabilidade do órgão autuador, que repassa ao órgão arrecadador.",
+          "gabarito": "E",
+          "comentario": "Errado. O recolhimento dos 5% ao FUNSET é responsabilidade do órgão de trânsito arrecadador (art. 24, § 1º), e não do autuador.",
+          "dispositivo": "Res. CONTRAN 918/2022, art. 24, § 1º",
+          "soSimulado": true
+        },
+        {
+          "id": "a49-q120",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "A rede arrecadadora recebe as multas exclusivamente à vista e de forma integral, podendo haver parcelamento por cartão de crédito, por conta e risco de instituições do SPB.",
+          "gabarito": "C",
+          "comentario": "Certo. Art. 24, § 3º: a rede arrecadadora recebe as multas à vista e de forma integral. O parcelamento por cartão de crédito é possível, por conta e risco das instituições do Sistema de Pagamentos Brasileiro.",
+          "dispositivo": "Res. CONTRAN 918/2022, art. 24, § 3º",
+          "soSimulado": true
+        },
+        {
+          "id": "a49-q121",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Os órgãos autuadores da União arrecadam por GRU do tipo Cobrança ou pela plataforma PagTesouro.",
+          "gabarito": "C",
+          "comentario": "Certo. Art. 25: os órgãos autuadores da União arrecadam por GRU do tipo Cobrança ou pela plataforma PagTesouro.",
+          "dispositivo": "Res. CONTRAN 918/2022, art. 25",
+          "soSimulado": true
+        },
+        {
+          "id": "a49-q122",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Os órgãos arrecadadores e recolhedores prestam informações ao órgão máximo executivo da União até o 20º dia do mês subsequente ao da arrecadação.",
+          "gabarito": "C",
+          "comentario": "Certo. Art. 26: os órgãos arrecadadores e recolhedores prestam informações ao órgão máximo executivo da União até o 20º dia do mês seguinte ao da arrecadação.",
+          "dispositivo": "Res. CONTRAN 918/2022, art. 26",
+          "soSimulado": true
+        },
+        {
+          "id": "a49-q123",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O pagamento de multas por cartão exige que os órgãos arrecadadores solicitem autorização ao órgão máximo executivo da União, expedida por ofício ao dirigente máximo da entidade.",
+          "gabarito": "C",
+          "comentario": "Certo. Art. 27, §§ 1º e 2º: para aceitar pagamento por cartão, o órgão arrecadador pede autorização ao órgão máximo executivo da União, expedida por ofício ao dirigente máximo da entidade.",
+          "dispositivo": "Res. CONTRAN 918/2022, art. 27, §§ 1º e 2º",
+          "soSimulado": true
+        },
+        {
+          "id": "a49-q124",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Os encargos e diferenças do parcelamento por cartão de crédito ficam a cargo do titular do cartão que aderir.",
+          "gabarito": "C",
+          "comentario": "Certo. Art. 27, § 5º: os encargos e diferenças do parcelamento por cartão de crédito ficam a cargo do titular do cartão que aderir à modalidade.",
+          "dispositivo": "Res. CONTRAN 918/2022, art. 27, § 5º",
+          "soSimulado": true
+        },
+        {
+          "id": "a49-q125",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Os encargos do parcelamento por cartão de crédito são pagos pelo órgão arrecadador.",
+          "gabarito": "E",
+          "comentario": "Errado. Os encargos do parcelamento por cartão ficam a cargo do titular do cartão que aderir (art. 27, § 5º), e não do órgão arrecadador.",
+          "dispositivo": "Res. CONTRAN 918/2022, art. 27, § 5º",
+          "soSimulado": true
+        },
+        {
+          "id": "a49-q126",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Os órgãos que adotarem o pagamento por cartão devem enviar relatórios mensais ao órgão máximo executivo da União, que pode suspender a autorização se faltar a prestação de contas.",
+          "gabarito": "C",
+          "comentario": "Certo. Art. 27, §§ 6º e 7º: os órgãos que adotarem o pagamento por cartão enviam relatórios mensais ao órgão máximo executivo da União, que pode suspender a autorização se não houver prestação de contas.",
+          "dispositivo": "Res. CONTRAN 918/2022, art. 27, §§ 6º e 7º",
+          "soSimulado": true
+        },
+        {
+          "id": "a49-q127",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "A aprovação e efetivação do parcelamento pela operadora libera o licenciamento do veículo e a emissão do CRLV-e.",
+          "gabarito": "C",
+          "comentario": "Certo. Art. 27, § 9º: aprovado e efetivado o parcelamento pela operadora, o licenciamento do veículo e a emissão do CRLV-e são liberados.",
+          "dispositivo": "Res. CONTRAN 918/2022, art. 27, § 9º",
+          "soSimulado": true
+        },
+        {
+          "id": "a49-q128",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Ficam excluídas do parcelamento por cartão as multas inscritas em dívida ativa e os veículos licenciados em outras Unidades da Federação.",
+          "gabarito": "C",
+          "comentario": "Certo. Art. 27, § 12: ficam fora do parcelamento por cartão as multas inscritas em dívida ativa e os veículos licenciados em outras Unidades da Federação.",
+          "dispositivo": "Res. CONTRAN 918/2022, art. 27, § 12",
+          "soSimulado": true
+        },
+        {
+          "id": "a49-q129",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "As multas inscritas em dívida ativa podem ser parceladas no cartão desde que o órgão autuador autorize.",
+          "gabarito": "E",
+          "comentario": "Errado. Multas inscritas em dívida ativa estão excluídas do parcelamento por cartão (art. 27, § 12, I). Não existe autorização do órgão autuador que as inclua.",
+          "dispositivo": "Res. CONTRAN 918/2022, art. 27, § 12, I",
+          "soSimulado": true
+        },
+        {
+          "id": "a49-q130",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O credenciamento das empresas para o pagamento por cartão é feito exclusivamente pelo órgão máximo executivo da União, após comprovação de habilitação jurídica, regularidade fiscal e trabalhista, qualificação econômico-financeira e técnica.",
+          "gabarito": "C",
+          "comentario": "Certo. Art. 27, § 15: o credenciamento das empresas para pagamento por cartão é feito exclusivamente pelo órgão máximo executivo da União, depois de comprovada a habilitação jurídica, a regularidade fiscal e trabalhista e a qualificação econômico-financeira e técnica.",
+          "dispositivo": "Res. CONTRAN 918/2022, art. 27, § 15",
+          "soSimulado": true
+        },
+        {
+          "id": "a49-q131",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O prazo de defesa e recursos conta-se em dias consecutivos, excluindo o dia da notificação e incluindo o do vencimento.",
+          "gabarito": "C",
+          "comentario": "Certo. Art. 29: os prazos de defesa e de recurso contam-se em dias consecutivos, excluindo-se o dia da notificação e incluindo-se o do vencimento.",
+          "dispositivo": "Res. CONTRAN 918/2022, art. 29",
+          "soSimulado": true
+        },
+        {
+          "id": "a49-q132",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Se o vencimento do prazo cair em sábado, domingo, feriado ou dia sem expediente, considera-se prorrogado até o primeiro dia útil.",
+          "gabarito": "C",
+          "comentario": "Certo. Art. 29, parágrafo único: se o último dia cair em sábado, domingo, feriado ou dia sem expediente, o prazo se prorroga até o primeiro dia útil seguinte.",
+          "dispositivo": "Res. CONTRAN 918/2022, art. 29, p. único",
+          "soSimulado": true
+        },
+        {
+          "id": "a49-q133",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Se o prazo vencer em sábado ou domingo, ele se encerra no próprio dia, pois a contagem é em dias consecutivos.",
+          "gabarito": "E",
+          "comentario": "Errado. Se o prazo vencer em sábado, domingo, feriado ou dia sem expediente, considera-se prorrogado até o primeiro dia útil (art. 29, parágrafo único). Os dias são consecutivos, mas o último dia não pode cair em dia sem expediente.",
+          "dispositivo": "Res. CONTRAN 918/2022, art. 29, p. único",
+          "soSimulado": true
+        },
+        {
+          "id": "a49-q134",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "A expedição da notificação se caracteriza pela entrega à empresa responsável pelo envio, na remessa postal, ou pelo envio eletrônico, no sistema de notificação eletrônica.",
+          "gabarito": "C",
+          "comentario": "Certo. Art. 30: a expedição se caracteriza pela entrega à empresa que faz o envio, na remessa postal, ou pelo envio eletrônico, no sistema de notificação eletrônica.",
+          "dispositivo": "Res. CONTRAN 918/2022, art. 30",
+          "soSimulado": true
+        },
+        {
+          "id": "a49-q135",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "No caso de falha nas notificações, a autoridade de trânsito pode refazer o ato, observados os prazos prescricionais.",
+          "gabarito": "C",
+          "comentario": "Certo. Art. 31: se houver falha nas notificações, a autoridade pode refazer o ato, desde que respeitados os prazos prescricionais.",
+          "dispositivo": "Res. CONTRAN 918/2022, art. 31",
+          "soSimulado": true
+        },
+        {
+          "id": "a49-q136",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "A NA e a NP são encaminhadas à pessoa que conste como proprietária do veículo na data da infração.",
+          "gabarito": "C",
+          "comentario": "Certo. Art. 32: a NA e a NP vão para quem constava como proprietário na data da infração.",
+          "dispositivo": "Res. CONTRAN 918/2022, art. 32",
+          "soSimulado": true
+        },
+        {
+          "id": "a49-q137",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "A NA e a NP são sempre encaminhadas ao proprietário atual do veículo, qualquer que seja a data da infração.",
+          "gabarito": "E",
+          "comentario": "Errado. A NA e a NP vão a quem constava como proprietário na data da infração (art. 32), e não ao proprietário atual.",
+          "dispositivo": "Res. CONTRAN 918/2022, art. 32",
+          "soSimulado": true
+        },
+        {
+          "id": "a49-q138",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "É facultado antecipar o pagamento da multa junto ao órgão autuador em qualquer fase do processo, sem prejuízo da continuidade dos procedimentos.",
+          "gabarito": "C",
+          "comentario": "Certo. Art. 33: o infrator pode antecipar o pagamento da multa ao órgão autuador em qualquer fase do processo, sem que isso encerre os procedimentos.",
+          "dispositivo": "Res. CONTRAN 918/2022, art. 33",
+          "soSimulado": true
+        },
+        {
+          "id": "a49-q139",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Pago antecipadamente, a NP é expedida com a informação de que a multa está paga, o prazo de recurso e sem código de barras.",
+          "gabarito": "C",
+          "comentario": "Certo. Art. 33, parágrafo único: no pagamento antecipado, a NP é expedida informando que a multa está paga, com o prazo de recurso e sem código de barras.",
+          "dispositivo": "Res. CONTRAN 918/2022, art. 33, p. único",
+          "soSimulado": true
+        },
+        {
+          "id": "a49-q140",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "A Resolução 918/2022 revogou a Resolução 619/2016 e a Deliberação CONTRAN 115/2011.",
+          "gabarito": "C",
+          "comentario": "Certo. Os arts. 38 e 39 revogam a Resolução 619/2016 e a Deliberação CONTRAN 115/2011, entre outras normas.",
+          "dispositivo": "Res. CONTRAN 918/2022, arts. 38 e 39",
+          "soSimulado": true
+        },
+        {
+          "id": "a49-q141",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Para pagamento até o vencimento indicado na NP, cobra-se 90% do valor original da multa.",
+          "gabarito": "E",
+          "comentario": "Errado. Pagando até o vencimento indicado na NP, cobra-se 80% do valor original da multa (art. 20), e não 90%. O desconto é de 20%.",
+          "dispositivo": "Res. CONTRAN 918/2022, art. 20",
+          "soSimulado": true
+        },
+        {
+          "id": "a49-q142",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O pagamento com 60% do valor exige que o infrator tenha apresentado defesa prévia, mas não recurso.",
+          "gabarito": "E",
+          "comentario": "Exige que não apresente defesa prévia nem recurso e reconheça a infração, com notificação eletrônica.",
+          "dispositivo": "Res. CONTRAN 918/2022, art. 21",
+          "soSimulado": true
+        },
+        {
+          "id": "a49-q143",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Após o mês subsequente ao vencimento, cobra-se o valor original acrescido apenas da SELIC, sem o 1% do mês de pagamento.",
+          "gabarito": "E",
+          "comentario": "Soma-se também o 1% de juros do mês de pagamento (fator 1,01 mais a SELIC).",
+          "dispositivo": "Res. CONTRAN 918/2022, art. 23",
+          "soSimulado": true
+        },
+        {
+          "id": "a49-q144",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Os órgãos arrecadadores prestam informações ao órgão máximo executivo da União até o 5º dia do mês subsequente ao da arrecadação.",
+          "gabarito": "E",
+          "comentario": "Errado. O prazo para os órgãos arrecadadores prestarem informações é até o 20º dia do mês seguinte ao da arrecadação (art. 26), e não até o 5º.",
+          "dispositivo": "Res. CONTRAN 918/2022, art. 26",
+          "soSimulado": true
+        },
+        {
+          "id": "a49-q145",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Os veículos licenciados em outras Unidades da Federação podem ser incluídos no parcelamento por cartão de crédito.",
+          "gabarito": "E",
+          "comentario": "Errado. Veículos licenciados em outras Unidades da Federação estão excluídos do parcelamento por cartão (art. 27, § 12, III).",
+          "dispositivo": "Res. CONTRAN 918/2022, art. 27, § 12, III",
+          "soSimulado": true
+        },
+        {
+          "id": "a49-q146",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "A contagem dos prazos exclui o dia do vencimento e inclui o dia da notificação.",
+          "gabarito": "E",
+          "comentario": "Exclui-se o dia da notificação ou da publicação do edital e inclui-se o dia do vencimento.",
+          "dispositivo": "Res. CONTRAN 918/2022, art. 29",
+          "soSimulado": true
+        },
+        {
+          "id": "a49-q147",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Se o pagamento foi antecipado, a NP é expedida normalmente, com código de barras para pagamento.",
+          "gabarito": "E",
+          "comentario": "A NP sai informando que a multa está paga, com o prazo de recurso e sem código de barras.",
+          "dispositivo": "Res. CONTRAN 918/2022, art. 33, p. único",
+          "soSimulado": true
+        }
+      ]
+    }
+  ]
+}

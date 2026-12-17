@@ -1,0 +1,32 @@
+{
+  "titulo": "Prova X · Aula 35 · Cronotacógrafo: Resolução 938/2022",
+  "modelo": "eleven_v4",
+  "vozes": {
+    "ana": "4NRXT5DGqWzIcL6iVqtF",
+    "pedro": "3ULAAai0IVN00DTWA6vF"
+  },
+  "falas": [
+    { "voz": "ana", "texto": "Bem-vindo ao Prova X. Hoje é a Aula 35: cronotacógrafo, a Resolução 938 de 2022, que substituiu a antiga 92 de 1999." },
+    { "voz": "pedro", "texto": "A Resolução 938 trata dos requisitos técnicos mínimos do cronotacógrafo, e revogou a 92 de 1999, a 406 de 2012 e o artigo segundo da Resolução 786 de 2020. A 92 não continua em vigor." },
+    { "voz": "ana", "texto": "Quem deve ter o aparelho é definido pelo Código, no artigo cento e cinco, inciso dois: transporte escolar, transporte de passageiros em veículos com mais de dez lugares, e carga acima de quatro mil quinhentos e trinta e seis quilos de peso bruto total. A obrigação vem do Código, e não da resolução." },
+    { "voz": "pedro", "texto": "O cronotacógrafo pode ser mecânico, eletrônico, ou parte de um conjunto computadorizado. O Anexo um trata do modelo com disco, e o Anexo dois, do modelo com fita. O macete: um é disco, dois é fita." },
+    { "voz": "ana", "texto": "Ele deve mostrar, a qualquer momento, as últimas vinte e quatro horas: velocidade; distância; tempo de movimentação e interrupções; início da operação; veículo; condutor; e abertura do compartimento. Ele não registra só a velocidade." },
+    { "voz": "pedro", "texto": "Para apurar o trabalho e o repouso diário, usam-se o tempo, o início da operação, o veículo e o condutor." },
+    { "voz": "ana", "texto": "A homologação é pedida pelo fabricante à União, que notifica a viabilidade em sessenta dias. Quem pede não é o condutor. Já o Inmetro, ou entidade credenciada, certifica o equipamento e o disco ou a fita. Não é a Polícia Rodoviária Federal." },
+    { "voz": "pedro", "texto": "O equipamento exige lacre, indicação de violação, unidades em quilômetros por hora, quilômetros e horas, e leitura direta no local da fiscalização." },
+    { "voz": "ana", "texto": "Fiscalização. Fiscaliza o órgão com circunscrição sobre a via, nos veículos em que o uso é obrigatório. O agente recebe treinamento prévio, sob responsabilidade do fabricante." },
+    { "voz": "pedro", "texto": "O agente verifica cinco itens: as condições, que devem ser perfeitas; os lacres, com ligações lacradas e sem alteração; as informações das últimas vinte e quatro horas disponíveis; o disco ou a fita reserva; e a verificação metrológica do Inmetro." },
+    { "voz": "ana", "texto": "A verificação metrológica pode ser comprovada pelo site do Inmetro, ou pelo certificado original ou cópia autenticada. O agente assina o verso do disco ou da fita, e anota local, data e horário. Não assina a frente." },
+    { "voz": "pedro", "texto": "A guarda dos dados. As informações de cada período de vinte e quatro horas ficam à disposição por noventa dias. Em acidente, as últimas vinte e quatro horas ficam por um ano. Normal, noventa dias; acidente, um ano." },
+    { "voz": "ana", "texto": "A apreensão do aparelho ou do dispositivo exige justificativa fundamentada. A guarda e a exatidão dos dados são de responsabilidade do condutor, pelo artigo 67-E, parágrafo quarto, do Código, e não do fabricante. E em sinistro com vítima, só o perito oficial retira o disco ou a unidade, pelo artigo duzentos e setenta e nove." },
+    { "voz": "pedro", "texto": "A inobservância é infração do artigo duzentos e trinta, incisos nove, dez e quatorze: grave, com multa e retenção para regularização. Violar ou adulterar sujeita à lei penal. Atenção: são graves, e não gravíssimas." },
+    { "voz": "ana", "texto": "Agora os números do Anexo um, o disco diagrama. Ele registra vinte e quatro horas em um disco, ou sete ou oito dias em conjunto de sete ou oito discos de vinte e quatro horas, com troca automática. Não são doze horas." },
+    { "voz": "pedro", "texto": "O disco deve conter data, placa, nome ou prontuário do condutor, e quilometragens inicial e final. Com dois condutores, usa-se comutação em um disco ou em dois discos." },
+    { "voz": "ana", "texto": "O odômetro tem divisão mínima de zero vírgula um quilômetro e capacidade de pelo menos noventa e nove mil novecentos e noventa e nove vírgula nove quilômetros. O velocímetro tem escala de um, dois, cinco ou dez quilômetros por hora." },
+    { "voz": "pedro", "texto": "Erros máximos, e aqui a pegadinha é trocar os números. No banco de ensaio, velocidade três por cento ou três quilômetros por hora. Na instalação, distância dois por cento ou vinte metros, e velocidade quatro por cento ou quatro quilômetros por hora. Em uso, distância quatro por cento ou quarenta metros, e velocidade seis por cento ou seis quilômetros por hora." },
+    { "voz": "ana", "texto": "O macete: na velocidade, banco três, instalação quatro, em uso seis. O erro de tempo é de dois minutos por vinte e quatro horas, e dez minutos por sete dias. Os registros do disco devem ser legíveis por pelo menos cinco anos." },
+    { "voz": "pedro", "texto": "Anexo dois, a fita diagrama. Ela tem memória circular não volátil das últimas vinte e quatro horas, constante k, aferição com senha de pelo menos oito caracteres, velocidade de zero a cento e cinquenta quilômetros por hora, com resolução de um quilômetro por hora, e relógio com precisão de zero vírgula zero cinco por cento." },
+    { "voz": "ana", "texto": "A fita tem largura de até setenta e cinco milímetros e impressora de pelo menos duzentos e cinquenta pontos por linha. O tipo A é impresso na fiscalização, com marco a cada cinco quilômetros e impressão em até três minutos. O tipo B é para análise de acidente em microcomputador." },
+    { "voz": "pedro", "texto": "Os prazos do Anexo dois são diferentes dos do corpo da resolução. Em acidente, as informações ficam em mídia eletrônica e impressa por cinco anos. Os dados de cada vinte e quatro horas são mantidos por um ano em meio magnético, por conta do usuário. Resumindo: cronotacógrafo, vinte e quatro horas; Anexo um, disco; Anexo dois, fita; guarda de noventa dias, e um ano em acidente. Faça os exercícios. Bons estudos." }
+  ]
+}

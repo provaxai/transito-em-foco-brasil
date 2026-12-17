@@ -1,0 +1,923 @@
+{
+  "id": "aula-32",
+  "numero": 32,
+  "titulo": "Identificação de veículos: Resolução 968/2022 (antiga 24/1998)",
+  "resumoAula": "A Resolução 968/2022: o VIN (17 caracteres), onde se grava, segunda gravação, etiqueta, vidros, regravações (R, A, RF), troca de agregados e a regularização de motor e de chassi (numeração removida, furtado ou roubado, duplicidade e DB).",
+  "edital": "O edital PRF/Cebraspe nº 1/2021 cita a Resolução CONTRAN nº 24/1998 (critério de identificação de veículos), revogada a partir de 1º de janeiro de 2025 pela Resolução CONTRAN nº 968/2022 (em vigor desde 1º de julho de 2022; requisitos para veículos produzidos ou importados a partir de 1º/1/2025). Texto lido: Resolução 968/2022 do site do CONTRAN, cotejada com os arts. 114 e 230, I, e 237 do CTB. Os Anexos I a III (alternativas do ano de fabricação, VIN fora do padrão e modelo de declaração) não foram estudados.",
+  "tempoEstimadoMin": 100,
+  "radar": {
+    "baseadoEm": "Texto da Resolução 968/2022 (artigos 1º a 51), conferido com o CTB (art. 114, 230, I, e 237). Todas as questões são inéditas.",
+    "peso": "Aula de peso 3 e muito próxima do trabalho do agente: VIN (3+6+8), gravações, caracteres R, A (dois), RF e DB, 60 dias para o motor trocado, motor removido ou furtado vai à polícia, e art. 230, I x art. 237.",
+    "pegadinhasClassicas": [
+      "VIN: 17 caracteres (WMI 3, VDS 6, VIS 8); 10º caractere = ano-modelo; lado direito; 0,2 mm; sem punção manual.",
+      "Regravação: autorizada, empresa credenciada, superfície virgem, local distinto, caractere R; adulterado: dois A (início e fim); erro de fábrica: RF.",
+      "Troca de câmbio, eixos, cabine e carroceria: comunicar; nota fiscal em 30 dias; RENAVAM em 30 dias.",
+      "Motor trocado: 60 dias; numeração removida ou furtado/roubado: autoridade policial; DA/UF e DJ/UF; nova gravação de 9 dígitos (UF + sequencial).",
+      "Duplicidade de chassi: comunicação com laudo e “DB” (dublê) em 60 dias.",
+      "Art. 230, I (identificador suprimido ou adulterado intencionalmente) e art. 237 (sem intenção ou não informar a troca de agregado)."
+    ]
+  },
+  "blocos": [
+    {
+      "id": "a32-b1",
+      "titulo": "O VIN e os identificadores do veículo: chassi, segunda gravação, motor, etiqueta e vidros (Res. 968/2022, arts. 1º a 13)",
+      "incidencia": "alta",
+      "lei": {
+        "artigo": "Res. CONTRAN 968/2022, arts. 1º a 13",
+        "texto": "Art. 1º Esta resolução estabelece o critério de identificação de veículos, a que se refere o art. 114 do Código de Trânsito Brasileiro (CTB).\n\nArt. 2º Os veículos fabricados, montados e encarroçados, nacionais ou importados, devem estar identificados na forma desta Resolução.\n\nParágrafo único. Excetuam-se do disposto no caput: I - os tratores; II - os veículos protótipos utilizados exclusivamente para competições esportivas e registrados na espécie competição; III - os veículos de uso bélico; e IV - os veículos destinados à exportação, quando não estiverem sujeitos ao registro e licenciamento.\n\nArt. 3º Para os efeitos desta Resolução, aplicam-se os seguintes termos e definições:\n\nI - VIN - Número de Identificação do Veículo: combinação de 17 caracteres, estruturada em três seções (WMI/VDS/VIS), designada a um veículo por seu fabricante para fins de identificação;\n\nII - WMI - Identificador Internacional do Fabricante: primeira seção do VIN, composta por 3 caracteres, que identifica o fabricante do veículo;\n\nIII - VDS - Seção Descritiva do Veículo: segunda seção do VIN, composta por 6 caracteres, que fornece informações descritivas das características gerais do veículo;\n\nIV - VIS - Seção Indicadora do Veículo: terceira e última seção do VIN, composta por 8 caracteres, que apresenta a combinação de caracteres para distinção dos veículos em produção;\n\nV - ETA - Etiqueta Autocolante: etiqueta em material de segurança, destrutível quando da tentativa de sua remoção;\n\nVII - NIEV - Número de Identificação do Equipamento Veicular: combinação de 17 caracteres designada a um equipamento veicular (carroceria) por seu fabricante para fins de identificação;\n\nVIII - NICV - Número de Identificação de Carroceria de Veículo: combinação de 21 caracteres designada a uma carroceria de ônibus pelo seu encarroçador;\n\nIX - SSP - Seção Sequencial de Produção: terceira seção do NICV, composta por 6 dígitos;\n\nXI - agregado: motor, caixa de câmbio, cabine, carroceria, eixo, ou qualquer outro componente de um veículo que pode ser utilizado como elemento de identificação.\n\nArt. 4º Conforme aplicação, os veículos de que trata esta Resolução devem ser identificados mediante os seguintes identificadores:\n\nI - VIN gravado no monobloco ou no chassi;\n\nII - número de identificação do(s) motor(es), quando existente(s) o(s) referido(s) agregado(s);\n\nIII - número de identificação da(s) caixa(s) de câmbio, quando existente(s), dos veículos automotores com Peso Bruto Total (PBT) igual ou superior a 4.536 quilogramas;\n\nIV - NIEV para carroceria, montada sobre chassi, quando a carroceria for implementada após a fabricação do veículo;\n\nV - NICV para carroceria de veículos de transporte coletivo de passageiros M2 e M3 (tipos ônibus e micro-ônibus), quando encarroçados;\n\nVI - número de identificação da cabine, quando existente o habitáculo do condutor e de passageiro(s) montado sobre o chassi;\n\nVII - número de identificação do(s) eixo(s) de tração dos veículos automotores com PBT igual ou superior a 4.536 quilogramas;\n\nVIII - número de identificação do(s) eixo(s) dos veículos rebocados com PBT superior a 3.500 quilogramas;\n\nIX - ETA, contendo VIN ou VIS;\n\nX - marcação do VIS nos vidros do veículo, quando existentes, conforme art. 9º desta Resolução;\n\nXI - plaqueta(s) ou etiqueta(s) adesiva(s) com a inscrição de pesos e capacidades conforme disposto em Resolução específica do CONTRAN sobre peso e dimensões de veículos, quando exigível;\n\nXII - plaqueta(s) com marcação do SSP para veículos M3 encarroçados; e\n\nXIII - uma identificação oculta contendo o número VIS ou número VIN em um dos locais a critério do fabricante, de acordo com as opções de identificação definidas no art. 6º: a) no monobloco; b) no chassi; c) na cabine; ou d) na carroceria, nos casos de ônibus e micro-ônibus.\n\nArt. 5º O VIN deve ser gravado no lado direito do chassi ou monobloco, de acordo com as especificações e formatos estabelecidos pela norma da Associação Brasileira de Normas Técnicas (ABNT) NBR 6066:2022, em profundidade mínima de 0,2 mm.\n\n§ 1º No caso de chassi ou monobloco não metálico, o VIN deve ser gravado em plaqueta metálica, destrutível quando da sua remoção, incorporada ou moldada na estrutura do chassi ou monobloco, durante a fabricação.\n\n§ 2º É vedado o processo de gravação do VIN por meio de punção manual, excetuando-se os fabricantes de veículos cuja produção não exceda a 500 unidades de veículos por ano.\n\n§ 3º Para os fins previstos no caput, o décimo caractere do VIN, estabelecido pela ABNT NBR 6066:2022, pode ser alfanumérico e deve corresponder obrigatoriamente à identificação do ano-modelo do veículo.\n\n§ 4º O ano-modelo somente pode ser imediatamente anterior, igual ou imediatamente posterior ao ano de fabricação do veículo.\n\n§ 5º Para os veículos tipo ciclomotor, motoneta, motocicleta, triciclo e quadriciclo, os caracteres do VIN devem ter altura mínima de 4 mm e devem ser gravados em ponto na coluna de suporte de direção ou no chassi monobloco.\n\n§ 7º É vedada a sobreposição de qualquer película sobre a gravação do VIN, com exceção daquelas originalmente aplicadas pelo fabricante para fins de proteção da gravação, desde que não impeça sua visualização ou inspeção.\n\nArt. 6º Uma segunda gravação do VIN deve ser feita conforme uma das seguintes alternativas: I - em alto relevo, com altura mínima de 0,2 mm; II - em plaqueta metálica colada, soldada ou rebitada, destrutível quando de sua remoção; III - em baixo relevo, com profundidade mínima de 0,2 mm; ou IV - em ETA, com exceção de reboques e semirreboques.\n\n§ 1º Para reboques e semirreboques, a segunda gravação do VIN deve ser feita na longarina esquerda, com as mesmas especificações da primeira gravação.\n\n§ 2º Para cabine ou monobloco, a segunda gravação do VIN deve ser feita no quadrante distinto ao da primeira marcação.\n\n§ 4º Os ciclomotores, motonetas, motocicletas, triciclos, quadriciclos, os chassis plataforma e os ônibus M3 encarroçados destinados ao transporte coletivo de passageiros estão isentos da segunda gravação do VIN.\n\nArt. 7º O número de identificação do motor deve ser gravado: I - no bloco do motor; II - em local de fácil acesso e visualização que possibilite sua identificação, considerando a posição do motor e demais componentes após a montagem do veículo; III - em alto ou baixo relevo; e IV - admite-se a utilização de caracteres alfanuméricos.\n\n§ 2º Para os ciclomotores, motonetas, motocicletas, triciclos e quadriciclos uma segunda gravação contendo o número de identificação do motor deve ser aplicada em etiqueta ou plaqueta destrutível quando da tentativa de sua remoção, resistente a intempéries e em um componente que não seja facilmente removido ou substituído.\n\nArt. 8º As ETA previstas no inciso IX do art. 4º devem: I - conter pelo menos o VIS; II - ser autocolantes; III - ser destrutíveis no caso de tentativa de sua remoção; IV - ser resistente a intempéries; e V - conter no mínimo um elemento de segurança, além do citado no inciso III.\n\n§ 1º As ETA devem ser afixadas: I - para os ciclomotores, motonetas, motocicletas, triciclos e quadriciclos: sob o assento ou na porção dianteira do veículo; e II - para os demais veículos automotores: a) uma na coluna da porta dianteira direita; e b) uma no compartimento do motor, quando existente; III - para os reboques e semirreboques: em uma das longarinas, em local distinto das gravações mencionadas nos arts. 5º e 6º.\n\n§ 4º É vedada a sobreposição de qualquer película sobre a ETA.\n\nArt. 9º A marcação do VIS nos vidros do veículo deve ser feita da seguinte forma: I - em um dos para-brisas e em um dos vidros traseiros, quando existentes; e II - em pelo menos dois vidros de cada lado do veículo, quando existentes, excetuados os quebra-ventos.\n\nArt. 12. É obrigatória a gravação do ano de fabricação do veículo no chassi ou monobloco, conforme estabelece o § 1° do art. 114 do CTB.\n\n§ 4º A identificação do ano de fabricação por meio de gravação no chassi ou monobloco deve ser realizada nas imediações do VIN, em 4 algarismos, na profundidade mínima de 0,2 mm e altura mínima dos caracteres de 4 mm para ciclomotores, motonetas, motocicletas, triciclos e quadriciclos e de 7 mm para os demais veículos.\n\nArt. 13. § 3º Todas as vezes que houver alteração nos modelos dos veículos, nos padrões ou nos locais de gravação de qualquer um dos números de identificação elencados no art. 4º, os fabricantes, importadores ou encarroçadores deverão atualizar junto ao órgão máximo executivo de trânsito da União, com antecedência mínima de trinta dias, as alterações realizadas nos elementos de identificação veicular."
+      },
+      "explicacao": "**Situação do edital:** a **Resolução 24/1998** (identificação de veículos), do edital, foi **revogada** pela **Resolução CONTRAN 968/2022** (junto com a 836/1997, 282/2008, 325/2009, 581/2016 e 634/2016), **em vigor desde 1º de julho de 2022**, **com os requisitos de identificação valendo para veículos produzidos ou importados a partir de 1º de janeiro de 2025** (art. 49; **revogações a partir de 1º/1/2025**). A base é o **art. 114 do CTB**: **o veículo é identificado por caracteres gravados no chassi ou monobloco, reproduzidos em outras partes**; a gravação é do **fabricante ou montador**, com **ano de fabricação que não pode ser alterado**; **regravações dependem de prévia autorização** e de **estabelecimento credenciado**.\n\n**Exceções (art. 2º):** **tratores**; **protótipos de competição** (espécie competição); **veículos de uso bélico**; **veículos para exportação não sujeitos a registro**.\n\n**VIN (Número de Identificação do Veículo):** **17 caracteres em três seções**: **WMI** (**3** caracteres: identifica o **fabricante**), **VDS** (**6** caracteres: **características gerais**) e **VIS** (**8** caracteres: **distingue os veículos em produção**). **ETA** = **etiqueta autocolante, destrutível se removida**. **NIEV** = identificação do **equipamento (carroçaria)**, **17 caracteres**; **NICV** = identificação da **carroçaria de ônibus**, **21 caracteres**; **SSP** = **6 dígitos** do NICV. **Agregado** = motor, câmbio, cabine, carroceria, eixo ou outro componente usado para identificar.\n\n**Identificadores (art. 4º):** **VIN no chassi ou monobloco**; **número do motor**; **câmbio** (veículos com **PBT igual ou superior a 4.536 kg**); **NIEV**; **NICV** (ônibus e micro-ônibus encarroçados, M2 e M3); **cabine**; **eixos de tração** (PBT **≥ 4.536 kg**); **eixos de rebocados** (PBT **superior a 3.500 kg**); **ETA com VIN ou VIS**; **VIS nos vidros**; **plaqueta de pesos e capacidades**; **plaqueta do SSP** (M3 encarroçados); e **uma identificação OCULTA** (com VIS ou VIN) no monobloco, chassi, cabine ou carroceria (ônibus). **Isentos da oculta:** ciclomotores, motonetas, motocicletas, triciclos, quadriciclos, reboques, semirreboques e M3.\n\n**PRIMEIRA gravação do VIN (art. 5º):** **lado DIREITO do chassi ou monobloco**, norma **ABNT NBR 6066:2022**, **profundidade mínima de 0,2 mm**. **Não metálico:** plaqueta metálica destrutível **incorporada na fabricação**. **Proibida a punção manual**, **exceto fabricantes de até 500 veículos por ano**. **O 10º caractere do VIN = ANO-MODELO**, que só pode ser **o ano anterior, o mesmo ano ou o ano seguinte ao de fabricação**. **Motos e assemelhados:** caracteres de **no mínimo 4 mm**, em ponto, na **coluna de direção** ou no chassi monobloco. **Proibida película sobre o VIN** (exceto a original de proteção do fabricante).\n\n**SEGUNDA gravação (art. 6º):** **alto relevo (0,2 mm)**, **plaqueta metálica destrutível**, **baixo relevo (0,2 mm)** ou **ETA** (**exceto reboques e semirreboques**). **Reboques e semirreboques: na longarina ESQUERDA.** **Cabine ou monobloco: em quadrante DISTINTO do da primeira.** **Isentos:** motos e assemelhados, chassis plataforma e ônibus M3 encarroçados.\n\n**Motor (art. 7º):** gravado **no BLOCO**, em local de **fácil acesso e visualização**, em **alto ou baixo relevo**, com **caracteres alfanuméricos**. **Motos e assemelhados:** **segunda gravação em etiqueta ou plaqueta destrutível**.\n\n**ETA (art. 8º):** contém **pelo menos o VIS**, é **autocolante, destrutível, resistente a intempéries** e com **pelo menos mais um elemento de segurança**. **Onde:** **motos e assemelhados: sob o assento ou na parte dianteira**; **demais automotores: uma na coluna da porta dianteira DIREITA e uma no compartimento do motor**; **reboques e semirreboques: numa longarina**. **Proibida película sobre a ETA.**\n\n**VIS nos vidros (art. 9º):** **em um para-brisa e em um vidro traseiro**, e **em pelo menos dois vidros de cada lado** (**exceto quebra-ventos**). **Ano de fabricação (art. 12):** **obrigatório gravar no chassi ou monobloco**, perto do VIN, **em 4 algarismos, 0,2 mm de profundidade, altura de 4 mm (motos) ou 7 mm (demais)**.",
+      "resumo": [
+        "A Res. 968/2022 revogou a 24/1998 (e outras 5); vigora desde 1º/7/2022, com requisitos para veículos produzidos ou importados a partir de 1º/1/2025.",
+        "Ficam de fora: tratores, protótipos de competição, uso bélico e exportação não sujeita a registro.",
+        "VIN: 17 caracteres; WMI (3, fabricante), VDS (6, características) e VIS (8, distinção).",
+        "VIN gravado no lado direito do chassi ou monobloco, com 0,2 mm de profundidade; proibida a punção manual (exceto fabricantes de até 500 veículos por ano).",
+        "O 10º caractere do VIN é o ano-modelo, que só pode ser o ano anterior, o mesmo ou o seguinte ao de fabricação.",
+        "Segunda gravação: relevo, plaqueta ou ETA; reboques e semirreboques na longarina esquerda; cabine ou monobloco em quadrante distinto.",
+        "ETA: mínimo o VIS, destrutível; coluna da porta dianteira direita e compartimento do motor; película proibida sobre VIN e ETA.",
+        "VIS nos vidros: um para-brisa, um vidro traseiro e dois vidros de cada lado (exceto quebra-ventos).",
+        "Ano de fabricação gravado no chassi ou monobloco, em 4 algarismos, com altura de 4 mm (motos) ou 7 mm (demais)."
+      ],
+      "macete": "VIN = 17 = WMI 3 + VDS 6 + VIS 8. 10º caractere = ANO-MODELO. Gravação: lado DIREITO · 0,2 mm · sem punção manual. 2ª gravação: longarina ESQUERDA (reboque). ETA: porta dianteira DIREITA + compartimento do motor. VIS nos vidros: 1 para-brisa + 1 traseiro + 2 por lado.",
+      "pegadinhas": [
+        "Dizer que a Res. 24/1998 continua em vigor (revogada pela 968/2022).",
+        "Dizer que o VIN tem 15 caracteres (tem 17: 3 + 6 + 8).",
+        "Dizer que o VIS tem 3 caracteres (3 é o WMI; o VIS tem 8).",
+        "Dizer que o VIN é gravado no lado esquerdo do chassi (é no lado direito; a segunda gravação de reboques é na longarina esquerda).",
+        "Dizer que o ano-modelo pode ser dois anos após o de fabricação (no máximo o ano seguinte).",
+        "Dizer que a película é permitida sobre a ETA se for transparente (vedada qualquer película sobre a ETA e sobre o VIN, exceto a original do fabricante)."
+      ],
+      "questoes": [
+        {
+          "id": "a32-q01",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "A Resolução CONTRAN nº 968/2022 estabelece o critério de identificação de veículos a que se refere o art. 114 do CTB.",
+          "gabarito": "C",
+          "comentario": "Certo. A Resolução CONTRAN nº 968/2022 estabelece o critério de identificação de veículos a que se refere o art. 114 do CTB (art. 1º).",
+          "dispositivo": "Res. CONTRAN 968/2022, art. 1º"
+        },
+        {
+          "id": "a32-q02",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Excetuam-se da resolução os tratores, os protótipos utilizados exclusivamente em competições esportivas, os veículos de uso bélico e os destinados à exportação quando não sujeitos a registro e licenciamento.",
+          "gabarito": "C",
+          "comentario": "Certo. Ficam fora da resolução os tratores, os veículos protótipos usados exclusivamente em competições esportivas e registrados na espécie competição, os veículos de uso bélico e os destinados à exportação, quando não sujeitos a registro e licenciamento (art. 2º, parágrafo único). Os demais, nacionais ou importados, devem ser identificados conforme a resolução (caput).",
+          "dispositivo": "Res. CONTRAN 968/2022, art. 2º, p. único"
+        },
+        {
+          "id": "a32-q03",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O VIN é uma combinação de 17 caracteres estruturada em três seções: WMI, VDS e VIS.",
+          "gabarito": "C",
+          "comentario": "Certo. O VIN (Número de Identificação do Veículo) é uma combinação de 17 caracteres, estruturada em três seções: WMI (3 caracteres, identifica o fabricante), VDS (6 caracteres, descreve o veículo) e VIS (8 caracteres, distingue os veículos em produção) (art. 3º, I a IV).",
+          "dispositivo": "Res. CONTRAN 968/2022, art. 3º, I"
+        },
+        {
+          "id": "a32-q04",
+          "tipo": "me",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "A seção do VIN que identifica o fabricante do veículo, composta por 3 caracteres, é o:",
+          "opcoes": [
+            "VDS.",
+            "VIS.",
+            "WMI.",
+            "NIEV.",
+            "NICV."
+          ],
+          "gabarito": "C",
+          "comentario": "WMI: primeira seção, 3 caracteres. VDS: 6 caracteres (descritiva). VIS: 8 caracteres.",
+          "dispositivo": "Res. CONTRAN 968/2022, art. 3º, II"
+        },
+        {
+          "id": "a32-q05",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O VIS é a terceira e última seção do VIN, composta por 3 caracteres, e identifica o fabricante.",
+          "gabarito": "E",
+          "comentario": "O VIS tem 8 caracteres e distingue os veículos em produção. Quem identifica o fabricante é o WMI, de 3 caracteres.",
+          "dispositivo": "Res. CONTRAN 968/2022, art. 3º, II e IV"
+        },
+        {
+          "id": "a32-q06",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "A ETA é uma etiqueta autocolante em material de segurança, destrutível quando da tentativa de sua remoção.",
+          "gabarito": "C",
+          "comentario": "Certo. A ETA (etiqueta autocolante) é uma etiqueta em material de segurança, destrutível quando se tenta removê-la (art. 3º, V). Por ser destrutível, denuncia a tentativa de adulteração.",
+          "dispositivo": "Res. CONTRAN 968/2022, art. 3º, V"
+        },
+        {
+          "id": "a32-q07",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O NICV é a combinação de 21 caracteres designada a uma carroceria de ônibus pelo seu encarroçador.",
+          "gabarito": "C",
+          "comentario": "Certo. O NICV (Número de Identificação de Carroceria de Veículo) é a combinação de 21 caracteres designada a uma carroceria de ônibus pelo seu encarroçador (art. 3º, VIII). O NIEV, de 17 caracteres, identifica o equipamento veicular (carroceria) em geral (inciso VII).",
+          "dispositivo": "Res. CONTRAN 968/2022, art. 3º, VIII"
+        },
+        {
+          "id": "a32-q08",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O número de identificação da caixa de câmbio e dos eixos de tração é exigido para veículos automotores com PBT igual ou superior a 9.072 quilogramas.",
+          "gabarito": "E",
+          "comentario": "Errado. O item trocou “4.536 quilogramas” por “9.072 quilogramas”; o correto é “4.536 quilogramas”. (Res. CONTRAN 968/2022, art. 4º).",
+          "dispositivo": "Res. CONTRAN 968/2022, art. 4º"
+        },
+        {
+          "id": "a32-q09",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O VIN deve ser gravado no lado esquerdo do chassi ou monobloco, em profundidade mínima de 0,2 mm, conforme a ABNT NBR 6066:2022.",
+          "gabarito": "E",
+          "comentario": "Errado. O item trocou “lado direito” por “lado esquerdo”; o correto é “lado direito”. (Res. CONTRAN 968/2022, art. 5º).",
+          "dispositivo": "Res. CONTRAN 968/2022, art. 5º"
+        },
+        {
+          "id": "a32-q10",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "É vedada a gravação do VIN por punção manual, exceto para fabricantes cuja produção não exceda 500 unidades por ano.",
+          "gabarito": "C",
+          "comentario": "Certo. É vedada a gravação do VIN por punção manual, exceto para fabricantes cuja produção não exceda 500 unidades por ano (art. 5º, § 2º).",
+          "dispositivo": "Res. CONTRAN 968/2022, art. 5º, § 2º"
+        },
+        {
+          "id": "a32-q11",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O décimo caractere do VIN deve corresponder obrigatoriamente ao ano-modelo, que somente pode ser imediatamente anterior, igual ou imediatamente posterior ao ano de fabricação.",
+          "gabarito": "C",
+          "comentario": "Certo. O décimo caractere do VIN corresponde obrigatoriamente ao ano-modelo, que só pode ser o ano imediatamente anterior, o mesmo ou o imediatamente posterior ao ano de fabricação (art. 5º, §§ 3º e 4º).",
+          "dispositivo": "Res. CONTRAN 968/2022, art. 5º, §§ 3º e 4º"
+        },
+        {
+          "id": "a32-q12",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O ano-modelo pode ser até dois anos posterior ao ano de fabricação do veículo.",
+          "gabarito": "E",
+          "comentario": "Somente pode ser imediatamente anterior, igual ou imediatamente posterior ao ano de fabricação.",
+          "dispositivo": "Res. CONTRAN 968/2022, art. 5º, § 4º"
+        },
+        {
+          "id": "a32-q13",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "É vedada a sobreposição de qualquer película sobre a gravação do VIN, exceto a aplicada originalmente pelo fabricante para proteção da gravação, que não impeça a visualização.",
+          "gabarito": "C",
+          "comentario": "Certo. É vedada a sobreposição de qualquer película sobre a gravação do VIN, exceto a aplicada originalmente pelo fabricante para proteger a gravação, desde que não impeça a visualização (art. 5º, § 7º).",
+          "dispositivo": "Res. CONTRAN 968/2022, art. 5º, § 7º"
+        },
+        {
+          "id": "a32-q14",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Para reboques e semirreboques, a segunda gravação do VIN deve ser feita na longarina esquerda, com as mesmas especificações da primeira.",
+          "gabarito": "C",
+          "comentario": "Certo. Nos reboques e semirreboques, a segunda gravação do VIN é feita na longarina esquerda, com as mesmas especificações da primeira (art. 6º, § 1º).",
+          "dispositivo": "Res. CONTRAN 968/2022, art. 6º, § 1º"
+        },
+        {
+          "id": "a32-q15",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O número de identificação do motor deve ser gravado no bloco do motor, em local de fácil acesso e visualização, em alto ou baixo relevo.",
+          "gabarito": "C",
+          "comentario": "Certo. O número de identificação do motor deve ser gravado no bloco do motor, em local de fácil acesso e visualização, em alto ou baixo relevo (art. 7º).",
+          "dispositivo": "Res. CONTRAN 968/2022, art. 7º"
+        },
+        {
+          "id": "a32-q16",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Nos automotores em geral, a ETA deve ser afixada uma na coluna da porta dianteira direita e uma no compartimento do motor, quando existente.",
+          "gabarito": "C",
+          "comentario": "Certo. Nos automotores em geral, a ETA é afixada uma na coluna da porta dianteira direita e uma no compartimento do motor, quando existente (art. 8º, § 1º, II).",
+          "dispositivo": "Res. CONTRAN 968/2022, art. 8º, § 1º",
+          "soSimulado": true
+        },
+        {
+          "id": "a32-q17",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "A marcação do VIS nos vidros deve ser feita em um dos para-brisas, em um dos vidros traseiros e em pelo menos dois vidros de cada lado do veículo, excetuados os quebra-ventos.",
+          "gabarito": "C",
+          "comentario": "Certo. A marcação do VIS nos vidros é feita em um dos para-brisas, em um dos vidros traseiros e em pelo menos dois vidros de cada lado do veículo, excetuados os quebra-ventos (art. 9º).",
+          "dispositivo": "Res. CONTRAN 968/2022, art. 9º",
+          "soSimulado": true
+        },
+        {
+          "id": "a32-q18",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "A gravação do ano de fabricação no chassi ou monobloco é facultativa, pois o ano-modelo já consta do VIN.",
+          "gabarito": "E",
+          "comentario": "Errado. A gravação do ano de fabricação no chassi ou monobloco é obrigatória, conforme o art. 114, § 1º, do CTB (art. 12). O ano-modelo, que consta do VIN, é outra informação, e não substitui o ano de fabricação.",
+          "dispositivo": "Res. CONTRAN 968/2022, art. 12",
+          "soSimulado": true
+        },
+        {
+          "id": "a32-q19",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "A segunda gravação do VIN é dispensada para todos os veículos de transporte coletivo de passageiros.",
+          "gabarito": "E",
+          "comentario": "Estão isentos os ciclomotores, motonetas, motocicletas, triciclos, quadriciclos, chassis plataforma e ônibus M3 encarroçados, não todos os de transporte coletivo.",
+          "dispositivo": "Res. CONTRAN 968/2022, art. 6º, § 4º",
+          "soSimulado": true
+        },
+        {
+          "id": "a32-q20",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O VIN do automóvel é gravado no lado esquerdo do chassi ou monobloco, e a segunda gravação, no direito.",
+          "gabarito": "E",
+          "comentario": "A primeira gravação é no lado direito; a segunda, conforme o art. 6º (por exemplo, quadrante distinto).",
+          "dispositivo": "Res. CONTRAN 968/2022, arts. 5º e 6º",
+          "soSimulado": true
+        },
+        {
+          "id": "a32-q60",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Além da gravação no chassi ou monobloco, os veículos deverão ser identificados, no mínimo, com os caracteres VIS (número sequencial de produção) do VIN, dentre outros compartimentos e componentes, em pelo menos dois vidros de cada lado do veículo, quando existentes, excetuados os quebra-ventos.",
+          "gabarito": "C",
+          "comentario": "Passo a passo: o VIN tem 17 caracteres: WMI (3, o fabricante), VDS (6, as características) e VIS (8, o número sequencial de produção). Além do chassi ou monobloco, o VIS é gravado nos vidros: um no para-brisa, um no vidro traseiro e dois em cada lado do veículo, quando existirem, exceto os quebra-ventos. Pelo menos dois vidros de cada lado está certo. CERTO.",
+          "dispositivo": "Res. CONTRAN 968/2022, arts. 1º a 13",
+          "soSimulado": true
+        },
+        {
+          "id": "a32-q61",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Os veículos dispensados dos critérios de identificação veicular regulamentados pelo CONTRAN (Res. 968/2022) são os tratores e todas as viaturas das Forças Armadas.",
+          "gabarito": "E",
+          "comentario": "Passo a passo: a Res. 968/2022 (que revogou a 24/1998) não se aplica a tratores, protótipos de competição, veículos de uso bélico e veículos de exportação não sujeitos a registro. \"Todas as viaturas das Forças Armadas\" é exagero: só o uso bélico fica fora. ERRADO.",
+          "dispositivo": "Res. CONTRAN 968/2022, arts. 1º a 13",
+          "soSimulado": true
+        },
+        {
+          "id": "a32-q62",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Além da gravação no chassi ou monobloco, os veículos serão identificados, no mínimo, com os caracteres VIS (número sequencial de produção), por gravação, na profundidade mínima de 0,4 mm, quando em chapas ou plaqueta colada, soldada ou rebitada, destrutível quando de sua remoção.",
+          "gabarito": "E",
+          "comentario": "Passo a passo: a gravação do VIN tem profundidade de 0,2 mm (e não 0,4 mm), e o item também é incompleto. Na etiqueta (ETA), o mínimo gravado é o VIS, e ela é destrutível ao ser removida. Macete: 0,2 mm. ERRADO.",
+          "dispositivo": "Res. CONTRAN 968/2022, arts. 1º a 13",
+          "soSimulado": true
+        },
+        {
+          "id": "a32-q64",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Para fins de identificação veicular, o décimo caractere do VIN, estabelecido pela NBR 6066, deverá ser sempre numérico.",
+          "gabarito": "E",
+          "comentario": "Passo a passo: o 10º caractere do VIN representa o ano-modelo do veículo, que só pode ser o ano anterior, o mesmo ou o seguinte ao de fabricação. Na NBR 6066 esse caractere é uma LETRA ou um NÚMERO (código do ano), e não somente numérico. ERRADO.",
+          "dispositivo": "Res. CONTRAN 968/2022, arts. 1º a 13",
+          "soSimulado": true
+        }
+      ]
+    },
+    {
+      "id": "a32-b2",
+      "titulo": "Regravações, caracteres “R”, “A”, “RF”, troca de agregados e reposição de etiquetas (Res. 968/2022, arts. 14 a 26)",
+      "incidencia": "alta",
+      "lei": {
+        "artigo": "Res. CONTRAN 968/2022, arts. 14 a 26",
+        "texto": "Art. 14. As regravações dos números identificadores previstos no art. 4º e as eventuais substituições ou reposições de etiquetas destrutíveis e plaquetas metálicas, quando necessárias, dependem de prévia autorização do órgão ou entidade executivo de trânsito competente, mediante justificada razão e comprovação da propriedade e originalidade do veículo e agregados, sendo somente processadas por empresas credenciadas pelos órgãos ou entidades executivos de trânsito dos Estados ou do Distrito Federal.\n\n§ 1º A regravação do VIN no chassi ou monobloco, prevista no caput, deverá ser feita de acordo com as especificações vigentes e formatos estabelecidos pela ABNT NBR 15180:2004, e suas alterações, em profundidade mínima de 0,2 mm.\n\n§ 2º As regravações dos itens elencados nos incisos I, III, IV, VI, VII e VIII do art. 4º desta Resolução devem ser feitas em superfícies virgens das peças e em local distinto do da gravação original, contendo os mesmos caracteres da numeração de origem, acrescidos do caractere \"R\".\n\n§ 3º As gravações dos números identificadores, por motivo de adulteração, deteriorados acidentalmente ou não, devem ser anuladas acrescentando dois caracteres \"A\" justapostos um ao início e outro ao final da gravação.\n\n§ 4º As etiquetas destrutíveis ou plaquetas metálicas referidas no caput devem ser fornecidas pelo fabricante ou importador do veículo, somente mediante autorização do órgão ou entidade executivo de trânsito do Estado ou do Distrito Federal.\n\n§ 7º A empresa credenciada para regravação de chassis deve encaminhar registro fotográfico do resultado da remarcação ao órgão ou entidade executivo de trânsito de registro do veículo.\n\nArt. 15. As empresas fabricantes ou importadores que por qualquer motivo tenham gravado o VIN incorretamente, independentemente do tipo de falha ou erro, estão autorizadas a executar a necessária correção da gravação original.\n\n§ 3º A anulação da gravação incorreta se dá pela inserção da letra \"A\" justaposta uma ao início e outra ao final do VIN, separada por divisor.\n\n§ 4º A remarcação da gravação deve ser feita em superfície virgem, preferencialmente adjacente à gravação anulada, com a inserção do VIN correto seguido da partícula \"RF\", indicando ter sido regravada de fábrica, com o mesmo padrão da gravação anulada.\n\n§ 5º O cadastramento no sistema deverá constar o VIN acrescido da partícula \"RF\".\n\nArt. 16. A caixa de câmbio, os eixos, a cabine e a carroceria identificados conforme o art. 4º podem ser substituídos mediante comunicação ao órgão ou entidade executivo de trânsito de registro do veículo.\n\n§ 1º O proprietário do veículo deve encaminhar ao órgão ou entidade executivo de trânsito do Estado ou do Distrito Federal comprovante de procedência do agregado substituído por meio de sua nota fiscal, no prazo máximo de trinta dias de sua emissão.\n\n§ 2º Os órgãos e entidades executivos de trânsito dos Estados ou do Distrito Federal devem registrar a alteração no Registro Nacional de Veículos Automotores (RENAVAM), no prazo máximo de trinta dias contados da data da comunicação.\n\nArt. 18. O proprietário do veículo ou representante legal deve obter autorização para substituição ou reposição de ETA ou plaquetas metálicas mediante a realização de vistoria do veículo.\n\n§ 1º A autorização de expedição de novo componente de identificação deve ser emitida pelo órgão ou entidade executivo de trânsito no qual o veículo esteja registrado e terá validade de sessenta dias a partir da data de sua emissão.\n\n§ 2º O fabricante do veículo somente poderá expedir componentes de identificação mediante apresentação da referida autorização.\n\nArt. 19. A autorização deve conter: I - dados do proprietário do veículo; II - identificação do veículo: marca/modelo/versão, VIN, placa e RENAVAM; III - quantidade e identificações a serem substituídas ou repostas; e IV - motivo da solicitação.\n\nArt. 20. O processo de solicitação do(s) componente(s) de identificação deve ser realizado pelo proprietário ou representante legal por intermédio de concessionária autorizada da marca do veículo, a seu critério de escolha.\n\nArt. 22. O serviço de instalação do componente de identificação deve ser realizado pelo órgão ou entidade executivo de trânsito do Estado ou do Distrito Federal ou pela concessionária autorizada da marca do veículo.\n\n§ 1º No caso da concessionária proceder com a instalação do componente de identificação, esta deve: I - comprovar a afixação dos sinais identificadores por meio do envio de laudo fotográfico ao órgão ou entidade executivo de trânsito que emitiu a autorização; e II - emitir a nota fiscal do serviço de instalação do componente de identificação, referenciando o número do ofício.\n\nArt. 24. É responsabilidade do proprietário: I - retirar o(s) componente(s) de identificação requerido(s) ao concessionário e arcar com os custos da aquisição; II - garantir que a instalação da identificação seja realizada pelo concessionário ou pelo órgão ou entidade de trânsito competente; e III - regularizar devidamente o veículo junto ao órgão ou entidade executivo de trânsito no qual o veículo esteja registrado, em até trinta dias após a emissão da nota fiscal de que trata o inciso IV do art. 21."
+      },
+      "explicacao": "**REGRAVAÇÃO (art. 14), base no art. 114, § 2º, do CTB:** **depende de PRÉVIA AUTORIZAÇÃO do órgão executivo de trânsito competente**, com **justificada razão** e **comprovação da propriedade e da originalidade do veículo e dos agregados**, e **só por empresas CREDENCIADAS pelo órgão do Estado ou do DF**.\n\n**Regras da regravação:**\n\n**VIN no chassi ou monobloco:** norma **ABNT NBR 15180:2004**, **0,2 mm de profundidade** (§ 1º).\n\n**Itens dos incisos I, III, IV, VI, VII e VIII do art. 4º** (**VIN, câmbio, NIEV, cabine, eixos de tração e eixos de rebocados**): **superfície VIRGEM**, **local DISTINTO do original**, **mesmos caracteres + o caractere “R”** (§ 2º).\n\n**Gravação ADULTERADA ou deteriorada: é ANULADA com dois caracteres “A” justapostos, UM NO INÍCIO e outro NO FINAL** (§ 3º).\n\n**Etiquetas e plaquetas** são **fornecidas pelo fabricante ou importador**, **só com autorização do órgão do Estado ou do DF** (§ 4º). A **empresa credenciada envia registro FOTOGRÁFICO** da remarcação do chassi ao órgão de registro (§ 7º).\n\n**ERRO DE FÁBRICA no VIN (art. 15):** **o fabricante ou importador pode corrigir**; **anula com “A” no início e no fim, separada por divisor**; **remarca em superfície virgem, de preferência ao lado, com o VIN correto + “RF” (regravado de fábrica)**; **o cadastro no sistema traz o VIN + “RF”**.\n\n**TROCA DE AGREGADOS (art. 16):** **câmbio, eixos, cabine e carroceria** podem ser substituídos **mediante COMUNICAÇÃO ao órgão de registro**; o proprietário envia a **nota fiscal em no máximo 30 dias** da emissão; o órgão **registra no RENAVAM em até 30 dias** da comunicação. (Quem **deixa de informar** a troca comete a infração do **art. 237**: **Art. 48**.)\n\n**REPOSIÇÃO DE ETA E PLAQUETAS (arts. 17 a 26):** exige **autorização mediante VISTORIA**, **emitida pelo órgão de registro**, com **validade de 60 dias**; o **fabricante só fornece com a autorização**. **A autorização traz:** dados do proprietário; **marca/modelo/versão, VIN, placa e RENAVAM**; **quantidade e identificações**; **motivo**. O pedido é feito **pelo proprietário por concessionária autorizada da marca**. **Instalação:** pelo **órgão de trânsito** ou pela **concessionária** (que envia **laudo fotográfico** e emite **nota fiscal referenciando o ofício**). **Proprietário:** retira o componente e paga, garante a instalação correta e **regulariza o veículo em até 30 dias** da nota fiscal.",
+      "resumo": [
+        "Regravação depende de prévia autorização do órgão de trânsito, com comprovação de propriedade e originalidade, e só por empresas credenciadas pelo Estado ou DF.",
+        "Regravação do VIN pela NBR 15180:2004, com 0,2 mm; regravação de VIN, câmbio, NIEV, cabine e eixos: superfície virgem, local distinto, mesmos caracteres + “R”.",
+        "Gravação adulterada ou deteriorada é anulada com dois “A”, um no início e outro no fim.",
+        "Erro de fábrica no VIN: o fabricante corrige; anula com “A” e remarca com o VIN correto + “RF”.",
+        "Câmbio, eixos, cabine e carroceria podem ser trocados com comunicação ao órgão de registro; nota fiscal em até 30 dias; RENAVAM atualizado em até 30 dias.",
+        "Reposição de ETA e plaquetas: autorização do órgão de registro após vistoria, validade de 60 dias; pedido por concessionária; laudo fotográfico; proprietário regulariza em até 30 dias."
+      ],
+      "macete": "REGRAVAÇÃO: autorizada + credenciada. Mesmo número + “R”. ADULTERADO = “A” no começo e “A” no fim. ERRO DE FÁBRICA = “RF”. Troca de câmbio/eixo/cabine/carroceria: COMUNICAR, NF em 30 dias, RENAVAM em 30. Autorização de etiqueta: vistoria, 60 DIAS.",
+      "pegadinhas": [
+        "Dizer que a regravação pode ser feita por qualquer oficina (só por empresas credenciadas, com prévia autorização).",
+        "Dizer que a regravação repete o número no mesmo local, sem letra (em superfície virgem, local distinto, com o caractere “R”).",
+        "Dizer que a anulação da gravação adulterada é com um único “A” (dois: um no início e outro no fim).",
+        "Dizer que “RF” indica regravação feita pelo órgão de trânsito (indica regravação de fábrica).",
+        "Dizer que a troca de cabine dispensa comunicação ao órgão de trânsito (deve ser comunicada, com nota fiscal em até 30 dias).",
+        "Dizer que a autorização para reposição de etiqueta vale por 6 meses (valida por 60 dias)."
+      ],
+      "questoes": [
+        {
+          "id": "a32-q21",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "As regravações dos números identificadores dependem de prévia autorização do órgão executivo de trânsito competente, mediante justificada razão e comprovação da propriedade e da originalidade do veículo e agregados, e só podem ser processadas por empresas credenciadas.",
+          "gabarito": "C",
+          "comentario": "Certo. As regravações dos números identificadores dependem de prévia autorização do órgão de trânsito competente, mediante justificada razão e comprovação da propriedade e da originalidade do veículo e dos agregados, e só são processadas por empresas credenciadas pelos órgãos dos Estados ou do DF (art. 14, caput). O mesmo vale para substituir ou repor etiquetas e plaquetas.",
+          "dispositivo": "Res. CONTRAN 968/2022, art. 14"
+        },
+        {
+          "id": "a32-q22",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "A regravação de itens como o VIN, o câmbio, a cabine e os eixos deve ser feita em superfície virgem, em local distinto do da gravação original, com os mesmos caracteres acrescidos do caractere “R”.",
+          "gabarito": "C",
+          "comentario": "Certo. As regravações do VIN, da caixa de câmbio, da cabine e dos eixos (itens I, III, IV, VI, VII e VIII do art. 4º) são feitas em superfície virgem, em local distinto do da gravação original, com os mesmos caracteres de origem acrescidos do caractere “R” (art. 14, § 2º). A regravação do VIN segue a ABNT NBR 15180, com profundidade mínima de 0,2 mm (§ 1º).",
+          "dispositivo": "Res. CONTRAN 968/2022, art. 14, § 2º"
+        },
+        {
+          "id": "a32-q23",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "A regravação do VIN deve ser feita no mesmo local da gravação original, sem acréscimo de caractere, para preservar a identidade do veículo.",
+          "gabarito": "E",
+          "comentario": "Deve ser em superfície virgem, em local distinto, com o caractere “R” acrescentado.",
+          "dispositivo": "Res. CONTRAN 968/2022, art. 14, § 2º"
+        },
+        {
+          "id": "a32-q24",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "As gravações adulteradas ou deterioradas devem ser anuladas acrescentando dois caracteres “A” justapostos, um ao início e outro ao final da gravação.",
+          "gabarito": "C",
+          "comentario": "Certo. As gravações adulteradas ou deterioradas, acidentalmente ou não, são anuladas acrescentando dois caracteres “A” justapostos, um no início e outro no final da gravação (art. 14, § 3º).",
+          "dispositivo": "Res. CONTRAN 968/2022, art. 14, § 3º"
+        },
+        {
+          "id": "a32-q25",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "As etiquetas destrutíveis e plaquetas metálicas devem ser fornecidas pelo fabricante ou importador, somente mediante autorização do órgão executivo de trânsito do Estado ou do DF.",
+          "gabarito": "C",
+          "comentario": "Certo. As etiquetas destrutíveis e as plaquetas metálicas são fornecidas pelo fabricante ou importador do veículo, somente mediante autorização do órgão de trânsito do Estado ou do DF (art. 14, § 4º).",
+          "dispositivo": "Res. CONTRAN 968/2022, art. 14, § 4º"
+        },
+        {
+          "id": "a32-q26",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "A empresa credenciada para regravação de chassis deve encaminhar registro fotográfico do resultado da remarcação ao órgão de trânsito de registro do veículo.",
+          "gabarito": "C",
+          "comentario": "Certo. A empresa credenciada para regravar chassis deve encaminhar registro fotográfico do resultado da remarcação ao órgão de trânsito de registro do veículo (art. 14, § 7º).",
+          "dispositivo": "Res. CONTRAN 968/2022, art. 14, § 7º"
+        },
+        {
+          "id": "a32-q27",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Os fabricantes e importadores que gravaram o VIN incorretamente estão autorizados a corrigir a gravação original.",
+          "gabarito": "C",
+          "comentario": "Certo. Os fabricantes ou importadores que, por qualquer motivo, gravaram o VIN incorretamente, independentemente do tipo de falha, estão autorizados a corrigir a gravação original (art. 15).",
+          "dispositivo": "Res. CONTRAN 968/2022, art. 15"
+        },
+        {
+          "id": "a32-q28",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Na correção de erro de gravação do VIN pelo fabricante, a remarcação é feita com o VIN correto seguido da partícula “RF”, indicando regravação de fábrica.",
+          "gabarito": "C",
+          "comentario": "Certo. Na correção feita pelo fabricante, a gravação incorreta é anulada com a letra “A” no início e no fim do VIN, separada por divisor, e a remarcação traz o VIN correto seguido da partícula “RF”, indicando regravação de fábrica (art. 15, §§ 3º e 4º). O “R” sozinho é das regravações comuns (art. 14, § 2º), e o “RF” é de fábrica.",
+          "dispositivo": "Res. CONTRAN 968/2022, art. 15, § 4º"
+        },
+        {
+          "id": "a32-q29",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "A partícula “RF” indica que o VIN foi regravado por empresa credenciada pelo órgão de trânsito do Estado.",
+          "gabarito": "E",
+          "comentario": "Indica regravação de fábrica. A regravação por empresa credenciada leva o caractere “R”.",
+          "dispositivo": "Res. CONTRAN 968/2022, art. 15, § 4º"
+        },
+        {
+          "id": "a32-q30",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "A caixa de câmbio, os eixos, a cabine e a carroceria podem ser substituídos mediante comunicação ao órgão executivo de trânsito de registro do veículo.",
+          "gabarito": "C",
+          "comentario": "Certo. A caixa de câmbio, os eixos, a cabine e a carroceria identificados conforme o art. 4º podem ser substituídos mediante comunicação ao órgão de trânsito de registro do veículo (art. 16).",
+          "dispositivo": "Res. CONTRAN 968/2022, art. 16"
+        },
+        {
+          "id": "a32-q31",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O proprietário deve encaminhar ao órgão de trânsito a nota fiscal do agregado substituído no prazo máximo de trinta dias de sua emissão.",
+          "gabarito": "C",
+          "comentario": "Certo. O proprietário deve encaminhar ao órgão de trânsito do Estado ou do DF a nota fiscal que comprove a procedência do agregado substituído, no prazo máximo de trinta dias da emissão (art. 16, § 1º).",
+          "dispositivo": "Res. CONTRAN 968/2022, art. 16, § 1º"
+        },
+        {
+          "id": "a32-q32",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Os órgãos de trânsito devem registrar a alteração no RENAVAM no prazo máximo de trinta dias contados da data da comunicação.",
+          "gabarito": "C",
+          "comentario": "Certo. Os órgãos de trânsito dos Estados e do DF devem registrar a alteração no RENAVAM em até trinta dias, contados da data da comunicação (art. 16, § 2º).",
+          "dispositivo": "Res. CONTRAN 968/2022, art. 16, § 2º"
+        },
+        {
+          "id": "a32-q33",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "A substituição da cabine do veículo dispensa comunicação ao órgão de trânsito, bastando guardar a nota fiscal.",
+          "gabarito": "E",
+          "comentario": "Deve ser feita mediante comunicação ao órgão de registro, com envio da nota fiscal em até trinta dias.",
+          "dispositivo": "Res. CONTRAN 968/2022, art. 16"
+        },
+        {
+          "id": "a32-q34",
+          "tipo": "me",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "A autorização para substituição ou reposição de ETA ou plaquetas metálicas é emitida pelo órgão de trânsito de registro, mediante vistoria, e tem validade de:",
+          "opcoes": [
+            "15 dias.",
+            "30 dias.",
+            "60 dias.",
+            "90 dias.",
+            "180 dias."
+          ],
+          "gabarito": "C",
+          "comentario": "Alternativa C. A autorização para substituir ou repor ETA ou plaquetas metálicas é emitida pelo órgão de trânsito onde o veículo está registrado, mediante vistoria, e tem validade de sessenta dias a partir da emissão (art. 18, § 1º).",
+          "dispositivo": "Res. CONTRAN 968/2022, art. 18, § 1º"
+        },
+        {
+          "id": "a32-q35",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O fabricante do veículo somente poderá expedir componentes de identificação mediante apresentação da autorização do órgão de trânsito.",
+          "gabarito": "C",
+          "comentario": "Certo. O fabricante do veículo só pode expedir componentes de identificação (etiqueta ou plaqueta) mediante a apresentação da autorização do órgão de trânsito (art. 18, § 2º, com o art. 14, § 4º).",
+          "dispositivo": "Res. CONTRAN 968/2022, art. 18, § 2º"
+        },
+        {
+          "id": "a32-q36",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O proprietário deve regularizar o veículo junto ao órgão de trânsito em até quinze dias após a emissão da nota fiscal do componente de identificação.",
+          "gabarito": "E",
+          "comentario": "Errado. O item trocou “trinta dias” por “quinze dias”; o correto é “trinta dias”. (Res. CONTRAN 968/2022, art. 24, III).",
+          "dispositivo": "Res. CONTRAN 968/2022, art. 24, III",
+          "soSimulado": true
+        },
+        {
+          "id": "a32-q37",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "As empresas credenciadas para regravação de chassis dispensam o envio de registro fotográfico ao órgão de trânsito, bastando a nota fiscal.",
+          "gabarito": "E",
+          "comentario": "A empresa deve encaminhar registro fotográfico do resultado da remarcação ao órgão de trânsito de registro.",
+          "dispositivo": "Res. CONTRAN 968/2022, art. 14, § 7º",
+          "soSimulado": true
+        },
+        {
+          "id": "a32-q38",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "A autorização para reposição de ETA ou plaqueta é emitida pelo fabricante do veículo e vale por seis meses.",
+          "gabarito": "E",
+          "comentario": "É emitida pelo órgão de trânsito de registro, mediante vistoria, com validade de sessenta dias.",
+          "dispositivo": "Res. CONTRAN 968/2022, art. 18",
+          "soSimulado": true
+        },
+        {
+          "id": "a32-q63",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "As regravações e as eventuais substituições ou reposições de etiquetas e plaquetas de identificação, quando necessárias, independerão de prévia autorização da autoridade de trânsito competente, mediante comprovação da propriedade do veículo, e só serão processadas por empresas credenciadas pelo órgão executivo de trânsito dos Estados ou do Distrito Federal.",
+          "gabarito": "E",
+          "comentario": "Passo a passo: a regravação depende de PRÉVIA autorização do órgão de trânsito, com comprovação da propriedade e da originalidade do veículo, e só é feita por empresas credenciadas pelo órgão executivo do Estado ou do DF. A reposição de etiquetas e plaquetas também exige autorização do órgão de registro, após vistoria. O item diz que \"independe\" de autorização. ERRADO.",
+          "dispositivo": "Res. CONTRAN 968/2022, arts. 14 a 26",
+          "soSimulado": true
+        }
+      ]
+    },
+    {
+      "id": "a32-b3",
+      "titulo": "Regularização de motor e de chassi: sem número, adulterado, duplicidade e infrações (Res. 968/2022, arts. 27 a 51)",
+      "incidencia": "alta",
+      "lei": {
+        "artigo": "Res. CONTRAN 968/2022, arts. 27 a 51",
+        "texto": "Art. 27. Os veículos que tiverem seus motores substituídos devem ser apresentados ao órgão ou entidade de trânsito do Estado ou do Distrito Federal para regularização da nova numeração identificadora dentro de sessenta dias, contados a partir: I - da emissão da nota fiscal da instalação do motor ou bloco, novo ou usado; e II - da data constante em declaração da empresa frotista que mantém estoque de motores de reposição, contendo informação de que efetuou a devida substituição do motor.\n\n§ 1º Independentemente dos documentos citados nos incisos I e II do caput, deverá ser apresentada ao órgão ou entidade executivo de trânsito a nota fiscal do motor instalado no veículo, para fins de sua regularização cadastral.\n\n§ 2º A nota fiscal deverá discriminar as características do motor: I - marca; II - número de cilindros; III - tipo de combustível; IV - cilindrada; V - potência; e VI - número de identificação, quando existir.\n\n§ 3º Os agentes de fiscalização devem verificar o cadastro do veículo junto ao órgão ou entidade de trânsito de seu registro.\n\nArt. 28. A regularização do registro de veículos que apresentam motor sem numeração de origem se dará pela gravação, no bloco do motor, de numeração fornecida pelos órgãos ou entidades executivos de trânsito dos Estados e do Distrito Federal, conforme o art. 34, via sistema informatizado e, então, registrada a numeração, atendido um dos seguintes requisitos: I - tratando-se de veículo com motor novo ou motor usado com bloco novo, após apresentação da pertinente nota fiscal original; II - tratando-se de veículo com motor usado ou recondicionado, cuja numeração foi gravada em plaqueta, a qual tenha sido removida, após a comprovação da procedência, por meio de nota fiscal original de venda ou mediante declaração do proprietário constante do registro da procedência lícita do motor, conforme modelo constante do Anexo III; e III - os motores usados, recondicionados e remanufaturados não poderão ter sua numeração original alterada ou removida.\n\n§ 3º Em qualquer outra hipótese não prevista neste artigo, a autoridade de trânsito deverá encaminhar o veículo à autoridade policial para os devidos procedimentos legais.\n\nArt. 30. O registro de veículo que apresente numeração gravada em desacordo com o padrão do fabricante, se dará mediante confirmação de um órgão ou entidade executivo de trânsito dos Estados ou do Distrito Federal, de que a gravação foi realizada com autorização.\n\nArt. 31. Deverão ser imediatamente encaminhados à autoridade policial os veículos que apresentarem numeração de motor nas seguintes situações:\n\nI - com a numeração em desacordo com o padrão do fabricante e que não atenda ao disposto no art. 30;\n\nII - com a numeração removida por qualquer tipo de processo constatado pela vistoria; e\n\nIII - com a numeração vinculada a veículo furtado ou roubado, exceto se a mesma constar na BIN para o veículo apresentado ou se o fabricante informar que o veículo foi montado com aquele motor.\n\nArt. 32. Os motores enquadrados nos incisos I a III do art. 31 somente serão regularizados:\n\nI - mediante documento da autoridade policial competente atestando ao órgão ou entidade executivo de trânsito a inexistência de impedimento legal para a regularização, situação em que será acrescentado logo após o número de registro existente do motor o diferencial DA/UF (decisão administrativa + a sigla da Unidade da Federação), no cadastro da Base Estadual;\n\nII - mediante determinação judicial, acrescentando-se logo após o número de registro existente do motor o diferencial DJ/UF (decisão judicial + a sigla da Unidade da Federação), no cadastro da Base Estadual; ou\n\nIII - formalmente devolvidos pela autoridade competente e recuperados em decorrência de furto ou roubo, que serão regularizados conforme as regras de gravação previstas nos incisos I e II do art. 34.\n\nArt. 34. A gravação a que se referem os arts. 27, 29 e 32 somente será executada em superfície virgem do bloco, composta por nove dígitos com a seguinte regra de formação: I - primeiro e segundo dígitos: sigla da Unidade da Federação (UF) que autorizou a gravação; e II - terceiro ao nono dígitos: sequencial fornecido pelos órgãos ou entidades executivos de trânsito dos Estados e do Distrito Federal, iniciando por 0000001.\n\n§ 1º A gravação do número fornecido será executada exclusivamente por empresas autorizadas pelos órgãos ou entidades executivos de trânsito dos Estados e do Distrito Federal.\n\n§ 2º A gravação a que se refere o caput, executada em bloco cuja numeração original tenha sido removida mecanicamente, somente será autorizada após perícia realizada pela autoridade policial.\n\n§ 4º A gravação de que trata o § 3º deve ser com a inserção do número do motor seguido ou precedido da partícula \"RM\", indicando ter sido remanufaturado de fábrica.\n\nArt. 37. Nos casos de ocorrência de duplicidade de chassi de veículos, registrados em mais de uma UF, e após consulta prévia para descartar eventuais erros cadastrais, adotar-se-ão os procedimentos previstos neste Capítulo.\n\nArt. 38. No caso de ocorrência de duplicidade de chassi de veículo, registrados em mais de uma UF, o órgão ou entidade executivo de trânsito que identificou a duplicidade deve encaminhar comunicação devidamente fundamentada ao órgão ou entidade onde encontra-se o outro registro do chassi.\n\n§ 2º O órgão ou entidade executivo de trânsito deve instruir a comunicação com a seguinte documentação: I - laudo pericial oficial ou laudo de vistoria do órgão ou entidade executivo de trânsito de origem, com coleta por meio óptico do chassi e agregados; II - informação do fabricante relativo ao chassi (ficha de montagem); e III - documentos de registro e licenciamento do veículo e, se possível, cópia autêntica da nota fiscal de origem lícita.\n\n§ 3º As providências no órgão ou entidade executivo de trânsito onde se acha registrado o veículo suspeito devem ser adotadas no prazo máximo de sessenta dias, acrescentando-se ao final do VIN, somente nos sistemas Estadual e RENAVAM, os caracteres \"DB\" (dublê).\n\n§ 4º Deve-se gravar restrição Administrativa no veículo cujo chassi recebeu o \"DB\".\n\nArt. 44. O veículo cujo VIN não atende ao padrão brasileiro deve receber, para fins de registro e licenciamento no RENAVAM, nova composição do número de identificação veicular conforme descrição apresentada no Anexo II.\n\nArt. 47. Fica autorizada a gravação dos caracteres alfanuméricos da placa de identificação veicular (PIV) nos vidros do veículo, em caráter opcional, por iniciativa do seu proprietário.\n\nParágrafo único. A falta da gravação de que trata o caput não constitui infração de trânsito.\n\nArt. 48. O descumprimento do disposto nesta Resolução sujeita o infrator, conforme o caso, independentemente de outras penalidades, às seguintes sanções previstas no CTB:\n\nI - art. 230, inciso I: quando o veículo tiver qualquer sinal identificador não inserido, suprimido ou adulterado de forma intencional pelo proprietário ou possuidor legal; e\n\nII - art. 237: quando o veículo tiver qualquer sinal identificador não inserido suprimido ou danificado de forma não intencional pelo proprietário ou possuidor legal, em virtude de manutenção, substituição de peças ou qualquer outra intervenção mecânica ou estética no veículo; ou quando o proprietário ou possuidor legal deixar de informar o órgão ou entidade executivo de trânsito dos Estados ou do Distrito Federal acerca da substituição de qualquer agregado do veículo, em desacordo com o art. 14 desta Resolução.\n\nArt. 49. Os requisitos constantes desta Resolução aplicam-se aos veículos produzidos ou importados a partir de 1º de janeiro de 2025, facultada sua antecipação total ou parcial.\n\nArt. 50. Ficam revogadas, a partir de 1º de janeiro de 2025, as seguintes Resoluções CONTRAN: nº 836/1997; nº 24/1998; nº 282/2008; nº 325/2009; nº 581/2016; e nº 634/2016.\n\nArt. 51. Esta Resolução entra em vigor em 1º de julho de 2022."
+      },
+      "explicacao": "**Este bloco é o mais PRF-relevante:** o que fazer quando **o motor foi trocado** ou **a numeração está faltando, removida, adulterada ou duplicada**.\n\n**MOTOR SUBSTITUÍDO (art. 27):** o veículo deve ser apresentado ao órgão de trânsito **em até 60 dias**, contados da **nota fiscal da instalação do motor ou bloco (novo ou usado)** ou da **declaração da empresa frotista com estoque de motores de reposição**. **Nota fiscal do motor** com **marca, número de cilindros, combustível, cilindrada, potência e número de identificação (se existir)**. **Os agentes de fiscalização devem verificar o cadastro do veículo** no órgão de registro (§ 3º).\n\n**MOTOR SEM NUMERAÇÃO DE ORIGEM (art. 28):** regulariza-se por **gravação no bloco de numeração fornecida pelo órgão de trânsito**, **após**: **nota fiscal original** (motor novo ou usado com bloco novo) ou, para **usado ou recondicionado com plaqueta removida**, **comprovação de procedência** (nota fiscal original de venda ou **declaração do proprietário**, Anexo III). **Motores usados, recondicionados e remanufaturados NÃO podem ter a numeração original alterada ou removida.** **Qualquer outra hipótese: encaminhar o veículo à AUTORIDADE POLICIAL** (§ 3º).\n\n**NUMERAÇÃO FORA DO PADRÃO (art. 30):** o registro depende de **confirmação de um órgão de trânsito de que a gravação foi AUTORIZADA**.\n\n**ENCAMINHAR IMEDIATAMENTE À AUTORIDADE POLICIAL (art. 31):** motor **(I)** com numeração **fora do padrão do fabricante** e **sem autorização** (art. 30); **(II)** com numeração **REMOVIDA por qualquer processo** constatado na vistoria; **(III)** com numeração **vinculada a veículo FURTADO ou ROUBADO**, **salvo** se constar **na BIN para o veículo apresentado** ou se o **fabricante informar que foi montado com aquele motor**.\n\n**Regularização desses casos (art. 32):** só **(I)** com **documento da autoridade policial** atestando **a inexistência de impedimento legal**, acrescentando-se ao número o diferencial **DA/UF** (**decisão administrativa + UF**); **(II)** por **determinação judicial**, com **DJ/UF** (**decisão judicial + UF**); ou **(III)** se **devolvido formalmente** pela autoridade e **recuperado de furto ou roubo**.\n\n**NOVA GRAVAÇÃO DO MOTOR (art. 34):** em **superfície VIRGEM do bloco**, **9 dígitos**: **1º e 2º = SIGLA DA UF que autorizou**; **3º ao 9º = sequencial do órgão, começando em 0000001**. Executada **só por empresas autorizadas**; em bloco cuja **numeração foi removida mecanicamente**, **só após PERÍCIA da autoridade policial**. **“RM”** = **remanufaturado de fábrica**.\n\n**DUPLICIDADE DE CHASSI (arts. 37 a 41):** **mesmo chassi registrado em mais de uma UF**, **após consulta para descartar erro cadastral**: o órgão que identificou **comunica de forma fundamentada** o outro, com **laudo pericial oficial ou de vistoria (coleta ÓPTICA do chassi e agregados)**, **ficha de montagem do fabricante** e **documentos de registro e licenciamento (e nota fiscal de origem, se possível)**. No órgão onde está o **veículo suspeito**, as providências saem **em até 60 dias**, **acrescentando-se ao final do VIN os caracteres “DB” (DUBLÊ)** **só nos sistemas Estadual e RENAVAM**, com **restrição administrativa**. **O órgão máximo da União pode bloquear o cadastro a qualquer momento** se comprovar irregularidades.\n\n**VIN fora do padrão brasileiro (art. 44):** o veículo recebe **nova composição do número** (Anexo II) — **diplomáticos, oriundos de órgãos de trânsito, doados a órgãos públicos, decisão judicial, de coleção, leiloados e importados com VIN fora da NBR 6066:2022**.\n\n**Placa nos vidros (art. 47):** gravar os caracteres da **PIV nos vidros é OPCIONAL**; **a falta NÃO é infração**.\n\n**INFRAÇÕES (art. 48):** **art. 230, I** (**lacre, inscrição do chassi, selo, placa ou outro elemento de identificação VIOLADO ou FALSIFICADO**): sinal identificador **não inserido, suprimido ou adulterado de forma INTENCIONAL**. **Art. 237:** sinal identificador **suprimido ou danificado de forma NÃO INTENCIONAL** (manutenção, troca de peças, intervenção mecânica ou estética) **ou** **deixar de informar a substituição de agregado**.",
+      "resumo": [
+        "Motor substituído: apresentar o veículo ao órgão de trânsito em até 60 dias da nota fiscal (ou declaração do frotista), com nota fiscal discriminando marca, cilindros, combustível, cilindrada, potência e número.",
+        "Motor sem numeração de origem: nova gravação com numeração do órgão de trânsito após nota fiscal ou comprovação de procedência; motores usados não podem ter numeração original alterada ou removida.",
+        "Vão imediatamente à autoridade policial os veículos com numeração de motor fora do padrão sem autorização, removida ou vinculada a veículo furtado ou roubado (salvo exceções).",
+        "Regularização desses casos: documento da autoridade policial (DA/UF), determinação judicial (DJ/UF) ou devolução formal após furto ou roubo.",
+        "Nova gravação do motor: bloco virgem, 9 dígitos (sigla da UF + sequencial a partir de 0000001), por empresa autorizada; “RM” indica remanufaturado de fábrica.",
+        "Duplicidade de chassi em mais de uma UF: comunicação fundamentada com laudo (coleta óptica), ficha de montagem e documentos; em até 60 dias acrescenta-se “DB” ao VIN nos sistemas estadual e RENAVAM, com restrição administrativa.",
+        "Gravar a placa nos vidros é opcional e sua falta não é infração.",
+        "Art. 230, I: sinal identificador suprimido ou adulterado intencionalmente; art. 237: suprimido ou danificado sem intenção, ou deixar de informar a troca de agregado."
+      ],
+      "macete": "MOTOR TROCADO: 60 DIAS + nota fiscal. REMOVIDA / FORA DO PADRÃO sem autorização / FURTO-ROUBO → POLÍCIA já. Regulariza: DA/UF (polícia) · DJ/UF (juiz). Nova gravação: 9 dígitos = UF + sequencial. DUPLICIDADE de chassi → “DB” (dublê) em 60 dias. 230 I = INTENCIONAL; 237 = SEM intenção ou não informou troca.",
+      "pegadinhas": [
+        "Dizer que o prazo para regularizar o motor trocado é de 30 dias (são 60 dias; os 30 dias são da nota fiscal do agregado).",
+        "Dizer que motor com numeração removida é regularizado pelo próprio órgão de trânsito (deve ser encaminhado imediatamente à autoridade policial).",
+        "Dizer que o diferencial DA/UF é decisão judicial (DA é decisão administrativa; DJ é decisão judicial).",
+        "Dizer que a nova gravação do motor tem 17 dígitos (nove dígitos: sigla da UF + sequencial de sete).",
+        "Dizer que “DB” indica remanufaturado (é duplicidade de chassi, “dublê”; remanufaturado de fábrica é “RM”).",
+        "Dizer que a placa gravada nos vidros é obrigatória (opcional; sua falta não é infração).",
+        "Trocar os artigos: 230, I, é identificador suprimido ou adulterado intencionalmente; 237 é sem intenção ou por não informar a substituição de agregado."
+      ],
+      "questoes": [
+        {
+          "id": "a32-q39",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Os veículos que tiverem seus motores substituídos devem ser apresentados ao órgão de trânsito do Estado ou do DF para regularização da nova numeração em até trinta dias contados da emissão da nota fiscal da instalação do motor ou bloco.",
+          "gabarito": "E",
+          "comentario": "Errado. O item trocou “sessenta dias” por “trinta dias”; o correto é “sessenta dias”. (Res. CONTRAN 968/2022, art. 27).",
+          "dispositivo": "Res. CONTRAN 968/2022, art. 27"
+        },
+        {
+          "id": "a32-q40",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "A nota fiscal do motor instalado deve discriminar marca, número de cilindros, tipo de combustível, cilindrada, potência e número de identificação, quando existir.",
+          "gabarito": "C",
+          "comentario": "Certo. A nota fiscal do motor instalado deve discriminar marca, número de cilindros, tipo de combustível, cilindrada, potência e número de identificação, quando existir (art. 27, § 2º, I a VI).",
+          "dispositivo": "Res. CONTRAN 968/2022, art. 27, § 2º"
+        },
+        {
+          "id": "a32-q41",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Os agentes de fiscalização devem verificar o cadastro do veículo junto ao órgão ou entidade de trânsito de seu registro.",
+          "gabarito": "C",
+          "comentario": "Certo. Os agentes de fiscalização devem verificar o cadastro do veículo junto ao órgão ou entidade de trânsito de seu registro (art. 27, § 3º).",
+          "dispositivo": "Res. CONTRAN 968/2022, art. 27, § 3º"
+        },
+        {
+          "id": "a32-q42",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Para a regularização de veículo com motor trocado, o proprietário tem o prazo de trinta dias a partir da nota fiscal.",
+          "gabarito": "E",
+          "comentario": "Errado. O veículo com motor substituído deve ser apresentado ao órgão de trânsito para regularizar a nova numeração em sessenta dias, e não em trinta (art. 27). O prazo conta da nota fiscal da instalação do motor ou bloco, ou da declaração da empresa frotista.",
+          "dispositivo": "Res. CONTRAN 968/2022, art. 27"
+        },
+        {
+          "id": "a32-q43",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Os motores usados, recondicionados e remanufaturados não poderão ter sua numeração original alterada ou removida.",
+          "gabarito": "C",
+          "comentario": "Certo. Os motores usados, recondicionados e remanufaturados não podem ter a numeração original alterada ou removida (art. 28, III).",
+          "dispositivo": "Res. CONTRAN 968/2022, art. 28, III"
+        },
+        {
+          "id": "a32-q44",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Nas hipóteses de motor sem numeração de origem não previstas no art. 28, a autoridade de trânsito deve encaminhar o veículo à autoridade policial para os devidos procedimentos legais.",
+          "gabarito": "C",
+          "comentario": "Certo. Nas hipóteses de motor sem numeração de origem que não estejam previstas no art. 28, a autoridade de trânsito deve encaminhar o veículo à autoridade policial para os procedimentos legais (art. 28, § 3º).",
+          "dispositivo": "Res. CONTRAN 968/2022, art. 28, § 3º"
+        },
+        {
+          "id": "a32-q45",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Devem ser imediatamente encaminhados à autoridade policial os veículos com numeração de motor removida por qualquer tipo de processo constatado pela vistoria.",
+          "gabarito": "C",
+          "comentario": "Certo. Devem ser imediatamente encaminhados à autoridade policial os veículos com numeração de motor removida por qualquer tipo de processo constatado pela vistoria (art. 31, II). Também os com numeração em desacordo com o padrão do fabricante sem autorização (inciso I).",
+          "dispositivo": "Res. CONTRAN 968/2022, art. 31, II"
+        },
+        {
+          "id": "a32-q46",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Devem ser imediatamente encaminhados à autoridade policial os veículos cuja numeração do motor esteja vinculada a veículo furtado ou roubado, exceto se constar na BIN para o veículo apresentado ou se o fabricante informar que o veículo foi montado com aquele motor.",
+          "gabarito": "C",
+          "comentario": "Certo. Devem ser encaminhados à autoridade policial os veículos cuja numeração do motor esteja vinculada a veículo furtado ou roubado, exceto se a numeração constar na BIN para o veículo apresentado ou se o fabricante informar que o veículo foi montado com aquele motor (art. 31, III).",
+          "dispositivo": "Res. CONTRAN 968/2022, art. 31, III"
+        },
+        {
+          "id": "a32-q47",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O veículo com numeração do motor removida pode ser regularizado diretamente pelo órgão de trânsito, mediante nova gravação.",
+          "gabarito": "E",
+          "comentario": "Deve ser encaminhado imediatamente à autoridade policial e só será regularizado nas hipóteses do art. 32 (documento policial, ordem judicial ou devolução formal após furto ou roubo).",
+          "dispositivo": "Res. CONTRAN 968/2022, arts. 31 e 32"
+        },
+        {
+          "id": "a32-q48",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Na regularização mediante documento da autoridade policial atestando a inexistência de impedimento legal, acrescenta-se ao número do motor o diferencial DA/UF; na determinação judicial, o DJ/UF.",
+          "gabarito": "C",
+          "comentario": "Certo. A regularização de motor encaminhado à polícia é feita mediante documento da autoridade policial que ateste a inexistência de impedimento legal, com o diferencial DA/UF (decisão administrativa mais a sigla da UF), ou mediante determinação judicial, com o diferencial DJ/UF (art. 32, I e II).",
+          "dispositivo": "Res. CONTRAN 968/2022, art. 32"
+        },
+        {
+          "id": "a32-q49",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O diferencial DJ/UF indica decisão administrativa, e o DA/UF, decisão judicial.",
+          "gabarito": "E",
+          "comentario": "Está trocado: DA/UF é decisão administrativa; DJ/UF é decisão judicial.",
+          "dispositivo": "Res. CONTRAN 968/2022, art. 32"
+        },
+        {
+          "id": "a32-q50",
+          "tipo": "me",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "A nova gravação de numeração do motor é composta por nove dígitos: os dois primeiros correspondem à:",
+          "opcoes": [
+            "sigla da UF que autorizou a gravação.",
+            "sigla do fabricante do motor.",
+            "cilindrada do motor.",
+            "data de fabricação do veículo.",
+            "sigla da empresa credenciada."
+          ],
+          "gabarito": "A",
+          "comentario": "Art. 34: primeiro e segundo dígitos, sigla da UF que autorizou; terceiro ao nono, sequencial a partir de 0000001.",
+          "dispositivo": "Res. CONTRAN 968/2022, art. 34"
+        },
+        {
+          "id": "a32-q51",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "A gravação em bloco cuja numeração original tenha sido removida mecanicamente somente será autorizada após perícia realizada pela autoridade policial.",
+          "gabarito": "C",
+          "comentario": "Certo. A gravação em bloco cuja numeração original tenha sido removida mecanicamente só é autorizada depois de perícia realizada pela autoridade policial (art. 34, § 2º).",
+          "dispositivo": "Res. CONTRAN 968/2022, art. 34, § 2º"
+        },
+        {
+          "id": "a32-q52",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Na duplicidade de chassi registrado em mais de uma UF, acrescentam-se ao final do VIN os caracteres “DB” (dublê), somente nos sistemas estadual e RENAVAM, e grava-se restrição administrativa.",
+          "gabarito": "C",
+          "comentario": "Certo. Na duplicidade de chassi registrado em mais de uma UF, acrescentam-se ao final do VIN os caracteres “DB” (dublê), somente nos sistemas estadual e do RENAVAM, e grava-se restrição administrativa (art. 38, §§ 3º e 4º).",
+          "dispositivo": "Res. CONTRAN 968/2022, art. 38"
+        },
+        {
+          "id": "a32-q53",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "A comunicação sobre duplicidade de chassi deve ser instruída com laudo pericial oficial ou laudo de vistoria com coleta por meio óptico do chassi e agregados, informação do fabricante e documentos de registro e licenciamento.",
+          "gabarito": "C",
+          "comentario": "Certo. A comunicação sobre duplicidade de chassi deve ser instruída com laudo pericial oficial ou laudo de vistoria com coleta, por meio óptico, do chassi e dos agregados, informação do fabricante e documentos de registro e licenciamento (art. 38, § 2º).",
+          "dispositivo": "Res. CONTRAN 968/2022, art. 38, § 2º"
+        },
+        {
+          "id": "a32-q54",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "A gravação dos caracteres da placa de identificação veicular nos vidros é obrigatória, e sua falta caracteriza infração de trânsito.",
+          "gabarito": "E",
+          "comentario": "É opcional, por iniciativa do proprietário, e a falta não constitui infração.",
+          "dispositivo": "Res. CONTRAN 968/2022, art. 47",
+          "soSimulado": true
+        },
+        {
+          "id": "a32-q55",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Constitui infração do art. 230, inciso I, do CTB o veículo com sinal identificador não inserido, suprimido ou adulterado de forma intencional pelo proprietário ou possuidor legal.",
+          "gabarito": "C",
+          "comentario": "Certo. Veículo com sinal identificador não inserido, suprimido ou adulterado de forma intencional pelo proprietário ou possuidor legal comete infração do art. 230, I, do CTB (art. 48, I). Se a supressão for sem intenção, o enquadramento muda para o art. 237 (inciso II).",
+          "dispositivo": "Res. CONTRAN 968/2022, art. 48, I",
+          "soSimulado": true
+        },
+        {
+          "id": "a32-q56",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Constitui infração do art. 237 do CTB o sinal identificador suprimido ou danificado de forma não intencional, em virtude de manutenção ou substituição de peças, bem como deixar de informar a substituição de agregado do veículo.",
+          "gabarito": "C",
+          "comentario": "Certo. Sinal identificador suprimido ou danificado de forma não intencional, em virtude de manutenção ou substituição de peças, e deixar de informar a substituição de agregado do veículo são infrações do art. 237 do CTB (art. 48, II). A diferença para o art. 230, I, é a ausência de intenção.",
+          "dispositivo": "Res. CONTRAN 968/2022, art. 48, II",
+          "soSimulado": true
+        },
+        {
+          "id": "a32-q57",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "A supressão intencional do sinal identificador é infração do art. 237, e a supressão não intencional, do art. 230, inciso I.",
+          "gabarito": "E",
+          "comentario": "Está trocado: intencional é art. 230, I; não intencional é art. 237.",
+          "dispositivo": "Res. CONTRAN 968/2022, art. 48",
+          "soSimulado": true
+        },
+        {
+          "id": "a32-q58",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Os veículos com numeração de motor vinculada a veículo furtado ou roubado são sempre regularizados no balcão do órgão de trânsito, sem encaminhamento à polícia.",
+          "gabarito": "E",
+          "comentario": "Devem ser imediatamente encaminhados à autoridade policial, salvo se a numeração constar na BIN para o veículo apresentado ou se o fabricante informar que foi montado com aquele motor.",
+          "dispositivo": "Res. CONTRAN 968/2022, art. 31, III",
+          "soSimulado": true
+        },
+        {
+          "id": "a32-q59",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Na duplicidade de chassi, o caractere “DB” é acrescentado ao VIN em todos os documentos do veículo, inclusive no chassi.",
+          "gabarito": "E",
+          "comentario": "O “DB” (dublê) é acrescentado somente nos sistemas estadual e RENAVAM, e o veículo recebe restrição administrativa.",
+          "dispositivo": "Res. CONTRAN 968/2022, art. 38, § 3º",
+          "soSimulado": true
+        }
+      ]
+    }
+  ]
+}

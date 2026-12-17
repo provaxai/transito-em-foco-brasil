@@ -1,0 +1,25 @@
+{
+  "titulo": "Prova X · Aula 6 · Pedestres, ciclistas e o cidadão",
+  "modelo": "eleven_v4",
+  "vozes": {
+    "ana": "4NRXT5DGqWzIcL6iVqtF",
+    "pedro": "3ULAAai0IVN00DTWA6vF"
+  },
+  "falas": [
+    { "voz": "ana", "texto": "Bem-vindo ao Prova X. Hoje é a Aula 6: pedestres, ciclistas e o cidadão. Parece fácil, mas a banca vive trocando uma palavra." },
+    { "voz": "pedro", "texto": "Vamos começar pelo pedestre na via. Nas vias urbanas ele usa os passeios ou passagens, e nas vias rurais usa os acostamentos. O ciclista desmontado, empurrando a bicicleta, equipara-se ao pedestre em direitos e deveres. Já o ciclista montado, não." },
+    { "voz": "ana", "texto": "Se não há passeio na via urbana, o pedestre usa a pista de rolamento, com prioridade, pelos bordos e em fila única. Na via rural, sem acostamento, é igual, mas em sentido contrário ao dos veículos. O macete: via rural sem acostamento, o pedestre anda de frente para o trânsito." },
+    { "voz": "pedro", "texto": "Há exceções: locais proibidos pela sinalização e situações de risco à segurança. A autoridade pode permitir o uso de parte da calçada para outros fins, desde que não prejudique o fluxo de pedestres. E se houver obstrução da calçada, quem sinaliza e protege o pedestre é o órgão com circunscrição sobre a via." },
+    { "voz": "ana", "texto": "Agora a travessia, nos artigos sessenta e nove a setenta e um. O pedestre deve usar a faixa ou passagem quando houver uma a até cinquenta metros. Sem faixa, atravessa perpendicularmente ao eixo da via. Quando há foco de pedestres, obedece às luzes. Sem foco, aguarda o semáforo ou o agente interromper o fluxo." },
+    { "voz": "pedro", "texto": "Em interseção sem faixa, o pedestre atravessa na continuação da calçada, não entra sem se certificar de que não obstrui, e não aumenta o percurso nem se demora. Já a prioridade do pedestre na faixa tem exceção: os locais com sinalização semafórica." },
+    { "voz": "ana", "texto": "E com semáforo, vale a preferência de quem não concluiu a travessia, mesmo que o semáforo mude. O macete: faixa até cinquenta metros, use. Sem faixa, perpendicular. Semáforo mudou, mas o pedestre já está no meio? Preferência dele. Quem mantém as faixas em boas condições é o órgão com circunscrição." },
+    { "voz": "pedro", "texto": "Passando ao cidadão. Todo cidadão ou entidade civil pode solicitar, por escrito, aos órgãos do Sistema Nacional de Trânsito sinalização, fiscalização e equipamentos de segurança. Também pode sugerir alterações em normas e legislação. Não vale pedido só verbal, e entidades civis também têm esse direito." },
+    { "voz": "ana", "texto": "Os órgãos têm o dever de analisar e responder por escrito, dentro de prazos mínimos. A resposta diz se há ou não possibilidade de atendimento, justifica a análise e, se pertinente, informa quando o pedido será atendido. E uma pegadinha: o Código não fixa número de dias para a resposta." },
+    { "voz": "pedro", "texto": "Agora a educação para o trânsito. Ela é direito de todos e dever prioritário dos componentes do sistema. A coordenação educacional é obrigatória em cada órgão ou entidade. As Escolas Públicas de Trânsito são promovidas pelos órgãos executivos de trânsito, na estrutura ou por convênio, nos moldes do Contran." },
+    { "voz": "ana", "texto": "A educação é promovida da pré-escola ao terceiro grau, sem nada de facultativo. E o Ministério da Educação, mediante proposta do Contran e do Conselho de Reitores, define currículo interdisciplinar, formação de magistério e multiplicadores, e planos de redução de sinistros. O MEC não age sozinho." },
+    { "voz": "pedro", "texto": "Por fim, as campanhas. O Contran define, anualmente, temas e cronogramas das campanhas nacionais: férias, feriados prolongados e Semana Nacional de Trânsito. Rádio e televisão do poder público difundem gratuitamente. A campanha de primeiros socorros é do Ministério da Saúde, e não da Educação." },
+    { "voz": "ana", "texto": "A propaganda de produto automobilístico ou afim precisa de mensagem educativa obrigatória, em rádio, televisão, jornal, revista e outdoor. Em outdoor à margem de rodovia, vale para qualquer produto e anunciante, inclusive institucional ou eleitoral." },
+    { "voz": "pedro", "texto": "As sanções são advertência, suspensão de outras propagandas do produto por até sessenta dias, e multa de mil seiscentos e vinte e sete reais a oito mil cento e trinta e cinco reais, do dobro ao quíntuplo na reincidência. Atenção: suspensão é até sessenta dias, e não noventa." },
+    { "voz": "ana", "texto": "Resumindo: ciclista a pé é pedestre, faixa até cinquenta metros, pedido por escrito com resposta por escrito, educação da pré-escola ao terceiro grau, e propaganda de carro sempre com mensagem educativa. Faça os exercícios e fixe as exceções. Bons estudos." }
+  ]
+}

@@ -1,0 +1,1772 @@
+{
+  "id": "aula-05",
+  "numero": 5,
+  "titulo": "Sistema Nacional de Trânsito e a competência da PRF",
+  "resumoAula": "Composição do SNT (CONTRAN, CETRAN, JARI, PRF, PMs e órgãos executivos), o que cada um pode fazer e, no centro, as competências da Polícia Rodoviária Federal. Inclui as mudanças das Leis 14.071/2020 e 14.599/2023.",
+  "edital": "Lei nº 9.503/1997 (CTB), Capítulo II (arts. 5º a 25-A), com as alterações da Lei nº 14.071/2020 (edital PRF/Cebraspe 2021).",
+  "tempoEstimadoMin": 90,
+  "radar": {
+    "baseadoEm": "Questões reais de Legislação de Trânsito do banco do Prova X (PRF e outras bancas). Os gabaritos foram conferidos com o texto atual do CTB. Amostra, não estatística oficial.",
+    "peso": "Aula de peso 5: o Capítulo II é cobrado em quase toda prova da PRF, quase sempre em itens de certo ou errado que trocam o órgão competente. A competência da própria PRF (art. 20) é o ponto mais seguro de cair, e as mudanças da Lei 14.599/2023 (ad referendum, PM, competências privativas) são as mais exploradas em provas recentes.",
+    "pegadinhasClassicas": [
+      "Polícia Civil e Polícia Federal não compõem o SNT; PRF e PMs compõem.",
+      "CONTRAN é o órgão máximo; CETRAN e CONTRANDIFE não são “máximos”.",
+      "JARI julga o recurso do infrator; CETRAN julga o recurso contra a decisão da JARI; depois disso não cabe recurso administrativo (inaptidão permanente).",
+      "Câmaras Temáticas são do CONTRAN, e apenas estudam e sugerem.",
+      "Conflitos de competência: CONTRAN (União, Estados e DF); CETRAN/CONTRANDIFE (Municípios).",
+      "Quórum do CONTRAN: maioria absoluta. Convidados: sem voto.",
+      "Deliberação ad referendum do presidente do CONTRAN: 120 dias, mantém os efeitos, sem reedição (a regra antiga de 90 dias com reedição não vale mais).",
+      "Consulta pública: 30 dias; contribuições: 2 anos.",
+      "A União organiza os registros (RENACH, RENAVAM, Renainf, RNPC, Renaest) e o Estado expede os documentos por delegação.",
+      "PRF: só rodovias e estradas federais; credencia a escolta, não presta; não registra nem licencia veículos.",
+      "PM só fiscaliza trânsito com convênio.",
+      "Competências privativas: Estados/DF (art. 22, § 2º) e Municípios (art. 24, § 4º); a regra geral é a fiscalização concorrente (art. 24-A)."
+    ]
+  },
+  "blocos": [
+    {
+      "id": "a5-b1",
+      "titulo": "O Sistema Nacional de Trânsito: finalidade, objetivos e composição",
+      "incidencia": "alta",
+      "lei": {
+        "artigo": "CTB, arts. 5º a 7º",
+        "texto": "Art. 5º O Sistema Nacional de Trânsito é o conjunto de órgãos e entidades da União, dos Estados, do Distrito Federal e dos Municípios que tem por finalidade o exercício das atividades de planejamento, administração, normatização, pesquisa, registro e licenciamento de veículos, formação, habilitação e reciclagem de condutores, educação, engenharia, operação do sistema viário, policiamento, fiscalização, julgamento de infrações e de recursos e aplicação de penalidades.\n\nArt. 6º São objetivos básicos do Sistema Nacional de Trânsito:\n\nI - estabelecer diretrizes da Política Nacional de Trânsito, com vistas à segurança, à fluidez, ao conforto, à defesa ambiental e à educação para o trânsito, e fiscalizar seu cumprimento;\n\nII - fixar, mediante normas e procedimentos, a padronização de critérios técnicos, financeiros e administrativos para a execução das atividades de trânsito;\n\nIII - estabelecer a sistemática de fluxos permanentes de informações entre os seus diversos órgãos e entidades, a fim de facilitar o processo decisório e a integração do Sistema.\n\nArt. 7º Compõem o Sistema Nacional de Trânsito os seguintes órgãos e entidades:\n\nI - o Conselho Nacional de Trânsito - CONTRAN, coordenador do Sistema e órgão máximo normativo e consultivo;\n\nII - os Conselhos Estaduais de Trânsito - CETRAN e o Conselho de Trânsito do Distrito Federal - CONTRANDIFE, órgãos normativos, consultivos e coordenadores;\n\nIII - os órgãos e entidades executivos de trânsito da União, dos Estados, do Distrito Federal e dos Municípios;\n\nIV - os órgãos e entidades executivos rodoviários da União, dos Estados, do Distrito Federal e dos Municípios;\n\nV - a Polícia Rodoviária Federal;\n\nVI - as Polícias Militares dos Estados e do Distrito Federal; e\n\nVII - as Juntas Administrativas de Recursos de Infrações - JARI."
+      },
+      "explicacao": "Esse é o mapa de tudo o que vem depois, e **o rol do art. 7º é o mais cobrado do capítulo**. O SNT é o **conjunto de órgãos e entidades das quatro esferas** (União, Estados, DF e Municípios). Os **7 integrantes** são: **CONTRAN**, **CETRAN/CONTRANDIFE**, **órgãos executivos de trânsito**, **órgãos executivos rodoviários**, **PRF**, **Polícias Militares** e **JARI**. Repare no que **não está na lista**: **Polícia Civil**, **Polícia Federal** e **Guardas Municipais** (como órgão próprio) não compõem o SNT. Os **objetivos básicos** (art. 6º) são três e **nenhum deles é “fixar multa” ou “criar penalidades”**: eles tratam de **diretrizes da Política Nacional de Trânsito** (segurança, fluidez, conforto, defesa ambiental e educação), **padronização de critérios** e **fluxo de informações**. Perceba a diferença entre as duas casas normativas: o **CONTRAN** é “**órgão máximo normativo e consultivo**” e **coordenador** do Sistema; os **CETRAN/CONTRANDIFE** são “normativos, consultivos e coordenadores” **no seu âmbito**, e não “máximos”.",
+      "resumo": [
+        "SNT: conjunto de órgãos e entidades da União, dos Estados, do DF e dos Municípios.",
+        "Composição (art. 7º): CONTRAN; CETRAN e CONTRANDIFE; executivos de trânsito; executivos rodoviários; PRF; PMs; JARI.",
+        "Não compõem o SNT: Polícia Civil e Polícia Federal.",
+        "Objetivos básicos: diretrizes da Política Nacional de Trânsito; padronização de critérios; fluxo permanente de informações.",
+        "CONTRAN: coordenador do Sistema e órgão máximo normativo e consultivo.",
+        "CETRAN e CONTRANDIFE: normativos, consultivos e coordenadores (não são “máximos”)."
+      ],
+      "macete": "CO-CE-EX-EX-PRF-PM-JARI: CONTRAN, CETRAN, Executivos de trânsito, Executivos rodoviários, PRF, PM, JARI. Polícia CIVIL e FEDERAL: fora!",
+      "pegadinhas": [
+        "Incluir a Polícia Civil ou a Polícia Federal no rol do art. 7º.",
+        "Trocar CONTRAN (órgão máximo) por CETRAN ou DENATRAN/SENATRAN como “órgão máximo normativo”.",
+        "Dizer que um dos objetivos do SNT é fixar valores de multas ou estabelecer penalidades.",
+        "Omitir a PRF ou as PMs da composição do Sistema.",
+        "Esquecer a JARI no rol (ela é órgão colegiado de julgamento de recursos e integra o SNT).",
+        "Atribuir ao SNT só atividades de fiscalização: o art. 5º lista também planejamento, registro, habilitação, educação, engenharia e julgamento."
+      ],
+      "questoes": [
+        {
+          "id": "a5-p10",
+          "tipo": "me",
+          "fonte": {
+            "origem": "prova",
+            "texto": "PRF 2009 · Funrio",
+            "conferido": true
+          },
+          "enunciado": "O Sistema Nacional de Trânsito é o conjunto de órgãos e entidades da União, dos Estados, do Distrito Federal e dos Municípios que tem por finalidade o exercício das atividades de planejamento, administração, normatização, pesquisa, registro e licenciamento de veículos, formação, habilitação e reciclagem de condutores, educação, engenharia, operação do sistema viário, policiamento, fiscalização, julgamento de infrações e de recursos e aplicação de penalidades. NÃO compõem o Sistema Nacional de Trânsito os seguintes órgãos e entidades:",
+          "opcoes": [
+            "Os órgãos e entidades executivos de trânsito da União, dos Estados, do Distrito Federal e dos Municípios; os órgãos e entidades executivos rodoviários da União, dos Estados, do Distrito Federal e dos Municípios; e a Polícia Rodoviária Federal.",
+            "O Conselho Nacional de Trânsito - CONTRAN, coordenador do Sistema e órgão máximo normativo e consultivo; os Conselhos Estaduais de Trânsito - CETRAN e o Conselho de Trânsito do Distrito Federal - CONTRANDIFE, órgãos normativos, consultivos e coordenadores; e a Polícia Federal.",
+            "A Polícia Rodoviária Federal; as Polícias Militares dos Estados e do Distrito Federal; e as Juntas Administrativas de Recursos de Infrações - JARI.",
+            "O Conselho Nacional de Trânsito - CONTRAN, coordenador do Sistema e órgão máximo normativo e consultivo; os Conselhos Estaduais de Trânsito - CETRAN e o Conselho de Trânsito do Distrito Federal - CONTRANDIFE, órgãos normativos, consultivos e coordenadores.",
+            "A Polícia Rodoviária Federal; as Polícias Militares dos Estados e do Distrito Federal; as Juntas Administrativas de Recursos de Infrações - JARI; os órgãos e entidades executivos de trânsito da União, dos Estados, do Distrito Federal e dos Municípios; e os órgãos e entidades executivos rodoviários da União, dos Estados, do Distrito Federal e dos Municípios."
+          ],
+          "gabarito": "B",
+          "comentario": "A pergunta é \"quem NÃO compõe\" o SNT. A Polícia Federal não está na lista do art. 7º. A alternativa B é a única que a inclui; todos os demais órgãos citados nas outras alternativas (órgãos executivos de trânsito e rodoviários, PRF, Polícias Militares, JARI, CONTRAN e CETRAN/CONTRANDIFE) compõem o Sistema.",
+          "dispositivo": "CTB, art. 7º"
+        },
+        {
+          "id": "a5-p01",
+          "tipo": "me",
+          "fonte": {
+            "origem": "prova",
+            "texto": "Detran-AM 2022 · IBFC",
+            "conferido": true
+          },
+          "enunciado": "O Conselho Nacional de Trânsito (CONTRAN), os Conselhos Estaduais de Trânsito (CETRAN) e o Conselho de Trânsito do Distrito Federal (CONTRANDIFE) compõem o Sistema Nacional de Trânsito, juntamente a outros órgãos e entidades. Assinale a alternativa que apresenta uma entidade que não faz parte do Sistema Nacional de Trânsito.",
+          "opcoes": [
+            "A Polícia Rodoviária Federal.",
+            "As Polícias Militares dos Estados e do Distrito Federal.",
+            "As Polícias Civis Estaduais.",
+            "As Juntas Administrativas de Recursos de Infrações."
+          ],
+          "gabarito": "C",
+          "comentario": "O art. 7º lista a Polícia Rodoviária Federal (V), as Polícias Militares (VI) e as JARI (VII). As Polícias Civis não compõem o Sistema.",
+          "dispositivo": "CTB, art. 7º"
+        },
+        {
+          "id": "a5-p02",
+          "tipo": "me",
+          "fonte": {
+            "origem": "prova",
+            "texto": "Detran-AM 2022 · IBFC",
+            "conferido": true
+          },
+          "enunciado": "A respeito dos objetivos, composição e da competência do SNT, analise as afirmativas abaixo.\nI. Um dos objetivos básicos do SNT é o de estabelecer diretrizes da Política Nacional de Trânsito, com vistas à segurança, à fluidez, ao conforto, à defesa ambiental e à educação para o trânsito, e fiscalizar seu cumprimento.\nII. Os Estados, o Distrito Federal e os Municípios organizarão os respectivos órgãos e entidades executivos de trânsito e executivos rodoviários, cabendo ao Conselho Nacional de Trânsito (CONTRAN) estabelecer os limites circunscricionais de suas atuações.\nIII. As Câmaras Temáticas, órgãos técnicos vinculados ao CONTRAN, são integradas por especialistas e têm como objetivo estudar e oferecer sugestões e embasamento técnico sobre assuntos específicos para decisões daquele colegiado.\nIV. Um dos objetivos básicos do SNT é o de estabelecer a sistemática de fluxos permanentes de informações entre os seus diversos órgãos e entidades, a fim de facilitar o processo decisório e a integração do Sistema.\nEstão corretas as afirmativas:",
+          "opcoes": [
+            "II e IV apenas.",
+            "II e III apenas.",
+            "I, III e IV apenas.",
+            "I, II, III e IV."
+          ],
+          "gabarito": "C",
+          "comentario": "I (art. 6º, I), III (art. 13, caput) e IV (art. 6º, III) reproduzem a lei. O item II está errado: pelo art. 8º, os próprios Estados, o DF e os Municípios é que estabelecem os limites circunscricionais de suas atuações, e não o CONTRAN.",
+          "dispositivo": "CTB, arts. 6º, 8º e 13"
+        },
+        {
+          "id": "a5-q01",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O Sistema Nacional de Trânsito tem por finalidade, entre outras atividades, o julgamento de infrações e de recursos e a aplicação de penalidades.",
+          "gabarito": "C",
+          "comentario": "Está literalmente no art. 5º, que inclui o julgamento de infrações e de recursos e a aplicação de penalidades entre as atividades do Sistema.",
+          "dispositivo": "CTB, art. 5º"
+        },
+        {
+          "id": "a5-q02",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "As Polícias Civis dos Estados e a Polícia Federal integram o Sistema Nacional de Trânsito, ao lado da Polícia Rodoviária Federal e das Polícias Militares.",
+          "gabarito": "E",
+          "comentario": "O art. 7º só inclui a Polícia Rodoviária Federal e as Polícias Militares dos Estados e do DF. Polícia Civil e Polícia Federal não compõem o Sistema.",
+          "dispositivo": "CTB, art. 7º, V e VI"
+        },
+        {
+          "id": "a5-q03",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "É objetivo básico do Sistema Nacional de Trânsito fixar os valores das multas e demais penalidades por infração de trânsito.",
+          "gabarito": "E",
+          "comentario": "Os objetivos do art. 6º são: diretrizes da Política Nacional de Trânsito, padronização de critérios e fluxo de informações. Os valores das multas estão no próprio CTB (art. 258).",
+          "dispositivo": "CTB, art. 6º"
+        },
+        {
+          "id": "a5-q04",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O CONTRAN é o coordenador do Sistema Nacional de Trânsito e o seu órgão máximo normativo e consultivo.",
+          "gabarito": "C",
+          "comentario": "Certo. O art. 7º, I define o CONTRAN como o coordenador do Sistema Nacional de Trânsito e o órgão máximo normativo e consultivo. Normativo, porque estabelece as normas regulamentares (art. 12, I); consultivo, porque responde às consultas sobre a aplicação da legislação de trânsito (art. 12, IX).",
+          "dispositivo": "CTB, art. 7º, I"
+        },
+        {
+          "id": "a5-q05",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Os Conselhos Estaduais de Trânsito (CETRAN) são os órgãos máximos normativos e consultivos do Sistema Nacional de Trânsito.",
+          "gabarito": "E",
+          "comentario": "O órgão máximo normativo e consultivo é o CONTRAN. Os CETRAN e o CONTRANDIFE são órgãos normativos, consultivos e coordenadores, sem a qualificação de “máximos”.",
+          "dispositivo": "CTB, art. 7º, I e II"
+        },
+        {
+          "id": "a5-q61",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O Sistema Nacional de Trânsito é o conjunto de órgãos e entidades da União, dos Estados, do Distrito Federal e dos Municípios que tem por finalidade o exercício das atividades de planejamento, administração, normatização, pesquisa, registro e licenciamento de veículos, formação, habilitação e reciclagem de condutores, educação, engenharia, operação do sistema viário, policiamento, fiscalização, julgamento de infrações e de recursos e aplicação de penalidades.",
+          "gabarito": "C",
+          "comentario": "Passo a passo: o item repete o art. 5º. A lista das atividades do SNT está completa: planejamento, administração, normatização, pesquisa, registro e licenciamento de veículos, formação, habilitação e reciclagem de condutores, educação, engenharia, operação do sistema viário, policiamento, fiscalização, julgamento de infrações e recursos e aplicação de penalidades. Os entes também estão certos (União, Estados, DF e Municípios). Item CERTO. Pegadinha da banca: retirar ou trocar uma atividade da lista.",
+          "dispositivo": "CTB, art. 5º"
+        },
+        {
+          "id": "a5-q62",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Estabelecer diretrizes da Política Nacional de Trânsito, com vistas à segurança, à fluidez, ao conforto, à defesa ambiental e à educação para o trânsito, e fiscalizar seu cumprimento é uma finalidade do Sistema Nacional de Trânsito.",
+          "gabarito": "E",
+          "comentario": "Passo a passo: o art. 5º define a FINALIDADE do SNT (a lista de atividades que ele exerce). Já estabelecer as diretrizes da Política Nacional de Trânsito, com vistas à segurança, à fluidez, ao conforto, à defesa ambiental e à educação para o trânsito, e fiscalizar seu cumprimento é o primeiro dos OBJETIVOS BÁSICOS do art. 6º (inciso I). Item ERRADO. Macete: finalidade = o que o SNT faz; objetivos = as três metas do art. 6º (diretrizes da política; padronização de critérios técnicos, financeiros e administrativos; fluxo permanente de informações).",
+          "dispositivo": "CTB, arts. 5º e 6º, I"
+        },
+        {
+          "id": "a5-p13",
+          "tipo": "me",
+          "fonte": {
+            "origem": "prova",
+            "texto": "TRE-PI 2021 · FCC",
+            "conferido": true
+          },
+          "enunciado": "Os objetivos básicos do Sistema Nacional de Trânsito são, dentre outros,",
+          "opcoes": [
+            "rever periodicamente toda a legislação de trânsito.",
+            "estabelecer as penalidades para condutores infratores.",
+            "promover o intercâmbio com os sistemas de trânsito de outros países.",
+            "fixar os valores das multas e demais penalidades por infração de trânsito.",
+            "estabelecer diretrizes para a segurança, fluidez, conforto, defesa ambiental e educação para o trânsito."
+          ],
+          "gabarito": "E",
+          "comentario": "Passo a passo: o art. 6º lista os objetivos básicos do SNT: (I) estabelecer diretrizes da Política Nacional de Trânsito, com vistas à segurança, à fluidez, ao conforto, à defesa ambiental e à educação para o trânsito, e fiscalizar seu cumprimento; (II) fixar, mediante normas e procedimentos, a padronização de critérios técnicos, financeiros e administrativos; (III) estabelecer fluxos permanentes de informações. Por isso a E. As demais (rever a legislação, fixar penalidades e valores de multas, intercâmbio com outros países) não são objetivos do art. 6º; os valores das multas estão no próprio CTB (art. 258).",
+          "dispositivo": "CTB, art. 6º, I"
+        },
+        {
+          "id": "a5-q71",
+          "tipo": "me",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O órgão máximo normativo e consultivo do Sistema Nacional de Trânsito é:",
+          "opcoes": [
+            "a Ciretran (Circunscrição Regional de Trânsito).",
+            "o Denatran (Departamento Nacional de Trânsito).",
+            "o Detran (Departamento Estadual de Trânsito).",
+            "o Contrandife (Conselho de Trânsito do Distrito Federal).",
+            "o Contran (Conselho Nacional de Trânsito)."
+          ],
+          "gabarito": "E",
+          "comentario": "Passo a passo: o CONTRAN é o coordenador do Sistema e o órgão máximo normativo e consultivo do SNT (art. 7º, I). O Contrandife é o conselho normativo, consultivo e coordenador do DF (art. 7º, II), o Detran é órgão executivo estadual e \"Ciretran\" não é órgão de nível nacional. Resposta E.",
+          "dispositivo": "CTB, art. 7º, I"
+        },
+        {
+          "id": "a5-q72",
+          "tipo": "me",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Julgue os itens a respeito do Sistema Nacional de Trânsito (SNT). I - Os órgãos e entidades componentes do SNT respondem, no âmbito das respectivas competências, objetivamente, por danos causados aos cidadãos em virtude de ação, omissão ou erro na execução e manutenção de programas, projetos e serviços que garantam o exercício do direito do trânsito seguro. II - O SNT é o conjunto de órgãos e entidades da União, dos Estados, do DF e dos Municípios que tem por finalidade o exercício das atividades de planejamento, administração, normatização, pesquisa, registro e licenciamento de veículos, formação, habilitação e reciclagem de condutores, educação, engenharia, operação do sistema viário, policiamento, fiscalização, julgamento de infrações e de recursos e aplicação de penalidades. III - Compõem o SNT: o CONTRAN, os CETRAN e o CONTRANDIFE, os órgãos e entidades executivos de trânsito da União, dos Estados, do DF e dos Municípios, os órgãos e entidades executivos rodoviários da União, dos Estados, do DF e dos Municípios, a PRF, as polícias militares dos Estados e do DF e as JARI. IV - As Câmaras Temáticas, órgãos técnicos vinculados ao CONTRAN, são integradas por especialistas e têm como objetivo estudar e oferecer sugestões e embasamento técnico sobre assuntos específicos para decisões daquele colegiado. A quantidade de itens certos é igual a",
+          "opcoes": [
+            "0.",
+            "1.",
+            "2.",
+            "3.",
+            "4."
+          ],
+          "gabarito": "E",
+          "comentario": "Passo a passo: I está certo (art. 1º, § 3º: responsabilidade objetiva). II está certo (art. 5º). III está certo (art. 7º lista o CONTRAN, os CETRAN e o CONTRANDIFE, os órgãos e entidades executivos de trânsito, os executivos rodoviários, a PRF, as Polícias Militares e as JARI). IV está certo (art. 13). Os quatro itens estão certos: resposta E.",
+          "dispositivo": "CTB, arts. 1º, § 3º, 5º, 7º e 13"
+        },
+        {
+          "id": "a5-q74",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Conforme o CTB, a Polícia Militar do Distrito Federal e o Corpo de Bombeiros Militar do Distrito Federal integram o Sistema Nacional de Trânsito.",
+          "gabarito": "E",
+          "comentario": "Passo a passo: o art. 7º, VI, inclui no SNT as Polícias Militares dos Estados e do Distrito Federal. O Corpo de Bombeiros Militar não consta do rol de órgãos e entidades do SNT. Item ERRADO. Pegadinha da banca: juntar um órgão certo com um que não integra a lista.",
+          "dispositivo": "CTB, art. 7º, VI"
+        },
+        {
+          "id": "a5-q81",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Os objetivos básicos do Sistema Nacional de Trânsito são, entre outros, rever periodicamente toda a legislação de trânsito.",
+          "gabarito": "E",
+          "comentario": "Passo a passo: os objetivos básicos do SNT estão no art. 6º: (I) estabelecer diretrizes da Política Nacional de Trânsito e fiscalizar seu cumprimento; (II) fixar normas e procedimentos para a padronização de critérios técnicos, financeiros e administrativos; (III) estabelecer fluxos permanentes de informações entre os órgãos. Rever periodicamente toda a legislação de trânsito não aparece. Item ERRADO.",
+          "dispositivo": "CTB, art. 6º",
+          "soSimulado": true
+        },
+        {
+          "id": "a5-q82",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Compõem o Sistema Nacional de Trânsito, entre outros, o Contran, os Cetran, o Contrandife e as Jari.",
+          "gabarito": "C",
+          "comentario": "Passo a passo: o art. 7º inclui entre os componentes do SNT o CONTRAN, os CETRAN e o CONTRANDIFE e as JARI, além dos órgãos executivos de trânsito, dos executivos rodoviários, da PRF e das Polícias Militares. O item cita quatro deles, sem dizer que é a lista completa (\"entre outros\"). CERTO.",
+          "dispositivo": "CTB, art. 7º",
+          "soSimulado": true
+        },
+        {
+          "id": "a5-q83",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Não se incluem entre os objetivos do Sistema Nacional de Trânsito fixar, mediante normas e procedimentos, a padronização de critérios técnicos, financeiros e administrativos para a execução das atividades de trânsito.",
+          "gabarito": "E",
+          "comentario": "Passo a passo: o art. 6º, II, traz exatamente esse objetivo: fixar, mediante normas e procedimentos, a padronização de critérios técnicos, financeiros e administrativos para a execução das atividades de trânsito. O item diz que NÃO se inclui entre os objetivos, o oposto da lei. ERRADO. Pegadinha da banca: inserir uma negação no começo de uma frase correta.",
+          "dispositivo": "CTB, art. 6º, II",
+          "soSimulado": true
+        },
+        {
+          "id": "a5-q91",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O Sistema Nacional de Trânsito é integrado, entre outros, pela Polícia Ferroviária Federal.",
+          "gabarito": "E",
+          "comentario": "Passo a passo: o art. 7º lista os componentes do SNT e não inclui nenhuma \"Polícia Ferroviária Federal\". Estão no Sistema a Polícia Rodoviária Federal e as Polícias Militares. Item ERRADO. Pegadinha da banca: inventar um órgão com nome parecido com o certo.",
+          "dispositivo": "CTB, art. 7º",
+          "soSimulado": true
+        },
+        {
+          "id": "a5-p16",
+          "tipo": "me",
+          "fonte": {
+            "origem": "prova",
+            "texto": "Detran-CE 2018 · UECE-CEV",
+            "conferido": true
+          },
+          "enunciado": "Assinale a opção que apresenta apenas componentes do Sistema Nacional de Trânsito.",
+          "opcoes": [
+            "Polícias Militares dos Estados e do Distrito Federal e Polícia Rodoviária Federal.",
+            "Polícia Federal e Polícia Rodoviária Federal.",
+            "Polícias Militares dos Estados e do Distrito Federal e Polícia Federal.",
+            "Polícia Civil Estadual e Polícia Rodoviária Federal."
+          ],
+          "gabarito": "A",
+          "comentario": "Passo a passo: o art. 7º inclui no SNT a Polícia Rodoviária Federal (V) e as Polícias Militares dos Estados e do DF (VI). A Polícia Federal e a Polícia Civil não são componentes do SNT. Só a alternativa A traz apenas componentes. Pegadinha da banca: misturar corporações de nomes parecidos.",
+          "dispositivo": "CTB, art. 7º, V e VI"
+        }
+      ]
+    },
+    {
+      "id": "a5-b2",
+      "titulo": "CONTRAN: quem o compõe, quem o preside e como decide",
+      "incidencia": "media",
+      "lei": {
+        "artigo": "CTB, arts. 9º, 10 e 10-A",
+        "texto": "Art. 9º O Presidente da República designará o ministério ou órgão da Presidência responsável pela coordenação máxima do Sistema Nacional de Trânsito, ao qual estará vinculado o CONTRAN e subordinado o órgão máximo executivo de trânsito da União.\n\nArt. 10. O Contran, com sede no Distrito Federal, é composto dos Ministros de Estado responsáveis pelas seguintes áreas de competência:\n\n[...]\n\nIII - ciência, tecnologia e inovações;\n\nIV - educação;\n\nV - defesa;\n\nVI - meio ambiente;\n\n[...]\n\nXXII - saúde;\n\nXXIII - justiça;\n\nXXIV - relações exteriores;\n\nXXVI - indústria e comércio;\n\nXXVII - agropecuária;\n\nXXVIII - transportes terrestres;\n\nXXIX - segurança pública;\n\nXXX - mobilidade urbana.\n\n§ 3º-A. O Contran será presidido pelo Ministro de Estado ao qual estiver subordinado o órgão máximo executivo de trânsito da União.\n\n§ 4º Os Ministros de Estado poderão fazer-se representar por servidores de nível hierárquico igual ou superior ao Cargo Comissionado Executivo (CCE) nível 17, ou por oficial-general, na hipótese de tratar-se de militar.\n\n§ 5º Compete ao dirigente do órgão máximo executivo de trânsito da União atuar como Secretário-Executivo do Contran.\n\n§ 6º O quórum de votação e de aprovação no Contran é o de maioria absoluta.\n\nArt. 10-A. Poderão ser convidados a participar de reuniões do Contran, sem direito a voto, representantes de órgãos e entidades setoriais responsáveis ou impactados pelas propostas ou matérias em exame."
+      },
+      "explicacao": "O art. 10 foi **reescrito pela Lei 14.599/2023**, então a banca gosta de testar a versão nova. Hoje o CONTRAN é composto por **Ministros de Estado** (não por “representantes” dos ministérios) das áreas de **ciência e tecnologia, educação, defesa, meio ambiente, saúde, justiça, relações exteriores, indústria e comércio, agropecuária, transportes terrestres, segurança pública e mobilidade urbana**. Quem **preside** é o Ministro ao qual está **subordinado o órgão máximo executivo de trânsito da União** (§ 3º-A). O **dirigente desse órgão** é o **Secretário-Executivo**. Os ministros podem **se fazer representar** por servidores de nível **CCE 17 ou superior** (ou por **oficial-general**, se militar). O **quórum** de votação e aprovação é de **maioria absoluta** (e não “simples”). Quem é **convidado** para as reuniões (art. 10-A) participa **sem direito a voto**.",
+      "resumo": [
+        "Presidente da República designa o ministério responsável pela coordenação máxima do SNT; a ele ficam vinculado o CONTRAN e subordinado o órgão máximo executivo da União.",
+        "CONTRAN: sede no DF; composto por Ministros de Estado de áreas listadas no art. 10.",
+        "Presidência: Ministro ao qual estiver subordinado o órgão máximo executivo de trânsito da União.",
+        "Secretário-Executivo: dirigente do órgão máximo executivo de trânsito da União.",
+        "Representação dos ministros: servidor CCE nível 17 ou superior (ou oficial-general, se militar).",
+        "Quórum de votação e aprovação: maioria absoluta.",
+        "Convidados (art. 10-A): participam sem direito a voto."
+      ],
+      "macete": "Quórum do CONTRAN: MAIORIA ABSOLUTA. Convidado: SEM VOTO. Secretário-Executivo: o chefe do órgão máximo executivo da União.",
+      "pegadinhas": [
+        "Dizer que o quórum é de maioria simples.",
+        "Dar direito a voto aos convidados do art. 10-A.",
+        "Trocar o presidente: não é o Presidente da República nem o dirigente do órgão máximo executivo.",
+        "Dizer que o CONTRAN é composto por representantes e não por Ministros de Estado.",
+        "Incluir na composição uma área que não está no rol do art. 10 (por exemplo, cultura).",
+        "Inverter vinculação e subordinação: o CONTRAN fica vinculado; o órgão máximo executivo fica subordinado."
+      ],
+      "questoes": [
+        {
+          "id": "a5-p11",
+          "tipo": "me",
+          "fonte": {
+            "origem": "prova",
+            "texto": "PRF 2009 · Funrio",
+            "conferido": true
+          },
+          "enunciado": "Os Estados, o Distrito Federal e os Municípios organizarão os respectivos órgãos e entidades executivos de trânsito e executivos rodoviários, estabelecendo os limites circunscricionais de suas atuações. Sobre as competências atribuídas aos respectivos órgãos e entidades que compõem o Sistema Nacional de Trânsito é correto afirmar que",
+          "opcoes": [
+            "compete ao Conselho Nacional de Trânsito (CONTRAN) estabelecer as normas regulamentares referidas neste Código e as diretrizes da Política Nacional de Trânsito e coordenar os órgãos do Sistema Nacional de Trânsito, objetivando a integração de suas atividades.",
+            "compete aos Conselhos Estaduais de Trânsito (CETRAN) e ao Conselho de Trânsito do Distrito Federal (CONTRANDIFE) avocar, para análise e soluções, processos sobre conflitos de competência ou circunscrição, ou, quando necessário, unificar as decisões administrativas e dirimir conflitos sobre circunscrição e competência de trânsito no âmbito da União, dos Estados e do Distrito Federal.",
+            "compete às Juntas Administrativas de Recursos de Infrações (JARI) cumprir e fazer cumprir a legislação e as normas de trânsito, no âmbito das respectivas atribuições; elaborar normas no âmbito das respectivas competências; responder a consultas relativas à aplicação da legislação e dos procedimentos normativos de trânsito.",
+            "compete ao órgão máximo executivo de trânsito da União julgar os recursos interpostos pelos infratores; solicitar aos órgãos e entidades executivos de trânsito e executivos rodoviários informações complementares relativas aos recursos, objetivando uma melhor análise da situação recorrida; encaminhar aos órgãos e entidades executivos de trânsito e executivos rodoviários informações sobre problemas observados nas autuações e apontados em recursos, e que se repitam sistematicamente.",
+            "compete à Polícia Rodoviária Federal, no âmbito das rodovias e estradas federais, cumprir e fazer cumprir a legislação de trânsito e a execução das normas e diretrizes estabelecidas pelo CONTRAN, no âmbito de suas atribuições; proceder à supervisão, à coordenação, à correição dos órgãos delegados, ao controle e à fiscalização da execução da Política Nacional de Trânsito e do Programa Nacional de Trânsito. Página: 13 CADERNO 1 Policial Rodoviário Federal"
+          ],
+          "gabarito": "A",
+          "comentario": "Cabe ao CONTRAN estabelecer as normas regulamentares do Código e as diretrizes da Política Nacional de Trânsito e coordenar os órgãos do Sistema. As demais alternativas atribuem competências a quem não as tem: julgar recursos não é do órgão máximo executivo da União, e \"supervisionar e coordenar os órgãos delegados\" é dele (art. 19), e não da PRF (art. 20).",
+          "dispositivo": "CTB, art. 12, I e II; arts. 19 e 20"
+        },
+        {
+          "id": "a5-p07",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "prova",
+            "texto": "PRF 2019 · Cebraspe",
+            "conferido": true
+          },
+          "enunciado": "Com relação ao Sistema Nacional de Trânsito, julgue o item a seguir. O CONTRAN é o órgão máximo executivo de trânsito da União, cabendo a coordenação máxima do Sistema Nacional de Trânsito ao Departamento Nacional de Trânsito (DENATRAN).",
+          "gabarito": "E",
+          "comentario": "O CONTRAN é o coordenador do Sistema e órgão máximo normativo e consultivo. O órgão máximo executivo de trânsito da União (na época da prova, o DENATRAN) é outro órgão, e não coordena o Sistema no lugar do CONTRAN.",
+          "dispositivo": "CTB, art. 7º, I"
+        },
+        {
+          "id": "a5-q06",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O CONTRAN será presidido pelo Ministro de Estado ao qual estiver subordinado o órgão máximo executivo de trânsito dos Estados.",
+          "gabarito": "E",
+          "comentario": "Errado. O item trocou “da União” por “dos Estados”; o correto é “da União”. O Contran é presidido pelo Ministro de Estado ao qual estiver subordinado o órgão máximo executivo de trânsito da União (art. 10, § 3º-A, incluído pela Lei 14.599/2023). O Secretário-Executivo é outra figura: o dirigente do próprio órgão máximo executivo de trânsito da União (§ 5º).",
+          "dispositivo": "CTB, art. 10, § 3º-A"
+        },
+        {
+          "id": "a5-q07",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Cabe ao dirigente do órgão máximo executivo de trânsito da União atuar como Secretário-Executivo do CONTRAN.",
+          "gabarito": "C",
+          "comentario": "Certo. O dirigente do órgão máximo executivo de trânsito da União atua como Secretário-Executivo do CONTRAN (art. 10, § 5º). Quem preside o CONTRAN é o Ministro de Estado ao qual esse órgão máximo executivo está subordinado (§ 3º-A). Presidente e Secretário-Executivo são cargos diferentes.",
+          "dispositivo": "CTB, art. 10, § 5º"
+        },
+        {
+          "id": "a5-q08",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "No CONTRAN, o quórum de votação e de aprovação é o de maioria simples.",
+          "gabarito": "E",
+          "comentario": "Errado. O quórum de votação e de aprovação no CONTRAN é de maioria absoluta, e não de maioria simples (art. 10, § 6º). O item trocou “absoluta” por “simples”. A maioria absoluta exige o voto de mais da metade de todos os membros do colegiado.",
+          "dispositivo": "CTB, art. 10, § 6º"
+        },
+        {
+          "id": "a5-q09",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Os representantes de órgãos e entidades setoriais convidados a participar das reuniões do CONTRAN têm direito a voto nas matérias em exame.",
+          "gabarito": "E",
+          "comentario": "O art. 10-A prevê que os convidados participam sem direito a voto.",
+          "dispositivo": "CTB, art. 10-A"
+        },
+        {
+          "id": "a5-q10",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Os Ministros de Estado que compõem o CONTRAN podem fazer-se representar por servidores de nível hierárquico igual ou superior ao CCE nível 17 ou, se militar o ministro, por oficial-general.",
+          "gabarito": "C",
+          "comentario": "Certo. Os Ministros de Estado que compõem o CONTRAN podem fazer-se representar por servidores de nível hierárquico igual ou superior ao Cargo Comissionado Executivo (CCE) nível 17 ou por oficial-general, na hipótese de tratar-se de militar (art. 10, § 4º, redação da Lei 14.599/2023). O ponto cobrado é o nível 17 e o oficial-general.",
+          "dispositivo": "CTB, art. 10, § 4º"
+        },
+        {
+          "id": "a5-q11",
+          "tipo": "me",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Segundo o art. 10 do CTB, o CONTRAN é composto de Ministros de Estado responsáveis pelas seguintes áreas de competência, EXCETO:",
+          "opcoes": [
+            "saúde.",
+            "segurança pública.",
+            "mobilidade urbana.",
+            "meio ambiente.",
+            "cultura."
+          ],
+          "gabarito": "E",
+          "comentario": "Cultura não consta do rol do art. 10. Saúde, segurança pública, mobilidade urbana e meio ambiente constam.",
+          "dispositivo": "CTB, art. 10"
+        },
+        {
+          "id": "a5-q12",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O Presidente da República designará o ministério ou órgão da Presidência responsável pela coordenação máxima do Sistema Nacional de Trânsito, ao qual estarão subordinados o CONTRAN e vinculado o órgão máximo executivo de trânsito da União.",
+          "gabarito": "E",
+          "comentario": "Trocou-se a relação: o CONTRAN fica vinculado e o órgão máximo executivo de trânsito da União fica subordinado ao ministério ou órgão designado.",
+          "dispositivo": "CTB, art. 9º"
+        },
+        {
+          "id": "a5-q84",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O CONTRAN tem em sua composição um representante do Ministério de Minas e Energia.",
+          "gabarito": "E",
+          "comentario": "Passo a passo: o art. 10 lista os Ministros de Estado que compõem o CONTRAN, entre eles os das áreas de ciência e tecnologia, educação, defesa, meio ambiente, saúde, justiça, relações exteriores, indústria e comércio, agropecuária, transportes terrestres, segurança pública e mobilidade urbana. Minas e Energia não consta. Item ERRADO. Dica: memorize a lista com uma frase-chave e desconfie de ministérios que \"parecem\" ligados a transporte, mas não estão no artigo.",
+          "dispositivo": "CTB, art. 10"
+        }
+      ]
+    },
+    {
+      "id": "a5-b3",
+      "titulo": "Competências do CONTRAN, consulta pública e a deliberação ad referendum",
+      "incidencia": "alta",
+      "lei": {
+        "artigo": "CTB, art. 12",
+        "texto": "Art. 12. Compete ao CONTRAN:\n\nI - estabelecer as normas regulamentares referidas neste Código e as diretrizes da Política Nacional de Trânsito;\n\nII - coordenar os órgãos do Sistema Nacional de Trânsito, objetivando a integração de suas atividades;\n\nIV - criar Câmaras Temáticas;\n\nV - estabelecer seu regimento interno e as diretrizes para o funcionamento dos CETRAN e CONTRANDIFE;\n\nVI - estabelecer as diretrizes do regimento das JARI;\n\nVII - zelar pela uniformidade e cumprimento das normas contidas neste Código e nas resoluções complementares;\n\nVIII - estabelecer e normatizar os procedimentos para o enquadramento das condutas expressamente referidas neste Código, para a fiscalização e a aplicação das medidas administrativas e das penalidades por infrações e para a arrecadação das multas aplicadas e o repasse dos valores arrecadados;\n\nIX - responder às consultas que lhe forem formuladas, relativas à aplicação da legislação de trânsito;\n\nX - normatizar os procedimentos sobre a aprendizagem, habilitação, expedição de documentos de condutores, e registro e licenciamento de veículos;\n\nXI - aprovar, complementar ou alterar os dispositivos de sinalização e os dispositivos e equipamentos de trânsito;\n\nXIII - avocar, para análise e soluções, processos sobre conflitos de competência ou circunscrição, ou, quando necessário, unificar as decisões administrativas; e\n\nXIV - dirimir conflitos sobre circunscrição e competência de trânsito no âmbito da União, dos Estados e do Distrito Federal.\n\nXV - normatizar o processo de formação do candidato à obtenção da Carteira Nacional de Habilitação, estabelecendo seu conteúdo didático-pedagógico, carga horária, avaliações, exames, execução e fiscalização.\n\n§ 1º As propostas de normas regulamentares de que trata o inciso I do caput deste artigo serão submetidas a prévia consulta pública, por meio da rede mundial de computadores, pelo período mínimo de 30 (trinta) dias, antes do exame da matéria pelo Contran.\n\n§ 2º As contribuições recebidas na consulta pública de que trata o § 1º deste artigo ficarão à disposição do público pelo prazo de 2 (dois) anos, contado da data de encerramento da consulta pública.\n\n§ 3º Em caso de urgência e de relevante interesse público, o presidente do Contran poderá editar deliberação, ad referendum do Plenário, para fins do disposto no inciso I do caput deste artigo.\n\n§ 4º A deliberação de que trata o § 3º deste artigo:\n\nI - na hipótese de não ser aprovada pelo Plenário do Contran no prazo de 120 (cento e vinte) dias, perderá sua eficácia, com manutenção dos efeitos dela decorrentes; e\n\nII - não está sujeita ao disposto nos §§ 1º e 2º deste artigo, vedada sua reedição.\n\n§ 5º Norma do Contran poderá dispor sobre o uso de sinalização horizontal ou vertical que utilize técnicas de estímulos comportamentais para a redução de sinistros de trânsito."
+      },
+      "explicacao": "O art. 12 é o **coração do poder normativo** do CONTRAN: ele **faz as normas regulamentares**, **coordena o Sistema**, **cria Câmaras Temáticas**, **zela pela uniformidade** do cumprimento do CTB, **responde a consultas**, **aprova a sinalização** e **dirime conflitos de circunscrição e competência no âmbito da União, dos Estados e do DF** (os conflitos **entre Municípios** ficam com os **CETRAN**). O que o CONTRAN **não faz**: **julgar recursos de infratores** (isso é da JARI) e **organizar os órgãos** dos entes (cada ente organiza os seus). Agora o trecho mais mexido pela **Lei 14.599/2023**: a **consulta pública** é de **no mínimo 30 dias**, e as contribuições ficam **2 anos** à disposição do público. Em **urgência e relevante interesse público**, o presidente edita **deliberação ad referendum do Plenário**, que **perde a eficácia** se **não aprovada em 120 dias**, **mantendo os efeitos** já produzidos; ela **dispensa a consulta pública e a divulgação das contribuições** e **não pode ser reeditada**. **Cuidado:** a redação antiga dizia **90 dias** com **reedição** uma vez. Isso **não vale mais**.",
+      "resumo": [
+        "CONTRAN: normas regulamentares, diretrizes, coordenação do SNT, Câmaras Temáticas, regimento próprio e diretrizes de CETRAN, CONTRANDIFE e JARI.",
+        "Zela pela uniformidade e cumprimento das normas; responde a consultas; aprova a sinalização.",
+        "Dirime conflitos de circunscrição e competência: União, Estados e DF. (Municípios: CETRAN.)",
+        "Consulta pública prévia: mínimo de 30 dias. Contribuições: à disposição por 2 anos.",
+        "Urgência: deliberação ad referendum do Plenário; perde eficácia se não aprovada em 120 dias (mantém os efeitos já produzidos); sem consulta pública; vedada reedição."
+      ],
+      "macete": "Consulta pública: 30 dias. Contribuições: 2 anos. Ad referendum: 120 dias e NUNCA reedita. (A versão antiga, de 90 dias com reedição, caiu fora.)",
+      "pegadinhas": [
+        "Usar a regra antiga: 90 dias de validade e permissão de uma reedição.",
+        "Dizer que a deliberação ad referendum perde os efeitos já produzidos: só a eficácia futura cessa.",
+        "Atribuir ao CONTRAN o julgamento de recursos de infratores (é das JARI).",
+        "Dizer que o CONTRAN dirime conflitos de competência entre Municípios (é CETRAN).",
+        "Trocar 30 dias da consulta pública por outro prazo, ou 2 anos por 1 ano.",
+        "Dizer que a deliberação ad referendum precisa de consulta pública prévia."
+      ],
+      "questoes": [
+        {
+          "id": "a5-p03",
+          "tipo": "me",
+          "fonte": {
+            "origem": "prova",
+            "texto": "Detran-DF 2022 · IBFC (adaptada à lei atual)",
+            "conferido": true
+          },
+          "enunciado": "Uma das competências do CONTRAN é estabelecer as normas regulamentares referidas no próprio CTB. Diante do exposto, analise as afirmativas.\nI. As propostas de normas regulamentares serão submetidas a prévia consulta pública, por meio da rede mundial de computadores, pelo período mínimo de 30 (trinta) dias, antes do exame da matéria pelo Contran.\nII. As contribuições recebidas na consulta pública ficarão à disposição do público pelo prazo de 2 (dois) anos, contado da data de encerramento da consulta pública.\nIII. Em caso de urgência e de relevante interesse público, o Presidente do Contran poderá editar deliberação, ad referendum do Conselho e com prazo de validade máximo de 90 (noventa) dias, para estabelecer norma regulamentar referida no Código de Trânsito Brasileiro, dispensando tanto a submissão a prévia consulta pública quanto a disposição ao público das contribuições recebidas, permitida a reedição uma única vez, por igual período.\nConsiderando a redação atual do CTB, estão corretas as afirmativas:",
+          "opcoes": [
+            "I e II apenas.",
+            "I e III apenas.",
+            "II e III apenas.",
+            "I, II e III."
+          ],
+          "gabarito": "A",
+          "comentario": "A prova original (2022) tinha como gabarito “I, II e III”, porque a lei então previa 90 dias e uma reedição. A Lei nº 14.599/2023 mudou o art. 12: a deliberação ad referendum perde a eficácia se não aprovada em 120 dias, e a reedição é vedada. Com a lei atual, o item III está errado e o gabarito é “I e II apenas”.",
+          "dispositivo": "CTB, art. 12, §§ 1º a 4º"
+        },
+        {
+          "id": "a5-q13",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Compete ao CONTRAN zelar pela uniformidade e cumprimento das normas contidas no Código de Trânsito Brasileiro e nas resoluções complementares.",
+          "gabarito": "C",
+          "comentario": "Certo. Zelar pela uniformidade e pelo cumprimento das normas do Código e das resoluções complementares é competência do CONTRAN (art. 12, VII). Junto com estabelecer as normas regulamentares e as diretrizes da Política Nacional de Trânsito (inciso I) e coordenar os órgãos do Sistema (inciso II), forma o núcleo da função normativa e coordenadora do CONTRAN.",
+          "dispositivo": "CTB, art. 12, VII"
+        },
+        {
+          "id": "a5-q14",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Compete ao CONTRAN julgar os recursos interpostos pelos infratores contra as penalidades impostas pelos órgãos executivos de trânsito.",
+          "gabarito": "E",
+          "comentario": "O julgamento dos recursos dos infratores é competência das JARI (art. 17, I). O CONTRAN normatiza e coordena.",
+          "dispositivo": "CTB, arts. 12 e 17, I"
+        },
+        {
+          "id": "a5-q15",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "As propostas de normas regulamentares do CONTRAN serão submetidas a prévia consulta pública, pela internet, pelo período mínimo de 60 dias, antes do exame da matéria pelo Conselho.",
+          "gabarito": "E",
+          "comentario": "Errado. O item trocou “30 dias” por “60 dias”; o correto é “30 dias”. As propostas de normas regulamentares do CONTRAN passam antes por consulta pública pela internet, por no mínimo 30 dias, antes de o Conselho examinar a matéria (art. 12, § 1º). Em caso de urgência e de relevante interesse público, o presidente do Contran pode editar deliberação ad referendum do Plenário (§ 3º), que não precisa da consulta (§ 4º, II).",
+          "dispositivo": "CTB, art. 12, § 1º"
+        },
+        {
+          "id": "a5-q16",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "As contribuições recebidas na consulta pública sobre normas do CONTRAN ficarão à disposição do público pelo prazo de 1 ano, contado do encerramento da consulta.",
+          "gabarito": "E",
+          "comentario": "Errado. As contribuições da consulta pública ficam à disposição do público por 2 anos, e não por 1 ano, contados do encerramento da consulta (art. 12, § 2º). Números para fixar: no mínimo 30 dias de consulta, 2 anos de disponibilidade das contribuições e, na deliberação ad referendum, 120 dias para o Plenário aprovar, sob pena de perder a eficácia (§ 4º, I).",
+          "dispositivo": "CTB, art. 12, § 2º"
+        },
+        {
+          "id": "a5-q17",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "A deliberação editada pelo presidente do CONTRAN, ad referendum do Plenário, em caso de urgência e de relevante interesse público, perderá sua eficácia se não aprovada em 60 dias, com manutenção dos efeitos dela decorrentes, sendo vedada sua reedição.",
+          "gabarito": "E",
+          "comentario": "Errado. O item trocou “120 dias” por “60 dias”; o correto é “120 dias”. A deliberação ad referendum editada pelo presidente do Contran, em caso de urgência e de relevante interesse público, perde a eficácia se o Plenário não a aprovar em 120 dias, mas os efeitos já produzidos são mantidos; ela não passa pela consulta pública dos §§ 1º e 2º e não pode ser reeditada (art. 12, § 4º, I e II, redação da Lei 14.599/2023). Os pontos cobrados são os 120 dias, a manutenção dos efeitos e a vedação de reedição.",
+          "dispositivo": "CTB, art. 12, §§ 3º e 4º"
+        },
+        {
+          "id": "a5-q18",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Compete ao CONTRAN dirimir conflitos sobre circunscrição e competência de trânsito no âmbito dos Municípios.",
+          "gabarito": "E",
+          "comentario": "O CONTRAN dirime conflitos no âmbito da União, dos Estados e do DF (art. 12, XIV). Os conflitos no âmbito dos Municípios são dirimidos pelos CETRAN e pelo CONTRANDIFE (art. 14, IX).",
+          "dispositivo": "CTB, arts. 12, XIV, e 14, IX"
+        },
+        {
+          "id": "a5-q63",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "As propostas de normas regulamentares serão submetidas a prévia consulta pública, por meio da rede mundial de computadores, pelo período mínimo de 60 dias, antes do exame da matéria pelo Contran. As contribuições recebidas na consulta pública ficarão à disposição do público pelo prazo de 2 anos, contado da data de encerramento da consulta.",
+          "gabarito": "E",
+          "comentario": "Passo a passo: o art. 12, § 1º, fixa consulta pública de no mínimo 30 dias, e não 60, antes de o Contran examinar propostas de normas regulamentares. O § 2º está certo: as contribuições ficam à disposição do público por 2 anos. O item está ERRADO por um número só. Pegadinha da banca: trocar um prazo no meio de um texto longo e correto. Macete: consulta = 30 dias; contribuições = 2 anos; deliberação ad referendum perde a eficácia se o Plenário não aprovar em 120 dias.",
+          "dispositivo": "CTB, art. 12, §§ 1º e 2º"
+        },
+        {
+          "id": "a5-q68",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Incluem-se entre as competências do CONTRAN o acompanhamento e a coordenação das atividades de administração, educação, engenharia, fiscalização e policiamento ostensivo de trânsito.",
+          "gabarito": "E",
+          "comentario": "Passo a passo: acompanhar e coordenar as atividades de administração, educação, engenharia, fiscalização e policiamento ostensivo de trânsito, articulando os órgãos do Sistema no Estado, é competência dos CETRAN e do CONTRANDIFE (art. 14, VIII), e não do CONTRAN. O CONTRAN coordena os órgãos do SNT objetivando a integração de suas atividades (art. 12, II). Item ERRADO. Pegadinha da banca: trocar o órgão que tem a competência.",
+          "dispositivo": "CTB, art. 12 e art. 14, VIII"
+        },
+        {
+          "id": "a5-q69",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Ao CONTRAN compete coordenar os órgãos do Sistema Nacional de Trânsito, objetivando a integração de suas atividades.",
+          "gabarito": "C",
+          "comentario": "Passo a passo: o art. 12, II, dá ao CONTRAN a competência de coordenar os órgãos do Sistema Nacional de Trânsito, objetivando a integração de suas atividades. Item CERTO. O CONTRAN é o coordenador do Sistema e o órgão máximo normativo e consultivo (art. 7º, I).",
+          "dispositivo": "CTB, art. 12, II"
+        },
+        {
+          "id": "a5-q70",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Compete ao CONTRAN normatizar os procedimentos sobre a aprendizagem, a habilitação, a expedição de documentos de condutores e o registro e licenciamento de veículos.",
+          "gabarito": "C",
+          "comentario": "Passo a passo: o art. 12, X, dá ao CONTRAN a competência de normatizar os procedimentos sobre a aprendizagem, a habilitação, a expedição de documentos de condutores e o registro e o licenciamento de veículos. Item CERTO. Quem executa esses serviços são os órgãos executivos dos Estados e do DF, mediante delegação do órgão máximo executivo da União (art. 22, II e III).",
+          "dispositivo": "CTB, art. 12, X"
+        },
+        {
+          "id": "a5-q73",
+          "tipo": "me",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Em relação à composição e à competência do Sistema Nacional de Trânsito, assinale a alternativa correta.",
+          "opcoes": [
+            "Os CETRAN, Conselhos Estaduais de Trânsito, são órgãos máximos normativos e consultivos do Sistema Nacional de Trânsito.",
+            "Estabelecer as diretrizes da Política Nacional de Trânsito é, entre outras, competência da Polícia Rodoviária Federal.",
+            "É competência do CONTRAN, Conselho Nacional de Trânsito, zelar pela uniformidade e cumprimento das normas contidas no Código de Trânsito Brasileiro.",
+            "Compete às JARI, Juntas Administrativas de Recursos de Infrações, dirimir conflitos sobre circunscrição e competência do trânsito no âmbito dos Municípios.",
+            "Compete às Câmaras Temáticas julgar os recursos interpostos pelos infratores."
+          ],
+          "gabarito": "C",
+          "comentario": "Passo a passo: a C reproduz o art. 12, VII: cabe ao CONTRAN zelar pela uniformidade e cumprimento das normas do CTB e das resoluções complementares. A A erra: o órgão máximo normativo e consultivo é o CONTRAN (os CETRAN são normativos, consultivos e coordenadores no âmbito do Estado). A B erra: as diretrizes da Política Nacional de Trânsito são estabelecidas no âmbito do SNT pelo CONTRAN (art. 12, I). A D erra: dirimir conflitos de competência no âmbito dos Municípios é dos CETRAN e do CONTRANDIFE (art. 14, IX). A E erra: as Câmaras Temáticas são órgãos técnicos que oferecem estudos ao CONTRAN; não julgam recursos.",
+          "dispositivo": "CTB, art. 12, VII"
+        },
+        {
+          "id": "a5-q85",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Não compete ao CONTRAN apreciar os recursos interpostos contra as decisões das instâncias inferiores.",
+          "gabarito": "C",
+          "comentario": "Passo a passo: o CONTRAN não é instância de julgamento dos recursos de multas: o art. 14, V, dá aos CETRAN e ao CONTRANDIFE o julgamento de recursos contra decisões das JARI (nos casos de inaptidão permanente e nas penalidades de órgãos estaduais e municipais), e o art. 289 prevê colegiado especial para as penalidades da União. O art. 12, que lista as competências do CONTRAN, não traz essa função. Item CERTO.",
+          "dispositivo": "CTB, art. 12 e arts. 288-289"
+        },
+        {
+          "id": "a5-q86",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O CONTRAN não é competente para normatizar procedimentos sobre o registro e o licenciamento de veículos.",
+          "gabarito": "E",
+          "comentario": "Passo a passo: o art. 12, X, dá ao CONTRAN a competência de normatizar os procedimentos sobre a aprendizagem, a habilitação, a expedição de documentos de condutores e o registro e licenciamento de veículos. O item diz o contrário. ERRADO.",
+          "dispositivo": "CTB, art. 12, X"
+        },
+        {
+          "id": "a5-q95",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Dentre as competências do CONTRAN, está a de executar a fiscalização de trânsito.",
+          "gabarito": "E",
+          "comentario": "Passo a passo: o CONTRAN é órgão normativo e consultivo e coordena os órgãos do SNT (art. 7º, I e art. 12). A fiscalização de trânsito é feita pelos órgãos executivos, pela PRF e, por convênio, pelas Polícias Militares. Executar fiscalização não está entre as competências do art. 12. Item ERRADO.",
+          "dispositivo": "CTB, art. 12"
+        }
+      ]
+    },
+    {
+      "id": "a5-b4",
+      "titulo": "Câmaras Temáticas, CETRAN/CONTRANDIFE e JARI",
+      "incidencia": "alta",
+      "lei": {
+        "artigo": "CTB, arts. 13 a 17",
+        "texto": "Art. 13. As Câmaras Temáticas, órgãos técnicos vinculados ao CONTRAN, são integradas por especialistas e têm como objetivo estudar e oferecer sugestões e embasamento técnico sobre assuntos específicos para decisões daquele colegiado.\n\n[...]\n\n§ 3º A coordenação das Câmaras Temáticas será exercida por representantes do órgão máximo executivo de trânsito da União ou dos Ministérios representados no Contran, conforme definido no ato de criação de cada Câmara Temática.\n\nArt. 14. Compete aos Conselhos Estaduais de Trânsito - CETRAN e ao Conselho de Trânsito do Distrito Federal - CONTRANDIFE:\n\nI - cumprir e fazer cumprir a legislação e as normas de trânsito, no âmbito das respectivas atribuições;\n\nII - elaborar normas no âmbito das respectivas competências;\n\nIII - responder a consultas relativas à aplicação da legislação e dos procedimentos normativos de trânsito;\n\nIV - estimular e orientar a execução de campanhas educativas de trânsito;\n\nV - julgar os recursos interpostos contra decisões:\n\na) das JARI;\n\nb) dos órgãos e entidades executivos estaduais, nos casos de inaptidão permanente constatados nos exames de aptidão física, mental ou psicológica;\n\nVI - indicar um representante para compor a comissão examinadora de candidatos portadores de deficiência física à habilitação para conduzir veículos automotores;\n\nVIII - acompanhar e coordenar as atividades de administração, educação, engenharia, fiscalização, policiamento ostensivo de trânsito, formação de condutores, registro e licenciamento de veículos, articulando os órgãos do Sistema no Estado, reportando-se ao CONTRAN;\n\nIX - dirimir conflitos sobre circunscrição e competência de trânsito no âmbito dos Municípios; e\n\nX - informar o CONTRAN sobre o cumprimento das exigências definidas nos §§ 1º e 2º do art. 333.\n\nXI - designar, em caso de recursos deferidos e na hipótese de reavaliação dos exames, junta especial de saúde para examinar os candidatos à habilitação para conduzir veículos automotores.\n\nParágrafo único. Dos casos previstos no inciso V, julgados pelo órgão, não cabe recurso na esfera administrativa.\n\nArt. 15. Os presidentes dos CETRAN e do CONTRANDIFE são nomeados pelos Governadores dos Estados e do Distrito Federal, respectivamente, e deverão ter reconhecida experiência em matéria de trânsito.\n\n§ 1º Os membros dos CETRAN e do CONTRANDIFE são nomeados pelos Governadores dos Estados e do Distrito Federal, respectivamente.\n\n§ 2º Os membros do CETRAN e do CONTRANDIFE deverão ser pessoas de reconhecida experiência em trânsito.\n\n§ 3º O mandato dos membros do CETRAN e do CONTRANDIFE é de dois anos, admitida a recondução.\n\nArt. 16. Junto a cada órgão ou entidade executivos de trânsito ou rodoviário funcionarão Juntas Administrativas de Recursos de Infrações - JARI, órgãos colegiados responsáveis pelo julgamento dos recursos interpostos contra penalidades por eles impostas.\n\nParágrafo único. As JARI têm regimento próprio, observado o disposto no inciso VI do art. 12, e apoio administrativo e financeiro do órgão ou entidade junto ao qual funcionem.\n\nArt. 17. Compete às JARI:\n\nI - julgar os recursos interpostos pelos infratores;\n\nII - solicitar aos órgãos e entidades executivos de trânsito e executivos rodoviários informações complementares relativas aos recursos, objetivando uma melhor análise da situação recorrida;\n\nIII - encaminhar aos órgãos e entidades executivos de trânsito e executivos rodoviários informações sobre problemas observados nas autuações e apontados em recursos, e que se repitam sistematicamente."
+      },
+      "explicacao": "Aqui entram **três órgãos que a banca adora confundir**. As **Câmaras Temáticas** são **órgãos técnicos vinculados ao CONTRAN** (não ao CETRAN), formados por **especialistas**, que **estudam e sugerem**: elas **não decidem**. Os **CETRAN/CONTRANDIFE** fazem o papel do CONTRAN **no âmbito do Estado/DF**: **elaboram normas**, **respondem a consultas**, **dirimem conflitos de competência entre Municípios** e **julgam recursos** contra decisões **das JARI** e dos **órgãos executivos estaduais em casos de inaptidão permanente** (exames físico, mental ou psicológico). **Detalhe de prova:** o parágrafo único do art. 14 diz que, nesses casos, **não cabe recurso na esfera administrativa**: o CETRAN encerra a via administrativa. Os **presidentes e os membros** são **nomeados pelos Governadores**, com **reconhecida experiência em trânsito**, e o **mandato dos membros é de 2 anos, com recondução**. Já a **JARI** funciona **junto a cada órgão executivo de trânsito ou rodoviário** e **julga os recursos dos infratores** contra as penalidades **impostas por esse órgão**. Ela também **pede informações complementares** e **avisa o órgão sobre falhas repetidas nas autuações**.",
+      "resumo": [
+        "Câmaras Temáticas: órgãos técnicos vinculados ao CONTRAN; especialistas; estudam e sugerem.",
+        "CETRAN/CONTRANDIFE: normas no seu âmbito, consultas, campanhas, dirimir conflitos entre Municípios, coordenar o Sistema no Estado.",
+        "CETRAN/CONTRANDIFE julgam recursos contra decisões das JARI e dos órgãos executivos estaduais (inaptidão permanente).",
+        "Das decisões do CETRAN nesses casos, não cabe recurso na esfera administrativa.",
+        "Presidente e membros do CETRAN/CONTRANDIFE: nomeados pelos Governadores; reconhecida experiência em trânsito; mandato de 2 anos, com recondução.",
+        "JARI: junto a cada órgão executivo de trânsito ou rodoviário; julga recursos dos infratores; pede informações; comunica falhas repetidas nas autuações."
+      ],
+      "macete": "JARI julga o INFRATOR. CETRAN julga a JARI (e a inaptidão permanente). Depois do CETRAN, acabou a via administrativa. Mandato: 2 anos (pode voltar).",
+      "pegadinhas": [
+        "Dizer que as Câmaras Temáticas são vinculadas ao CETRAN (são do CONTRAN).",
+        "Atribuir às Câmaras Temáticas o julgamento de recursos de infratores.",
+        "Dizer que cabe recurso ao CONTRAN contra decisão do CETRAN em inaptidão permanente.",
+        "Trocar JARI por CETRAN (ou o inverso) no julgamento do recurso inicial do infrator.",
+        "Mudar o mandato dos membros do CETRAN (4 anos ou sem recondução).",
+        "Dizer que os conselheiros são nomeados pelo Presidente da República ou pelo CONTRAN."
+      ],
+      "questoes": [
+        {
+          "id": "a5-q19",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "As Câmaras Temáticas são órgãos técnicos vinculados ao CONTRAN, integrados por especialistas, e têm como objetivo estudar e oferecer sugestões e embasamento técnico sobre assuntos específicos para decisões daquele colegiado.",
+          "gabarito": "C",
+          "comentario": "Certo. As Câmaras Temáticas são órgãos técnicos vinculados ao CONTRAN, integrados por especialistas, que estudam e oferecem sugestões e embasamento técnico sobre assuntos específicos para as decisões do colegiado (art. 13). Elas apoiam, e quem decide é o CONTRAN. É o próprio CONTRAN que cria as Câmaras Temáticas (art. 12, IV).",
+          "dispositivo": "CTB, art. 13"
+        },
+        {
+          "id": "a5-q20",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Compete às Câmaras Temáticas julgar os recursos interpostos pelos infratores.",
+          "gabarito": "E",
+          "comentario": "As Câmaras Temáticas apenas estudam e sugerem. O julgamento dos recursos dos infratores é das JARI.",
+          "dispositivo": "CTB, arts. 13 e 17, I"
+        },
+        {
+          "id": "a5-q21",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Compete aos CETRAN julgar os recursos interpostos contra decisões das JARI.",
+          "gabarito": "C",
+          "comentario": "Certo. Compete aos CETRAN e ao CONTRANDIFE julgar os recursos interpostos contra decisões das JARI (art. 14, V, a) e também contra decisões dos órgãos executivos estaduais nos casos de inaptidão permanente constatados nos exames de aptidão física, mental ou psicológica (alínea b). Dos casos do inciso V julgados pelo órgão não cabe recurso na esfera administrativa (parágrafo único).",
+          "dispositivo": "CTB, art. 14, V, “a”"
+        },
+        {
+          "id": "a5-q22",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Da decisão do CETRAN que julga recurso contra decisão de órgão executivo estadual em caso de inaptidão permanente cabe recurso administrativo ao CONTRAN.",
+          "gabarito": "E",
+          "comentario": "O parágrafo único do art. 14 afirma que, nos casos do inciso V julgados pelo CETRAN, não cabe recurso na esfera administrativa.",
+          "dispositivo": "CTB, art. 14, parágrafo único"
+        },
+        {
+          "id": "a5-q23",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Compete aos CETRAN e ao CONTRANDIFE dirimir conflitos sobre circunscrição e competência de trânsito no âmbito dos Estados.",
+          "gabarito": "E",
+          "comentario": "Errado. O item trocou “dos Municípios” por “dos Estados”; o correto é “dos Municípios”. Compete aos CETRAN e ao CONTRANDIFE dirimir conflitos sobre circunscrição e competência de trânsito no âmbito dos Municípios (art. 14, IX). Compare: o CONTRAN dirime esses conflitos no âmbito da União, dos Estados e do Distrito Federal (art. 12, XIV). Município: CETRAN e CONTRANDIFE; União, Estados e DF: CONTRAN.",
+          "dispositivo": "CTB, art. 14, IX"
+        },
+        {
+          "id": "a5-q24",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O mandato dos membros dos CETRAN e do CONTRANDIFE é de quatro anos, vedada a recondução.",
+          "gabarito": "E",
+          "comentario": "O mandato é de dois anos, admitida a recondução (art. 15, § 3º).",
+          "dispositivo": "CTB, art. 15, § 3º"
+        },
+        {
+          "id": "a5-q25",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Os presidentes dos CETRAN e do CONTRANDIFE são nomeados pelos Governadores dos Estados e do Distrito Federal, respectivamente, e devem ter reconhecida experiência em matéria de trânsito.",
+          "gabarito": "C",
+          "comentario": "Certo. Os presidentes dos CETRAN e do CONTRANDIFE são nomeados pelos Governadores dos Estados e do Distrito Federal, respectivamente, e devem ter reconhecida experiência em matéria de trânsito (art. 15). Os membros também são nomeados pelos governadores, com mandato de dois anos, admitida a recondução (§§ 1º e 3º).",
+          "dispositivo": "CTB, art. 15"
+        },
+        {
+          "id": "a5-q26",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Junto a cada órgão ou entidade executivos de trânsito ou rodoviário funcionarão Juntas Administrativas de Recursos de Infrações, órgãos colegiados responsáveis pelo julgamento dos recursos interpostos contra penalidades por eles impostas.",
+          "gabarito": "C",
+          "comentario": "Certo. Junto a cada órgão ou entidade executivos de trânsito ou rodoviário funcionam as JARI, órgãos colegiados responsáveis pelo julgamento dos recursos contra as penalidades que esses órgãos impõem (art. 16). As JARI têm regimento próprio, observadas as diretrizes do CONTRAN (art. 12, VI), e apoio administrativo e financeiro do órgão junto ao qual funcionam.",
+          "dispositivo": "CTB, art. 16"
+        },
+        {
+          "id": "a5-q27",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Compete às JARI encaminhar aos órgãos e entidades executivos de trânsito e executivos rodoviários informações sobre problemas observados nas autuações e apontados em recursos, e que se repitam sistematicamente.",
+          "gabarito": "C",
+          "comentario": "Certo. A JARI deve encaminhar aos órgãos executivos de trânsito e rodoviários informações sobre problemas observados nas autuações e apontados em recursos que se repitam sistematicamente (art. 17, III). O que os recursos revelam de errado nas autuações volta para o órgão que autua. Entre as competências da JARI está também julgar os recursos interpostos pelos infratores (art. 17, I).",
+          "dispositivo": "CTB, art. 17, III"
+        },
+        {
+          "id": "a5-q64",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Compete aos CETRAN e ao CONTRANDIFE julgar os recursos interpostos contra decisões das JARI e dos órgãos e entidades executivos estaduais, nos casos de inaptidão permanente constatados nos exames de aptidão física, mental ou psicológica. Nesses casos, julgados pelo órgão, não cabe recurso na esfera administrativa.",
+          "gabarito": "C",
+          "comentario": "Passo a passo: o art. 14, V, dá aos CETRAN e ao CONTRANDIFE a competência de julgar recursos contra decisões das JARI e dos órgãos executivos estaduais nos casos de inaptidão permanente nos exames de aptidão física, mental ou psicológica. O parágrafo único completa: dos casos do inciso V julgados pelo órgão não cabe recurso na esfera administrativa. Item CERTO. Pegadinha da banca: afirmar que ainda caberia recurso ao Contran.",
+          "dispositivo": "CTB, art. 14, V e parágrafo único"
+        },
+        {
+          "id": "a5-q65",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O mandato dos membros do CETRAN e do CONTRANDIFE é de dois anos, admitida a recondução.",
+          "gabarito": "C",
+          "comentario": "Passo a passo: o art. 15, § 3º, fixa o mandato dos membros do CETRAN e do CONTRANDIFE em dois anos, admitida a recondução. Item CERTO. Pegadinha da banca: trocar o prazo (três ou quatro anos) ou proibir a recondução.",
+          "dispositivo": "CTB, art. 15, § 3º"
+        },
+        {
+          "id": "a5-q66",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Compete às JARI solicitar aos órgãos e entidades executivos de trânsito e executivos rodoviários informações complementares relativas aos recursos, objetivando uma melhor análise da situação recorrida.",
+          "gabarito": "C",
+          "comentario": "Passo a passo: o art. 17, II, dá às JARI a competência de solicitar aos órgãos e entidades executivos de trânsito e executivos rodoviários informações complementares sobre os recursos, para analisar melhor a situação recorrida. Item CERTO. Macete: as três competências da JARI são julgar os recursos (I), pedir informações (II) e informar os problemas que se repetem nas autuações (III).",
+          "dispositivo": "CTB, art. 17, II"
+        },
+        {
+          "id": "a5-p14",
+          "tipo": "me",
+          "fonte": {
+            "origem": "prova",
+            "texto": "Pref. de Salvador 2003 · SENASP",
+            "conferido": true
+          },
+          "enunciado": "Compete ao CONTRAN:",
+          "opcoes": [
+            "criar Câmaras Temáticas.",
+            "criar a JARI.",
+            "criar o CETRAN.",
+            "criar a FEDERATRAN.",
+            "N.R.A."
+          ],
+          "gabarito": "A",
+          "comentario": "Passo a passo: o art. 12, IV, dá ao CONTRAN a competência de criar Câmaras Temáticas (alternativa A). As JARI funcionam junto a cada órgão executivo de trânsito ou rodoviário (art. 16), os CETRAN fazem parte do SNT segundo o próprio Código (art. 7º, II) e a \"FEDERATRAN\" não existe. Macete: o CONTRAN cria as câmaras e estabelece as diretrizes do regimento das JARI (art. 12, VI), mas não \"cria\" as JARI.",
+          "dispositivo": "CTB, art. 12, IV"
+        },
+        {
+          "id": "a5-q75",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O órgão executivo com circunscrição sobre as vias urbanas do Distrito Federal é o CONTRANDIFE.",
+          "gabarito": "E",
+          "comentario": "Passo a passo: o CONTRANDIFE é o Conselho de Trânsito do Distrito Federal, órgão normativo, consultivo e coordenador (art. 7º, II), não é órgão executivo. As competências dos órgãos executivos municipais são exercidas no Distrito Federal por seu órgão ou entidade executivos de trânsito (art. 24, § 1º). Item ERRADO. Pegadinha da banca: confundir conselho com órgão executivo.",
+          "dispositivo": "CTB, arts. 7º, II e III e 24, § 1º"
+        },
+        {
+          "id": "a5-q79",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Compete ao Conselho de Trânsito do Distrito Federal (CONTRANDIFE) responder a consultas relativas à aplicação da legislação e dos procedimentos normativos de trânsito.",
+          "gabarito": "C",
+          "comentario": "Passo a passo: o art. 14, III, dá aos CETRAN e ao CONTRANDIFE a competência de responder a consultas relativas à aplicação da legislação e dos procedimentos normativos de trânsito. Item CERTO. Lembre: o CONTRAN também responde às consultas formuladas (art. 12, IX).",
+          "dispositivo": "CTB, art. 14, III"
+        },
+        {
+          "id": "a5-q87",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O Presidente do CETRAN é nomeado pelo Secretário de Segurança Pública de cada Estado, e o CETRAN tem competência para estimular e orientar a execução de campanhas educativas de trânsito.",
+          "gabarito": "E",
+          "comentario": "Passo a passo: o art. 15 diz que os presidentes dos CETRAN e do CONTRANDIFE são nomeados pelos Governadores dos Estados e do Distrito Federal, e não pelo Secretário de Segurança Pública. A segunda parte do item (estimular e orientar campanhas educativas) está certa (art. 14, IV), mas basta um erro para o item ficar ERRADO.",
+          "dispositivo": "CTB, arts. 14, IV e 15",
+          "soSimulado": true
+        },
+        {
+          "id": "a5-q94",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "A JARI é responsável pela regulação dos critérios de segurança a serem atendidos pelos importadores e montadores de veículos.",
+          "gabarito": "E",
+          "comentario": "Passo a passo: a JARI julga recursos contra penalidades (art. 16 e 17) e não regula critérios de segurança veicular. A competência de especificar procedimentos e periodicidade da comprovação de segurança dos veículos é do CONTRAN (art. 103, § 2º). Item ERRADO.",
+          "dispositivo": "CTB, arts. 17 e 103",
+          "soSimulado": true
+        },
+        {
+          "id": "a5-q96",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "As JARI são responsáveis pelo julgamento dos recursos interpostos contra penalidades aplicadas pelos órgãos e entidades executivos de trânsito ou rodoviários junto aos quais funcionam.",
+          "gabarito": "C",
+          "comentario": "Passo a passo: o art. 16 diz que, junto a cada órgão ou entidade executivos de trânsito ou rodoviário, funcionam as JARI, órgãos colegiados responsáveis pelo julgamento dos recursos interpostos contra as penalidades por eles impostas. Item CERTO.",
+          "dispositivo": "CTB, art. 16",
+          "soSimulado": true
+        }
+      ]
+    },
+    {
+      "id": "a5-b5",
+      "titulo": "O órgão máximo executivo de trânsito da União: registros e o fluxo de dados",
+      "incidencia": "media",
+      "lei": {
+        "artigo": "CTB, art. 19",
+        "texto": "Art. 19. Compete ao órgão máximo executivo de trânsito da União:\n\nI - cumprir e fazer cumprir a legislação de trânsito e a execução das normas e diretrizes estabelecidas pelo CONTRAN, no âmbito de suas atribuições;\n\nII - proceder à supervisão, à coordenação, à correição dos órgãos delegados, ao controle e à fiscalização da execução da Política Nacional de Trânsito e do Programa Nacional de Trânsito;\n\nIII - articular-se com os órgãos dos Sistemas Nacionais de Trânsito, de Transporte e de Segurança Pública, objetivando o combate à violência no trânsito, promovendo, coordenando e executando o controle de ações para a preservação do ordenamento e da segurança do trânsito;\n\n[...]\n\nVI - estabelecer procedimentos sobre a aprendizagem e habilitação de condutores de veículos, a expedição de documentos de condutores, de registro e licenciamento de veículos;\n\nVII - expedir a Permissão para Dirigir, a Carteira Nacional de Habilitação, os Certificados de Registro e o de Licenciamento Anual mediante delegação aos órgãos executivos dos Estados e do Distrito Federal;\n\nVIII - organizar e manter o Registro Nacional de Carteiras de Habilitação - RENACH;\n\nIX - organizar e manter o Registro Nacional de Veículos Automotores - RENAVAM;\n\nX - organizar a estatística geral de trânsito no território nacional, definindo os dados a serem fornecidos pelos demais órgãos e promover sua divulgação;\n\nXI - estabelecer modelo padrão de coleta de informações sobre as ocorrências de sinistros de trânsito e as estatísticas de trânsito;\n\nXII - administrar fundo de âmbito nacional destinado à segurança e à educação de trânsito;\n\n[...]\n\nXX - expedir a permissão internacional para conduzir veículo e o certificado de passagem nas alfândegas mediante delegação aos órgãos executivos dos Estados e do Distrito Federal ou a entidade habilitada para esse fim pelo poder público federal;\n\n[...]\n\nXXX - organizar e manter o Registro Nacional de Infrações de Trânsito (Renainf).\n\nXXXI - organizar, manter e atualizar o Registro Nacional Positivo de Condutores (RNPC).\n\nXXXII - organizar e manter o Registro Nacional de Sinistros e Estatísticas de Trânsito (Renaest).\n\n§ 1º Comprovada, por meio de sindicância, a deficiência técnica ou administrativa ou a prática constante de atos de improbidade contra a fé pública, contra o patrimônio ou contra a administração pública, o órgão executivo de trânsito da União, mediante aprovação do CONTRAN, assumirá diretamente ou por delegação, a execução total ou parcial das atividades do órgão executivo de trânsito estadual que tenha motivado a investigação, até que as irregularidades sejam sanadas.\n\n[...]\n\n§ 3º Os órgãos e entidades executivos de trânsito e executivos rodoviários da União, dos Estados, do Distrito Federal e dos Municípios fornecerão, obrigatoriamente, mês a mês, os dados estatísticos para os fins previstos no inciso X.\n\n§ 5º As informações constantes do Renach e do Renavam deverão ser disponibilizadas na internet para consulta, pelo motorista habilitado, dos dados de sua habilitação, e, pelo proprietário de veículo, dos dados de veículo de sua propriedade."
+      },
+      "explicacao": "O art. 19 trata do **órgão máximo executivo de trânsito da União** (a lei não cita o nome do órgão, só o chama de “órgão máximo executivo”). Para prova, guarde **três ideias**. **1) Os cadastros nacionais** que ele **organiza e mantém**: **RENACH** (carteiras de habilitação), **RENAVAM** (veículos automotores), **Renainf** (infrações), **RNPC** (cadastro positivo de condutores) e **Renaest** (sinistros e estatísticas). **2) Os documentos**: ele **estabelece os procedimentos**, mas a **CNH, a Permissão para Dirigir e os certificados de registro e licenciamento são expedidos mediante delegação aos órgãos executivos dos Estados e do DF**: a **emissão é estadual**. **3) A supervisão**: se houver **deficiência técnica ou improbidade** comprovada em **sindicância**, o órgão da União, **com aprovação do CONTRAN**, **assume** as atividades do órgão estadual **até as irregularidades serem sanadas**. E os dados estatísticos são enviados pelos órgãos **mês a mês**, de forma **obrigatória**. A novidade da **Lei 14.861/2024** é a **consulta pela internet** ao Renach (pelo motorista) e ao Renavam (pelo proprietário).",
+      "resumo": [
+        "Órgão máximo executivo da União: supervisiona, coordena e corrige os órgãos delegados; fiscaliza a Política Nacional de Trânsito.",
+        "Organiza e mantém: RENACH, RENAVAM, Renainf, RNPC e Renaest.",
+        "CNH, PPD, CRV e CRLV: expedidos mediante delegação aos órgãos executivos dos Estados e do DF.",
+        "Estabelece procedimentos de aprendizagem, habilitação, documentos de condutores, registro e licenciamento.",
+        "Sindicância comprovando deficiência ou improbidade: a União assume as atividades do órgão estadual, com aprovação do CONTRAN, até sanar.",
+        "Dados estatísticos: fornecidos obrigatoriamente, mês a mês.",
+        "Renach e Renavam: consulta pela internet pelo motorista e pelo proprietário."
+      ],
+      "macete": "União ORGANIZA os registros (RENACH, RENAVAM, Renainf, RNPC, Renaest); o ESTADO EXPEDE os documentos (por delegação). Dados: MÊS a MÊS.",
+      "pegadinhas": [
+        "Dizer que o órgão da União expede diretamente a CNH, sem delegação.",
+        "Trocar RENACH (carteiras) por RENAVAM (veículos).",
+        "Mudar a periodicidade dos dados estatísticos (trimestral, anual).",
+        "Dizer que a União assume o órgão estadual sem sindicância ou sem aprovação do CONTRAN.",
+        "Atribuir ao órgão da União a estatística só de seu âmbito: ele organiza a estatística geral do território nacional.",
+        "Esquecer o Renaest e o RNPC entre os registros."
+      ],
+      "questoes": [
+        {
+          "id": "a5-q28",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Compete ao órgão máximo executivo de trânsito dos Estados organizar e manter o Registro Nacional de Carteiras de Habilitação (RENACH) e o Registro Nacional de Veículos Automotores (RENAVAM).",
+          "gabarito": "E",
+          "comentario": "Errado. O item trocou “da União” por “dos Estados”; o correto é “da União”. Organizar e manter o RENACH (Registro Nacional de Carteiras de Habilitação) e o RENAVAM (Registro Nacional de Veículos Automotores) é competência do órgão máximo executivo de trânsito da União (art. 19, VIII e IX). Renach é de condutores; Renavam é de veículos. As informações dos dois devem ficar disponíveis na internet para consulta do motorista e do proprietário (§ 5º).",
+          "dispositivo": "CTB, art. 19, VIII e IX"
+        },
+        {
+          "id": "a5-q29",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Compete ao órgão máximo executivo de trânsito da União organizar e manter o Registro Nacional de Sinistros e Estatísticas de Trânsito (Renaest).",
+          "gabarito": "C",
+          "comentario": "Certo. Compete ao órgão máximo executivo de trânsito da União organizar e manter o Registro Nacional de Sinistros e Estatísticas de Trânsito, o Renaest (art. 19, XXXII, incluído pela Lei 14.599/2023). Registros nacionais vizinhos no mesmo artigo: Renainf, de infrações (XXX), e RNPC, o Registro Nacional Positivo de Condutores (XXXI).",
+          "dispositivo": "CTB, art. 19, XXXII"
+        },
+        {
+          "id": "a5-q30",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "A Carteira Nacional de Habilitação é expedida diretamente pelo órgão máximo executivo de trânsito da União, sem necessidade de delegação aos órgãos estaduais.",
+          "gabarito": "E",
+          "comentario": "O art. 19, VII, prevê a expedição mediante delegação aos órgãos executivos dos Estados e do DF.",
+          "dispositivo": "CTB, art. 19, VII"
+        },
+        {
+          "id": "a5-q31",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Comprovada a prática constante de atos de improbidade em órgão executivo de trânsito estadual, por meio de sindicância, o órgão executivo de trânsito da União, mediante aprovação do CONTRAN, assumirá a execução das atividades do órgão estadual até que as irregularidades sejam sanadas.",
+          "gabarito": "C",
+          "comentario": "Certo. Comprovada por sindicância a deficiência técnica ou administrativa, ou a prática constante de atos de improbidade, o órgão executivo de trânsito da União, mediante aprovação do CONTRAN, assume diretamente ou por delegação a execução total ou parcial das atividades do órgão estadual, até que as irregularidades sejam sanadas (art. 19, § 1º). A medida é temporária e depende da aprovação do CONTRAN.",
+          "dispositivo": "CTB, art. 19, § 1º"
+        },
+        {
+          "id": "a5-q32",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Os órgãos e entidades executivos de trânsito e executivos rodoviários fornecerão ao órgão máximo executivo da União, obrigatoriamente, a cada trimestre, os dados estatísticos de trânsito.",
+          "gabarito": "E",
+          "comentario": "Errado. Os órgãos e entidades executivos de trânsito e rodoviários devem fornecer os dados estatísticos mês a mês, e não a cada trimestre (art. 19, § 3º). O item trocou “mês a mês” por “trimestre”. Os dados alimentam a estatística geral de trânsito do país, que o órgão máximo executivo da União organiza (inciso X).",
+          "dispositivo": "CTB, art. 19, § 3º"
+        },
+        {
+          "id": "a5-q33",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "As informações constantes do Renach e do Renavam deverão ser disponibilizadas na internet para consulta, pelo motorista habilitado, dos dados de sua habilitação, e, pelo proprietário de veículo, dos dados de veículo de sua propriedade.",
+          "gabarito": "C",
+          "comentario": "Certo. As informações do Renach e do Renavam devem ser disponibilizadas na internet para consulta: o motorista habilitado consulta os dados da sua habilitação e o proprietário consulta os dados do veículo de sua propriedade (art. 19, § 5º, incluído pela Lei 14.861/2024).",
+          "dispositivo": "CTB, art. 19, § 5º"
+        },
+        {
+          "id": "a5-q67",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Compete ao órgão máximo executivo de trânsito da União expedir a permissão internacional para conduzir veículo e o certificado de passagem nas alfândegas, mediante delegação aos órgãos executivos dos Estados e do Distrito Federal ou a entidade habilitada para esse fim pelo poder público federal.",
+          "gabarito": "C",
+          "comentario": "Passo a passo: o art. 19, XX, dá ao órgão máximo executivo de trânsito da União a competência de expedir a permissão internacional para conduzir veículo e o certificado de passagem nas alfândegas, mediante delegação aos órgãos executivos dos Estados e do DF ou a entidade habilitada pelo poder público federal. Item CERTO. Pegadinha da banca: atribuir essa expedição ao CONTRAN ou à PRF.",
+          "dispositivo": "CTB, art. 19, XX"
+        },
+        {
+          "id": "a5-q88",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Cabe ao órgão máximo executivo de trânsito da União delegar aos CETRAN o estabelecimento de procedimentos sobre a aprendizagem e a habilitação de condutores de veículos, a expedição de documentos de condutores, de registro e licenciamento de veículos.",
+          "gabarito": "E",
+          "comentario": "Passo a passo: o art. 19, VI, dá ao próprio órgão máximo executivo de trânsito da União a competência de estabelecer procedimentos sobre a aprendizagem e a habilitação de condutores, a expedição de documentos de condutores e o registro e licenciamento de veículos. Não há delegação dessa função aos CETRAN. Item ERRADO. Pegadinha da banca: confundir a competência de estabelecer procedimentos com a de expedir documentos mediante delegação (art. 19, VII).",
+          "dispositivo": "CTB, art. 19, VI"
+        },
+        {
+          "id": "a5-q89",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Cabe ao órgão máximo executivo de trânsito da União apurar, prevenir e reprimir a prática de atos de improbidade contra a fé pública, o patrimônio ou a administração pública ou privada referentes à segurança do trânsito.",
+          "gabarito": "C",
+          "comentario": "Passo a passo: o art. 19, IV, dá ao órgão máximo executivo de trânsito da União a competência de apurar, prevenir e reprimir a prática de atos de improbidade contra a fé pública, o patrimônio ou a administração pública ou privada referentes à segurança do trânsito. Item CERTO.",
+          "dispositivo": "CTB, art. 19, IV"
+        },
+        {
+          "id": "a5-q92",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Cabe ao órgão máximo executivo de trânsito da União executar a fiscalização de trânsito e autuar as infrações de circulação, estacionamento e parada previstas no Código de Trânsito Brasileiro.",
+          "gabarito": "E",
+          "comentario": "Passo a passo: o art. 19 não dá ao órgão máximo executivo de trânsito da União a função de executar a fiscalização de trânsito e autuar infrações de circulação, estacionamento e parada. Essa fiscalização cabe aos órgãos de cada circunscrição (por exemplo, a PRF nas rodovias federais, art. 20, III; os órgãos estaduais e municipais, arts. 22 e 24). Ao órgão da União cabe coordenar, supervisionar e manter os registros nacionais. Item ERRADO.",
+          "dispositivo": "CTB, art. 19"
+        },
+        {
+          "id": "a5-q93",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Comprovada, por meio de sindicância, a deficiência técnica ou administrativa do órgão executivo de trânsito estadual, o órgão executivo de trânsito da União, mediante aprovação do CONTRAN, assumirá diretamente ou por delegação a execução total ou parcial das atividades daquele órgão, até que as irregularidades sejam sanadas.",
+          "gabarito": "C",
+          "comentario": "Passo a passo: o art. 19, § 1º, diz que, comprovada por sindicância a deficiência técnica ou administrativa (ou a prática constante de atos de improbidade) do órgão executivo de trânsito estadual, o órgão da União, mediante aprovação do CONTRAN, assumirá diretamente ou por delegação a execução total ou parcial das atividades daquele órgão, até que as irregularidades sejam sanadas. Item CERTO.",
+          "dispositivo": "CTB, art. 19, § 1º"
+        }
+      ]
+    },
+    {
+      "id": "a5-b6",
+      "titulo": "Competências da Polícia Rodoviária Federal (art. 20)",
+      "incidencia": "alta",
+      "lei": {
+        "artigo": "CTB, art. 20",
+        "texto": "Art. 20. Compete à Polícia Rodoviária Federal, no âmbito das rodovias e estradas federais:\n\nI - cumprir e fazer cumprir a legislação e as normas de trânsito, no âmbito de suas atribuições;\n\nII - realizar o patrulhamento ostensivo, executando operações relacionadas com a segurança pública, com o objetivo de preservar a ordem, incolumidade das pessoas, o patrimônio da União e o de terceiros;\n\nIII - executar a fiscalização de trânsito, aplicar as penalidades de advertência por escrito e multa e as medidas administrativas cabíveis, com a notificação dos infratores e a arrecadação das multas aplicadas e dos valores provenientes de estadia e remoção de veículos, objetos e animais e de escolta de veículos de cargas superdimensionadas ou perigosas;\n\nIV - efetuar levantamento dos locais de sinistros de trânsito e dos serviços de atendimento, socorro e salvamento de vítimas;\n\nV - credenciar os serviços de escolta, fiscalizar e adotar medidas de segurança relativas aos serviços de remoção de veículos, escolta e transporte de carga indivisível;\n\nVI - assegurar a livre circulação nas rodovias federais, podendo solicitar ao órgão rodoviário a adoção de medidas emergenciais, e zelar pelo cumprimento das normas legais relativas ao direito de vizinhança, promovendo a interdição de construções e instalações não autorizadas;\n\nVII - coletar dados estatísticos e elaborar estudos sobre sinistros de trânsito e suas causas, adotando ou indicando medidas operacionais preventivas e encaminhando-os ao órgão rodoviário federal;\n\nVIII - implementar as medidas da Política Nacional de Segurança e Educação de Trânsito;\n\nIX - promover e participar de projetos e programas de educação e segurança, de acordo com as diretrizes estabelecidas pelo CONTRAN;\n\nX - integrar-se a outros órgãos e entidades do Sistema Nacional de Trânsito para fins de arrecadação e compensação de multas impostas na área de sua competência, com vistas à unificação do licenciamento, à simplificação e à celeridade das transferências de veículos e de prontuários de condutores de uma para outra unidade da Federação;\n\nXI - fiscalizar o nível de emissão de poluentes e ruído produzidos pelos veículos automotores ou pela sua carga, de acordo com o estabelecido no art. 66, além de dar apoio, quando solicitado, às ações específicas dos órgãos ambientais.\n\nXII - aplicar a penalidade de suspensão do direito de dirigir, quando prevista de forma específica para a infração cometida, e comunicar a aplicação da penalidade ao órgão máximo executivo de trânsito da União.\n\nXIII - realizar perícia administrativa nos locais de sinistros de trânsito."
+      },
+      "explicacao": "Esse é **o artigo da sua carreira**, e a PRF **cai em todo concurso da PRF**. Primeiro o **limite**: a competência vale **“no âmbito das rodovias e estradas federais”**. Dentro dela, a PRF **faz** (resumo por tema): **1) Policiamento e fiscalização:** **patrulhamento ostensivo** (segurança pública), **fiscalização de trânsito**, aplicação das penalidades de **advertência por escrito e multa**, das **medidas administrativas** e, **desde a Lei 14.071/2020**, da **suspensão do direito de dirigir quando a infração a prevê de forma específica** (comunicando ao órgão máximo da União). **2) Sinistros:** **levantamento dos locais**, **atendimento, socorro e salvamento** de vítimas, **perícia administrativa** (Lei 14.599/2023) e **coleta de dados e estudos** sobre sinistros e suas causas. **3) Escolta e remoção:** **credenciar** os serviços de escolta e **fiscalizar** a remoção e o transporte de carga indivisível. **4) Circulação e entorno:** assegurar a **livre circulação** e zelar pelo **direito de vizinhança**, **interditando construções e instalações não autorizadas**. **5) Meio ambiente:** **fiscalizar emissão de poluentes e ruído**. **Cuidado com o que a PRF não faz:** **registro e licenciamento de veículos** e **habilitação** são dos órgãos estaduais; **diretrizes da Política Nacional de Trânsito** são do CONTRAN; e a PRF **credencia** a escolta, **não a presta**.",
+      "resumo": [
+        "Âmbito: rodovias e estradas federais.",
+        "Patrulhamento ostensivo (segurança pública); fiscalização de trânsito; advertência por escrito, multa e medidas administrativas.",
+        "Suspensão do direito de dirigir quando prevista de forma específica na infração; comunica ao órgão máximo executivo da União.",
+        "Levantamento de locais de sinistros, atendimento, socorro e salvamento; perícia administrativa; dados e estudos sobre sinistros.",
+        "Credencia serviços de escolta; fiscaliza remoção, escolta e transporte de carga indivisível.",
+        "Livre circulação; direito de vizinhança (interdição de construções e instalações não autorizadas).",
+        "Fiscaliza emissão de poluentes e ruído (art. 66).",
+        "Não faz: registro/licenciamento, habilitação, diretrizes da Política Nacional."
+      ],
+      "macete": "PRF PATRULHA, AUTUA, SOCORRE, PERICIA, CREDENCIA a escolta (não presta), PROTEGE a faixa de domínio (vizinhança). Registrar e habilitar: é com o Estado.",
+      "pegadinhas": [
+        "Estender a competência da PRF a todas as vias do país (é só rodovias e estradas federais).",
+        "Dizer que a PRF registra e licencia veículos ou expede CNH.",
+        "Dizer que a PRF presta o serviço de escolta (ela credencia e fiscaliza).",
+        "Esquecer a perícia administrativa e a suspensão do direito de dirigir entre as competências atuais.",
+        "Trocar “advertência por escrito e multa” por “multa e apreensão”.",
+        "Atribuir à PRF a fixação das diretrizes da Política Nacional de Trânsito (é do CONTRAN)."
+      ],
+      "questoes": [
+        {
+          "id": "a5-p12",
+          "tipo": "me",
+          "fonte": {
+            "origem": "prova",
+            "texto": "PRF 2008 · Cespe/Cebraspe",
+            "conferido": true
+          },
+          "enunciado": "As competências da PRF, no âmbito das rodovias e estradas federais, não incluem",
+          "opcoes": [
+            "realizar o patrulhamento ostensivo, mediante a execução de operações relacionadas com a segurança pública, com o objetivo de preservar a ordem, a incolumidade das pessoas, o patrimônio da União e o de terceiros.",
+            "aplicar e arrecadar as multas impostas por infrações de trânsito, as medidas administrativas decorrentes e os valores provenientes de estada e remoção de veículos, objetos, animais e escolta de veículos de cargas superdimensionadas ou perigosas.",
+            "realizar o patrulhamento ostensivo das ferrovias federais que margeiam as rodovias federais.",
+            "integrar-se a outros órgãos e entidades do SNT para fins de arrecadação e compensação de multas impostas na área de sua competência, com vistas à unificação do licenciamento, à simplificação e à celeridade das transferências de veículos e de prontuários de condutores de uma para outra unidade da Federação.",
+            "coletar dados estatísticos e elaborar estudos sobre acidentes de trânsito e suas causas, adotando ou indicando medidas operacionais preventivas e encaminhando-os ao órgão rodoviário federal."
+          ],
+          "gabarito": "C",
+          "comentario": "O art. 20 limita a atuação da PRF às rodovias e estradas federais. Patrulhar ferrovias não está entre as competências da PRF. As alternativas A (inciso II), B (III), D (X) e E (VII) reproduzem competências do art. 20.",
+          "dispositivo": "CTB, art. 20, II, III, VII e X"
+        },
+        {
+          "id": "a5-p06",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "prova",
+            "texto": "PRF 2019 · Cebraspe",
+            "conferido": true
+          },
+          "enunciado": "Com relação ao Sistema Nacional de Trânsito, julgue o item a seguir. A Polícia Rodoviária Federal integra o Sistema Nacional de Trânsito, competindo-lhe, no âmbito das rodovias e estradas federais, implementar as medidas da Política Nacional de Segurança e Educação de Trânsito.",
+          "gabarito": "C",
+          "comentario": "A PRF integra o SNT (art. 7º, V) e, no âmbito das rodovias e estradas federais, compete-lhe implementar as medidas da Política Nacional de Segurança e Educação de Trânsito.",
+          "dispositivo": "CTB, arts. 7º, V, e 20, VIII"
+        },
+        {
+          "id": "a5-p08",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "prova",
+            "texto": "PRF 2019 · Cebraspe",
+            "conferido": true
+          },
+          "enunciado": "No que se refere aos procedimentos para aplicação de penalidades previstos no CTB e nas resoluções do CONTRAN, julgue o item subsecutivo. As receitas oriundas das multas aplicadas pela PRF serão repassadas ao DNIT, órgão executivo rodoviário com circunscrição sobre as rodovias federais.",
+          "gabarito": "E",
+          "comentario": "No âmbito das rodovias federais, a PRF aplica as penalidades e arrecada as multas. A destinação da receita das multas está no art. 320 (sinalização, engenharia, policiamento, fiscalização, educação de trânsito etc.), e não há repasse ao DNIT.",
+          "dispositivo": "CTB, arts. 20, III, e 320"
+        },
+        {
+          "id": "a5-p09",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "prova",
+            "texto": "PRF 2013 · Cespe",
+            "conferido": true
+          },
+          "enunciado": "Compete à PRF o patrulhamento das rodovias federais privatizadas, mesmo tendo havido, com o processo de concessão, a transferência a particulares das atividades administrativas referentes aos trechos terceirizados.",
+          "gabarito": "C",
+          "comentario": "A competência da PRF nas rodovias federais decorre de a rodovia ser federal (art. 20). A concessão transfere ao particular atividades administrativas (conservação, operação), não o patrulhamento ostensivo.",
+          "dispositivo": "CTB, art. 20, II e III"
+        },
+        {
+          "id": "a5-p04",
+          "tipo": "me",
+          "fonte": {
+            "origem": "prova",
+            "texto": "Detran-AM 2022 · IBFC (gabarito conferido com o art. 20)",
+            "conferido": true
+          },
+          "enunciado": "Cumprir e fazer cumprir a legislação e as normas de trânsito, bem como realizar o patrulhamento ostensivo, são competências da Polícia Rodoviária Federal, no âmbito das rodovias e estradas federais. A Polícia Rodoviária Federal possui outras competências. Sobre elas, assinale a alternativa incorreta.",
+          "opcoes": [
+            "Realizar serviço de escolta na remoção de veículos.",
+            "Aplicar penalidades de advertência por escrito e multa.",
+            "Fiscalizar o nível de emissão de poluentes produzidos pelos veículos automotores.",
+            "Fiscalizar o nível de ruído produzido pelos veículos automotores."
+          ],
+          "gabarito": "A",
+          "comentario": "Pelo art. 20, V, a PRF credencia os serviços de escolta e fiscaliza e adota medidas de segurança relativas aos serviços de remoção de veículos, escolta e transporte de carga indivisível. Ela não realiza o serviço de escolta. As demais alternativas estão nos incisos III e XI.",
+          "dispositivo": "CTB, art. 20, III, V e XI"
+        },
+        {
+          "id": "a5-q34",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "A Polícia Militar tem competência para aplicar as penalidades de advertência por escrito e multa e as medidas administrativas cabíveis, com a notificação dos infratores e a arrecadação das multas aplicadas.",
+          "gabarito": "E",
+          "comentario": "Errado. O item trocou “Polícia Rodoviária Federal” por “Polícia Militar”; o correto é “Polícia Rodoviária Federal”. A PRF, no âmbito das rodovias e estradas federais, executa a fiscalização de trânsito, aplica as penalidades de advertência por escrito e multa e as medidas administrativas cabíveis, notifica os infratores e arrecada as multas (art. 20, III). Atenção ao limite territorial: rodovias e estradas federais. Ela também arrecada os valores de estadia e remoção e de escolta de cargas superdimensionadas ou perigosas.",
+          "dispositivo": "CTB, art. 20, III"
+        },
+        {
+          "id": "a5-q35",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "A competência da Polícia Rodoviária Federal para fiscalizar o trânsito alcança todas as vias terrestres do território nacional.",
+          "gabarito": "E",
+          "comentario": "A competência do art. 20 é exercida no âmbito das rodovias e estradas federais.",
+          "dispositivo": "CTB, art. 20, caput"
+        },
+        {
+          "id": "a5-q36",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Compete à Polícia Rodoviária Federal aplicar a penalidade de suspensão do direito de dirigir, quando prevista de forma específica para a infração cometida, e comunicar a aplicação ao órgão máximo executivo de trânsito da União.",
+          "gabarito": "C",
+          "comentario": "Certo. A PRF aplica a penalidade de suspensão do direito de dirigir quando ela está prevista de forma específica para a infração cometida e comunica a aplicação ao órgão máximo executivo de trânsito da União (art. 20, XII, incluído pela Lei 14.071/2020). A mesma competência existe para os órgãos rodoviários (art. 21, XV) e para os Municípios (art. 24, XXII).",
+          "dispositivo": "CTB, art. 20, XII"
+        },
+        {
+          "id": "a5-q37",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Compete à Polícia Rodoviária Federal realizar perícia administrativa nos locais de sinistros de trânsito.",
+          "gabarito": "C",
+          "comentario": "Certo. Realizar perícia administrativa nos locais de sinistros de trânsito é competência da PRF (art. 20, XIII, redação da Lei 14.599/2023). Não confunda com efetuar o levantamento dos locais de sinistros de trânsito e dos serviços de atendimento, socorro e salvamento de vítimas (art. 20, IV): são duas atribuições diferentes da PRF.",
+          "dispositivo": "CTB, art. 20, XIII"
+        },
+        {
+          "id": "a5-q38",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Compete à Polícia Rodoviária Federal credenciar os serviços de escolta e fiscalizar e adotar medidas de segurança relativas aos serviços de remoção de veículos, escolta e transporte de carga indivisível.",
+          "gabarito": "C",
+          "comentario": "Certo. A PRF credencia os serviços de escolta e fiscaliza e adota medidas de segurança relativas aos serviços de remoção de veículos, de escolta e de transporte de carga indivisível (art. 20, V). O verbo para a escolta é “credenciar”; para a remoção e o transporte de carga indivisível, “fiscalizar e adotar medidas de segurança”.",
+          "dispositivo": "CTB, art. 20, V"
+        },
+        {
+          "id": "a5-q39",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Cabe à Polícia Rodoviária Federal zelar pelo cumprimento das normas legais relativas ao direito de vizinhança, promovendo a interdição de construções e instalações não autorizadas.",
+          "gabarito": "C",
+          "comentario": "Certo. A PRF zela pelo cumprimento das normas legais relativas ao direito de vizinhança, promovendo a interdição de construções e instalações não autorizadas (art. 20, VI). No mesmo inciso, ela assegura a livre circulação nas rodovias federais, podendo solicitar ao órgão rodoviário a adoção de medidas emergenciais.",
+          "dispositivo": "CTB, art. 20, VI"
+        },
+        {
+          "id": "a5-q40",
+          "tipo": "me",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Assinale a alternativa que traz uma atividade que NÃO está entre as competências da Polícia Rodoviária Federal listadas no art. 20 do CTB.",
+          "opcoes": [
+            "Efetuar levantamento dos locais de sinistros de trânsito e dos serviços de atendimento, socorro e salvamento de vítimas.",
+            "Realizar o patrulhamento ostensivo, executando operações relacionadas com a segurança pública.",
+            "Registrar, emplacar e licenciar veículos, expedindo os Certificados de Registro de Veículo e de Licenciamento Anual.",
+            "Coletar dados estatísticos e elaborar estudos sobre sinistros de trânsito e suas causas.",
+            "Assegurar a livre circulação nas rodovias federais."
+          ],
+          "gabarito": "C",
+          "comentario": "Registrar, emplacar e licenciar veículos é competência dos órgãos executivos de trânsito dos Estados e do DF, por delegação (art. 22, III). As demais constam do art. 20.",
+          "dispositivo": "CTB, arts. 20 e 22, III"
+        },
+        {
+          "id": "a5-q80",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O patrulhamento ostensivo das rodovias federais é de competência exclusiva dos DETRAN.",
+          "gabarito": "E",
+          "comentario": "Passo a passo: o patrulhamento ostensivo das rodovias e estradas federais é competência da Polícia Rodoviária Federal (art. 20, II), e não dos Detran. Os Detran são órgãos executivos de trânsito dos Estados, com competências de registro, habilitação e fiscalização no âmbito estadual. Item ERRADO. Pegadinha da banca: falar em \"competência exclusiva\" de outro órgão.",
+          "dispositivo": "CTB, art. 20, II"
+        },
+        {
+          "id": "a5-q90",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Compete à Polícia Rodoviária Federal, no âmbito das rodovias e estradas federais, fiscalizar o nível de emissão de poluentes e ruído produzidos pelos veículos e dar apoio, quando solicitado, às ações específicas dos órgãos ambientais.",
+          "gabarito": "C",
+          "comentario": "Passo a passo: o art. 20, XI, dá à PRF, no âmbito das rodovias e estradas federais, a competência de fiscalizar o nível de emissão de poluentes e ruído produzidos pelos veículos ou pela carga, de acordo com o art. 66, além de dar apoio, quando solicitado, às ações específicas dos órgãos ambientais. Item CERTO.",
+          "dispositivo": "CTB, art. 20, XI"
+        }
+      ]
+    },
+    {
+      "id": "a5-b7",
+      "titulo": "Órgãos rodoviários e órgãos executivos de trânsito dos Estados e do DF (arts. 21 e 22)",
+      "incidencia": "media",
+      "lei": {
+        "artigo": "CTB, arts. 21 e 22",
+        "texto": "Art. 21. Compete aos órgãos e entidades executivos rodoviários da União, dos Estados, do Distrito Federal e dos Municípios, no âmbito de sua circunscrição:\n\nI - cumprir e fazer cumprir a legislação e as normas de trânsito, no âmbito de suas atribuições;\n\nII - planejar, projetar, regulamentar e operar o trânsito de veículos, de pedestres e de animais, e promover o desenvolvimento da circulação e da segurança de ciclistas;\n\nIII - implantar, manter e operar o sistema de sinalização, os dispositivos e os equipamentos de controle viário;\n\nIV - coletar dados e elaborar estudos sobre os sinistros de trânsito e suas causas;\n\nV - estabelecer, em conjunto com os órgãos de policiamento ostensivo de trânsito, as respectivas diretrizes para o policiamento ostensivo de trânsito;\n\nVI - executar a fiscalização de trânsito, autuar, aplicar as penalidades de advertência, por escrito, e ainda as multas e medidas administrativas cabíveis, notificando os infratores e arrecadando as multas que aplicar;\n\nVII - arrecadar valores provenientes de estada e remoção de veículos e objetos, e escolta de veículos de cargas superdimensionadas ou perigosas;\n\nVIII - fiscalizar, autuar, aplicar as penalidades e medidas administrativas cabíveis, relativas a infrações por excesso de peso, dimensões e lotação dos veículos, bem como notificar e arrecadar as multas que aplicar;\n\nIX - fiscalizar o cumprimento da norma contida no art. 95, aplicando as penalidades e arrecadando as multas nele previstas;\n\n[...]\n\nXIV - vistoriar veículos que necessitem de autorização especial para transitar e estabelecer os requisitos técnicos a serem observados para a circulação desses veículos.\n\nXV - aplicar a penalidade de suspensão do direito de dirigir, quando prevista de forma específica para a infração cometida, e comunicar a aplicação da penalidade ao órgão máximo executivo de trânsito da União.\n\nArt. 22. Compete aos órgãos ou entidades executivos de trânsito dos Estados e do Distrito Federal, no âmbito de sua circunscrição:\n\nI - cumprir e fazer cumprir a legislação e as normas de trânsito, no âmbito das respectivas atribuições;\n\nII - realizar, fiscalizar e controlar o processo de formação, de aperfeiçoamento, de reciclagem e de suspensão de condutores e expedir e cassar Licença de Aprendizagem, Permissão para Dirigir e Carteira Nacional de Habilitação, mediante delegação do órgão máximo executivo de trânsito da União;\n\nIII - vistoriar, inspecionar as condições de segurança veicular, registrar, emplacar e licenciar veículos, com a expedição dos Certificados de Registro de Veículo e de Licenciamento Anual, mediante delegação do órgão máximo executivo de trânsito da União;\n\nIV - estabelecer, em conjunto com as Polícias Militares, as diretrizes para o policiamento ostensivo de trânsito;\n\nV - executar a fiscalização de trânsito, autuar e aplicar as medidas administrativas cabíveis pelas infrações previstas neste Código, excetuadas aquelas de competência privativa dos órgãos e entidades executivos de trânsito dos Municípios previstas no § 4º do art. 24 deste Código, no exercício regular do poder de polícia de trânsito;\n\nVI - aplicar as penalidades por infrações previstas neste Código, excetuadas aquelas de competência privativa dos órgãos e entidades executivos de trânsito dos Municípios previstas no § 4º do art. 24 deste Código, notificando os infratores e arrecadando as multas que aplicar;\n\nVII - arrecadar valores provenientes de estada e remoção de veículos e objetos;\n\nVIII - comunicar ao órgão executivo de trânsito da União a suspensão e a cassação do direito de dirigir e o recolhimento da Carteira Nacional de Habilitação;\n\n[...]\n\nXVII - criar, implantar e manter escolas públicas de trânsito, destinadas à educação de crianças, adolescentes, jovens e adultos, por meio de aulas teóricas e práticas sobre legislação, sinalização e comportamento no trânsito.\n\n§ 1º. As competências descritas no inciso II do caput deste artigo relativas ao processo de suspensão de condutores serão exercidas quando:\n\nI - o condutor atingir o limite de pontos estabelecido no inciso I do art. 261 deste Código;\n\nII - a infração previr a penalidade de suspensão do direito de dirigir de forma específica e a autuação tiver sido efetuada pelo próprio órgão executivo estadual de trânsito.\n\n§ 2º Compete privativamente aos órgãos ou entidades executivos de trânsito dos Estados e do Distrito Federal executar a fiscalização de trânsito, autuar e aplicar as medidas administrativas e penalidades previstas nos arts. 165-D, 233, 240, 241, 242 e 243 e no § 5º do art. 330 deste Código."
+      },
+      "explicacao": "Esses dois artigos mostram **quem faz o quê** fora da PRF. Os **órgãos executivos rodoviários** (art. 21) cuidam da **via**: **planejam, projetam, regulamentam e operam** o trânsito, **implantam a sinalização**, **fiscalizam e autuam** (inclusive **excesso de peso, dimensões e lotação**, que é típico de rodovia) e **vistoriam veículos com autorização especial** de trânsito. Os **órgãos executivos de trânsito dos Estados e do DF** (art. 22) cuidam do **condutor e do veículo**: **formação, reciclagem e suspensão de condutores**, **expedição e cassação de LL, PPD e CNH**, **vistoria, registro, emplacamento e licenciamento** de veículos (tudo **por delegação do órgão da União**) e **escolas públicas de trânsito**. Na **fiscalização**, eles agem, em regra, **concorrentemente** com os Municípios, **mas têm competência privativa** (§ 2º) sobre as infrações dos arts. **165-D, 233, 240, 241, 242 e 243** e do **§ 5º do art. 330**. O **processo de suspensão** (§ 1º) corre no órgão estadual quando o condutor **atinge o limite de pontos** ou quando a infração **prevê suspensão de forma específica** **e o próprio órgão estadual autuou**. Por isso a PRF aplica a suspensão específica nas **suas** autuações e o Detran cuida do **limite de pontos**.",
+      "resumo": [
+        "Órgãos rodoviários: planejar, projetar, regulamentar e operar o trânsito; sinalização; fiscalizar e autuar (inclusive peso, dimensões e lotação); vistoriar veículos com autorização especial.",
+        "Órgãos estaduais/DF: formação, reciclagem e suspensão de condutores; LL, PPD e CNH (por delegação).",
+        "Estaduais/DF: vistoria, registro, emplacamento e licenciamento de veículos (CRV e CRLV, por delegação).",
+        "Estaduais/DF: escolas públicas de trânsito; comunicam à União suspensão, cassação e recolhimento da CNH.",
+        "Processo de suspensão no órgão estadual: limite de pontos, ou infração com suspensão específica autuada pelo próprio órgão estadual.",
+        "Competência privativa estadual/DF: arts. 165-D, 233, 240, 241, 242, 243 e § 5º do art. 330."
+      ],
+      "macete": "ESTADO cuida do CONDUTOR e do VEÍCULO (CNH, CRV, CRLV). RODOVIÁRIO cuida da VIA (sinalização, peso, autorização especial). Privativos do Estado: 165-D, 233, 240, 241, 242, 243 e 330 § 5º.",
+      "pegadinhas": [
+        "Atribuir ao órgão rodoviário o registro e o licenciamento de veículos.",
+        "Dizer que o Estado expede a CNH por competência própria (é por delegação da União).",
+        "Esquecer que a fiscalização de excesso de peso, dimensões e lotação é dos órgãos rodoviários (art. 21, VIII).",
+        "Inverter a competência privativa: colocar no Estado artigos que são privativos do Município (95, 181, 182, 183, 218, 219, 231 V e X, 245, 246, 279-A).",
+        "Dizer que o Estado conduz todo processo de suspensão independentemente de quem autuou.",
+        "Esquecer que o Estado também comunica à União a suspensão e a cassação do direito de dirigir."
+      ],
+      "questoes": [
+        {
+          "id": "a5-q41",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Compete aos órgãos e entidades executivos rodoviários fiscalizar, autuar e aplicar as penalidades e medidas administrativas cabíveis relativas a infrações por excesso de peso, dimensões e lotação dos veículos.",
+          "gabarito": "C",
+          "comentario": "Certo. Cabe aos órgãos e entidades executivos rodoviários fiscalizar, autuar e aplicar as penalidades e medidas administrativas cabíveis por infrações de excesso de peso, dimensões e lotação dos veículos, além de notificar e arrecadar as multas que aplicar (art. 21, VIII). Os três temas são peso, dimensões e lotação.",
+          "dispositivo": "CTB, art. 21, VIII"
+        },
+        {
+          "id": "a5-q42",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Compete aos órgãos e entidades executivos rodoviários implantar, manter e operar o sistema de sinalização, os dispositivos e os equipamentos de controle viário.",
+          "gabarito": "C",
+          "comentario": "Certo. Compete aos órgãos executivos rodoviários implantar, manter e operar o sistema de sinalização, os dispositivos e os equipamentos de controle viário (art. 21, III). O texto é igual ao do art. 24, III, para os órgãos executivos de trânsito dos Municípios: mudam os sujeitos, a atribuição de sinalizar é a mesma.",
+          "dispositivo": "CTB, art. 21, III"
+        },
+        {
+          "id": "a5-q43",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Compete aos órgãos ou entidades executivos de trânsito dos Estados e do DF vistoriar, registrar, emplacar e licenciar veículos, com a expedição dos Certificados de Registro de Veículo e de Licenciamento Anual, mediante delegação do órgão máximo executivo de trânsito da União.",
+          "gabarito": "C",
+          "comentario": "Certo. Compete aos órgãos executivos de trânsito dos Estados e do DF vistoriar, inspecionar as condições de segurança veicular, registrar, emplacar e licenciar veículos, expedindo os Certificados de Registro de Veículo e de Licenciamento Anual, mediante delegação do órgão máximo executivo de trânsito da União (art. 22, III). O ponto cobrado é a delegação: quem expede é o órgão estadual, por delegação da União.",
+          "dispositivo": "CTB, art. 22, III"
+        },
+        {
+          "id": "a5-q44",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Compete aos órgãos executivos rodoviários realizar o processo de formação e reciclagem de condutores e expedir a Carteira Nacional de Habilitação.",
+          "gabarito": "E",
+          "comentario": "Formação, reciclagem e suspensão de condutores, bem como a expedição da CNH, são competências dos órgãos executivos de trânsito dos Estados e do DF (art. 22, II).",
+          "dispositivo": "CTB, art. 22, II"
+        },
+        {
+          "id": "a5-q45",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Compete privativamente aos órgãos ou entidades executivos de trânsito dos Estados e do Distrito Federal executar a fiscalização de trânsito, autuar e aplicar as medidas administrativas e penalidades previstas nos arts. 165-D, 233, 240, 241, 242 e 243 e no § 5º do art. 330 do CTB.",
+          "gabarito": "C",
+          "comentario": "Certo. É competência privativa dos órgãos executivos de trânsito dos Estados e do DF fiscalizar, autuar e aplicar as medidas administrativas e penalidades dos arts. 165-D, 233, 240, 241, 242 e 243 e do § 5º do art. 330 (art. 22, § 2º, incluído pela Lei 14.599/2023). “Privativa” significa que só esses órgãos exercem a competência, ao contrário da competência concorrente do art. 24-A.",
+          "dispositivo": "CTB, art. 22, § 2º"
+        },
+        {
+          "id": "a5-q46",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O processo de suspensão de condutores, de competência dos órgãos executivos estaduais, será exercido quando o condutor atingir o limite de pontos ou quando a infração previr a suspensão de forma específica e a autuação tiver sido feita pelo próprio órgão executivo estadual de trânsito.",
+          "gabarito": "C",
+          "comentario": "Certo. O processo de suspensão de condutores é dos órgãos executivos estaduais quando o condutor atinge o limite de pontos, ou quando a infração prevê a suspensão de forma específica e a autuação foi feita pelo próprio órgão executivo estadual (art. 22, § 1º, I e II). Quando outro órgão autua, como a PRF, ele próprio aplica a suspensão prevista de forma específica (art. 20, XII).",
+          "dispositivo": "CTB, art. 22, § 1º"
+        },
+        {
+          "id": "a5-q47",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Compete aos órgãos e entidades executivos de trânsito dos Estados e do DF comunicar ao órgão executivo de trânsito da União a suspensão e a cassação do direito de dirigir e o recolhimento da CNH.",
+          "gabarito": "C",
+          "comentario": "Certo. Cabe aos órgãos executivos de trânsito dos Estados e do DF comunicar ao órgão executivo de trânsito da União a suspensão e a cassação do direito de dirigir e o recolhimento da CNH (art. 22, VIII). O destinatário é o órgão da União, que organiza e mantém o Renach (art. 19, VIII).",
+          "dispositivo": "CTB, art. 22, VIII"
+        },
+        {
+          "id": "a5-q59",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Compete aos órgãos e entidades executivos rodoviários da União, dos Estados, do Distrito Federal e dos Municípios, no âmbito de sua circunscrição, aplicar a penalidade de suspensão do direito de dirigir, quando prevista de forma específica para a infração cometida, e comunicar a aplicação da penalidade ao órgão máximo executivo de trânsito da União.",
+          "gabarito": "C",
+          "comentario": "Passo a passo: o item reproduz o art. 21, XV. Os órgãos rodoviários aplicam a suspensão do direito de dirigir só quando a própria infração a prevê de forma específica, e depois comunicam ao órgão máximo executivo de trânsito da União. Os dois pontos estão certos, então o item está CERTO. Pegadinha da banca: confundir com a suspensão por excesso de pontos, que é processo do órgão executivo ESTADUAL (art. 22, II e § 1º, I). Regra de bolso: suspensão prevista na própria infração fica com quem autuou; suspensão por pontos fica com o Detran.",
+          "dispositivo": "CTB, art. 21, XV"
+        },
+        {
+          "id": "a5-q76",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Entre as atribuições dos órgãos executivos de trânsito dos Estados inclui-se a de organizar e manter o registro nacional de veículos automotores.",
+          "gabarito": "E",
+          "comentario": "Passo a passo: organizar e manter o RENAVAM (Registro Nacional de Veículos Automotores) é competência do órgão máximo executivo de trânsito da União (art. 19, IX). Os órgãos executivos de trânsito dos Estados registram, emplacam e licenciam os veículos, mediante delegação da União (art. 22, III). Item ERRADO. Pegadinha da banca: atribuir ao Estado a atividade que é nacional.",
+          "dispositivo": "CTB, arts. 19, IX e 22"
+        }
+      ]
+    },
+    {
+      "id": "a5-b8",
+      "titulo": "Polícias Militares, Municípios e a competência concorrente (arts. 23, 24 e 24-A)",
+      "incidencia": "alta",
+      "lei": {
+        "artigo": "CTB, arts. 23, 24 e 24-A",
+        "texto": "Art. 23. Compete às Polícias Militares dos Estados e do Distrito Federal:\n\n[...]\n\nIII - executar a fiscalização de trânsito, quando e conforme convênio firmado, como agente do órgão ou entidade executivos de trânsito ou executivos rodoviários, concomitantemente com os demais agentes credenciados;\n\n[...]\n\nArt. 24. Compete aos órgãos e entidades executivos de trânsito dos Municípios, no âmbito de sua circunscrição:\n\nI - cumprir e fazer cumprir a legislação e as normas de trânsito, no âmbito de suas atribuições;\n\nII - planejar, projetar, regulamentar e operar o trânsito de veículos, de pedestres e de animais e promover o desenvolvimento, temporário ou definitivo, da circulação, da segurança e das áreas de proteção de ciclistas;\n\nIII - implantar, manter e operar o sistema de sinalização, os dispositivos e os equipamentos de controle viário;\n\nIV - coletar dados estatísticos e elaborar estudos sobre os sinistros de trânsito e suas causas;\n\nV - estabelecer, em conjunto com os órgãos de polícia ostensiva de trânsito, as diretrizes para o policiamento ostensivo de trânsito;\n\nVI - executar a fiscalização de trânsito em vias terrestres, edificações de uso público e edificações privadas de uso coletivo, autuar e aplicar as penalidades de advertência por escrito e multa e as medidas administrativas cabíveis pelas infrações previstas neste Código, excetuadas aquelas de competência privativa dos órgãos ou entidades executivos de trânsito dos Estados e do Distrito Federal previstas no § 2º do art. 22 deste Código, notificando os infratores e arrecadando as multas que aplicar;\n\n[...]\n\nIX - fiscalizar o cumprimento da norma contida no art. 95, aplicando as penalidades e arrecadando as multas nele previstas;\n\nX - implantar, manter e operar sistema de estacionamento rotativo pago nas vias;\n\nXI - arrecadar valores provenientes de estada e remoção de veículos e objetos, e escolta de veículos de cargas superdimensionadas ou perigosas;\n\nXII - credenciar os serviços de escolta, fiscalizar e adotar medidas de segurança relativas aos serviços de remoção de veículos, escolta e transporte de carga indivisível;\n\n[...]\n\nXVII - registrar e licenciar, na forma da legislação, veículos de tração e propulsão humana e de tração animal, fiscalizando, autuando, aplicando penalidades e arrecadando multas decorrentes de infrações;\n\nXVIII - conceder autorização para conduzir veículos de propulsão humana e de tração animal;\n\n[...]\n\nXXII - aplicar a penalidade de suspensão do direito de dirigir, quando prevista de forma específica para a infração cometida, e comunicar a aplicação da penalidade ao órgão máximo executivo de trânsito da União;\n\nXXIII - criar, implantar e manter escolas públicas de trânsito, destinadas à educação de crianças, adolescentes, jovens e adultos, por meio de aulas teóricas e práticas sobre legislação, sinalização e comportamento no trânsito.\n\n§ 1º As competências relativas a órgão ou entidade municipal serão exercidas no Distrito Federal por seu órgão ou entidade executivos de trânsito.\n\n§ 2º Para exercer as competências estabelecidas neste artigo, os Municípios deverão integrar-se ao Sistema Nacional de Trânsito, por meio de órgão ou entidade executivos de trânsito ou diretamente por meio da prefeitura municipal, conforme previsto no art. 333 deste Código.\n\n§ 3º O exercício das atribuições previstas no inciso VI do caput deste artigo no âmbito de edificações privadas de uso coletivo somente se aplica para infrações de uso de vagas reservadas em estacionamentos.\n\n§ 4º Compete privativamente aos órgãos e entidades executivos de trânsito dos Municípios, no âmbito de sua circunscrição, executar a fiscalização de trânsito, autuar e aplicar as medidas administrativas e penalidades previstas nos arts. 95, 181, 182, 183, 218 e 219, nos incisos V e X do caput do art. 231 e nos arts. 245, 246 e 279-A deste Código.\n\nArt. 24-A. Compete concorrentemente aos órgãos e entidades executivos de trânsito dos Estados, do Distrito Federal e dos Municípios executar a fiscalização de trânsito, autuar e aplicar as medidas administrativas e penalidades previstas neste Código, observado o disposto no § 2º do art. 22 e no § 4º do art. 24 deste Código.\n\nParágrafo único. As competências privativas previstas no § 2º do art. 22 e no § 4º do art. 24 podem ser delegadas por meio do convênio de que trata o art. 25 deste Código."
+      },
+      "explicacao": "Aqui está **a mudança mais importante da Lei 14.599/2023**. Antes, o CTB listava vários incisos de competência das **Polícias Militares**; hoje, quase todos foram **vetados**, e **sobrou o inciso III**: a PM **só fiscaliza o trânsito quando e conforme convênio**, **como agente** do órgão de trânsito ou rodoviário, junto com os demais agentes credenciados. Os **Municípios** (art. 24) cuidam do **trânsito urbano**: **planejam, regulamentam e operam**, **sinalizam**, **fiscalizam e autuam**, mantêm o **estacionamento rotativo pago**, **registram e licenciam os veículos de tração animal e propulsão humana** (carroças, bicicletas) e **concedem a autorização para conduzi-los**. Para fiscalizar, o Município precisa **integrar-se ao SNT**, por órgão executivo de trânsito **ou diretamente pela prefeitura**. A fiscalização em **edificações privadas de uso coletivo** é **só para vagas reservadas** (idosos, PcD). E a regra de ouro, o **art. 24-A**: a **fiscalização é concorrente** entre Estados, DF e Municípios, **ressalvadas as competências privativas**: as do **Estado/DF** (art. 22, § 2º) e as do **Município** (art. 24, § 4º: arts. **95, 181, 182, 183, 218, 219, 231 V e X, 245, 246 e 279-A**). Elas **podem ser delegadas por convênio** (art. 25).",
+      "resumo": [
+        "PM: fiscaliza o trânsito somente quando e conforme convênio, como agente do órgão de trânsito ou rodoviário.",
+        "Município: planejar, regulamentar, operar; sinalização; fiscalizar e autuar; estacionamento rotativo pago; escolas públicas de trânsito.",
+        "Município: registra e licencia veículos de tração animal e propulsão humana e concede autorização para conduzi-los.",
+        "Para exercer as competências, o Município deve integrar-se ao SNT (órgão executivo de trânsito ou prefeitura).",
+        "Edificações privadas de uso coletivo: apenas infrações de uso de vagas reservadas.",
+        "Privativas do Município: arts. 95, 181, 182, 183, 218, 219, 231 (V e X), 245, 246 e 279-A.",
+        "Fiscalização é concorrente (art. 24-A), ressalvadas as competências privativas; privativas podem ser delegadas por convênio."
+      ],
+      "macete": "Concorrente é a REGRA (24-A); privativo é a EXCEÇÃO. PM sem convênio, sem fiscalização. Prédio privado: só VAGA RESERVADA.",
+      "pegadinhas": [
+        "Dizer que a PM tem competência própria e ampla de fiscalização, sem convênio.",
+        "Estender a fiscalização municipal em edificações privadas a qualquer infração.",
+        "Dizer que a competência privativa não pode ser delegada.",
+        "Atribuir ao Município o registro e licenciamento de veículos automotores (só os de tração animal e propulsão humana).",
+        "Dizer que o Município pode exercer as competências sem integrar-se ao SNT.",
+        "Trocar “concorrente” por “exclusiva”: a regra é a concorrência entre Estados, DF e Municípios."
+      ],
+      "questoes": [
+        {
+          "id": "a5-p05",
+          "tipo": "me",
+          "fonte": {
+            "origem": "prova",
+            "texto": "Senado Federal 2022 · FGV",
+            "conferido": true
+          },
+          "enunciado": "Com relação às competências estabelecidas no Código de Trânsito Brasileiro, analise as afirmativas a seguir e assinale (V) para a verdadeira e (F) para a falsa.\n( ) A coleta de dados estatísticos e a elaboração de estudos sobre acidentes de trânsito e suas causas pode ser realizada tanto pela Polícia Rodoviária Federal como por órgãos e entidades executivas rodoviárias da União, dos estados e dos municípios.\n( ) As câmaras temáticas são órgãos técnicos vinculados ao CETRAN.\n( ) A fiscalização de trânsito pode ser realizada pela Polícia Militar dos Estados e do Distrito Federal, de acordo com convênio firmado com o órgão ou entidade executiva do trânsito.\nAs afirmativas são, na ordem apresentada, respectivamente,",
+          "opcoes": [
+            "V – F – V.",
+            "F – V – V.",
+            "V – V – F.",
+            "V – F – F.",
+            "F – F – V."
+          ],
+          "gabarito": "A",
+          "comentario": "A primeira é verdadeira (art. 20, VII, e art. 21, IV). A segunda é falsa: as Câmaras Temáticas são vinculadas ao CONTRAN (art. 13). A terceira é verdadeira (art. 23, III). A alternativa correta é V – F – V.",
+          "dispositivo": "CTB, arts. 13, 20, VII, 21, IV, e 23, III"
+        },
+        {
+          "id": "a5-q48",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "A Polícia Militar pode executar a fiscalização de trânsito, quando e conforme convênio firmado, como agente do órgão ou entidade executivos de trânsito ou executivos rodoviários, concomitantemente com os demais agentes credenciados.",
+          "gabarito": "C",
+          "comentario": "Certo. A Polícia Militar pode executar a fiscalização de trânsito quando e conforme convênio firmado, como agente do órgão ou entidade executivos de trânsito ou executivos rodoviários, concomitantemente com os demais agentes credenciados (art. 23, III). A palavra-chave é “convênio”. O policiamento ostensivo de trânsito, definido no Anexo I, é a função própria das Polícias Militares.",
+          "dispositivo": "CTB, art. 23, III"
+        },
+        {
+          "id": "a5-q49",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Compete aos órgãos executivos de trânsito dos Municípios registrar e licenciar veículos automotores de passeio em sua circunscrição.",
+          "gabarito": "E",
+          "comentario": "O art. 24, XVII, dá ao Município o registro e licenciamento dos veículos de tração e propulsão humana e de tração animal. Os automotores são registrados e licenciados pelos órgãos estaduais e do DF (art. 22, III).",
+          "dispositivo": "CTB, arts. 22, III, e 24, XVII"
+        },
+        {
+          "id": "a5-q50",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Os órgãos e entidades executivos de trânsito dos Municípios podem fiscalizar qualquer infração de trânsito no âmbito de edificações privadas de uso coletivo.",
+          "gabarito": "E",
+          "comentario": "Nas edificações privadas de uso coletivo, a atribuição só se aplica às infrações de uso de vagas reservadas em estacionamentos (art. 24, § 3º).",
+          "dispositivo": "CTB, art. 24, § 3º"
+        },
+        {
+          "id": "a5-q51",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Compete privativamente aos órgãos e entidades executivos de trânsito dos Municípios, no âmbito de sua circunscrição, a fiscalização, a autuação e a aplicação das medidas administrativas e penalidades previstas nos arts. 95, 181, 182, 183, 218 e 219, nos incisos V e X do art. 231 e nos arts. 245, 246 e 279-A do CTB.",
+          "gabarito": "C",
+          "comentario": "Certo. É competência privativa dos órgãos executivos de trânsito dos Municípios fiscalizar, autuar e aplicar as medidas e penalidades dos arts. 95, 181, 182, 183, 218 e 219, dos incisos V e X do art. 231 e dos arts. 245, 246 e 279-A (art. 24, § 4º, incluído pela Lei 14.599/2023). Entre elas estão as de parada e estacionamento (arts. 181 a 183) e as de excesso de velocidade e de velocidade inferior à metade da máxima (arts. 218 e 219).",
+          "dispositivo": "CTB, art. 24, § 4º"
+        },
+        {
+          "id": "a5-q52",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Compete concorrentemente aos órgãos e entidades executivos de trânsito dos Estados, do Distrito Federal e dos Municípios executar a fiscalização de trânsito, autuar e aplicar as medidas administrativas e penalidades previstas no CTB, observadas as competências privativas dos arts. 22, § 2º, e 24, § 4º.",
+          "gabarito": "C",
+          "comentario": "Certo. A competência para fiscalizar, autuar e aplicar medidas administrativas e penalidades do CTB é concorrente entre os órgãos executivos de trânsito dos Estados, do DF e dos Municípios, ressalvadas as competências privativas dos arts. 22, § 2º, e 24, § 4º (art. 24-A). Concorrente quer dizer que mais de um ente pode atuar; privativa é a que só um exerce.",
+          "dispositivo": "CTB, art. 24-A"
+        },
+        {
+          "id": "a5-q53",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Para exercer suas competências, os Municípios deverão integrar-se ao Sistema Nacional de Trânsito, por meio de órgão ou entidade executivos de trânsito ou diretamente por meio da prefeitura municipal.",
+          "gabarito": "C",
+          "comentario": "Certo. Para exercer as competências do art. 24, os Municípios devem integrar-se ao Sistema Nacional de Trânsito, por meio de órgão ou entidade executivos de trânsito ou diretamente pela prefeitura municipal, conforme o art. 333 (art. 24, § 2º, redação da Lei 14.071/2020). A integração ao Sistema é a condição para o Município exercer essas competências.",
+          "dispositivo": "CTB, art. 24, § 2º"
+        },
+        {
+          "id": "a5-q54",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "As competências privativas previstas no § 2º do art. 22 e no § 4º do art. 24 do CTB não podem ser delegadas.",
+          "gabarito": "E",
+          "comentario": "O parágrafo único do art. 24-A autoriza a delegação por meio do convênio de que trata o art. 25.",
+          "dispositivo": "CTB, art. 24-A, parágrafo único"
+        },
+        {
+          "id": "a5-q77",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O sistema de estacionamento rotativo pago nas vias deve ser implantado, mantido e operado por entidade de trânsito dos Estados.",
+          "gabarito": "E",
+          "comentario": "Passo a passo: implantar, manter e operar sistema de estacionamento rotativo pago nas vias é competência dos órgãos e entidades executivos de trânsito dos MUNICÍPIOS (art. 24, X). Item ERRADO. Macete: tudo que é \"rotativo pago\", ciclovias locais, ônibus e sinalização urbana pertence ao Município.",
+          "dispositivo": "CTB, art. 24, X"
+        },
+        {
+          "id": "a5-q78",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Os Municípios integram automaticamente o Sistema Nacional de Trânsito.",
+          "gabarito": "E",
+          "comentario": "Passo a passo: o art. 24, § 2º, diz que, para exercer as competências do artigo, os Municípios DEVEM integrar-se ao SNT, por meio de órgão ou entidade executivos de trânsito ou diretamente por meio da prefeitura (conforme o art. 333). Não há integração automática. Item ERRADO.",
+          "dispositivo": "CTB, art. 24, § 2º"
+        },
+        {
+          "id": "a5-p15",
+          "tipo": "me",
+          "fonte": {
+            "origem": "prova",
+            "texto": "PM-MT 2021 · UFMT",
+            "conferido": true
+          },
+          "enunciado": "Tendo em vista as normas do Código de Trânsito Brasileiro (Lei nº 9.503/1997 e alterações) aplicáveis às Polícias Militares dos Estados, marque V para as afirmativas verdadeiras e F para as falsas. ( ) Compete ao órgão ou entidade executivo de trânsito estadual estabelecer, em conjunto com a Polícia Militar, as diretrizes para o policiamento ostensivo de trânsito, no âmbito de sua circunscrição. ( ) Compete à Polícia Militar executar a fiscalização de trânsito, independentemente de celebração de convênio, como agente do órgão ou entidade executivo de trânsito ou executivo rodoviário estadual. ( ) O policial militar designado pela autoridade de trânsito com jurisdição sobre a via é agente competente para lavrar o auto de infração. ( ) Os dados estatísticos de trânsito consolidados pelo órgão ou entidade executivo de trânsito estadual devem compreender os registros de acidentes de trânsito coletados pela Polícia Militar. Assinale a sequência correta.",
+          "opcoes": [
+            "V, F, V, V",
+            "V, V, F, V",
+            "F, V, V, F",
+            "V, F, F, V",
+            "F, F, V, F"
+          ],
+          "gabarito": "A",
+          "comentario": "Passo a passo, afirmativa por afirmativa. 1ª VERDADEIRA: art. 22, IV (órgão executivo estadual estabelece, em conjunto com as Polícias Militares, as diretrizes do policiamento ostensivo de trânsito). 2ª FALSA: a Polícia Militar só executa fiscalização de trânsito \"quando e conforme convênio firmado\" (art. 23, III). 3ª VERDADEIRA: o agente da autoridade de trânsito pode ser servidor civil ou policial militar designado pela autoridade com jurisdição sobre a via (art. 280, § 4º). 4ª VERDADEIRA: os dados estatísticos consolidados pelo órgão estadual compreendem os coletados pela Polícia Militar (art. 326-A, § 10, II). Sequência V, F, V, V: alternativa A.",
+          "dispositivo": "CTB, arts. 22, IV, 23, III, 280, § 4º e 326-A, § 10"
+        }
+      ]
+    },
+    {
+      "id": "a5-b9",
+      "titulo": "Convênios (art. 25), agentes do Legislativo e autoridade portuária",
+      "incidencia": "baixa",
+      "lei": {
+        "artigo": "CTB, arts. 7º-A e 25 a 25-A",
+        "texto": "Art. 7º-A. A autoridade portuária ou a entidade concessionária de porto organizado poderá celebrar convênios com os órgãos previstos no art. 7º, com a interveniência dos Municípios e Estados, juridicamente interessados, para o fim específico de facilitar a autuação por descumprimento da legislação de trânsito.\n\n§ 1º O convênio valerá para toda a área física do porto organizado, inclusive, nas áreas dos terminais alfandegados, nas estações de transbordo, nas instalações portuárias públicas de pequeno porte e nos respectivos estacionamentos ou vias de trânsito internas.\n\nArt. 25. Os órgãos e entidades executivos do Sistema Nacional de Trânsito poderão celebrar convênio delegando as atividades previstas neste Código, com vistas à maior eficiência e à segurança para os usuários da via.\n\n§ 1º Os órgãos e entidades de trânsito poderão prestar serviços de capacitação técnica, assessoria e monitoramento das atividades relativas ao trânsito durante prazo a ser estabelecido entre as partes, com ressarcimento dos custos apropriados.\n\n§ 2º Quando não houver órgão ou entidade executivos de trânsito no respectivo Município, o convênio de que trata o caput deste artigo poderá ser celebrado diretamente pela prefeitura municipal com órgão ou entidade que integre o Sistema Nacional de Trânsito, permitido, inclusive, o consórcio com outro ente federativo.\n\nArt. 25-A. Os agentes dos órgãos policiais da Câmara dos Deputados e do Senado Federal, a que se referem o inciso IV do caput do art. 51 e o inciso XIII do caput do art. 52 da Constituição Federal, respectivamente, mediante convênio com o órgão ou entidade de trânsito com circunscrição sobre a via, poderão lavrar auto de infração de trânsito e remetê-lo ao órgão competente, nos casos em que a infração cometida nas adjacências do Congresso Nacional ou nos locais sob sua responsabilidade comprometer objetivamente os serviços ou colocar em risco a incolumidade das pessoas ou o patrimônio das respectivas Casas Legislativas.\n\nParágrafo único. Para atuarem na fiscalização de trânsito, os agentes mencionados no caput deste artigo deverão receber treinamento específico para o exercício das atividades, conforme regulamentação do Contran."
+      },
+      "explicacao": "O **convênio** é a **ferramenta de flexibilização** do SNT: os órgãos executivos **podem delegar atividades** previstas no CTB para ganhar **eficiência e segurança** (art. 25). Dois detalhes para prova. **Município sem órgão de trânsito:** a **prefeitura** pode firmar o convênio **diretamente** com órgão do SNT, e é **permitido consórcio** com outro ente federativo (§ 2º). **Capacitação:** os órgãos podem prestar **serviços de capacitação técnica, assessoria e monitoramento**, **com ressarcimento dos custos**. Duas figuras **de nicho**, que aparecem como **pegadinha de “quem pode lavrar auto”**: a **autoridade portuária** (art. 7º-A) pode firmar convênio para **facilitar a autuação em todo o porto organizado** (inclusive terminais alfandegados e estacionamentos internos); e os **agentes policiais da Câmara e do Senado** (art. 25-A), **mediante convênio**, podem **lavrar auto de infração** nas **adjacências do Congresso** ou nos locais sob sua responsabilidade, **desde que a infração comprometa objetivamente os serviços ou ponha em risco pessoas ou o patrimônio**, e **com treinamento específico** (Contran). Lembre da **Aula 4**: esses são os “agentes do art. 25-A” citados na definição de **agente da autoridade de trânsito**.",
+      "resumo": [
+        "Convênio (art. 25): delegação de atividades do CTB, para maior eficiência e segurança.",
+        "Capacitação técnica, assessoria e monitoramento: com ressarcimento dos custos.",
+        "Município sem órgão de trânsito: a prefeitura celebra o convênio diretamente; consórcio com outro ente é permitido.",
+        "Autoridade portuária (art. 7º-A): convênio para facilitar a autuação; vale para toda a área física do porto organizado.",
+        "Polícias da Câmara e do Senado (art. 25-A): por convênio, lavram auto de infração nas adjacências do Congresso ou locais sob sua responsabilidade, com treinamento específico."
+      ],
+      "macete": "Convênio = DELEGAR. Sem órgão no Município: PREFEITURA convenia, e pode fazer CONSÓRCIO. Congresso: só ADJACÊNCIAS e com TREINAMENTO.",
+      "pegadinhas": [
+        "Dizer que a delegação por convênio é proibida para as competências privativas.",
+        "Exigir que o Município tenha órgão de trânsito para firmar convênio.",
+        "Dizer que os agentes legislativos lavram auto em qualquer via do país.",
+        "Dispensar o treinamento específico dos agentes do Legislativo.",
+        "Limitar a autuação portuária a uma parte do porto: o convênio vale para toda a área física."
+      ],
+      "questoes": [
+        {
+          "id": "a5-q55",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Os órgãos e entidades executivos do Sistema Nacional de Trânsito poderão celebrar convênio delegando as atividades previstas no CTB, com vistas à maior eficiência e à segurança para os usuários da via.",
+          "gabarito": "C",
+          "comentario": "Certo. Os órgãos e entidades executivos do Sistema Nacional de Trânsito podem celebrar convênio delegando as atividades previstas no Código, com vistas à maior eficiência e à segurança dos usuários da via (art. 25). O convênio é o instrumento da delegação: é por convênio, por exemplo, que a Polícia Militar atua na fiscalização (art. 23, III) e que agentes do Legislativo podem lavrar auto de infração (art. 25-A).",
+          "dispositivo": "CTB, art. 25"
+        },
+        {
+          "id": "a5-q56",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Quando não houver órgão ou entidade executivos de trânsito no respectivo Município, o convênio poderá ser celebrado diretamente pela prefeitura municipal com órgão ou entidade que integre o SNT, sendo permitido o consórcio com outro ente federativo.",
+          "gabarito": "C",
+          "comentario": "Certo. Quando não há órgão ou entidade executivos de trânsito no Município, o convênio pode ser celebrado diretamente pela prefeitura com órgão ou entidade que integre o Sistema Nacional de Trânsito, permitido inclusive o consórcio com outro ente federativo (art. 25, § 2º).",
+          "dispositivo": "CTB, art. 25, § 2º"
+        },
+        {
+          "id": "a5-q57",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Os agentes dos órgãos policiais da Câmara dos Deputados e do Senado Federal, mediante convênio, poderão lavrar auto de infração de trânsito, sem necessidade de treinamento específico para a fiscalização.",
+          "gabarito": "E",
+          "comentario": "O parágrafo único do art. 25-A exige treinamento específico, conforme regulamentação do CONTRAN.",
+          "dispositivo": "CTB, art. 25-A, parágrafo único"
+        },
+        {
+          "id": "a5-q58",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Mediante convênio, a autoridade portuária ou a entidade concessionária de porto organizado poderá facilitar a autuação por descumprimento da legislação de trânsito, e o convênio valerá para toda a área física do porto organizado.",
+          "gabarito": "C",
+          "comentario": "Certo. A autoridade portuária ou a concessionária de porto organizado pode celebrar convênio com os órgãos do art. 7º, com a interveniência dos Municípios e Estados juridicamente interessados, para facilitar a autuação por descumprimento da legislação de trânsito, e o convênio vale para toda a área física do porto organizado (art. 7º-A, caput e § 1º), inclusive terminais alfandegados, estações de transbordo, instalações portuárias públicas de pequeno porte e respectivos estacionamentos e vias internas.",
+          "dispositivo": "CTB, art. 7º-A"
+        },
+        {
+          "id": "a5-q60",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Os agentes dos órgãos policiais da Câmara dos Deputados e do Senado Federal, mediante convênio com o órgão ou entidade de trânsito com circunscrição sobre a via, poderão lavrar auto de infração de trânsito e remetê-lo ao órgão competente, nos casos em que a infração cometida nas adjacências do Congresso Nacional ou nos locais sob sua responsabilidade comprometer objetivamente os serviços ou colocar em risco a incolumidade das pessoas ou o patrimônio das respectivas Casas Legislativas.",
+          "gabarito": "C",
+          "comentario": "Passo a passo: o item copia o caput do art. 25-A. Há quatro condições, todas presentes: (1) convênio com o órgão de trânsito que tem circunscrição sobre a via; (2) o agente apenas LAVRA o auto e o REMETE ao órgão competente; (3) a infração ocorre nas adjacências do Congresso ou em local sob responsabilidade das Casas; (4) ela compromete objetivamente os serviços ou põe em risco as pessoas ou o patrimônio. O item está CERTO. Pegadinhas da banca: tirar o convênio; estender a atuação a qualquer via do país; ou dizer que o agente aplica a multa (ele só lavra o auto e remete). O treinamento específico é exigência do parágrafo único.",
+          "dispositivo": "CTB, art. 25-A, caput"
+        }
+      ]
+    }
+  ]
+}

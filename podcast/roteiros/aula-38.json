@@ -1,0 +1,17 @@
+{
+  "titulo": "Prova X · Aula 38 · Sinalização de veículo imobilizado em emergência: Resolução 36/1998",
+  "modelo": "eleven_v4",
+  "vozes": {
+    "ana": "4NRXT5DGqWzIcL6iVqtF",
+    "pedro": "3ULAAai0IVN00DTWA6vF"
+  },
+  "falas": [
+    { "voz": "ana", "texto": "Bem-vindo ao Prova X. Hoje é a Aula 38: sinalização de veículo imobilizado em emergência, a Resolução 36 de 1998. É uma aula curta, mas cada número e cada detalhe pode cair em prova." },
+    { "voz": "pedro", "texto": "A Resolução 36 de 1998 estabelece a forma de sinalização de advertência dos veículos imobilizados no leito viário em situação de emergência, e consta como em vigor no índice do Contran. Ela tem dois artigos e entrou em vigor na data da publicação." },
+    { "voz": "ana", "texto": "O artigo quarenta e seis do Código manda providenciar a imediata sinalização de advertência, na forma do Contran, sempre que for necessária a imobilização temporária no leito viário, em emergência. O Código manda; a resolução diz como." },
+    { "voz": "pedro", "texto": "O condutor deve acionar de imediato o pisca-alerta e providenciar o triângulo, ou equipamento similar, a pelo menos trinta metros da parte traseira do veículo. De imediato: não é depois de resolver o problema." },
+    { "voz": "ana", "texto": "Três pegadinhas. A distância é de trinta metros, e não quinze nem cinquenta. É mínima, e não máxima. E é medida a partir da parte traseira, e não da frente do veículo." },
+    { "voz": "pedro", "texto": "O equipamento é instalado perpendicularmente ao eixo da via, e não paralelo, em condição de boa visibilidade. E não basta o pisca-alerta: a resolução manda as duas coisas, o pisca-alerta e o triângulo." },
+    { "voz": "ana", "texto": "O pisca-alerta é a luz intermitente de advertência que indica veículo imobilizado ou em emergência, e seu uso está previsto no artigo quarenta, inciso cinco, do Código. Usar o pisca-alerta fora de imobilização ou de emergência é infração média, pelo artigo duzentos e cinquenta e um, inciso um. Resumindo: pisca-alerta já, e triângulo a trinta metros, no mínimo, da parte traseira, perpendicular, com boa visibilidade. Faça os exercícios. Bons estudos." }
+  ]
+}

@@ -1,0 +1,997 @@
+{
+  "id": "aula-07",
+  "numero": 7,
+  "titulo": "Sinalização de trânsito",
+  "resumoAula": "Os Capítulos VII e VIII do CTB (arts. 80 a 95): só vale a sinalização oficial, o que é proibido colocar perto dela, os seis tipos de sinais, a ordem de prevalência (agente, semáforo, sinais, normas) e as regras de obstáculos, obras e eventos na via. O detalhe de formas e cores das placas e marcas está hoje no Regulamento de Sinalização Viária (Res. CONTRAN 973/2022, que revogou a Res. 160/2004) e entra em bloco futuro.",
+  "edital": "Lei nº 9.503/1997 (CTB), Capítulos VII e VIII (arts. 80 a 95), com as alterações da Lei nº 14.071/2020 (edital PRF/Cebraspe 2021). A Resolução CONTRAN 160/2004 consta do edital de 2021, mas foi revogada pela Res. 973/2022 (Regulamento de Sinalização Viária), que ainda não foi coberta.",
+  "tempoEstimadoMin": 60,
+  "radar": {
+    "baseadoEm": "Questões reais de Legislação de Trânsito do banco do Prova X. A ordem de prevalência (art. 89) aparece em provas de várias bancas, inclusive PRF 2019. Amostra, não estatística oficial.",
+    "peso": "Aula de peso 3: poucos artigos, mas o art. 89 é “presente” da banca (decorar a escada: agente, semáforo, sinais, normas). O que mais cai de sinalização na PRF vem da regulamentação de sinalização (formas, cores e significados das placas e marcas; a Res. 160/2004 foi revogada pela Res. 973/2022, que hoje traz o Regulamento de Sinalização Viária), que será tratada em bloco à parte.",
+    "pegadinhasClassicas": [
+      "Ordem do art. 89: agente de trânsito > semáforo > sinais (placas e marcas) > demais normas.",
+      "Só vale a sinalização prevista no CTB e na legislação complementar; a exceção é o uso experimental, autorizado pela União, por período prefixado.",
+      "A sinalização se destina a condutores e pedestres.",
+      "Publicidade ao longo das vias: depende de aprovação prévia do órgão com circunscrição; sobre a sinalização, é proibida.",
+      "Retirada de elemento que prejudique a sinalização: com ônus para quem o colocou.",
+      "Seis tipos de sinais: verticais, horizontais, auxiliares, luminosos, sonoros e gestos (do agente e do condutor).",
+      "Via nova ou reaberta após obras: sinalização vertical e horizontal.",
+      "Sinalização insuficiente ou incorreta: sem sanção por inobservância; responde o órgão com circunscrição.",
+      "Obra ou evento na via: permissão prévia; quem sinaliza é o responsável pela obra; aviso à comunidade com 48 horas, salvo emergência.",
+      "Obstáculo que não possa ser retirado: sinalizado devida e imediatamente (via e calçada).",
+      "Ondulações transversais e sonorizadores como redutores de velocidade: proibidos, salvo casos especiais nos padrões do CONTRAN."
+    ]
+  },
+  "blocos": [
+    {
+      "id": "a7-b1",
+      "titulo": "Só vale a sinalização oficial: visibilidade, uso experimental e vias privadas",
+      "incidencia": "media",
+      "lei": {
+        "artigo": "CTB, art. 80",
+        "texto": "Art. 80. Sempre que necessário, será colocada ao longo da via, sinalização prevista neste Código e em legislação complementar, destinada a condutores e pedestres, vedada a utilização de qualquer outra.\n\n§ 1º A sinalização será colocada em posição e condições que a tornem perfeitamente visível e legível durante o dia e a noite, em distância compatível com a segurança do trânsito, conforme normas e especificações do CONTRAN.\n\n§ 2º O órgão máximo executivo de trânsito da União poderá autorizar, em caráter experimental e por período prefixado, a utilização de sinalização e equipamentos não previstos neste Código.\n\n§ 3º A responsabilidade pela instalação da sinalização nas vias internas pertencentes aos condomínios constituídos por unidades autônomas e nas vias e áreas de estacionamento de estabelecimentos privados de uso coletivo é de seu proprietário."
+      },
+      "explicacao": "O art. 80 é a **regra de ouro da sinalização**: só vale a **sinalização prevista no CTB e na legislação complementar**, e **“vedada a utilização de qualquer outra”**. Ela se destina a **condutores e pedestres** (os dois, e não só aos motoristas). O **§ 1º** exige que seja **perfeitamente visível e legível, de dia e de noite**, em **distância compatível com a segurança**, conforme normas do **CONTRAN**. A **única exceção à regra do “só o que está previsto”** é o **§ 2º**: o **órgão máximo executivo de trânsito da União** pode autorizar, **em caráter experimental e por período prefixado**, **sinalização e equipamentos não previstos** no CTB (ou seja, **nada de experimento permanente** e **nada de autorização do município**). E o **§ 3º** trata das **áreas privadas**: nas **vias internas de condomínios** de unidades autônomas e nas **vias e estacionamentos de estabelecimentos privados de uso coletivo** (shopping, supermercado), **quem instala a sinalização é o proprietário**. Isso se liga ao art. 51, que você viu na Aula 3 (sinalização de regulamentação em condomínio **às expensas do condomínio**).",
+      "resumo": [
+        "Só vale sinalização prevista no CTB e na legislação complementar: vedada qualquer outra.",
+        "Destina-se a condutores e pedestres.",
+        "Deve ser perfeitamente visível e legível, de dia e de noite, em distância compatível com a segurança, conforme o CONTRAN.",
+        "Exceção: o órgão máximo executivo da União pode autorizar uso experimental, por período prefixado.",
+        "Vias internas de condomínios e estacionamentos de estabelecimentos privados de uso coletivo: o proprietário instala a sinalização."
+      ],
+      "macete": "Sinalização inventada = proibida. Única brecha: EXPERIMENTAL, por prazo CERTO, autorizada pela UNIÃO. Em área privada, o DONO sinaliza.",
+      "pegadinhas": [
+        "Dizer que a sinalização se destina só a condutores (a lei diz condutores e pedestres).",
+        "Dizer que o experimento pode ser permanente ou autorizado por qualquer órgão (é a União, com período prefixado).",
+        "Permitir sinalização “local” não prevista, só porque o órgão com circunscrição quer.",
+        "Atribuir ao Município ou ao Estado a sinalização das vias internas de condomínio (é do proprietário).",
+        "Esquecer que a visibilidade vale de dia e de noite.",
+        "Trocar “conforme normas do CONTRAN” por “conforme decisão de cada órgão de trânsito”."
+      ],
+      "questoes": [
+        {
+          "id": "a7-q01",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Sempre que necessário, será colocada ao longo da via a sinalização prevista no CTB e em legislação complementar, destinada a condutores e pedestres, vedada a utilização de qualquer outra.",
+          "gabarito": "C",
+          "comentario": "Certo. A sinalização prevista no Código e na legislação complementar é a única permitida ao longo da via, destinada a condutores e pedestres: o art. 80 veda a utilização de qualquer outra. A palavra-chave é “vedada a utilização de qualquer outra”. A única brecha é a autorização experimental do § 2º.",
+          "dispositivo": "CTB, art. 80"
+        },
+        {
+          "id": "a7-q02",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "A sinalização de trânsito prevista no CTB destina-se apenas aos condutores de veículos.",
+          "gabarito": "E",
+          "comentario": "Errado. A sinalização se destina a condutores e a pedestres, e não apenas a condutores (art. 80, caput). O item cortou os pedestres. Lembre que os sinais de trânsito incluem o foco de pedestres e as faixas de travessia.",
+          "dispositivo": "CTB, art. 80, caput"
+        },
+        {
+          "id": "a7-q03",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "A sinalização será colocada em posição e condições que a tornem perfeitamente visível e legível durante o dia e a noite, em distância compatível com a segurança do trânsito, conforme normas e especificações do CONTRAN.",
+          "gabarito": "C",
+          "comentario": "Certo. A sinalização deve ser colocada de modo perfeitamente visível e legível de dia e de noite, a uma distância compatível com a segurança do trânsito, conforme as normas e especificações do CONTRAN (art. 80, § 1º). Os pontos cobrados são “dia e noite” e a distância compatível com a segurança.",
+          "dispositivo": "CTB, art. 80, § 1º"
+        },
+        {
+          "id": "a7-q04",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O órgão máximo executivo de trânsito dos Estados poderá autorizar, em caráter experimental e por período prefixado, a utilização de sinalização e equipamentos não previstos no CTB.",
+          "gabarito": "E",
+          "comentario": "Errado. O item trocou “da União” por “dos Estados”; o correto é “da União”. O órgão máximo executivo de trânsito da União pode autorizar, em caráter experimental e por período prefixado, a utilização de sinalização e equipamentos não previstos no Código (art. 80, § 2º, redação da Lei 14.599/2023). É a exceção à regra do caput, que veda qualquer outra sinalização. Duas condições: caráter experimental e período prefixado. A autorização é da União, e não de qualquer órgão local.",
+          "dispositivo": "CTB, art. 80, § 2º"
+        },
+        {
+          "id": "a7-q05",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Qualquer órgão ou entidade de trânsito com circunscrição sobre a via pode autorizar, em caráter permanente, o uso de sinalização não prevista no CTB.",
+          "gabarito": "E",
+          "comentario": "A exceção do § 2º do art. 80 é restrita à autorização do órgão máximo executivo da União, em caráter experimental e por período prefixado.",
+          "dispositivo": "CTB, art. 80, § 2º"
+        },
+        {
+          "id": "a7-q06",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "A responsabilidade pela instalação da sinalização nas vias internas pertencentes aos condomínios constituídos por unidades autônomas é de seu proprietário.",
+          "gabarito": "C",
+          "comentario": "Certo. Nas vias internas de condomínios de unidades autônomas, a responsabilidade pela instalação da sinalização é do proprietário (art. 80, § 3º, incluído pela Lei 13.281/2016); o mesmo vale para as vias e áreas de estacionamento de estabelecimentos privados de uso coletivo. Compare com o art. 51: a sinalização de regulamentação dessas vias condominiais é implantada e mantida às custas do condomínio, após aprovação dos projetos pelo órgão com circunscrição sobre a via.",
+          "dispositivo": "CTB, art. 80, § 3º"
+        },
+        {
+          "id": "a7-q07",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "A responsabilidade pela instalação da sinalização nas vias e áreas de estacionamento de estabelecimentos privados de uso coletivo é do Município onde se situam.",
+          "gabarito": "E",
+          "comentario": "Nas vias e áreas de estacionamento de estabelecimentos privados de uso coletivo, a responsabilidade é do proprietário (art. 80, § 3º).",
+          "dispositivo": "CTB, art. 80, § 3º"
+        },
+        {
+          "id": "a7-q50",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "A responsabilidade pela instalação da sinalização nas vias internas pertencentes aos condomínios constituídos por unidades autônomas e nas vias e áreas de estacionamento de estabelecimentos privados de uso coletivo é do órgão com circunscrição sobre a via.",
+          "gabarito": "E",
+          "comentario": "Passo a passo: o art. 80, § 3º, diz que a responsabilidade pela instalação da sinalização nas vias internas de condomínios de unidades autônomas e nas vias e áreas de estacionamento de estabelecimentos privados de uso coletivo é do seu PROPRIETÁRIO, não do órgão com circunscrição. Esse órgão só aprova os projetos de sinalização (art. 51). Item ERRADO. Pegadinha da banca: trocar o responsável.",
+          "dispositivo": "CTB, art. 80, § 3º"
+        }
+      ]
+    },
+    {
+      "id": "a7-b2",
+      "titulo": "Proibições e retirada: publicidade, luzes e obstáculos à sinalização",
+      "incidencia": "media",
+      "lei": {
+        "artigo": "CTB, arts. 81 a 84",
+        "texto": "Art. 81. Nas vias públicas e nos imóveis é proibido colocar luzes, publicidade, inscrições, vegetação e mobiliário que possam gerar confusão, interferir na visibilidade da sinalização e comprometer a segurança do trânsito.\n\nArt. 82. É proibido afixar sobre a sinalização de trânsito e respectivos suportes, ou junto a ambos, qualquer tipo de publicidade, inscrições, legendas e símbolos que não se relacionem com a mensagem da sinalização.\n\nArt. 83. A afixação de publicidade ou de quaisquer legendas ou símbolos ao longo das vias condiciona-se à prévia aprovação do órgão ou entidade com circunscrição sobre a via.\n\nArt. 84. O órgão ou entidade de trânsito com circunscrição sobre a via poderá retirar ou determinar a imediata retirada de qualquer elemento que prejudique a visibilidade da sinalização viária e a segurança do trânsito, com ônus para quem o tenha colocado."
+      },
+      "explicacao": "Quatro artigos, quatro ideias, todas ligadas a **proteger a sinalização**. **Art. 81:** proíbe colocar **luzes, publicidade, inscrições, vegetação e mobiliário** que **gerem confusão**, **interfiram na visibilidade da sinalização** ou **comprometam a segurança**: vale **nas vias públicas e também nos imóveis** (um outdoor no terreno do vizinho também pode ser proibido). **Art. 82:** é proibido **afixar sobre a sinalização, no suporte ou junto a eles** qualquer **publicidade ou símbolo que não tenha relação com a mensagem da sinalização**. **Art. 83:** colocar **publicidade, legendas ou símbolos ao longo das vias** exige **prévia aprovação do órgão com circunscrição**. **Art. 84:** o órgão pode **retirar, ou mandar retirar imediatamente**, qualquer elemento que **prejudique a visibilidade da sinalização** e a segurança, **com ônus para quem o colocou**: quem paga é o infrator, e **não o órgão**. Na rodovia federal, o olho do policial já treina para isso: outdoor, vegetação alta e tapume são os vilões da visibilidade.",
+      "resumo": [
+        "Proibido colocar luzes, publicidade, inscrições, vegetação e mobiliário que gerem confusão, interfiram na visibilidade ou comprometam a segurança, nas vias públicas e nos imóveis.",
+        "Proibida publicidade, inscrição ou símbolo sobre a sinalização e seus suportes (ou junto a eles) sem relação com a mensagem.",
+        "Publicidade ao longo das vias: depende de prévia aprovação do órgão com circunscrição.",
+        "O órgão pode retirar, ou determinar a imediata retirada, do que prejudique a sinalização, com ônus para quem colocou."
+      ],
+      "macete": "Art. 81 proíbe; 82 protege o próprio sinal; 83 manda pedir licença; 84 retira e cobra de quem colocou.",
+      "pegadinhas": [
+        "Dizer que a proibição do art. 81 vale só para as vias públicas (vale também nos imóveis).",
+        "Dizer que a publicidade ao longo das vias dispensa aprovação prévia.",
+        "Dizer que o ônus da retirada é do órgão de trânsito (é de quem colocou o elemento).",
+        "Permitir publicidade em placas de sinalização, desde que “discreta”.",
+        "Exigir procedimento demorado antes da retirada: a lei fala em retirada imediata.",
+        "Esquecer a vegetação e o mobiliário entre os elementos proibidos."
+      ],
+      "questoes": [
+        {
+          "id": "a7-q08",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Nas vias públicas e nos imóveis é proibido colocar luzes, publicidade, inscrições, vegetação e mobiliário que possam gerar confusão, interferir na visibilidade da sinalização e comprometer a segurança do trânsito.",
+          "gabarito": "C",
+          "comentario": "Certo. O art. 81 proíbe, nas vias públicas e nos imóveis, colocar luzes, publicidade, inscrições, vegetação e mobiliário que possam gerar confusão, interferir na visibilidade da sinalização e comprometer a segurança do trânsito. A lista é ampla, inclusive vegetação, e o critério é atrapalhar a sinalização ou a segurança.",
+          "dispositivo": "CTB, art. 81"
+        },
+        {
+          "id": "a7-q09",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "A proibição de colocar elementos que interfiram na visibilidade da sinalização aplica-se somente às vias públicas, não alcançando os imóveis.",
+          "gabarito": "E",
+          "comentario": "Errado. A proibição vale nas vias públicas e nos imóveis (art. 81). O item restringiu a regra às vias públicas. Assim, uma árvore ou um letreiro dentro de um imóvel particular também pode ser proibido, se interferir na visibilidade da sinalização.",
+          "dispositivo": "CTB, art. 81"
+        },
+        {
+          "id": "a7-q10",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "É proibido afixar sobre a sinalização de trânsito e respectivos suportes, ou junto a ambos, qualquer tipo de publicidade, inscrições, legendas e símbolos que não se relacionem com a mensagem da sinalização.",
+          "gabarito": "C",
+          "comentario": "Certo. É proibido afixar sobre a sinalização de trânsito e seus suportes, ou junto a ambos, publicidade, inscrições, legendas e símbolos que não se relacionem com a mensagem da sinalização (art. 82). Compare com o art. 83: ao longo das vias, a afixação de publicidade depende de prévia aprovação do órgão com circunscrição sobre a via. Sobre a sinalização, é proibido; ao longo da via, só com aprovação.",
+          "dispositivo": "CTB, art. 82"
+        },
+        {
+          "id": "a7-q11",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "A afixação de publicidade ao longo das vias dispensa autorização, desde que não esteja sobre a sinalização de trânsito.",
+          "gabarito": "E",
+          "comentario": "O art. 83 condiciona a afixação de publicidade ou legendas ao longo das vias à prévia aprovação do órgão com circunscrição.",
+          "dispositivo": "CTB, art. 83"
+        },
+        {
+          "id": "a7-q12",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O órgão ou entidade de trânsito com circunscrição sobre a via poderá retirar ou determinar a imediata retirada de qualquer elemento que prejudique a visibilidade da sinalização viária e a segurança do trânsito, com ônus para quem o tenha colocado.",
+          "gabarito": "C",
+          "comentario": "Certo. O órgão ou entidade de trânsito com circunscrição sobre a via pode retirar, ou determinar a imediata retirada, de qualquer elemento que prejudique a visibilidade da sinalização e a segurança do trânsito, com ônus para quem o colocou (art. 84). O custo da retirada fica com quem colocou o elemento.",
+          "dispositivo": "CTB, art. 84"
+        },
+        {
+          "id": "a7-q13",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Quando o órgão de trânsito retira elemento que prejudica a visibilidade da sinalização, o custo da retirada é do próprio órgão.",
+          "gabarito": "E",
+          "comentario": "O art. 84 estabelece o ônus para quem tenha colocado o elemento.",
+          "dispositivo": "CTB, art. 84"
+        }
+      ]
+    },
+    {
+      "id": "a7-b3",
+      "titulo": "Faixas de pedestres, entradas e saídas, e vagas especiais",
+      "incidencia": "baixa",
+      "lei": {
+        "artigo": "CTB, arts. 85, 86 e 86-A",
+        "texto": "Art. 85. Os locais destinados pelo órgão ou entidade de trânsito com circunscrição sobre a via à travessia de pedestres deverão ser sinalizados com faixas pintadas ou demarcadas no leito da via.\n\nArt. 86. Os locais destinados a postos de gasolina, oficinas, estacionamentos ou garagens de uso coletivo deverão ter suas entradas e saídas devidamente identificadas, na forma regulamentada pelo CONTRAN.\n\nArt. 86-A. As vagas de estacionamento regulamentado de que trata o inciso XVII do art. 181 desta Lei deverão ser sinalizadas com as respectivas placas indicativas de destinação e com placas informando os dados sobre a infração por estacionamento indevido."
+      },
+      "explicacao": "Três artigos curtos, de **“quem sinaliza o quê”**. **Art. 85:** os locais que o órgão destina à **travessia de pedestres** devem ter **faixas pintadas ou demarcadas no leito da via**. Isso conversa com o art. 69 da Aula 6 (faixa de pedestres). **Art. 86:** **postos de gasolina, oficinas, estacionamentos ou garagens de uso coletivo** devem ter **entradas e saídas identificadas**, **na forma regulamentada pelo CONTRAN** (e não por cada prefeitura). **Art. 86-A:** as **vagas regulamentadas** a que se refere o **art. 181, XVII** (vagas reservadas a **idosos** e **pessoas com deficiência**) precisam de **duas placas**: a de **destinação da vaga** e outra com os **dados sobre a infração** por estacionar indevidamente.",
+      "resumo": [
+        "Travessia de pedestres: faixas pintadas ou demarcadas no leito da via.",
+        "Postos, oficinas, estacionamentos e garagens de uso coletivo: entradas e saídas identificadas, na forma do CONTRAN.",
+        "Vagas do art. 181, XVII: placa de destinação e placa com os dados da infração por estacionamento indevido."
+      ],
+      "macete": "Pedestre = FAIXA no chão. Posto/garagem = entrada e saída IDENTIFICADAS (regra do CONTRAN). Vaga especial = DUAS placas.",
+      "pegadinhas": [
+        "Dizer que a travessia pode ser indicada só por placa vertical.",
+        "Atribuir à prefeitura a forma de identificar entradas e saídas (é o CONTRAN).",
+        "Dizer que a vaga especial só precisa da placa de destinação.",
+        "Esquecer que os estacionamentos e garagens de uso coletivo também entram no art. 86."
+      ],
+      "questoes": [
+        {
+          "id": "a7-q14",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Os locais destinados pelo órgão ou entidade de trânsito com circunscrição sobre a via à travessia de pedestres deverão ser sinalizados com faixas pintadas ou demarcadas no leito da via.",
+          "gabarito": "C",
+          "comentario": "Certo. Os locais destinados pelo órgão com circunscrição sobre a via à travessia de pedestres devem ser sinalizados com faixas pintadas ou demarcadas no leito da via (art. 85). Quem define o local é o órgão de trânsito, e a sinalização é a faixa de pedestres.",
+          "dispositivo": "CTB, art. 85"
+        },
+        {
+          "id": "a7-q15",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Os locais destinados a postos de gasolina, oficinas, estacionamentos ou garagens de uso coletivo deverão ter suas entradas e saídas devidamente identificadas, na forma regulamentada pelo CONTRAN.",
+          "gabarito": "C",
+          "comentario": "Certo. Os locais destinados a postos de gasolina, oficinas, estacionamentos ou garagens de uso coletivo devem ter as entradas e saídas devidamente identificadas, na forma regulamentada pelo CONTRAN (art. 86). Os quatro tipos de local são posto de gasolina, oficina, estacionamento e garagem de uso coletivo.",
+          "dispositivo": "CTB, art. 86"
+        },
+        {
+          "id": "a7-q16",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "A forma de identificar as entradas e saídas de postos de gasolina e garagens de uso coletivo é definida livremente por cada Município.",
+          "gabarito": "E",
+          "comentario": "O art. 86 remete a identificação à forma regulamentada pelo CONTRAN.",
+          "dispositivo": "CTB, art. 86"
+        },
+        {
+          "id": "a7-q17",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "As vagas de estacionamento regulamentado a que se refere o inciso XVII do art. 181 do CTB deverão ser sinalizadas com placas indicativas de destinação e com placas informando os dados sobre a infração por estacionamento indevido.",
+          "gabarito": "C",
+          "comentario": "Certo. As vagas de estacionamento regulamentado a que se refere o art. 181, XVII (estacionar em desacordo com as condições regulamentadas especificamente pela sinalização) devem ter placas indicativas de destinação e placas informando os dados sobre a infração por estacionamento indevido (art. 86-A, incluído pela Lei 13.146/2015). São duas placas: a da destinação da vaga e a da infração.",
+          "dispositivo": "CTB, art. 86-A"
+        },
+        {
+          "id": "a7-q18",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "A travessia de pedestres pode ser sinalizada exclusivamente por placa vertical, dispensando as faixas pintadas no leito da via.",
+          "gabarito": "E",
+          "comentario": "O art. 85 exige faixas pintadas ou demarcadas no leito da via.",
+          "dispositivo": "CTB, art. 85"
+        }
+      ]
+    },
+    {
+      "id": "a7-b4",
+      "titulo": "Os seis tipos de sinal e a via que só abre sinalizada",
+      "incidencia": "media",
+      "lei": {
+        "artigo": "CTB, arts. 87 e 88 (e Anexo II, cap. 7, sinais sonoros)",
+        "texto": "Art. 87. Os sinais de trânsito classificam-se em:\n\nI - verticais;\n\nII - horizontais;\n\nIII - dispositivos de sinalização auxiliar;\n\nIV - luminosos;\n\nV - sonoros;\n\nVI - gestos do agente de trânsito e do condutor.\n\nArt. 88. Nenhuma via pavimentada poderá ser entregue após sua construção, ou reaberta ao trânsito após a realização de obras ou de manutenção, enquanto não estiver devidamente sinalizada, vertical e horizontalmente, de forma a garantir as condições adequadas de segurança na circulação.\n\nParágrafo único. Nas vias ou trechos de vias em obras deverá ser afixada sinalização específica e adequada.\n\nANEXO II, cap. 7 — SINAIS SONOROS (quadro conferido em reprodução do Anexo II publicada pelo DETRAN-PR; o Anexo II não consta do PDF do CTB e o Planalto está bloqueado para download):\n\nUm silvo breve: SIGA (liberar o trânsito na direção ou sentido indicado pelo agente).\nDois silvos breves: PARE (indicar parada de determinado veículo).\nUm silvo longo: DIMINUIR A MARCHA (quando for necessário fazer diminuir a marcha dos veículos).\n\nOs sinais sonoros somente devem ser utilizados em conjunto com os gestos dos agentes."
+      },
+      "explicacao": "O art. 87 é **lista de decorar**: os sinais de trânsito são **seis**: **verticais** (placas), **horizontais** (marcas no pavimento), **dispositivos de sinalização auxiliar**, **luminosos** (semáforos), **sonoros** (apitos) e **gestos do agente de trânsito e do condutor**. Você já viu o vocabulário disso na **Aula 4** (definições de placas, marcas viárias, gestos e apito). Repare que **os gestos entram na classificação**, tanto os **do agente** quanto os **do condutor**. O art. 88 é a regra da **via nova ou reaberta**: **nenhuma via pavimentada** pode ser **entregue após a construção**, ou **reaberta depois de obra ou manutenção**, **enquanto não estiver sinalizada vertical e horizontalmente**. Ou seja, **sinalização vertical e horizontal**, as duas, e não uma ou outra. E, nas **vias em obras**, deve haver **sinalização específica e adequada** (parágrafo único).\n\n**Sinais sonoros (apito):** o apito é usado só pelo agente da autoridade de trânsito (Aula 4) e tem três sinais. **Um silvo breve** quer dizer **siga**: libera o trânsito no sentido indicado pelo agente. **Dois silvos breves** quer dizer **pare**: é a parada de determinado veículo. **Um silvo longo** quer dizer **diminuir a marcha**. O apito não vale sozinho: o quadro diz que os sinais sonoros **somente devem ser utilizados em conjunto com os gestos dos agentes**.",
+      "resumo": [
+        "Seis tipos de sinais: verticais; horizontais; dispositivos de sinalização auxiliar; luminosos; sonoros; gestos do agente de trânsito e do condutor.",
+        "Via pavimentada nova ou reaberta após obra ou manutenção: só pode ser entregue ou reaberta se sinalizada, vertical e horizontalmente.",
+        "Vias ou trechos em obras: sinalização específica e adequada.",
+        "Apito do agente: um silvo breve = siga; dois silvos breves = pare; um silvo longo = diminuir a marcha. Só junto com os gestos do agente."
+      ],
+      "macete": "VHALSG: Verticais, Horizontais, Auxiliares, Luminosos, Sonoros, Gestos (do agente E do condutor). Via nova ou reaberta: vertical E horizontal. Apito: 1 breve SIGA, 2 breves PARE, 1 longo DIMINUI.",
+      "pegadinhas": [
+        "Esquecer os gestos, ou trazer só os gestos do agente.",
+        "Trocar “dispositivos de sinalização auxiliar” por “sinalização eletrônica” ou “digital”.",
+        "Dizer que a via reaberta após obras pode ficar só com sinalização vertical (precisa também da horizontal).",
+        "Dizer que a regra do art. 88 vale só para vias novas (vale também para as reabertas após obra ou manutenção).",
+        "Dizer que são quatro ou cinco tipos de sinais.",
+        "Incluir “gestos de pedestres” na classificação.",
+        "Trocar os significados do apito: um silvo longo não é \"pare\" (é diminuir a marcha) e dois silvos breves não é \"siga\" (é pare).",
+        "Dizer que o apito vale sozinho: o quadro manda usar os sinais sonoros em conjunto com os gestos dos agentes."
+      ],
+      "questoes": [
+        {
+          "id": "a7-q19",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Os sinais de trânsito classificam-se em verticais, horizontais, dispositivos de sinalização auxiliar, luminosos, sonoros e gestos do agente de trânsito e do condutor.",
+          "gabarito": "C",
+          "comentario": "Certo. Os sinais de trânsito se classificam em seis tipos: verticais, horizontais, dispositivos de sinalização auxiliar, luminosos, sonoros e gestos do agente de trânsito e do condutor (art. 87). Para decorar: placas (verticais), marcas no pavimento (horizontais), dispositivos auxiliares, luzes (luminosos), apito (sonoros) e gestos.",
+          "dispositivo": "CTB, art. 87"
+        },
+        {
+          "id": "a7-q20",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Os sinais de trânsito classificam-se apenas em verticais, horizontais, luminosos e sonoros.",
+          "gabarito": "E",
+          "comentario": "O art. 87 inclui também os dispositivos de sinalização auxiliar e os gestos do agente de trânsito e do condutor.",
+          "dispositivo": "CTB, art. 87"
+        },
+        {
+          "id": "a7-q21",
+          "tipo": "me",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Segundo o art. 87 do CTB, NÃO integra a classificação dos sinais de trânsito:",
+          "opcoes": [
+            "os sinais verticais.",
+            "os sinais horizontais.",
+            "os sinais luminosos.",
+            "os sinais sonoros.",
+            "os sinais eletrônicos de velocidade."
+          ],
+          "gabarito": "E",
+          "comentario": "O art. 87 não prevê “sinais eletrônicos de velocidade”. As demais alternativas constam do rol (incisos I, II, IV e V).",
+          "dispositivo": "CTB, art. 87"
+        },
+        {
+          "id": "a7-q22",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Nenhuma via pavimentada poderá ser entregue após sua construção, ou reaberta ao trânsito após a realização de obras ou de manutenção, enquanto não estiver devidamente sinalizada, vertical e horizontalmente.",
+          "gabarito": "C",
+          "comentario": "Certo. Nenhuma via pavimentada pode ser entregue após a construção, nem reaberta ao trânsito depois de obras ou manutenção, enquanto não estiver devidamente sinalizada, vertical e horizontalmente (art. 88). A exigência é de sinalização vertical e horizontal e vale tanto para via nova quanto para via reaberta após obra ou manutenção.",
+          "dispositivo": "CTB, art. 88"
+        },
+        {
+          "id": "a7-q23",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Uma via pavimentada reaberta ao trânsito após obras pode ser liberada apenas com sinalização vertical, sendo a horizontal exigida somente nas vias novas.",
+          "gabarito": "E",
+          "comentario": "O art. 88 exige sinalização vertical e horizontal tanto na entrega quanto na reabertura após obras ou manutenção.",
+          "dispositivo": "CTB, art. 88"
+        },
+        {
+          "id": "a7-q24",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Nas vias ou trechos de vias em obras deverá ser afixada sinalização específica e adequada.",
+          "gabarito": "C",
+          "comentario": "Certo. Nas vias ou trechos de vias em obras deve ser afixada sinalização específica e adequada (art. 88, parágrafo único). Complementa o caput, que impede entregar ou reabrir a via sem sinalização vertical e horizontal.",
+          "dispositivo": "CTB, art. 88, parágrafo único"
+        },
+        {
+          "id": "a7-q42",
+          "tipo": "ce",
+          "enunciado": "Um silvo breve emitido pelo agente de trânsito significa \"siga\", liberando o trânsito na direção ou sentido indicado por ele.",
+          "gabarito": "C",
+          "comentario": "No quadro de sinais sonoros do Anexo II, um silvo breve é \"siga\": libera o trânsito no sentido que o agente indica.",
+          "dispositivo": "CTB, art. 87, V, e Anexo II, cap. 7 (sinais sonoros)",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          }
+        },
+        {
+          "id": "a7-q43",
+          "tipo": "ce",
+          "enunciado": "Dois silvos breves emitidos pelo agente de trânsito significam \"pare\" e servem para indicar a parada de determinado veículo.",
+          "gabarito": "C",
+          "comentario": "No quadro de sinais sonoros, dois silvos breves são \"pare\", usados para indicar a parada de determinado veículo.",
+          "dispositivo": "CTB, art. 87, V, e Anexo II, cap. 7 (sinais sonoros)",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          }
+        },
+        {
+          "id": "a7-q44",
+          "tipo": "ce",
+          "enunciado": "Um silvo longo emitido pelo agente de trânsito determina que os condutores diminuam a marcha dos veículos.",
+          "gabarito": "C",
+          "comentario": "No quadro de sinais sonoros, um silvo longo é \"diminuir a marcha\", usado quando é preciso reduzir a velocidade dos veículos.",
+          "dispositivo": "CTB, art. 87, V, e Anexo II, cap. 7 (sinais sonoros)",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          }
+        },
+        {
+          "id": "a7-q45",
+          "tipo": "ce",
+          "enunciado": "Um silvo longo emitido pelo agente de trânsito é a ordem para o condutor parar o veículo.",
+          "gabarito": "E",
+          "comentario": "A parada é ordenada por dois silvos breves. O silvo longo manda apenas diminuir a marcha.",
+          "dispositivo": "CTB, art. 87, V, e Anexo II, cap. 7 (sinais sonoros)",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          }
+        },
+        {
+          "id": "a7-q46",
+          "tipo": "ce",
+          "enunciado": "Dois silvos breves emitidos pelo agente de trânsito liberam o trânsito no sentido por ele indicado.",
+          "gabarito": "E",
+          "comentario": "Quem libera o trânsito é um silvo breve (\"siga\"). Dois silvos breves significam \"pare\".",
+          "dispositivo": "CTB, art. 87, V, e Anexo II, cap. 7 (sinais sonoros)",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          }
+        },
+        {
+          "id": "a7-q47",
+          "tipo": "ce",
+          "enunciado": "Segundo o Anexo II do CTB, os sinais sonoros do apito somente devem ser utilizados em conjunto com os gestos dos agentes.",
+          "gabarito": "C",
+          "comentario": "O quadro de sinais sonoros termina dizendo isso: o apito acompanha os gestos do agente, não substitui.",
+          "dispositivo": "CTB, art. 87, V, e Anexo II, cap. 7 (sinais sonoros)",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          }
+        },
+        {
+          "id": "a7-q48",
+          "tipo": "ce",
+          "enunciado": "Ao ouvir um silvo longo do agente de trânsito, o condutor deve entender que está liberado para seguir e pode manter a velocidade.",
+          "gabarito": "E",
+          "comentario": "O liberar (\"siga\") é um silvo breve. O silvo longo pede para diminuir a marcha, então manter a velocidade contraria a ordem.",
+          "dispositivo": "CTB, art. 87, V, e Anexo II, cap. 7 (sinais sonoros)",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          }
+        },
+        {
+          "id": "a7-q49",
+          "tipo": "me",
+          "enunciado": "Sobre os sinais sonoros emitidos por apito pelo agente da autoridade de trânsito, assinale a alternativa correta.",
+          "opcoes": [
+            "Um silvo breve determina que o condutor pare o veículo.",
+            "Dois silvos breves liberam o trânsito no sentido indicado pelo agente.",
+            "Um silvo longo determina que os condutores diminuam a marcha dos veículos.",
+            "Os sinais sonoros devem ser usados isoladamente, sem os gestos do agente."
+          ],
+          "gabarito": "C",
+          "comentario": "Um silvo longo manda diminuir a marcha. As outras erram: um silvo breve é \"siga\" (A), dois silvos breves são \"pare\" (B) e os sinais sonoros somente devem ser usados em conjunto com os gestos dos agentes (D).",
+          "dispositivo": "CTB, art. 87, V, e Anexo II, cap. 7 (sinais sonoros)",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          }
+        },
+        {
+          "id": "a7-p08",
+          "tipo": "me",
+          "fonte": {
+            "origem": "prova",
+            "texto": "Pref. de Olinda 2011 · IAUPE",
+            "conferido": true
+          },
+          "enunciado": "Qual das alternativas abaixo não é classificada como sinais de trânsito?",
+          "opcoes": [
+            "Luminosos.",
+            "Sonoros.",
+            "Gestos do agente de trânsito.",
+            "Símbolos.",
+            "Gestos do condutor do veículo."
+          ],
+          "gabarito": "D",
+          "comentario": "Passo a passo: o art. 87 classifica os sinais de trânsito em verticais, horizontais, dispositivos de sinalização auxiliar, luminosos, sonoros e gestos do agente de trânsito e do condutor. \"Símbolos\" não é uma classe: símbolos e legendas fazem parte das marcas viárias e das placas. Resposta D. Macete: seis classes (V-H-A-L-S-G).",
+          "dispositivo": "CTB, art. 87"
+        },
+        {
+          "id": "a7-q52",
+          "tipo": "me",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Os gestos do agente de trânsito e do condutor são classificados como",
+          "opcoes": [
+            "sinais de advertência.",
+            "normas de circulação.",
+            "normas de trânsito.",
+            "sinais de trânsito.",
+            "sinais não obrigatórios, apenas."
+          ],
+          "gabarito": "D",
+          "comentario": "Passo a passo: o art. 87, VI, inclui os gestos do agente de trânsito e do condutor entre os SINAIS DE TRÂNSITO (verticais, horizontais, auxiliares, luminosos, sonoros e gestos). Resposta D. Sinais de advertência são uma subdivisão da sinalização vertical (placas), e normas de circulação são as regras de conduta do capítulo III.",
+          "dispositivo": "CTB, art. 87, VI",
+          "soSimulado": true
+        }
+      ]
+    },
+    {
+      "id": "a7-b5",
+      "titulo": "Quem prevalece (agente, semáforo, sinal, norma) e a sinalização insuficiente ou incorreta",
+      "incidencia": "alta",
+      "lei": {
+        "artigo": "CTB, arts. 89 e 90",
+        "texto": "Art. 89. A sinalização terá a seguinte ordem de prevalência:\n\nI - as ordens do agente de trânsito sobre as normas de circulação e outros sinais;\n\nII - as indicações do semáforo sobre os demais sinais;\n\nIII - as indicações dos sinais sobre as demais normas de trânsito.\n\nArt. 90. Não serão aplicadas as sanções previstas neste Código por inobservância à sinalização quando esta for insuficiente ou incorreta.\n\n§ 1º O órgão ou entidade de trânsito com circunscrição sobre a via é responsável pela implantação da sinalização, respondendo pela sua falta, insuficiência ou incorreta colocação.\n\n§ 2º O CONTRAN editará normas complementares no que se refere à interpretação, colocação e uso da sinalização."
+      },
+      "explicacao": "Esse é o **bloco mais cobrado da aula**, e o art. 89 é **uma escada de três degraus**: **1º) a ordem do agente de trânsito** prevalece sobre **as normas de circulação e os outros sinais** (inclusive o semáforo); **2º) o semáforo** prevalece sobre **os demais sinais** (as placas e as marcas); **3º) os sinais** prevalecem sobre **as demais normas de trânsito** (a regra geral do CTB). Em ordem: **agente > semáforo > sinais (placas e marcas) > normas gerais**. Na prática do policial rodoviário: se você manda o motorista passar com o semáforo fechado, **vale a sua ordem**; se o semáforo estiver aberto e a placa disser o contrário, **vale o semáforo**. O **art. 90** protege o condutor: **não se aplicam as sanções** por inobservar a sinalização **insuficiente ou incorreta**. Quem **responde** por isso é o **órgão com circunscrição sobre a via**, que **responde pela falta, insuficiência ou incorreta colocação** (§ 1º). E o **CONTRAN** edita **normas complementares** sobre **interpretação, colocação e uso** (§ 2º). Cuidado: o **art. 90 vale para as sanções do CTB por inobservância da sinalização**, e não perdoa outra infração qualquer.",
+      "resumo": [
+        "Prevalência: agente de trânsito > semáforo > sinais (placas e marcas) > demais normas de trânsito.",
+        "Ordens do agente: prevalecem sobre normas de circulação e outros sinais.",
+        "Semáforo: prevalece sobre os demais sinais. Sinais: prevalecem sobre as demais normas de trânsito.",
+        "Sinalização insuficiente ou incorreta: não se aplicam as sanções por inobservância.",
+        "Órgão com circunscrição sobre a via: responsável pela implantação e responde pela falta, insuficiência ou incorreta colocação.",
+        "CONTRAN: normas complementares de interpretação, colocação e uso da sinalização."
+      ],
+      "macete": "A-S-S-N: AGENTE manda, SEMÁFORO vem depois, SINAIS (placa e marca) depois, NORMAS por último. Sinal torto, multa morta; e a conta é do ÓRGÃO.",
+      "pegadinhas": [
+        "Colocar o semáforo acima da ordem do agente.",
+        "Dizer que o sinal (placa) prevalece sobre o semáforo.",
+        "Dizer que as ordens do agente só prevalecem sobre as normas, e não sobre os sinais.",
+        "Trocar a responsabilidade pela sinalização: ela é do órgão com circunscrição sobre a via, e não do CONTRAN nem do condutor.",
+        "Dizer que, com sinalização insuficiente, o condutor é multado e só pode recorrer depois.",
+        "Dizer que o art. 90 dispensa qualquer infração: ele fala em sanções por inobservância da sinalização."
+      ],
+      "questoes": [
+        {
+          "id": "a7-p01",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "prova",
+            "texto": "PRF 2019 · Cebraspe",
+            "conferido": true
+          },
+          "enunciado": "A sinalização de trânsito segue uma ordem de prevalência: as ordens do agente de trânsito prevalecem sobre as normas de circulação e outros sinais; as indicações do semáforo sobre os demais sinais; e as indicações dos sinais sobre as demais normas de trânsito.",
+          "gabarito": "C",
+          "comentario": "Certo. A ordem de prevalência da sinalização é: 1º, as ordens do agente de trânsito, que prevalecem sobre as normas de circulação e outros sinais; 2º, as indicações do semáforo, sobre os demais sinais; 3º, as indicações dos sinais, sobre as demais normas de trânsito (art. 89). Decore a escada: agente, semáforo, sinais, normas.",
+          "dispositivo": "CTB, art. 89"
+        },
+        {
+          "id": "a7-p02",
+          "tipo": "me",
+          "fonte": {
+            "origem": "prova",
+            "texto": "Agente de Trânsito · Pref. de Olinda/PE 2006",
+            "conferido": true
+          },
+          "enunciado": "De acordo com o artigo 89 do Código de Trânsito Brasileiro, a sinalização de trânsito terá a seguinte ordem de prevalência:",
+          "opcoes": [
+            "indicações do semáforo, indicações dos sinais, ordens do agente de trânsito e demais normas de circulação e outros sinais.",
+            "ordens do agente de trânsito, indicações dos sinais, indicações do semáforo e demais normas de trânsito.",
+            "ordens do agente de trânsito, indicações do semáforo, indicações dos sinais e demais normas de trânsito.",
+            "indicações dos sinais, indicações do semáforo, ordens do agente de trânsito e demais normas de trânsito.",
+            "ordens do agente de trânsito, indicações do semáforo, demais normas de trânsito e indicações dos sinais."
+          ],
+          "gabarito": "C",
+          "comentario": "Alternativa C. A ordem do art. 89 é: ordens do agente de trânsito; indicações do semáforo; indicações dos sinais; demais normas de trânsito. As outras alternativas embaralham a escada: A coloca o semáforo acima do agente, B inverte semáforo e sinais, D põe os sinais no topo e E põe as demais normas antes dos sinais. Memorize: agente, semáforo, sinais, normas.",
+          "dispositivo": "CTB, art. 89"
+        },
+        {
+          "id": "a7-q25",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "As indicações do semáforo prevalecem sobre as ordens do agente de trânsito.",
+          "gabarito": "E",
+          "comentario": "É o contrário: as ordens do agente prevalecem sobre as normas de circulação e outros sinais, inclusive o semáforo.",
+          "dispositivo": "CTB, art. 89, I e II"
+        },
+        {
+          "id": "a7-q26",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "As indicações dos sinais prevalecem sobre as demais normas de trânsito.",
+          "gabarito": "C",
+          "comentario": "Certo. As indicações dos sinais prevalecem sobre as demais normas de trânsito (art. 89, III). Se uma placa regula de forma diferente da regra geral do Código, vale a placa. Na ordem do art. 89, o sinal fica abaixo do agente e do semáforo, mas acima das normas.",
+          "dispositivo": "CTB, art. 89, III"
+        },
+        {
+          "id": "a7-q27",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Em um cruzamento com semáforo em verde, o condutor deve obedecer à placa de regulamentação que indique o contrário, pois os sinais prevalecem sobre o semáforo.",
+          "gabarito": "E",
+          "comentario": "Pelo art. 89, II, as indicações do semáforo prevalecem sobre os demais sinais, como as placas.",
+          "dispositivo": "CTB, art. 89, II"
+        },
+        {
+          "id": "a7-q28",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Não serão aplicadas as sanções previstas no CTB por inobservância à sinalização quando esta for insuficiente ou incorreta.",
+          "gabarito": "C",
+          "comentario": "Certo. Não se aplicam as sanções do Código por inobservância à sinalização quando ela for insuficiente ou incorreta (art. 90, caput). O motorista não é punido por descumprir uma sinalização defeituosa: quem responde por ela é o órgão com circunscrição sobre a via (§ 1º).",
+          "dispositivo": "CTB, art. 90"
+        },
+        {
+          "id": "a7-q29",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O órgão ou entidade de trânsito com circunscrição sobre a via é responsável pela implantação da sinalização, respondendo pela sua falta, insuficiência ou incorreta colocação.",
+          "gabarito": "C",
+          "comentario": "Certo. O órgão ou entidade de trânsito com circunscrição sobre a via é o responsável pela implantação da sinalização e responde pela sua falta, insuficiência ou incorreta colocação (art. 90, § 1º). Isso explica o caput: se a sinalização falha, a responsabilidade é do órgão, e não do condutor.",
+          "dispositivo": "CTB, art. 90, § 1º"
+        },
+        {
+          "id": "a7-q30",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Cabe ao CONTRAN a responsabilidade pela implantação da sinalização em todas as vias do país, respondendo pela sua falta ou incorreta colocação.",
+          "gabarito": "E",
+          "comentario": "A implantação e a responsabilidade são do órgão ou entidade de trânsito com circunscrição sobre a via. O CONTRAN edita normas complementares (art. 90, § 2º).",
+          "dispositivo": "CTB, art. 90, §§ 1º e 2º"
+        },
+        {
+          "id": "a7-q31",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O CONTRAN editará normas complementares no que se refere à interpretação, colocação e uso da sinalização.",
+          "gabarito": "C",
+          "comentario": "Certo. O CONTRAN edita as normas complementares sobre a interpretação, a colocação e o uso da sinalização (art. 90, § 2º). Em engenharia de tráfego, o CONTRAN também estabelece as normas e regulamentos nacionais e os padrões para todos os órgãos do SNT (art. 91).",
+          "dispositivo": "CTB, art. 90, § 2º"
+        },
+        {
+          "id": "a7-p06",
+          "tipo": "me",
+          "fonte": {
+            "origem": "prova",
+            "texto": "Pref. de Camaragibe 2008 · IAUPE",
+            "conferido": true
+          },
+          "enunciado": "Em relação à ordem de prevalência da sinalização de trânsito, assinale a alternativa CORRETA.",
+          "opcoes": [
+            "As indicações do semáforo têm prioridade sobre as ordens do agente de trânsito.",
+            "As ordens do agente de trânsito têm prioridade sobre as normas de circulação e outros sinais.",
+            "As normas de circulação têm prioridade sobre as ordens do agente de trânsito.",
+            "As indicações dos sinais têm preferência sobre as indicações do semáforo.",
+            "Não existe ordem de preferência na sinalização de trânsito."
+          ],
+          "gabarito": "B",
+          "comentario": "Passo a passo: o art. 89 fixa a ordem de prevalência da sinalização: (1º) as ordens do agente de trânsito sobre as normas de circulação e outros sinais; (2º) as indicações do semáforo sobre os demais sinais; (3º) as indicações dos sinais sobre as demais normas de trânsito. A B reproduz o 1º nível. A A e a D invertem a ordem entre semáforo, sinais e agente. A C diz que as normas de circulação vencem o agente, o contrário da lei. A E é falsa: existe, sim, ordem de prevalência. Macete: gente (agente) > luz (semáforo) > placa (sinais) > regra geral.",
+          "dispositivo": "CTB, art. 89"
+        },
+        {
+          "id": "a7-p07",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "prova",
+            "texto": "TSE 2007 · Cespe",
+            "conferido": true
+          },
+          "enunciado": "Os diversos sinais de trânsito existentes obedecem a uma ordem de prevalência que todos os condutores devem respeitar. Quanto a essa ordem de prevalência, as indicações luminosas, como os semáforos, por exemplo, prevalecem sobre os demais sinais.",
+          "gabarito": "E",
+          "comentario": "Passo a passo: pelo art. 89, a ordem de prevalência é agente de trânsito, depois semáforo, depois os demais sinais e, por fim, as normas de circulação. O semáforo prevalece sobre os demais SINAIS, mas não sobre as ordens do agente. Como o item diz que as indicações luminosas prevalecem sobre os demais sinais sem ressalva, a banca considera ERRADO, porque o agente de trânsito está acima do semáforo. Pegadinha da banca: omitir quem está no topo da ordem.",
+          "dispositivo": "CTB, art. 89"
+        }
+      ]
+    },
+    {
+      "id": "a7-b6",
+      "titulo": "Engenharia de tráfego, obstáculos e obras na via (arts. 91 a 95)",
+      "incidencia": "media",
+      "lei": {
+        "artigo": "CTB, arts. 91 a 95",
+        "texto": "Art. 91. O CONTRAN estabelecerá as normas e regulamentos a serem adotados em todo o território nacional quando da implementação das soluções adotadas pela Engenharia de Tráfego, assim como padrões a serem praticados por todos os órgãos e entidades do Sistema Nacional de Trânsito.\n\nArt. 93. Nenhum projeto de edificação que possa transformar-se em pólo atrativo de trânsito poderá ser aprovado sem prévia anuência do órgão ou entidade com circunscrição sobre a via e sem que do projeto conste área para estacionamento e indicação das vias de acesso adequadas.\n\nArt. 94. Qualquer obstáculo à livre circulação e à segurança de veículos e pedestres, tanto na via quanto na calçada, caso não possa ser retirado, deve ser devida e imediatamente sinalizado.\n\nParágrafo único. É proibida a utilização das ondulações transversais e de sonorizadores como redutores de velocidade, salvo em casos especiais definidos pelo órgão ou entidade competente, nos padrões e critérios estabelecidos pelo CONTRAN.\n\nArt. 95. Nenhuma obra ou evento que possa perturbar ou interromper a livre circulação de veículos e pedestres, ou colocar em risco sua segurança, será iniciada sem permissão prévia do órgão ou entidade de trânsito com circunscrição sobre a via.\n\n§ 1º A obrigação de sinalizar é do responsável pela execução ou manutenção da obra ou do evento.\n\n§ 2º Salvo em casos de emergência, a autoridade de trânsito com circunscrição sobre a via avisará a comunidade, por intermédio dos meios de comunicação social, com quarenta e oito horas de antecedência, de qualquer interdição da via, indicando-se os caminhos alternativos a serem utilizados.\n\n§ 3º O descumprimento do disposto neste artigo será punido com multa de R$ 81,35 (oitenta e um reais e trinta e cinco centavos) a R$ 488,10 (quatrocentos e oitenta e oito reais e dez centavos), independentemente das cominações cíveis e penais cabíveis, além de multa diária no mesmo valor até a regularização da situação, a partir do prazo final concedido pela autoridade de trânsito, levando-se em consideração a dimensão da obra ou do evento e o prejuízo causado ao trânsito.\n\n§ 4º Ao servidor público responsável pela inobservância de qualquer das normas previstas neste e nos arts. 93 e 94, a autoridade de trânsito aplicará multa diária na base de cinqüenta por cento do dia de vencimento ou remuneração devida enquanto permanecer a irregularidade."
+      },
+      "explicacao": "Esse bloco fecha o **Capítulo VIII** e **liga com a sinalização** que você acabou de ver. **Art. 91:** o **CONTRAN** estabelece as **normas nacionais** para as soluções de **Engenharia de Tráfego** e os **padrões** que **todos os órgãos do SNT** devem seguir. **Art. 93:** nenhum projeto de edificação que possa virar **pólo atrativo de trânsito** (shopping, estádio, hipermercado) é aprovado **sem prévia anuência do órgão com circunscrição sobre a via** e **sem área de estacionamento e indicação das vias de acesso adequadas**. **Art. 94:** obstáculo **que não possa ser retirado** (na via **ou na calçada**) deve ser **devida e imediatamente sinalizado**. O **parágrafo único** é **detalhe de prova**: **ondulações transversais** (as lombadas) **e sonorizadores** **não podem ser usados como redutores de velocidade**, **salvo em casos especiais** definidos pelo órgão competente, **nos padrões do CONTRAN**. **Art. 95:** **obra ou evento** que possa perturbar a circulação **só começa com permissão prévia** do órgão com circunscrição. **Quem sinaliza** é **o responsável pela obra ou evento** (e **não** o órgão). **Aviso à comunidade:** **48 horas de antecedência**, pela imprensa, **salvo emergência**, **indicando os caminhos alternativos**. **Penalidade:** **multa de R$ 81,35 a R$ 488,10**, **mais multa diária** do mesmo valor até a regularização; e o **servidor público** responsável pela inobservância dos **arts. 93, 94 e 95** sofre **multa diária de 50% do dia de vencimento**. Lembrete da **Aula 5**: o **art. 95** está entre as infrações de **competência privativa dos órgãos municipais** (art. 24, § 4º), e os **órgãos rodoviários** também fiscalizam essa norma **em sua circunscrição** (art. 21, IX).",
+      "resumo": [
+        "CONTRAN: normas nacionais e padrões para a Engenharia de Tráfego, válidos para todos os órgãos do SNT.",
+        "Pólo atrativo de trânsito: projeto só é aprovado com anuência do órgão com circunscrição, área de estacionamento e vias de acesso adequadas.",
+        "Obstáculo que não possa ser retirado (via ou calçada): sinalização devida e imediata.",
+        "Ondulações transversais e sonorizadores como redutores de velocidade: proibidos, salvo casos especiais, nos padrões do CONTRAN.",
+        "Obra ou evento que perturbe a circulação: permissão prévia do órgão com circunscrição; sinalização por conta do responsável pela obra ou evento.",
+        "Interdição da via: aviso pela imprensa com 48 horas de antecedência, salvo emergência, com caminhos alternativos.",
+        "Descumprimento do art. 95: multa de R$ 81,35 a R$ 488,10, mais multa diária; servidor responsável: multa diária de 50% do dia de vencimento."
+      ],
+      "macete": "Obra sem licença: quem SINALIZA é quem FAZ a obra. Aviso de interdição: 48 HORAS. Lombada como redutor: PROIBIDA (só caso especial, no padrão do CONTRAN).",
+      "pegadinhas": [
+        "Dizer que a obrigação de sinalizar a obra é do órgão de trânsito (é do responsável pela obra ou evento).",
+        "Trocar as 48 horas por 24 ou 72 horas, ou dispensar o aviso mesmo fora de emergência.",
+        "Dizer que lombadas e sonorizadores podem ser usados livremente como redutores de velocidade.",
+        "Dizer que obra ou evento só precisa de comunicação posterior ao órgão (é permissão prévia).",
+        "Limitar o art. 94 aos obstáculos na pista (vale também para a calçada).",
+        "Atribuir ao CONTRAN a aprovação de cada projeto de edificação (é do órgão com circunscrição sobre a via)."
+      ],
+      "questoes": [
+        {
+          "id": "a7-p05",
+          "tipo": "me",
+          "fonte": {
+            "origem": "prova",
+            "texto": "PRF 2009 · Funrio",
+            "conferido": true
+          },
+          "enunciado": "O CONTRAN estabelecerá as normas e regulamentos a serem adotados em todo o território nacional quando da implementação das soluções adotadas pela Engenharia de Tráfego, assim como padrões a serem praticados por todos os órgãos e entidades do Sistema Nacional de Trânsito. É correto afirmar sobre engenharia de tráfego, operação, fiscalização e policiamento ostensivo de trânsito que",
+          "opcoes": [
+            "qualquer obstáculo à livre circulação e à segurança de veículos e pedestres, tanto na via quanto na calçada, caso não possa ser retirado, deve ser devida e imediatamente sinalizado, sendo proibida a utilização das ondulações transversais e de sonorizadores como redutores de velocidade, independente de casos especiais definidos pelo órgão ou entidade competente, nos padrões e critérios estabelecidos pelo DETRAN.",
+            "nenhuma obra ou evento que possa perturbar ou interromper a livre circulação de veículos e pedestres, ou colocar em risco sua segurança, será iniciada sem permissão prévia do órgão ou entidade de trânsito com circunscrição sobre a via, salvo se autorizada por decreto do poder executivo da localidade.",
+            "a obrigação de sinalizar é do responsável pela execução ou manutenção da obra ou do evento, juntamente com a policia militar e a guarda municipal.",
+            "nenhum projeto de edificação que possa transformar-se em polo atrativo de trânsito poderá ser aprovado sem prévia anuência do órgão ou entidade com circunscrição sobre a via e sem que do projeto conste área para estacionamento e indicação das vias de acesso adequadas.",
+            "obrigatoriamente a autoridade de trânsito com circunscrição sobre a via avisará a comunidade, por intermédio dos meios de comunicação social, sempre com quarenta e oito horas de antecedência, de qualquer interdição da via, indicando-se os caminhos alternativos a serem utilizados."
+          ],
+          "gabarito": "D",
+          "comentario": "Nenhum projeto de edificação que possa virar polo atrativo de trânsito é aprovado sem anuência prévia do órgão com circunscrição sobre a via e sem área de estacionamento e indicação das vias de acesso. As outras erram: ondulações e sonorizadores são proibidos como redutores de velocidade, salvo casos especiais definidos pelo órgão competente nos padrões do CONTRAN (art. 94); obra ou evento exige permissão prévia, e quem sinaliza é o responsável por ele (art. 95, caput e § 1º); e o aviso de 48 horas à comunidade vale \"salvo em casos de emergência\" (art. 95, § 2º).",
+          "dispositivo": "CTB, arts. 93 a 95"
+        },
+        {
+          "id": "a7-p04",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "prova",
+            "texto": "PRF 2013 · Cespe",
+            "conferido": true
+          },
+          "enunciado": "Se, durante a execução de obra ao longo de uma rodovia federal, a empresa responsável pela obra interromper a circulação de veículos e a movimentação de cargas em uma das faixas de rolamento sem a prévia permissão do órgão de trânsito competente, a PRF deverá interditar a obra e aplicar as penalidades civis e multas decorrentes da infração cometida pela empresa.",
+          "gabarito": "E",
+          "comentario": "Obra que perturbe a circulação exige permissão prévia da autoridade de trânsito (art. 95). O descumprimento é punido com multa e mais multa diária, sem prejuízo das cominações cíveis e penais. O CTB não manda a PRF \"interditar a obra\" nem aplicar \"penalidades civis\".",
+          "dispositivo": "CTB, art. 95, caput e §§ 1º a 3º"
+        },
+        {
+          "id": "a7-p03",
+          "tipo": "me",
+          "fonte": {
+            "origem": "prova",
+            "texto": "Agente de Fiscalização de Trânsito · Pref. de Louveira/SP 2007 · Vunesp",
+            "conferido": true
+          },
+          "enunciado": "Qualquer obstáculo à livre circulação e à segurança de veículos e pedestres, tanto na via quanto na calçada, que não possa ser retirado, deve ser imediatamente",
+          "opcoes": [
+            "explodido.",
+            "implodido.",
+            "ignorado.",
+            "sinalizado.",
+            "camuflado."
+          ],
+          "gabarito": "D",
+          "comentario": "Alternativa D. O obstáculo à livre circulação e à segurança de veículos e pedestres, na via ou na calçada, que não puder ser retirado, deve ser devida e imediatamente sinalizado (art. 94). As duas palavras que importam são “devida” e “imediatamente”. O parágrafo único completa: ondulações transversais e sonorizadores não podem ser usados como redutores de velocidade, salvo casos especiais definidos pelo órgão competente, nos padrões e critérios do CONTRAN.",
+          "dispositivo": "CTB, art. 94"
+        },
+        {
+          "id": "a7-q32",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O CONTRAN estabelecerá as normas e regulamentos a serem adotados em todo o território nacional quando da implementação das soluções adotadas pela Engenharia de Tráfego, assim como padrões a serem praticados por todos os órgãos e entidades do SNT.",
+          "gabarito": "C",
+          "comentario": "Certo. O CONTRAN estabelece as normas e regulamentos a serem adotados em todo o território nacional na implementação das soluções de Engenharia de Tráfego, e os padrões a serem seguidos por todos os órgãos e entidades do SNT (art. 91). A ideia-chave é a padronização nacional: quem define é o CONTRAN, e todos os órgãos seguem.",
+          "dispositivo": "CTB, art. 91"
+        },
+        {
+          "id": "a7-q33",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Nenhum projeto de edificação que possa transformar-se em pólo atrativo de trânsito poderá ser aprovado sem prévia anuência do órgão ou entidade com circunscrição sobre a via e sem que do projeto conste área para estacionamento e indicação das vias de acesso adequadas.",
+          "gabarito": "C",
+          "comentario": "Certo. Nenhum projeto de edificação que possa se transformar em polo atrativo de trânsito pode ser aprovado sem a prévia anuência do órgão com circunscrição sobre a via e sem que o projeto traga área para estacionamento e indicação das vias de acesso adequadas (art. 93). São duas exigências ao mesmo tempo: anuência prévia do órgão e área de estacionamento com vias de acesso no projeto.",
+          "dispositivo": "CTB, art. 93"
+        },
+        {
+          "id": "a7-q34",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "A obrigação de sinalizar o obstáculo que não possa ser retirado da via alcança apenas os obstáculos na pista de rolamento, não os existentes na calçada.",
+          "gabarito": "E",
+          "comentario": "O art. 94 abrange os obstáculos “tanto na via quanto na calçada”.",
+          "dispositivo": "CTB, art. 94"
+        },
+        {
+          "id": "a7-q35",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "É permitida a utilização das ondulações transversais e de sonorizadores como redutores de velocidade em qualquer via, a critério do órgão local.",
+          "gabarito": "E",
+          "comentario": "O parágrafo único do art. 94 proíbe, salvo em casos especiais definidos pelo órgão ou entidade competente, nos padrões e critérios do CONTRAN.",
+          "dispositivo": "CTB, art. 94, parágrafo único"
+        },
+        {
+          "id": "a7-q36",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Nenhuma obra ou evento que possa perturbar ou interromper a livre circulação de veículos e pedestres, ou colocar em risco sua segurança, será iniciada sem permissão prévia do órgão ou entidade de trânsito com circunscrição sobre a via.",
+          "gabarito": "C",
+          "comentario": "Certo. Nenhuma obra ou evento que possa perturbar ou interromper a livre circulação de veículos e pedestres, ou pôr em risco a segurança deles, pode começar sem permissão prévia do órgão com circunscrição sobre a via (art. 95, caput). A obrigação de sinalizar é do responsável pela execução ou manutenção da obra ou do evento (§ 1º).",
+          "dispositivo": "CTB, art. 95"
+        },
+        {
+          "id": "a7-q37",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "A obrigação de sinalizar uma obra na via é do órgão de trânsito com circunscrição sobre a via.",
+          "gabarito": "E",
+          "comentario": "O art. 95, § 1º, atribui a obrigação ao responsável pela execução ou manutenção da obra ou do evento.",
+          "dispositivo": "CTB, art. 95, § 1º"
+        },
+        {
+          "id": "a7-q38",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Salvo em casos de emergência, a autoridade de trânsito avisará a comunidade, por meios de comunicação social, com quarenta e oito horas de antecedência, de qualquer interdição da via, indicando os caminhos alternativos.",
+          "gabarito": "C",
+          "comentario": "Certo. Salvo emergência, a autoridade de trânsito com circunscrição sobre a via avisa a comunidade, pelos meios de comunicação social, com 48 horas de antecedência, de qualquer interdição da via, indicando os caminhos alternativos (art. 95, § 2º). Os pontos cobrados são as 48 horas, o aviso pelos meios de comunicação social e a indicação de caminhos alternativos.",
+          "dispositivo": "CTB, art. 95, § 2º"
+        },
+        {
+          "id": "a7-q39",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O aviso à comunidade sobre a interdição de uma via deve ser feito com 72 horas de antecedência, mesmo em casos de emergência.",
+          "gabarito": "E",
+          "comentario": "O prazo é de 48 horas, e a regra não se aplica em casos de emergência.",
+          "dispositivo": "CTB, art. 95, § 2º"
+        },
+        {
+          "id": "a7-q40",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O descumprimento das regras do art. 95 será punido com multa de R$ 81,35 a R$ 488,10, independentemente das cominações cíveis e penais, além de multa diária no mesmo valor até a regularização da situação.",
+          "gabarito": "C",
+          "comentario": "Certo. O descumprimento do art. 95 é punido com multa de R$ 81,35 a R$ 488,10, sem prejuízo das cominações cíveis e penais, e com multa diária no mesmo valor até a regularização, a partir do prazo final concedido pela autoridade (art. 95, § 3º). O valor leva em conta a dimensão da obra ou do evento e o prejuízo ao trânsito. Para o servidor público responsável pela irregularidade, a multa diária é de 50% do dia de vencimento ou remuneração (§ 4º).",
+          "dispositivo": "CTB, art. 95, § 3º"
+        },
+        {
+          "id": "a7-q41",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Compete aos órgãos e entidades executivos de trânsito dos Estados, no âmbito de sua circunscrição, fiscalizar o cumprimento da norma do art. 95 do CTB, aplicando as penalidades e arrecadando as multas nele previstas.",
+          "gabarito": "E",
+          "comentario": "Errado. O item trocou “dos Municípios” por “dos Estados”; o correto é “dos Municípios”. (CTB, art. 24, IX e § 4º, e art. 95).",
+          "dispositivo": "CTB, art. 24, IX e § 4º, e art. 95"
+        },
+        {
+          "id": "a7-q51",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Salvo em casos de emergência, a autoridade de trânsito com circunscrição sobre a via avisará a comunidade, por intermédio dos meios de comunicação social, com 24 horas de antecedência, de qualquer interdição da via, indicando-se os caminhos alternativos a serem utilizados.",
+          "gabarito": "E",
+          "comentario": "Passo a passo: o art. 95, § 2º, manda a autoridade de trânsito com circunscrição sobre a via avisar a comunidade, pelos meios de comunicação social, com 48 horas de antecedência, de qualquer interdição da via (salvo emergência), indicando caminhos alternativos. O item diz 24 horas. ERRADO. Pegadinha da banca: trocar o prazo.",
+          "dispositivo": "CTB, art. 95, § 2º"
+        },
+        {
+          "id": "a7-q53",
+          "tipo": "me",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Quando se tratar de obra ou evento que possa perturbar ou interromper a livre circulação de veículos e pedestres, ou colocar em risco sua segurança, essa obra ou evento não poderá ser iniciado sem autorização prévia",
+          "opcoes": [
+            "do órgão ou entidade de trânsito com circunscrição sobre a via.",
+            "do Departamento Estadual de Trânsito.",
+            "do conselho de moradores da região.",
+            "da Consultoria Federal de Recursos.",
+            "da Junta Administrativa de Recursos."
+          ],
+          "gabarito": "A",
+          "comentario": "Passo a passo: o art. 95 diz que nenhuma obra ou evento que possa perturbar ou interromper a livre circulação de veículos e pedestres, ou colocar em risco sua segurança, será iniciada sem permissão prévia do órgão ou entidade de trânsito com circunscrição sobre a via. Resposta A. Quem sinaliza a obra ou o evento é o responsável pela execução ou manutenção (art. 95, § 1º). DETRAN, conselho de moradores, Consultoria e Junta Administrativa não aparecem no texto da lei.",
+          "dispositivo": "CTB, art. 95"
+        }
+      ]
+    }
+  ]
+}

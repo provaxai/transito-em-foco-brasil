@@ -1,0 +1,27 @@
+{
+  "titulo": "Prova X · Aula 7 · Sinalização de trânsito",
+  "modelo": "eleven_v4",
+  "vozes": {
+    "ana": "4NRXT5DGqWzIcL6iVqtF",
+    "pedro": "3ULAAai0IVN00DTWA6vF"
+  },
+  "falas": [
+    { "voz": "ana", "texto": "Bem-vindo ao Prova X. Hoje é a Aula 7: sinalização de trânsito, nos artigos oitenta a noventa e cinco do Código. A banca cobra muito a ordem de prevalência, então fique atento." },
+    { "voz": "pedro", "texto": "Começando pelo artigo oitenta. Só vale a sinalização prevista no Código e na legislação complementar. Qualquer outra é vedada. Ela se destina a condutores e a pedestres, e deve ser perfeitamente visível e legível, de dia e de noite, em distância compatível com a segurança, conforme o Contran." },
+    { "voz": "ana", "texto": "Só tem uma brecha: o órgão máximo executivo de trânsito da União pode autorizar uso experimental, por período prefixado. Nas vias internas de condomínios e nos estacionamentos de estabelecimentos privados de uso coletivo, quem instala a sinalização é o proprietário. O macete: sinalização inventada é proibida, e em área privada o dono sinaliza." },
+    { "voz": "pedro", "texto": "Agora o que é proibido nos artigos oitenta e um a oitenta e quatro. Não se pode colocar luzes, publicidade, inscrições, vegetação e mobiliário que gerem confusão, interfiram na visibilidade ou comprometam a segurança, nas vias públicas e também nos imóveis. Proibida também qualquer publicidade, inscrição ou símbolo sobre a sinalização e seus suportes." },
+    { "voz": "ana", "texto": "Publicidade ao longo das vias depende de prévia aprovação do órgão com circunscrição. E esse órgão pode retirar, ou determinar a imediata retirada, do que prejudique a sinalização, com ônus para quem colocou. A pegadinha: o custo da retirada não é do órgão de trânsito." },
+    { "voz": "pedro", "texto": "Passando para a travessia de pedestres: é indicada por faixas pintadas ou demarcadas no leito da via. Postos, oficinas, estacionamentos e garagens de uso coletivo precisam ter entradas e saídas identificadas, na forma do Contran. E as vagas especiais têm duas placas: a de destinação e a com os dados da infração por estacionamento indevido." },
+    { "voz": "ana", "texto": "Agora a classificação, no artigo oitenta e sete. São seis tipos de sinais: verticais, horizontais, dispositivos de sinalização auxiliar, luminosos, sonoros, e gestos do agente de trânsito e do condutor. O macete: VHALSG. Não inclua gestos de pedestres." },
+    { "voz": "pedro", "texto": "Pelo artigo oitenta e oito, a via pavimentada nova, ou reaberta após obra ou manutenção, só pode ser entregue ou reaberta se estiver sinalizada, vertical e horizontalmente. Vias ou trechos em obras precisam de sinalização específica e adequada." },
+    { "voz": "ana", "texto": "O apito do agente também é cobrado. Um silvo breve significa siga. Dois silvos breves, pare. Um silvo longo, diminuir a marcha. E o apito só vale junto com os gestos do agente." },
+    { "voz": "pedro", "texto": "Agora a ordem de prevalência, nos artigos oitenta e nove e noventa. Primeiro, o agente de trânsito. Depois, o semáforo. Depois, os sinais, ou seja, placas e marcas. E por último, as demais normas de trânsito. O macete: agente, semáforo, sinais, normas." },
+    { "voz": "ana", "texto": "As ordens do agente prevalecem sobre as normas de circulação e sobre os outros sinais. O semáforo prevalece sobre os demais sinais. E os sinais prevalecem sobre as demais normas de trânsito. A pegadinha é colocar o semáforo acima da ordem do agente." },
+    { "voz": "pedro", "texto": "E uma regra importante do artigo noventa: se a sinalização for insuficiente ou incorreta, não se aplicam as sanções por inobservância. O órgão com circunscrição sobre a via é o responsável pela implantação, e responde pela falta, pela insuficiência ou pela incorreta colocação. Sinal torto, multa morta, e a conta é do órgão." },
+    { "voz": "ana", "texto": "O Contran edita as normas complementares de interpretação, colocação e uso da sinalização, e as normas nacionais e padrões da Engenharia de Tráfego, válidos para todos os órgãos do sistema. Quem aprova cada projeto de edificação não é o Contran, é o órgão com circunscrição." },
+    { "voz": "pedro", "texto": "Sobre polos atrativos de trânsito: o projeto só é aprovado com anuência do órgão com circunscrição, com área de estacionamento e vias de acesso adequadas. Obstáculo que não possa ser retirado, na via ou na calçada, exige sinalização devida e imediata." },
+    { "voz": "ana", "texto": "Ondulações transversais e sonorizadores como redutores de velocidade são proibidos, salvo casos especiais, nos padrões do Contran. Obra ou evento que perturbe a circulação exige permissão prévia do órgão com circunscrição, e a sinalização é por conta do responsável pela obra ou evento. Não do órgão de trânsito." },
+    { "voz": "pedro", "texto": "E a interdição da via exige aviso pela imprensa com quarenta e oito horas de antecedência, salvo emergência, com indicação de caminhos alternativos. O macete: obra sem licença, quem sinaliza é quem faz a obra, e o aviso de interdição é de quarenta e oito horas." },
+    { "voz": "ana", "texto": "Para fechar: só vale sinal oficial, seis tipos de sinais, agente, semáforo, sinais e normas nessa ordem, e sinalização incorreta afasta a sanção. Faça os exercícios e revise a ordem de prevalência. Bons estudos." }
+  ]
+}

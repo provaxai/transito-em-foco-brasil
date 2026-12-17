@@ -1,0 +1,1981 @@
+{
+  "id": "aula-50",
+  "numero": 50,
+  "titulo": "MBFT 2022 (Parte Geral): como autuar e aplicar medidas administrativas",
+  "resumoAula": "A Parte Geral do Manual Brasileiro de Fiscalização de Trânsito (MBFT/2022): como o manual é organizado, quem é agente da autoridade de trânsito, pontos e responsabilidade pela infração, regras de autuação (flagrante, AIT, infrações concorrentes, concomitantes, continuadas e sucessivas, combinação de veículos) e medidas administrativas (retenção, remoção, recolhimento de documentos, transbordo, animais), habilitação e disposições finais.",
+  "edital": "O Manual Brasileiro de Fiscalização de Trânsito consta do edital (Res. 561/2015, exceto as fichas). A Res. CONTRAN 985/2022 (lida; DOU de 26/12/2022, em vigor em 2/1/2023) aprova o MBFT e revoga a Res. 925/2022; o índice de resoluções do CONTRAN a apresenta como sucessora da Res. 561/2015 (essa cadeia de sucessão vem do índice, não conferi cada resolução intermediária). O texto lido é a PARTE GERAL do arquivo \"MBFT/2022\" (31 páginas), obtida no site oficial do governo federal (gov.br). O edital PRF/Cebraspe nº 1/2021 cita a Res. CONTRAN 561/2015 \"exceto as fichas\", ou seja, as fichas de fiscalização de cada infração NÃO são cobradas; por isso esta aula traz só a Parte Geral e não há aulas de fichas no curso. Não verifiquei se existe versão do MBFT posterior a 2022 que tenha alterado a Parte Geral. As referências do manual a artigos do CTB e à Lei 13.022/2014 foram mantidas como estão no texto do manual. O MBFT diz de si mesmo que tem efeito vinculante para o SNT, mas é norma infralegal: em caso de conflito, prevalece a lei. O edital cita a versão de 2015 (Res. 561/2015); a aula usa o texto de 2022 (Res. 985/2022, que a sucedeu segundo o índice), e a Parte Geral pode ter diferenças em relação à de 2015.",
+  "tempoEstimadoMin": 60,
+  "radar": {
+    "baseadoEm": "Texto da Parte Geral do MBFT/2022 (itens 1.2 e 4 a 10). Todas as questões são inéditas.",
+    "peso": "Aula de peso 3. Pegam: quem é agente da autoridade, pontos por gravidade e infrações sem pontos, responsabilidade de embarcador e transportador, flagrante, os quatro tipos de infrações simultâneas, regras de autuação de combinação de veículos, prazos da retenção (30 dias) e da remoção (15 dias), início da operação de remoção e recolhimento de documentos.",
+    "pegadinhas": [
+      "Mera portaria não basta para ser agente; PM só com convênio.",
+      "Concorrentes: um AIT; concomitantes e sucessivas: um para cada; continuadas: um só (a abordagem faz cessar).",
+      "Estacionamento e movimento não se autuam juntos; verbos conduzir, dirigir, transitar e circular exigem movimento.",
+      "Combinação: circulação, tratora; condições da unidade, cada unidade; estacionamento, placa da tratora.",
+      "Retenção até 30 dias; remoção até 15 dias; remoção não se aplica se o habilitado retira o veículo antes do início do guinchamento.",
+      "Falta de registro da medida administrativa no AIT não invalida a autuação."
+    ]
+  },
+  "blocos": [
+    {
+      "id": "a50-b1",
+      "titulo": "Como o MBFT é organizado, agente da autoridade de trânsito, infração, pontos e responsabilidade (itens 1 a 6)",
+      "incidencia": "alta",
+      "lei": {
+        "artigo": "MBFT/2022, Parte Geral, itens 1.2, 4, 5 e 6",
+        "texto": "1.2. O MBFT contempla os procedimentos gerais a serem observados pelas autoridades de trânsito, seus agentes e órgãos de julgamento de 1ª e 2ª instâncias. Está estruturado em fichas de fiscalização, classificadas por código de enquadramento da infração e seu respectivo desdobramento. A interpretação das normas contidas no MBFT, bem como dos conceitos e definições, representa a posição oficial sobre a aplicação da legislação de trânsito tanto por parte da Senatran, quanto pelo Contran, tendo efeitos vinculantes para todos os órgãos do SNT. O Manual está dividido em duas partes: a) a Parte Geral, onde são apresentadas normas, conceitos e definições que são aplicáveis a todo o conjunto normativo; e b) as fichas de fiscalização de cada uma das infrações de trânsito.\n\nAs fichas são compostas dos campos: Tipificação Resumida; Código do Enquadramento; Amparo Legal; Tipificação do Enquadramento; Gravidade; Penalidade; Medida Administrativa; Infrator; Competência; Pontuação; Constatação da Infração (se a abordagem é ou não necessária); Pode Configurar Crime de Trânsito (limitando-se aos tipos penais do Capítulo XIX do CTB); Quando Autuar; Quando NÃO Autuar; Definições e Procedimentos; Exemplos do Campo de Observações do AIT (de forma meramente exemplificativa e não obrigatória); e Informações Complementares.\n\n4. AGENTE DA AUTORIDADE DE TRÂNSITO. O agente da autoridade de trânsito, competente para realizar a fiscalização, deve se enquadrar em uma das seguintes categorias, com atuação isolada ou cumulativa, não bastando mera designação mediante portaria ou outro ato administrativo: I - agentes de trânsito dos órgãos ou entidades executivos de trânsito ou rodoviário; II - policiais rodoviários federais; III - policiais militares do serviço ativo, quando firmado convênio para esta finalidade, de acordo com o inciso III do art. 23 do CTB; IV - guardas municipais, na conformidade do inciso VI do art. 5º da Lei nº 13.022/2014; e V - agentes dos órgãos policiais da Câmara dos Deputados e do Senado Federal, quando firmado convênio com o órgão ou entidade de trânsito com circunscrição sobre a via, de acordo com o art. 25-A do CTB. Para que possa exercer suas atribuições, o agente deverá estar devidamente uniformizado, conforme padrão da instituição, e no regular exercício de suas funções. Todo veículo utilizado na fiscalização de trânsito deverá estar caracterizado na forma definida pelo órgão ou entidade. O agente, ao constatar o cometimento da infração, lavrará o respectivo auto e adotará as medidas administrativas e penais cabíveis. O agente deve priorizar suas ações no sentido de coibir a prática das infrações de trânsito, devendo tratar a todos com urbanidade e respeito, sem, contudo, omitir-se das providências que a lei lhe determina.\n\n5. INFRAÇÃO DE TRÂNSITO. Constitui infração de trânsito a inobservância a qualquer preceito do CTB ou da legislação complementar. O infrator está sujeito às penalidades e medidas administrativas previstas no CTB. As infrações classificam-se, de acordo com sua gravidade, em quatro categorias, computados os seguintes pontos: I - gravíssima, 7 pontos; II - grave, 5 pontos; III - média, 4 pontos; IV - leve, 3 pontos. Não serão computados os pontos nas infrações: a) praticadas por passageiros usuários do serviço de transporte rodoviário de passageiros em viagens de longa distância transitando em rodovias com a utilização de ônibus, em linhas regulares intermunicipais, interestaduais, internacionais e aquelas em viagem de longa distância por fretamento e turismo ou de qualquer modalidade, excluídas as situações regulamentadas pelo Contran quanto ao uso do cinto de segurança (art. 65 do CTB); b) previstas no art. 162, inciso I, 221, nos incisos VII e XXI do art. 230 e nos arts. 232, 233, 233-A, 240 e 241 do CTB; c) puníveis de forma específica com suspensão do direito de dirigir; e d) relacionadas à pessoa física ou jurídica, expressamente mencionada no CTB.\n\n6. RESPONSABILIDADE PELA INFRAÇÃO. As penalidades serão impostas ao condutor, ao proprietário do veículo, ao embarcador e ao transportador, salvo os casos de descumprimento de obrigações e deveres impostos a pessoas físicas ou jurídicas expressamente mencionadas no CTB. 6.1. Proprietário: caberá sempre a responsabilidade pela infração referente à prévia regularização e preenchimento das formalidades e condições exigidas para o trânsito do veículo na via terrestre, conservação e inalterabilidade de suas características, componentes, agregados, habilitação legal e compatível de seus condutores, quando esta for exigida, e outras disposições que deva observar. 6.2. Condutor: caberá a responsabilidade pelas infrações decorrentes de atos praticados na direção do veículo. 6.3. Embarcador: é responsável pela infração relativa ao transporte de carga com excesso de peso nos eixos ou no peso bruto total, quando simultaneamente for o único remetente da carga e o peso declarado na nota fiscal, fatura ou manifesto for inferior àquele aferido. 6.4. Transportador: é o responsável pela infração relativa ao transporte de carga com excesso de peso nos eixos ou quando a carga proveniente de mais de um embarcador ultrapassar o peso bruto total.\n\n6.5. Responsabilidade solidária. I. Aos proprietários e condutores de veículos serão impostas concomitantemente as penalidades, toda vez que houver responsabilidade solidária em infração dos preceitos que lhes couber observar, respondendo cada um de per si pela falta em comum que lhes for atribuída. II. O transportador e o embarcador são solidariamente responsáveis pela infração relativa ao excesso de peso bruto total, se o peso declarado na nota fiscal, fatura ou manifesto for superior ao limite legal. III. Pessoa física ou jurídica expressamente mencionada no CTB: é responsável por infração de trânsito, não vinculada a veículo ou à sua condução, expressamente mencionada no CTB, devendo ser atendida a regulamentação específica para a lavratura de AIT e consequente sanção."
+      },
+      "explicacao": "**Situação do edital:** o MBFT consta do edital e a Res. CONTRAN 561/2015 foi sucedida pela **Res. 985/2022**, que o aprova (conforme o índice do CONTRAN). **O texto lido é a PARTE GERAL do \"MBFT/2022\" (31 páginas, obtida no site oficial do governo federal (gov.br)); as fichas de cada infração (centenas de arquivos) NÃO foram lidas nesta aula.** O manual é norma de ORIENTAÇÃO da fiscalização: segundo ele próprio, tem EFEITO VINCULANTE para os órgãos do SNT, mas **o CTB prevalece sobre ele**.\n\n**ESTRUTURA:** **DUAS PARTES: (a) PARTE GERAL (normas, conceitos e definições para todo o conjunto) e (b) FICHAS DE FISCALIZAÇÃO, uma para cada infração, organizadas por CÓDIGO DE ENQUADRAMENTO e DESDOBRAMENTO.** **A interpretação do MBFT é a POSIÇÃO OFICIAL da SENATRAN e do CONTRAN, com EFEITO VINCULANTE para todos os órgãos do SNT.**\n\n**CAMPOS DA FICHA:** **tipificação resumida; código; AMPARO LEGAL; tipificação do enquadramento; GRAVIDADE; PENALIDADE; MEDIDA ADMINISTRATIVA; INFRATOR; COMPETÊNCIA; PONTUAÇÃO; CONSTATAÇÃO DA INFRAÇÃO (precisa de abordagem ou não); PODE CONFIGURAR CRIME (só os tipos do Capítulo XIX do CTB); QUANDO AUTUAR; QUANDO NÃO AUTUAR; DEFINIÇÕES E PROCEDIMENTOS; EXEMPLOS DO CAMPO OBSERVAÇÕES (meramente exemplificativos e NÃO obrigatórios); INFORMAÇÕES COMPLEMENTARES.**\n\n**AGENTE DA AUTORIDADE (item 4):** **CINCO categorias, isoladas ou cumuladas; NÃO BASTA mera designação por portaria ou outro ato:** **I agentes de trânsito dos órgãos executivos de trânsito ou rodoviário; II POLICIAIS RODOVIÁRIOS FEDERAIS; III POLICIAIS MILITARES do serviço ativo, SÓ COM CONVÊNIO (CTB, art. 23, III); IV GUARDAS MUNICIPAIS (Lei 13.022/2014, art. 5º, VI); V agentes dos órgãos policiais da CÂMARA e do SENADO, com convênio (CTB, art. 25-A).** **Deve estar UNIFORMIZADO e no REGULAR EXERCÍCIO; o veículo da fiscalização deve ser CARACTERIZADO.** **Ao constatar, LAVRA o auto e adota as medidas administrativas e penais cabíveis; prioriza COIBIR, trata todos com URBANIDADE e RESPEITO, SEM omitir-se das providências legais.**\n\n**INFRAÇÃO E PONTOS (item 5):** **infração = INOBSERVÂNCIA a qualquer preceito do CTB ou da legislação complementar.** **PONTOS: GRAVÍSSIMA 7, GRAVE 5, MÉDIA 4, LEVE 3.** **NÃO SE COMPUTAM PONTOS nas infrações: (a) de PASSAGEIROS em ônibus de transporte rodoviário de longa distância (exceto cinto, nas situações regulamentadas, art. 65); (b) dos arts. 162, I; 221; 230, VII e XXI; 232; 233; 233-A; 240 e 241; (c) punidas especificamente com SUSPENSÃO do direito de dirigir; (d) ligadas a pessoa física ou jurídica expressamente mencionada no CTB.**\n\n**RESPONSABILIDADE (item 6):** **penalidades vão ao CONDUTOR, PROPRIETÁRIO, EMBARCADOR e TRANSPORTADOR.** **PROPRIETÁRIO: SEMPRE responde pela regularização prévia, conservação e inalterabilidade do veículo e pela habilitação legal e compatível dos condutores.** **CONDUTOR: atos praticados NA DIREÇÃO.** **EMBARCADOR: excesso de peso nos EIXOS ou no PBT quando for o ÚNICO REMETENTE e o peso DECLARADO na nota for INFERIOR ao aferido.** **TRANSPORTADOR: excesso nos EIXOS ou quando a carga de MAIS DE UM embarcador passar do PBT.** **SOLIDÁRIOS: proprietário e condutor, cada um por si; transportador e embarcador, no excesso de PBT se o peso DECLARADO for SUPERIOR ao limite legal.**",
+      "resumo": [
+        "O MBFT tem Parte Geral e fichas de fiscalização por código de enquadramento; sua interpretação é a posição oficial da Senatran e do Contran, com efeito vinculante para o SNT.",
+        "A ficha traz amparo legal, gravidade, penalidade, medida administrativa, infrator, competência, pontuação, necessidade de abordagem, crime possível, quando autuar e quando não autuar.",
+        "Os exemplos do campo Observações do AIT são só exemplificativos e não obrigatórios.",
+        "Agente da autoridade: agentes de trânsito, policiais rodoviários federais, policiais militares (com convênio), guardas municipais e agentes das polícias legislativas (com convênio); mera portaria não basta.",
+        "O agente deve estar uniformizado, em regular exercício, em veículo caracterizado, tratando todos com urbanidade, sem omitir providências legais.",
+        "Pontos: gravíssima 7, grave 5, média 4, leve 3; há infrações em que os pontos não são computados.",
+        "Proprietário responde pela regularização do veículo e pela habilitação dos condutores; condutor, pelos atos na direção.",
+        "Embarcador e transportador respondem pelo excesso de peso conforme o caso, e são solidários no excesso de PBT quando o peso declarado é superior ao limite legal."
+      ],
+      "macete": "MBFT = Parte Geral + FICHAS. Efeito VINCULANTE (Senatran/Contran). Observações do AIT = exemplos NÃO obrigatórios. Agente: trânsito · PRF · PM (convênio) · Guarda · Câmara/Senado (convênio) — portaria NÃO basta. Pontos 7-5-4-3. Embarcador: único remetente + peso declarado MENOR. Transportador: eixos + vários embarcadores. Solidários no PBT: declarado SUPERIOR ao limite.",
+      "pegadinhas": [
+        "Dizer que a mera designação por portaria basta para ser agente da autoridade de trânsito (não basta).",
+        "Dizer que policial militar fiscaliza trânsito sem convênio (só do serviço ativo, com convênio).",
+        "Dizer que os exemplos do campo Observações são obrigatórios (são meramente exemplificativos e não obrigatórios).",
+        "Dizer que infração de natureza média vale 5 pontos (média é 4; 5 é a grave).",
+        "Dizer que o embarcador responde pelo excesso nos eixos (o excesso nos eixos é do transportador).",
+        "Dizer que embarcador e transportador são solidários quando o peso declarado é inferior ao aferido (a solidariedade no PBT é quando o declarado supera o limite legal).",
+        "Dizer que a ficha do MBFT lista qualquer crime (só os tipos penais do Capítulo XIX do CTB).",
+        "Dizer que o MBFT prevalece sobre o CTB (a lei prevalece)."
+      ],
+      "questoes": [
+        {
+          "id": "a50-q001",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O MBFT está dividido em Parte Geral e fichas de fiscalização de cada infração de trânsito.",
+          "gabarito": "C",
+          "comentario": "Certo. O item 1.2 do MBFT diz que o manual se divide em duas partes: a Parte Geral, com normas, conceitos e definições, e as fichas de fiscalização de cada infração.",
+          "dispositivo": "MBFT/2022, Parte Geral, item 1.2"
+        },
+        {
+          "id": "a50-q002",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "As fichas de fiscalização do MBFT são classificadas por código de enquadramento da infração e seu respectivo desdobramento.",
+          "gabarito": "C",
+          "comentario": "Certo. Item 1.2: as fichas são organizadas por código de enquadramento da infração e seu respectivo desdobramento. É por esse código que o agente encontra a ficha certa.",
+          "dispositivo": "MBFT/2022, Parte Geral, item 1.2"
+        },
+        {
+          "id": "a50-q003",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Segundo o MBFT, a interpretação das normas, conceitos e definições nele contidos representa a posição oficial da Senatran e do Contran, com efeitos vinculantes para todos os órgãos do SNT.",
+          "gabarito": "C",
+          "comentario": "Certo. Item 1.2: a interpretação do MBFT é a posição oficial da Senatran e do Contran e tem efeito vinculante para todos os órgãos do SNT. Nenhum órgão pode adotar entendimento diferente.",
+          "dispositivo": "MBFT/2022, Parte Geral, item 1.2"
+        },
+        {
+          "id": "a50-q004",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O MBFT é aplicável somente às autoridades de trânsito e seus agentes, não alcançando os órgãos de julgamento de 1ª e 2ª instâncias.",
+          "gabarito": "E",
+          "comentario": "Contempla os procedimentos gerais a serem observados pelas autoridades de trânsito, seus agentes e os órgãos de julgamento de 1ª e 2ª instâncias.",
+          "dispositivo": "MBFT/2022, Parte Geral, item 1.2"
+        },
+        {
+          "id": "a50-q005",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "A Parte Geral do MBFT traz normas, conceitos e definições aplicáveis a todo o conjunto normativo.",
+          "gabarito": "C",
+          "comentario": "Certo. Item 1.2, a: a Parte Geral reúne normas, conceitos e definições que valem para todo o conjunto, enquanto as fichas tratam de cada infração em particular.",
+          "dispositivo": "MBFT/2022, Parte Geral, item 1.2"
+        },
+        {
+          "id": "a50-q006",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "A ficha de fiscalização traz os campos Quando Autuar e Quando NÃO Autuar.",
+          "gabarito": "C",
+          "comentario": "Certo. Entre os campos da ficha (item 1.2) estão \"Quando Autuar\" e \"Quando NÃO Autuar\", que orientam o agente sobre situações em que a infração se configura ou não.",
+          "dispositivo": "MBFT/2022, Parte Geral, item 1.2"
+        },
+        {
+          "id": "a50-q007",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O campo \"Pode Configurar Crime de Trânsito\" da ficha limita-se aos tipos penais previstos no Capítulo XIX do CTB.",
+          "gabarito": "C",
+          "comentario": "Certo. Item 1.2: o campo \"Pode Configurar Crime de Trânsito\" se limita aos tipos penais do Capítulo XIX do CTB. Crimes de outras leis não aparecem nele.",
+          "dispositivo": "MBFT/2022, Parte Geral, item 1.2"
+        },
+        {
+          "id": "a50-q008",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Os exemplos do campo Observações do AIT constantes das fichas são de preenchimento obrigatório.",
+          "gabarito": "E",
+          "comentario": "Errado. Os exemplos do campo Observações do AIT são apenas exemplificativos e não obrigatórios (item 1.2). O preenchimento só é obrigatório quando a ficha diz que certa informação é necessária para caracterizar a infração.",
+          "dispositivo": "MBFT/2022, Parte Geral, item 1.2"
+        },
+        {
+          "id": "a50-q009",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O campo \"Constatação da Infração\" da ficha indica se a abordagem é ou não necessária para constatar a infração.",
+          "gabarito": "C",
+          "comentario": "Certo. Item 1.2: o campo \"Constatação da Infração\" informa se a abordagem é necessária ou não para constatar a infração.",
+          "dispositivo": "MBFT/2022, Parte Geral, item 1.2"
+        },
+        {
+          "id": "a50-q010",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O agente da autoridade de trânsito deve se enquadrar em uma das categorias do MBFT, não bastando mera designação mediante portaria ou outro ato administrativo.",
+          "gabarito": "C",
+          "comentario": "Certo. Item 4: o agente precisa se enquadrar em uma das categorias previstas no MBFT. A mera designação por portaria ou outro ato administrativo não basta.",
+          "dispositivo": "MBFT/2022, Parte Geral, item 4"
+        },
+        {
+          "id": "a50-q011",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "São agentes da autoridade de trânsito os agentes de trânsito dos órgãos ou entidades executivos de trânsito ou rodoviário e os policiais rodoviários federais.",
+          "gabarito": "C",
+          "comentario": "Certo. Item 4, I e II: agentes de trânsito dos órgãos executivos de trânsito ou rodoviário e policiais rodoviários federais estão entre os agentes da autoridade de trânsito.",
+          "dispositivo": "MBFT/2022, Parte Geral, item 4"
+        },
+        {
+          "id": "a50-q012",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Os policiais militares do serviço ativo podem atuar como agentes da autoridade de trânsito quando firmado convênio para esta finalidade, de acordo com o inciso III do art. 23 do CTB.",
+          "gabarito": "C",
+          "comentario": "Certo. Item 4, III: policiais militares do serviço ativo podem atuar como agentes quando houver convênio para essa finalidade, de acordo com o art. 23, III, do CTB.",
+          "dispositivo": "MBFT/2022, Parte Geral, item 4"
+        },
+        {
+          "id": "a50-q013",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Os policiais militares podem fiscalizar o trânsito de qualquer via independentemente de convênio, bastando estarem em serviço.",
+          "gabarito": "E",
+          "comentario": "Errado. Policiais militares só atuam como agentes da autoridade de trânsito se forem do serviço ativo e houver convênio para isso (item 4, III). Estar em serviço não basta.",
+          "dispositivo": "MBFT/2022, Parte Geral, item 4, III"
+        },
+        {
+          "id": "a50-q014",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "A mera designação, por portaria, de um servidor como agente é suficiente para que ele fiscalize o trânsito.",
+          "gabarito": "E",
+          "comentario": "Errado. Não basta a mera designação por portaria ou outro ato administrativo (item 4). O servidor precisa se enquadrar em uma das categorias previstas.",
+          "dispositivo": "MBFT/2022, Parte Geral, item 4"
+        },
+        {
+          "id": "a50-q015",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Os guardas municipais podem ser agentes da autoridade de trânsito, na conformidade do inciso VI do art. 5º da Lei nº 13.022/2014.",
+          "gabarito": "C",
+          "comentario": "Certo. Item 4, IV: guardas municipais podem ser agentes da autoridade de trânsito, na conformidade do art. 5º, VI, da Lei 13.022/2014.",
+          "dispositivo": "MBFT/2022, Parte Geral, item 4"
+        },
+        {
+          "id": "a50-q016",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Agentes dos órgãos policiais da Câmara dos Deputados e do Senado Federal podem fiscalizar o trânsito quando firmado convênio com o órgão de trânsito com circunscrição sobre a via, conforme o art. 25-A do CTB.",
+          "gabarito": "C",
+          "comentario": "Certo. Item 4, V: agentes policiais da Câmara dos Deputados e do Senado Federal podem fiscalizar quando houver convênio com o órgão de trânsito com circunscrição sobre a via (art. 25-A do CTB).",
+          "dispositivo": "MBFT/2022, Parte Geral, item 4",
+          "soSimulado": true
+        },
+        {
+          "id": "a50-q017",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Para exercer suas atribuições, o agente deve estar devidamente uniformizado, conforme o padrão da instituição, e no regular exercício de suas funções.",
+          "gabarito": "C",
+          "comentario": "Certo. Item 4: para exercer suas atribuições o agente deve estar uniformizado conforme o padrão da instituição e em regular exercício de suas funções. Os veículos de fiscalização também devem ser caracterizados.",
+          "dispositivo": "MBFT/2022, Parte Geral, item 4",
+          "soSimulado": true
+        },
+        {
+          "id": "a50-q018",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O veículo utilizado na fiscalização de trânsito pode ser descaracterizado, a critério do agente.",
+          "gabarito": "E",
+          "comentario": "Deve estar caracterizado na forma definida pelo órgão ou entidade.",
+          "dispositivo": "MBFT/2022, Parte Geral, item 4",
+          "soSimulado": true
+        },
+        {
+          "id": "a50-q019",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O agente deve tratar a todos com urbanidade e respeito, sem se omitir das providências que a lei lhe determina.",
+          "gabarito": "C",
+          "comentario": "Certo. Item 4: o agente deve tratar a todos com urbanidade e respeito, mas não pode se omitir das providências que a lei lhe determina. Educação não substitui o cumprimento do dever.",
+          "dispositivo": "MBFT/2022, Parte Geral, item 4",
+          "soSimulado": true
+        },
+        {
+          "id": "a50-q020",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Em atenção à urbanidade, o agente pode deixar de adotar providências legais quando o infrator for educado.",
+          "gabarito": "E",
+          "comentario": "Errado. O agente deve ser educado, mas não pode se omitir das providências legais (item 4). A cortesia do infrator não é motivo para deixar de autuar.",
+          "dispositivo": "MBFT/2022, Parte Geral, item 4",
+          "soSimulado": true
+        },
+        {
+          "id": "a50-q021",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Constitui infração de trânsito a inobservância a qualquer preceito do CTB ou da legislação complementar.",
+          "gabarito": "C",
+          "comentario": "Certo. Item 5: infração de trânsito é a inobservância a qualquer preceito do CTB ou da legislação complementar, e o infrator sujeita-se às penalidades e medidas administrativas previstas no CTB.",
+          "dispositivo": "MBFT/2022, Parte Geral, item 5",
+          "soSimulado": true
+        },
+        {
+          "id": "a50-q022",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "A infração de natureza gravíssima vale 14 pontos, a grave 5, a média 4 e a leve 3.",
+          "gabarito": "E",
+          "comentario": "Errado. O item trocou “7 pontos” por “14 pontos”; o correto é “7 pontos”. (MBFT/2022, Parte Geral, item 5).",
+          "dispositivo": "MBFT/2022, Parte Geral, item 5",
+          "soSimulado": true
+        },
+        {
+          "id": "a50-q023",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "A infração de natureza média acarreta 5 pontos.",
+          "gabarito": "E",
+          "comentario": "Errado. A infração média vale 4 pontos (item 5). Os 5 pontos são da infração grave. A escala é: gravíssima 7, grave 5, média 4, leve 3.",
+          "dispositivo": "MBFT/2022, Parte Geral, item 5",
+          "soSimulado": true
+        },
+        {
+          "id": "a50-q024",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Não são computados pontos nas infrações praticadas por passageiros de ônibus de transporte rodoviário de longa distância, excluídas as situações regulamentadas pelo Contran quanto ao uso do cinto de segurança.",
+          "gabarito": "C",
+          "comentario": "Certo. Item 5, a: passageiros de ônibus de transporte rodoviário de longa distância, em linhas regulares, não recebem pontos, exceto nas situações regulamentadas pelo Contran quanto ao cinto de segurança.",
+          "dispositivo": "MBFT/2022, Parte Geral, item 5",
+          "soSimulado": true
+        },
+        {
+          "id": "a50-q025",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Não são computados pontos nas infrações previstas nos arts. 232, 233 e 233-A do CTB.",
+          "gabarito": "C",
+          "comentario": "Certo. Item 5, b: as infrações dos arts. 232, 233 e 233-A do CTB não geram pontos.",
+          "dispositivo": "MBFT/2022, Parte Geral, item 5",
+          "soSimulado": true
+        },
+        {
+          "id": "a50-q026",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Computam-se normalmente pontos nas infrações dos arts. 232 e 233 do CTB.",
+          "gabarito": "E",
+          "comentario": "Os arts. 232, 233, 233-A, 240 e 241 estão entre as infrações em que os pontos não são computados.",
+          "dispositivo": "MBFT/2022, Parte Geral, item 5, b",
+          "soSimulado": true
+        },
+        {
+          "id": "a50-q027",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Não são computados pontos nas infrações puníveis de forma específica com suspensão do direito de dirigir.",
+          "gabarito": "C",
+          "comentario": "Certo. Item 5, c: infração punível de forma específica com suspensão do direito de dirigir não gera pontos. A punição já é a suspensão.",
+          "dispositivo": "MBFT/2022, Parte Geral, item 5",
+          "soSimulado": true
+        },
+        {
+          "id": "a50-q028",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Não são computados pontos nas infrações relacionadas à pessoa física ou jurídica expressamente mencionada no CTB.",
+          "gabarito": "C",
+          "comentario": "Certo. Item 5, d: não há pontos nas infrações ligadas a pessoa física ou jurídica expressamente mencionada no CTB, como o dono do veículo ou a empresa responsável.",
+          "dispositivo": "MBFT/2022, Parte Geral, item 5",
+          "soSimulado": true
+        },
+        {
+          "id": "a50-q029",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "As penalidades serão impostas ao condutor, ao proprietário, ao embarcador e ao transportador, salvo os casos de obrigações impostas a pessoas expressamente mencionadas no CTB.",
+          "gabarito": "C",
+          "comentario": "Certo. Item 6: as penalidades recaem sobre o condutor, o proprietário, o embarcador e o transportador, salvo quando o CTB impõe a obrigação a uma pessoa expressamente mencionada.",
+          "dispositivo": "MBFT/2022, Parte Geral, item 6",
+          "soSimulado": true
+        },
+        {
+          "id": "a50-q030",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Ao proprietário caberá sempre a responsabilidade pela infração relativa à prévia regularização do veículo e à habilitação legal e compatível de seus condutores, quando exigida.",
+          "gabarito": "C",
+          "comentario": "Certo. Item 6.1: ao proprietário cabe sempre a responsabilidade pela regularização prévia do veículo e pela habilitação legal e compatível dos seus condutores, quando exigida.",
+          "dispositivo": "MBFT/2022, Parte Geral, item 6.1",
+          "soSimulado": true
+        },
+        {
+          "id": "a50-q032",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O embarcador é responsável pelo excesso de peso quando simultaneamente for o único remetente da carga e o peso declarado na nota fiscal, fatura ou manifesto for inferior ao aferido.",
+          "gabarito": "C",
+          "comentario": "Certo. Item 6.3: o embarcador responde pelo excesso de peso quando é o único remetente da carga e o peso declarado na nota fiscal, fatura ou manifesto é menor que o aferido, porque ele informou errado.",
+          "dispositivo": "MBFT/2022, Parte Geral, item 6.3",
+          "soSimulado": true
+        },
+        {
+          "id": "a50-q033",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O embarcador é o responsável pelo excesso de peso nos eixos, ainda que a carga seja de vários remetentes.",
+          "gabarito": "E",
+          "comentario": "Errado. O excesso de peso nos eixos é do transportador, e não do embarcador (itens 6.3 e 6.4). O embarcador só responde nos casos do item 6.3.",
+          "dispositivo": "MBFT/2022, Parte Geral, itens 6.3 e 6.4",
+          "soSimulado": true
+        },
+        {
+          "id": "a50-q034",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O transportador é responsável pelo excesso de peso nos eixos ou quando a carga proveniente de mais de um embarcador ultrapassar o peso bruto total.",
+          "gabarito": "C",
+          "comentario": "Certo. Item 6.4: o transportador responde pelo excesso de peso nos eixos e também quando a carga de mais de um embarcador ultrapassa o peso bruto total.",
+          "dispositivo": "MBFT/2022, Parte Geral, item 6.4",
+          "soSimulado": true
+        },
+        {
+          "id": "a50-q035",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Aos proprietários e condutores serão impostas concomitantemente as penalidades quando houver responsabilidade solidária, respondendo cada um de per si pela falta em comum.",
+          "gabarito": "C",
+          "comentario": "Certo. Item 6.5, I: havendo responsabilidade solidária, proprietário e condutor recebem as penalidades ao mesmo tempo, e cada um responde por si pela falta em comum.",
+          "dispositivo": "MBFT/2022, Parte Geral, item 6.5",
+          "soSimulado": true
+        },
+        {
+          "id": "a50-q036",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O transportador e o embarcador são solidariamente responsáveis pelo excesso de peso bruto total se o peso declarado na nota fiscal, fatura ou manifesto for superior ao limite legal.",
+          "gabarito": "C",
+          "comentario": "Certo. Item 6.5, II: transportador e embarcador respondem solidariamente pelo excesso de peso bruto total se o peso declarado na nota fiscal, fatura ou manifesto for superior ao limite legal.",
+          "dispositivo": "MBFT/2022, Parte Geral, item 6.5",
+          "soSimulado": true
+        },
+        {
+          "id": "a50-q037",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O transportador e o embarcador são solidariamente responsáveis pelo excesso de PBT sempre que o peso declarado for inferior ao limite legal.",
+          "gabarito": "E",
+          "comentario": "Errado. A solidariedade do item 6.5, II vale quando o peso declarado é superior ao limite legal, e não quando é inferior. O peso declarado inferior ao aferido é tratado no item 6.3, que trata da responsabilidade do embarcador.",
+          "dispositivo": "MBFT/2022, Parte Geral, item 6.5, II",
+          "soSimulado": true
+        },
+        {
+          "id": "a50-q038",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Em caso de conflito entre o MBFT e o CTB, prevalece o MBFT, por ter efeito vinculante.",
+          "gabarito": "E",
+          "comentario": "O manual orienta a aplicação da lei; em conflito, prevalece o CTB.",
+          "dispositivo": "CTB e MBFT/2022, Parte Geral",
+          "soSimulado": true
+        },
+        {
+          "id": "a50-q039",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O embarcador é o responsável pelo excesso de peso quando a carga proveniente de mais de um embarcador ultrapassar o peso bruto total.",
+          "gabarito": "E",
+          "comentario": "Nesse caso o responsável é o transportador; o embarcador responde quando é o único remetente e o peso declarado é inferior ao aferido.",
+          "dispositivo": "MBFT/2022, Parte Geral, itens 6.3 e 6.4",
+          "soSimulado": true
+        },
+        {
+          "id": "a50-q040",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O proprietário só responde pela regularização do veículo se também for o condutor no momento da infração.",
+          "gabarito": "E",
+          "comentario": "Ao proprietário caberá sempre a responsabilidade pela prévia regularização do veículo, conservação e habilitação legal dos condutores.",
+          "dispositivo": "MBFT/2022, Parte Geral, item 6.1",
+          "soSimulado": true
+        },
+        {
+          "id": "a50-q041",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Os guardas municipais não podem ser agentes da autoridade de trânsito, pois a Lei 13.022/2014 não trata do assunto.",
+          "gabarito": "E",
+          "comentario": "O MBFT os inclui, na conformidade do inciso VI do art. 5º da Lei nº 13.022/2014.",
+          "dispositivo": "MBFT/2022, Parte Geral, item 4, IV",
+          "soSimulado": true
+        },
+        {
+          "id": "a50-q042",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "A infração de natureza leve acarreta 4 pontos.",
+          "gabarito": "E",
+          "comentario": "Errado. A infração leve vale 3 pontos (item 5). Os 4 pontos são da infração média.",
+          "dispositivo": "MBFT/2022, Parte Geral, item 5",
+          "soSimulado": true
+        },
+        {
+          "id": "a50-q043",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O campo \"Pode Configurar Crime de Trânsito\" da ficha pode indicar qualquer crime previsto no Código Penal.",
+          "gabarito": "E",
+          "comentario": "Limita-se aos tipos penais previstos no Capítulo XIX do CTB.",
+          "dispositivo": "MBFT/2022, Parte Geral, item 1.2",
+          "soSimulado": true
+        }
+      ]
+    },
+    {
+      "id": "a50-b2",
+      "titulo": "Autuação: flagrante, AIT, observações, infrações concorrentes, concomitantes, continuadas e sucessivas, abordagem e combinação de veículos (item 7)",
+      "incidencia": "alta",
+      "lei": {
+        "artigo": "MBFT/2022, Parte Geral, item 7 e 7.1",
+        "texto": "7. AUTUAÇÃO. A autuação é ato administrativo, vinculado na forma da lei, da autoridade de trânsito ou seus agentes quando da constatação do cometimento de infração de trânsito, devendo ser formalizado por meio da lavratura do Auto de Infração de Trânsito (AIT). Para fins do contido no § 3º do art. 280 e no § 6º-A do art. 282, ambos do CTB, considera-se em flagrante quem está cometendo a infração de trânsito ou acaba de cometê-la, com ou sem abordagem. O AIT é peça informativa que dá início ao processo administrativo e subsidia a autoridade de trânsito para aplicação das penalidades, devendo ser preenchido de acordo com o art. 280 do CTB e demais normas regulamentares, com o registro do fato que fundamentou sua lavratura.\n\nQuando a configuração de uma infração depender da existência de sinalização específica, esta deverá revelar-se suficiente e corretamente implantada de forma legível e visível. Caso contrário, o agente não deverá lavrar o AIT, comunicando à autoridade de trânsito com circunscrição sobre a via a irregularidade observada. É vedada a lavratura do AIT por solicitação de terceiros, excetuando-se o caso em que o órgão ou entidade de trânsito realiza operação de fiscalização de trânsito, em que um agente constate a infração e a informe a outro agente que esteja na operação, devendo tal informação constar do campo observações do AIT. No atendimento de sinistros de trânsito, lavrar-se-á o AIT quando houver constatação de infração, em que o agente tiver elementos de convicção suficientes, que caracterizam a conduta infracional, como, por exemplo, de condutor não habilitado ou sob influência de álcool, ou, ainda, de veículo não licenciado ou em mau estado de conservação. Todavia, o fato circunstancial terá que se revestir de toda a materialidade relativa à infração efetivamente cometida e não de mera presunção subjetiva do agente.\n\nO campo de Observações do AIT: a) poderá ser preenchido, consignando informações com o objetivo de especificar a conduta constatada e/ou adicionar outras informações relevantes, conforme exemplos das fichas; b) deverá ser preenchido, de forma obrigatória, nas infrações cuja ficha preveja de forma expressa que é necessária alguma informação para caracterizar a infração, a exemplo do art. 169 do CTB. As informações referentes à caracterização da infração devem constar em todas as vias do AIT. O AIT, quando lavrado em suporte físico, não poderá conter rasuras, emendas, uso de corretivos, ou qualquer tipo de adulteração.\n\nO agente só poderá registrar uma infração por auto e, no caso de infrações simultâneas em que os códigos infracionais possuam a mesma raiz (os três primeiros dígitos), considerar-se-á apenas uma infração. Exemplo: condutor e passageiro sem cinto de segurança: lavrar somente o AIT com o código 518-51 e descrever em Observações a situação. Também deverá ser registrado em um único AIT diversas condutas que caracterizam a mesma infração. Exemplo: falta de roda sobressalente e do triângulo: lavrar somente o AIT com o código 663-71 e descrever os equipamentos faltantes. Será lavrado somente um AIT quando o veículo estiver estacionado irregularmente e não for aplicada a medida administrativa de remoção, independentemente do tempo em que permaneça no local, desde que não seja movimentado nesse período.\n\nAs infrações simultâneas podem ser concorrentes ou concomitantes. INFRAÇÕES CONCORRENTES: são aquelas em que o cometimento de uma infração implica necessariamente o cometimento de outra; será lavrado um único AIT. Exemplos: ultrapassar pelo acostamento (art. 202) implica transitar pelo acostamento (art. 193): autuar apenas no art. 202; veículo novo sem registro (art. 230, V) e sem ambas as placas (art. 230, IV): autuar apenas no art. 230, V; passageiro excedente (art. 231, VII) e sem cinto (art. 167): autuar apenas no art. 231, VII. INFRAÇÕES CONCOMITANTES: ocorrem de maneira independente umas das outras; será lavrado AIT para cada infração constatada, na forma dos arts. 266 e 280 do CTB. Exemplos: não reduzir a velocidade ao ultrapassar ciclista (art. 220, XIII) e não manter a distância de 1,50 m (art. 201); sem cinto (art. 167) e segurando telefone celular (art. 252, parágrafo único); avançar o sinal vermelho (art. 208) e exceder a velocidade em menos de 20% (art. 218, I); sem um equipamento obrigatório (art. 230, IX) e com outro em desacordo (art. 230, X).\n\nA concomitância não ocorrerá em infrações que não podem ocorrer simultaneamente, conforme a tipificação de cada uma. Não é possível autuar um veículo, no mesmo local, dia e horário, por uma infração de estacionamento e outra de movimento (deixar de usar o cinto). Infrações que contenham, em seu tipo, os verbos \"conduzir\", \"dirigir\", \"transitar\" e \"circular\" (e suas variações) implicam, necessariamente, que o veículo esteja em movimento. Exemplos: veículo estacionado na esquina (art. 181, I) e com o licenciamento vencido (art. 230, V), sem condução constatada: autuar apenas pelo art. 181, I; veículo estacionado em local proibido pela sinalização (art. 181, XVIII) e condutor sem cinto (art. 167), sem condução constatada: autuar apenas pelo art. 181, XVIII.\n\nINFRAÇÕES CONTINUADAS: caracterizam-se por uma conduta única, inalterada e ininterrupta, observada por mais de uma vez em momentos distintos e sequenciais. A abordagem do condutor faz cessar a infração continuada. Será lavrado um único AIT. Exemplos: condutor ou passageiro sem cinto (art. 167); condutor ou passageiro de motocicleta sem capacete (art. 244, I ou II); veículo estacionado em local proibido que não possa ser removido e permaneça no mesmo lugar. INFRAÇÕES SUCESSIVAS: caracterizam-se pelo cometimento de repetidas condutas idênticas, ao longo de um percurso, de forma reiterada e intermitente; será lavrado AIT para cada infração constatada, na forma dos arts. 266 e 280. Exemplos: duas ou mais ultrapassagens pela contramão onde houver linha dupla contínua ou simples contínua amarela (art. 203, V); dois ou mais excessos de velocidade flagrados em pontos distintos do percurso (art. 218, I, II ou III); dois ou mais avanços de sinal vermelho ou de parada obrigatória (art. 208).\n\nO agente, sempre que possível, deverá abordar o condutor para constatar a infração, ressalvados os casos em que a infração poderá ser comprovada sem a abordagem. Caso 1: \"possível sem abordagem\" - a infração pode ser constatada sem a abordagem, sendo desnecessária a justificativa no AIT quanto ao motivo de não ter sido abordado. Caso 2: \"mediante abordagem\" - só pode ser constatada se houver a abordagem. Caso 3: \"vide procedimentos\" - há situações em que só é possível constatar mediante abordagem, porém há outras em que é possível constatá-la sem abordagem.\n\nCombinação de veículos. Caso 1: nas infrações de circulação, preferencialmente, deverá ser autuada a unidade tratora; não sendo possível identificá-la, será autuada a unidade tracionada, indicando-se nas observações do AIT que se tratava de uma combinação. Caso 2: nas infrações relacionadas às condições da unidade (falta de licenciamento, falta de placa, lâmpadas queimadas, mau estado de conservação), a autuação deverá ser feita em cada unidade irregular. Caso 3: nas infrações de estacionamento, autuar pela placa da unidade tratora; somente autuar pela placa da unidade tracionada se esta estiver desatrelada.\n\n7.1. Fiscalização de veículos de emergência por equipamentos eletrônicos. Não deverão ser processadas as imagens registradas por equipamentos medidores de velocidade do tipo fixo ou por sistemas automáticos não metrológicos, nas condutas de circulação, estacionamento e parada para os veículos elencados no inciso VII do art. 29 do CTB, desde que estejam devidamente caracterizados externamente por pintura ou plotagem, que identifique o veículo de relance, na forma definida pelo próprio órgão."
+      },
+      "explicacao": "**AUTUAÇÃO (item 7):** **ato administrativo VINCULADO, formalizado pelo AIT.** **FLAGRANTE (CTB, art. 280, § 3º, e art. 282, § 6º-A): quem ESTÁ cometendo a infração ou ACABA de cometê-la, COM ou SEM abordagem.** **AIT = PEÇA INFORMATIVA que dá INÍCIO ao processo administrativo e subsidia a autoridade; segue o ART. 280 do CTB, com o REGISTRO DO FATO.**\n\n**SINALIZAÇÃO:** **se a infração depende de sinalização específica, ela deve ser SUFICIENTE, CORRETA, LEGÍVEL e VISÍVEL; senão o agente NÃO LAVRA o AIT e COMUNICA a autoridade com circunscrição sobre a via.**\n\n**LAVRATURA:** **É VEDADA a lavratura do AIT POR SOLICITAÇÃO DE TERCEIROS; EXCEÇÃO: em OPERAÇÃO de fiscalização, o agente constata e informa a OUTRO agente da operação, e isso consta nas OBSERVAÇÕES.** **EM SINISTRO: lavra-se o AIT quando há ELEMENTOS DE CONVICÇÃO suficientes (condutor não habilitado ou sob álcool, veículo não licenciado ou em mau estado), com MATERIALIDADE, e NÃO mera PRESUNÇÃO SUBJETIVA.**\n\n**OBSERVAÇÕES DO AIT:** **PODE ser preenchido para especificar a conduta; DEVE (obrigatório) quando a ficha exigir informação para caracterizar a infração, como no ART. 169.** **A caracterização consta em TODAS AS VIAS do AIT.** **AIT em papel: SEM rasuras, emendas, corretivos ou adulteração.**\n\n**UMA INFRAÇÃO POR AUTO:** **só uma infração por AIT; se as simultâneas têm a MESMA RAIZ (três primeiros dígitos do código), conta UMA (ex.: condutor e passageiro sem cinto = 518-51, descrevendo nas observações).** **Várias condutas da MESMA infração = um AIT (ex.: sem roda sobressalente e sem triângulo = 663-71).** **Estacionado irregularmente SEM remoção: UM só AIT, por mais tempo que fique, se NÃO for movimentado.**\n\n**QUATRO TIPOS:**\n\n**CONCORRENTES: uma infração IMPLICA NECESSARIAMENTE a outra: UM só AIT (ultrapassar pelo acostamento, 202, absorve o 193; veículo novo sem registro, 230 V, absorve a falta de placas, 230 IV; passageiro excedente, 231 VII, absorve o cinto, 167).** **CONCOMITANTES: INDEPENDENTES: um AIT PARA CADA (arts. 266 e 280): 220 XIII e 201; 167 e 252 p. único; 208 e 218 I; 230 IX e 230 X.** **Não há concomitância entre infração de ESTACIONAMENTO e de MOVIMENTO; os verbos CONDUZIR, DIRIGIR, TRANSITAR e CIRCULAR exigem veículo EM MOVIMENTO (veículo estacionado na esquina, 181 I, com licenciamento vencido, 230 V, sem condução constatada: autua só o 181 I).** **CONTINUADAS: conduta ÚNICA, INALTERADA e ININTERRUPTA, vista mais de uma vez em momentos sequenciais; a ABORDAGEM faz CESSAR; UM AIT (cinto 167; capacete 244, I ou II; estacionado em local proibido que não pode ser removido).** **SUCESSIVAS: condutas IDÊNTICAS REPETIDAS ao longo do PERCURSO, reiteradas e intermitentes: AIT PARA CADA (ultrapassagens pela contramão com linha contínua, 203 V; excessos de velocidade em pontos distintos, 218; avanços de sinal, 208).**\n\n**ABORDAGEM:** **Caso 1 \"POSSÍVEL SEM ABORDAGEM\" (sem precisar justificar no AIT); Caso 2 \"MEDIANTE ABORDAGEM\"; Caso 3 \"VIDE PROCEDIMENTOS\" (depende da situação).**\n\n**COMBINAÇÃO DE VEÍCULOS:** **CIRCULAÇÃO: autua-se a UNIDADE TRATORA; se não puder identificar, a TRACIONADA, com registro nas observações.** **CONDIÇÕES DA UNIDADE (licenciamento, placa, lâmpadas, conservação): CADA UNIDADE irregular.** **ESTACIONAMENTO: placa da TRATORA; da tracionada SÓ se estiver DESATRELADA.**\n\n**VEÍCULOS DE EMERGÊNCIA (7.1):** **NÃO se processam as imagens de medidores de velocidade FIXOS ou sistemas automáticos NÃO METROLÓGICOS, em circulação, estacionamento e parada, para os veículos do ART. 29, VII, do CTB, desde que CARACTERIZADOS externamente (pintura ou plotagem que identifique de relance).**",
+      "resumo": [
+        "A autuação é ato vinculado formalizado pelo AIT; flagrante é quem está cometendo a infração ou acaba de cometê-la, com ou sem abordagem.",
+        "Se a infração depende de sinalização e ela não está suficiente, correta, legível e visível, o agente não lavra o AIT e comunica a autoridade.",
+        "É vedada a lavratura do AIT por solicitação de terceiros, exceto entre agentes numa operação, com registro nas observações.",
+        "Em sinistro, só se autua com elementos de convicção e materialidade, não por presunção subjetiva.",
+        "O campo Observações é obrigatório quando a ficha exigir (como no art. 169); o AIT em papel não pode ter rasuras.",
+        "Só uma infração por AIT; infrações simultâneas de mesma raiz contam uma; várias condutas da mesma infração vão num AIT.",
+        "Infrações concorrentes têm um só AIT; concomitantes e sucessivas, um AIT para cada; continuadas, um só AIT.",
+        "Em combinação de veículos: circulação, unidade tratora; condições da unidade, cada unidade irregular; estacionamento, placa da tratora.",
+        "Imagens de medidores fixos de veículos de emergência caracterizados (art. 29, VII) não são processadas."
+      ],
+      "macete": "FLAGRANTE: está cometendo OU acaba de cometer (com ou sem abordagem). Sem sinalização boa = NÃO lavra. Sem pedido de terceiros (exceto entre agentes na operação). UM AIT por infração; MESMA RAIZ = uma. CONCORRENTE = um · CONCOMITANTE = cada uma · CONTINUADA = um (abordagem faz cessar) · SUCESSIVA = cada uma. Estacionamento ≠ movimento. Combinação: circulação = TRATORA · condições = CADA unidade · estacionamento = placa da TRATORA.",
+      "pegadinhas": [
+        "Dizer que flagrante exige abordagem (é com ou sem abordagem).",
+        "Dizer que o agente lavra o AIT mesmo com sinalização ilegível, só avisando depois (ele não lavra e comunica a autoridade).",
+        "Dizer que o AIT pode ser lavrado a pedido de qualquer pessoa (é vedado, exceto entre agentes numa operação).",
+        "Dizer que em sinistro basta a suspeita do agente (exige materialidade, não presunção subjetiva).",
+        "Dizer que as infrações concorrentes geram AIT para cada uma (geram um único AIT).",
+        "Dizer que a abordagem não interrompe a infração continuada (a abordagem faz cessar).",
+        "Dizer que as infrações sucessivas geram um só AIT (geram um AIT para cada).",
+        "Dizer que se autua o mesmo veículo por estacionamento irregular e por falta de cinto no mesmo local e horário (estacionamento e movimento não ocorrem juntos).",
+        "Dizer que, na combinação de veículos, as condições da unidade são autuadas só na tratora (cada unidade irregular).",
+        "Dizer que o MBFT manda processar as imagens dos veículos de emergência em qualquer caso (não se processam as dos medidores fixos para os caracterizados do art. 29, VII)."
+      ],
+      "questoes": [
+        {
+          "id": "a50-p01",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "prova",
+            "texto": "PRF 2021 · Cebraspe",
+            "conferido": true
+          },
+          "enunciado": "Ainda com relação às resoluções do CONTRAN e suas alterações, julgue o item subsequente. Infração de trânsito concomitante é aquela em que o cometimento de uma infração tem como pressuposto o cometimento de outra.",
+          "gabarito": "E",
+          "comentario": "O item descreve a infração concorrente (cometer uma infração implica necessariamente cometer outra: lavra-se um só AIT). Infrações concomitantes ocorrem de maneira independente uma da outra e geram um AIT para cada.",
+          "dispositivo": "MBFT (Res. CONTRAN 985/2022), Parte Geral, item 7 (autuação)"
+        },
+        {
+          "id": "a50-q044",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "A autuação é ato administrativo vinculado, formalizado por meio da lavratura do Auto de Infração de Trânsito.",
+          "gabarito": "C",
+          "comentario": "Certo. Item 7: a autuação é ato administrativo vinculado, formalizado pela lavratura do AIT. Vinculado quer dizer que o agente não escolhe, e constatada a infração ele deve autuar.",
+          "dispositivo": "MBFT/2022, Parte Geral, item 7"
+        },
+        {
+          "id": "a50-q045",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Considera-se em flagrante quem está cometendo a infração de trânsito ou acaba de cometê-la, com ou sem abordagem.",
+          "gabarito": "C",
+          "comentario": "Certo. Item 7: está em flagrante quem está cometendo a infração ou acaba de cometê-la, com ou sem abordagem (art. 280, § 3º, e art. 282, § 6º-A, do CTB).",
+          "dispositivo": "MBFT/2022, Parte Geral, item 7"
+        },
+        {
+          "id": "a50-q046",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O flagrante de infração de trânsito só se configura se houver abordagem do condutor.",
+          "gabarito": "E",
+          "comentario": "Errado. O flagrante existe com ou sem abordagem (item 7). A abordagem só é exigida nas infrações cuja ficha diz que é necessária.",
+          "dispositivo": "MBFT/2022, Parte Geral, item 7"
+        },
+        {
+          "id": "a50-q047",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O AIT é peça informativa que dá início ao processo administrativo e subsidia a autoridade de trânsito para aplicação das penalidades.",
+          "gabarito": "C",
+          "comentario": "Certo. Item 7: o AIT é peça informativa que inicia o processo administrativo e subsidia a autoridade na aplicação das penalidades. Quem aplica a penalidade é a autoridade, e não o agente.",
+          "dispositivo": "MBFT/2022, Parte Geral, item 7"
+        },
+        {
+          "id": "a50-q048",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Quando a configuração de uma infração depender de sinalização específica, esta deve revelar-se suficiente e corretamente implantada, de forma legível e visível.",
+          "gabarito": "C",
+          "comentario": "Certo. Item 7: quando a infração depende de sinalização específica, esta deve estar suficiente e corretamente implantada, legível e visível. Sem isso a infração não se configura.",
+          "dispositivo": "MBFT/2022, Parte Geral, item 7"
+        },
+        {
+          "id": "a50-q049",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Se a sinalização exigida não estiver suficiente e corretamente implantada, o agente não deve lavrar o AIT e deve comunicar a irregularidade à autoridade de trânsito com circunscrição sobre a via.",
+          "gabarito": "C",
+          "comentario": "Certo. Item 7: se a sinalização exigida não estiver adequada, o agente não lavra o AIT e comunica a irregularidade à autoridade de trânsito com circunscrição sobre a via.",
+          "dispositivo": "MBFT/2022, Parte Geral, item 7"
+        },
+        {
+          "id": "a50-q050",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Mesmo com sinalização ilegível, o agente deve lavrar o AIT e comunicar a irregularidade depois.",
+          "gabarito": "E",
+          "comentario": "Caso a sinalização não esteja adequada, o agente não deve lavrar o AIT.",
+          "dispositivo": "MBFT/2022, Parte Geral, item 7"
+        },
+        {
+          "id": "a50-q051",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "É vedada a lavratura do AIT por solicitação de terceiros.",
+          "gabarito": "C",
+          "comentario": "Certo. Item 7: é vedado lavrar o AIT a pedido de terceiros. O agente só autua o que ele mesmo constata, salvo a exceção das operações de fiscalização.",
+          "dispositivo": "MBFT/2022, Parte Geral, item 7"
+        },
+        {
+          "id": "a50-q052",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Numa operação de fiscalização, um agente pode lavrar o AIT por infração que outro agente da operação constatou e informou, devendo essa informação constar do campo observações.",
+          "gabarito": "C",
+          "comentario": "Certo. Item 7, exceção: em operação de fiscalização, o agente pode autuar infração constatada por outro agente da mesma operação que lhe informou, e a informação deve constar do campo Observações do AIT.",
+          "dispositivo": "MBFT/2022, Parte Geral, item 7"
+        },
+        {
+          "id": "a50-q053",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O agente pode lavrar o AIT a pedido de qualquer cidadão que lhe aponte a infração.",
+          "gabarito": "E",
+          "comentario": "Errado. É vedada a lavratura do AIT por solicitação de terceiros (item 7). Um cidadão pode comunicar o fato, mas o agente só autua o que constata.",
+          "dispositivo": "MBFT/2022, Parte Geral, item 7"
+        },
+        {
+          "id": "a50-q054",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "No atendimento a sinistros, lavra-se o AIT quando o agente tiver elementos de convicção suficientes que caracterizem a conduta infracional, com toda a materialidade, e não mera presunção subjetiva.",
+          "gabarito": "C",
+          "comentario": "Certo. Item 7: no atendimento a sinistro, o AIT só é lavrado quando o agente tiver elementos de convicção suficientes, com toda a materialidade da infração, e não mera presunção subjetiva.",
+          "dispositivo": "MBFT/2022, Parte Geral, item 7"
+        },
+        {
+          "id": "a50-q055",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "No atendimento a sinistro, a presunção subjetiva do agente de que alguém dirigia sem atenção é suficiente para lavrar o AIT.",
+          "gabarito": "E",
+          "comentario": "É preciso materialidade; a mera presunção subjetiva não basta.",
+          "dispositivo": "MBFT/2022, Parte Geral, item 7"
+        },
+        {
+          "id": "a50-q056",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O campo Observações do AIT deve ser preenchido obrigatoriamente nas infrações cuja ficha preveja expressamente que é necessária informação para caracterizar a infração, como no art. 169 do CTB.",
+          "gabarito": "C",
+          "comentario": "Certo. Item 7, b: o campo Observações do AIT é obrigatório nas infrações cuja ficha prevê expressamente que alguma informação é necessária para caracterizar a infração, como no art. 169 do CTB.",
+          "dispositivo": "MBFT/2022, Parte Geral, item 7"
+        },
+        {
+          "id": "a50-q057",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "As informações referentes à caracterização da infração devem constar em todas as vias do AIT.",
+          "gabarito": "C",
+          "comentario": "Certo. Item 7: as informações que caracterizam a infração devem constar em todas as vias do AIT. Em suporte físico, o auto não pode ter rasuras, emendas ou corretivos.",
+          "dispositivo": "MBFT/2022, Parte Geral, item 7"
+        },
+        {
+          "id": "a50-q058",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O AIT lavrado em suporte físico pode conter rasuras desde que ressalvadas pelo agente.",
+          "gabarito": "E",
+          "comentario": "Não poderá conter rasuras, emendas, uso de corretivos ou qualquer tipo de adulteração.",
+          "dispositivo": "MBFT/2022, Parte Geral, item 7",
+          "soSimulado": true
+        },
+        {
+          "id": "a50-q059",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O agente só poderá registrar uma infração por auto.",
+          "gabarito": "C",
+          "comentario": "Certo. Item 7: o agente só pode registrar uma infração por auto. Quando houver várias, a regra é saber se são concorrentes ou concomitantes.",
+          "dispositivo": "MBFT/2022, Parte Geral, item 7",
+          "soSimulado": true
+        },
+        {
+          "id": "a50-q060",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Na constatação de infrações simultâneas com códigos de mesma raiz (três primeiros dígitos), considera-se apenas uma infração.",
+          "gabarito": "C",
+          "comentario": "Certo. Item 7: em infrações simultâneas com códigos de mesma raiz (os três primeiros dígitos), considera-se apenas uma infração. Por exemplo, condutor e passageiro sem cinto: um só AIT com o código 518-51.",
+          "dispositivo": "MBFT/2022, Parte Geral, item 7",
+          "soSimulado": true
+        },
+        {
+          "id": "a50-q061",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Condutor e passageiro sem cinto de segurança geram dois AIT, um para cada.",
+          "gabarito": "E",
+          "comentario": "Lavra-se somente um AIT (código 518-51), descrevendo a situação no campo Observações.",
+          "dispositivo": "MBFT/2022, Parte Geral, item 7",
+          "soSimulado": true
+        },
+        {
+          "id": "a50-q062",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Falta de roda sobressalente e de triângulo é registrada em um único AIT, com o código 663-71, descrevendo os equipamentos faltantes.",
+          "gabarito": "C",
+          "comentario": "Certo. Item 7: várias condutas que caracterizam a mesma infração vão num único AIT. Faltar roda sobressalente e triângulo gera um AIT com o código 663-71, descrevendo os equipamentos que faltam.",
+          "dispositivo": "MBFT/2022, Parte Geral, item 7",
+          "soSimulado": true
+        },
+        {
+          "id": "a50-q063",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Será lavrado somente um AIT quando o veículo estiver estacionado irregularmente e não for aplicada a remoção, independentemente do tempo que permaneça no local, desde que não seja movimentado.",
+          "gabarito": "C",
+          "comentario": "Certo. Item 7: veículo estacionado irregularmente, sem remoção e sem ser movimentado, gera um único AIT, não importa quanto tempo fique ali.",
+          "dispositivo": "MBFT/2022, Parte Geral, item 7",
+          "soSimulado": true
+        },
+        {
+          "id": "a50-q064",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Infrações concorrentes são aquelas em que o cometimento de uma implica necessariamente o cometimento de outra, lavrando-se um único AIT.",
+          "gabarito": "C",
+          "comentario": "Certo. Item 7: infrações concorrentes são aquelas em que cometer uma implica necessariamente cometer a outra. Lavra-se um único AIT, pela infração principal.",
+          "dispositivo": "MBFT/2022, Parte Geral, item 7",
+          "soSimulado": true
+        },
+        {
+          "id": "a50-q065",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Ultrapassar pelo acostamento (art. 202) implica transitar pelo acostamento (art. 193), devendo-se autuar apenas no art. 202.",
+          "gabarito": "C",
+          "comentario": "Certo. Item 7, exemplo 1: ultrapassar pelo acostamento (art. 202) inclui transitar pelo acostamento (art. 193). São concorrentes, e a autuação é só no art. 202.",
+          "dispositivo": "MBFT/2022, Parte Geral, item 7",
+          "soSimulado": true
+        },
+        {
+          "id": "a50-q066",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Veículo novo sem registro e sem ambas as placas gera AIT pelo art. 230, V e outro pelo art. 230, IV.",
+          "gabarito": "E",
+          "comentario": "Errado. Veículo novo sem registro e sem as duas placas é caso de infrações concorrentes: autua-se apenas no art. 230, V, e não nos dois incisos (item 7).",
+          "dispositivo": "MBFT/2022, Parte Geral, item 7",
+          "soSimulado": true
+        },
+        {
+          "id": "a50-q067",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Passageiro excedente em veículo (art. 231, VII) e sem cinto (art. 167): autuar apenas no art. 231, VII.",
+          "gabarito": "C",
+          "comentario": "Certo. Item 7, exemplo 3: passageiro excedente (art. 231, VII) e sem cinto (art. 167) são concorrentes, e autua-se apenas no art. 231, VII.",
+          "dispositivo": "MBFT/2022, Parte Geral, item 7",
+          "soSimulado": true
+        },
+        {
+          "id": "a50-q068",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Infrações concomitantes são as que ocorrem de maneira independente umas das outras, lavrando-se AIT para cada infração constatada.",
+          "gabarito": "C",
+          "comentario": "Certo. Item 7: infrações concomitantes ocorrem de forma independente umas das outras. Lavra-se um AIT para cada uma constatada.",
+          "dispositivo": "MBFT/2022, Parte Geral, item 7",
+          "soSimulado": true
+        },
+        {
+          "id": "a50-q069",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Condutor sem cinto (art. 167) e segurando telefone celular (art. 252, parágrafo único) são infrações concomitantes.",
+          "gabarito": "C",
+          "comentario": "Certo. Item 7, exemplo 2: condutor sem cinto (art. 167) e segurando telefone celular (art. 252, parágrafo único) são independentes entre si, ou seja, concomitantes, e cada uma gera seu AIT.",
+          "dispositivo": "MBFT/2022, Parte Geral, item 7",
+          "soSimulado": true
+        },
+        {
+          "id": "a50-q070",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Avançar o sinal vermelho (art. 208) e exceder a velocidade em menos de 20% (art. 218, I) são infrações concorrentes e geram um só AIT.",
+          "gabarito": "E",
+          "comentario": "Errado. Avançar o sinal vermelho (art. 208) e exceder a velocidade em menos de 20% (art. 218, I) são infrações concomitantes, e cada uma gera um AIT. Uma não implica a outra.",
+          "dispositivo": "MBFT/2022, Parte Geral, item 7",
+          "soSimulado": true
+        },
+        {
+          "id": "a50-q071",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Não se pode autuar o veículo, no mesmo local, dia e horário, por infração de estacionamento e por infração de movimento, como deixar de usar o cinto.",
+          "gabarito": "C",
+          "comentario": "Certo. Item 7: não se autua o mesmo veículo, no mesmo local, dia e horário, por infração de estacionamento e por infração de movimento, porque o veículo não pode estar parado e em movimento ao mesmo tempo.",
+          "dispositivo": "MBFT/2022, Parte Geral, item 7",
+          "soSimulado": true
+        },
+        {
+          "id": "a50-q072",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "As infrações cujos tipos contenham os verbos conduzir, dirigir, transitar e circular implicam, necessariamente, que o veículo esteja em movimento.",
+          "gabarito": "C",
+          "comentario": "Certo. Item 7: os tipos com os verbos conduzir, dirigir, transitar e circular pressupõem o veículo em movimento. Já \"estacionar\" e \"parar\" pressupõem o veículo imobilizado.",
+          "dispositivo": "MBFT/2022, Parte Geral, item 7",
+          "soSimulado": true
+        },
+        {
+          "id": "a50-q073",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Veículo estacionado na esquina (art. 181, I) e com o licenciamento vencido (art. 230, V), sem condução constatada, deve ser autuado apenas pelo art. 181, I.",
+          "gabarito": "C",
+          "comentario": "Certo. Item 7, exemplo 1: veículo estacionado na esquina (art. 181, I) com o licenciamento vencido (art. 230, V), sem condução constatada, é autuado apenas pelo art. 181, I. Não houve condução constatada, então só vale a infração de veículo parado.",
+          "dispositivo": "MBFT/2022, Parte Geral, item 7",
+          "soSimulado": true
+        },
+        {
+          "id": "a50-q074",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Infração continuada caracteriza-se por uma conduta única, inalterada e ininterrupta, observada mais de uma vez em momentos distintos e sequenciais.",
+          "gabarito": "C",
+          "comentario": "Certo. Item 7: a infração continuada é uma conduta única, inalterada e ininterrupta, observada mais de uma vez em momentos distintos e sequenciais. Gera um único AIT.",
+          "dispositivo": "MBFT/2022, Parte Geral, item 7",
+          "soSimulado": true
+        },
+        {
+          "id": "a50-q075",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "A abordagem do condutor faz cessar a infração continuada.",
+          "gabarito": "C",
+          "comentario": "Certo. Item 7: a abordagem do condutor faz cessar a infração continuada, e com isso se encerra o período em que a conduta é considerada contínua.",
+          "dispositivo": "MBFT/2022, Parte Geral, item 7",
+          "soSimulado": true
+        },
+        {
+          "id": "a50-q076",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Condutor ou passageiro sem cinto é exemplo de infração sucessiva, com AIT para cada flagrante.",
+          "gabarito": "E",
+          "comentario": "Errado. Condutor ou passageiro sem cinto é exemplo de infração continuada, e gera um único AIT (item 7). A infração sucessiva é a repetida em pontos diferentes do percurso.",
+          "dispositivo": "MBFT/2022, Parte Geral, item 7",
+          "soSimulado": true
+        },
+        {
+          "id": "a50-q077",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Infrações sucessivas são repetidas condutas idênticas, ao longo de um percurso, de forma reiterada e intermitente, lavrando-se AIT para cada infração constatada.",
+          "gabarito": "C",
+          "comentario": "Certo. Item 7: infrações sucessivas são condutas idênticas repetidas ao longo de um percurso, de forma reiterada e intermitente. Lavra-se um AIT para cada uma constatada.",
+          "dispositivo": "MBFT/2022, Parte Geral, item 7",
+          "soSimulado": true
+        },
+        {
+          "id": "a50-q078",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Dois ou mais excessos de velocidade flagrados em pontos distintos do percurso podem gerar um AIT para cada.",
+          "gabarito": "C",
+          "comentario": "Certo. Item 7, exemplo 2 das sucessivas: dois ou mais excessos de velocidade flagrados em pontos distintos do percurso podem gerar um AIT para cada flagrante.",
+          "dispositivo": "MBFT/2022, Parte Geral, item 7",
+          "soSimulado": true
+        },
+        {
+          "id": "a50-q079",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "No caso 1 (possível sem abordagem), é desnecessária a justificativa no AIT quanto ao motivo de não ter havido abordagem.",
+          "gabarito": "C",
+          "comentario": "Certo. Item 7: no caso em que a constatação é possível sem abordagem, não é preciso justificar no AIT por que não houve abordagem. É a situação comum dos equipamentos de fiscalização.",
+          "dispositivo": "MBFT/2022, Parte Geral, item 7",
+          "soSimulado": true
+        },
+        {
+          "id": "a50-q080",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Quando a ficha indica \"mediante abordagem\", a infração pode ser constatada sem a abordagem do condutor.",
+          "gabarito": "E",
+          "comentario": "Errado. Quando a ficha indica \"mediante abordagem\", a infração só pode ser constatada se houver abordagem (item 7).",
+          "dispositivo": "MBFT/2022, Parte Geral, item 7",
+          "soSimulado": true
+        },
+        {
+          "id": "a50-q081",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Nas infrações de circulação de combinação de veículos, deve-se autuar preferencialmente a unidade tratora.",
+          "gabarito": "C",
+          "comentario": "Certo. Item 7: nas infrações de circulação de combinação de veículos, autua-se preferencialmente a unidade tratora.",
+          "dispositivo": "MBFT/2022, Parte Geral, item 7",
+          "soSimulado": true
+        },
+        {
+          "id": "a50-q082",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Nas infrações relacionadas às condições da unidade, como falta de placa ou lâmpadas queimadas, a autuação é feita apenas na unidade tratora.",
+          "gabarito": "E",
+          "comentario": "Errado. Nas infrações que dizem respeito às condições da unidade, como falta de placa ou lâmpada queimada, a autuação é feita em cada unidade irregular (item 7), e não só na tratora.",
+          "dispositivo": "MBFT/2022, Parte Geral, item 7",
+          "soSimulado": true
+        },
+        {
+          "id": "a50-q083",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Nas infrações de estacionamento de combinação, autua-se pela placa da unidade tratora, e pela da tracionada somente se estiver desatrelada.",
+          "gabarito": "C",
+          "comentario": "Certo. Item 7: nas infrações de estacionamento da combinação, autua-se pela placa da unidade tratora, e pela placa da tracionada somente se ela estiver desatrelada.",
+          "dispositivo": "MBFT/2022, Parte Geral, item 7",
+          "soSimulado": true
+        },
+        {
+          "id": "a50-q084",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Não devem ser processadas as imagens de medidores fixos de velocidade para veículos de emergência do inciso VII do art. 29 do CTB devidamente caracterizados externamente.",
+          "gabarito": "C",
+          "comentario": "Certo. Item 7.1: não se processam as imagens de medidores fixos de velocidade de veículos de emergência do art. 29, VII, do CTB, desde que devidamente caracterizados externamente.",
+          "dispositivo": "MBFT/2022, Parte Geral, item 7.1",
+          "soSimulado": true
+        },
+        {
+          "id": "a50-q085",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Os veículos de emergência não caracterizados também têm suas imagens de medidores fixos desconsideradas.",
+          "gabarito": "E",
+          "comentario": "A regra exige que estejam devidamente caracterizados externamente.",
+          "dispositivo": "MBFT/2022, Parte Geral, item 7.1",
+          "soSimulado": true
+        },
+        {
+          "id": "a50-q086",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Na infração continuada, lavra-se um AIT a cada momento em que a conduta for observada.",
+          "gabarito": "E",
+          "comentario": "Errado. Na infração continuada lavra-se um único AIT (item 7), e não um a cada momento em que a conduta é observada.",
+          "dispositivo": "MBFT/2022, Parte Geral, item 7",
+          "soSimulado": true
+        },
+        {
+          "id": "a50-q087",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Nas infrações de circulação de combinação de veículos, autua-se preferencialmente a unidade tracionada.",
+          "gabarito": "E",
+          "comentario": "Preferencialmente a unidade tratora; só não sendo possível identificá-la é que se autua a tracionada.",
+          "dispositivo": "MBFT/2022, Parte Geral, item 7",
+          "soSimulado": true
+        },
+        {
+          "id": "a50-q088",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O campo Observações do AIT é sempre facultativo, ainda que a ficha exija informação para caracterizar a infração.",
+          "gabarito": "E",
+          "comentario": "Deve ser preenchido de forma obrigatória nas infrações cuja ficha exija informação para caracterizá-la, como o art. 169.",
+          "dispositivo": "MBFT/2022, Parte Geral, item 7, b",
+          "soSimulado": true
+        },
+        {
+          "id": "a50-q089",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Veículo estacionado irregularmente, sem remoção e sem ser movimentado, deve receber um novo AIT a cada dia em que permanecer no local.",
+          "gabarito": "E",
+          "comentario": "Errado. Veículo estacionado irregularmente, sem remoção e sem ser movimentado, gera um único AIT, independentemente do tempo (item 7). Não se autua de novo a cada dia.",
+          "dispositivo": "MBFT/2022, Parte Geral, item 7",
+          "soSimulado": true
+        },
+        {
+          "id": "a50-q090",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Ultrapassar pelo acostamento (art. 202) e transitar pelo acostamento (art. 193) são infrações concomitantes, com um AIT para cada.",
+          "gabarito": "E",
+          "comentario": "Errado. Ultrapassar pelo acostamento (art. 202) e transitar pelo acostamento (art. 193) são concorrentes, e autua-se apenas no art. 202 (item 7). Concomitantes seriam infrações independentes, cada uma com um AIT.",
+          "dispositivo": "MBFT/2022, Parte Geral, item 7",
+          "soSimulado": true
+        }
+      ]
+    },
+    {
+      "id": "a50-b3",
+      "titulo": "Medidas administrativas, habilitação e disposições finais (itens 8 a 10)",
+      "incidencia": "alta",
+      "lei": {
+        "artigo": "MBFT/2022, Parte Geral, itens 8, 9 e 10; CTB, arts. 269 a 278",
+        "texto": "8. MEDIDAS ADMINISTRATIVAS. Medidas administrativas são providências de caráter complementar, exigidas para a regularização de situações infracionais, sendo, em grande parte, de aplicação momentânea, e têm como objetivo prioritário impedir a continuidade da prática infracional, garantindo a proteção à vida e à incolumidade física das pessoas e não se confundem com penalidades. Compete à autoridade de trânsito com circunscrição sobre a via e seus agentes aplicar as medidas administrativas, considerando a necessidade de segurança e fluidez do trânsito. A ausência de registro no AIT da medida administrativa adotada ou a impossibilidade de sua aplicação ou conclusão não invalidam a autuação pela infração de trânsito. A eventual invalidação, anulação ou arquivamento do AIT não prejudicará, necessariamente, a medida administrativa aplicada pelo agente.\n\n8.1. RETENÇÃO DO VEÍCULO. Consiste na imobilização do veículo, pelo tempo necessário, no local da abordagem ou em local que seja garantida a segurança viária, para sanar determinada irregularidade, aplicável nas infrações em que esteja prevista esta medida. Quando a irregularidade for sanada, o veículo será liberado tão logo seja regularizada a situação. Na impossibilidade de sanar a falha no local da infração, o veículo poderá ser retirado por condutor regularmente habilitado, desde que ofereça condições de segurança para circulação e esteja devidamente licenciado, assinalando-se ao condutor prazo razoável, não superior a 30 (trinta) dias, para sua regularização, mediante registro no Renavam. O recolhimento do CRLV-e se dará com o lançamento, pelo órgão responsável pela fiscalização, desta medida no cadastro do veículo junto ao Renavam. No prazo assinalado no recibo, o infrator deverá providenciar a solução da irregularidade e apresentar o veículo no local indicado, onde, após comprovada a regularização, terá seu CRLV-e restituído. Caso o veículo seja flagrado, em circulação, fora do prazo estipulado no recibo, sem a devida regularização, deverá ser autuado pela respectiva irregularidade e recolhido ao depósito, nos termos do § 7º do art. 270 do CTB. Não efetuada a regularização no prazo concedido, será feito registro de restrição administrativa no Renavam, pelo órgão executivo de trânsito da UF de registro do veículo, que será retirada após comprovada a regularização. Quando se tratar de transporte coletivo conduzindo passageiros ou de veículo de carga transportando produto perigoso ou perecível, desde que o veículo ofereça condições de segurança para circulação em via pública, a retenção pode deixar de ser aplicada imediatamente. Não atendidas quaisquer das situações previstas, o veículo deverá ser removido ao depósito.\n\n8.2. REMOÇÃO DO VEÍCULO. Tem por finalidade restabelecer as condições de segurança e fluidez da via ou garantir a boa ordem administrativa. Consiste em deslocar o veículo do local onde é verificada a infração para depósito fixado pela autoridade de trânsito com circunscrição sobre a via. Quando a irregularidade puder ser sanada no local, o veículo será liberado tão logo seja regularizada a situação. Na impossibilidade de sanar a irregularidade no local, desde que o veículo ofereça condições de segurança para circulação e esteja devidamente licenciado, poderá ser retirado por condutor regularmente habilitado, mediante recolhimento do CRLV-e, assinalando-se prazo razoável, não superior a 15 (quinze) dias, para sua regularização. O veículo será removido ao depósito nos seguintes casos: I. quando a irregularidade não for sanada e não se apresentar o condutor regularmente habilitado e o veículo não reunir condições para transitar com segurança; II. quando o veículo não estiver devidamente registrado e licenciado; III. quando necessário à boa ordem administrativa. O atendimento à boa ordem administrativa se dará nas infrações em que, embora a irregularidade possa ter cessado em razão da abordagem, seja necessário garantir que a conduta não será praticada novamente, tendo como objetivo prioritário a proteção à vida, à Segurança Viária e à incolumidade física da pessoa, em consonância com o § 1º do art. 269 do CTB. São exemplos de infrações que ensejam o recolhimento do veículo ao depósito, quando necessário à boa ordem administrativa: arts. 173; 174; 175; 210; 230, I; 231, VIII; 239; 253; e 253-A.\n\nO veículo em estado de abandono ou acidentado poderá ser removido para o depósito fixado pelo órgão ou entidade competente, independentemente da existência de infração. Considera-se veículo em estado de abandono o estacionado na via ou em estacionamento público, sem capacidade de locomoção por meios próprios e que, devido a seu estado de conservação e processo de deterioração, ofereça risco à saúde pública, à segurança pública ou ao meio ambiente, independentemente de encontrar-se estacionado em local permitido. A remoção do veículo acidentado será realizada quando não houver responsável pelo bem no local do acidente. A remoção deve ser feita por meio de veículo destinado para esse fim, a serviço do órgão de trânsito, ou, na falta deste, valendo-se da própria capacidade de movimentação do veículo, desde que haja condições de segurança. Nas infrações de estacionamento em que se prevê a remoção, esta não será aplicada se o condutor, regularmente habilitado, retirar o veículo de onde se encontra irregularmente, desde que esteja devidamente licenciado e em condições de circulação, se a retirada ocorrer antes do início da operação de remoção, ou ainda, quando o agente avaliar que a operação trará ainda mais prejuízo à segurança e/ou fluidez da via. Considera-se iniciada a operação de remoção quando o veículo destinado à remoção (guincho) se encontrar no local da infração e o responsável pelo guincho já tiver iniciado qualquer procedimento mecânico de guinchamento, tais como destravamento do sistema de transmissão ou de frenagem, amarração de rodas, veículo sobre ao menos um dos patins, colocação de veículo na lança do guincho, ou subida de veículo, ainda que parcial, na plataforma do guincho, entre outros. A restituição dos veículos removidos só ocorrerá após o pagamento das multas, taxas e despesas com remoção e estada, além de outros encargos previstos na legislação específica.\n\n8.3. RECOLHIMENTO DO DOCUMENTO DE HABILITAÇÃO. É aplicada pela autoridade de trânsito quando da imposição da penalidade de suspensão do direito de dirigir ou de cassação da CNH/PPD, após o devido processo administrativo, com o objetivo de impedir a condução de veículos enquanto perdurar a suspensão ou cassação. Quando o condutor possuir CNH/PPD em meio físico, a autoridade notificará o condutor para que entregue a sua CNH. Quando em meio digital, colocará um bloqueio no aplicativo. O agente somente aplicará a medida de recolhimento de documento de habilitação quando flagrar o cometimento da infração do art. 162, II (dirigir veículo com CNH, PPD ou ACC cassada ou com suspensão do direito de dirigir). Nesse caso, quando o documento for apresentado em meio físico, o agente deve providenciar o seu recolhimento, mediante recibo, para encaminhamento à autoridade responsável pela suspensão ou cassação. Se em meio digital, o bloqueio já estará inserido no sistema do Renach. Quando o agente detectar indícios de inautenticidade ou adulteração, o documento deverá ser recolhido e encaminhado, juntamente com o condutor, para a Polícia Judiciária, nos termos do art. 272 do CTB.\n\n8.4. RECOLHIMENTO DO CERTIFICADO DE LICENCIAMENTO ANUAL (CLA/CRLV-e). Consiste na inserção, em sistema informatizado, de restrição do documento que certifica o licenciamento do veículo, com o objetivo de garantir que o proprietário promova a regularização de uma infração constatada. Deve ser aplicado: a) quando não for possível sanar a irregularidade no local da infração, nos casos em que esteja prevista a retenção ou a remoção e o veículo tenha sido liberado nos termos do § 2º do art. 270 e § 9º-A do art. 271 do CTB; b) quando houver fundada suspeita quanto à inautenticidade ou adulteração, devendo ser encaminhado, juntamente com o condutor, para a Polícia Judiciária, nos termos do art. 274 do CTB. A ciência do recolhimento digital dar-se-á por recibo entregue ao condutor ou por lançamento dessa medida em campo próprio ou no de observações do AIT.\n\n8.5. TRANSBORDO DO EXCESSO DE CARGA. Consiste na retirada ou remanejamento da carga de um veículo que exceda o limite de peso ou a capacidade máxima de tração, às expensas do proprietário, sem prejuízo da autuação cabível. A critério do agente, avaliados os riscos e as condições de segurança, poderá ser dispensado o remanejamento ou transbordo de produtos perigosos, produtos perecíveis, cargas vivas e passageiros. Nos casos em que não for dispensado, o veículo deverá ser recolhido ao depósito. 8.6. RECOLHIMENTO DE ANIMAIS SOLTOS nas vias e na faixa de domínio: tem o objetivo de garantir a segurança dos usuários; o animal deverá ser recolhido para depósito fixado pelo órgão competente, ou, excepcionalmente, para instalações públicas ou privadas dedicadas à guarda e preservação de animais; o recolhimento deixará de ocorrer se o responsável, presente no local, se dispuser a retirar o animal. 8.7. MEDIDAS ADMINISTRATIVAS INOMINADAS: além das relacionadas no art. 269, o CTB prevê medidas específicas para as infrações dos arts. 221 (apreensão das placas irregulares), 243 (recolhimento de placas e documentos), 245 (remoção de mercadoria e material), 255 (remoção de bicicleta) e 278 (retorno ao ponto de evasão).\n\n9. HABILITAÇÃO. Para a condução de veículos automotores é obrigatório o porte do documento de habilitação, apresentado no original e dentro da data de validade. O porte será dispensado quando, no momento da fiscalização, for possível ter acesso ao sistema informatizado para verificar se o condutor está habilitado. O documento não pode estar plastificado para que sua autenticidade possa ser verificada. São documentos de habilitação: I. ACC (habilita somente para conduzir ciclomotores e cicloelétricos); II. PPD (categorias A e B); III. CNH (categorias A, B, C, D e E); IV. Permissão Internacional para Dirigir (PID). 9.1. Condutor oriundo de país estrangeiro: o condutor de veículo automotor, oriundo de país estrangeiro e nele habilitado, desde que penalmente imputável no Brasil, poderá dirigir no território nacional quando amparado por convenções ou acordos internacionais, ratificados e aprovados pelo Brasil e, igualmente, pela adoção do Princípio da Reciprocidade, no prazo máximo de 180 dias, respeitada a validade da habilitação de origem, conforme regulamentação de resolução do Contran. O agente deverá verificar se o país de origem é signatário de convenções ou acordos internacionais ratificados e aprovados pelo Brasil, informação disponível em sítio eletrônico do Órgão Máximo Executivo da União.\n\n10. DISPOSIÇÕES FINAIS. O condutor de motocicleta, motoneta e ciclomotor, quando desmontado e empurrando o veículo nas vias públicas, não se equipara ao pedestre, exceto em caso de defeito, pane mecânica ou elétrica. O simples abandono de veículo em via pública, estacionado em local não proibido pela sinalização, não caracteriza infração de trânsito. Os órgãos e entidades executivos do SNT poderão celebrar convênio delegando as atividades previstas no CTB, com vistas à maior eficiência e à segurança para os usuários da via. Em razão de ser a legislação de trânsito dinâmica, alterações eventuais serão automaticamente recepcionadas, no que couber, pelo Manual."
+      },
+      "explicacao": "**MEDIDAS ADMINISTRATIVAS (item 8):** **providências COMPLEMENTARES para regularizar situações infracionais, em geral de aplicação MOMENTÂNEA, para IMPEDIR a CONTINUIDADE da infração e proteger a vida; NÃO se confundem com PENALIDADES.** **Compete à AUTORIDADE com circunscrição sobre a via e a seus AGENTES.** **A AUSÊNCIA de registro da medida no AIT, ou a impossibilidade de aplicá-la ou concluí-la, NÃO INVALIDA a autuação; e a invalidação, anulação ou arquivamento do AIT NÃO prejudica, necessariamente, a medida aplicada.**\n\n**RETENÇÃO (8.1):** **IMOBILIZAÇÃO do veículo, pelo tempo necessário, no local da abordagem ou em local seguro, para SANAR a irregularidade.** **Sanada: LIBERADO.** **Sem sanar no local: pode ser retirado por CONDUTOR HABILITADO, se tiver segurança e estiver LICENCIADO, com PRAZO RAZOÁVEL, NÃO SUPERIOR A 30 DIAS, com registro no RENAVAM e RECOLHIMENTO do CRLV-e (lançado no cadastro).** **Flagrado em circulação FORA do prazo sem regularizar: AUTUADO pela irregularidade e RECOLHIDO AO DEPÓSITO (CTB, art. 270, § 7º).** **Prazo vencido sem regularização: RESTRIÇÃO ADMINISTRATIVA no Renavam, pelo órgão da UF de registro, retirada após a regularização.** **TRANSPORTE COLETIVO com passageiros, CARGA PERIGOSA ou PERECÍVEL (com segurança para circular): a retenção pode deixar de ser aplicada IMEDIATAMENTE.** **Não atendidas as situações: REMOÇÃO ao depósito.**\n\n**REMOÇÃO (8.2):** **finalidade: restabelecer SEGURANÇA e FLUIDEZ ou garantir a BOA ORDEM ADMINISTRATIVA; desloca o veículo para DEPÓSITO fixado pela autoridade.** **Sem sanar no local: pode ser retirado por habilitado, com segurança e licenciamento, MEDIANTE RECOLHIMENTO DO CRLV-e e prazo NÃO SUPERIOR A 15 DIAS.** **REMOVE-SE: I irregularidade não sanada, sem habilitado e sem condições de segurança; II veículo NÃO registrado e licenciado; III BOA ORDEM ADMINISTRATIVA.** **Boa ordem administrativa: a abordagem fez cessar, mas é preciso garantir que NÃO se repita (CTB, art. 269, § 1º). Exemplos: arts. 173, 174, 175, 210, 230 I, 231 VIII, 239, 253 e 253-A.**\n\n**ABANDONO e ACIDENTADO:** **podem ser removidos INDEPENDENTEMENTE de infração.** **ABANDONO: estacionado, SEM capacidade de locomoção, com deterioração que ofereça RISCO à saúde, segurança pública ou ao meio ambiente, MESMO em local PERMITIDO.** **ACIDENTADO: removido quando NÃO houver RESPONSÁVEL no local.** **Remoção com veículo do órgão (guincho) ou, na falta, pela própria capacidade, com segurança.**\n\n**NÃO SE REMOVE (estacionamento):** **se habilitado retira o veículo ANTES do INÍCIO da operação (licenciado e em condições), ou se o agente avaliar que a remoção piora a segurança/fluidez.** **A operação COMEÇA quando o GUINCHO está no local e já foi INICIADO algum procedimento mecânico (destravar transmissão ou freio, amarrar rodas, veículo sobre ao menos um patim, na lança, ou parte na plataforma).** **A RESTITUIÇÃO só após pagar MULTAS, TAXAS e DESPESAS de remoção e estada, mais outros encargos.**\n\n**RECOLHIMENTO DA HABILITAÇÃO (8.3):** **aplicado pela AUTORIDADE na SUSPENSÃO ou CASSAÇÃO, APÓS o processo administrativo; físico: notifica-se para ENTREGAR; digital: BLOQUEIO no aplicativo.** **O AGENTE só recolhe quando FLAGRAR o art. 162, II (CNH, PPD ou ACC CASSADA ou com SUSPENSÃO); físico: recolhe com RECIBO e encaminha à autoridade; digital: o bloqueio já está no RENACH.** **Indícios de INAUTENTICIDADE ou ADULTERAÇÃO: recolhe e encaminha com o condutor à POLÍCIA JUDICIÁRIA (CTB, art. 272).**\n\n**RECOLHIMENTO DO CLA/CRLV-e (8.4):** **inserção de RESTRIÇÃO no sistema para garantir que o PROPRIETÁRIO regularize; aplica-se (a) quando não se sanou a irregularidade no local nos casos de retenção ou remoção com liberação (CTB, art. 270, § 2º, e art. 271, § 9º-A) e (b) com fundada suspeita de inautenticidade ou adulteração, com encaminhamento à Polícia Judiciária (CTB, art. 274).**\n\n**TRANSBORDO (8.5):** **retirada ou remanejamento da carga que excede PESO ou capacidade de TRAÇÃO, ÀS EXPENSAS DO PROPRIETÁRIO, SEM prejuízo da autuação; o agente pode DISPENSAR para PERIGOSOS, PERECÍVEIS, CARGAS VIVAS e PASSAGEIROS; não dispensado: veículo ao DEPÓSITO.** **ANIMAIS SOLTOS (8.6): recolhidos para depósito ou instalações de guarda; NÃO se recolhe se o RESPONSÁVEL presente se dispuser a retirar.** **INOMINADAS (8.7): art. 221 (apreensão das placas irregulares), 243 (recolhimento de placas e documentos), 245 (remoção de mercadoria e material), 255 (remoção de bicicleta), 278 (retorno ao ponto de evasão).**\n\n**HABILITAÇÃO (item 9):** **PORTE do documento, ORIGINAL e DENTRO DA VALIDADE; dispensado se for possível consultar o SISTEMA; NÃO pode estar PLASTIFICADO.** **Documentos: ACC (só ciclomotores e cicloelétricos), PPD (categorias A e B), CNH (A a E), PID.** **ESTRANGEIRO: habilitado no país de origem, PENALMENTE IMPUTÁVEL no Brasil, amparado por CONVENÇÃO/ACORDO ou RECIPROCIDADE, por até 180 DIAS, respeitada a validade.**\n\n**DISPOSIÇÕES FINAIS (item 10):** **condutor de moto, motoneta ou ciclomotor DESMONTADO e EMPURRANDO NÃO se equipara ao PEDESTRE, EXCETO em defeito, pane mecânica ou elétrica.** **O simples ABANDONO de veículo em local NÃO proibido NÃO é infração.** **Convênios para delegar atividades; alterações da legislação são automaticamente recepcionadas pelo Manual, no que couber.**",
+      "resumo": [
+        "Medidas administrativas são complementares, impedem a continuidade da infração e não se confundem com penalidades; a falta de registro no AIT não invalida a autuação.",
+        "Retenção: imobiliza o veículo para sanar a irregularidade; liberação com condutor habilitado exige prazo de até 30 dias, CRLV-e recolhido e registro no Renavam.",
+        "Remoção: restabelece segurança e fluidez ou a boa ordem administrativa; retirada por habilitado exige prazo de até 15 dias e CRLV-e recolhido.",
+        "Veículo abandonado ou acidentado pode ser removido independentemente de infração; o acidentado é removido quando não há responsável no local.",
+        "A remoção não é aplicada se o condutor habilitado retirar o veículo antes do início da operação, que começa com procedimento mecânico do guincho no local.",
+        "O recolhimento do documento de habilitação decorre de suspensão ou cassação; o agente só o aplica ao flagrar o art. 162, II, ou com indício de adulteração.",
+        "O recolhimento do CRLV-e é uma restrição no sistema para o proprietário regularizar a infração, ou com suspeita de adulteração.",
+        "No transbordo, o agente pode dispensar produtos perigosos, perecíveis, cargas vivas e passageiros; animais soltos são recolhidos, salvo se o responsável os retirar.",
+        "Documentos de habilitação: ACC, PPD, CNH e PID; estrangeiro dirige até 180 dias, com convenção ou reciprocidade; abandono simples de veículo em local permitido não é infração."
+      ],
+      "macete": "RETENÇÃO ≤ 30 dias · REMOÇÃO ≤ 15 dias (com CRLV-e recolhido). Boa ordem: 173 · 174 · 175 · 210 · 230 I · 231 VIII · 239 · 253 · 253-A. Remoção NÃO se faz se habilitado retira ANTES do início do guincho. Habilitação recolhida pelo AGENTE: art. 162, II (cassada/suspensa) ou adulteração. Inominadas: 221 · 243 · 245 · 255 · 278. Documentos: ACC · PPD · CNH · PID. Estrangeiro: 180 dias. Moto empurrada ≠ pedestre (exceto pane).",
+      "pegadinhas": [
+        "Dizer que medida administrativa é penalidade (não se confundem).",
+        "Dizer que a falta de registro da medida no AIT invalida a autuação (não invalida).",
+        "Dizer que o prazo da retenção é de 15 dias e o da remoção é de 30 (retenção até 30; remoção até 15).",
+        "Dizer que o veículo em estado de abandono só pode ser removido se estiver em local proibido (mesmo em local permitido).",
+        "Dizer que a remoção sempre ocorre mesmo que o condutor retire o veículo antes do guincho começar (não se aplica se retirado antes do início da operação).",
+        "Dizer que a restituição do veículo removido ocorre antes do pagamento de multas e despesas (só após).",
+        "Dizer que o agente recolhe a habilitação de qualquer infrator (só ao flagrar o art. 162, II, ou com indício de adulteração).",
+        "Dizer que o transbordo é custeado pelo órgão de trânsito (é às expensas do proprietário).",
+        "Dizer que a CNH plastificada é válida (não pode estar plastificada).",
+        "Dizer que o condutor de moto empurrando o veículo é sempre equiparado ao pedestre (não, exceto em pane)."
+      ],
+      "questoes": [
+        {
+          "id": "a50-q091",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "As medidas administrativas são providências de caráter complementar que visam impedir a continuidade da prática infracional e não se confundem com penalidades.",
+          "gabarito": "C",
+          "comentario": "Certo. Item 8: medidas administrativas são providências complementares para regularizar situações infracionais, em grande parte momentâneas, que impedem a continuidade da infração e protegem a vida e a incolumidade das pessoas. Não são penalidades.",
+          "dispositivo": "MBFT/2022, Parte Geral, item 8"
+        },
+        {
+          "id": "a50-q092",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "As medidas administrativas têm natureza de penalidade e dependem do trânsito em julgado do processo administrativo.",
+          "gabarito": "E",
+          "comentario": "Não se confundem com penalidades; em grande parte têm aplicação momentânea.",
+          "dispositivo": "MBFT/2022, Parte Geral, item 8"
+        },
+        {
+          "id": "a50-q093",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Compete à autoridade de trânsito com circunscrição sobre a via e a seus agentes aplicar as medidas administrativas.",
+          "gabarito": "C",
+          "comentario": "Certo. Item 8: compete à autoridade de trânsito com circunscrição sobre a via e a seus agentes aplicar as medidas administrativas, considerando a segurança e a fluidez do trânsito.",
+          "dispositivo": "MBFT/2022, Parte Geral, item 8"
+        },
+        {
+          "id": "a50-q094",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "A ausência de registro no AIT da medida administrativa adotada não invalida a autuação pela infração.",
+          "gabarito": "C",
+          "comentario": "Certo. Item 8: a ausência de registro no AIT da medida administrativa adotada não invalida a autuação pela infração.",
+          "dispositivo": "MBFT/2022, Parte Geral, item 8"
+        },
+        {
+          "id": "a50-q095",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "A impossibilidade de aplicar ou concluir a medida administrativa invalida a autuação.",
+          "gabarito": "E",
+          "comentario": "Errado. Item 8: a impossibilidade de aplicar ou concluir a medida administrativa não invalida a autuação. A infração e a medida são independentes.",
+          "dispositivo": "MBFT/2022, Parte Geral, item 8"
+        },
+        {
+          "id": "a50-q096",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "A invalidação ou arquivamento do AIT não prejudica, necessariamente, a medida administrativa aplicada pelo agente.",
+          "gabarito": "C",
+          "comentario": "Certo. Item 8: a invalidação, anulação ou arquivamento do AIT não prejudica, necessariamente, a medida administrativa que o agente aplicou. A medida e o auto são independentes.",
+          "dispositivo": "MBFT/2022, Parte Geral, item 8"
+        },
+        {
+          "id": "a50-q097",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "A retenção consiste na imobilização do veículo, pelo tempo necessário, no local da abordagem ou em local que garanta a segurança viária, para sanar a irregularidade.",
+          "gabarito": "C",
+          "comentario": "Certo. Item 8.1: a retenção imobiliza o veículo pelo tempo necessário, no local da abordagem ou em local que garanta a segurança viária, para sanar a irregularidade.",
+          "dispositivo": "MBFT/2022, Parte Geral, item 8.1"
+        },
+        {
+          "id": "a50-q098",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Na retenção, sendo impossível sanar a falha no local, o veículo pode ser retirado por condutor habilitado, com segurança e licenciado, assinalando-se prazo não superior a 120 dias para regularização.",
+          "gabarito": "E",
+          "comentario": "Errado. O item trocou “30 dias” por “120 dias”; o correto é “30 dias”. (MBFT/2022, Parte Geral, item 8.1).",
+          "dispositivo": "MBFT/2022, Parte Geral, item 8.1"
+        },
+        {
+          "id": "a50-q099",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Na retenção, o prazo assinalado para a regularização do veículo é de até 15 dias.",
+          "gabarito": "E",
+          "comentario": "Na retenção, é não superior a 30 dias; 15 dias é o da remoção.",
+          "dispositivo": "MBFT/2022, Parte Geral, item 8.1 e 8.2"
+        },
+        {
+          "id": "a50-q100",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Flagrado em circulação fora do prazo do recibo da retenção sem regularizar, o veículo deve ser autuado pela irregularidade e recolhido ao depósito, nos termos do § 7º do art. 270 do CTB.",
+          "gabarito": "C",
+          "comentario": "Certo. Item 8.1: se o veículo for flagrado em circulação fora do prazo do recibo da retenção, sem regularizar, é autuado pela irregularidade e recolhido ao depósito (art. 270, § 7º, do CTB).",
+          "dispositivo": "MBFT/2022, Parte Geral, item 8.1"
+        },
+        {
+          "id": "a50-q101",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Não efetuada a regularização no prazo, é registrada restrição administrativa no Renavam pelo órgão de trânsito da UF de registro do veículo, retirada após comprovada a regularização.",
+          "gabarito": "C",
+          "comentario": "Certo. Item 8.1: não feita a regularização no prazo, o órgão de trânsito da UF de registro do veículo registra restrição administrativa no Renavam, retirada só depois de comprovada a regularização.",
+          "dispositivo": "MBFT/2022, Parte Geral, item 8.1"
+        },
+        {
+          "id": "a50-q102",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Em transporte coletivo conduzindo passageiros ou veículo de carga com produto perigoso ou perecível, desde que com condições de segurança, a retenção pode deixar de ser aplicada imediatamente.",
+          "gabarito": "C",
+          "comentario": "Certo. Item 8.1: em transporte coletivo com passageiros ou veículo de carga com produto perigoso ou perecível, desde que ofereça segurança para circular, a retenção pode deixar de ser aplicada imediatamente.",
+          "dispositivo": "MBFT/2022, Parte Geral, item 8.1"
+        },
+        {
+          "id": "a50-q103",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "A remoção tem por finalidade restabelecer as condições de segurança e fluidez da via ou garantir a boa ordem administrativa.",
+          "gabarito": "C",
+          "comentario": "Certo. Item 8.2: a remoção serve para restabelecer a segurança e a fluidez da via ou garantir a boa ordem administrativa, levando o veículo ao depósito fixado pela autoridade de trânsito.",
+          "dispositivo": "MBFT/2022, Parte Geral, item 8.2"
+        },
+        {
+          "id": "a50-q104",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Na remoção, sendo impossível sanar a irregularidade no local, o veículo pode ser retirado por condutor habilitado, mediante recolhimento do CRLV-e e prazo não superior a 60 dias.",
+          "gabarito": "E",
+          "comentario": "Errado. O item trocou “15 dias” por “60 dias”; o correto é “15 dias”. (MBFT/2022, Parte Geral, item 8.2).",
+          "dispositivo": "MBFT/2022, Parte Geral, item 8.2"
+        },
+        {
+          "id": "a50-q105",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O veículo será removido ao depósito quando não estiver devidamente registrado e licenciado.",
+          "gabarito": "C",
+          "comentario": "Certo. Item 8.2, II: o veículo sem registro e licenciamento regular é removido ao depósito.",
+          "dispositivo": "MBFT/2022, Parte Geral, item 8.2"
+        },
+        {
+          "id": "a50-q106",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O veículo será removido quando necessário à boa ordem administrativa.",
+          "gabarito": "C",
+          "comentario": "Certo. Item 8.2, III: o veículo é removido quando isso for necessário à boa ordem administrativa.",
+          "dispositivo": "MBFT/2022, Parte Geral, item 8.2",
+          "soSimulado": true
+        },
+        {
+          "id": "a50-q107",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "A boa ordem administrativa se dá nas infrações em que, embora a irregularidade possa ter cessado em razão da abordagem, seja necessário garantir que a conduta não será praticada novamente.",
+          "gabarito": "C",
+          "comentario": "Certo. Item 8.2, IV: a boa ordem administrativa se aplica às infrações em que a irregularidade pode ter cessado com a abordagem, mas é preciso garantir que a conduta não se repita.",
+          "dispositivo": "MBFT/2022, Parte Geral, item 8.2",
+          "soSimulado": true
+        },
+        {
+          "id": "a50-q108",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Entre as infrações que ensejam recolhimento ao depósito por boa ordem administrativa estão as dos arts. 173, 174, 175, 210, 230, I, 231, VIII, 239, 253 e 253-A do CTB.",
+          "gabarito": "C",
+          "comentario": "Certo. Item 8.2, V: arts. 173, 174, 175, 210, 230, I, 231, VIII, 239, 253 e 253-A do CTB são exemplos de infrações que levam ao recolhimento ao depósito por boa ordem administrativa.",
+          "dispositivo": "MBFT/2022, Parte Geral, item 8.2",
+          "soSimulado": true
+        },
+        {
+          "id": "a50-q109",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O veículo em estado de abandono ou acidentado só pode ser removido se houver infração à legislação de trânsito.",
+          "gabarito": "E",
+          "comentario": "Pode ser removido independentemente da existência de infração.",
+          "dispositivo": "MBFT/2022, Parte Geral, item 8.2",
+          "soSimulado": true
+        },
+        {
+          "id": "a50-q110",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Considera-se em estado de abandono o veículo estacionado sem capacidade de locomoção por meios próprios e que, pela deterioração, ofereça risco à saúde pública, à segurança pública ou ao meio ambiente, ainda que em local permitido.",
+          "gabarito": "C",
+          "comentario": "Certo. Item 8.2: está em estado de abandono o veículo estacionado sem capacidade de locomoção própria que, pela deterioração, oferece risco à saúde pública, à segurança pública ou ao meio ambiente, mesmo em local permitido.",
+          "dispositivo": "MBFT/2022, Parte Geral, item 8.2",
+          "soSimulado": true
+        },
+        {
+          "id": "a50-q111",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O veículo acidentado é removido quando não houver responsável pelo bem no local do acidente.",
+          "gabarito": "C",
+          "comentario": "Certo. Item 8.2: o veículo acidentado é removido quando não há responsável pelo bem no local do acidente.",
+          "dispositivo": "MBFT/2022, Parte Geral, item 8.2",
+          "soSimulado": true
+        },
+        {
+          "id": "a50-q112",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Nas infrações de estacionamento com previsão de remoção, esta não é aplicada se o condutor habilitado retirar o veículo antes do início da operação de remoção.",
+          "gabarito": "C",
+          "comentario": "Certo. Item 8.2: nas infrações de estacionamento com previsão de remoção, a remoção não é aplicada se o condutor habilitado retirar o veículo antes de iniciada a operação.",
+          "dispositivo": "MBFT/2022, Parte Geral, item 8.2",
+          "soSimulado": true
+        },
+        {
+          "id": "a50-q113",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Considera-se iniciada a operação de remoção quando o guincho se encontra no local e já foi iniciado qualquer procedimento mecânico de guinchamento, como a amarração de rodas.",
+          "gabarito": "C",
+          "comentario": "Certo. Item 8.2: a operação de remoção considera-se iniciada quando o guincho está no local e já começou qualquer procedimento mecânico de guinchamento, como amarrar as rodas.",
+          "dispositivo": "MBFT/2022, Parte Geral, item 8.2",
+          "soSimulado": true
+        },
+        {
+          "id": "a50-q114",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "A operação de remoção considera-se iniciada assim que o guincho é acionado pela central, ainda que não tenha chegado ao local.",
+          "gabarito": "E",
+          "comentario": "É preciso que o guincho esteja no local e que tenha sido iniciado procedimento mecânico de guinchamento.",
+          "dispositivo": "MBFT/2022, Parte Geral, item 8.2",
+          "soSimulado": true
+        },
+        {
+          "id": "a50-q115",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "A restituição dos veículos removidos só ocorre após o pagamento das multas, taxas e despesas com remoção e estada, além de outros encargos legais.",
+          "gabarito": "C",
+          "comentario": "Certo. Item 8.2: a restituição do veículo removido só ocorre depois do pagamento das multas, taxas e despesas de remoção e estada, além dos outros encargos legais.",
+          "dispositivo": "MBFT/2022, Parte Geral, item 8.2",
+          "soSimulado": true
+        },
+        {
+          "id": "a50-q116",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O veículo removido é restituído imediatamente ao proprietário, que paga os encargos depois.",
+          "gabarito": "E",
+          "comentario": "Errado. A restituição do veículo removido só ocorre depois do pagamento dos encargos (item 8.2). O proprietário não retira o veículo para pagar depois.",
+          "dispositivo": "MBFT/2022, Parte Geral, item 8.2",
+          "soSimulado": true
+        },
+        {
+          "id": "a50-q117",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "A medida de recolhimento do documento de habilitação é aplicada pela autoridade quando da imposição da suspensão do direito de dirigir ou da cassação, após o devido processo administrativo.",
+          "gabarito": "C",
+          "comentario": "Certo. Item 8.3: o recolhimento do documento de habilitação é aplicado pela autoridade ao impor suspensão do direito de dirigir ou cassação, depois do devido processo administrativo.",
+          "dispositivo": "MBFT/2022, Parte Geral, item 8.3",
+          "soSimulado": true
+        },
+        {
+          "id": "a50-q118",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Se a CNH for digital, a autoridade coloca um bloqueio no aplicativo, indicando a suspensão ou cassação.",
+          "gabarito": "C",
+          "comentario": "Certo. Item 8.3: se a CNH é digital, a autoridade coloca um bloqueio no aplicativo, que indica a suspensão ou a cassação. Não há documento físico para recolher.",
+          "dispositivo": "MBFT/2022, Parte Geral, item 8.3",
+          "soSimulado": true
+        },
+        {
+          "id": "a50-q119",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O agente da autoridade somente aplica o recolhimento do documento de habilitação ao flagrar a infração do art. 162, II do CTB.",
+          "gabarito": "C",
+          "comentario": "Certo. Item 8.3: o agente da autoridade só recolhe o documento de habilitação no flagrante da infração do art. 162, II, do CTB.",
+          "dispositivo": "MBFT/2022, Parte Geral, item 8.3",
+          "soSimulado": true
+        },
+        {
+          "id": "a50-q120",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O agente recolhe a CNH de qualquer condutor que cometa infração grave.",
+          "gabarito": "E",
+          "comentario": "Só aplica ao flagrar a infração do art. 162, II (e nos casos de indício de inautenticidade).",
+          "dispositivo": "MBFT/2022, Parte Geral, item 8.3",
+          "soSimulado": true
+        },
+        {
+          "id": "a50-q121",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Quando o agente detectar indícios de inautenticidade ou adulteração do documento de habilitação, deve recolhê-lo e encaminhá-lo, juntamente com o condutor, à Polícia Judiciária.",
+          "gabarito": "C",
+          "comentario": "Certo. Item 8.3: com indícios de inautenticidade ou adulteração do documento de habilitação, o agente o recolhe e o encaminha, junto com o condutor, à Polícia Judiciária.",
+          "dispositivo": "MBFT/2022, Parte Geral, item 8.3",
+          "soSimulado": true
+        },
+        {
+          "id": "a50-q122",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O recolhimento do CLA/CRLV-e consiste na inserção, em sistema, de restrição do documento do licenciamento, para garantir que o proprietário regularize a infração constatada.",
+          "gabarito": "C",
+          "comentario": "Certo. Item 8.4: o recolhimento do CLA/CRLV-e é a inserção em sistema de restrição do documento do licenciamento, para garantir que o proprietário regularize a infração constatada.",
+          "dispositivo": "MBFT/2022, Parte Geral, item 8.4",
+          "soSimulado": true
+        },
+        {
+          "id": "a50-q123",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O recolhimento do CRLV-e aplica-se quando houver fundada suspeita de inautenticidade ou adulteração, com encaminhamento do condutor à Polícia Judiciária.",
+          "gabarito": "C",
+          "comentario": "Certo. Item 8.4, b: o CRLV-e é recolhido quando há fundada suspeita de inautenticidade ou adulteração, e o condutor é encaminhado à Polícia Judiciária.",
+          "dispositivo": "MBFT/2022, Parte Geral, item 8.4",
+          "soSimulado": true
+        },
+        {
+          "id": "a50-q124",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O transbordo do excesso de carga é feito às expensas do órgão de trânsito.",
+          "gabarito": "E",
+          "comentario": "Errado. O transbordo do excesso de carga é feito às expensas do proprietário, sem prejuízo da autuação (item 8.5). O órgão de trânsito não paga.",
+          "dispositivo": "MBFT/2022, Parte Geral, item 8.5",
+          "soSimulado": true
+        },
+        {
+          "id": "a50-q125",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "No transbordo, o agente pode dispensar o remanejamento de produtos perigosos, perecíveis, cargas vivas e passageiros, avaliados os riscos.",
+          "gabarito": "C",
+          "comentario": "Certo. Item 8.5: no transbordo, o agente pode dispensar o remanejamento de produtos perigosos, perecíveis, cargas vivas e passageiros, avaliando os riscos.",
+          "dispositivo": "MBFT/2022, Parte Geral, item 8.5",
+          "soSimulado": true
+        },
+        {
+          "id": "a50-q126",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Não dispensado o remanejamento ou transbordo da carga, o veículo deve ser recolhido ao depósito.",
+          "gabarito": "C",
+          "comentario": "Certo. Item 8.5: se o remanejamento ou transbordo não for dispensado, o veículo deve ser recolhido ao depósito.",
+          "dispositivo": "MBFT/2022, Parte Geral, item 8.5",
+          "soSimulado": true
+        },
+        {
+          "id": "a50-q127",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O recolhimento de animais soltos deixa de ocorrer se o responsável, presente no local, se dispuser a retirar o animal.",
+          "gabarito": "C",
+          "comentario": "Certo. Item 8.6: o recolhimento de animais soltos deixa de ocorrer se o responsável, presente no local, se dispuser a retirar o animal.",
+          "dispositivo": "MBFT/2022, Parte Geral, item 8.6",
+          "soSimulado": true
+        },
+        {
+          "id": "a50-q128",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Os arts. 221, 243, 245, 255 e 278 do CTB trazem medidas administrativas específicas, além das do art. 269.",
+          "gabarito": "C",
+          "comentario": "Certo. Item 8.7: além das medidas do art. 269, os arts. 221, 243, 245, 255 e 278 do CTB trazem medidas administrativas específicas.",
+          "dispositivo": "MBFT/2022, Parte Geral, item 8.7",
+          "soSimulado": true
+        },
+        {
+          "id": "a50-q129",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "A remoção de bicicleta é medida administrativa prevista especificamente para a infração do art. 255 do CTB.",
+          "gabarito": "C",
+          "comentario": "Certo. Item 8.7: a remoção de bicicleta é medida administrativa prevista especificamente para a infração do art. 255 do CTB.",
+          "dispositivo": "MBFT/2022, Parte Geral, item 8.7",
+          "soSimulado": true
+        },
+        {
+          "id": "a50-q130",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Para conduzir veículos automotores é obrigatório o porte do documento de habilitação, no original e dentro da validade.",
+          "gabarito": "C",
+          "comentario": "Certo. Item 9: para conduzir veículos automotores é obrigatório portar o documento de habilitação, no original e dentro da validade.",
+          "dispositivo": "MBFT/2022, Parte Geral, item 9",
+          "soSimulado": true
+        },
+        {
+          "id": "a50-q131",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O porte do documento de habilitação é dispensado quando for possível acessar o sistema informatizado para verificar se o condutor está habilitado.",
+          "gabarito": "C",
+          "comentario": "Certo. Item 9: o porte do documento é dispensado quando o agente puder acessar o sistema informatizado e verificar que o condutor está habilitado.",
+          "dispositivo": "MBFT/2022, Parte Geral, item 9",
+          "soSimulado": true
+        },
+        {
+          "id": "a50-q132",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O documento de habilitação plastificado é válido, pois a plastificação protege o documento.",
+          "gabarito": "E",
+          "comentario": "Não pode estar plastificado, para que a autenticidade possa ser verificada.",
+          "dispositivo": "MBFT/2022, Parte Geral, item 9",
+          "soSimulado": true
+        },
+        {
+          "id": "a50-q133",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "A ACC habilita o condutor somente para conduzir ciclomotores e cicloelétricos.",
+          "gabarito": "C",
+          "comentario": "Certo. Item 9: a ACC (Autorização para Conduzir Ciclomotores) habilita somente para ciclomotores e cicloelétricos. Quem tem só ACC não pode conduzir moto.",
+          "dispositivo": "MBFT/2022, Parte Geral, item 9",
+          "soSimulado": true
+        },
+        {
+          "id": "a50-q134",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "A PPD abrange as categorias A, B, C, D e E.",
+          "gabarito": "E",
+          "comentario": "Errado. A PPD (Permissão para Dirigir) abrange as categorias A e B, e as categorias A a E fazem parte da CNH (item 9).",
+          "dispositivo": "MBFT/2022, Parte Geral, item 9",
+          "soSimulado": true
+        },
+        {
+          "id": "a50-q135",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O condutor de país estrangeiro, nele habilitado e penalmente imputável no Brasil, pode dirigir amparado por convenção, acordo ou reciprocidade, pelo prazo máximo de 720 dias, respeitada a validade da habilitação de origem.",
+          "gabarito": "E",
+          "comentario": "Errado. O item trocou “180 dias” por “720 dias”; o correto é “180 dias”. (MBFT/2022, Parte Geral, item 9.1).",
+          "dispositivo": "MBFT/2022, Parte Geral, item 9.1",
+          "soSimulado": true
+        },
+        {
+          "id": "a50-q136",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O condutor de moto que está desmontado e empurrando o veículo não se equipara ao pedestre, exceto em caso de defeito ou pane mecânica ou elétrica.",
+          "gabarito": "C",
+          "comentario": "Certo. Item 10: o condutor de moto desmontado e empurrando o veículo não se equipara ao pedestre, exceto em caso de defeito ou pane mecânica ou elétrica.",
+          "dispositivo": "MBFT/2022, Parte Geral, item 10",
+          "soSimulado": true
+        },
+        {
+          "id": "a50-q137",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O simples abandono de veículo em via pública, estacionado em local não proibido pela sinalização, caracteriza infração de trânsito.",
+          "gabarito": "E",
+          "comentario": "Errado. O simples abandono de veículo em via pública, estacionado em local não proibido pela sinalização, não caracteriza infração de trânsito (item 10). A irregularidade depende de proibição ou de outra violação.",
+          "dispositivo": "MBFT/2022, Parte Geral, item 10",
+          "soSimulado": true
+        },
+        {
+          "id": "a50-q138",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "As alterações eventuais da legislação de trânsito são automaticamente recepcionadas, no que couber, pelo Manual.",
+          "gabarito": "C",
+          "comentario": "Certo. Item 10: as alterações eventuais da legislação de trânsito são recepcionadas automaticamente pelo Manual, no que couber, sem esperar nova edição.",
+          "dispositivo": "MBFT/2022, Parte Geral, item 10",
+          "soSimulado": true
+        },
+        {
+          "id": "a50-q139",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Na remoção, o veículo é retirado por condutor habilitado sem qualquer recolhimento de documento.",
+          "gabarito": "E",
+          "comentario": "A retirada se dá mediante recolhimento do CRLV-e, com prazo não superior a 15 dias.",
+          "dispositivo": "MBFT/2022, Parte Geral, item 8.2",
+          "soSimulado": true
+        },
+        {
+          "id": "a50-q140",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O agente deve recolher a CNH de qualquer condutor que cometa infração gravíssima.",
+          "gabarito": "E",
+          "comentario": "O agente só aplica a medida ao flagrar a infração do art. 162, II, ou diante de indícios de inautenticidade ou adulteração.",
+          "dispositivo": "MBFT/2022, Parte Geral, item 8.3",
+          "soSimulado": true
+        },
+        {
+          "id": "a50-q141",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O recolhimento de animais soltos ocorre mesmo que o responsável, presente no local, se disponha a retirá-los.",
+          "gabarito": "E",
+          "comentario": "O recolhimento deixará de ocorrer se o responsável presente se dispuser a retirar o animal.",
+          "dispositivo": "MBFT/2022, Parte Geral, item 8.6",
+          "soSimulado": true
+        },
+        {
+          "id": "a50-q142",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O animal recolhido só pode ser levado para depósito do órgão de trânsito, nunca para instalações privadas.",
+          "gabarito": "E",
+          "comentario": "Excepcionalmente, pode ser levado a instalações públicas ou privadas dedicadas à guarda e preservação de animais.",
+          "dispositivo": "MBFT/2022, Parte Geral, item 8.6",
+          "soSimulado": true
+        },
+        {
+          "id": "a50-q143",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "A ACC habilita o condutor a conduzir qualquer veículo automotor de duas rodas.",
+          "gabarito": "E",
+          "comentario": "Errado. A ACC habilita somente a conduzir ciclomotores e cicloelétricos (item 9), e não qualquer veículo automotor de duas rodas.",
+          "dispositivo": "MBFT/2022, Parte Geral, item 9",
+          "soSimulado": true
+        },
+        {
+          "id": "a50-q144",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O condutor estrangeiro habilitado em seu país pode dirigir no Brasil por prazo indeterminado, enquanto a habilitação de origem estiver válida.",
+          "gabarito": "E",
+          "comentario": "O prazo máximo é de 180 dias, respeitada a validade da habilitação de origem.",
+          "dispositivo": "MBFT/2022, Parte Geral, item 9.1",
+          "soSimulado": true
+        },
+        {
+          "id": "a50-q145",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "No transbordo do excesso de carga, o agente nunca pode dispensar o remanejamento de passageiros.",
+          "gabarito": "E",
+          "comentario": "A critério do agente, avaliados os riscos, pode dispensar produtos perigosos, perecíveis, cargas vivas e passageiros.",
+          "dispositivo": "MBFT/2022, Parte Geral, item 8.5",
+          "soSimulado": true
+        },
+        {
+          "id": "a50-q146",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "A medida administrativa específica do art. 278 do CTB é a remoção de bicicleta.",
+          "gabarito": "E",
+          "comentario": "Remoção de bicicleta é do art. 255; o art. 278 prevê o retorno ao ponto de evasão.",
+          "dispositivo": "MBFT/2022, Parte Geral, item 8.7",
+          "soSimulado": true
+        }
+      ]
+    }
+  ]
+}

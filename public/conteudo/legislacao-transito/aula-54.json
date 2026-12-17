@@ -1,0 +1,1210 @@
+{
+  "id": "aula-54",
+  "numero": 52,
+  "titulo": "Resolução CONTRAN 911/2022: veículos novos antes do registro, ATV e remonta",
+  "resumoAula": "A Resolução CONTRAN 911/2022, que revogou a Resolução 04/1998: o trânsito de veículos novos (acabados e inacabados) e de usados incompletos antes do registro ou da transferência, o prazo de 15 dias (30 na Região Norte), o DANFe e o documento alfandegário, a Autorização para Trânsito de Veículo (ATV), a remonta de veículos novos, o trânsito para exportação, as infrações do CTB ligadas à resolução e as dispensas de equipamentos.",
+  "edital": "O edital PRF/Cebraspe nº 1/2021 cita a Resolução CONTRAN 04/1998, que foi revogada pela Resolução CONTRAN 911/2022 (art. 16, I), em vigor desde 1º de abril de 2022 (art. 17); por isso a aula ensina a 911/2022, que é a regra atual. Texto lido: DOU de 1/4/2022 (Imprensa Nacional). A página do gov.br com o texto da resolução não indicava alterações posteriores, mas não confirmei em outra fonte se houve alteração. Os Anexos I (modelo da ATV) e II (equipamentos obrigatórios mínimos) não foram lidos. Em caso de conflito, prevalece a lei.",
+  "tempoEstimadoMin": 45,
+  "radar": {
+    "baseadoEm": "Texto da Resolução CONTRAN 911/2022 (DOU de 1/4/2022). Todas as questões são inéditas.",
+    "peso": "Aula de peso 2. Pegam: 15 dias (30 na Região Norte), contagem do prazo, DANFe obrigatório, ATV (15 dias, prorrogável, comprador final, órgão de origem), remonta (2,60 x 4,40 x 14,00 m; 3,00 m de excesso), aviso de cinco dias úteis na exportação e os enquadramentos do art. 11.",
+    "pegadinhas": [
+      "Veículo novo ao cliente final: 15 dias consecutivos (30 na Região Norte), contados da saída (na compra eletrônica, da entrega efetiva).",
+      "Inacabado e usado incompleto só circulam de dia; remonta e inacabado à noite é o art. 187, I.",
+      "ATV: comprador final obtém no órgão de origem; 15 dias, prorrogáveis por igual período; só entre o município de aquisição e o de destino; vedada em inacabados.",
+      "Fora do prazo ou do itinerário é o art. 230, V; falta de documento é o art. 232.",
+      "Exportação: comunicação com cinco dias úteis de antecedência e porte do DANFe ou da fatura do fabricante."
+    ]
+  },
+  "blocos": [
+    {
+      "id": "a54-b1",
+      "titulo": "Veículo novo antes do registro: onde pode circular, prazo de 15 ou 30 dias e documentos (arts. 1º a 5º e 7º)",
+      "incidencia": "alta",
+      "lei": {
+        "artigo": "Res. CONTRAN 911/2022, arts. 1º a 5º e 7º",
+        "texto": "Art. 1º Esta Resolução dispõe sobre a permissão para o trânsito de veículos novos, nacionais ou importados, antes do registro e do licenciamento, sobre o trânsito de veículos usados incompletos, nacionais ou importados, antes da transferência e sobre a remonta de veículos novos.\n\nArt. 2º Fica permitido, nos termos desta Resolução: I - o trânsito de veículos novos, nacionais ou importados, antes do registro e do licenciamento; II - o trânsito de veículos usados incompletos, nacionais ou importados, antes da transferência; e III - a remonta de veículos novos. § 1º A permissão de que trata o caput estende-se aos veículos novos inacabados ou usados incompletos, no período diurno, no percurso entre os seguintes destinos: I - pátio do fabricante; II - concessionário; III - revendedor; IV - encarroçador; V - complementador final; VI - posto alfandegário; VII - cliente final; ou VIII - local para o transporte a um dos destinatários mencionados.\n\nArt. 3º Para efeito desta Resolução, serão adotadas as seguintes definições: I - veículo novo: veículo automotor, elétrico, reboque e semirreboque, antes do seu registro e licenciamento; II - veículo acabado: veículo automotor, elétrico, reboque e semirreboque, que sai de fábrica pronto para registro e licenciamento, e não necessita de complementação; III - veículo inacabado: chassi e plataforma para ônibus ou micro-ônibus ou ainda chassis de caminhões, caminhonetes, utilitários, com cabine completa, incompleta ou sem cabine, os quais necessitam de complementação antes do registro e licenciamento; e IV - veículo usado incompleto: veículo automotor, elétrico, reboque e semirreboque, já registrado e licenciado, que encontra-se na condição física análoga à do veículo inacabado e necessita de complementação para efetivação da transferência de propriedade.\n\nArt. 4º Os veículos novos, inclusive inacabados, nacionais ou importados, antes do registro e do licenciamento, destinados ao cliente final, para transitar em vias públicas devem portar obrigatoriamente o Documento Auxiliar de Nota Fiscal Eletrônica (DANFe) ou do documento alfandegário, conforme o caso. § 1º O trânsito estará autorizado somente da origem ao órgão de trânsito do Município de destino onde o veículo será registrado, podendo transitar por 15 (quinze) dias consecutivos, ou no caso dos Estados da Região Norte do País, por 30 (trinta) dias consecutivos. § 2º O prazo será contado a partir da data de saída do veículo consignada em campo próprio ou mediante carimbo constante do DANFe ou do documento alfandegário pelo pátio do fabricante, concessionário, revendedor, encarroçador, complementador final ou posto alfandegário. § 3º No caso de veículo novo adquirido diretamente pelo comprador por meio eletrônico, o prazo será contado a partir da data de efetiva entrega do veículo ao proprietário, definida por meio de registro em campo próprio ou em carimbo aposto no documento fiscal de compra.\n\n§ 4º No caso do veículo novo doado por órgãos ou entidades governamentais, o Município de destino para registro junto ao órgão de trânsito será o constante no instrumento de doação, cuja cópia deverá acompanhar o veículo durante o trajeto. § 5º Equiparam-se às indústrias encarroçadoras as empresas responsáveis pela instalação de equipamentos destinados a transformação de veículos de emergência. § 6º Os veículos consignados aos concessionários, para comercialização, e os veículos adquiridos por entidades privadas e públicas, a serem licenciados nas categorias particular e oficial, somente poderão transportar cargas próprias e pessoas que tenham vínculo empregatício com os mesmos. § 7º Na ausência de data de saída constante do documento fiscal, será considerada sua data de emissão.\n\nArt. 5º O trânsito de veículos novos, inclusive inacabados, nacionais ou importados, antes do registro e do licenciamento, está autorizado do pátio do fabricante, concessionário, revendedor, encarroçador, complementador final ou posto alfandegário ao local onde vai ser embarcado como carga, por qualquer meio de transporte, e do local de descarga às concessionárias, indústrias encarroçadoras ou complementador final, conforme prazo constante no § 1º do artigo 4º, comprovado pelo porte do DANFe ou o documento alfandegário.\n\nArt. 7º O trânsito de veículos novos, inclusive inacabados, nacionais ou importados, antes do primeiro registro, de um para outro estabelecimento da mesma montadora, encarroçadora, concessionária ou pessoa jurídica interligada, sendo obrigatório o porte do DANFe ou do documento alfandegário, conforme o caso. § 1º O veículo poderá transitar por 15 (quinze) dias consecutivos, ou no caso dos Estados da Região Norte do País por 30 (trinta) dias consecutivos, contados da data de saída do veículo consignada em campo próprio ou mediante carimbo constante do DANFe ou do documento alfandegário. § 2º Para os veículos recém-produzidos, beneficiados por regime tributário especial e para os quais ainda não foram emitidas as notas fiscais de faturamento, fica permitido o trânsito somente do pátio interno das montadoras e fabricantes para os pátios externos das montadoras e fabricantes ou das empresas responsáveis pelo transporte dos veículos, em um raio máximo de 10 (dez) quilômetros, desacompanhados de documento fiscal, desde que acompanhados da relação de produção onde conste a numeração do chassi."
+      },
+      "explicacao": "**Situação do edital:** o edital cita a **Res. CONTRAN 04/1998**, que foi **revogada pela Res. CONTRAN 911/2022** (art. 16, I), **em vigor desde 1º de abril de 2022** (art. 17). A aula ensina a 911/2022, que é a regra atual. **Texto lido: DOU de 1/4/2022 (Imprensa Nacional); a página do gov.br com o texto da 911 não mostrava alterações posteriores, mas não confirmei isso em outra fonte. Os Anexos I (modelo da ATV) e II (equipamentos mínimos) não foram lidos.**\n\n**O QUE A RESOLUÇÃO PERMITE (arts. 1º e 2º):** **trânsito de veículos NOVOS, nacionais ou importados, ANTES do registro e do licenciamento; trânsito de veículos USADOS INCOMPLETOS antes da transferência; e REMONTA de veículos novos.** **Para os INACABADOS e USADOS INCOMPLETOS: só no período DIURNO, no percurso entre pátio do FABRICANTE, CONCESSIONÁRIO, REVENDEDOR, ENCARROÇADOR, COMPLEMENTADOR FINAL, POSTO ALFANDEGÁRIO, CLIENTE FINAL ou local de TRANSPORTE até um desses destinos (art. 2º, § 1º).**\n\n**DEFINIÇÕES (art. 3º):** **VEÍCULO NOVO = antes do registro e do licenciamento; ACABADO = sai de fábrica pronto, sem complementação; INACABADO = CHASSI e plataforma (ônibus, micro-ônibus, caminhões, caminhonetes, utilitários), com cabine completa, incompleta ou SEM cabine, que precisam de complementação; USADO INCOMPLETO = JÁ registrado e licenciado, mas fisicamente análogo ao inacabado, precisando de complementação para a TRANSFERÊNCIA.**\n\n**NO TRAJETO AO CLIENTE FINAL (art. 4º):** **PORTE OBRIGATÓRIO do DANFe ou do documento ALFANDEGÁRIO.** **Trânsito só da origem ao órgão de trânsito do MUNICÍPIO DE DESTINO, por 15 DIAS CONSECUTIVOS (30 DIAS na REGIÃO NORTE) (§ 1º).** **CONTAGEM: da data de SAÍDA no campo próprio ou carimbo do DANFe/doc. alfandegário (§ 2º); se comprado por MEIO ELETRÔNICO, da data da ENTREGA EFETIVA ao proprietário (§ 3º); se não houver data de saída, vale a data de EMISSÃO (§ 7º).** **DOAÇÃO por órgão público: município de destino é o do INSTRUMENTO DE DOAÇÃO, cuja CÓPIA acompanha o veículo (§ 4º).** **Empresas de TRANSFORMAÇÃO de veículos de emergência EQUIPARAM-SE às encarroçadoras (§ 5º).** **CONSIGNADOS a concessionários e adquiridos por entidades (categoria particular ou oficial): SÓ cargas PRÓPRIAS e pessoas com VÍNCULO EMPREGATÍCIO (§ 6º).**\n\n**EMBARQUE COMO CARGA (art. 5º):** **pode circular do pátio ao local onde será EMBARCADO como carga (qualquer meio de transporte) e do local de DESCARGA às concessionárias, encarroçadoras ou complementador, no prazo do art. 4º, § 1º, com o DANFe ou documento alfandegário.**\n\n**ENTRE ESTABELECIMENTOS INTERLIGADOS (art. 7º):** **da MESMA montadora, encarroçadora, concessionária ou pessoa jurídica interligada: DANFe ou doc. alfandegário OBRIGATÓRIO; 15 DIAS (30 na Região Norte) da data de SAÍDA (§ 1º).** **REGIME TRIBUTÁRIO ESPECIAL, sem nota de faturamento: só do pátio INTERNO ao pátio EXTERNO (ou às empresas de transporte), num RAIO de no MÁXIMO 10 KM, SEM documento fiscal mas COM a RELAÇÃO DE PRODUÇÃO com a numeração do CHASSI (§ 2º).**",
+      "resumo": [
+        "A Res. 911/2022 revogou a Res. 04/1998 e vale desde 1º/4/2022; permite o trânsito de veículos novos antes do registro, de usados incompletos antes da transferência e a remonta de novos.",
+        "Veículos inacabados e usados incompletos só circulam de dia, entre fabricante, concessionário, revendedor, encarroçador, complementador final, posto alfandegário, cliente final ou local de transporte.",
+        "Inacabado é chassi ou plataforma que precisa de complementação; usado incompleto já foi registrado, mas precisa ser complementado para a transferência.",
+        "Ao cliente final, o veículo novo porta o DANFe ou documento alfandegário e circula da origem ao município de destino por 15 dias consecutivos (30 dias na Região Norte).",
+        "O prazo conta da data de saída; na compra eletrônica, da entrega efetiva; sem data de saída, da emissão; na doação, vale o município do instrumento de doação, cuja cópia acompanha o veículo.",
+        "Consignados a concessionários e adquiridos por entidades só transportam cargas próprias e pessoas com vínculo empregatício.",
+        "Entre estabelecimentos interligados vale o mesmo prazo, com DANFe; no regime tributário especial, só do pátio interno ao externo, até 10 km, com relação de produção com o chassi."
+      ],
+      "macete": "Novo ao cliente final: DANFe/alfandegário · 15 dias (Norte 30) · da SAÍDA (compra eletrônica: ENTREGA; sem data: EMISSÃO). Inacabado/usado incompleto: DIA. Doação: município do instrumento (cópia junto). Consignado: carga PRÓPRIA + vínculo. Regime especial: 10 km · relação de produção com CHASSI.",
+      "pegadinhas": [
+        "Dizer que o prazo é de 30 dias em todo o país (15 dias; 30 só na Região Norte).",
+        "Dizer que o prazo é contado da data da compra, em qualquer caso (conta da saída; na compra eletrônica, da entrega efetiva; sem data de saída, da emissão).",
+        "Dizer que o veículo inacabado pode circular à noite (só de dia).",
+        "Dizer que o usado incompleto é veículo ainda sem registro (já está registrado e licenciado).",
+        "Dizer que o veículo novo circula sem documento fiscal (porta obrigatoriamente o DANFe ou documento alfandegário).",
+        "Dizer que o veículo consignado a concessionário pode transportar cargas de terceiros (só cargas próprias e pessoas com vínculo empregatício).",
+        "Dizer que no regime tributário especial o raio é de 100 km (10 km, com relação de produção).",
+        "Dizer que o veículo doado segue para qualquer município (o município de destino é o do instrumento de doação)."
+      ],
+      "questoes": [
+        {
+          "id": "a54-q001",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "A Resolução CONTRAN 911/2022 revogou a Resolução CONTRAN 04/1998 e entrou em vigor em 1º de abril de 2022.",
+          "gabarito": "C",
+          "comentario": "Certo. Os arts. 16, I e 17 da Res. 911/2022 revogam a Resolução CONTRAN 04/1998 (entre outras) e fixam a vigência em 1º de abril de 2022.",
+          "dispositivo": "Res. CONTRAN 911/2022, arts. 16 e 17"
+        },
+        {
+          "id": "a54-q002",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "A Resolução 911/2022 permite o trânsito de veículos novos antes do registro e do licenciamento, o trânsito de veículos usados incompletos antes da transferência e a remonta de veículos novos.",
+          "gabarito": "C",
+          "comentario": "Certo. O art. 2º autoriza o trânsito de veículos novos antes do registro e do licenciamento, o trânsito de usados incompletos antes da transferência e a remonta de veículos novos.",
+          "dispositivo": "Res. CONTRAN 911/2022, art. 2º"
+        },
+        {
+          "id": "a54-q003",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "A permissão para veículos novos inacabados e usados incompletos vale também no período noturno.",
+          "gabarito": "E",
+          "comentario": "Errado. A permissão para veículos novos inacabados e usados incompletos vale no período diurno (art. 2º, § 1º), e não à noite.",
+          "dispositivo": "Res. CONTRAN 911/2022, art. 2º, § 1º"
+        },
+        {
+          "id": "a54-q004",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Os inacabados e usados incompletos podem transitar, de dia, entre o pátio do fabricante, o concessionário, o encarroçador, o complementador final, o posto alfandegário e o cliente final.",
+          "gabarito": "C",
+          "comentario": "Certo. Art. 2º, § 1º: de dia, os inacabados e usados incompletos podem circular entre os destinos listados, como pátio do fabricante, concessionário, revendedor, encarroçador, complementador final, posto alfandegário e cliente final.",
+          "dispositivo": "Res. CONTRAN 911/2022, art. 2º, § 1º"
+        },
+        {
+          "id": "a54-q005",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Veículo novo é o veículo automotor, elétrico, reboque ou semirreboque antes do seu registro e licenciamento.",
+          "gabarito": "C",
+          "comentario": "Certo. Art. 3º, I: veículo novo é o automotor, elétrico, reboque ou semirreboque antes do registro e licenciamento.",
+          "dispositivo": "Res. CONTRAN 911/2022, art. 3º, I"
+        },
+        {
+          "id": "a54-q006",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Veículo acabado é o que sai de fábrica pronto para registro e licenciamento, sem necessitar de complementação.",
+          "gabarito": "C",
+          "comentario": "Certo. Art. 3º, II: veículo acabado é o que sai da fábrica pronto para registro e licenciamento, sem precisar de complementação.",
+          "dispositivo": "Res. CONTRAN 911/2022, art. 3º, II"
+        },
+        {
+          "id": "a54-q007",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Veículo inacabado é o chassi ou plataforma que necessita de complementação antes do registro e licenciamento, ainda que com cabine completa.",
+          "gabarito": "C",
+          "comentario": "Certo. Art. 3º, III: veículo inacabado é o chassi ou plataforma (de ônibus, micro-ônibus, caminhões, caminhonetes, utilitários) que precisa de complementação antes do registro, ainda que com cabine completa.",
+          "dispositivo": "Res. CONTRAN 911/2022, art. 3º, III"
+        },
+        {
+          "id": "a54-q008",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Veículo usado incompleto é aquele ainda não registrado, que precisa ser complementado antes do primeiro licenciamento.",
+          "gabarito": "E",
+          "comentario": "É o veículo já registrado e licenciado que necessita de complementação para a transferência de propriedade.",
+          "dispositivo": "Res. CONTRAN 911/2022, art. 3º, IV"
+        },
+        {
+          "id": "a54-q009",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Os veículos novos destinados ao cliente final devem portar obrigatoriamente o DANFe ou o documento alfandegário.",
+          "gabarito": "C",
+          "comentario": "Certo. Art. 4º: os veículos novos, inclusive inacabados, destinados ao cliente final devem portar obrigatoriamente o DANFe ou o documento alfandegário, conforme o caso.",
+          "dispositivo": "Res. CONTRAN 911/2022, art. 4º"
+        },
+        {
+          "id": "a54-q010",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O veículo novo pode transitar da origem ao órgão de trânsito do município de destino por 25 dias consecutivos, ou por 30 dias na Região Norte.",
+          "gabarito": "E",
+          "comentario": "Errado. O item trocou “15 dias” por “25 dias”; o correto é “15 dias”. (Res. CONTRAN 911/2022, art. 4º, § 1º).",
+          "dispositivo": "Res. CONTRAN 911/2022, art. 4º, § 1º"
+        },
+        {
+          "id": "a54-q011",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O prazo de trânsito do veículo novo é de 30 dias consecutivos em todo o território nacional.",
+          "gabarito": "E",
+          "comentario": "É de 15 dias, e de 30 dias apenas nos Estados da Região Norte.",
+          "dispositivo": "Res. CONTRAN 911/2022, art. 4º, § 1º"
+        },
+        {
+          "id": "a54-q012",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O prazo é contado da data de saída do veículo consignada em campo próprio ou em carimbo do DANFe ou do documento alfandegário.",
+          "gabarito": "C",
+          "comentario": "Certo. Art. 4º, § 2º: o prazo conta da data de saída do veículo, anotada em campo próprio ou carimbo do DANFe ou do documento alfandegário, pelo pátio do fabricante, concessionário, revendedor, encarroçador, complementador final ou posto alfandegário.",
+          "dispositivo": "Res. CONTRAN 911/2022, art. 4º, § 2º"
+        },
+        {
+          "id": "a54-q013",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "No veículo novo comprado diretamente pelo comprador por meio eletrônico, o prazo conta da data da efetiva entrega do veículo ao proprietário.",
+          "gabarito": "C",
+          "comentario": "Certo. Art. 4º, § 3º: no veículo novo comprado diretamente pelo comprador por meio eletrônico, o prazo conta da data da efetiva entrega ao proprietário, registrada em campo próprio ou carimbo do documento fiscal.",
+          "dispositivo": "Res. CONTRAN 911/2022, art. 4º, § 3º"
+        },
+        {
+          "id": "a54-q014",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "No veículo comprado por meio eletrônico, o prazo conta da data da compra, mesmo que a entrega ocorra depois.",
+          "gabarito": "E",
+          "comentario": "Errado. Na compra eletrônica direta, o prazo conta da data da efetiva entrega ao proprietário (art. 4º, § 3º), e não da data da compra.",
+          "dispositivo": "Res. CONTRAN 911/2022, art. 4º, § 3º"
+        },
+        {
+          "id": "a54-q015",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Na ausência de data de saída no documento fiscal, considera-se a data de sua emissão.",
+          "gabarito": "C",
+          "comentario": "Certo. Art. 4º, § 7º: se o documento fiscal não trouxer a data de saída, considera-se a data de emissão dele.",
+          "dispositivo": "Res. CONTRAN 911/2022, art. 4º, § 7º"
+        },
+        {
+          "id": "a54-q016",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "No veículo novo doado por órgão governamental, o município de destino para registro é o constante do instrumento de doação, cuja cópia deve acompanhar o veículo.",
+          "gabarito": "C",
+          "comentario": "Certo. Art. 4º, § 4º: no veículo novo doado por órgão governamental, o município de destino para registro é o do instrumento de doação, e uma cópia desse documento deve acompanhar o veículo no trajeto.",
+          "dispositivo": "Res. CONTRAN 911/2022, art. 4º, § 4º",
+          "soSimulado": true
+        },
+        {
+          "id": "a54-q017",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "As empresas que instalam equipamentos para transformar veículos de emergência equiparam-se às indústrias encarroçadoras.",
+          "gabarito": "C",
+          "comentario": "Certo. Art. 4º, § 5º: as empresas que instalam equipamentos para transformar veículos de emergência equiparam-se às indústrias encarroçadoras.",
+          "dispositivo": "Res. CONTRAN 911/2022, art. 4º, § 5º",
+          "soSimulado": true
+        },
+        {
+          "id": "a54-q018",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Os veículos consignados aos concessionários podem transportar cargas de terceiros e pessoas sem vínculo com a concessionária.",
+          "gabarito": "E",
+          "comentario": "Somente cargas próprias e pessoas que tenham vínculo empregatício com os mesmos.",
+          "dispositivo": "Res. CONTRAN 911/2022, art. 4º, § 6º",
+          "soSimulado": true
+        },
+        {
+          "id": "a54-q019",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Os veículos adquiridos por entidades privadas e públicas, a serem licenciados nas categorias particular e oficial, somente poderão transportar cargas próprias e pessoas com vínculo empregatício.",
+          "gabarito": "C",
+          "comentario": "Certo. Art. 4º, § 6º: os veículos adquiridos por entidades privadas e públicas, a serem licenciados como particular e oficial, só podem transportar cargas próprias e pessoas com vínculo empregatício.",
+          "dispositivo": "Res. CONTRAN 911/2022, art. 4º, § 6º",
+          "soSimulado": true
+        },
+        {
+          "id": "a54-q020",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O trânsito está autorizado do pátio do fabricante ao local onde o veículo será embarcado como carga, e do local de descarga às concessionárias, comprovado pelo DANFe ou documento alfandegário.",
+          "gabarito": "C",
+          "comentario": "Certo. Art. 5º: o trânsito é autorizado do pátio do fabricante ao local de embarque como carga, e do local de descarga às concessionárias, comprovado pelo DANFe ou documento alfandegário.",
+          "dispositivo": "Res. CONTRAN 911/2022, art. 5º",
+          "soSimulado": true
+        },
+        {
+          "id": "a54-q021",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O trânsito do veículo novo de um estabelecimento para outro da mesma montadora ou de pessoa jurídica interligada exige o porte do DANFe ou do documento alfandegário.",
+          "gabarito": "C",
+          "comentario": "Certo. Art. 7º: o trânsito do veículo novo entre estabelecimentos da mesma montadora ou de pessoa jurídica interligada exige o DANFe ou o documento alfandegário.",
+          "dispositivo": "Res. CONTRAN 911/2022, art. 7º",
+          "soSimulado": true
+        },
+        {
+          "id": "a54-q022",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Entre estabelecimentos interligados, o veículo pode transitar por 45 dias consecutivos, ou 30 na Região Norte, contados da data de saída.",
+          "gabarito": "E",
+          "comentario": "Errado. O item trocou “15 dias” por “45 dias”; o correto é “15 dias”. (Res. CONTRAN 911/2022, art. 7º, § 1º).",
+          "dispositivo": "Res. CONTRAN 911/2022, art. 7º, § 1º",
+          "soSimulado": true
+        },
+        {
+          "id": "a54-q023",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Para veículos recém-produzidos em regime tributário especial, sem nota fiscal, o trânsito é permitido do pátio interno ao externo das montadoras, em raio máximo de 9 km, acompanhados da relação de produção com o número do chassi.",
+          "gabarito": "E",
+          "comentario": "Errado. O item trocou “10 km” por “9 km”; o correto é “10 km”. (Res. CONTRAN 911/2022, art. 7º, § 2º).",
+          "dispositivo": "Res. CONTRAN 911/2022, art. 7º, § 2º",
+          "soSimulado": true
+        },
+        {
+          "id": "a54-q024",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "No regime tributário especial, o raio máximo de circulação sem documento fiscal é de 100 km.",
+          "gabarito": "E",
+          "comentario": "Errado. No regime tributário especial, o raio máximo de circulação sem documento fiscal é de 10 km (art. 7º, § 2º), e não de 100 km.",
+          "dispositivo": "Res. CONTRAN 911/2022, art. 7º, § 2º",
+          "soSimulado": true
+        },
+        {
+          "id": "a54-q025",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "No regime tributário especial, o veículo pode circular desacompanhado de qualquer documento, inclusive da relação de produção.",
+          "gabarito": "E",
+          "comentario": "Deve estar acompanhado da relação de produção com a numeração do chassi.",
+          "dispositivo": "Res. CONTRAN 911/2022, art. 7º, § 2º",
+          "soSimulado": true
+        },
+        {
+          "id": "a54-q026",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O veículo novo pode circular sem documento fiscal, desde que dentro do prazo de 15 dias.",
+          "gabarito": "E",
+          "comentario": "O porte do DANFe ou do documento alfandegário é obrigatório.",
+          "dispositivo": "Res. CONTRAN 911/2022, art. 4º",
+          "soSimulado": true
+        },
+        {
+          "id": "a54-q027",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Veículos novos inacabados podem circular entre o pátio do fabricante e o cliente final em qualquer horário, desde que portem o DANFe.",
+          "gabarito": "E",
+          "comentario": "A permissão para inacabados e usados incompletos é no período diurno.",
+          "dispositivo": "Res. CONTRAN 911/2022, art. 2º, § 1º",
+          "soSimulado": true
+        },
+        {
+          "id": "a54-q028",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O prazo de 15 dias do art. 4º é contado da data de emissão do documento fiscal em todos os casos.",
+          "gabarito": "E",
+          "comentario": "É contado da data de saída; a emissão só vale na ausência de data de saída.",
+          "dispositivo": "Res. CONTRAN 911/2022, art. 4º, §§ 2º e 7º",
+          "soSimulado": true
+        },
+        {
+          "id": "a54-q029",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O veículo usado incompleto é o que já foi registrado e licenciado, mas necessita de complementação para a transferência de propriedade; por isso a resolução também o alcança.",
+          "gabarito": "C",
+          "comentario": "Certo. Veículo usado incompleto é o já registrado e licenciado que ainda precisa de complementação para transferir a propriedade (art. 3º, IV). Por isso o art. 2º, II o inclui na resolução.",
+          "dispositivo": "Res. CONTRAN 911/2022, arts. 2º e 3º",
+          "soSimulado": true
+        },
+        {
+          "id": "a54-q87",
+          "tipo": "me",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O veículo novo ou usado incompleto, nacional ou importado, que portar a nota fiscal de compra e venda ou documento alfandegário, poderá transitar do pátio da fábrica, da indústria encarroçadora ou concessionária e do posto alfandegário ao órgão de trânsito do município de destino:",
+          "opcoes": [
+            "nos 15 dias consecutivos à data do carimbo de saída do veículo, constante no recibo de compra e venda.",
+            "nos 30 dias consecutivos à data do carimbo de saída do veículo, constante da nota fiscal ou documento alfandegário correspondente.",
+            "nos 15 dias consecutivos à data do carimbo de saída do veículo, constante da nota fiscal ou documento alfandegário correspondente.",
+            "nos 30 dias consecutivos à data do carimbo de saída do veículo, constante no recibo de compra e venda."
+          ],
+          "gabarito": "C",
+          "comentario": "Passo a passo: pela Res. CONTRAN nº 911/2022, o veículo novo que sai com documento fiscal (nota fiscal ou DANFe) ou alfandegário circula da origem ao município de destino por 15 dias consecutivos, contados da data do carimbo de saída que consta desse documento. Na Região Norte o prazo é de 30 dias. Resposta C. As alternativas A e D falam em \"recibo de compra e venda\", que não é o documento exigido; as B e D trocam o prazo geral por 30 dias.",
+          "dispositivo": "Res. CONTRAN 911/2022, art. 5º",
+          "soSimulado": true
+        }
+      ]
+    },
+    {
+      "id": "a54-b2",
+      "titulo": "Transporte remunerado com ATV, remonta e veículos novos para exportação (arts. 6º, 8º, 9º e 10)",
+      "incidencia": "alta",
+      "lei": {
+        "artigo": "Res. CONTRAN 911/2022, arts. 6º, 8º, 9º e 10",
+        "texto": "Art. 6º É permitido o trânsito de veículos novos acabados, nacionais ou importados, antes do primeiro registro e licenciamento, transportando passageiros ou cargas, de forma remunerada, desde que observadas as seguintes condições: I - o comprador final obtenha junto aos órgãos e entidades executivos de trânsito dos Estados e do Distrito Federal de origem do veículo, a Autorização para Trânsito de Veículo (ATV), na forma do Anexo I, com base no documento fiscal, válida por 15 (quinze) dias consecutivos a partir da data de emissão, podendo ser prorrogada por igual período, pelo mesmo órgão, por motivo de força maior; II - a ATV será emitida em 2 (duas) vias, das quais a primeira deverá ser portada no veículo e a segunda arquivada no órgão emissor, podendo ser documento físico ou eletrônico; e III - a ATV somente autorizará o trânsito no percurso entre o Município de aquisição e o Município de destino onde o veículo deverá ser registrado. § 1º Os veículos adquiridos por autônomos e por empresas que prestam transportes de cargas e de passageiros poderão efetuar serviços remunerados para os quais estão autorizados, atendida a legislação específica, as exigências dos poderes concedentes e das autoridades com circunscrição sobre as vias públicas. § 2º É vedado o transporte remunerado de cargas e passageiros em veículos novos inacabados.\n\nArt. 8º O transporte de um veículo automotor novo inacabado por outro veículo novo inacabado, com ou sem cabine, poderá ser realizado desde que cumpra com as condições estabelecidas nesta Resolução. § 1º O conjunto formado pelo veículo transportador e pelo veículo transportado não poderá exceder 2,60 metros de largura, 4,40 metros de altura e 14,00 metros de comprimento. § 2º O excesso longitudinal traseiro, medido entre o plano vertical que passa pela parte posterior original do veículo transportado e o limite posterior do veículo transportador, deverá ser de, no máximo, 3,00 metros. § 3º O serviço de montagem (veículo transportado sobre o veículo transportador) deverá ser executado de acordo com as recomendações técnicas dos fabricantes dos veículos em obediência ao projeto de um engenheiro mecânico que se responsabilizará, junto com a empresa transportadora, pelas condições de estabilidade e de segurança operacional do conjunto.\n\n§ 4º O veículo transportador deverá possuir todos os equipamentos obrigatórios estabelecidos no Anexo II, inclusive para-choque traseiro projetado especialmente para este tipo de conjunto, instalado no chassi do veículo transportado e ancorado no chassi do veículo transportador, obedecendo o que dispõe a Resolução do CONTRAN referente a para-choques. § 5º Em veículos novos inacabados, quando não possuírem cabine ou esta for incompleta, o condutor deverá usar capacete motociclístico, com viseira ou com o uso de óculos de proteção, conforme estabelecido na Resolução do CONTRAN referente a capacetes motociclísticos, sendo vedado o trânsito em dias chuvosos, com neblina ou cerração, bem como o trânsito noturno.\n\nCAPÍTULO VI — TRÂNSITO DE VEÍCULOS NOVOS ENTRE FRONTEIRAS. Art. 9º Fica autorizada a circulação de caminhões, caminhões-tratores, ônibus e micro-ônibus, plataformas de ônibus, chassis de ônibus, de micro-ônibus e de caminhões, reboques e semirreboques, novos, destinados à exportação, entre o fabricante, transformador ou encarroçador e a fronteira nacional ou local de embarque. § 1º A circulação desses veículos deverá ser precedida da comunicação aos órgãos e entidades executivos e rodoviários de trânsito com circunscrição sobre os trechos do itinerário a ser percorrido em território nacional, com antecedência mínima de cinco dias úteis. § 2º Para a circulação de veículos novos, destinados à exportação, os órgãos e entidades executivos e rodoviários de trânsito, no âmbito da respectiva circunscrição, poderão determinar medidas de segurança para sua circulação. Art. 10. A comprovação de que o veículo é destinado à exportação, identificado por seu número de chassi e/ou carroçaria, se dará mediante apresentação do DANFe ou fatura emitida pelo fabricante, sendo obrigatório o porte de um destes documentos, conforme o caso."
+      },
+      "explicacao": "**TRANSPORTE REMUNERADO COM ATV (art. 6º):**\n\n**QUEM: veículo NOVO ACABADO, antes do PRIMEIRO registro e licenciamento, transportando PASSAGEIROS ou CARGAS de forma REMUNERADA.** **CONDIÇÕES: (I) o COMPRADOR FINAL obtém a ATV (AUTORIZAÇÃO PARA TRÂNSITO DE VEÍCULO) nos órgãos de trânsito dos Estados e do DF de ORIGEM do veículo, com base no DOCUMENTO FISCAL; vale 15 DIAS CONSECUTIVOS da EMISSÃO, PRORROGÁVEL por IGUAL PERÍODO, pelo MESMO órgão, por MOTIVO DE FORÇA MAIOR; (II) emitida em DUAS VIAS: a 1ª é PORTADA no veículo, a 2ª ARQUIVADA no órgão emissor; pode ser FÍSICA ou ELETRÔNICA; (III) vale só no PERCURSO entre o município de AQUISIÇÃO e o município de DESTINO do registro.**\n\n**§ 1º: veículos de AUTÔNOMOS e de EMPRESAS de transporte de cargas e passageiros podem fazer os serviços remunerados para os quais estão AUTORIZADOS, atendida a legislação específica, as exigências dos PODERES CONCEDENTES e das autoridades com circunscrição sobre a via.** **§ 2º: é VEDADO o transporte remunerado em veículos novos INACABADOS.**\n\n**REMONTA (art. 8º) · TRANSPORTE DE UM VEÍCULO NOVO INACABADO POR OUTRO:**\n\n**LIMITES DO CONJUNTO (§ 1º): largura de até 2,60 m; altura de até 4,40 m; comprimento de até 14,00 m.** **EXCESSO LONGITUDINAL TRASEIRO (§ 2º): no máximo 3,00 m, medido entre o plano vertical da parte posterior original do veículo transportado e o limite posterior do transportador.** **MONTAGEM (§ 3º): conforme as recomendações dos FABRICANTES e o PROJETO de um ENGENHEIRO MECÂNICO, que responde, junto com a transportadora, pela ESTABILIDADE e segurança.** **O TRANSPORTADOR (§ 4º): todos os EQUIPAMENTOS OBRIGATÓRIOS do Anexo II, inclusive PARA-CHOQUE TRASEIRO projetado para o conjunto, instalado no chassi do TRANSPORTADO e ANCORADO no chassi do TRANSPORTADOR.** **CONDUTOR (§ 5º): se o inacabado não tem cabine ou ela é incompleta, usa CAPACETE MOTOCICLÍSTICO com viseira ou óculos de proteção; é VEDADO o trânsito em dias CHUVOSOS, com NEBLINA ou CERRAÇÃO e o trânsito NOTURNO.**\n\n**EXPORTAÇÃO (arts. 9º e 10):**\n\n**PODEM CIRCULAR, novos e destinados à EXPORTAÇÃO: CAMINHÕES, CAMINHÕES-TRATORES, ÔNIBUS e MICRO-ÔNIBUS, PLATAFORMAS e CHASSIS de ônibus, micro-ônibus e caminhões, REBOQUES e SEMIRREBOQUES, entre o fabricante, transformador ou encarroçador e a FRONTEIRA ou local de EMBARQUE.** **ANTES, é preciso COMUNICAR os órgãos de trânsito e rodoviários com circunscrição sobre o itinerário, com ANTECEDÊNCIA MÍNIMA de CINCO DIAS ÚTEIS (§ 1º); esses órgãos podem determinar MEDIDAS DE SEGURANÇA (§ 2º).** **COMPROVAÇÃO (art. 10): DANFe ou FATURA emitida pelo fabricante, identificando o veículo pelo CHASSI e/ou carroçaria; o PORTE de um desses documentos é OBRIGATÓRIO.**",
+      "resumo": [
+        "Veículo novo acabado pode transportar passageiros ou cargas de forma remunerada antes do primeiro registro com a ATV, obtida pelo comprador final no órgão do Estado ou DF de origem.",
+        "A ATV vale 15 dias consecutivos da emissão, prorrogáveis por igual período, pelo mesmo órgão, por força maior; é emitida em duas vias, a primeira portada no veículo.",
+        "A ATV só autoriza o percurso entre o município de aquisição e o município de destino do registro.",
+        "É vedado o transporte remunerado em veículos novos inacabados.",
+        "Na remonta, o conjunto não pode passar de 2,60 m de largura, 4,40 m de altura e 14,00 m de comprimento, com excesso traseiro de no máximo 3,00 m.",
+        "A montagem exige projeto de engenheiro mecânico; o transportador leva para-choque traseiro especial ancorado no seu chassi e todos os equipamentos obrigatórios do Anexo II.",
+        "Sem cabine ou com cabine incompleta, o condutor usa capacete motociclístico com viseira ou óculos; é vedado o trânsito com chuva, neblina ou cerração e à noite.",
+        "Para exportação, os veículos circulam do fabricante à fronteira ou ao local de embarque, após comunicação com cinco dias úteis de antecedência, portando o DANFe ou a fatura do fabricante."
+      ],
+      "macete": "ATV: comprador final · órgão de ORIGEM · 15 dias da emissão (+15, força maior, mesmo órgão) · 2 vias (1ª no veículo) · só entre município de aquisição e destino · inacabado NÃO faz remunerado. Remonta: 2,60 × 4,40 × 14,00 · excesso traseiro 3,00 m · engenheiro mecânico · capacete · sem chuva/neblina/noite. Exportação: aviso 5 DIAS ÚTEIS · DANFe ou fatura.",
+      "pegadinhas": [
+        "Dizer que a ATV vale 30 dias (vale 15 dias, prorrogável por igual período).",
+        "Dizer que a ATV é emitida pelo órgão do município de destino (é emitida pelo órgão do Estado ou DF de origem do veículo).",
+        "Dizer que a ATV é obtida pelo fabricante (o comprador final obtém).",
+        "Dizer que o veículo novo inacabado pode fazer transporte remunerado com ATV (é vedado).",
+        "Dizer que a ATV vale para qualquer percurso (só entre o município de aquisição e o de destino).",
+        "Dizer que o excesso traseiro na remonta pode ser de 5 m (máximo de 3,00 m).",
+        "Dizer que a remonta pode ocorrer à noite, se houver iluminação (é vedado o trânsito noturno).",
+        "Dizer que a comunicação para exportação exige 48 horas (são cinco dias úteis)."
+      ],
+      "questoes": [
+        {
+          "id": "a54-q030",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "É permitido o trânsito de veículos novos acabados, antes do primeiro registro e licenciamento, transportando passageiros ou cargas de forma remunerada, desde que observadas as condições do art. 6º.",
+          "gabarito": "C",
+          "comentario": "Certo. Art. 6º: o veículo novo acabado pode circular antes do primeiro registro, transportando passageiros ou cargas de forma remunerada, desde que respeitadas as condições do artigo, entre elas a ATV.",
+          "dispositivo": "Res. CONTRAN 911/2022, art. 6º"
+        },
+        {
+          "id": "a54-q031",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O comprador final obtém a ATV junto aos órgãos de trânsito dos Municípios e do Distrito Federal de origem do veículo, com base no documento fiscal.",
+          "gabarito": "E",
+          "comentario": "Errado. O item trocou “dos Estados” por “dos Municípios”; o correto é “dos Estados”. (Res. CONTRAN 911/2022, art. 6º, I).",
+          "dispositivo": "Res. CONTRAN 911/2022, art. 6º, I"
+        },
+        {
+          "id": "a54-q032",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "A ATV é obtida pelo fabricante do veículo junto ao órgão de trânsito do município de destino.",
+          "gabarito": "E",
+          "comentario": "Errado. A ATV é obtida pelo comprador final, junto ao órgão executivo de trânsito do Estado ou do DF de origem do veículo (art. 6º, I), e não pelo fabricante no município de destino.",
+          "dispositivo": "Res. CONTRAN 911/2022, art. 6º, I"
+        },
+        {
+          "id": "a54-q033",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "A ATV é válida por 45 dias consecutivos a partir da emissão, podendo ser prorrogada por igual período, pelo mesmo órgão, por motivo de força maior.",
+          "gabarito": "E",
+          "comentario": "Errado. O item trocou “15 dias” por “45 dias”; o correto é “15 dias”. (Res. CONTRAN 911/2022, art. 6º, I).",
+          "dispositivo": "Res. CONTRAN 911/2022, art. 6º, I"
+        },
+        {
+          "id": "a54-q034",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "A ATV tem validade de 30 dias, prorrogável sem justificativa.",
+          "gabarito": "E",
+          "comentario": "Vale 15 dias e só pode ser prorrogada por igual período, por motivo de força maior.",
+          "dispositivo": "Res. CONTRAN 911/2022, art. 6º, I"
+        },
+        {
+          "id": "a54-q035",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "A ATV será emitida em duas vias, sendo a primeira portada no veículo e a segunda arquivada no órgão emissor.",
+          "gabarito": "C",
+          "comentario": "Certo. Art. 6º, II: a ATV é emitida em duas vias. A primeira é portada no veículo e a segunda fica arquivada no órgão emissor.",
+          "dispositivo": "Res. CONTRAN 911/2022, art. 6º, II"
+        },
+        {
+          "id": "a54-q036",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "A ATV pode ser documento físico ou eletrônico.",
+          "gabarito": "C",
+          "comentario": "Certo. Art. 6º, II: a ATV pode ser documento físico ou eletrônico.",
+          "dispositivo": "Res. CONTRAN 911/2022, art. 6º, II"
+        },
+        {
+          "id": "a54-q037",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "A ATV somente autoriza o trânsito no percurso entre o município de aquisição e o município de destino onde o veículo será registrado.",
+          "gabarito": "C",
+          "comentario": "Certo. Art. 6º, III: a ATV só autoriza o trânsito no percurso entre o município de aquisição e o município de destino onde o veículo será registrado.",
+          "dispositivo": "Res. CONTRAN 911/2022, art. 6º, III"
+        },
+        {
+          "id": "a54-q038",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "A ATV autoriza o veículo novo a circular livremente em todo o território nacional dentro do prazo.",
+          "gabarito": "E",
+          "comentario": "Vale somente no percurso entre o município de aquisição e o de destino do registro.",
+          "dispositivo": "Res. CONTRAN 911/2022, art. 6º, III"
+        },
+        {
+          "id": "a54-q039",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Os veículos adquiridos por autônomos e empresas de transporte podem fazer os serviços remunerados para os quais estão autorizados, atendidas a legislação específica e as exigências dos poderes concedentes.",
+          "gabarito": "C",
+          "comentario": "Certo. Art. 6º, § 1º: veículos adquiridos por autônomos e por empresas de transporte podem fazer os serviços remunerados para os quais estão autorizados, atendidas a legislação específica e as exigências dos poderes concedentes.",
+          "dispositivo": "Res. CONTRAN 911/2022, art. 6º, § 1º"
+        },
+        {
+          "id": "a54-q040",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "É vedado o transporte remunerado de cargas e passageiros em veículos novos inacabados.",
+          "gabarito": "C",
+          "comentario": "Certo. Art. 6º, § 2º: é vedado o transporte remunerado de cargas e passageiros em veículos novos inacabados. A permissão do art. 6º é só para os acabados.",
+          "dispositivo": "Res. CONTRAN 911/2022, art. 6º, § 2º"
+        },
+        {
+          "id": "a54-q041",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O veículo novo inacabado, com ATV, pode transportar cargas de forma remunerada.",
+          "gabarito": "E",
+          "comentario": "É vedado o transporte remunerado em veículos novos inacabados.",
+          "dispositivo": "Res. CONTRAN 911/2022, art. 6º, § 2º"
+        },
+        {
+          "id": "a54-q042",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "A remonta é o transporte de um veículo automotor novo inacabado por outro veículo novo inacabado, com ou sem cabine.",
+          "gabarito": "C",
+          "comentario": "Certo. Art. 8º: a remonta é o transporte de um veículo automotor novo inacabado por outro veículo novo inacabado, com ou sem cabine.",
+          "dispositivo": "Res. CONTRAN 911/2022, art. 8º"
+        },
+        {
+          "id": "a54-q043",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O conjunto da remonta não pode exceder 3,90 m de largura, 4,40 m de altura e 14,00 m de comprimento.",
+          "gabarito": "E",
+          "comentario": "Errado. O item trocou “2,60 m” por “3,90 m”; o correto é “2,60 m”. (Res. CONTRAN 911/2022, art. 8º, § 1º).",
+          "dispositivo": "Res. CONTRAN 911/2022, art. 8º, § 1º"
+        },
+        {
+          "id": "a54-q044",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O conjunto da remonta não pode exceder 2,60 m de largura, 4,40 m de altura e 19,80 m de comprimento.",
+          "gabarito": "E",
+          "comentario": "Errado. O conjunto da remonta não pode passar de 2,60 m de largura, 4,40 m de altura e 14,00 m de comprimento (art. 8º, § 1º).",
+          "dispositivo": "Res. CONTRAN 911/2022, art. 8º, § 1º"
+        },
+        {
+          "id": "a54-q045",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O excesso longitudinal traseiro na remonta deve ser, no máximo, de 6,00 m.",
+          "gabarito": "E",
+          "comentario": "Errado. O item trocou “3,00 m” por “6,00 m”; o correto é “3,00 m”. (Res. CONTRAN 911/2022, art. 8º, § 2º).",
+          "dispositivo": "Res. CONTRAN 911/2022, art. 8º, § 2º",
+          "soSimulado": true
+        },
+        {
+          "id": "a54-q046",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O serviço de montagem deve seguir as recomendações técnicas dos fabricantes e o projeto de um engenheiro mecânico, que se responsabiliza, com a transportadora, pela estabilidade e segurança do conjunto.",
+          "gabarito": "C",
+          "comentario": "Certo. Art. 8º, § 3º: a montagem do veículo transportado sobre o transportador segue as recomendações dos fabricantes e o projeto de um engenheiro mecânico, que se responsabiliza com a transportadora pela estabilidade e segurança do conjunto.",
+          "dispositivo": "Res. CONTRAN 911/2022, art. 8º, § 3º",
+          "soSimulado": true
+        },
+        {
+          "id": "a54-q047",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O veículo transportador deve ter todos os equipamentos obrigatórios do Anexo II, inclusive para-choque traseiro especial, instalado no chassi do transportado e ancorado no chassi do transportador.",
+          "gabarito": "C",
+          "comentario": "Certo. Art. 8º, § 4º: o transportador deve ter todos os equipamentos obrigatórios do Anexo II, inclusive para-choque traseiro especial, instalado no chassi do veículo transportado e ancorado no chassi do transportador.",
+          "dispositivo": "Res. CONTRAN 911/2022, art. 8º, § 4º",
+          "soSimulado": true
+        },
+        {
+          "id": "a54-q048",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Em veículos novos inacabados sem cabine ou com cabine incompleta, o condutor deve usar capacete motociclístico com viseira ou óculos de proteção.",
+          "gabarito": "C",
+          "comentario": "Certo. Art. 8º, § 5º: nos inacabados sem cabine ou com cabine incompleta, o condutor deve usar capacete motociclístico com viseira ou óculos de proteção.",
+          "dispositivo": "Res. CONTRAN 911/2022, art. 8º, § 5º",
+          "soSimulado": true
+        },
+        {
+          "id": "a54-q049",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Em veículos inacabados sem cabine, é vedado o trânsito em dias chuvosos, com neblina ou cerração, bem como o trânsito noturno.",
+          "gabarito": "C",
+          "comentario": "Certo. Art. 8º, § 5º: nos inacabados sem cabine ou com cabine incompleta é vedado o trânsito em dias chuvosos, com neblina ou cerração, e o trânsito noturno.",
+          "dispositivo": "Res. CONTRAN 911/2022, art. 8º, § 5º",
+          "soSimulado": true
+        },
+        {
+          "id": "a54-q050",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "A remonta pode ocorrer à noite, desde que o conjunto esteja iluminado.",
+          "gabarito": "E",
+          "comentario": "Errado. O trânsito noturno é vedado (art. 8º, § 5º). Iluminar o conjunto não afasta essa proibição.",
+          "dispositivo": "Res. CONTRAN 911/2022, art. 8º, § 5º",
+          "soSimulado": true
+        },
+        {
+          "id": "a54-q051",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Fica autorizada a circulação de caminhões, caminhões-tratores, ônibus, micro-ônibus, plataformas e chassis, reboques e semirreboques novos, destinados à exportação, entre o fabricante, transformador ou encarroçador e a fronteira nacional ou local de embarque.",
+          "gabarito": "C",
+          "comentario": "Certo. Art. 9º: fica autorizada a circulação de caminhões, caminhões-tratores, ônibus, micro-ônibus, plataformas, chassis, reboques e semirreboques novos, destinados à exportação, entre o fabricante, transformador ou encarroçador e a fronteira ou local de embarque.",
+          "dispositivo": "Res. CONTRAN 911/2022, art. 9º",
+          "soSimulado": true
+        },
+        {
+          "id": "a54-q052",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "A circulação dos veículos novos destinados à exportação deve ser precedida de comunicação aos órgãos de trânsito e rodoviários com circunscrição sobre o itinerário, com antecedência mínima de cinco dias úteis.",
+          "gabarito": "C",
+          "comentario": "Certo. Art. 9º, § 1º: a circulação dos veículos novos para exportação deve ser precedida de comunicação aos órgãos de trânsito e rodoviários com circunscrição sobre o itinerário, com antecedência mínima de cinco dias úteis.",
+          "dispositivo": "Res. CONTRAN 911/2022, art. 9º, § 1º",
+          "soSimulado": true
+        },
+        {
+          "id": "a54-q053",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "A comunicação para a circulação de veículos novos destinados à exportação deve ser feita com antecedência mínima de 48 horas.",
+          "gabarito": "E",
+          "comentario": "Errado. A antecedência mínima da comunicação é de cinco dias úteis (art. 9º, § 1º), e não de 48 horas.",
+          "dispositivo": "Res. CONTRAN 911/2022, art. 9º, § 1º",
+          "soSimulado": true
+        },
+        {
+          "id": "a54-q054",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Os órgãos de trânsito e rodoviários, no âmbito de sua circunscrição, podem determinar medidas de segurança para a circulação dos veículos novos destinados à exportação.",
+          "gabarito": "C",
+          "comentario": "Certo. Art. 9º, § 2º: os órgãos de trânsito e rodoviários, na sua circunscrição, podem determinar medidas de segurança para a circulação dos veículos novos destinados à exportação.",
+          "dispositivo": "Res. CONTRAN 911/2022, art. 9º, § 2º",
+          "soSimulado": true
+        },
+        {
+          "id": "a54-q055",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "A comprovação de que o veículo é destinado à exportação se dá pela apresentação do DANFe ou da fatura emitida pelo fabricante, sendo obrigatório o porte de um deles.",
+          "gabarito": "C",
+          "comentario": "Certo. Art. 10: a comprovação de que o veículo é destinado à exportação se dá com o DANFe ou a fatura do fabricante, e é obrigatório portar um deles.",
+          "dispositivo": "Res. CONTRAN 911/2022, art. 10",
+          "soSimulado": true
+        },
+        {
+          "id": "a54-q056",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Para o veículo de exportação, o porte do DANFe ou da fatura é facultativo, bastando a comunicação aos órgãos de trânsito.",
+          "gabarito": "E",
+          "comentario": "Errado. O porte do DANFe ou da fatura do fabricante é obrigatório (art. 10), e a comunicação aos órgãos de trânsito não o substitui.",
+          "dispositivo": "Res. CONTRAN 911/2022, art. 10",
+          "soSimulado": true
+        },
+        {
+          "id": "a54-q057",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "A ATV é emitida pelo órgão de trânsito do município de destino, no momento do registro do veículo.",
+          "gabarito": "E",
+          "comentario": "É obtida pelo comprador final nos órgãos de trânsito do Estado ou DF de origem do veículo, antes do trânsito.",
+          "dispositivo": "Res. CONTRAN 911/2022, art. 6º, I",
+          "soSimulado": true
+        },
+        {
+          "id": "a54-q058",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Na remonta, o excesso longitudinal traseiro pode chegar a 5,00 m, desde que haja sinalização.",
+          "gabarito": "E",
+          "comentario": "Errado. Na remonta, o excesso longitudinal traseiro é de no máximo 3,00 m (art. 8º, § 2º), e não de 5,00 m, mesmo com sinalização.",
+          "dispositivo": "Res. CONTRAN 911/2022, art. 8º, § 2º",
+          "soSimulado": true
+        },
+        {
+          "id": "a54-q059",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Os veículos novos destinados à exportação circulam livremente do fabricante à fronteira, sem necessidade de comunicar os órgãos de trânsito.",
+          "gabarito": "E",
+          "comentario": "A circulação deve ser precedida de comunicação com antecedência mínima de cinco dias úteis.",
+          "dispositivo": "Res. CONTRAN 911/2022, art. 9º, § 1º",
+          "soSimulado": true
+        }
+      ]
+    },
+    {
+      "id": "a54-b3",
+      "titulo": "Infrações, proibições, pneu sobressalente, embarque e revogações (arts. 11 a 17)",
+      "incidencia": "alta",
+      "lei": {
+        "artigo": "Res. CONTRAN 911/2022, arts. 11 a 17",
+        "texto": "CAPÍTULO VII — DAS INFRAÇÕES AO CTB. Art. 11. O descumprimento do disposto nesta Resolução implicará, conforme o caso, na aplicação ao infrator das penalidades e medidas administrativas previstas no Código de Trânsito Brasileiro (CTB): I - art. 169: quando transitar, nas condições estabelecidas no § 5º do art. 8º, sem utilizar o capacete, com ausência ou mau estado de conservação da viseira do capacete ou óculos de proteção, utilizando irregularmente o capacete ou utilizando capacete que não seja motociclístico; II - art. 187, I: quando transitar com o veículo inacabado ou remonta em período noturno; III - art. 230, V: quando transitar com o veículo fora do prazo para registro, sem a emissão do documento fiscal, em desacordo com a finalidade, ou fora do itinerário; IV - art. 230, IX: quando for constatada a falta, inoperância ou ineficiência de qualquer equipamento obrigatório previsto no CTB ou nas Resoluções do Contran; V - art. 230, X: quando for constatada a desconformidade de qualquer dos equipamentos obrigatórios previsto no CTB ou nas Resoluções do Contran; e VI - art. 232: quando deixar de portar qualquer um dos documentos de porte obrigatórios previstos nesta Resolução. Parágrafo único. As situações infracionais descritas nas alíneas deste artigo não afastam a possibilidade de aplicação de outras penalidades previstas no CTB.\n\nCAPÍTULO VIII — DAS DISPOSIÇÕES FINAIS. Art. 12. Fica proibido o trânsito, antes do registro e licenciamento, do veículo novo, nacional ou importado, para qualquer finalidade diferente daquelas previstas nesta Resolução. Art. 13. Nos trajetos compreendidos entre o fabricante de chassi/plataforma, montadora, encarroçadora ou implementador final até o Município de destino, fica facultado o trânsito nas vias públicas sem os equipamentos de pneu e aro sobressalente, macaco e chave de roda dos seguintes veículos: I - ônibus e micro-ônibus; II - caminhões dotados de características específicas para o transporte de lixo e de concreto; III - veículos de carroçaria blindada para transporte de valores; e IV - veículos equipados com pneus capazes de trafegar sem ar, ou com dispositivo automático de enchimento emergencial.\n\nArt. 14. Os veículos novos inacabados que não possuírem os equipamentos obrigatórios mínimos exigidos no Anexo II e não cumprirem o estabelecido nas disposições desta Resolução, deverão ser transportados embarcados. Art. 15. Os Anexos desta Resolução encontram-se disponíveis no sítio eletrônico do órgão máximo executivo de trânsito da União. Art. 16. Ficam revogadas as Resoluções CONTRAN: I - nº 04, de 23 de janeiro de 1998; II - nº 28, de 21 de maio de 1998; III - nº 269, de 15 de fevereiro de 2008; IV - nº 554, de 17 de setembro de 2015; V - nº 686, de 16 de agosto de 2017; e VI - nº 698, de 10 de outubro de 2017. Art. 17. Esta Resolução entra em vigor em 1º de abril de 2022."
+      },
+      "explicacao": "**INFRAÇÕES DO CTB (art. 11):** **quem descumpre a resolução responde, conforme o caso, por:** **(I) ART. 169: quando o condutor do inacabado SEM CABINE ou com cabine INCOMPLETA (art. 8º, § 5º) transita SEM CAPACETE, com viseira ou óculos AUSENTES ou em MAU ESTADO, usa o capacete IRREGULARMENTE ou usa capacete que NÃO é MOTOCICLÍSTICO; (II) ART. 187, I: veículo INACABADO ou REMONTA em período NOTURNO; (III) ART. 230, V: veículo FORA DO PRAZO para registro, SEM documento fiscal, em DESACORDO com a FINALIDADE ou FORA DO ITINERÁRIO; (IV) ART. 230, IX: FALTA, INOPERÂNCIA ou INEFICIÊNCIA de equipamento obrigatório; (V) ART. 230, X: equipamento obrigatório em DESCONFORMIDADE; (VI) ART. 232: deixar de PORTAR documento de porte obrigatório desta resolução.** **Essas situações NÃO afastam outras penalidades do CTB (parágrafo único).**\n\n**PROIBIÇÃO GERAL (art. 12):** **é PROIBIDO o trânsito, antes do registro e licenciamento, do veículo novo, para QUALQUER FINALIDADE DIFERENTE das previstas na resolução.**\n\n**PNEU SOBRESSALENTE, MACACO E CHAVE (art. 13):** **entre o fabricante do chassi/plataforma, a montadora, a encarroçadora ou o implementador final e o município de destino, é FACULTADO transitar SEM PNEU E ARO SOBRESSALENTES, MACACO e CHAVE DE RODA: (I) ÔNIBUS e MICRO-ÔNIBUS; (II) CAMINHÕES de LIXO e de CONCRETO; (III) veículos BLINDADOS para transporte de VALORES; (IV) veículos com PNEUS que rodam SEM AR ou com dispositivo AUTOMÁTICO de ENCHIMENTO emergencial.**\n\n**EMBARCADOS (art. 14):** **veículos novos INACABADOS sem os EQUIPAMENTOS OBRIGATÓRIOS MÍNIMOS do Anexo II e que NÃO cumpram a resolução devem ser TRANSPORTADOS EMBARCADOS.** **ANEXOS (art. 15): ficam no SÍTIO ELETRÔNICO do órgão máximo executivo de trânsito da União.**\n\n**REVOGAÇÕES E VIGÊNCIA (arts. 16 e 17):** **revogadas as Res. CONTRAN 04/1998, 28/1998, 269/2008, 554/2015, 686/2017 e 698/2017.** **Vigência: 1º de ABRIL de 2022.** **Para o edital: a Res. 04/1998 está revogada e, no concurso, vale a 911/2022.**",
+      "resumo": [
+        "O descumprimento da resolução gera os arts. 169, 187, I, 230, V, 230, IX, 230, X e 232 do CTB, conforme o caso, sem afastar outras penalidades.",
+        "Art. 169 vale para o condutor do inacabado sem cabine que usa capacete de forma irregular ou capacete que não seja motociclístico; art. 187, I, para inacabado ou remonta à noite.",
+        "Art. 230, V vale para veículo fora do prazo de registro, sem documento fiscal, em desacordo com a finalidade ou fora do itinerário; art. 232, para quem não porta os documentos exigidos.",
+        "É proibido o trânsito do veículo novo antes do registro para finalidade diferente das previstas.",
+        "Pode-se dispensar pneu sobressalente, macaco e chave de roda em ônibus e micro-ônibus, caminhões de lixo e de concreto, blindados de valores e veículos com pneus que rodam sem ar ou enchimento emergencial.",
+        "Inacabados sem os equipamentos mínimos do Anexo II e sem cumprir a resolução devem ser transportados embarcados.",
+        "A Res. 911/2022 revogou as Res. 04/1998, 28/1998, 269/2008, 554/2015, 686/2017 e 698/2017, e vale desde 1º/4/2022."
+      ],
+      "macete": "Infrações: 169 (capacete) · 187 I (noite) · 230 V (prazo/documento/finalidade/itinerário) · 230 IX (falta) · 230 X (desconforme) · 232 (documento). Dispensa de pneu/macaco/chave: ônibus e micro-ônibus · lixo e concreto · blindado de valores · pneu sem ar. Sem equipamentos mínimos: EMBARCADO. Revoga: 04/98 · 28/98 · 269/08 · 554/15 · 686/17 · 698/17.",
+      "pegadinhas": [
+        "Dizer que o trânsito do inacabado à noite é o art. 230, V (é o art. 187, I).",
+        "Dizer que veículo fora do prazo para registro é o art. 232 (é o art. 230, V; o 232 é a falta de porte de documento).",
+        "Dizer que a falta de macaco no ônibus novo é sempre infração (pode ser dispensada nos trajetos do art. 13).",
+        "Dizer que a dispensa do art. 13 vale para qualquer caminhão (só os de lixo e de concreto).",
+        "Dizer que o veículo novo pode circular para qualquer fim, desde que dentro do prazo (a finalidade é restrita).",
+        "Dizer que o inacabado sem equipamentos mínimos circula com restrição de velocidade (deve ser transportado embarcado).",
+        "Dizer que a Res. 04/1998 continua em vigor (foi revogada pela 911/2022).",
+        "Dizer que a 911/2022 entrou em vigor na publicação (vigora desde 1º de abril de 2022)."
+      ],
+      "questoes": [
+        {
+          "id": "a54-q060",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O descumprimento da Resolução 911/2022 implica, conforme o caso, a aplicação das penalidades e medidas administrativas previstas no CTB.",
+          "gabarito": "C",
+          "comentario": "Certo. Art. 11: o descumprimento da resolução leva, conforme o caso, às penalidades e medidas administrativas do CTB.",
+          "dispositivo": "Res. CONTRAN 911/2022, art. 11"
+        },
+        {
+          "id": "a54-q061",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O condutor de veículo inacabado sem cabine que transita sem capacete responde pelo art. 169 do CTB.",
+          "gabarito": "C",
+          "comentario": "Certo. Art. 11, I: quem transita nas condições do art. 8º, § 5º (veículo inacabado sem cabine ou com cabine incompleta) sem capacete responde pelo art. 169 do CTB.",
+          "dispositivo": "Res. CONTRAN 911/2022, art. 11, I"
+        },
+        {
+          "id": "a54-q062",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O condutor do inacabado que usa capacete que não seja motociclístico responde pelo art. 169 do CTB.",
+          "gabarito": "C",
+          "comentario": "Certo. Art. 11, I: usar capacete que não seja motociclístico, nas condições do art. 8º, § 5º, também enquadra no art. 169 do CTB.",
+          "dispositivo": "Res. CONTRAN 911/2022, art. 11, I"
+        },
+        {
+          "id": "a54-q063",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Transitar com veículo inacabado ou remonta em período noturno enquadra-se no art. 230, V do CTB.",
+          "gabarito": "E",
+          "comentario": "Errado. Transitar com inacabado ou remonta à noite enquadra-se no art. 187, I (art. 11, II), e não no art. 230, V.",
+          "dispositivo": "Res. CONTRAN 911/2022, art. 11, II"
+        },
+        {
+          "id": "a54-q064",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Transitar com o veículo inacabado ou remonta em período noturno enquadra-se no art. 187, I do CTB.",
+          "gabarito": "C",
+          "comentario": "Certo. Art. 11, II: transitar com veículo inacabado ou remonta à noite enquadra-se no art. 187, I, do CTB.",
+          "dispositivo": "Res. CONTRAN 911/2022, art. 11, II"
+        },
+        {
+          "id": "a54-q065",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Transitar com o veículo fora do prazo para registro, sem documento fiscal, em desacordo com a finalidade ou fora do itinerário enquadra-se no art. 230, V.",
+          "gabarito": "C",
+          "comentario": "Certo. Art. 11, III: transitar fora do prazo para registro, sem documento fiscal, em desacordo com a finalidade ou fora do itinerário enquadra-se no art. 230, V.",
+          "dispositivo": "Res. CONTRAN 911/2022, art. 11, III"
+        },
+        {
+          "id": "a54-q066",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "A falta, inoperância ou ineficiência de equipamento obrigatório enquadra-se no art. 230, IX.",
+          "gabarito": "C",
+          "comentario": "Certo. Art. 11, IV: a falta, inoperância ou ineficiência de equipamento obrigatório enquadra-se no art. 230, IX.",
+          "dispositivo": "Res. CONTRAN 911/2022, art. 11, IV"
+        },
+        {
+          "id": "a54-q067",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "A desconformidade de equipamento obrigatório enquadra-se no art. 230, X.",
+          "gabarito": "C",
+          "comentario": "Certo. Art. 11, V: a desconformidade de equipamento obrigatório enquadra-se no art. 230, X. Falta e inoperância ficam no inciso IX, e desconformidade no X.",
+          "dispositivo": "Res. CONTRAN 911/2022, art. 11, V"
+        },
+        {
+          "id": "a54-q068",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Deixar de portar documento de porte obrigatório previsto na resolução enquadra-se no art. 232.",
+          "gabarito": "C",
+          "comentario": "Certo. Art. 11, VI: deixar de portar documento de porte obrigatório previsto na resolução enquadra-se no art. 232 do CTB.",
+          "dispositivo": "Res. CONTRAN 911/2022, art. 11, VI"
+        },
+        {
+          "id": "a54-q069",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Deixar de portar o DANFe do veículo novo enquadra-se no art. 230, V do CTB.",
+          "gabarito": "E",
+          "comentario": "Deixar de portar documento de porte obrigatório é o art. 232.",
+          "dispositivo": "Res. CONTRAN 911/2022, art. 11, VI"
+        },
+        {
+          "id": "a54-q070",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "As situações infracionais da resolução afastam a aplicação de outras penalidades do CTB.",
+          "gabarito": "E",
+          "comentario": "Não afastam a possibilidade de aplicação de outras penalidades previstas no CTB.",
+          "dispositivo": "Res. CONTRAN 911/2022, art. 11, p. único"
+        },
+        {
+          "id": "a54-q071",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "É proibido o trânsito, antes do registro e licenciamento, do veículo novo para qualquer finalidade diferente das previstas na resolução.",
+          "gabarito": "C",
+          "comentario": "Certo. Art. 12: antes do registro e licenciamento, o veículo novo não pode circular para finalidade diferente das previstas na resolução.",
+          "dispositivo": "Res. CONTRAN 911/2022, art. 12"
+        },
+        {
+          "id": "a54-q072",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Nos trajetos do fabricante ao município de destino, fica facultado o trânsito sem pneu e aro sobressalente, macaco e chave de roda dos ônibus e micro-ônibus.",
+          "gabarito": "C",
+          "comentario": "Certo. Art. 13, I: nos trajetos do fabricante ao município de destino, ônibus e micro-ônibus podem circular sem pneu e aro sobressalente, macaco e chave de roda.",
+          "dispositivo": "Res. CONTRAN 911/2022, art. 13, I"
+        },
+        {
+          "id": "a54-q073",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "A dispensa de pneu sobressalente, macaco e chave de roda alcança os caminhões dotados de características específicas para o transporte de lixo e de concreto.",
+          "gabarito": "C",
+          "comentario": "Certo. Art. 13, II: a dispensa alcança os caminhões com características específicas para o transporte de lixo e de concreto.",
+          "dispositivo": "Res. CONTRAN 911/2022, art. 13, II"
+        },
+        {
+          "id": "a54-q074",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "A dispensa de pneu sobressalente, macaco e chave de roda alcança os veículos de carroçaria blindada para transporte de valores.",
+          "gabarito": "C",
+          "comentario": "Certo. Art. 13, III: a dispensa alcança os veículos de carroçaria blindada para transporte de valores.",
+          "dispositivo": "Res. CONTRAN 911/2022, art. 13, III"
+        },
+        {
+          "id": "a54-q075",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "A dispensa de pneu sobressalente, macaco e chave de roda alcança os veículos com pneus capazes de trafegar sem ar ou com dispositivo automático de enchimento emergencial.",
+          "gabarito": "C",
+          "comentario": "Certo. Art. 13, IV: a dispensa alcança os veículos com pneus capazes de trafegar sem ar ou com dispositivo automático de enchimento emergencial.",
+          "dispositivo": "Res. CONTRAN 911/2022, art. 13, IV",
+          "soSimulado": true
+        },
+        {
+          "id": "a54-q076",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "A dispensa do art. 13 alcança todos os caminhões novos, qualquer que seja o tipo.",
+          "gabarito": "E",
+          "comentario": "Alcança apenas os caminhões com características específicas para lixo e concreto.",
+          "dispositivo": "Res. CONTRAN 911/2022, art. 13, II",
+          "soSimulado": true
+        },
+        {
+          "id": "a54-q077",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Os veículos novos inacabados que não possuírem os equipamentos obrigatórios mínimos do Anexo II e não cumprirem a resolução devem ser transportados embarcados.",
+          "gabarito": "C",
+          "comentario": "Certo. Art. 14: os inacabados sem os equipamentos obrigatórios mínimos do Anexo II, e que não cumprirem a resolução, devem ser transportados embarcados.",
+          "dispositivo": "Res. CONTRAN 911/2022, art. 14",
+          "soSimulado": true
+        },
+        {
+          "id": "a54-q078",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O veículo inacabado sem os equipamentos mínimos pode circular em vias públicas com velocidade reduzida.",
+          "gabarito": "E",
+          "comentario": "Errado. O inacabado sem os equipamentos mínimos deve ser transportado embarcado (art. 14). Reduzir a velocidade não o autoriza a circular.",
+          "dispositivo": "Res. CONTRAN 911/2022, art. 14",
+          "soSimulado": true
+        },
+        {
+          "id": "a54-q079",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Os Anexos da resolução encontram-se disponíveis no sítio eletrônico do órgão máximo executivo de trânsito da União.",
+          "gabarito": "C",
+          "comentario": "Certo. Art. 15: os Anexos da resolução ficam disponíveis no sítio eletrônico do órgão máximo executivo de trânsito da União.",
+          "dispositivo": "Res. CONTRAN 911/2022, art. 15",
+          "soSimulado": true
+        },
+        {
+          "id": "a54-q080",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "A Resolução 911/2022 revogou as Resoluções CONTRAN 04/1998, 28/1998, 269/2008, 554/2015, 686/2017 e 698/2017.",
+          "gabarito": "C",
+          "comentario": "Certo. Art. 16: a Res. 911/2022 revoga as Resoluções CONTRAN 04/1998, 28/1998, 269/2008, 554/2015, 686/2017 e 698/2017.",
+          "dispositivo": "Res. CONTRAN 911/2022, art. 16",
+          "soSimulado": true
+        },
+        {
+          "id": "a54-q081",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "A Resolução CONTRAN 04/1998 continua em vigor, complementando a 911/2022.",
+          "gabarito": "E",
+          "comentario": "Errado. A Resolução CONTRAN 04/1998 foi revogada (art. 16, I), e não continua em vigor.",
+          "dispositivo": "Res. CONTRAN 911/2022, art. 16, I",
+          "soSimulado": true
+        },
+        {
+          "id": "a54-q082",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "A Resolução 911/2022 entra em vigor em 1º de abril de 2022.",
+          "gabarito": "C",
+          "comentario": "Certo. Art. 17: a Res. 911/2022 entra em vigor em 1º de abril de 2022.",
+          "dispositivo": "Res. CONTRAN 911/2022, art. 17",
+          "soSimulado": true
+        },
+        {
+          "id": "a54-q083",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "A Resolução 911/2022 entrou em vigor na data de sua publicação, em 28 de março de 2022.",
+          "gabarito": "E",
+          "comentario": "Errado. A resolução vigora desde 1º de abril de 2022 (art. 17), e não desde a data de publicação.",
+          "dispositivo": "Res. CONTRAN 911/2022, art. 17",
+          "soSimulado": true
+        },
+        {
+          "id": "a54-q084",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O condutor do inacabado que usa o capacete sem viseira, nas condições do art. 8º, § 5º, responde pelo art. 230, X do CTB.",
+          "gabarito": "E",
+          "comentario": "Errado. O condutor do inacabado que usa capacete sem viseira, nas condições do art. 8º, § 5º, responde pelo art. 169 do CTB (art. 11, I), e não pelo art. 230, X.",
+          "dispositivo": "Res. CONTRAN 911/2022, art. 11, I",
+          "soSimulado": true
+        },
+        {
+          "id": "a54-q085",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "A dispensa de pneu sobressalente, macaco e chave de roda vale apenas no trajeto entre o fabricante do chassi, a montadora, a encarroçadora ou o implementador final e o município de destino.",
+          "gabarito": "C",
+          "comentario": "Certo. Art. 13, caput: a dispensa vale só nos trajetos entre o fabricante do chassi ou plataforma, montadora, encarroçadora ou implementador final e o município de destino. Fora desses trajetos, os equipamentos são exigidos.",
+          "dispositivo": "Res. CONTRAN 911/2022, art. 13",
+          "soSimulado": true
+        },
+        {
+          "id": "a54-q086",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Foram revogadas pela Res. 911/2022 as Resoluções CONTRAN 04/1998, 28/1998 e 269/2008, mas não a 554/2015.",
+          "gabarito": "E",
+          "comentario": "Errado. O art. 16 também revoga a 554/2015, a 686/2017 e a 698/2017, além das 04/1998, 28/1998 e 269/2008.",
+          "dispositivo": "Res. CONTRAN 911/2022, art. 16",
+          "soSimulado": true
+        }
+      ]
+    }
+  ]
+}

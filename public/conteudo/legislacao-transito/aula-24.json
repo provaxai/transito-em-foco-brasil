@@ -1,0 +1,1879 @@
+{
+  "id": "aula-24",
+  "numero": 24,
+  "titulo": "Sinalização vertical de advertência: Resolução 973/2022 e MBST Vol. II",
+  "resumoAula": "O Volume II do Manual de Sinalização: função e forma das placas de advertência (losango amarelo), onde e a que distância colocá-las, e cada sinal A-1 a A-48 agrupado por tema (curvas, interseções, linha férrea, pista, obras, risco eventual, pedestres e restrições de peso e dimensões).",
+  "edital": "A sinalização de trânsito consta do edital PRF/Cebraspe nº 1/2021 pela Resolução CONTRAN nº 160/2004, revogada pela Resolução CONTRAN nº 973/2022, que adotou o Manual Brasileiro de Sinalização de Trânsito (MBST). Texto lido: Volume II do MBST (Sinalização Vertical de Advertência, Anexo II da Res. 973/2022, site do órgão máximo executivo de trânsito da União), com as tabelas de distâncias conferidas em imagem. Os sinais A-49 e A-50 (VLT) aparecem só no índice do manual e não foram estudados aqui (os sinais de VLT estão na Aula 44); as tabelas de raio e ângulo das curvas (A-1 e A-2) e as posições finas das placas sinal a sinal não foram detalhadas. Os demais volumes têm aula própria (III: Aula 40; IV: Aula 25; V: Aula 26; VI: Aula 41; VII: Aula 42; VIII: Aula 43; IX: Aula 44). As figuras são páginas do índice do manual e desenhos de apoio.",
+  "tempoEstimadoMin": 100,
+  "radar": {
+    "baseadoEm": "Volume II do MBST (capítulos 3 a 6, sinais A-1 a A-48, tabelas de visibilidade e desaceleração). Todas as questões são inéditas.",
+    "peso": "Aula de peso 3. Costuma cair o reconhecimento da placa (o que cada sinal adverte), as exceções de forma e cor e as combinações advertência + regulamentação (A-37 e R-15, A-46 e R-14, A-15 e R-1, A-25 e R-28).",
+    "pegadinhasClassicas": [
+      "Forma padrão quadrada em losango, amarela e preta; exceções de forma A-26a, A-26b e A-41; exceções de cor A-14 e A-24 (laranja).",
+      "69 sinais em 12 grupos (regulamentação: 57 em 8).",
+      "A-8 (T) com ângulo maior que 120º; A-9 (Y) com ângulo menor que 120º.",
+      "A-39 sem barreira, A-40 com barreira, ambos antes do A-41 (Cruz de Santo André).",
+      "A-42a/b: fluxos opostos; A-42c: fluxos de mesmo sentido.",
+      "A-32b em área rural: sempre que a faixa for demarcada.",
+      "Casas decimais: altura (A-37) e largura (A-38) uma; comprimento (A-48) nenhuma.",
+      "Desaceleração padrão: urbana 50/100/150 m (80 km/h já é 150); rural 100/150/200 m (200 só acima de 80)."
+    ]
+  },
+  "blocos": [
+    {
+      "id": "a24-b1",
+      "titulo": "Sinalização de advertência: função, 69 sinais em 12 grupos, forma, cores e dimensões (MBST Vol. II, caps. 3 e 5 e 6)",
+      "incidencia": "alta",
+      "lei": {
+        "artigo": "MBST Vol. II (Anexo II da Res. CONTRAN 973/2022), itens 3.1 a 3.6, 5 e 6",
+        "texto": "A sinalização vertical de advertência tem por finalidade alertar aos usuários as condições potencialmente perigosas, obstáculos ou restrições existentes na via ou adjacentes a ela, indicando a natureza dessas situações à frente, quer sejam permanentes ou eventuais. Deve ser utilizada sempre que o perigo não se evidencie por si só. Essa sinalização exige geralmente uma redução de velocidade com o objetivo de propiciar maior segurança de trânsito.\n\nA aplicação da sinalização de advertência deve ser feita após estudos de engenharia, levando-se em conta os aspectos: físicos, geométricos, operacionais, ambientais, dados estatísticos de acidentes, uso e ocupação do solo lindeiro. Devendo-se evitar o seu uso indiscriminado ou excessivo, pois compromete a confiabilidade e a eficácia da sinalização. Placas de sinalização de advertência devem ser imediatamente retiradas, quando as situações que exigiram sua implantação deixarem de existir.\n\nA sinalização de advertência compõe-se de: sinais de advertência; sinalização especial de advertência; informações complementares aos sinais de advertência. São sessenta e nove sinais de advertência.\n\nOs 69 (sessenta e nove) sinais de advertência estão subdivididos em grupos e subgrupos: 1. Curvas Horizontais (1.1 Curvas isoladas; 1.2 Seqüência de curvas); 2. Interseções; 3. Controle de Tráfego; 4. Interferência de Transporte; 5. Condições da Superfície da Pista; 6. Perfil Longitudinal; 7. Traçado da Pista; 8. Obras; 9. Sentido de Circulação; 10. Situações de Risco Eventual; 11. Pedestres e Ciclistas; 12. Restrições de Dimensões e Peso de Veículos.\n\nHavendo necessidade de fornecer informações complementares aos sinais de advertência, estas devem ser inscritas em placa adicional ou incorporadas à placa principal formando um só conjunto, na forma retangular, admitida a exceção para a placa adicional contendo o número de linhas férreas que cruzam a pista. As cores da placa adicional devem ser as mesmas dos sinais de advertência.\n\nDevem ser implantados antes dos locais que requerem atenção dos usuários de maneira que tenham tempo para percebê-lo, compreender a mensagem e reagir de forma adequada à situação.\n\nA forma padrão dos sinais de advertência é a quadrada, devendo uma das diagonais ficar na posição vertical, e as cores são: amarela e preta. Constituem exceção quanto a forma os sinais A-26a – “Sentido único”, A-26b – “Sentido duplo” e A-41 – “Cruz de Santo André”. Constituem exceção quanto a cor os sinais A-14 – “Semáforo à frente” e A-24 – “Obras”. Na sinalização de obras, o fundo e a orla externa devem ser na cor laranja.\n\nCores: Amarela (10YR 7,5/14): fundo e orla externa dos sinais de advertência; foco semafórico do símbolo do sinal A-14. Preta (N 0,5): símbolos, tarjas, orlas internas e legendas dos sinais de advertência. Verde (10 G 3/8) e Vermelha (7,5 R 4/14): focos semafóricos do símbolo do sinal A-14.\n\nDimensões mínimas – sinais de forma quadrada (lado mínimo): urbana 0,450 m; rural (estrada) 0,500 m; rural (rodovia) 0,600 m; áreas protegidas por legislação especial 0,300 m. Sinais de forma retangular (lado maior x lado menor): urbana 0,500 x 0,250 m; estrada 0,800 x 0,400 m; rodovia 1,000 x 0,500 m; áreas protegidas 0,400 x 0,200 m. Sinal Cruz de Santo André – A-41: relação entre largura e comprimento dos braços de 1:6 a 1:10; ângulos menores formados entre os dois braços entre 45º e 55º.\n\nSinalização especial de advertência: É utilizada em situação em que não é possível o emprego dos sinais estabelecidos. É empregada nas situações específicas em que não é possível a utilização de nenhum dos 69 sinais. É constituída de texto e/ou símbolos. Deve possuir forma retangular. Deve estar associada ao sinal de regulamentação correspondente quando utilizada para advertir sobre restrições de circulação.\n\nInformações complementares: de distância; de extensão ou proporção; de posição; de direção ou de alternativas a restrições; de reforço ou complemento de sinal de advertência. Acompanham os sinais de advertência, no mesmo suporte."
+      },
+      "explicacao": "**Para que serve:** a sinalização de advertência **alerta para condições potencialmente perigosas, obstáculos ou restrições** na via ou ao lado dela, **indicando a natureza** da situação à frente (**permanente ou eventual**). **Usa-se quando o perigo não se evidencia por si só.** Em geral **exige redução de velocidade.**\n\n**Como se decide:** **após estudo de engenharia** (aspectos físicos, geométricos, operacionais, ambientais, estatísticas de acidentes, uso do solo). **Evitar uso excessivo**, que tira a credibilidade. **A placa deve ser retirada imediatamente quando o perigo deixa de existir.**\n\n**Três componentes:** **sinais de advertência**, **sinalização especial de advertência** e **informações complementares**.\n\n**69 sinais em 12 grupos:** curvas horizontais (isoladas e sequência); interseções; controle de tráfego; interferência de transporte; condições da superfície da pista; perfil longitudinal; traçado da pista; obras; sentido de circulação; situações de risco eventual; pedestres e ciclistas; restrições de dimensões e peso de veículos. (Na regulamentação, eram **57 sinais em 8 grupos**: **Aula 23**.)\n\n**Forma e cores:** forma padrão **QUADRADA, com uma diagonal na vertical** (o “losango”); cores **amarela e preta**. **Exceções de forma: A-26a, A-26b e A-41.** **Exceções de cor: A-14 (semáforo à frente), com símbolo de focos verde, amarelo e vermelho, e A-24 (obras), com fundo e orla externa LARANJA.** **Regra de cores:** **fundo e orla externa amarelos; símbolos, tarjas, orla interna e legendas pretos.**\n\n**Dimensões mínimas, quadrado (lado):** **urbana 0,45 m; estrada 0,50 m; rodovia 0,60 m; áreas protegidas 0,30 m.** **Retangular (maior × menor):** urbana **0,50 × 0,25 m**; estrada **0,80 × 0,40 m**; rodovia **1,00 × 0,50 m**; áreas protegidas 0,40 × 0,20 m. **A-41 (Cruz de Santo André):** braços com relação **1:6 a 1:10** e **ângulos entre 45º e 55º**.\n\n**Informação complementar (placa adicional ou incorporada):** **retangular**, **mesmas cores** da advertência, com a **exceção da placa adicional com o número de linhas férreas** que cruzam a pista. **Tipos:** **distância, extensão ou proporção, posição, direção ou alternativas e reforço.** Vai **no mesmo suporte**.\n\n**Sinalização especial de advertência:** **só quando nenhum dos 69 sinais serve.** **Retangular**, com **texto e/ou símbolos**. Se advertir **restrição de circulação**, deve vir **associada ao sinal de regulamentação correspondente**.\n\n**Compare com a regulamentação (Aula 23):** **regulamentação: redonda, fundo branco, orla vermelha; advertência: quadrada em losango, fundo amarelo, orla preta.**",
+      "resumo": [
+        "Advertência alerta para condições perigosas, obstáculos ou restrições, permanentes ou eventuais, quando o perigo não se evidencia por si só.",
+        "Decide-se após estudo de engenharia; evitar uso excessivo; retirar a placa quando o perigo acaba.",
+        "São 69 sinais em 12 grupos (regulamentação: 57 sinais em 8 grupos).",
+        "Forma padrão quadrada com uma diagonal na vertical; cores amarela e preta.",
+        "Exceções de forma: A-26a, A-26b e A-41. Exceções de cor: A-14 (símbolo com focos verde, amarelo e vermelho) e A-24 (fundo laranja).",
+        "Lado mínimo do quadrado: urbana 0,45 m; estrada 0,50 m; rodovia 0,60 m; áreas protegidas 0,30 m.",
+        "Informação complementar: placa adicional ou incorporada, retangular, mesmas cores; exceção da placa com o número de linhas férreas.",
+        "Sinalização especial de advertência: só se nenhum dos 69 sinais serve; retangular; associada ao sinal de regulamentação quando adverte restrição."
+      ],
+      "macete": "ADVERTÊNCIA = losango AMARELO com desenho PRETO. Exceções de forma: A-26a, A-26b, A-41 (3). Exceções de cor: A-14 (focos coloridos) e A-24 (LARANJA, obras). 69 sinais / 12 grupos (regulamentação: 57 / 8). Mínimo: 45 (cidade), 50 (estrada), 60 (rodovia).",
+      "pegadinhas": [
+        "Dizer que a forma padrão da advertência é circular (é quadrada, com uma diagonal na vertical; circular é a regulamentação).",
+        "Dizer que o fundo da advertência é branco ou vermelho (é amarelo; laranja só no A-24 e nas obras).",
+        "Dizer que são 57 sinais de advertência (57 é o número da regulamentação; a advertência tem 69).",
+        "Dizer que a exceção de forma inclui o A-24 (as exceções de forma são A-26a, A-26b e A-41; o A-24 é exceção de cor).",
+        "Dizer que a sinalização especial de advertência pode ser usada em vez dos sinais padronizados quando o órgão preferir (só quando nenhum dos 69 serve).",
+        "Dizer que a placa de advertência fica no local até o fim da vida útil mesmo sem o perigo (deve ser retirada imediatamente)."
+      ],
+      "questoes": [
+        {
+          "id": "a24-q01",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "A sinalização horizontal de advertência tem por finalidade alertar os usuários sobre condições potencialmente perigosas, obstáculos ou restrições existentes na via ou adjacentes a ela, indicando a natureza dessas situações à frente.",
+          "gabarito": "E",
+          "comentario": "Errado. O item trocou “sinalização vertical” por “sinalização horizontal”; o correto é “sinalização vertical”. (MBST Vol. II (Anexo II da Res. CONTRAN 973/2022), 3.1).",
+          "dispositivo": "MBST Vol. II (Anexo II da Res. CONTRAN 973/2022), 3.1"
+        },
+        {
+          "id": "a24-q02",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "A sinalização de advertência deve ser utilizada sempre que o perigo não se evidencie por si só.",
+          "gabarito": "C",
+          "comentario": "Certo. A sinalização de advertência deve ser usada sempre que o perigo não se evidencie por si só (MBST Vol. II, item 3.1). Se o perigo já é óbvio, a placa é dispensável, e o uso excessivo compromete a confiança na sinalização.",
+          "dispositivo": "MBST Vol. II (Anexo II da Res. CONTRAN 973/2022), 3.1"
+        },
+        {
+          "id": "a24-q03",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "A aplicação da sinalização de advertência independe de estudos de engenharia, bastando a constatação do perigo pelo agente de trânsito.",
+          "gabarito": "E",
+          "comentario": "Deve ser feita após estudos de engenharia (aspectos físicos, geométricos, operacionais, ambientais, acidentes, uso do solo).",
+          "dispositivo": "MBST Vol. II (Anexo II da Res. CONTRAN 973/2022), 3.1"
+        },
+        {
+          "id": "a24-q04",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "As placas de advertência devem ser imediatamente retiradas quando as situações que exigiram sua implantação deixarem de existir.",
+          "gabarito": "C",
+          "comentario": "Certo. As placas de advertência devem ser retiradas imediatamente quando as situações que exigiram sua implantação deixarem de existir (MBST Vol. II, item 3.1). Placa sem motivo desacredita a sinalização.",
+          "dispositivo": "MBST Vol. II (Anexo II da Res. CONTRAN 973/2022), 3.1"
+        },
+        {
+          "id": "a24-q05",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "São sessenta e nove os sinais de advertência, agrupados em doze grupos, como curvas horizontais, interseções, obras e situações de risco eventual.",
+          "gabarito": "C",
+          "comentario": "Certo. São 69 sinais de advertência, subdivididos em 12 grupos: curvas horizontais, interseções, controle de tráfego, interferência de transporte, condições da superfície da pista, perfil longitudinal, traçado da pista, obras, sentido de circulação, situações de risco eventual, pedestres e ciclistas e restrições de dimensões e peso (MBST Vol. II, item 3.3). Os de regulamentação são 57 sinais em 8 grupos.",
+          "dispositivo": "MBST Vol. II (Anexo II da Res. CONTRAN 973/2022), 3.3"
+        },
+        {
+          "id": "a24-q06",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "A forma padrão dos sinais de advertência é a circular, e as cores são amarela e preta.",
+          "gabarito": "E",
+          "comentario": "A forma padrão é a quadrada, com uma das diagonais na vertical. As cores (amarela e preta) estão corretas.",
+          "dispositivo": "MBST Vol. II (Anexo II da Res. CONTRAN 973/2022), 3.5"
+        },
+        {
+          "id": "a24-q07",
+          "tipo": "me",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Constituem exceção quanto à forma, entre os sinais de advertência, apenas:",
+          "opcoes": [
+            "A-14 e A-24.",
+            "A-26a, A-26b e A-41.",
+            "A-14, A-24 e A-41.",
+            "A-15 e A-16.",
+            "A-26a e A-26b."
+          ],
+          "gabarito": "B",
+          "comentario": "Exceções de forma: A-26a, A-26b e A-41. Exceções de cor: A-14 e A-24.",
+          "dispositivo": "MBST Vol. II (Anexo II da Res. CONTRAN 973/2022), 3.5"
+        },
+        {
+          "id": "a24-q08",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Constituem exceção quanto à cor os sinais A-14 (Semáforo à frente) e A-24 (Obras), sendo que na sinalização de obras o fundo e a orla externa são laranja.",
+          "gabarito": "C",
+          "comentario": "Certo. Constituem exceção quanto à cor os sinais A-14 (Semáforo à frente), em que os focos semafóricos são verde, amarelo e vermelho, e A-24 (Obras), na sinalização de obras o fundo e a orla externa são laranja (MBST Vol. II, item 3.5). A cor padrão é amarela com preto.",
+          "dispositivo": "MBST Vol. II (Anexo II da Res. CONTRAN 973/2022), 3.5"
+        },
+        {
+          "id": "a24-q09",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "No sinal de advertência padrão, o fundo e a orla externa são amarelos, e os símbolos, a orla interna e as legendas são pretos.",
+          "gabarito": "C",
+          "comentario": "Certo. No sinal de advertência padrão, o fundo e a orla externa são amarelos, e os símbolos, tarjas, orla interna e legendas são pretos (MBST Vol. II, item 3.5). A forma padrão é a quadrada, com uma diagonal na vertical (o “losango”).",
+          "dispositivo": "MBST Vol. II (Anexo II da Res. CONTRAN 973/2022), 3.5"
+        },
+        {
+          "id": "a24-q10",
+          "tipo": "me",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O lado mínimo dos sinais de advertência de forma quadrada em rodovia é de:",
+          "opcoes": [
+            "0,300 m.",
+            "0,450 m.",
+            "0,500 m.",
+            "0,600 m.",
+            "0,750 m."
+          ],
+          "gabarito": "D",
+          "comentario": "Urbana 0,450 m; estrada 0,500 m; rodovia 0,600 m; áreas protegidas 0,300 m.",
+          "dispositivo": "MBST Vol. II (Anexo II da Res. CONTRAN 973/2022), 3.6"
+        },
+        {
+          "id": "a24-q11",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "A informação complementar aos sinais de advertência deve ser inscrita em placa adicional ou incorporada à principal, de forma retangular e com as mesmas cores do sinal de advertência.",
+          "gabarito": "C",
+          "comentario": "Certo. A informação complementar aos sinais de advertência é inscrita em placa adicional ou incorporada à placa principal, formando um só conjunto, na forma retangular, com as mesmas cores do sinal (MBST Vol. II, item 3.3.1). Há exceção de forma para a placa adicional com o número de linhas férreas que cruzam a pista.",
+          "dispositivo": "MBST Vol. II (Anexo II da Res. CONTRAN 973/2022), 3.3.1"
+        },
+        {
+          "id": "a24-q12",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "A sinalização especial de advertência pode ser utilizada em substituição aos sinais padronizados sempre que o órgão de trânsito considerar conveniente.",
+          "gabarito": "E",
+          "comentario": "Só é empregada quando não é possível utilizar nenhum dos 69 sinais.",
+          "dispositivo": "MBST Vol. II (Anexo II da Res. CONTRAN 973/2022), cap. 5"
+        },
+        {
+          "id": "a24-q13",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Quando a sinalização especial de advertência é utilizada para advertir sobre restrições de circulação, deve estar associada ao sinal de regulamentação correspondente.",
+          "gabarito": "C",
+          "comentario": "Certo. Quando a sinalização especial de advertência é usada para advertir sobre restrições de circulação, ela deve estar associada ao sinal de regulamentação correspondente (MBST Vol. II, cap. 5). A advertência avisa, e a regulamentação é que proíbe ou restringe.",
+          "dispositivo": "MBST Vol. II (Anexo II da Res. CONTRAN 973/2022), cap. 5"
+        },
+        {
+          "id": "a24-q14",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "As informações complementares aos sinais de advertência podem ser de distância, de extensão ou proporção, de posição, de direção ou de alternativas a restrições e de reforço ou complemento do sinal.",
+          "gabarito": "C",
+          "comentario": "Certo. As informações complementares aos sinais de advertência podem ser de distância, de extensão ou proporção, de posição, de direção ou de alternativas a restrições e de reforço ou complemento do sinal (MBST Vol. II, cap. 6).",
+          "dispositivo": "MBST Vol. II (Anexo II da Res. CONTRAN 973/2022), cap. 6"
+        },
+        {
+          "id": "a24-q15",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Os sinais de advertência são em número de cinquenta e sete, agrupados em oito grupos, assim como os sinais de regulamentação.",
+          "gabarito": "E",
+          "comentario": "A advertência tem 69 sinais em 12 grupos; 57 sinais em 8 grupos é o número da regulamentação.",
+          "dispositivo": "MBST Vol. II (Anexo II da Res. CONTRAN 973/2022), 3.3"
+        },
+        {
+          "id": "a24-q16",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Nas dimensões mínimas dos sinais de advertência de forma quadrada, o lado mínimo em via urbana é de 0,600 m.",
+          "gabarito": "E",
+          "comentario": "Em via urbana o lado mínimo é 0,450 m; 0,600 m é o de rodovia.",
+          "dispositivo": "MBST Vol. II (Anexo II da Res. CONTRAN 973/2022), 3.6",
+          "soSimulado": true
+        }
+      ]
+    },
+    {
+      "id": "a24-b2",
+      "titulo": "Onde colocar a placa de advertência: posicionamento, alturas, afastamentos e distâncias (MBST Vol. II, itens 3.12 e 3.13)",
+      "incidencia": "media",
+      "lei": {
+        "artigo": "MBST Vol. II (Anexo II da Res. CONTRAN 973/2022), itens 3.12 e 3.13",
+        "texto": "A regra geral de posicionamento das placas de sinalização consiste em colocá-las no lado direito da via, no sentido do fluxo de tráfego que advertem, exceto nos casos previstos neste Manual e a sinalização destinada a ciclistas e pedestres que deve ser determinada por estudos de engenharia. As placas de sinalização devem ser colocadas na posição vertical, fazendo um ângulo de 93º a 95º em relação ao fluxo de tráfego, voltadas para o lado externo da via.\n\nAs placas suspensas podem ser utilizadas, conforme estudos de engenharia, nas seguintes situações: interseção complexa; três ou mais faixas por sentido; distância de visibilidade restrita; pequeno espaçamento entre interseções; rampas de saídas com faixas múltiplas; grande percentagem de ônibus e caminhões na composição do tráfego; falta de espaço para colocação das placas nas posições convencionais; volume de tráfego próximo à capacidade da via; interferências urbanas (árvores, painéis, abrigos de ônibus etc.).\n\nNas vias rurais e urbanas de trânsito rápido, a não ser que o espaço existente seja muito limitado, recomenda-se manter uma distância mínima de 100 metros entre placas, para permitir a leitura de todos os sinais.\n\nEm vias urbanas: A borda inferior da placa ou do conjunto de placas, colocada lateralmente à via, deve ficar a uma altura livre entre 2,00 e 2,50m em relação ao solo, inclusive para a mensagem complementar, se esta existir. Para as placas suspensas sobre a pista a altura livre mínima deve ser de 4,60m. O afastamento lateral, medido entre a projeção vertical da borda lateral da placa e a borda da pista, deve ser, no mínimo, de 0,30m para trechos retos da via e 0,40m para trechos em curva.\n\nEm vias rurais: As placas devem ser implantadas com 1,20m de altura, a contar da borda inferior da placa à superfície da pista. Para as placas suspensas, a altura livre mínima deve ser de 5,50m. As placas devem ser implantadas com um afastamento lateral mínimo de 1,20m medido entre a projeção vertical da borda lateral da placa e do bordo do acostamento ou do bordo externo da pista, quando não existir o acostamento. Em vias com dispositivos de proteção contínua (defensas ou barreiras), o afastamento lateral deve ser de no mínimo 0,80m, a contar do limite externo do dispositivo. Para placas suspensas o afastamento lateral deve ser no mínimo 1,80m entre o suporte e o bordo externo do acostamento ou pista.\n\nCritérios de locação: A placa de advertência deve ser colocada antes do ponto onde ocorre o perigo ou situação inesperada, a uma distância que permita tempo suficiente de percepção, reação e manobra do condutor. Devem ser analisados: distância de visibilidade; distância de desaceleração e/ou manobra.\n\nDistância de visibilidade: calculada em função da velocidade de aproximação, considerando um tempo de percepção/reação igual a 2,5 segundos. Velocidade de aproximação / distância mínima de visibilidade: 40 km/h, 60 m; 50, 70 m; 60, 80 m; 70, 85 m; 80, 95 m; 90, 105 m; 100, 115 m; 110, 125 m; 120, 135 m.\n\nDistância de desaceleração e/ou manobra: segundo as condições de desaceleração suave e constante igual a 2,00m/s². Distâncias mínimas padrão: vias urbanas: V < 60 km/h, 50 m; 60 ≤ V < 80, 100 m; V ≥ 80, 150 m. Vias rurais: V < 60 km/h, 100 m; 60 ≤ V ≤ 80, 150 m; V > 80, 200 m.\n\nPlacas de sinalização sem conservação ou com conservação precária perdem sua eficácia como dispositivos de controle de tráfego, podendo induzir ao desrespeito, comprometendo a segurança viária. As placas de sinalização devem ser mantidas na posição apropriada, sempre limpas e legíveis."
+      },
+      "explicacao": "**Regra geral:** a placa fica **no lado DIREITO da via, no sentido do fluxo** que ela adverte. **Exceções:** os casos previstos no manual e a sinalização para **ciclistas e pedestres** (definida por estudo de engenharia). A placa fica **na vertical**, num **ângulo de 93º a 95º** em relação ao fluxo, **voltada para o lado externo** (evita o reflexo de faróis e do sol).\n\n**Placas suspensas (sobre a pista):** conforme estudo, em **interseção complexa**, **3 ou mais faixas por sentido**, **visibilidade restrita**, **pequeno espaçamento entre interseções**, **rampas de saída com faixas múltiplas**, muito ônibus e caminhão, **falta de espaço** e volume **perto da capacidade**.\n\n**Entre placas:** em **vias rurais e urbanas de trânsito rápido**, **mínimo de 100 m** entre placas (salvo espaço muito limitado). **Atenção:** o Volume I, de regulamentação, recomenda **50 m** nesse mesmo caso; o Volume II, de advertência, recomenda **100 m**.\n\n**Vias urbanas:** borda inferior **entre 2,00 e 2,50 m** do solo; placa **suspensa**, altura livre mínima **4,60 m**; **afastamento lateral mínimo 0,30 m em trecho reto e 0,40 m em curva**.\n\n**Vias rurais:** **1,20 m de altura** (da borda inferior à pista); **suspensa**, mínimo **5,50 m**; **afastamento lateral mínimo 1,20 m** do bordo do acostamento (ou da pista, sem acostamento); **com defensa ou barreira contínua, 0,80 m** contados do limite externo do dispositivo; **suspensa, 1,80 m** entre o suporte e o bordo.\n\n**Onde colocar ao longo da via (locação):** **antes** do ponto do perigo, com **tempo para percepção, reação e manobra**. Analisam-se a **distância de visibilidade** (percepção/reação de **2,5 s**) e a **distância de desaceleração/manobra** (**desaceleração de 2,00 m/s²**).\n\n**Distância mínima de visibilidade:** **40 km/h → 60 m; 50 → 70; 60 → 80; 70 → 85; 80 → 95; 90 → 105; 100 → 115; 110 → 125; 120 → 135 m.**\n\n**Distância mínima de desaceleração/manobra (padrão):** **vias urbanas: abaixo de 60 km/h, 50 m; de 60 a menos de 80, 100 m; 80 ou mais, 150 m.** **Vias rurais: abaixo de 60 km/h, 100 m; de 60 a 80 (inclusive), 150 m; acima de 80, 200 m.** **Cuidado com o limite:** na urbana, **80 já é 150 m**; na rural, **80 ainda é 150 m, e só acima de 80 é 200 m.**\n\n**Conservação:** placa mal conservada **perde a eficácia e pode induzir ao desrespeito**. Vegetação, mobiliário urbano, publicidade e obras **não podem esconder** a sinalização, **nem temporariamente**.",
+      "resumo": [
+        "Regra geral: lado direito da via, no sentido do fluxo, na vertical, com ângulo de 93º a 95º, voltada para o lado externo.",
+        "Distância mínima de 100 m entre placas em vias rurais e urbanas de trânsito rápido (no Volume I, de regulamentação, é 50 m).",
+        "Via urbana: altura livre de 2,00 a 2,50 m; suspensa, 4,60 m; afastamento lateral 0,30 m (reta) e 0,40 m (curva).",
+        "Via rural: altura 1,20 m; suspensa, 5,50 m; afastamento lateral 1,20 m; com defensa, 0,80 m; suspensa, 1,80 m.",
+        "A placa vai antes do perigo, considerando visibilidade (percepção/reação de 2,5 s) e desaceleração (2,00 m/s²).",
+        "Desaceleração padrão, urbanas: <60 → 50 m; 60 a <80 → 100 m; ≥80 → 150 m. Rurais: <60 → 100 m; 60 a 80 → 150 m; >80 → 200 m.",
+        "Placa mal conservada perde a eficácia; a vegetação e outras interferências não podem esconder a sinalização."
+      ],
+      "macete": "Placa: DIREITA, em pé, 93–95º. Urbana: 2,00–2,50 m (suspensa 4,60). Rural: 1,20 m (suspensa 5,50). Lateral: 0,30/0,40 (cidade); 1,20 (rural; defensa 0,80; suspensa 1,80). Entre placas: 100 m. Desaceleração: URBANA 50-100-150 (80 já é 150); RURAL 100-150-200 (só ACIMA de 80 é 200).",
+      "pegadinhas": [
+        "Dizer que a placa fica no lado esquerdo da via (regra geral: lado direito).",
+        "Dizer que o ângulo é de 90º exatos (é de 93º a 95º, para evitar o reflexo especular).",
+        "Trocar alturas: urbana 2,00 a 2,50 m; rural 1,20 m; suspensa 4,60 m (urbana) e 5,50 m (rural).",
+        "Dizer que em via rural com 80 km/h a distância é de 200 m (80 ainda é 150 m; 200 m só acima de 80).",
+        "Dizer que em via urbana com 80 km/h a distância é de 100 m (80 ou mais é 150 m).",
+        "Dizer que o tempo de percepção e reação usado é de 1,5 s (é 2,5 s)."
+      ],
+      "questoes": [
+        {
+          "id": "a24-q17",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "A regra geral é colocar as placas de advertência no lado esquerdo da via, no sentido do fluxo de tráfego que advertem.",
+          "gabarito": "E",
+          "comentario": "Errado. O item trocou “lado direito” por “lado esquerdo”; o correto é “lado direito”. (MBST Vol. II (Anexo II da Res. CONTRAN 973/2022), 3.12).",
+          "dispositivo": "MBST Vol. II (Anexo II da Res. CONTRAN 973/2022), 3.12"
+        },
+        {
+          "id": "a24-q18",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "As placas devem ser colocadas na posição vertical, fazendo um ângulo de 93º a 95º em relação ao fluxo de tráfego, voltadas para o lado externo da via, para evitar o reflexo especular.",
+          "gabarito": "C",
+          "comentario": "Certo. As placas devem ser colocadas na posição vertical, fazendo um ângulo de 93º a 95º em relação ao fluxo de tráfego, voltadas para o lado externo da via (MBST Vol. II, item 3.12). A leve inclinação evita o reflexo especular, que atrapalharia a leitura.",
+          "dispositivo": "MBST Vol. II (Anexo II da Res. CONTRAN 973/2022), 3.12"
+        },
+        {
+          "id": "a24-q19",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "As placas devem ser colocadas exatamente a 90º em relação ao fluxo de tráfego, para melhor leitura.",
+          "gabarito": "E",
+          "comentario": "Errado. As placas não ficam a 90º do fluxo: o ângulo é de 93º a 95º em relação ao fluxo de tráfego, voltadas para o lado externo da via (MBST Vol. II, item 3.12). A inclinação serve para evitar o reflexo especular.",
+          "dispositivo": "MBST Vol. II (Anexo II da Res. CONTRAN 973/2022), 3.12"
+        },
+        {
+          "id": "a24-q20",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Em vias urbanas, a borda inferior da placa colocada lateralmente deve ficar a uma altura livre entre 2,00 e 3,00 m em relação ao solo.",
+          "gabarito": "E",
+          "comentario": "Errado. O item trocou “2,50 m” por “3,00 m”; o correto é “2,50 m”. (MBST Vol. II (Anexo II da Res. CONTRAN 973/2022), 3.12).",
+          "dispositivo": "MBST Vol. II (Anexo II da Res. CONTRAN 973/2022), 3.12"
+        },
+        {
+          "id": "a24-q21",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Em vias rurais, as placas devem ser implantadas com 0,96 m de altura, a contar da borda inferior da placa à superfície da pista.",
+          "gabarito": "E",
+          "comentario": "Errado. O item trocou “1,20 m” por “0,96 m”; o correto é “1,20 m”. (MBST Vol. II (Anexo II da Res. CONTRAN 973/2022), 3.12).",
+          "dispositivo": "MBST Vol. II (Anexo II da Res. CONTRAN 973/2022), 3.12"
+        },
+        {
+          "id": "a24-q22",
+          "tipo": "me",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "A altura livre mínima das placas suspensas sobre a pista é de:",
+          "opcoes": [
+            "4,60 m em via urbana e 5,50 m em via rural.",
+            "5,50 m em via urbana e 4,60 m em via rural.",
+            "2,50 m em via urbana e 1,20 m em via rural.",
+            "4,60 m, tanto em via urbana quanto em via rural.",
+            "5,50 m, tanto em via urbana quanto em via rural."
+          ],
+          "gabarito": "A",
+          "comentario": "Alternativa A. A altura livre mínima das placas suspensas sobre a pista é de 4,60 m em via urbana e de 5,50 m em via rural (MBST Vol. II, item 3.12). As alturas de 2,00 a 2,50 m (urbana) e de 1,20 m (rural) são de placas laterais, e não de suspensas.",
+          "dispositivo": "MBST Vol. II (Anexo II da Res. CONTRAN 973/2022), 3.12"
+        },
+        {
+          "id": "a24-q23",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O afastamento lateral mínimo das placas em vias urbanas é de 0,36 m em trechos retos e de 0,40 m em trechos em curva.",
+          "gabarito": "E",
+          "comentario": "Errado. O item trocou “0,30 m” por “0,36 m”; o correto é “0,30 m”. (MBST Vol. II (Anexo II da Res. CONTRAN 973/2022), 3.12).",
+          "dispositivo": "MBST Vol. II (Anexo II da Res. CONTRAN 973/2022), 3.12"
+        },
+        {
+          "id": "a24-q24",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Em vias rurais com defensas ou barreiras contínuas, o afastamento lateral mínimo da placa é de 0,96 m, contado do limite externo do dispositivo.",
+          "gabarito": "E",
+          "comentario": "Errado. O item trocou “0,80 m” por “0,96 m”; o correto é “0,80 m”. (MBST Vol. II (Anexo II da Res. CONTRAN 973/2022), 3.12).",
+          "dispositivo": "MBST Vol. II (Anexo II da Res. CONTRAN 973/2022), 3.12"
+        },
+        {
+          "id": "a24-q25",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Nas vias rurais e urbanas de trânsito rápido, recomenda-se, em regra, manter distância mínima de 300 m entre as placas de advertência.",
+          "gabarito": "E",
+          "comentario": "Errado. O item trocou “100 m” por “300 m”; o correto é “100 m”. (MBST Vol. II (Anexo II da Res. CONTRAN 973/2022), 3.12).",
+          "dispositivo": "MBST Vol. II (Anexo II da Res. CONTRAN 973/2022), 3.12"
+        },
+        {
+          "id": "a24-q26",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "A placa de advertência deve ser colocada antes do ponto onde ocorre o perigo, a uma distância que permita tempo suficiente de percepção, reação e manobra do condutor.",
+          "gabarito": "C",
+          "comentario": "Certo. A placa de advertência deve ser colocada antes do ponto onde ocorre o perigo ou a situação inesperada, a uma distância que permita tempo suficiente de percepção, reação e manobra do condutor (MBST Vol. II, item 3.13). Devem ser analisadas a distância de visibilidade e a distância de desaceleração e/ou manobra.",
+          "dispositivo": "MBST Vol. II (Anexo II da Res. CONTRAN 973/2022), 3.13"
+        },
+        {
+          "id": "a24-q27",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Para o cálculo da distância de visibilidade, considera-se um tempo de percepção e reação de 1,5 segundo.",
+          "gabarito": "E",
+          "comentario": "Errado. Para o cálculo da distância de visibilidade, considera-se um tempo de percepção e reação de 2,5 segundos, e não de 1,5 (MBST Vol. II, item 3.13.1). A distância de desaceleração usa desaceleração suave e constante de 2,00 m/s².",
+          "dispositivo": "MBST Vol. II (Anexo II da Res. CONTRAN 973/2022), 3.13.1"
+        },
+        {
+          "id": "a24-q28",
+          "tipo": "me",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Pelas distâncias mínimas padrão de desaceleração e/ou manobra, em via rural com velocidade de aproximação superior a 80 km/h, a placa deve ser colocada a, no mínimo:",
+          "opcoes": [
+            "50 m.",
+            "100 m.",
+            "150 m.",
+            "200 m.",
+            "250 m."
+          ],
+          "gabarito": "D",
+          "comentario": "Alternativa D. Em via rural, a distância mínima padrão de desaceleração e/ou manobra é de 100 m para velocidade menor que 60 km/h, 150 m para velocidade de 60 a 80 km/h e 200 m para velocidade acima de 80 km/h (MBST Vol. II, item 3.13.2). Em via urbana, os valores são 50, 100 e 150 m.",
+          "dispositivo": "MBST Vol. II (Anexo II da Res. CONTRAN 973/2022), 3.13.2"
+        },
+        {
+          "id": "a24-q29",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Em via urbana com velocidade de aproximação de 80 km/h, a distância mínima padrão de desaceleração e/ou manobra é de 100 m.",
+          "gabarito": "E",
+          "comentario": "Em via urbana, V ≥ 80 km/h corresponde a 150 m. Os 100 m valem de 60 a menos de 80 km/h.",
+          "dispositivo": "MBST Vol. II (Anexo II da Res. CONTRAN 973/2022), 3.13.2"
+        },
+        {
+          "id": "a24-q30",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "A conservação precária das placas de sinalização lhes retira a eficácia e pode induzir ao desrespeito, comprometendo a segurança viária.",
+          "gabarito": "C",
+          "comentario": "Certo. Placas sem conservação ou com conservação precária perdem a eficácia como dispositivos de controle de tráfego, podendo induzir ao desrespeito e comprometer a segurança viária (MBST Vol. II, item 3.11).",
+          "dispositivo": "MBST Vol. II (Anexo II da Res. CONTRAN 973/2022), 3.11"
+        },
+        {
+          "id": "a24-q31",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O afastamento lateral mínimo da placa em vias rurais é de 0,30 m, o mesmo adotado em trechos retos das vias urbanas.",
+          "gabarito": "E",
+          "comentario": "Em vias rurais o afastamento lateral mínimo é de 1,20 m (0,80 m com defensa ou barreira contínua).",
+          "dispositivo": "MBST Vol. II (Anexo II da Res. CONTRAN 973/2022), 3.12"
+        },
+        {
+          "id": "a24-q32",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Em via rural, com velocidade de aproximação de 80 km/h, a distância mínima padrão de desaceleração e/ou manobra é de 200 m.",
+          "gabarito": "E",
+          "comentario": "Na rural, 60 ≤ V ≤ 80 corresponde a 150 m; 200 m só acima de 80 km/h.",
+          "dispositivo": "MBST Vol. II (Anexo II da Res. CONTRAN 973/2022), 3.13.2",
+          "soSimulado": true
+        }
+      ],
+      "figuras": [
+        {
+          "src": "/conteudo/legislacao-transito/img/mbst2/p021_1.webp",
+          "legenda": "Suporte de placa tipo braço projetado.",
+          "alt": "Suporte de placa tipo braço projetado."
+        },
+        {
+          "src": "/conteudo/legislacao-transito/img/mbst2/p021_2.webp",
+          "legenda": "Suporte tipo braço projetado duplo.",
+          "alt": "Suporte tipo braço projetado duplo."
+        },
+        {
+          "src": "/conteudo/legislacao-transito/img/mbst2/p021_3.webp",
+          "legenda": "Suporte tipo semipórtico simples.",
+          "alt": "Suporte tipo semipórtico simples."
+        },
+        {
+          "src": "/conteudo/legislacao-transito/img/mbst2/p024_6.webp",
+          "legenda": "Afastamento lateral da placa: no mínimo 0,30 m em trechos retos e 0,40 m em curva.",
+          "alt": "Afastamento lateral da placa: no mínimo 0,30 m em trechos retos e 0,40 m em curva."
+        },
+        {
+          "src": "/conteudo/legislacao-transito/img/mbst2/p026_16.webp",
+          "legenda": "Distância de visibilidade, distância de desaceleração e de manobra até o ponto de ocorrência do perigo.",
+          "alt": "Distância de visibilidade, distância de desaceleração e de manobra até o ponto de ocorrência do perigo."
+        }
+      ]
+    },
+    {
+      "id": "a24-b3",
+      "titulo": "Curvas horizontais: A-1 a A-5 (curvas isoladas e sequência de curvas)",
+      "incidencia": "media",
+      "lei": {
+        "artigo": "MBST Vol. II (Anexo II da Res. CONTRAN 973/2022), item 4.1",
+        "texto": "O grupo de sinais de advertência de curvas horizontais pode ser dividido em dois subgrupos: as curvas isoladas e as seqüências de curvas. Curvas isoladas: distância entre curvas (comprimento da tangente) maior que 120,0 m; sinalizar isoladamente: curva acentuada (A-1a, A-1b) e curva (A-2a, A-2b). Sequências de curvas: distância entre curvas menor que 120,0 m; sinalizar conjuntamente: pista sinuosa (A-3a, A-3b), curva acentuada em “S” (A-4a, A-4b) e curva em “S” (A-5a, A-5b).\n\nCurva acentuada à esquerda (A-1a) e Curva acentuada à direita (A-1b): advertem o condutor do veículo da existência, adiante, de uma curva acentuada à esquerda ou à direita. Devem ser utilizados sempre que existir curva horizontal adiante, em vias onde as velocidades de aproximação acarretem manobra que possa comprometer a segurança dos usuários. Seu uso é obrigatório em vias rurais, vias de trânsito rápido ou vias arteriais com baixa ocupação lindeira, onde a velocidade praticada é potencialmente perigosa para a curva. Utilizam-se estes sinais também nas demais vias urbanas, cuja visibilidade seja prejudicada, quando o traçado não for facilmente percebido, ou quando há necessidade de redução de velocidade.\n\nCurva à esquerda (A-2a) e curva à direita (A-2b): advertem o condutor do veículo da existência, adiante, de uma curva à esquerda ou à direita. Seu uso é obrigatório em vias rurais, vias de trânsito rápido ou vias arteriais com baixa ocupação lindeira, onde a velocidade praticada é potencialmente perigosa para a curva. Podem ser utilizados também nas demais vias urbanas, cuja visibilidade seja prejudicada, quando o traçado não for facilmente percebido, ou quando há necessidade de redução de velocidade.\n\nPista sinuosa à esquerda (A-3a) e à direita (A-3b): advertem o condutor do veículo da existência, adiante, de três ou mais curvas horizontais sucessivas, sendo a primeira à esquerda, ou à direita. As curvas sucessivas devem estar separadas por tangentes menores que 120 metros.\n\nCurva acentuada em “S” à esquerda (A-4a) e à direita (A-4b): advertem o condutor do veículo da existência, adiante, de duas curvas acentuadas horizontais sucessivas formando “S”. As curvas sucessivas devem estar separadas por uma tangente menor que 120 metros. Devem ser utilizados quando pelo menos uma das curvas enquadre-se nas condições de curva acentuada.\n\nCurva em “S” à esquerda (A-5a) e à direita (A-5b): advertem o condutor do veículo da existência adiante, de duas curvas horizontais sucessivas formando “S”. As curvas sucessivas devem estar separadas por uma tangente menor que 120 metros.\n\nNas situações que exijam a redução de velocidade, pode ser utilizada sinalização conforme critérios estabelecidos nos Manuais de Sinalização Horizontal e Vertical de Regulamentação. Quando necessário, podem ser utilizados dispositivos auxiliares."
+      },
+      "explicacao": "**Dois subgrupos:** **curvas isoladas** (tangente **maior que 120 m**, sinalizadas **isoladamente**) e **sequência de curvas** (tangente **menor que 120 m**, sinalizadas **em conjunto**).\n\n**Curvas isoladas:** **A-1a e A-1b, curva ACENTUADA** à esquerda e à direita; **A-2a e A-2b, curva** à esquerda e à direita (menos fechada). **Uso OBRIGATÓRIO** em **vias rurais, vias de trânsito rápido e vias arteriais com baixa ocupação lindeira**, onde a velocidade praticada é **potencialmente perigosa** para a curva. Nas **demais vias urbanas**, usa-se quando a **visibilidade** é prejudicada, o **traçado não é facilmente percebido** ou é **preciso reduzir a velocidade**. (O manual traz uma tabela de **raio, ângulo central e velocidade** para escolher o sinal.)\n\n**Sequência de curvas (tangentes menores que 120 m):**\n\n**A-3a e A-3b, PISTA SINUOSA:** **três ou mais** curvas sucessivas; o “a” ou “b” indica **se a primeira é à esquerda ou à direita**.\n\n**A-4a e A-4b, curva ACENTUADA em “S”:** **duas** curvas acentuadas sucessivas formando “S”; usa-se quando **pelo menos uma** delas é acentuada.\n\n**A-5a e A-5b, curva em “S”:** **duas** curvas sucessivas formando “S” (não acentuadas).\n\n**Redução de velocidade:** quando necessária, usa-se a sinalização do **Volume I (regulamentação, R-19: Aula 23)** e a **horizontal**, e, se preciso, **dispositivos auxiliares**.",
+      "resumo": [
+        "Curvas isoladas: tangente maior que 120 m, sinalizadas isoladamente (A-1 curva acentuada; A-2 curva).",
+        "Sequência de curvas: tangente menor que 120 m, sinalizadas em conjunto (A-3, A-4 e A-5).",
+        "Uso de A-1 e A-2 é obrigatório em vias rurais, de trânsito rápido e arteriais com baixa ocupação lindeira onde a velocidade é potencialmente perigosa.",
+        "A-3a e A-3b: pista sinuosa, três ou mais curvas sucessivas.",
+        "A-4a e A-4b: duas curvas acentuadas sucessivas em “S” (pelo menos uma acentuada).",
+        "A-5a e A-5b: duas curvas sucessivas em “S”.",
+        "A letra a ou b indica o lado: a = esquerda; b = direita."
+      ],
+      "macete": "Tangente > 120 m = ISOLADAS (A-1 acentuada, A-2 curva). Tangente < 120 m = SEQUÊNCIA: A-3 sinuosa (3 OU MAIS), A-4 S acentuado (2), A-5 S (2). a = ESQUERDA, b = DIREITA.",
+      "pegadinhas": [
+        "Dizer que a pista sinuosa (A-3) é de duas curvas (são três ou mais curvas sucessivas).",
+        "Trocar A-4 com A-5 (A-4 é curva acentuada em S; A-5 é curva em S).",
+        "Dizer que curvas isoladas têm tangente menor que 120 m (isoladas: maior que 120 m; sequência: menor).",
+        "Dizer que o uso de A-1 e A-2 é facultativo em vias rurais com velocidade perigosa (é obrigatório).",
+        "Dizer que o “b” do código indica esquerda (b é direita; a é esquerda)."
+      ],
+      "questoes": [
+        {
+          "id": "a24-q33",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "As curvas horizontais são divididas, para fins de sinalização de advertência, em curvas isoladas e sequências de curvas.",
+          "gabarito": "C",
+          "comentario": "Certo. O grupo dos sinais de advertência de curvas horizontais se divide em dois subgrupos: as curvas isoladas e as sequências de curvas (MBST Vol. II, item 4.1). A distância entre curvas define em qual caso se está: mais de 120 m é isolada, menos de 120 m é sequência.",
+          "dispositivo": "MBST Vol. II (Anexo II da Res. CONTRAN 973/2022), 4.1"
+        },
+        {
+          "id": "a24-q34",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Curvas isoladas são aquelas cuja distância entre curvas (comprimento da tangente) é maior que 360 m, e devem ser sinalizadas isoladamente.",
+          "gabarito": "E",
+          "comentario": "Errado. O item trocou “120 m” por “360 m”; o correto é “120 m”. (MBST Vol. II (Anexo II da Res. CONTRAN 973/2022), 4.1).",
+          "dispositivo": "MBST Vol. II (Anexo II da Res. CONTRAN 973/2022), 4.1"
+        },
+        {
+          "id": "a24-q35",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Nas sequências de curvas, com tangente menor que 120 m, a sinalização deve ser feita para cada curva separadamente.",
+          "gabarito": "E",
+          "comentario": "Errado. Nas sequências de curvas, com tangente menor que 120 m, a sinalização é feita conjuntamente, com os sinais de pista sinuosa (A-3), curva acentuada em “S” (A-4) ou curva em “S” (A-5), e não curva por curva (MBST Vol. II, item 4.1). Sinalizar isoladamente vale para curvas separadas por mais de 120 m.",
+          "dispositivo": "MBST Vol. II (Anexo II da Res. CONTRAN 973/2022), 4.1"
+        },
+        {
+          "id": "a24-q36",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Os sinais A-1a e A-1b advertem a existência, adiante, de curva acentuada à esquerda ou à direita, respectivamente.",
+          "gabarito": "C",
+          "comentario": "Certo. O A-1a e o A-1b advertem a existência, adiante, de curva acentuada à esquerda ou à direita, respectivamente (MBST Vol. II, A-1). O uso é obrigatório em vias rurais, vias de trânsito rápido ou arteriais com baixa ocupação lindeira, onde a velocidade praticada é potencialmente perigosa para a curva.",
+          "dispositivo": "MBST Vol. II (Anexo II da Res. CONTRAN 973/2022), A-1"
+        },
+        {
+          "id": "a24-q37",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O uso dos sinais de curva (A-1 e A-2) é facultativo em vias rurais, vias de trânsito rápido ou vias arteriais com baixa ocupação lindeira, onde a velocidade praticada é potencialmente perigosa para a curva.",
+          "gabarito": "E",
+          "comentario": "Errado. O item trocou “obrigatório” por “facultativo”; o correto é “obrigatório”. (MBST Vol. II (Anexo II da Res. CONTRAN 973/2022), A-1 e A-2).",
+          "dispositivo": "MBST Vol. II (Anexo II da Res. CONTRAN 973/2022), A-1 e A-2"
+        },
+        {
+          "id": "a24-q38",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Os sinais A-3a e A-3b advertem a existência, adiante, de duas curvas horizontais sucessivas, a primeira à esquerda ou à direita.",
+          "gabarito": "E",
+          "comentario": "Errado. O A-3a e o A-3b (Pista sinuosa) advertem a existência de três ou mais curvas horizontais sucessivas, e não de duas, com a primeira à esquerda ou à direita (MBST Vol. II, A-3). Duas curvas sucessivas formando “S” são o A-4 (curva acentuada em “S”) e o A-5 (curva em “S”).",
+          "dispositivo": "MBST Vol. II (Anexo II da Res. CONTRAN 973/2022), A-3"
+        },
+        {
+          "id": "a24-q39",
+          "tipo": "me",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O sinal A-4 (A-4a e A-4b) adverte a existência, adiante, de:",
+          "opcoes": [
+            "três ou mais curvas sucessivas.",
+            "curva acentuada isolada.",
+            "duas curvas acentuadas sucessivas formando “S”.",
+            "duas curvas quaisquer formando “S”, sem acentuação.",
+            "confluência de via com curva."
+          ],
+          "gabarito": "C",
+          "comentario": "A-4: curvas acentuadas em “S”. O A-5 é a curva em “S” sem a exigência de acentuação.",
+          "dispositivo": "MBST Vol. II (Anexo II da Res. CONTRAN 973/2022), A-4"
+        },
+        {
+          "id": "a24-q40",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "As curvas sucessivas sinalizadas com os sinais A-3, A-4 e A-5 devem estar separadas por tangentes menores que 60 metros.",
+          "gabarito": "E",
+          "comentario": "Errado. O item trocou “120 metros” por “60 metros”; o correto é “120 metros”. (MBST Vol. II (Anexo II da Res. CONTRAN 973/2022), A-3, A-4 e A-5).",
+          "dispositivo": "MBST Vol. II (Anexo II da Res. CONTRAN 973/2022), A-3, A-4 e A-5"
+        },
+        {
+          "id": "a24-q41",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Os sinais A-5a e A-5b advertem a existência, adiante, de duas curvas horizontais sucessivas formando “S”.",
+          "gabarito": "C",
+          "comentario": "Certo. O A-5a e o A-5b (Curva em “S” à esquerda ou à direita) advertem a existência, adiante, de duas curvas horizontais sucessivas formando “S”, separadas por tangente menor que 120 m (MBST Vol. II, A-5). No A-4, pelo menos uma das curvas é acentuada.",
+          "dispositivo": "MBST Vol. II (Anexo II da Res. CONTRAN 973/2022), A-5"
+        },
+        {
+          "id": "a24-q42",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Nas demais vias urbanas, os sinais de curva podem ser utilizados quando a visibilidade seja prejudicada, o traçado não seja facilmente percebido ou haja necessidade de redução de velocidade.",
+          "gabarito": "C",
+          "comentario": "Certo. Nas demais vias urbanas, os sinais de curva podem ser usados quando a visibilidade seja prejudicada, o traçado não seja facilmente percebido ou haja necessidade de reduzir a velocidade (MBST Vol. II, A-1 e A-2). Já nas vias rurais, de trânsito rápido ou arteriais com baixa ocupação lindeira, o uso é obrigatório.",
+          "dispositivo": "MBST Vol. II (Anexo II da Res. CONTRAN 973/2022), A-1 e A-2"
+        },
+        {
+          "id": "a24-q43",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Nas situações que exijam redução de velocidade, pode ser utilizada sinalização conforme os manuais de sinalização horizontal e vertical de regulamentação, além de dispositivos auxiliares.",
+          "gabarito": "C",
+          "comentario": "Certo. Nas situações que exijam redução de velocidade, pode ser usada sinalização conforme os critérios dos manuais de sinalização horizontal e vertical de regulamentação, e, quando necessário, dispositivos auxiliares (MBST Vol. II, item 4.1).",
+          "dispositivo": "MBST Vol. II (Anexo II da Res. CONTRAN 973/2022), 4.1"
+        },
+        {
+          "id": "a24-q44",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Pela convenção dos códigos, a letra “b” indica que a curva é à esquerda, e a letra “a”, que é à direita.",
+          "gabarito": "E",
+          "comentario": "É o contrário: “a” = esquerda; “b” = direita (A-1a curva acentuada à esquerda; A-1b, à direita).",
+          "dispositivo": "MBST Vol. II (Anexo II da Res. CONTRAN 973/2022), 4.1"
+        },
+        {
+          "id": "a24-q45",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O sinal A-2a adverte a existência de curva acentuada à esquerda, e o A-1a, de curva à esquerda.",
+          "gabarito": "E",
+          "comentario": "Está trocado: A-1a é curva acentuada à esquerda; A-2a é curva à esquerda.",
+          "dispositivo": "MBST Vol. II (Anexo II da Res. CONTRAN 973/2022), A-1 e A-2"
+        },
+        {
+          "id": "a24-q46",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Os sinais de curva são de uso facultativo em vias rurais, mesmo onde a velocidade praticada é potencialmente perigosa para a curva.",
+          "gabarito": "E",
+          "comentario": "O uso é obrigatório em vias rurais, de trânsito rápido e arteriais com baixa ocupação lindeira onde a velocidade é potencialmente perigosa.",
+          "dispositivo": "MBST Vol. II (Anexo II da Res. CONTRAN 973/2022), A-1 e A-2"
+        }
+      ],
+      "figuras": [
+        {
+          "src": "/conteudo/legislacao-transito/img/mbst2/indice_p04.webp",
+          "legenda": "Índice dos sinais de advertência do manual (página 4 do PDF): A-1a a A-7b, com as curvas A-1 a A-5.",
+          "alt": "Índice dos sinais de advertência do manual (página 4 do PDF): A-1a a A-7b, com as curvas A-1 a A-5."
+        },
+        {
+          "src": "/conteudo/legislacao-transito/img/mbst2/p034_2.webp",
+          "legenda": "Sequência de curvas: Pc (ponto de começo de curva), Pt (ponto de término) e A (trecho em tangência entre curvas).",
+          "alt": "Sequência de curvas: Pc (ponto de começo de curva), Pt (ponto de término) e A (trecho em tangência entre curvas)."
+        },
+        {
+          "src": "/conteudo/legislacao-transito/img/mbst2/p042_2.webp",
+          "legenda": "Exemplo de curvas em sequência com a colocação das placas.",
+          "alt": "Exemplo de curvas em sequência com a colocação das placas."
+        }
+      ]
+    },
+    {
+      "id": "a24-b4",
+      "titulo": "Interseções (A-6 a A-13) e controle de tráfego (A-14 e A-15)",
+      "incidencia": "media",
+      "lei": {
+        "artigo": "MBST Vol. II (Anexo II da Res. CONTRAN 973/2022), itens 4.2 e 4.3",
+        "texto": "O grupo de sinais relativos às interseções está organizado por cinco subgrupos: 4.2.1 Cruzamento de vias (A-6); 4.2.2 Vias laterais, entroncamentos oblíquos e confluências (A-7a, A-7b, A-10a, A-10b, A-13a, A-13b); 4.2.3 Interseção em “T” ou Bifurcação em “Y” (A-8, A-9); 4.2.4 Interseção em círculo (A-12); 4.2.5 Junções sucessivas contrárias (A-11a, A-11b). Os sinais deste grupo não devem ser utilizados em interseções semaforizadas ou regulamentadas com o sinal R-1 – “Parada obrigatória”.\n\nA-6, Cruzamento de vias: adverte o condutor do veículo da existência, adiante, de um cruzamento de duas vias em nível. Deve ser utilizado em cruzamento de duas vias em nível, de difícil identificação à distância, que possa comprometer a segurança dos usuários da via. Não deve ser utilizado nos casos em que o cruzamento seja sinalizado com sinalização semafórica de regulamentação ou sinal R-1 “Parada obrigatória”.\n\nA-7a e A-7b, Via lateral à esquerda e à direita: devem ser utilizados em entroncamento em nível de difícil identificação à distância. Entroncamento perpendicular à esquerda, formando ângulos de 255º a 285º com o eixo da via sinalizada. Entroncamento perpendicular à direita, formando ângulos de 75º a 105º com o eixo da via sinalizada.\n\nA-10a e A-10b, Entroncamento oblíquo à esquerda e à direita: entroncamento oblíquo à esquerda formando ângulos de 180º a 255º do eixo da via sinalizada. Entroncamento oblíquo à direita formando ângulos de 105º a 180º do eixo da via sinalizada.\n\nA-13a e A-13b, Confluência à esquerda e à direita: A-13a, confluência em ângulos à esquerda de 285º a 360º com o eixo da via sinalizada. A-13b, confluência em ângulos à direita de 0º a 75º com o eixo da via sinalizada. Esses sinais não devem ser utilizados nos casos em que há sinalização semafórica de regulamentação, ou a aproximação a ser sinalizada seja regulamentada com o sinal R-1 – “Parada obrigatória” ou R-2 – “Dê a preferência”.\n\nA-8, Interseção em “T”, e A-9, Bifurcação em “Y”: devem ser utilizados em interseção em forma de “T” ou em bifurcação em forma de “Y” de difícil identificação à distância. A-8: quando o ângulo entre as vias for maior que 120º utiliza-se o sinal A-8. A-9: quando o ângulo entre as vias transversais for menor que 120º, deve ser utilizado o sinal A-9.\n\nA-11a e A-11b, Junções sucessivas contrárias primeira à esquerda e primeira à direita: advertem a existência, adiante, de junções sucessivas contrárias, estando a primeira via lateral à esquerda ou à direita, respectivamente. Devem ser utilizados somente quando essas junções forem próximas entre si.\n\nA-12, Interseção em círculo: adverte o condutor do veículo da existência, adiante, de uma interseção em círculo (rotatória), na qual a circulação é feita no sentido anti-horário.\n\nA-14, Semáforo à frente: adverte o condutor do veículo da existência, adiante, de uma sinalização semafórica de regulamentação. Deve ser utilizado quando existir semáforo adiante, em situações de difícil percepção ou que possa comprometer a segurança dos usuários da via, tais como: semáforo localizado em posição que não obedeça as condições mínimas de visibilidade, como após curvas horizontais ou verticais; em rodovias/vias de trânsito rápido; em saídas de túneis; após longos trechos de fluxo ininterrupto; após longos trechos sem semáforo ou longos trechos de preferência de passagem. Pode ser utilizado quando da implantação de um novo conjunto semafórico.\n\nA-15, Parada obrigatória à frente: adverte o condutor do veículo da existência, adiante, de um sinal R-1 – “Parada obrigatória”. Deve ser utilizado quando não são atendidas as condições mínimas de visibilidade para o sinal R-1 de forma a permitir uma desaceleração segura até a parada total do veículo."
+      },
+      "explicacao": "**Regra comum das interseções:** **estes sinais NÃO se usam em interseção com semáforo nem com o R-1 (Parada obrigatória).** O **A-13 (confluência)** também **não se usa com o R-2 (Dê a preferência)**. São usados quando a interseção é **de difícil identificação à distância**.\n\n**A-6, cruzamento de vias:** cruzamento de **duas vias em nível**.\n\n**Vias laterais, entroncamentos e confluências: o ângulo é que decide (medido com os primeiros 50 m da via secundária, mas o que conta é a percepção do motorista e a redução de velocidade):**\n\n**A-7a e A-7b, via lateral à esquerda e à direita:** entroncamento **perpendicular**: **255º a 285º** (esquerda) e **75º a 105º** (direita).\n\n**A-10a e A-10b, entroncamento oblíquo:** **180º a 255º** (esquerda) e **105º a 180º** (direita).\n\n**A-13a e A-13b, confluência:** **285º a 360º** (esquerda) e **0º a 75º** (direita).\n\n**A-8 (“T”) e A-9 (“Y”):** **ângulo entre as vias MAIOR que 120º → A-8 (interseção em T)**; **MENOR que 120º → A-9 (bifurcação em Y)**.\n\n**A-11a e A-11b, junções sucessivas contrárias:** só quando as junções **são próximas entre si**; “a” ou “b” = **a primeira via lateral é à esquerda ou à direita**.\n\n**A-12, interseção em círculo (rotatória):** circulação **no sentido anti-horário**. (O **R-33** e o **R-24a** da **Aula 23** regulamentam esse sentido.)\n\n**A-14, semáforo à frente:** **quando o semáforo é de difícil percepção**: após **curvas horizontais ou verticais**, em **rodovias e vias de trânsito rápido**, em **saídas de túneis**, depois de **longos trechos sem semáforo** ou com **fluxo ininterrupto**; **também para um novo conjunto semafórico**. **Exceção de cor: símbolo com focos verde, amarelo e vermelho.**\n\n**A-15, parada obrigatória à frente:** **antecede o R-1** (**Aula 23**) quando **não há visibilidade mínima** para desacelerar com segurança até a parada total.",
+      "resumo": [
+        "Sinais de interseção não se usam em interseções com semáforo ou com R-1; o A-13 também não se usa com R-2.",
+        "A-6: cruzamento de duas vias em nível, de difícil identificação.",
+        "A-7a e A-7b: via lateral (perpendicular: 255º a 285º à esquerda; 75º a 105º à direita).",
+        "A-10a e A-10b: entroncamento oblíquo (180º a 255º à esquerda; 105º a 180º à direita).",
+        "A-13a e A-13b: confluência (285º a 360º à esquerda; 0º a 75º à direita).",
+        "A-8 (interseção em T) quando o ângulo entre as vias é maior que 120º; A-9 (bifurcação em Y) quando é menor que 120º.",
+        "A-12: interseção em círculo (rotatória), sentido anti-horário.",
+        "A-14: semáforo à frente (símbolo com focos coloridos). A-15: parada obrigatória à frente, antecede o R-1."
+      ],
+      "macete": "T = ângulo MAIOR que 120º (A-8); Y = MENOR que 120º (A-9). Lateral (perpendicular): 75–105 dir / 255–285 esq. Oblíquo: 105–180 dir / 180–255 esq. Confluência: 0–75 dir / 285–360 esq. Interseção com SEMÁFORO ou R-1: NÃO se usa. A-15 antecede R-1; A-14 = semáforo (focos coloridos).",
+      "pegadinhas": [
+        "Dizer que a interseção em T (A-8) é usada com ângulo menor que 120º (A-8: maior que 120º; A-9: menor).",
+        "Dizer que o A-6 pode ser usado em cruzamento semaforizado (não deve ser usado com semáforo nem R-1).",
+        "Dizer que o A-15 adverte a existência de semáforo (adverte o R-1; semáforo é o A-14).",
+        "Dizer que o A-12 adverte rotatória de circulação no sentido horário (é anti-horário).",
+        "Trocar os ângulos: lateral perpendicular (75º a 105º à direita), oblíquo (105º a 180º à direita), confluência (0º a 75º à direita).",
+        "Dizer que o A-14 tem todas as cores iguais às demais placas (exceção de cor: focos verde, amarelo e vermelho)."
+      ],
+      "questoes": [
+        {
+          "id": "a24-q47",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Os sinais de advertência de interseções não devem ser utilizados em interseções semaforizadas ou regulamentadas com o sinal R-1 (Parada obrigatória).",
+          "gabarito": "C",
+          "comentario": "Certo. Os sinais de advertência de interseções não devem ser usados em interseções semaforizadas ou regulamentadas com o sinal R-1 (Parada obrigatória) (MBST Vol. II, item 4.2). Nesses casos a interseção já está controlada, e o aviso é desnecessário.",
+          "dispositivo": "MBST Vol. II (Anexo II da Res. CONTRAN 973/2022), 4.2"
+        },
+        {
+          "id": "a24-q48",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O sinal A-6 adverte a existência, adiante, de um cruzamento de duas vias em nível, de difícil identificação à distância.",
+          "gabarito": "C",
+          "comentario": "Certo. O A-6 adverte a existência, adiante, de um cruzamento de duas vias em nível, e deve ser usado quando o cruzamento for de difícil identificação à distância, comprometendo a segurança (MBST Vol. II, A-6). Não deve ser usado se o cruzamento tiver semáforo ou R-1.",
+          "dispositivo": "MBST Vol. II (Anexo II da Res. CONTRAN 973/2022), A-6"
+        },
+        {
+          "id": "a24-q49",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O sinal A-8 (Interseção em “T”) é utilizado quando o ângulo entre as vias for menor que 120º, e o A-9 (Bifurcação em “Y”), quando for maior que 120º.",
+          "gabarito": "E",
+          "comentario": "Errado. O item inverteu os ângulos. O A-8 (Interseção em “T”) é usado quando o ângulo entre as vias for maior que 120º, e o A-9 (Bifurcação em “Y”), quando for menor que 120º (MBST Vol. II, A-8 e A-9).",
+          "dispositivo": "MBST Vol. II (Anexo II da Res. CONTRAN 973/2022), A-8 e A-9"
+        },
+        {
+          "id": "a24-q50",
+          "tipo": "me",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Os sinais A-7a e A-7b, de via lateral, são utilizados em entroncamento perpendicular à direita formando ângulos de:",
+          "opcoes": [
+            "0º a 75º com o eixo da via sinalizada.",
+            "75º a 105º com o eixo da via sinalizada.",
+            "105º a 180º com o eixo da via sinalizada.",
+            "180º a 255º com o eixo da via sinalizada.",
+            "285º a 360º com o eixo da via sinalizada."
+          ],
+          "gabarito": "B",
+          "comentario": "Via lateral perpendicular à direita: 75º a 105º; à esquerda: 255º a 285º.",
+          "dispositivo": "MBST Vol. II (Anexo II da Res. CONTRAN 973/2022), A-7"
+        },
+        {
+          "id": "a24-q51",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Os sinais A-10a e A-10b são utilizados em entroncamento oblíquo, à esquerda com ângulos de 180º a 255º e à direita com ângulos de 105º a 180º.",
+          "gabarito": "C",
+          "comentario": "Certo. O A-10a e o A-10b (Entroncamento oblíquo à esquerda e à direita) são usados quando o entroncamento forma, com o eixo da via sinalizada, ângulos de 180º a 255º à esquerda e de 105º a 180º à direita (MBST Vol. II, A-10). Os perpendiculares (A-7) têm ângulos de 255º a 285º e de 75º a 105º.",
+          "dispositivo": "MBST Vol. II (Anexo II da Res. CONTRAN 973/2022), A-10"
+        },
+        {
+          "id": "a24-q52",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Os sinais A-13a e A-13b, de confluência, não devem ser utilizados quando a aproximação for regulamentada com o sinal R-1 ou R-2.",
+          "gabarito": "C",
+          "comentario": "Certo. O A-13a e o A-13b (Confluência à esquerda e à direita) não devem ser usados quando houver sinalização semafórica de regulamentação ou quando a aproximação a ser sinalizada for regulamentada com o R-1 (Parada obrigatória) ou o R-2 (Dê a preferência) (MBST Vol. II, A-13).",
+          "dispositivo": "MBST Vol. II (Anexo II da Res. CONTRAN 973/2022), A-13"
+        },
+        {
+          "id": "a24-q53",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Os sinais A-11a e A-11b advertem junções sucessivas contrárias e devem ser utilizados somente quando essas junções forem próximas entre si.",
+          "gabarito": "C",
+          "comentario": "Certo. O A-11a e o A-11b advertem a existência de junções sucessivas contrárias, estando a primeira via lateral à esquerda ou à direita, e só devem ser usados quando essas junções forem próximas entre si (MBST Vol. II, A-11).",
+          "dispositivo": "MBST Vol. II (Anexo II da Res. CONTRAN 973/2022), A-11"
+        },
+        {
+          "id": "a24-q54",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O sinal A-12 adverte a existência de uma interseção em círculo (rotatória), na qual a circulação é feita no sentido horário.",
+          "gabarito": "E",
+          "comentario": "Errado. O A-12 adverte a existência de interseção em círculo (rotatória), em que a circulação é feita no sentido anti-horário, e não no horário (MBST Vol. II, A-12). É o mesmo sentido do R-33 (Sentido de circulação na rotatória).",
+          "dispositivo": "MBST Vol. II (Anexo II da Res. CONTRAN 973/2022), A-12"
+        },
+        {
+          "id": "a24-q55",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O sinal A-14 adverte o condutor da existência, adiante, de uma sinalização semafórica de regulamentação, e constitui exceção quanto à cor entre os sinais de advertência.",
+          "gabarito": "C",
+          "comentario": "Certo. O A-14 (Semáforo à frente) adverte a existência, adiante, de sinalização semafórica de regulamentação, e é exceção quanto à cor entre os sinais de advertência, pois os focos semafóricos do símbolo são verde, amarelo e vermelho (MBST Vol. II, A-14 e item 3.5).",
+          "dispositivo": "MBST Vol. II (Anexo II da Res. CONTRAN 973/2022), A-14"
+        },
+        {
+          "id": "a24-q56",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O sinal A-14 pode ser utilizado em rodovias, vias de trânsito rápido e em saídas de túneis, quando o semáforo for de difícil percepção.",
+          "gabarito": "C",
+          "comentario": "Certo. O A-14 pode ser usado em situações de difícil percepção do semáforo, como em rodovias e vias de trânsito rápido, em saídas de túneis, após curvas, após longos trechos de fluxo ininterrupto ou sem semáforo (MBST Vol. II, A-14).",
+          "dispositivo": "MBST Vol. II (Anexo II da Res. CONTRAN 973/2022), A-14"
+        },
+        {
+          "id": "a24-q57",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O sinal A-15 adverte a existência, adiante, de semáforo.",
+          "gabarito": "E",
+          "comentario": "O A-15 adverte a existência de um sinal R-1 (Parada obrigatória). O semáforo é o A-14.",
+          "dispositivo": "MBST Vol. II (Anexo II da Res. CONTRAN 973/2022), A-15"
+        },
+        {
+          "id": "a24-q58",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O sinal A-15 deve ser utilizado quando não são atendidas as condições mínimas de visibilidade para o sinal R-1, de forma a permitir desaceleração segura até a parada total.",
+          "gabarito": "C",
+          "comentario": "Certo. O A-15 (Parada obrigatória à frente) deve ser usado quando não são atendidas as condições mínimas de visibilidade para o R-1, de forma a permitir desaceleração segura até a parada total (MBST Vol. II, A-15).",
+          "dispositivo": "MBST Vol. II (Anexo II da Res. CONTRAN 973/2022), A-15"
+        },
+        {
+          "id": "a24-q59",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "A escolha entre os sinais de via lateral, entroncamento oblíquo e confluência é feita exclusivamente pela distância entre as vias, sem considerar a percepção do motorista.",
+          "gabarito": "E",
+          "comentario": "O ângulo de engate determina o sinal, mas a percepção do motorista e a redução de velocidade são os fatores determinantes na escolha.",
+          "dispositivo": "MBST Vol. II (Anexo II da Res. CONTRAN 973/2022), 4.2.2"
+        },
+        {
+          "id": "a24-q60",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O sinal A-6 pode ser utilizado em cruzamentos sinalizados com semáforo, para reforçar a atenção do condutor.",
+          "gabarito": "E",
+          "comentario": "Não deve ser utilizado em cruzamento sinalizado com semáforo ou com o sinal R-1.",
+          "dispositivo": "MBST Vol. II (Anexo II da Res. CONTRAN 973/2022), A-6"
+        },
+        {
+          "id": "a24-q61",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Os sinais A-13a e A-13b, de confluência, são utilizados em ângulos de 75º a 105º com o eixo da via sinalizada.",
+          "gabarito": "E",
+          "comentario": "A confluência usa 285º a 360º (esquerda) e 0º a 75º (direita). 75º a 105º é a via lateral perpendicular à direita.",
+          "dispositivo": "MBST Vol. II (Anexo II da Res. CONTRAN 973/2022), A-13"
+        }
+      ],
+      "figuras": [
+        {
+          "src": "/conteudo/legislacao-transito/img/mbst2/indice_p04.webp",
+          "legenda": "Índice dos sinais de advertência do manual (página 4 do PDF): A-6, A-7a e A-7b.",
+          "alt": "Índice dos sinais de advertência do manual (página 4 do PDF): A-6, A-7a e A-7b."
+        },
+        {
+          "src": "/conteudo/legislacao-transito/img/mbst2/indice_p05.webp",
+          "legenda": "Índice dos sinais de advertência do manual (página 5 do PDF): A-8 a A-18, com interseções e controle de tráfego.",
+          "alt": "Índice dos sinais de advertência do manual (página 5 do PDF): A-8 a A-18, com interseções e controle de tráfego."
+        },
+        {
+          "src": "/conteudo/legislacao-transito/img/mbst2/p062_1.webp",
+          "legenda": "A-12, Interseção em Círculo, na aproximação da rotatória.",
+          "alt": "A-12, Interseção em Círculo, na aproximação da rotatória."
+        }
+      ]
+    },
+    {
+      "id": "a24-b5",
+      "titulo": "Interferência de transporte (A-16, A-23, A-39, A-40, A-41), superfície da pista (A-17 a A-19) e perfil longitudinal (A-20)",
+      "incidencia": "media",
+      "lei": {
+        "artigo": "MBST Vol. II (Anexo II da Res. CONTRAN 973/2022), itens 4.4, 4.5 e 4.6",
+        "texto": "Interferência de transporte: Bonde/VLT (A-16); Pedestres à esquerda, VLT à direita (A-49a); Pedestres à direita, VLT à esquerda (A-49b); Veículos à esquerda, VLT à direita (A-50a); Veículos à direita, VLT à esquerda (A-50b); Ponte móvel (A-23); Passagem de nível sem barreira (A-39); Passagem de nível com barreira (A-40); Cruz de Santo André (A-41).\n\nA-16, Bonde/VLT: adverte o condutor do veículo da existência, adiante, de cruzamento ou circulação de bondes. Deve ser utilizado sempre que existir na via uma interseção ou trecho com circulação de bonde. Nas situações em que a via cruza a linha de bonde, deve ser utilizado o sinal R-1 ou semáforo.\n\nA-23, Ponte móvel: adverte o condutor do veículo da existência, adiante, de uma ponte móvel. Deve ser utilizado sempre que existir a possibilidade de interrupção da via por uma ponte móvel. Quando o movimento sobre a ponte for controlado por semáforo, deve-se utilizar o sinal A-14 – “Semáforo à frente” em conjunto com o sinal A-23. Neste caso, deve ser implantada também linha de retenção. Devem ser utilizadas barreiras móveis (cancelas) junto ao ponto onde se deseja que os veículos parem. O braço da barreira deve ser revestido de material branco e laranja.\n\nA-39 e A-40, Passagem de nível sem barreira e com barreira: o sinal A-39 adverte o condutor do veículo da existência, adiante, de um cruzamento com linha férrea em nível sem barreira. O sinal A-40 adverte o condutor da existência, adiante, de um cruzamento com linha férrea em nível com barreira. Devem ser utilizadas sempre que existirem cruzamentos rodoferroviários em nível. Deve anteceder o sinal A-41 – “Cruz de Santo André”.\n\nA-41, Cruz de Santo André: adverte o condutor do veículo da existência, no local de cruzamento com linha férrea em nível. Deve ser utilizado sempre que existir um cruzamento rodoferroviário em nível. Deve ser precedido pelo sinal A-39 ou A-40. Quando as condições do pavimento permitem, deve ser demarcada a sinalização horizontal de: linhas de retenção; proibição de ultrapassagem e/ou transposição; símbolo cruz de santo andré. Deve ser acompanhado do sinal R-1 – “Parada obrigatória” ou de sinalização semafórica.\n\nCondições da superfície da pista: A-17, Pista irregular: adverte a existência, adiante, de um trecho de pista com superfície irregular. A-18, Saliência ou lombada: adverte a existência, adiante, de saliência, lombada ou ondulação transversal sobre a superfície de rolamento. Deve ser utilizado quando existir ondulação transversal, de acordo com legislação específica do CONTRAN. O sinal A-18 colocado junto à ondulação transversal deve ser complementado com seta de posição. Deve acompanhar o sinal R-19 – “Velocidade máxima permitida”, quando se tratar de ondulação transversal. A-19, Depressão: adverte a existência, adiante, de uma depressão na pista. Em interseções de vias urbanas, as valetas para drenagem devem ser sinalizadas como depressão somente quando constatado risco a segurança viária.\n\nPerfil longitudinal: A-20a, Declive acentuado, e A-20b, Aclive acentuado: advertem o usuário da via da existência, adiante, de um declive ou aclive acentuados, respectivamente. Devem ser utilizados sempre que existir um declive ou aclive acentuado, que possa comprometer a segurança dos ocupantes dos veículos ou demais usuários da via."
+      },
+      "explicacao": "**Interferência de transporte:**\n\n**A-16, bonde/VLT:** cruzamento ou circulação de **bondes** adiante. Onde a via **cruza a linha do bonde**, usa-se **R-1 ou semáforo**. (Os **A-49a/b e A-50a/b** também são do grupo, para pedestres/veículos e VLT.)\n\n**A-23, ponte móvel:** possibilidade de **interrupção da via por ponte móvel**. Se o movimento é controlado por **semáforo**, usa-se o **A-14 junto com o A-23**, mais **linha de retenção** e **cancelas** (braço **branco e laranja**).\n\n**Cruzamento com linha férrea (passagem de nível):**\n\n**A-39, passagem de nível SEM barreira**; **A-40, COM barreira**: **antecedem o A-41.** **A-41, Cruz de Santo André:** **no local do cruzamento** com a linha férrea; **precedido do A-39 ou A-40**; leva **R-1 (Parada obrigatória) ou semáforo**; quando possível, **linha de retenção**, **proibição de ultrapassagem e/ou transposição** e o **símbolo da cruz** no pavimento. (Mais no **Volume IX**, rodoferroviário, ainda não estudado.)\n\n**Condições da superfície da pista:**\n\n**A-17, pista irregular:** superfície **tão irregular que afeta a segurança**.\n\n**A-18, saliência ou lombada:** **ondulação transversal** (legislação específica do CONTRAN) ou saliência. Junto à ondulação, leva **seta de posição** e **acompanha o R-19**, a velocidade máxima (**Aula 23**).\n\n**A-19, depressão:** depressão **de difícil percepção**; **valetas de drenagem** em interseções urbanas **só se há risco à segurança**.\n\n**Perfil longitudinal:** **A-20a, declive acentuado; A-20b, aclive acentuado.**",
+      "resumo": [
+        "A-16: bonde/VLT; onde a via cruza a linha, usar R-1 ou semáforo.",
+        "A-23: ponte móvel; com semáforo, usa-se A-14 junto, com linha de retenção e cancelas de braço branco e laranja.",
+        "A-39: passagem de nível sem barreira; A-40: com barreira; ambos antecedem o A-41.",
+        "A-41: Cruz de Santo André, no local do cruzamento com linha férrea; precedido do A-39 ou A-40; acompanhado de R-1 ou semáforo.",
+        "A-17: pista irregular. A-18: saliência ou lombada (com seta de posição; acompanha o R-19). A-19: depressão.",
+        "A-20a: declive acentuado; A-20b: aclive acentuado."
+      ],
+      "macete": "Linha férrea: A-39 (SEM barreira) ou A-40 (COM barreira) VÊM ANTES → A-41 (Cruz de Santo André) NO LOCAL, com R-1 ou semáforo. Lombada A-18 = seta de posição + R-19. 20a = DEclive; 20b = aclive.",
+      "pegadinhas": [
+        "Dizer que A-39 é com barreira e A-40 é sem barreira (A-39 sem; A-40 com).",
+        "Dizer que a Cruz de Santo André (A-41) antecede o A-39 ou A-40 (ela é precedida por eles).",
+        "Dizer que o A-18 dispensa a velocidade máxima (acompanha o R-19 quando se trata de ondulação transversal).",
+        "Dizer que a valeta de drenagem em interseção urbana é sempre sinalizada com A-19 (somente quando constatado risco).",
+        "Trocar declive e aclive (A-20a declive; A-20b aclive).",
+        "Dizer que o A-41 tem forma quadrada como as demais (é exceção de forma)."
+      ],
+      "questoes": [
+        {
+          "id": "a24-q62",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O sinal A-16 adverte a existência, adiante, de cruzamento ou circulação de bondes, e onde a via cruza a linha de bonde deve ser utilizado o sinal R-1 ou semáforo.",
+          "gabarito": "C",
+          "comentario": "Certo. O A-16 (Bonde/VLT) adverte a existência, adiante, de cruzamento ou circulação de bondes, e onde a via cruza a linha de bonde deve-se usar o sinal R-1 ou semáforo (MBST Vol. II, A-16).",
+          "dispositivo": "MBST Vol. II (Anexo II da Res. CONTRAN 973/2022), A-16"
+        },
+        {
+          "id": "a24-q63",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Quando o movimento sobre a ponte móvel for controlado por semáforo, deve-se utilizar o sinal A-14 em conjunto com o A-23, além de linha de retenção.",
+          "gabarito": "C",
+          "comentario": "Certo. Quando o movimento sobre a ponte móvel é controlado por semáforo, deve-se usar o A-14 (Semáforo à frente) em conjunto com o A-23 (Ponte móvel), e implantar também linha de retenção (MBST Vol. II, A-23). Devem ser usadas cancelas, com o braço revestido de material branco e laranja.",
+          "dispositivo": "MBST Vol. II (Anexo II da Res. CONTRAN 973/2022), A-23"
+        },
+        {
+          "id": "a24-q64",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O sinal A-39 adverte a existência, adiante, de cruzamento com linha férrea em nível com barreira, e o A-40, sem barreira.",
+          "gabarito": "E",
+          "comentario": "Errado. O item inverteu os sinais. O A-39 adverte a existência, adiante, de cruzamento com linha férrea em nível sem barreira, e o A-40, em nível com barreira (MBST Vol. II, A-39 e A-40).",
+          "dispositivo": "MBST Vol. II (Anexo II da Res. CONTRAN 973/2022), A-39 e A-40"
+        },
+        {
+          "id": "a24-q65",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Os sinais A-39 e A-40 devem anteceder o sinal A-41 (Cruz de Santo André).",
+          "gabarito": "C",
+          "comentario": "Certo. O A-39 e o A-40 devem anteceder o A-41 (Cruz de Santo André) (MBST Vol. II, A-39 e A-40). Primeiro vem o aviso de passagem de nível (com ou sem barreira), e a cruz marca o local do cruzamento.",
+          "dispositivo": "MBST Vol. II (Anexo II da Res. CONTRAN 973/2022), A-39 e A-40"
+        },
+        {
+          "id": "a24-q66",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O sinal A-41 (Cruz de Santo André) deve ser precedido pelo A-39 ou A-40 e acompanhado do sinal R-1 ou de sinalização semafórica.",
+          "gabarito": "C",
+          "comentario": "Certo. O A-41 (Cruz de Santo André) deve ser precedido pelo A-39 ou A-40 e acompanhado do sinal R-1 (Parada obrigatória) ou de sinalização semafórica (MBST Vol. II, A-41). Quando as condições do pavimento permitem, demarca-se também a sinalização horizontal (linhas de retenção, proibição de ultrapassagem e o símbolo da cruz).",
+          "dispositivo": "MBST Vol. II (Anexo II da Res. CONTRAN 973/2022), A-41"
+        },
+        {
+          "id": "a24-q67",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Quando as condições do pavimento permitem, junto ao A-41 deve ser demarcada sinalização vertical de linha de retenção, proibição de ultrapassagem e/ou transposição e símbolo da cruz de Santo André.",
+          "gabarito": "E",
+          "comentario": "Errado. O item trocou “sinalização horizontal” por “sinalização vertical”; o correto é “sinalização horizontal”. (MBST Vol. II (Anexo II da Res. CONTRAN 973/2022), A-41).",
+          "dispositivo": "MBST Vol. II (Anexo II da Res. CONTRAN 973/2022), A-41"
+        },
+        {
+          "id": "a24-q68",
+          "tipo": "me",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Entre os sinais abaixo, o que constitui exceção quanto à forma (não é quadrado em losango) é o:",
+          "opcoes": [
+            "A-39.",
+            "A-40.",
+            "A-41.",
+            "A-17.",
+            "A-23."
+          ],
+          "gabarito": "C",
+          "comentario": "Alternativa C. As exceções quanto à forma, entre os sinais de advertência, são o A-26a (Sentido único), o A-26b (Sentido duplo) e o A-41 (Cruz de Santo André), que não são quadrados em losango (MBST Vol. II, item 3.5). Os demais, como A-17, A-23, A-39 e A-40, seguem a forma padrão.",
+          "dispositivo": "MBST Vol. II (Anexo II da Res. CONTRAN 973/2022), 3.5"
+        },
+        {
+          "id": "a24-q69",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O sinal A-17 adverte a existência, adiante, de trecho de pista com superfície irregular, devendo ser utilizado quando a irregularidade possa afetar a segurança dos usuários.",
+          "gabarito": "C",
+          "comentario": "Certo. O A-17 (Pista irregular) adverte a existência, adiante, de trecho de pista com superfície irregular, devendo ser usado quando a irregularidade possa afetar a segurança dos usuários (MBST Vol. II, A-17).",
+          "dispositivo": "MBST Vol. II (Anexo II da Res. CONTRAN 973/2022), A-17"
+        },
+        {
+          "id": "a24-q70",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O sinal A-18, quando se tratar de ondulação transversal, deve acompanhar o sinal R-19 (Velocidade máxima permitida).",
+          "gabarito": "C",
+          "comentario": "Certo. O A-18 (Saliência ou lombada), quando se tratar de ondulação transversal, deve acompanhar o sinal R-19 (Velocidade máxima permitida) (MBST Vol. II, A-18). A lombada exige redução de velocidade regulamentada.",
+          "dispositivo": "MBST Vol. II (Anexo II da Res. CONTRAN 973/2022), A-18"
+        },
+        {
+          "id": "a24-q71",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O sinal A-18 colocado junto à ondulação transversal deve ser complementado com seta de posição.",
+          "gabarito": "C",
+          "comentario": "Certo. O A-18 colocado junto à ondulação transversal deve ser complementado com seta de posição (MBST Vol. II, A-18). O sinal é usado quando existir ondulação transversal, de acordo com legislação específica do CONTRAN.",
+          "dispositivo": "MBST Vol. II (Anexo II da Res. CONTRAN 973/2022), A-18"
+        },
+        {
+          "id": "a24-q72",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Em interseções de vias urbanas, as valetas de drenagem devem sempre ser sinalizadas com o sinal A-19 (Depressão), independentemente de risco.",
+          "gabarito": "E",
+          "comentario": "Errado. Em interseções de vias urbanas, as valetas para drenagem só devem ser sinalizadas com o A-19 (Depressão) quando constatado risco à segurança viária (MBST Vol. II, A-19). Não é sempre, e depende do risco.",
+          "dispositivo": "MBST Vol. II (Anexo II da Res. CONTRAN 973/2022), A-19"
+        },
+        {
+          "id": "a24-q73",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O sinal A-20a adverte a existência, adiante, de declive acentuado, e o A-20b, de aclive acentuado.",
+          "gabarito": "C",
+          "comentario": "Certo. O A-20a adverte a existência, adiante, de declive acentuado, e o A-20b, de aclive acentuado (MBST Vol. II, A-20). Ambos devem ser usados sempre que existir declive ou aclive acentuado que possa comprometer a segurança.",
+          "dispositivo": "MBST Vol. II (Anexo II da Res. CONTRAN 973/2022), A-20"
+        },
+        {
+          "id": "a24-q74",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Nas passagens de nível, o sinal A-41 deve ser colocado antes do A-39 ou do A-40, para que o condutor reduza a velocidade.",
+          "gabarito": "E",
+          "comentario": "O A-39 ou o A-40 antecede o A-41, que fica no local do cruzamento.",
+          "dispositivo": "MBST Vol. II (Anexo II da Res. CONTRAN 973/2022), A-41"
+        },
+        {
+          "id": "a24-q75",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O sinal A-23 (Ponte móvel) dispensa linha de retenção, mesmo quando o movimento sobre a ponte for controlado por semáforo.",
+          "gabarito": "E",
+          "comentario": "Quando controlado por semáforo, usa-se o A-14 com o A-23 e deve ser implantada linha de retenção.",
+          "dispositivo": "MBST Vol. II (Anexo II da Res. CONTRAN 973/2022), A-23"
+        },
+        {
+          "id": "a24-q76",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O sinal A-20a adverte aclive acentuado, e o A-20b, declive acentuado.",
+          "gabarito": "E",
+          "comentario": "Errado. O item inverteu os sinais. O A-20a é declive acentuado, e o A-20b é aclive acentuado (MBST Vol. II, A-20).",
+          "dispositivo": "MBST Vol. II (Anexo II da Res. CONTRAN 973/2022), A-20"
+        }
+      ],
+      "figuras": [
+        {
+          "src": "/conteudo/legislacao-transito/img/mbst2/indice_p05.webp",
+          "legenda": "Índice dos sinais de advertência do manual (página 5 do PDF): A-16 a A-18.",
+          "alt": "Índice dos sinais de advertência do manual (página 5 do PDF): A-16 a A-18."
+        },
+        {
+          "src": "/conteudo/legislacao-transito/img/mbst2/indice_p06.webp",
+          "legenda": "Índice dos sinais de advertência do manual (página 6 do PDF): A-19, A-20a, A-20b e A-23.",
+          "alt": "Índice dos sinais de advertência do manual (página 6 do PDF): A-19, A-20a, A-20b e A-23."
+        },
+        {
+          "src": "/conteudo/legislacao-transito/img/mbst2/indice_p08.webp",
+          "legenda": "Índice dos sinais de advertência do manual (página 8 do PDF): A-39, A-40 e A-41.",
+          "alt": "Índice dos sinais de advertência do manual (página 8 do PDF): A-39, A-40 e A-41."
+        },
+        {
+          "src": "/conteudo/legislacao-transito/img/mbst2/p066_9.webp",
+          "legenda": "A-41, Cruz de Santo André.",
+          "alt": "A-41, Cruz de Santo André."
+        },
+        {
+          "src": "/conteudo/legislacao-transito/img/mbst2/p069_1.webp",
+          "legenda": "A-39, Passagem de Nível sem Barreira, e A-40, Passagem de Nível com Barreira.",
+          "alt": "A-39, Passagem de Nível sem Barreira, e A-40, Passagem de Nível com Barreira."
+        }
+      ]
+    },
+    {
+      "id": "a24-b6",
+      "titulo": "Traçado da pista (A-21, A-22, A-42, A-45), obras (A-24) e sentido de circulação (A-25, A-26)",
+      "incidencia": "media",
+      "lei": {
+        "artigo": "MBST Vol. II (Anexo II da Res. CONTRAN 973/2022), itens 4.7, 4.8 e 4.9",
+        "texto": "Estreitamento de pista: Os sinais A-21a, A-21b e A-21c advertem o condutor do veículo da existência, adiante, de estreitamento da pista de ambos os lados (ao centro), no lado esquerdo ou no lado direito, respectivamente. A-21a deve ser colocada em ambos os lados da pista. As placas A-21b e A-21c devem ser colocadas no lado esquerdo ou direito da via de sentido único, conforme o lado do estreitamento. Em vias de sentido duplo, as placas devem ser colocadas no lado direito da via. Devem ser utilizados juntamente com a sinalização de obras, quando o estreitamento for temporário devido a obras na pista.\n\nAlargamento de pista: Os sinais A-21d e A-21e advertem o condutor do veículo da existência, adiante, de alargamento da pista no lado esquerdo ou no lado direito, respectivamente. Pode ser utilizado o sinal R-27 – “Ônibus, caminhões e veículos de grande porte mantenham-se à direita”.\n\nA-22, Ponte estreita: adverte o condutor da existência, adiante, de ponte ou viaduto com largura inferior a da via. Deve ser utilizado sempre que necessário informar a existência de ponte ou viaduto sem acostamento ou cuja pista de rolamento tenha largura inferior a da via.\n\nA-42a e A-42b, Início e fim de pista dupla: advertem o condutor do veículo da existência, adiante, de pista em que os fluxos opostos de tráfego passam a ser separados ou deixam de ser separados por um canteiro ou obstáculo, respectivamente. A-42a deve ser colocada no lado direito da pista. A placa A-42b deve ser colocada no lado esquerdo (canteiro) ou em ambos os lados da pista.\n\nA-42c, Pista dividida: adverte o condutor do veículo da existência de uma via onde os fluxos de tráfego de mesmo sentido de circulação passam a ser divididos por um canteiro ou obstáculo. Deve ser utilizado, quando é necessário advertir o início do canteiro ou obstáculo que separa fluxos de mesmo sentido.\n\nA-45, Rua sem saída: adverte o condutor do veículo da existência de via sem continuidade. Deve ser utilizado na entrada de vias sem interligação com outras vias, onde os veículos que nela circulem necessitem executar manobra de retorno para voltar à via de origem.\n\nA-24, Obras: adverte o usuário da via de interferência devido à existência de obras adiante. Deve ser utilizado sempre que existir, adiante, interferência na via, pela existência de obra que possa comprometer a circulação do trânsito e a segurança dos usuários da via. Este sinal deve ter fundo e orla externa laranja, símbolo e orla interna na cor preta.\n\nA-25, Mão dupla adiante: adverte o condutor do veículo da existência, adiante, de alteração do sentido único de circulação para duplo. Deve ser utilizado sempre que ocorrer alteração de sentido único para sentido duplo de circulação. Deve anteceder a placa de regulamentação R-28 – “Duplo sentido de circulação”, que define o local a partir de onde se inicia o trecho de mão dupla.\n\nA-26a, Sentido único, e A-26b, Sentido duplo: advertem o condutor do veículo quanto ao sentido de circulação da via. Podem ser utilizadas nas seguintes situações: advertir o condutor do veículo sobre o sentido de circulação quando não houver clareza no entendimento; advertir que o sentido de circulação habitualmente adotado foi alterado; nas saídas de pólos geradores de viagens; em caráter temporário para consolidar a alteração de mudança de circulação; desviar o fluxo de veículos para a pista de sentido contrário ou para a pista variante, principalmente em obras e eventos no leito da via (fundo de cor laranja)."
+      },
+      "explicacao": "**Estreitamento e alargamento:** **A-21a, estreitamento ao CENTRO** (dos dois lados); **A-21b, à ESQUERDA; A-21c, à DIREITA.** **A-21d e A-21e, ALARGAMENTO** à esquerda e à direita. **A-21a vai em ambos os lados da pista.** Em **via de sentido duplo**, as placas ficam **no lado direito**. Estreitamento **temporário por obras** usa-se **junto com a sinalização de obras**. No alargamento, pode-se usar o **R-27** (**Aula 23**).\n\n**A-22, ponte estreita:** **ponte ou viaduto com largura inferior à da via** ou **sem acostamento**.\n\n**A-42a, início de pista dupla** (os fluxos **opostos** passam a ser separados por canteiro ou obstáculo; vai no **lado direito**); **A-42b, fim de pista dupla** (deixam de ser separados; vai no **lado esquerdo, no canteiro**, ou **em ambos os lados**); **A-42c, pista DIVIDIDA** (fluxos **de mesmo sentido** passam a ser divididos por canteiro ou obstáculo).\n\n**A-45, rua sem saída:** na **entrada de vias sem interligação**, onde é preciso **retornar** para voltar.\n\n**A-24, obras:** interferência na via por **obra adiante**. **Exceção de cor: fundo e orla externa LARANJA; símbolo e orla interna pretos.**\n\n**Sentido de circulação:** **A-25, mão dupla adiante:** muda de **sentido único para duplo**; **antecede o R-28** (que marca onde começa a mão dupla; **Aula 23**). **A-26a, sentido único; A-26b, sentido duplo:** usados quando **o sentido não é claro**, quando **foi alterado**, **nas saídas de polos geradores de viagens**, **em caráter temporário** e para **desviar o fluxo para a pista contrária ou variante em obras e eventos** (nesse caso, **fundo laranja**). **Ambos são exceção de forma.**",
+      "resumo": [
+        "A-21a: estreitamento ao centro (placa nos dois lados); A-21b: à esquerda; A-21c: à direita. A-21d e A-21e: alargamento à esquerda e à direita.",
+        "A-22: ponte ou viaduto sem acostamento ou com largura inferior à da via.",
+        "A-42a: início de pista dupla; A-42b: fim de pista dupla; A-42c: pista dividida (fluxos de mesmo sentido).",
+        "A-45: rua sem saída.",
+        "A-24: obras; fundo e orla externa laranja, símbolo e orla interna pretos.",
+        "A-25: mão dupla adiante, antecede o R-28.",
+        "A-26a: sentido único; A-26b: sentido duplo (exceções de forma; fundo laranja em desvios por obras e eventos)."
+      ],
+      "macete": "21a CENTRO, 21b ESQUERDA, 21c DIREITA (estreitamento); 21d/21e alargamento. 42a INÍCIO, 42b FIM de pista dupla (fluxos OPOSTOS); 42c DIVIDIDA (MESMO sentido). A-25 antecede R-28. A-24 = LARANJA.",
+      "pegadinhas": [
+        "Dizer que o A-42c separa fluxos de sentidos opostos (A-42c divide fluxos de mesmo sentido; A-42a/b tratam dos opostos).",
+        "Dizer que A-21d e A-21e são estreitamento (são alargamento; estreitamento é A-21a, b e c).",
+        "Dizer que o A-24 tem fundo amarelo como as demais (fundo e orla externa laranja).",
+        "Dizer que A-26a e A-26b são quadrados em losango (são exceção de forma).",
+        "Dizer que o A-25 sucede o R-28 (o A-25 anuncia; o R-28 define o local do início da mão dupla).",
+        "Dizer que o A-22 só se aplica a pontes com acostamento largo (aplica-se a ponte ou viaduto sem acostamento ou de largura inferior à da via)."
+      ],
+      "questoes": [
+        {
+          "id": "a24-q77",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Os sinais A-21a, A-21b e A-21c advertem estreitamento de pista ao centro, à esquerda e à direita, respectivamente.",
+          "gabarito": "C",
+          "comentario": "Certo. O A-21a, o A-21b e o A-21c advertem estreitamento de pista de ambos os lados (ao centro), no lado esquerdo ou no lado direito, respectivamente (MBST Vol. II, A-21). O alargamento de pista é o A-21d e o A-21e.",
+          "dispositivo": "MBST Vol. II (Anexo II da Res. CONTRAN 973/2022), A-21"
+        },
+        {
+          "id": "a24-q78",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Os sinais A-21d e A-21e advertem estreitamento de pista à esquerda e à direita, respectivamente.",
+          "gabarito": "E",
+          "comentario": "Errado. O A-21d e o A-21e advertem alargamento de pista no lado esquerdo ou no lado direito, e não estreitamento (MBST Vol. II, A-21d e A-21e). O estreitamento é o A-21a, b e c.",
+          "dispositivo": "MBST Vol. II (Anexo II da Res. CONTRAN 973/2022), A-21d e A-21e"
+        },
+        {
+          "id": "a24-q79",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "A placa A-21a deve ser colocada em ambos os lados da pista.",
+          "gabarito": "C",
+          "comentario": "Certo. A placa A-21a (estreitamento ao centro) deve ser colocada em ambos os lados da pista (MBST Vol. II, A-21a). As placas A-21b e A-21c vão do lado do estreitamento, na via de sentido único, e do lado direito, na via de sentido duplo.",
+          "dispositivo": "MBST Vol. II (Anexo II da Res. CONTRAN 973/2022), A-21a"
+        },
+        {
+          "id": "a24-q80",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Quando o estreitamento de pista for temporário, devido a obras, os sinais A-21 devem ser utilizados juntamente com a sinalização de obras.",
+          "gabarito": "C",
+          "comentario": "Certo. Os sinais de estreitamento de pista (A-21) devem ser usados juntamente com a sinalização de obras quando o estreitamento for temporário, devido a obras na pista (MBST Vol. II, A-21).",
+          "dispositivo": "MBST Vol. II (Anexo II da Res. CONTRAN 973/2022), A-21"
+        },
+        {
+          "id": "a24-q81",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O sinal A-22 adverte a existência de ponte ou viaduto sem acostamento ou com largura inferior à da via.",
+          "gabarito": "C",
+          "comentario": "Certo. O A-22 (Ponte estreita) adverte a existência, adiante, de ponte ou viaduto com largura inferior à da via, e deve ser usado sempre que necessário informar a existência de ponte ou viaduto sem acostamento ou cuja pista de rolamento tenha largura inferior à da via (MBST Vol. II, A-22).",
+          "dispositivo": "MBST Vol. II (Anexo II da Res. CONTRAN 973/2022), A-22"
+        },
+        {
+          "id": "a24-q82",
+          "tipo": "me",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O sinal que adverte a existência, adiante, de via onde fluxos de tráfego de MESMO sentido passam a ser divididos por um canteiro ou obstáculo é o:",
+          "opcoes": [
+            "A-42a.",
+            "A-42b.",
+            "A-42c.",
+            "A-21a.",
+            "A-45."
+          ],
+          "gabarito": "C",
+          "comentario": "A-42c, Pista dividida. O A-42a e o A-42b tratam de fluxos opostos.",
+          "dispositivo": "MBST Vol. II (Anexo II da Res. CONTRAN 973/2022), A-42c"
+        },
+        {
+          "id": "a24-q83",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O sinal A-42a adverte o início de pista dupla, e o A-42b, o seu fim.",
+          "gabarito": "C",
+          "comentario": "Certo. O A-42a adverte o início de pista dupla (os fluxos opostos passam a ser separados por canteiro ou obstáculo), e o A-42b, o fim (deixam de ser separados) (MBST Vol. II, A-42a e A-42b). O A-42c (Pista dividida) é de fluxos do mesmo sentido.",
+          "dispositivo": "MBST Vol. II (Anexo II da Res. CONTRAN 973/2022), A-42a e A-42b"
+        },
+        {
+          "id": "a24-q84",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O sinal A-45 adverte a existência de via sem continuidade e deve ser utilizado na entrada de vias sem interligação com outras vias.",
+          "gabarito": "C",
+          "comentario": "Certo. O A-45 (Rua sem saída) adverte a existência de via sem continuidade e deve ser usado na entrada de vias sem interligação com outras vias, nas quais os veículos precisem fazer manobra de retorno para voltar à via de origem (MBST Vol. II, A-45).",
+          "dispositivo": "MBST Vol. II (Anexo II da Res. CONTRAN 973/2022), A-45"
+        },
+        {
+          "id": "a24-q85",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "No sinal A-24 (Obras), o fundo e a orla externa são amarelos, e o símbolo e a orla interna são pretos.",
+          "gabarito": "E",
+          "comentario": "Errado. No A-24 (Obras), o fundo e a orla externa são laranja, e o símbolo e a orla interna são pretos (MBST Vol. II, A-24). O amarelo é a cor padrão dos demais sinais de advertência, e o A-24 é exceção de cor.",
+          "dispositivo": "MBST Vol. II (Anexo II da Res. CONTRAN 973/2022), A-24"
+        },
+        {
+          "id": "a24-q86",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O sinal A-25 (Mão dupla adiante) adverte a alteração do sentido único de circulação para duplo e deve anteceder o sinal de regulamentação R-28.",
+          "gabarito": "C",
+          "comentario": "Certo. O A-25 (Mão dupla adiante) adverte a alteração do sentido único de circulação para duplo e deve anteceder o sinal de regulamentação R-28 (Duplo sentido de circulação), que define o local em que começa o trecho de mão dupla (MBST Vol. II, A-25).",
+          "dispositivo": "MBST Vol. II (Anexo II da Res. CONTRAN 973/2022), A-25"
+        },
+        {
+          "id": "a24-q87",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Os sinais A-26a e A-26b podem ser utilizados para advertir que o sentido de circulação habitualmente adotado foi alterado e para desviar o fluxo para a pista de sentido contrário em obras e eventos, caso em que o fundo é laranja.",
+          "gabarito": "C",
+          "comentario": "Certo. O A-26a e o A-26b podem ser usados, entre outras situações, para advertir que o sentido de circulação habitualmente adotado foi alterado e para desviar o fluxo para a pista de sentido contrário ou pista variante, principalmente em obras e eventos, caso em que o fundo é laranja (MBST Vol. II, A-26).",
+          "dispositivo": "MBST Vol. II (Anexo II da Res. CONTRAN 973/2022), A-26"
+        },
+        {
+          "id": "a24-q88",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Os sinais A-26a e A-26b seguem a forma padrão quadrada dos sinais de advertência.",
+          "gabarito": "E",
+          "comentario": "Errado. O A-26a (Sentido único) e o A-26b (Sentido duplo) são exceção quanto à forma: não seguem a forma padrão quadrada dos sinais de advertência (MBST Vol. II, item 3.5). A outra exceção de forma é o A-41 (Cruz de Santo André).",
+          "dispositivo": "MBST Vol. II (Anexo II da Res. CONTRAN 973/2022), 3.5"
+        },
+        {
+          "id": "a24-q89",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Em vias de sentido duplo, as placas A-21b e A-21c devem ser colocadas no lado esquerdo da via.",
+          "gabarito": "E",
+          "comentario": "Em vias de sentido duplo, as placas devem ser colocadas no lado direito da via.",
+          "dispositivo": "MBST Vol. II (Anexo II da Res. CONTRAN 973/2022), A-21b e A-21c"
+        },
+        {
+          "id": "a24-q90",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O sinal A-42c adverte o início de canteiro ou obstáculo que separa fluxos de sentidos opostos.",
+          "gabarito": "E",
+          "comentario": "O A-42c (Pista dividida) separa fluxos de mesmo sentido. Os fluxos opostos são tratados pelo A-42a e pelo A-42b.",
+          "dispositivo": "MBST Vol. II (Anexo II da Res. CONTRAN 973/2022), A-42c"
+        },
+        {
+          "id": "a24-q91",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O sinal A-25 (Mão dupla adiante) define o local exato a partir de onde se inicia o trecho de mão dupla, sucedendo o R-28.",
+          "gabarito": "E",
+          "comentario": "O A-25 antecede o R-28, que define o local a partir de onde se inicia o trecho de mão dupla.",
+          "dispositivo": "MBST Vol. II (Anexo II da Res. CONTRAN 973/2022), A-25"
+        }
+      ],
+      "figuras": [
+        {
+          "src": "/conteudo/legislacao-transito/img/mbst2/indice_p06.webp",
+          "legenda": "Índice dos sinais de advertência do manual (página 6 do PDF): A-21a a A-26b, com traçado da pista, obras e sentido de circulação.",
+          "alt": "Índice dos sinais de advertência do manual (página 6 do PDF): A-21a a A-26b, com traçado da pista, obras e sentido de circulação."
+        },
+        {
+          "src": "/conteudo/legislacao-transito/img/mbst2/indice_p08.webp",
+          "legenda": "Índice dos sinais de advertência do manual (página 8 do PDF): A-42a, A-42b, A-42c e A-45.",
+          "alt": "Índice dos sinais de advertência do manual (página 8 do PDF): A-42a, A-42b, A-42c e A-45."
+        }
+      ]
+    },
+    {
+      "id": "a24-b7",
+      "titulo": "Situações de risco eventual (A-27 a A-29, A-31, A-35, A-36, A-43, A-44) e pedestres e ciclistas (A-30, A-32 a A-34)",
+      "incidencia": "media",
+      "lei": {
+        "artigo": "MBST Vol. II (Anexo II da Res. CONTRAN 973/2022), itens 4.10 e 4.11",
+        "texto": "Situações de risco eventual: é o grupo de sinais que alertam os condutores de veículos sobre situações que ocorrem em caráter eventual.\n\nA-27, Área com desmoronamento: adverte o condutor do veículo da existência, adiante, de área sujeita a desmoronamento. Deve ser utilizado quando necessário advertir sobre as condições de risco eventual em área lateral à pista, com possibilidade de desmoronamento ocasionado por obras ou instabilidade no talude.\n\nA-28, Pista escorregadia: adverte o condutor do veículo da existência, adiante, de trecho da pista que, em certas condições, pode tornar-se escorregadia. Deve ser utilizado em trecho de pista que pode tornar-se escorregadia, quando molhada, alagada, ou com substâncias que propiciem esta condição (areia, folhas, óleo, etc.).\n\nA-29, Projeção de cascalho: adverte o condutor do veículo da existência, adiante, de trecho ao longo do qual pode ocorrer projeção de cascalho. Deve ser utilizado quando é necessário advertir da existência de trecho de pista onde haja risco de projeção de cascalho ou outro material granular presente sobre a via.\n\nA-31, Trânsito de tratores ou maquinária agrícola: adverte o condutor do veículo da existência, adiante, de local de cruzamento ou trânsito eventual de toda espécie de tratores e máquinas agrícolas.\n\nA-35, Animais, e A-36, Animais selvagens: advertem o condutor do veículo da possibilidade de presença, adiante, de animais/animais selvagens na via. Devem ser utilizados em vias onde há possibilidade de presença de animais/animais selvagens.\n\nA-43, Aeroporto: adverte o condutor do veículo da existência, adiante, de aeroporto ou aeródromo próximo à via. Deve ser utilizado sempre que aeronaves voando a baixa altura possam causar reações inesperadas que comprometam a segurança dos condutores de veículos.\n\nA-44, Vento lateral: adverte o condutor do veículo da existência, adiante, de trecho de via ao longo do qual ocorre freqüentemente vento lateral forte. Deve ser utilizado sempre que existir trecho de via sujeito a fortes ventos laterais, que possam comprometer a estabilidade do veículo.\n\nPedestres e ciclistas: este grupo de sinais destina-se a alertar os condutores dos veículos da existência de travessias, sinalizadas ou não, ou de área com presença de ciclistas, pedestres, escolares e crianças.\n\nA-30a, Trânsito de ciclistas: adverte a existência, adiante, de trecho de pista ao longo do qual ciclistas circulam pela via ou cruzam a pista. Deve ser utilizado sempre que ocorrer circulação freqüente ou travessia não sinalizada de ciclistas na via. A-30b, Passagem sinalizada de ciclistas: adverte a existência, adiante, de faixa sinalizada para travessia de ciclistas. Deve ser utilizado em vias interceptadas por ciclovias ou ciclofaixas não semaforizadas. A-30c, Trânsito compartilhado por ciclistas e pedestres: adverte o ciclista e o pedestre da existência, adiante, de trecho de via com trânsito compartilhado.\n\nA-32a, Trânsito de pedestres: adverte a existência, adiante, de trecho de via com trânsito de pedestres. Pode anteceder o sinal R-19 quando se deseja informar ao usuário o motivo da redução de velocidade. A-32b, Passagem sinalizada de pedestres: adverte a existência, adiante, de local sinalizado com faixa de travessia de pedestres. Deve ser utilizado: área rural: sempre que a faixa de travessia de pedestres for demarcada na via/pista; área urbana: quando a faixa de travessia de pedestres for de difícil percepção pelo condutor ou que possa comprometer a segurança dos usuários da via.\n\nA-33a, Área escolar: adverte a existência, adiante, de trecho de via com trânsito de escolares. Deve ser utilizado nas proximidades de área escolar ou em trechos de via que compõem o percurso de escolares. Pode anteceder o sinal A-33b. A-33b, Passagem sinalizada de escolares: adverte a existência, adiante, de local sinalizado com faixa de travessia de pedestres com predominância de escolares. Deve ser utilizado quando a faixa de travessia de pedestres, com predominância de escolares, for de difícil percepção pelo condutor ou que possa comprometer a segurança dos usuários da via.\n\nA-34, Crianças: adverte a existência, adiante, de área adjacente utilizada para o lazer de crianças. Deve ser utilizado junto às áreas de recreação infantil, tais como: parques, quadras de esportes, jardins etc., quando essas forem próximas à via e desprovidas de barreira física, podendo acarretar a travessia repentina de crianças."
+      },
+      "explicacao": "**Risco eventual:** **A-27, área com desmoronamento** (talude instável ou obras ao lado da pista); **A-28, pista escorregadia** (molhada, alagada, com **areia, folhas, óleo**); **A-29, projeção de cascalho**; **A-31, trânsito de tratores ou maquinária agrícola**; **A-35, animais**; **A-36, animais selvagens**; **A-43, aeroporto** (**aeronaves a baixa altura** podem causar reações inesperadas); **A-44, vento lateral** (**vento lateral forte frequente**).\n\n**Pedestres e ciclistas (travessias, sinalizadas ou não, e áreas de presença):**\n\n**A-30a, trânsito de ciclistas:** circulação frequente ou **travessia NÃO sinalizada**. **A-30b, passagem sinalizada de ciclistas:** em vias **interceptadas por ciclovias ou ciclofaixas NÃO semaforizadas**. **A-30c, trânsito compartilhado por ciclistas e pedestres.**\n\n**A-32a, trânsito de pedestres:** pode **anteceder o R-19** (explica o motivo da redução de velocidade). **A-32b, passagem sinalizada de pedestres:** **área rural: SEMPRE que a faixa de pedestres for demarcada**; **área urbana: quando a faixa for de difícil percepção** ou comprometer a segurança.\n\n**A-33a, área escolar:** proximidades de escola ou **percurso de escolares**; **pode anteceder o A-33b**. **A-33b, passagem sinalizada de escolares:** faixa de pedestres **com predominância de escolares**, de difícil percepção ou arriscada. **A-34, crianças:** **áreas de recreação infantil** (parques, quadras, jardins) **próximas à via e sem barreira física**.\n\n**Diferença que cai:** **“travessia sinalizada” = com faixa demarcada (A-30b, A-32b, A-33b)**; **“trânsito de” = presença/circulação sem faixa (A-30a, A-32a, A-33a)**.",
+      "resumo": [
+        "A-27 desmoronamento; A-28 pista escorregadia (molhada, alagada, areia, folhas, óleo); A-29 projeção de cascalho; A-31 tratores e maquinária agrícola.",
+        "A-35 animais; A-36 animais selvagens; A-43 aeroporto; A-44 vento lateral.",
+        "A-30a trânsito de ciclistas (travessia não sinalizada); A-30b passagem sinalizada de ciclistas (ciclovia ou ciclofaixa não semaforizada); A-30c trânsito compartilhado de ciclistas e pedestres.",
+        "A-32a trânsito de pedestres (pode anteceder o R-19); A-32b passagem sinalizada de pedestres (rural: sempre que demarcada; urbana: se de difícil percepção).",
+        "A-33a área escolar (pode anteceder o A-33b); A-33b passagem sinalizada de escolares.",
+        "A-34 crianças: recreação infantil próxima à via, sem barreira física."
+      ],
+      "macete": "Letra “b” = PASSAGEM SINALIZADA (faixa demarcada): A-30b ciclistas, A-32b pedestres, A-33b escolares. Letra “a” = TRÂNSITO/ÁREA. A-32b rural: SEMPRE que a faixa existir; urbana: só se difícil percepção. A-34 = crianças SEM barreira.",
+      "pegadinhas": [
+        "Dizer que o A-32b é usado em área rural só quando a faixa é de difícil percepção (na área rural, é sempre que a faixa for demarcada).",
+        "Dizer que o A-30b é usado em via interceptada por ciclovia semaforizada (é para não semaforizadas).",
+        "Trocar A-35 e A-36 (A-35 animais; A-36 animais selvagens).",
+        "Dizer que o A-28 só serve para pista molhada (também alagada ou com areia, folhas, óleo).",
+        "Dizer que o A-34 se usa em áreas de lazer de crianças que tenham barreira física (usa-se quando desprovidas de barreira).",
+        "Dizer que o A-43 adverte aeroporto por causa do ruído (a razão é aeronaves a baixa altura que possam causar reações inesperadas)."
+      ],
+      "questoes": [
+        {
+          "id": "a24-q92",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O sinal A-28 adverte a existência de trecho de pista que pode tornar-se escorregadia quando molhada, alagada ou com substâncias como areia, folhas e óleo.",
+          "gabarito": "C",
+          "comentario": "Certo. O A-28 (Pista escorregadia) adverte a existência de trecho de pista que pode se tornar escorregadio quando molhado, alagado ou com substâncias como areia, folhas e óleo (MBST Vol. II, A-28).",
+          "dispositivo": "MBST Vol. II (Anexo II da Res. CONTRAN 973/2022), A-28"
+        },
+        {
+          "id": "a24-q93",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O sinal A-27 adverte a existência de área sujeita a desmoronamento, ocasionado por obras ou por instabilidade no talude.",
+          "gabarito": "C",
+          "comentario": "Certo. O A-27 (Área com desmoronamento) adverte a existência de área sujeita a desmoronamento, ocasionado por obras ou por instabilidade do talude, em área lateral à pista (MBST Vol. II, A-27).",
+          "dispositivo": "MBST Vol. II (Anexo II da Res. CONTRAN 973/2022), A-27"
+        },
+        {
+          "id": "a24-q94",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O sinal A-29 adverte a existência de trecho com risco de projeção de cascalho ou outro material granular presente sobre a via.",
+          "gabarito": "C",
+          "comentario": "Certo. O A-29 (Projeção de cascalho) adverte a existência de trecho com risco de projeção de cascalho ou de outro material granular presente na via (MBST Vol. II, A-29).",
+          "dispositivo": "MBST Vol. II (Anexo II da Res. CONTRAN 973/2022), A-29"
+        },
+        {
+          "id": "a24-q95",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O sinal A-31 adverte a existência, adiante, de cruzamento ou trânsito eventual de toda espécie de tratores e máquinas agrícolas.",
+          "gabarito": "C",
+          "comentario": "Certo. O A-31 (Trânsito de tratores ou maquinária agrícola) adverte a existência, adiante, de local de cruzamento ou trânsito eventual de toda espécie de tratores e máquinas agrícolas (MBST Vol. II, A-31).",
+          "dispositivo": "MBST Vol. II (Anexo II da Res. CONTRAN 973/2022), A-31"
+        },
+        {
+          "id": "a24-q96",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O sinal A-35 adverte a presença de animais selvagens, e o A-36, de animais domésticos.",
+          "gabarito": "E",
+          "comentario": "Errado. O item inverteu os sinais. O A-35 é “Animais” (presença de animais na via), e o A-36 é “Animais selvagens” (MBST Vol. II, A-35 e A-36).",
+          "dispositivo": "MBST Vol. II (Anexo II da Res. CONTRAN 973/2022), A-35 e A-36"
+        },
+        {
+          "id": "a24-q97",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O sinal A-43 adverte a existência de aeroporto ou aeródromo próximo à via, devendo ser utilizado quando aeronaves voando a baixa altura possam causar reações inesperadas que comprometam a segurança dos condutores.",
+          "gabarito": "C",
+          "comentario": "Certo. O A-43 (Aeroporto) adverte a existência de aeroporto ou aeródromo próximo à via, devendo ser usado sempre que aeronaves voando a baixa altura possam causar reações inesperadas que comprometam a segurança dos condutores (MBST Vol. II, A-43).",
+          "dispositivo": "MBST Vol. II (Anexo II da Res. CONTRAN 973/2022), A-43"
+        },
+        {
+          "id": "a24-q98",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O sinal A-44 adverte a existência de trecho de via sujeito a fortes ventos laterais frequentes que possam comprometer a estabilidade do veículo.",
+          "gabarito": "C",
+          "comentario": "Certo. O A-44 (Vento lateral) adverte a existência de trecho de via ao longo do qual ocorre frequentemente vento lateral forte, devendo ser usado quando houver trecho sujeito a ventos laterais fortes que possam comprometer a estabilidade do veículo (MBST Vol. II, A-44).",
+          "dispositivo": "MBST Vol. II (Anexo II da Res. CONTRAN 973/2022), A-44"
+        },
+        {
+          "id": "a24-q99",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O sinal A-30b deve ser utilizado em vias interceptadas por ciclovias ou ciclofaixas semaforizadas.",
+          "gabarito": "E",
+          "comentario": "Deve ser utilizado em vias interceptadas por ciclovias ou ciclofaixas NÃO semaforizadas.",
+          "dispositivo": "MBST Vol. II (Anexo II da Res. CONTRAN 973/2022), A-30b"
+        },
+        {
+          "id": "a24-q100",
+          "tipo": "me",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Em área rural, o sinal A-32b (Passagem sinalizada de pedestres) deve ser utilizado:",
+          "opcoes": [
+            "somente quando a faixa for de difícil percepção.",
+            "sempre que a faixa de travessia de pedestres for demarcada na via ou pista.",
+            "apenas em rodovias de pista dupla.",
+            "apenas quando houver semáforo para pedestres.",
+            "apenas em período escolar."
+          ],
+          "gabarito": "B",
+          "comentario": "Área rural: sempre que a faixa for demarcada. Área urbana: quando a faixa for de difícil percepção ou comprometer a segurança.",
+          "dispositivo": "MBST Vol. II (Anexo II da Res. CONTRAN 973/2022), A-32b"
+        },
+        {
+          "id": "a24-q101",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O sinal A-32a (Trânsito de pedestres) pode anteceder o sinal R-19 quando se deseja informar ao usuário o motivo da redução de velocidade.",
+          "gabarito": "C",
+          "comentario": "Certo. O A-32a (Trânsito de pedestres) pode anteceder o R-19 (Velocidade máxima permitida) quando se deseja informar ao usuário o motivo da redução de velocidade (MBST Vol. II, A-32a).",
+          "dispositivo": "MBST Vol. II (Anexo II da Res. CONTRAN 973/2022), A-32a"
+        },
+        {
+          "id": "a24-q102",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O sinal A-33a (Área escolar) pode anteceder o sinal A-33b (Passagem sinalizada de escolares).",
+          "gabarito": "C",
+          "comentario": "Certo. O A-33a (Área escolar) pode anteceder o A-33b (Passagem sinalizada de escolares) (MBST Vol. II, A-33a). O A-33a avisa a zona, e o A-33b avisa a travessia sinalizada.",
+          "dispositivo": "MBST Vol. II (Anexo II da Res. CONTRAN 973/2022), A-33a"
+        },
+        {
+          "id": "a24-q103",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O sinal A-34 (Crianças) deve ser utilizado junto a áreas de recreação infantil próximas à via e desprovidas de barreira física.",
+          "gabarito": "C",
+          "comentario": "Certo. O A-34 (Crianças) deve ser usado junto a áreas de recreação infantil próximas à via e desprovidas de barreira física que impeça a travessia repentina de crianças (MBST Vol. II, A-34).",
+          "dispositivo": "MBST Vol. II (Anexo II da Res. CONTRAN 973/2022), A-34"
+        },
+        {
+          "id": "a24-q104",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O sinal A-34 deve ser utilizado em áreas de recreação infantil que já possuam barreira física que impeça a travessia repentina de crianças.",
+          "gabarito": "E",
+          "comentario": "Errado. O A-34 (Crianças) é usado em áreas de recreação infantil desprovidas de barreira física, e não nas que já a possuem (MBST Vol. II, A-34). Se há barreira que impede a travessia repentina, o aviso não se justifica.",
+          "dispositivo": "MBST Vol. II (Anexo II da Res. CONTRAN 973/2022), A-34"
+        },
+        {
+          "id": "a24-q105",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O sinal A-28 (Pista escorregadia) só deve ser utilizado em trechos de pista molhada pela chuva.",
+          "gabarito": "E",
+          "comentario": "Também se usa quando a pista está alagada ou com substâncias como areia, folhas e óleo.",
+          "dispositivo": "MBST Vol. II (Anexo II da Res. CONTRAN 973/2022), A-28"
+        },
+        {
+          "id": "a24-q106",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Em área urbana, o sinal A-32b deve ser utilizado em toda faixa de pedestres demarcada, sem exceção.",
+          "gabarito": "E",
+          "comentario": "Em área urbana, usa-se quando a faixa for de difícil percepção ou possa comprometer a segurança. Em área rural, sempre que a faixa for demarcada.",
+          "dispositivo": "MBST Vol. II (Anexo II da Res. CONTRAN 973/2022), A-32b"
+        }
+      ],
+      "figuras": [
+        {
+          "src": "/conteudo/legislacao-transito/img/mbst2/indice_p07.webp",
+          "legenda": "Índice dos sinais de advertência do manual (página 7 do PDF): A-27 a A-36, com situações de risco, pedestres e ciclistas.",
+          "alt": "Índice dos sinais de advertência do manual (página 7 do PDF): A-27 a A-36, com situações de risco, pedestres e ciclistas."
+        },
+        {
+          "src": "/conteudo/legislacao-transito/img/mbst2/indice_p08.webp",
+          "legenda": "Índice dos sinais de advertência do manual (página 8 do PDF): A-43 e A-44.",
+          "alt": "Índice dos sinais de advertência do manual (página 8 do PDF): A-43 e A-44."
+        }
+      ]
+    },
+    {
+      "id": "a24-b8",
+      "titulo": "Restrições de dimensões e peso: A-37, A-38, A-46, A-47 e A-48",
+      "incidencia": "media",
+      "lei": {
+        "artigo": "MBST Vol. II (Anexo II da Res. CONTRAN 973/2022), item 4.12",
+        "texto": "Este grupo de sinais destina-se a alertar os condutores quanto à existência de restrições de circulação de veículos com dimensões e/ou peso superiores aos limites estabelecidos.\n\nA-37, Altura limitada: adverte o condutor da existência, adiante, de restrição de altura máxima do veículo, com ou sem carga. Deve ser utilizado sempre que as características da via ou do ambiente não permitam a passagem de veículos com altura superior à indicada. A medida indicada deve apresentar apenas uma casa decimal. Deve anteceder o sinal R-15 “Altura máxima permitida”. Pode estar associado a dispositivos detectores de altura.\n\nA-38, Largura limitada: adverte o condutor da existência, adiante, de restrição de largura máxima do veiculo, com ou sem carga. A medida indicada deve apresentar apenas uma casa decimal. Deve anteceder o sinal R-16 – “Largura máxima permitida”.\n\nA-46, Peso bruto total limitado: adverte o condutor da existência, adiante, de restrição de peso bruto total máximo do veículo. Deve ser utilizado sempre que as características da via não permitam o trânsito de veículos com peso bruto total superior ao indicado, devido às restrições ou limitações estruturais da área, via/pista, faixa ou obra de arte. Deve anteceder o sinal R-14 – “Peso bruto total máximo permitido”.\n\nA-47, Peso limitado por eixo: adverte o condutor da existência, adiante, de restrição de peso limitado por eixo do veículo. Deve anteceder o sinal R-17 – “Peso máximo permitido por eixo”.\n\nA-48, Comprimento limitado: adverte o condutor quanto ao comprimento máximo permitido do veículo ou combinação de veículos para transitar na via/pista. Deve ser utilizado sempre que as características da via não permitam o trânsito de veículos com comprimento superior ao indicado, devido às restrições ou limitações geométricas da via/pista, em geral curvas verticais ou horizontais acentuadas. A medida indicada não deve apresentar casa decimal. Deve anteceder o sinal R-18 – “Comprimento máximo permitido”.\n\nEsses sinais podem vir acompanhados de sinalização de indicação e podem ser utilizados como pré-sinalização, acompanhados de mensagens complementares, tais como: Saída a m, Saída, Última Saída a m, Última Saída, Última Saída, Desvio."
+      },
+      "explicacao": "**Função do grupo:** **alertar** sobre **restrições de circulação** para veículos com **dimensões e/ou peso acima dos limites**. Cada placa de advertência **ANTECEDE** a **regulamentação correspondente** (Aula 23):\n\n**A-37, altura limitada → antecede o R-15.** Medida com **UMA casa decimal**. Pode estar associado a **dispositivos detectores de altura**.\n\n**A-38, largura limitada → antecede o R-16.** **UMA casa decimal.**\n\n**A-46, peso bruto total limitado → antecede o R-14**, por **limitação estrutural** (inclusive **obra de arte**).\n\n**A-47, peso limitado por eixo → antecede o R-17.**\n\n**A-48, comprimento limitado → antecede o R-18.** **NENHUMA casa decimal** (sem decimal). Usa-se por **limitações geométricas**, em geral **curvas verticais ou horizontais acentuadas**.\n\n**Pré-sinalização:** podem trazer mensagens **“Saída a m”, “Saída”, “Última saída”, “Última saída a m”, “Desvio”** e vir com **sinalização de indicação**.\n\n**Pegadinha clássica:** **altura e largura: uma casa decimal; comprimento: sem casa decimal.** (No **R-15 e R-16** da regulamentação, também **uma casa decimal**.)",
+      "resumo": [
+        "A-37 altura limitada antecede o R-15; A-38 largura limitada antecede o R-16; A-46 PBT limitado antecede o R-14; A-47 peso por eixo antecede o R-17; A-48 comprimento limitado antecede o R-18.",
+        "Altura e largura: medida com apenas uma casa decimal; comprimento (A-48): sem casa decimal.",
+        "A-46 e A-47 decorrem de limitações estruturais (inclusive obra de arte); A-48, de limitações geométricas (curvas acentuadas).",
+        "Podem usar pré-sinalização com mensagens como “Saída a m”, “Última saída” e “Desvio”.",
+        "A-37 pode estar associado a dispositivos detectores de altura."
+      ],
+      "macete": "A-37 ALTURA→R-15 · A-38 LARGURA→R-16 · A-46 PBT→R-14 · A-47 EIXO→R-17 · A-48 COMPRIMENTO→R-18. Casas decimais: altura e largura UMA; comprimento NENHUMA.",
+      "pegadinhas": [
+        "Dizer que o A-48 apresenta uma casa decimal (a medida do comprimento não deve apresentar casa decimal).",
+        "Dizer que o A-37 antecede o R-16 (A-37 altura → R-15; A-38 largura → R-16).",
+        "Trocar A-46 e A-47 (A-46 PBT; A-47 peso por eixo).",
+        "Dizer que o A-48 decorre de limitação estrutural da ponte (decorre de limitação geométrica, em geral curvas acentuadas).",
+        "Dizer que a advertência dispensa a regulamentação (ela antecede o sinal de regulamentação correspondente)."
+      ],
+      "questoes": [
+        {
+          "id": "a24-q107",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O sinal A-37 adverte restrição de altura máxima do veículo, com ou sem carga, e deve anteceder o sinal R-15.",
+          "gabarito": "C",
+          "comentario": "Certo. O A-37 (Altura limitada) adverte restrição de altura máxima do veículo, com ou sem carga, e deve anteceder o R-15 (Altura máxima permitida) (MBST Vol. II, A-37).",
+          "dispositivo": "MBST Vol. II (Anexo II da Res. CONTRAN 973/2022), A-37"
+        },
+        {
+          "id": "a24-q108",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "No sinal A-37, a medida indicada deve apresentar apenas uma casa decimal.",
+          "gabarito": "C",
+          "comentario": "Certo. No A-37, a medida indicada deve apresentar apenas uma casa decimal (MBST Vol. II, A-37). A mesma regra vale para o A-38 (largura limitada). O A-48 (comprimento) não leva casa decimal.",
+          "dispositivo": "MBST Vol. II (Anexo II da Res. CONTRAN 973/2022), A-37"
+        },
+        {
+          "id": "a24-q109",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O sinal A-38 adverte restrição de largura máxima do veículo e deve anteceder o sinal R-14.",
+          "gabarito": "E",
+          "comentario": "O A-38 antecede o R-16 (Largura máxima permitida). O R-14 é de peso bruto total.",
+          "dispositivo": "MBST Vol. II (Anexo II da Res. CONTRAN 973/2022), A-38"
+        },
+        {
+          "id": "a24-q110",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O sinal A-46 adverte restrição de peso bruto total máximo do veículo e deve anteceder o sinal R-14.",
+          "gabarito": "C",
+          "comentario": "Certo. O A-46 (Peso bruto total limitado) adverte restrição de peso bruto total máximo do veículo e deve anteceder o R-14 (Peso bruto total máximo permitido) (MBST Vol. II, A-46).",
+          "dispositivo": "MBST Vol. II (Anexo II da Res. CONTRAN 973/2022), A-46"
+        },
+        {
+          "id": "a24-q111",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O sinal A-47 adverte restrição de peso limitado por eixo e deve anteceder o sinal R-17.",
+          "gabarito": "C",
+          "comentario": "Certo. O A-47 (Peso limitado por eixo) adverte restrição de peso limitado por eixo do veículo e deve anteceder o R-17 (Peso máximo permitido por eixo) (MBST Vol. II, A-47).",
+          "dispositivo": "MBST Vol. II (Anexo II da Res. CONTRAN 973/2022), A-47"
+        },
+        {
+          "id": "a24-q112",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "No sinal A-48 (Comprimento limitado), a medida indicada deve apresentar uma casa decimal.",
+          "gabarito": "E",
+          "comentario": "Errado. No A-48 (Comprimento limitado), a medida indicada não deve apresentar casa decimal (MBST Vol. II, A-48). Altura (A-37) e largura (A-38) levam uma casa decimal; o comprimento é número inteiro.",
+          "dispositivo": "MBST Vol. II (Anexo II da Res. CONTRAN 973/2022), A-48"
+        },
+        {
+          "id": "a24-q113",
+          "tipo": "me",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O sinal A-48 (Comprimento limitado) é utilizado, em geral, por causa de:",
+          "opcoes": [
+            "limitações estruturais de obras de arte.",
+            "altura insuficiente de passarelas.",
+            "curvas verticais ou horizontais acentuadas.",
+            "ponte móvel.",
+            "presença de animais na pista."
+          ],
+          "gabarito": "C",
+          "comentario": "Limitações geométricas da via, em geral curvas verticais ou horizontais acentuadas.",
+          "dispositivo": "MBST Vol. II (Anexo II da Res. CONTRAN 973/2022), A-48"
+        },
+        {
+          "id": "a24-q114",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O sinal A-46 é utilizado quando as características da via não permitem o trânsito de veículos com peso bruto total superior ao indicado, devido a restrições ou limitações estruturais, inclusive de obra de arte.",
+          "gabarito": "C",
+          "comentario": "Certo. O A-46 é usado quando as características da via não permitem o trânsito de veículos com peso bruto total superior ao indicado, devido a restrições ou limitações estruturais da área, via, faixa ou obra de arte (MBST Vol. II, A-46).",
+          "dispositivo": "MBST Vol. II (Anexo II da Res. CONTRAN 973/2022), A-46"
+        },
+        {
+          "id": "a24-q115",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Os sinais desse grupo podem ser utilizados como pré-sinalização, com mensagens complementares como “Última saída” e “Desvio”.",
+          "gabarito": "C",
+          "comentario": "Certo. Os sinais do grupo de restrições de dimensões e peso (A-37, A-38, A-46, A-47 e A-48) podem ser usados como pré-sinalização, acompanhados de mensagens complementares como “Saída a m”, “Última saída” e “Desvio” (MBST Vol. II, item 4.12).",
+          "dispositivo": "MBST Vol. II (Anexo II da Res. CONTRAN 973/2022), 4.12"
+        },
+        {
+          "id": "a24-q116",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O sinal A-37 pode estar associado a dispositivos detectores de altura.",
+          "gabarito": "C",
+          "comentario": "Certo. O A-37 (Altura limitada) pode estar associado a dispositivos detectores de altura (MBST Vol. II, A-37).",
+          "dispositivo": "MBST Vol. II (Anexo II da Res. CONTRAN 973/2022), A-37"
+        },
+        {
+          "id": "a24-q117",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "A advertência de restrição de dimensões e peso dispensa o uso do sinal de regulamentação correspondente, pois adverte e proíbe ao mesmo tempo.",
+          "gabarito": "E",
+          "comentario": "Cada sinal de advertência antecede o sinal de regulamentação correspondente (R-14 a R-18); advertir e regulamentar são funções diferentes.",
+          "dispositivo": "MBST Vol. II (Anexo II da Res. CONTRAN 973/2022), 4.12"
+        },
+        {
+          "id": "a24-q118",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O sinal A-37 antecede o sinal R-16 (Largura máxima permitida), e o A-38, o sinal R-15 (Altura máxima permitida).",
+          "gabarito": "E",
+          "comentario": "A-37 (altura) antecede o R-15; A-38 (largura) antecede o R-16.",
+          "dispositivo": "MBST Vol. II (Anexo II da Res. CONTRAN 973/2022), A-37 e A-38"
+        },
+        {
+          "id": "a24-q119",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O sinal A-47 (Peso limitado por eixo) deve anteceder o sinal R-14.",
+          "gabarito": "E",
+          "comentario": "O A-47 antecede o R-17 (Peso máximo permitido por eixo). O R-14 é antecedido pelo A-46.",
+          "dispositivo": "MBST Vol. II (Anexo II da Res. CONTRAN 973/2022), A-47"
+        }
+      ],
+      "figuras": [
+        {
+          "src": "/conteudo/legislacao-transito/img/mbst2/indice_p08.webp",
+          "legenda": "Índice dos sinais de advertência do manual (página 8 do PDF): A-37, A-38, A-46, A-47 e A-48, as restrições de dimensões e peso.",
+          "alt": "Índice dos sinais de advertência do manual (página 8 do PDF): A-37, A-38, A-46, A-47 e A-48, as restrições de dimensões e peso."
+        }
+      ]
+    }
+  ]
+}

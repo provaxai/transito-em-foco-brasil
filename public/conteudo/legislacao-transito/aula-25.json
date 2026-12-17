@@ -1,0 +1,1717 @@
+{
+  "id": "aula-25",
+  "numero": 25,
+  "titulo": "Sinalização horizontal: Resolução 973/2022 e MBST Vol. IV",
+  "resumoAula": "O Volume IV do Manual de Sinalização: as marcas no pavimento. Cores e poder de regulamentação das linhas, linhas de divisão de fluxos (opostos e de mesmo sentido), bordo, faixas exclusivas e reversíveis, marcas transversais (retenção, faixa de pedestres, dê a preferência), canalização, delimitação de parada e estacionamento, setas, símbolos e legendas.",
+  "edital": "A sinalização de trânsito consta do edital PRF/Cebraspe nº 1/2021 pela Resolução CONTRAN nº 160/2004, revogada pela Resolução CONTRAN nº 973/2022, que adotou o Manual Brasileiro de Sinalização de Trânsito (MBST). Texto lido: Volume IV do MBST (Sinalização Horizontal, Anexo IV da Res. 973/2022, site do órgão máximo executivo de trânsito da União), com a tabela de cadência da LFO-2 conferida em imagem. As tabelas de espaçamento das setas, o método de cálculo das linhas de estímulo à redução de velocidade e o apêndice de diagramação de letras e números não foram detalhados; os demais volumes têm aula própria (III: Aula 40; V: Aula 26; VI: Aula 41; VII: Aula 42; VIII: Aula 43; IX: Aula 44). As figuras são páginas inteiras do manual, com as margens cortadas.",
+  "tempoEstimadoMin": 110,
+  "radar": {
+    "baseadoEm": "Volume IV do MBST (itens 1 a 8: cores, marcas longitudinais, transversais, de canalização, de delimitação e inscrições no pavimento). Todas as questões são inéditas.",
+    "peso": "Aula de peso 3. A prova cobra cor (amarelo opostos, branco mesmo sentido), poder de regulamentação (contínua proíbe, seccionada só ordena), tipo de linha (LFO-1 a LFO-4, LMS, LBO) e medidas conhecidas (1,60 m da retenção, 4,00 m da faixa de pedestres, 150 m e 80 m nas pontes).",
+    "pegadinhasClassicas": [
+      "Amarela separa fluxos opostos; branca separa fluxos de mesmo sentido, faixa de pedestres, retenção, setas e legendas.",
+      "Contínua (amarela ou branca) regulamenta a proibição; seccionada ou tracejada não regulamenta.",
+      "LFO-1 (simples contínua, via com menos de 7,00 m), LFO-3 (dupla contínua, 7,00 m ou mais e/ou volume significativo), LFO-2 (seccionada, rodovias) e LFO-4 (contínua/seccionada, curvas e pontes: 150 m antes e 80 m depois).",
+      "Largura das linhas: 0,10 m abaixo de 80 km/h; 0,15 m de 80 km/h em diante.",
+      "Retenção: 1,60 m antes da faixa de pedestres (ou 1,00 m do meio-fio, sem faixa); “Dê a preferência” é tracejada.",
+      "FTP-1 zebrada (com ou sem semáforo) e FTP-2 paralela (só semaforizada); acima de 4,00 m, FTP-1.",
+      "Área de conflito é amarela; MER é branca; LPP e MVE são amarelas.",
+      "Vaga de pessoa com deficiência: pictograma branco em quadrado azul de 1,20 m; IDS: 60 anos ou mais."
+    ]
+  },
+  "blocos": [
+    {
+      "id": "a25-b1",
+      "titulo": "Sinalização horizontal: função, base legal, cores, classificação e manutenção (MBST Vol. IV, caps. 1 a 3)",
+      "incidencia": "alta",
+      "lei": {
+        "artigo": "MBST Vol. IV (Anexo IV da Res. CONTRAN 973/2022), itens 1 a 3",
+        "texto": "A sinalização horizontal é um subsistema da sinalização viária composta de marcas, símbolos e legendas, apostos sobre o pavimento da pista de rolamento. A sinalização horizontal tem a finalidade de fornecer informações que permitam aos usuários das vias adotarem comportamentos adequados, de modo a aumentar a segurança e fluidez do trânsito, ordenar o fluxo de tráfego, canalizar e orientar os usuários da via.\n\nA sinalização horizontal é classificada segundo sua função: Ordenar e canalizar o fluxo de veículos; Orientar o fluxo de pedestres; Orientar os deslocamentos de veículos em função das condições físicas da via, tais como, geometria, topografia e obstáculos; Complementar os sinais verticais de regulamentação, advertência ou indicação, visando enfatizar a mensagem que o sinal transmite; Regulamentar os casos previstos no Código de Trânsito Brasileiro (CTB).\n\nÉ responsabilidade dos órgãos ou entidades de trânsito a implantação da sinalização horizontal, conforme estabelecido no artigo 90 do CTB. A sinalização horizontal tem poder de regulamentação em casos específicos, conforme previsto no CTB e legislação complementar. Artigos do CTB cujo desrespeito à sinalização horizontal caracteriza infração: Artigo 181, VIII (estacionar sobre faixas de pedestres, ciclofaixas e marcas de canalização); Artigo 181, XIII (ponto de embarque e desembarque de transporte coletivo); Artigo 182, VI (parar sobre faixa de pedestres e marcas de canalização); Artigo 182, VII (parar na área de cruzamento de vias); Artigo 183 (parar sobre a faixa de pedestres na mudança do sinal luminoso); Artigo 185, I (deixar de conservar o veículo na faixa a ele destinada); Artigo 193 (trânsito em ciclovias, ciclofaixas e marcas de canalização); Artigo 203, II (ultrapassar na contramão nas faixas de pedestre); Artigo 203, V (ultrapassagem pela contramão onde houver linha dupla contínua ou simples contínua amarela); Artigo 206, I (retorno em locais proibidos pela sinalização); Artigo 206, III (retorno passando por cima de faixas de pedestres); Artigo 207 (conversão em locais proibidos pela sinalização); Artigo 214, I (não dar preferência a pedestre e a veículo não motorizado que se encontre na faixa a ele destinada).\n\nA sinalização horizontal: permite o melhor aproveitamento do espaço viário disponível; aumenta a segurança em condições adversas tais como neblina, chuva e noite; contribui para a redução de acidentes; transmite mensagens aos condutores e pedestres. Limitações: reduz a durabilidade, quando sujeita a tráfego intenso; visibilidade deficiente, quando sob neblina, pavimento molhado, sujeira, ou quando houver tráfego intenso.\n\nPadrão de formas: Contínua: linhas sem interrupção, aplicadas em trecho específico de pista; Tracejada ou Seccionada: linhas interrompidas, aplicadas em cadência, utilizando espaçamentos com extensão igual ou maior que o traço; Setas, Símbolos e Legendas: informações representadas em forma de desenho ou inscritas, aplicadas no pavimento.\n\nPadrão de cores: Amarela, utilizada para: separar movimentos veiculares de fluxos opostos; regulamentar ultrapassagem e deslocamento lateral; delimitar espaços proibidos para estacionamento e/ou parada; demarcar obstáculos transversais à pista (lombada). Branca, utilizada para: separar movimentos veiculares de mesmo sentido; delimitar áreas de circulação; delimitar trechos de pistas destinados ao estacionamento regulamentado de veículos em condições especiais; regulamentar faixas de travessias de pedestres; regulamentar linha de transposição e ultrapassagem; demarcar linha de retenção e linha de “Dê a preferência”; inscrever setas, símbolos e legendas. Vermelha, utilizada para: demarcar ciclovias ou ciclofaixas; inscrever símbolo (cruz). Azul, utilizada como base para inscrever símbolo em áreas especiais de estacionamento ou de parada para embarque e desembarque para pessoas portadoras de deficiência física. Preta, utilizada para proporcionar contraste entre a marca viária/inscrição e o pavimento, não constituindo propriamente uma cor de sinalização.\n\nPara proporcionar melhor visibilidade noturna a sinalização horizontal deve ser sempre retrorrefletiva. Os materiais aplicados devem, obrigatoriamente, promover um coeficiente de atrito adequado para proporcionar segurança aos usuários, principalmente em situações críticas de superfície molhada, não sendo permitida a utilização de tintas de baixa aderência (como por exemplo a tinta preta simples) nem mesmo em sinalizações provisórias e/ou temporárias ou para cobrir sinalizações horizontais antigas.\n\nA superfície a ser sinalizada deve estar seca, livre de sujeira, óleos, graxas ou qualquer outro material que possa prejudicar a aderência da sinalização ao pavimento. Na reaplicação da sinalização deve haver total superposição entre a antiga e a nova marca/inscrição viária. Caso não seja possível, a marca/inscrição antiga deve ser definitivamente removida. A remoção da sinalização horizontal não deve ser executada por métodos que comprometam os padrões de segurança, em especial as características de macrotextura e resistência à derrapagem, com destaque para as tintas de baixa aderência (em especial o recobrimento com tinta preta).\n\nA sinalização horizontal é classificada em: Marcas Longitudinais – separam e ordenam as correntes de tráfego; Marcas Transversais – ordenam os deslocamentos frontais dos veículos e disciplinam os deslocamentos de pedestres; Marcas de Canalização – orientam os fluxos de tráfego em uma via; Marcas de Delimitação e Controle de Parada e/ou Estacionamento – delimitam e propiciam o controle das áreas onde é proibido ou regulamentado o estacionamento e/ou a parada de veículos na via; Inscrições no Pavimento – melhoram a percepção do condutor quanto as características de utilização da via."
+      },
+      "explicacao": "**O que é:** a sinalização horizontal é formada por **marcas, símbolos e legendas aplicados no pavimento**. Serve para **aumentar a segurança e a fluidez, ordenar o fluxo, canalizar e orientar** os usuários, **sem desviar a atenção do leito da via**.\n\n**Funções:** **ordenar e canalizar** veículos; **orientar pedestres**; orientar deslocamentos conforme **geometria, topografia e obstáculos**; **complementar os sinais verticais** (reforçar a mensagem); e **regulamentar os casos previstos no CTB**.\n\n**Quem implanta:** os **órgãos ou entidades de trânsito** (**art. 90 do CTB**). **Tem poder de regulamentação em casos específicos**, previstos no CTB e na legislação complementar.\n\n**Infrações ligadas à sinalização horizontal (lista do manual):** **181, VIII** (estacionar sobre faixa de pedestres, ciclofaixa e marcas de canalização); **181, XIII** (ponto de embarque de transporte coletivo); **182, VI e VII** (parar sobre faixa de pedestres e canalização; parar na área de cruzamento); **183** (parar sobre a faixa na mudança do sinal); **185, I** (faixa destinada); **193** (ciclovias, ciclofaixas e canalização); **203, II e V** (ultrapassar na contramão na faixa de pedestres; onde há linha dupla contínua ou simples contínua amarela); **206, I e III** (retorno proibido; retorno por cima da faixa de pedestres); **207** (conversão proibida); **214, I** (não dar preferência ao pedestre ou veículo não motorizado na faixa).\n\n**Formas:** **contínua** (sem interrupção); **tracejada ou seccionada** (traços com **espaçamento igual ou maior que o traço**); **setas, símbolos e legendas**.\n\n**CORES, o que mais cai:**\n\n**AMARELA:** separa **fluxos OPOSTOS**; regulamenta **ultrapassagem e deslocamento lateral**; delimita espaços **proibidos para estacionar e/ou parar**; demarca **obstáculo transversal à pista (lombada)**.\n\n**BRANCA:** separa **fluxos de MESMO sentido**; delimita **áreas de circulação**; **estacionamento regulamentado**; **faixas de pedestres**; linha de **transposição e ultrapassagem**; **linha de retenção** e linha de **“Dê a preferência”**; **setas, símbolos e legendas**.\n\n**VERMELHA:** **ciclovias e ciclofaixas**; símbolo (**cruz**). **AZUL:** **base** do símbolo de vaga para **pessoa com deficiência física**. **PRETA:** só **contraste** (não é cor de sinalização).\n\n**Material:** **sempre retrorrefletiva**; **coeficiente de atrito adequado**, **principalmente com pavimento molhado**; **proibida tinta de baixa aderência (como a preta simples)**, **inclusive em sinalização provisória** ou **para cobrir marca antiga**. **Superfície seca e limpa.** Na **reaplicação**, **total superposição** da marca nova sobre a antiga, ou **remoção definitiva** da antiga. A **remoção** (lixamento, fresagem, hidrojateamento, jateamento a seco) **não pode comprometer a segurança**.\n\n**Cinco classes:** **marcas longitudinais; marcas transversais; marcas de canalização; marcas de delimitação e controle de parada e/ou estacionamento; inscrições no pavimento.**",
+      "resumo": [
+        "Sinalização horizontal: marcas, símbolos e legendas aplicados no pavimento; implantação a cargo dos órgãos de trânsito (art. 90 do CTB).",
+        "Tem poder de regulamentação em casos específicos previstos no CTB.",
+        "Amarela: fluxos opostos, ultrapassagem e deslocamento lateral, proibição de parada e estacionamento, lombada.",
+        "Branca: fluxos de mesmo sentido, áreas de circulação, estacionamento regulamentado, faixa de pedestres, linha de retenção e Dê a preferência, setas, símbolos e legendas.",
+        "Vermelha: ciclovias e ciclofaixas e a cruz; azul: fundo do símbolo de pessoa com deficiência; preta: só contraste.",
+        "Material retrorrefletivo e com atrito adequado; proibida tinta de baixa aderência (preta simples), mesmo provisória ou para cobrir marca antiga.",
+        "Reaplicação com total superposição da marca antiga, ou remoção definitiva.",
+        "Classificação: marcas longitudinais, transversais, de canalização, de delimitação e controle de parada e/ou estacionamento, e inscrições no pavimento."
+      ],
+      "macete": "AMARELO = OPOSTOS (e proibição de parar/estacionar). BRANCO = MESMO SENTIDO (e pedestre, retenção, setas). VERMELHO = ciclovia/ciclofaixa. AZUL = vaga de PcD. PRETO = só contraste. 5 classes: Longitudinal, Transversal, Canalização, Delimitação, Inscrições.",
+      "pegadinhas": [
+        "Dizer que a linha de divisão de fluxos de mesmo sentido é amarela (é branca; amarela separa fluxos opostos).",
+        "Dizer que a faixa de pedestres é amarela (é branca).",
+        "Dizer que a cor preta é cor de sinalização (só contraste).",
+        "Dizer que é permitida a tinta preta para cobrir marca antiga, em obra provisória (é proibida, inclusive nesses casos).",
+        "Dizer que a sinalização horizontal nunca tem poder de regulamentação (tem, em casos específicos previstos no CTB).",
+        "Dizer que a linha tracejada tem espaçamento menor que o traço (é igual ou maior)."
+      ],
+      "questoes": [
+        {
+          "id": "a25-q01",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "A sinalização horizontal é um subsistema da sinalização viária composta de marcas, símbolos e legendas, apostos sobre o pavimento da pista de rolamento.",
+          "gabarito": "C",
+          "comentario": "Certo. A sinalização horizontal é um subsistema da sinalização viária composto por marcas, símbolos e legendas aplicados sobre o pavimento da pista de rolamento (MBST Vol. IV, cap. 1). Sua finalidade é dar informações que levem a comportamentos adequados, aumentando a segurança e a fluidez.",
+          "dispositivo": "MBST Vol. IV (Anexo IV da Res. CONTRAN 973/2022), cap. 1"
+        },
+        {
+          "id": "a25-q02",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "A implantação da sinalização horizontal é responsabilidade dos órgãos ou entidades de trânsito, conforme o art. 90 do CTB.",
+          "gabarito": "C",
+          "comentario": "Certo. A implantação da sinalização horizontal é responsabilidade dos órgãos ou entidades de trânsito, conforme o art. 90 do CTB (MBST Vol. IV, item 3.2).",
+          "dispositivo": "MBST Vol. IV (Anexo IV da Res. CONTRAN 973/2022), 3.2"
+        },
+        {
+          "id": "a25-q03",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "A sinalização horizontal tem poder de regulamentação em casos específicos, previstos no CTB e na legislação complementar.",
+          "gabarito": "C",
+          "comentario": "Certo. A sinalização horizontal tem poder de regulamentação em casos específicos, previstos no CTB e na legislação complementar (MBST Vol. IV, item 3.2). Nem toda marca regulamenta: por exemplo, as linhas seccionadas apenas ordenam o fluxo.",
+          "dispositivo": "MBST Vol. IV (Anexo IV da Res. CONTRAN 973/2022), 3.2"
+        },
+        {
+          "id": "a25-q04",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "A cor amarela é utilizada na sinalização horizontal para separar movimentos veiculares de fluxos opostos e para regulamentar ultrapassagem e deslocamento lateral.",
+          "gabarito": "C",
+          "comentario": "Certo. A cor amarela serve para separar movimentos veiculares de fluxos opostos, regulamentar ultrapassagem e deslocamento lateral, delimitar espaços proibidos para estacionamento e/ou parada e demarcar obstáculos transversais à pista, como a lombada (MBST Vol. IV, item 3.4.2).",
+          "dispositivo": "MBST Vol. IV (Anexo IV da Res. CONTRAN 973/2022), 3.4.2"
+        },
+        {
+          "id": "a25-q05",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "A cor branca é utilizada para separar movimentos veiculares de mesmo sentido e para regulamentar faixas de travessia de pedestres.",
+          "gabarito": "C",
+          "comentario": "Certo. A cor branca serve para separar movimentos veiculares de mesmo sentido, delimitar áreas de circulação, delimitar trechos de estacionamento regulamentado em condições especiais e regulamentar faixas de travessia de pedestres (MBST Vol. IV, item 3.4.2). Regra de bolso: amarelo separa sentidos opostos; branco, mesmo sentido.",
+          "dispositivo": "MBST Vol. IV (Anexo IV da Res. CONTRAN 973/2022), 3.4.2"
+        },
+        {
+          "id": "a25-q06",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "As faixas de travessia de pedestres são demarcadas na cor amarela.",
+          "gabarito": "E",
+          "comentario": "Errado. As faixas de travessia de pedestres são demarcadas na cor branca, e não na amarela (MBST Vol. IV, item 3.4.2). O amarelo é para separar fluxos de sentidos opostos e delimitar espaços proibidos para estacionar ou parar.",
+          "dispositivo": "MBST Vol. IV (Anexo IV da Res. CONTRAN 973/2022), 3.4.2"
+        },
+        {
+          "id": "a25-q07",
+          "tipo": "me",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Na sinalização horizontal, a cor vermelha é utilizada para:",
+          "opcoes": [
+            "separar fluxos opostos.",
+            "demarcar ciclovias ou ciclofaixas e inscrever o símbolo da cruz.",
+            "delimitar a vaga de pessoa com deficiência.",
+            "demarcar a linha de retenção.",
+            "proporcionar contraste com o pavimento de concreto."
+          ],
+          "gabarito": "B",
+          "comentario": "Vermelha: ciclovias ou ciclofaixas e cruz. O azul é a base do símbolo de PcD; a preta dá contraste; a retenção é branca.",
+          "dispositivo": "MBST Vol. IV (Anexo IV da Res. CONTRAN 973/2022), 3.4.2"
+        },
+        {
+          "id": "a25-q08",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "A cor preta é utilizada para proporcionar contraste entre a marca viária e o pavimento, não constituindo propriamente uma cor de sinalização.",
+          "gabarito": "C",
+          "comentario": "Certo. A cor preta é usada para proporcionar contraste entre a marca viária e o pavimento, e não constitui propriamente uma cor de sinalização (MBST Vol. IV, item 3.4.2). As cores de sinalização são amarela e branca, entre outras.",
+          "dispositivo": "MBST Vol. IV (Anexo IV da Res. CONTRAN 973/2022), 3.4.2"
+        },
+        {
+          "id": "a25-q09",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Nas linhas tracejadas ou seccionadas, o espaçamento entre os traços tem extensão igual ou maior que o traço.",
+          "gabarito": "C",
+          "comentario": "Certo. Nas linhas tracejadas ou seccionadas, o espaçamento entre os traços tem extensão igual ou maior que a do traço (MBST Vol. IV, item 3.4.1). As linhas contínuas, ao contrário, não têm interrupção.",
+          "dispositivo": "MBST Vol. IV (Anexo IV da Res. CONTRAN 973/2022), 3.4.1"
+        },
+        {
+          "id": "a25-q10",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Para a reaplicação da sinalização horizontal, é permitido cobrir a marca antiga com tinta preta simples, desde que a sinalização seja provisória.",
+          "gabarito": "E",
+          "comentario": "Não é permitida a utilização de tintas de baixa aderência (como a tinta preta simples), nem em sinalizações provisórias nem para cobrir sinalizações antigas.",
+          "dispositivo": "MBST Vol. IV (Anexo IV da Res. CONTRAN 973/2022), 3.6"
+        },
+        {
+          "id": "a25-q11",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Na reaplicação, deve haver total superposição entre a marca antiga e a nova; não sendo possível, a marca antiga deve ser definitivamente removida.",
+          "gabarito": "C",
+          "comentario": "Certo. Na reaplicação da sinalização horizontal, deve haver total superposição entre a marca antiga e a nova. Se não for possível, a marca antiga deve ser removida definitivamente (MBST Vol. IV, item 3.7). Isso evita marcas duplicadas e confusas.",
+          "dispositivo": "MBST Vol. IV (Anexo IV da Res. CONTRAN 973/2022), 3.7"
+        },
+        {
+          "id": "a25-q12",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "A sinalização horizontal é classificada em marcas longitudinais, marcas transversais, marcas de canalização, marcas de delimitação e controle de parada e/ou estacionamento e inscrições no pavimento.",
+          "gabarito": "C",
+          "comentario": "Certo. A sinalização horizontal é classificada em marcas longitudinais, marcas transversais, marcas de canalização, marcas de delimitação e controle de parada e/ou estacionamento e inscrições no pavimento (MBST Vol. IV, item 3.9). São cinco tipos.",
+          "dispositivo": "MBST Vol. IV (Anexo IV da Res. CONTRAN 973/2022), 3.9"
+        },
+        {
+          "id": "a25-q13",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Entre as limitações da sinalização horizontal está a visibilidade deficiente sob neblina, pavimento molhado, sujeira ou tráfego intenso.",
+          "gabarito": "C",
+          "comentario": "Certo. Entre as limitações da sinalização horizontal estão a visibilidade deficiente sob neblina, pavimento molhado, sujeira ou tráfego intenso, e a menor durabilidade quando sujeita a tráfego intenso (MBST Vol. IV, item 3.3).",
+          "dispositivo": "MBST Vol. IV (Anexo IV da Res. CONTRAN 973/2022), 3.3"
+        },
+        {
+          "id": "a25-q14",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O desrespeito à sinalização horizontal não caracteriza infração de trânsito, pois ela tem caráter apenas informativo.",
+          "gabarito": "E",
+          "comentario": "O manual lista artigos do CTB (181, 182, 183, 185, 193, 203, 206, 207, 214) cujo desrespeito à sinalização horizontal é infração.",
+          "dispositivo": "MBST Vol. IV (Anexo IV da Res. CONTRAN 973/2022), 3.2"
+        },
+        {
+          "id": "a25-q15",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "A cor azul é utilizada na sinalização horizontal para demarcar ciclovias e ciclofaixas.",
+          "gabarito": "E",
+          "comentario": "Ciclovias e ciclofaixas são demarcadas em vermelho; o azul é a base do símbolo de vaga de pessoa com deficiência física.",
+          "dispositivo": "MBST Vol. IV (Anexo IV da Res. CONTRAN 973/2022), 3.4.2"
+        },
+        {
+          "id": "a25-q16",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O manual determina que a sinalização horizontal pode ser aplicada com tinta de baixa aderência quando a obra for provisória.",
+          "gabarito": "E",
+          "comentario": "Não é permitida tinta de baixa aderência, nem em sinalização provisória.",
+          "dispositivo": "MBST Vol. IV (Anexo IV da Res. CONTRAN 973/2022), 3.6",
+          "soSimulado": true
+        },
+        {
+          "id": "a25-q17",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "A cor amarela é utilizada na sinalização horizontal para separar movimentos veiculares de mesmo sentido.",
+          "gabarito": "E",
+          "comentario": "Separar movimentos de mesmo sentido é função da cor branca; a amarela separa fluxos opostos.",
+          "dispositivo": "MBST Vol. IV (Anexo IV da Res. CONTRAN 973/2022), 3.4.2",
+          "soSimulado": true
+        },
+        {
+          "id": "a25-q107",
+          "tipo": "me",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "As marcas da sinalização horizontal que orientam os fluxos de tráfego em uma via, direcionando a circulação de veículos, e que regulamentam as áreas de pavimento não utilizáveis, são as",
+          "opcoes": [
+            "transversais.",
+            "longitudinais.",
+            "de canalização.",
+            "de divisão de fluxos.",
+            "de inscrições no pavimento."
+          ],
+          "gabarito": "C",
+          "comentario": "Passo a passo: as marcas de canalização orientam os fluxos de tráfego em uma via, direcionando a circulação de veículos, e regulamentam as áreas de pavimento não utilizáveis (como as zebras de ilhas e de cruzamentos). Resposta C. As longitudinais separam e ordenam fluxos ao longo da via; as transversais cortam a via (retenção, travessia de pedestres); as de inscrições são símbolos e legendas no pavimento.",
+          "dispositivo": "Manual Brasileiro de Sinalização de Trânsito, Vol. IV (marcas de canalização)",
+          "soSimulado": true
+        }
+      ]
+    },
+    {
+      "id": "a25-b2",
+      "titulo": "Marcas longitudinais e linhas de divisão de fluxos opostos: LFO-1, LFO-2, LFO-3, LFO-4 e visibilidade de ultrapassagem",
+      "incidencia": "alta",
+      "lei": {
+        "artigo": "MBST Vol. IV (Anexo IV da Res. CONTRAN 973/2022), item 4.1",
+        "texto": "As marcas longitudinais separam e ordenam as correntes de tráfego, definindo a parte da pista destinada à circulação de veículos, a sua divisão em faixas de mesmo sentido, a divisão de fluxos opostos, as faixas de uso exclusivo ou preferencial de espécie de veículo, as faixas reversíveis, além de estabelecer as regras de ultrapassagem e transposição. As marcas longitudinais amarelas, contínuas simples ou duplas, têm poder de regulamentação, separam os movimentos veiculares de fluxos opostos e regulamentam a proibição de ultrapassagem e os deslocamentos laterais, exceto para acesso a imóvel lindeiro. As marcas longitudinais amarelas, simples ou duplas seccionadas ou tracejadas, não têm poder de regulamentação, apenas ordenam os movimentos veiculares de sentidos opostos. As marcas longitudinais brancas contínuas são utilizadas para delimitar a pista (linha de bordo) e para separar faixas de trânsito de fluxos de mesmo sentido. Neste caso, têm poder de regulamentação de proibição de ultrapassagem e transposição. As marcas longitudinais brancas, seccionadas ou tracejadas, não têm poder de regulamentação, apenas ordenam os movimentos veiculares de mesmo sentido.\n\nTipos: Linhas de divisão de fluxos opostos (LFO); Linhas de divisão de fluxos de mesmo sentido (LMS); Linha de bordo (LBO); Linha de continuidade (LCO); Marcas longitudinais específicas.\n\nAs Linhas de Divisão de Fluxos Opostos (LFO) separam os movimentos veiculares de sentidos opostos e indicam os trechos da via em que a ultrapassagem é permitida ou proibida. Apresentam-se nas seguintes formas: Linha Simples Contínua (LFO-1); Linha Simples Seccionada (LFO-2); Linha Dupla Contínua (LFO-3); Linha Contínua / Seccionada (LFO-4); Linha Dupla Seccionada (MFR).\n\nLFO-1, linha simples contínua: divide fluxos opostos de circulação, delimitando o espaço disponível para cada sentido e regulamentando os trechos em que a ultrapassagem e os deslocamentos laterais são proibidos para os dois sentidos, exceto para acesso a imóvel lindeiro. Cor: amarela. Largura: v < 80 km/h, 0,10 m; v ≥ 80 km/h, 0,15 m. Pode ser utilizada em toda a extensão ou em trechos de via com sentido duplo de circulação e largura inferior a 7,00 m e/ou baixo volume veicular, principalmente onde haja problema de visibilidade para efetuar a ultrapassagem em pelo menos um dos sentidos. Em via urbana nas situações em que houver apenas uma faixa de trânsito por sentido. Pode ser complementada com R-7 – “Proibido Ultrapassar”.\n\nLFO-2, linha simples seccionada: divide fluxos opostos de circulação, delimitando o espaço disponível para cada sentido e indicando os trechos em que a ultrapassagem e os deslocamentos laterais são permitidos. Cor: amarela. Largura 0,10 m (v < 80) e 0,15 m (v ≥ 80). Em vias urbanas com velocidade regulamentada superior a 40 km/h; em vias urbanas em que a fluidez e a segurança do trânsito estejam comprometidas em função do volume de veículos; em rodovias, independentemente da largura, do número de faixas, da velocidade ou do volume de veículos.\n\nLFO-3, linha dupla contínua: divide fluxos opostos de circulação, regulamentando os trechos em que a ultrapassagem e os deslocamentos laterais são proibidos para os dois sentidos, exceto para acesso a imóvel lindeiro. Cor: amarela. A largura (l) das linhas e a distância (d) entre elas é de no mínimo 0,10 m e no máximo de 0,15 m. Deve ser utilizada em via de sentido duplo, com largura igual ou superior a 7,00 m e/ou volume veicular significativo, nos casos em que é necessário proibir a ultrapassagem em ambos os sentidos. Em via urbana onde houver mais de uma faixa de trânsito em pelo menos um dos sentidos. Em vias urbanas, junto às interseções com volume considerável de veículos, recomenda-se linha dupla contínua nas aproximações, numa extensão mínima de 15,00 m, contada a partir de 2,00 m do alinhamento da pista transversal ou da faixa de pedestres, ou junto à linha de retenção.\n\nLFO-4, linha contínua/seccionada: divide fluxos opostos de circulação, regulamentando os trechos em que a ultrapassagem, a transposição e deslocamento lateral são proibidos ou permitidos. Cor: amarela. Deve ser utilizada em vias de sentido duplo com traçado geométrico vertical ou horizontal irregular (curvas acentuadas) que comprometa a segurança por falta de visibilidade e nas aproximações de pontes, viadutos e túneis. Nas aproximações de pontes, viadutos e túneis, em rodovias com largura de pista superior a 7,00 m, devem ser utilizadas linhas de proibição de ultrapassagem com início 150,00 m antes da obra de arte e término 80,00 m depois, de acordo com o sentido do tráfego.\n\nDistância mínima de visibilidade de ultrapassagem (velocidade regulamentada / distância): 40 km/h, 140 m; 50, 160 m; 60, 180 m; 70, 210 m; 80, 245 m; 90, 280 m; 100, 320 m; 110, 355 m. A proibição de ultrapassagem numa rodovia deve ocorrer a partir do ponto em que se constata distância de visibilidade menor ou igual à indicada na tabela em função da velocidade regulamentada. Entre dois trechos de proibição de ultrapassagem deve haver uma distância mínima igual à distância de visibilidade da tabela, caso contrário, as linhas referentes a cada trecho devem ser unidas. Para curvas verticais, considera-se que a altura do olho do observador em relação ao pavimento é de 1,20 m.\n\nLinha dupla seccionada (MFR): é utilizada somente para marcação de faixa reversível no contra fluxo."
+      },
+      "explicacao": "**Poder de regulamentação das marcas longitudinais:**\n\n**Amarela CONTÍNUA (simples ou dupla):** **tem poder de regulamentação**: **proíbe ultrapassagem e deslocamento lateral** (exceto **acesso a imóvel lindeiro**). **Amarela SECCIONADA (simples ou dupla):** **não regulamenta**, só **ordena** os fluxos de sentidos opostos.\n\n**Branca CONTÍNUA** (separando faixas de mesmo sentido): **regulamenta a proibição de ultrapassagem e transposição**. **Branca SECCIONADA:** **não regulamenta**.\n\n**As cinco formas de LFO (linha de divisão de fluxos opostos), sempre AMARELAS:**\n\n**LFO-1, simples contínua:** **proíbe ultrapassagem e deslocamento lateral nos dois sentidos.** Largura **0,10 m (abaixo de 80 km/h)** e **0,15 m (80 km/h ou mais)**. Para **via de duplo sentido com largura menor que 7,00 m** e/ou baixo volume, ou **uma faixa por sentido em via urbana**, e em **curvas** sem visibilidade. Pode ser reforçada com o **R-7** (**Aula 23**).\n\n**LFO-2, simples seccionada:** **permite ultrapassagem e deslocamento lateral.** Usada em **vias urbanas com velocidade acima de 40 km/h**, em vias urbanas com **fluidez e segurança comprometidas** pelo volume e em **rodovias**, **independentemente de largura, faixas, velocidade ou volume**. Cadência típica **1:3 a partir de 80 km/h**, com **traço de 3 m ou 4 m e espaçamento de 9 m ou 12 m** (para velocidade menor, traço e espaço menores).\n\n**LFO-3, dupla contínua:** **proíbe ultrapassagem e deslocamento lateral nos dois sentidos.** **Largura das linhas e distância entre elas: no mínimo 0,10 m e no máximo 0,15 m.** Para **via de duplo sentido com largura igual ou maior que 7,00 m** e/ou **volume significativo**, **via urbana com mais de uma faixa em pelo menos um sentido**, curvas sem visibilidade, **faixa exclusiva de ônibus no contrafluxo**, transição de largura, pontes e acessos, frente de postos e escolas. **Aproximação de interseção urbana movimentada: extensão mínima de 15 m**, contada a partir de **2 m** do alinhamento da pista transversal, da faixa de pedestres ou da linha de retenção.\n\n**LFO-4, contínua/seccionada (uma de cada lado):** **proíbe ou permite** conforme o lado: **ultrapassagem, transposição e deslocamento lateral**. Usada em **curvas acentuadas** e **nas aproximações de pontes, viadutos e túneis**. Em **rodovias com pista de mais de 7,00 m**, a proibição começa **150 m antes** da obra de arte e termina **80 m depois**, conforme o sentido.\n\n**MFR, linha dupla seccionada:** **só para faixa reversível no contrafluxo** (próximo bloco).\n\n**Onde proibir ultrapassagem em curvas (rodovia):** **distância mínima de visibilidade de ultrapassagem**: **40 km/h → 140 m; 50 → 160; 60 → 180; 70 → 210; 80 → 245; 90 → 280; 100 → 320; 110 → 355 m.** **A proibição começa onde a visibilidade é MENOR OU IGUAL à da tabela.** **Entre dois trechos proibidos, deve haver pelo menos a distância da tabela; senão, as linhas se unem.** Nas curvas verticais, considera-se **olho do observador a 1,20 m** do pavimento.",
+      "resumo": [
+        "Amarela contínua (simples ou dupla) tem poder de regulamentação: proíbe ultrapassagem e deslocamento lateral; amarela seccionada só ordena.",
+        "Branca contínua entre faixas de mesmo sentido proíbe ultrapassagem e transposição; branca seccionada só ordena.",
+        "LFO-1: simples contínua (largura 0,10 m abaixo de 80 km/h; 0,15 m de 80 km/h em diante); via de duplo sentido com largura inferior a 7,00 m.",
+        "LFO-2: simples seccionada; ultrapassagem permitida; rodovias em geral; vias urbanas acima de 40 km/h.",
+        "LFO-3: dupla contínua; linhas e distância entre elas de 0,10 a 0,15 m; via com 7,00 m ou mais e/ou volume significativo; aproximações de interseções com mínimo de 15 m.",
+        "LFO-4: contínua/seccionada; curvas acentuadas e aproximações de pontes, viadutos e túneis (rodovias com pista acima de 7,00 m: 150 m antes e 80 m depois).",
+        "Dupla seccionada (MFR): somente faixa reversível no contrafluxo.",
+        "Visibilidade de ultrapassagem: 140 m (40 km/h) até 355 m (110 km/h); proibição quando a visibilidade for menor ou igual à da tabela; olho a 1,20 m."
+      ],
+      "macete": "Amarela CONTÍNUA = PROÍBE; SECCIONADA = só ordena. LFO-1 simples contínua (< 7 m) · LFO-2 seccionada (rodovias; >40 urbana) · LFO-3 DUPLA contínua (≥ 7 m) · LFO-4 contínua+seccionada (curvas; pontes: 150 m antes / 80 m depois). Visibilidade ultrapassagem: 40→140 … 110→355. Olho a 1,20 m.",
+      "pegadinhas": [
+        "Dizer que a linha amarela seccionada proíbe a ultrapassagem (não tem poder de regulamentação; quem proíbe é a contínua).",
+        "Dizer que a LFO-3 é para via com largura inferior a 7,00 m (a LFO-1 é para menos de 7 m; a LFO-3, para 7 m ou mais e/ou volume significativo).",
+        "Trocar 150 m e 80 m nas pontes (150 m antes da obra e 80 m depois).",
+        "Dizer que a linha amarela contínua não admite exceção (exceção: acesso a imóvel lindeiro).",
+        "Dizer que a proibição de ultrapassagem começa quando a visibilidade é maior que a da tabela (começa quando é menor ou igual).",
+        "Dizer que a LFO-2 serve para proibir ultrapassagem (permite)."
+      ],
+      "questoes": [
+        {
+          "id": "a25-q18",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "As marcas longitudinais amarelas contínuas, simples ou duplas, têm poder de regulamentação e proíbem a ultrapassagem e os deslocamentos laterais, exceto para acesso a imóvel lindeiro.",
+          "gabarito": "C",
+          "comentario": "Certo. As marcas longitudinais amarelas contínuas, simples ou duplas, têm poder de regulamentação: separam os fluxos opostos e proíbem a ultrapassagem e os deslocamentos laterais, exceto para acesso a imóvel lindeiro (MBST Vol. IV, cap. 4). As amarelas seccionadas não regulamentam, apenas ordenam.",
+          "dispositivo": "MBST Vol. IV (Anexo IV da Res. CONTRAN 973/2022), cap. 4"
+        },
+        {
+          "id": "a25-q19",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "As marcas longitudinais amarelas seccionadas ou tracejadas têm poder de regulamentação e proíbem a ultrapassagem.",
+          "gabarito": "E",
+          "comentario": "Não têm poder de regulamentação; apenas ordenam os movimentos de sentidos opostos.",
+          "dispositivo": "MBST Vol. IV (Anexo IV da Res. CONTRAN 973/2022), cap. 4"
+        },
+        {
+          "id": "a25-q20",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "As marcas longitudinais brancas contínuas que separam faixas de fluxos de mesmo sentido têm poder de regulamentação de proibição de ultrapassagem e de transposição.",
+          "gabarito": "C",
+          "comentario": "Certo. As marcas longitudinais brancas contínuas que separam faixas de fluxos de mesmo sentido têm poder de regulamentação de proibição de ultrapassagem e de transposição (MBST Vol. IV, cap. 4). As brancas seccionadas só ordenam os movimentos.",
+          "dispositivo": "MBST Vol. IV (Anexo IV da Res. CONTRAN 973/2022), cap. 4"
+        },
+        {
+          "id": "a25-q21",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "A LFO-1 é uma linha simples contínua amarela que proíbe a ultrapassagem e os deslocamentos laterais para os dois sentidos.",
+          "gabarito": "C",
+          "comentario": "Certo. A LFO-1 é a linha simples contínua amarela que divide fluxos opostos e proíbe a ultrapassagem e os deslocamentos laterais para os dois sentidos, exceto para acesso a imóvel lindeiro (MBST Vol. IV, item 4.1.1). Pode ser complementada com o R-7 (Proibido ultrapassar).",
+          "dispositivo": "MBST Vol. IV (Anexo IV da Res. CONTRAN 973/2022), 4.1.1"
+        },
+        {
+          "id": "a25-q22",
+          "tipo": "me",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "A largura da linha simples contínua de divisão de fluxos opostos (LFO-1) em via com velocidade regulamentada de 80 km/h é de:",
+          "opcoes": [
+            "0,05 m.",
+            "0,10 m.",
+            "0,15 m.",
+            "0,20 m.",
+            "0,30 m."
+          ],
+          "gabarito": "C",
+          "comentario": "Alternativa C. A largura da LFO-1 é de 0,10 m para velocidade menor que 80 km/h e de 0,15 m para velocidade igual ou superior a 80 km/h (MBST Vol. IV, item 4.1.1). Em via de 80 km/h, portanto, 0,15 m.",
+          "dispositivo": "MBST Vol. IV (Anexo IV da Res. CONTRAN 973/2022), 4.1.1"
+        },
+        {
+          "id": "a25-q23",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "A LFO-2 (linha simples seccionada) indica os trechos em que a ultrapassagem e os deslocamentos laterais são permitidos.",
+          "gabarito": "C",
+          "comentario": "Certo. A LFO-2 (linha simples seccionada) divide fluxos opostos e indica os trechos em que a ultrapassagem e os deslocamentos laterais são permitidos (MBST Vol. IV, item 4.1.2). A LFO-1, contínua, é a que proíbe.",
+          "dispositivo": "MBST Vol. IV (Anexo IV da Res. CONTRAN 973/2022), 4.1.2"
+        },
+        {
+          "id": "a25-q24",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "A LFO-2 pode ser utilizada em rodovias, independentemente da largura, do número de faixas, da velocidade ou do volume de veículos.",
+          "gabarito": "C",
+          "comentario": "Certo. A LFO-2 pode ser usada em rodovias, independentemente da largura, do número de faixas, da velocidade ou do volume de veículos. Em vias urbanas, vale para velocidade regulamentada superior a 40 km/h ou quando a fluidez e a segurança estejam comprometidas pelo volume (MBST Vol. IV, item 4.1.2).",
+          "dispositivo": "MBST Vol. IV (Anexo IV da Res. CONTRAN 973/2022), 4.1.2"
+        },
+        {
+          "id": "a25-q25",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "A LFO-3 (linha dupla contínua) deve ser utilizada em via de sentido duplo com largura inferior a 7,00 m, em substituição à LFO-1.",
+          "gabarito": "E",
+          "comentario": "A LFO-3 é para largura igual ou superior a 7,00 m e/ou volume significativo. A LFO-1 é para largura inferior a 7,00 m e/ou baixo volume.",
+          "dispositivo": "MBST Vol. IV (Anexo IV da Res. CONTRAN 973/2022), 4.1.3"
+        },
+        {
+          "id": "a25-q26",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Na LFO-3, a largura das linhas e a distância entre elas são de no mínimo 0,08 m e no máximo 0,15 m.",
+          "gabarito": "E",
+          "comentario": "Errado. O item trocou “0,10 m” por “0,08 m”; o correto é “0,10 m”. (MBST Vol. IV (Anexo IV da Res. CONTRAN 973/2022), 4.1.3).",
+          "dispositivo": "MBST Vol. IV (Anexo IV da Res. CONTRAN 973/2022), 4.1.3"
+        },
+        {
+          "id": "a25-q27",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Em vias urbanas, junto às interseções com volume considerável, recomenda-se linha dupla contínua nas aproximações, com extensão mínima de 30,00 m, contada a partir de 2,00 m do alinhamento da pista transversal.",
+          "gabarito": "E",
+          "comentario": "Errado. O item trocou “15,00 m” por “30,00 m”; o correto é “15,00 m”. (MBST Vol. IV (Anexo IV da Res. CONTRAN 973/2022), 4.1.3).",
+          "dispositivo": "MBST Vol. IV (Anexo IV da Res. CONTRAN 973/2022), 4.1.3"
+        },
+        {
+          "id": "a25-q28",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "A LFO-4 (linha contínua/seccionada) regulamenta trechos em que a ultrapassagem, a transposição e o deslocamento lateral são proibidos ou permitidos, conforme o lado.",
+          "gabarito": "C",
+          "comentario": "Certo. A LFO-4 (linha contínua/seccionada) regulamenta trechos em que a ultrapassagem, a transposição e o deslocamento lateral são proibidos ou permitidos, conforme o lado (MBST Vol. IV, item 4.1.4). O lado da linha contínua é o que proíbe, e o do trecho seccionado, o que permite.",
+          "dispositivo": "MBST Vol. IV (Anexo IV da Res. CONTRAN 973/2022), 4.1.4"
+        },
+        {
+          "id": "a25-q29",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Nas aproximações de pontes, viadutos e túneis em rodovias com pista superior a 7,00 m, a linha de proibição de ultrapassagem tem início 80 m antes da obra de arte e término 150 m depois.",
+          "gabarito": "E",
+          "comentario": "Início 150,00 m antes e término 80,00 m depois, conforme o sentido do tráfego.",
+          "dispositivo": "MBST Vol. IV (Anexo IV da Res. CONTRAN 973/2022), 4.1.4"
+        },
+        {
+          "id": "a25-q30",
+          "tipo": "me",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "A distância mínima de visibilidade de ultrapassagem para velocidade regulamentada de 80 km/h é de:",
+          "opcoes": [
+            "180 m.",
+            "210 m.",
+            "245 m.",
+            "280 m.",
+            "320 m."
+          ],
+          "gabarito": "C",
+          "comentario": "Tabela 1: 40→140; 50→160; 60→180; 70→210; 80→245; 90→280; 100→320; 110→355.",
+          "dispositivo": "MBST Vol. IV (Anexo IV da Res. CONTRAN 973/2022), 4.1.5"
+        },
+        {
+          "id": "a25-q31",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "A proibição de ultrapassagem numa rodovia deve ocorrer a partir do ponto em que se constata distância de visibilidade maior que a indicada na tabela em função da velocidade regulamentada.",
+          "gabarito": "E",
+          "comentario": "Deve ocorrer quando a distância de visibilidade é menor ou igual à da tabela.",
+          "dispositivo": "MBST Vol. IV (Anexo IV da Res. CONTRAN 973/2022), 4.1.5"
+        },
+        {
+          "id": "a25-q32",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Entre dois trechos de proibição de ultrapassagem deve haver distância mínima igual à distância de visibilidade da tabela; caso contrário, as linhas dos dois trechos devem ser unidas.",
+          "gabarito": "C",
+          "comentario": "Certo. Entre dois trechos de proibição de ultrapassagem deve haver distância mínima igual à distância de visibilidade da tabela. Se não houver, as linhas dos dois trechos devem ser unidas (MBST Vol. IV, item 4.1.5). Assim, não se cria um pequeno trecho permitido sem visibilidade para ultrapassar.",
+          "dispositivo": "MBST Vol. IV (Anexo IV da Res. CONTRAN 973/2022), 4.1.5"
+        },
+        {
+          "id": "a25-q33",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "A linha dupla seccionada é utilizada somente para a marcação de faixa reversível no contrafluxo.",
+          "gabarito": "C",
+          "comentario": "Certo. A linha dupla seccionada (MFR) é usada somente para marcar faixa reversível no contrafluxo (MBST Vol. IV, item 4.1). Não serve para separar fluxos opostos comuns.",
+          "dispositivo": "MBST Vol. IV (Anexo IV da Res. CONTRAN 973/2022), 4.1",
+          "soSimulado": true
+        },
+        {
+          "id": "a25-q34",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "A linha simples seccionada (LFO-2) proíbe a ultrapassagem e os deslocamentos laterais nos dois sentidos.",
+          "gabarito": "E",
+          "comentario": "A LFO-2 indica os trechos em que a ultrapassagem e os deslocamentos laterais são permitidos.",
+          "dispositivo": "MBST Vol. IV (Anexo IV da Res. CONTRAN 973/2022), 4.1.2",
+          "soSimulado": true
+        },
+        {
+          "id": "a25-q35",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "A LFO-1 (linha simples contínua) é utilizada em via de sentido duplo com largura igual ou superior a 7,00 m e volume veicular significativo.",
+          "gabarito": "E",
+          "comentario": "A LFO-1 é para largura inferior a 7,00 m e/ou baixo volume. A LFO-3 é a de 7,00 m ou mais e/ou volume significativo.",
+          "dispositivo": "MBST Vol. IV (Anexo IV da Res. CONTRAN 973/2022), 4.1.1 e 4.1.3",
+          "soSimulado": true
+        }
+      ],
+      "figuras": [
+        {
+          "src": "/conteudo/legislacao-transito/img/mbst4/pag_016.webp",
+          "legenda": "Página 13 do manual: LFO-2, linha simples seccionada, e o quadro de traço e espaçamento por velocidade.",
+          "alt": "Página 13 do manual: LFO-2, linha simples seccionada, e o quadro de traço e espaçamento por velocidade."
+        },
+        {
+          "src": "/conteudo/legislacao-transito/img/mbst4/pag_021.webp",
+          "legenda": "Página 18 do manual: LFO-4 e a linha de proibição de ultrapassagem nas aproximações de pontes, viadutos e túneis.",
+          "alt": "Página 18 do manual: LFO-4 e a linha de proibição de ultrapassagem nas aproximações de pontes, viadutos e túneis."
+        }
+      ]
+    },
+    {
+      "id": "a25-b3",
+      "titulo": "Linhas de mesmo sentido (LMS), de bordo (LBO), de continuidade (LCO) e marcas longitudinais específicas (MFE, MFP, MFR, MCI)",
+      "incidencia": "media",
+      "lei": {
+        "artigo": "MBST Vol. IV (Anexo IV da Res. CONTRAN 973/2022), itens 4.2 a 4.5",
+        "texto": "LMS-1, linha simples contínua: ordena fluxos de mesmo sentido, delimitando o espaço disponível para cada faixa de trânsito e regulamentando as situações em que são proibidas a ultrapassagem e a transposição de faixa de trânsito, por comprometer a segurança viária. Cor: branca. Largura: v < 80 km/h, 0,10 m; v ≥ 80 km/h, 0,15 m. Nas situações em que a linha contínua é utilizada para separação de faixas destinadas a veículo específico, sejam elas exclusivas ou segregadas, a largura pode variar de 0,20 a 0,30 m.\n\nA LMS-1 deve ser utilizada nos seguintes casos: aproximação de interseções semaforizadas, com comprimento mínimo de 15,00 m e máximo de 30,00 m, contado a partir da linha de retenção; interseções ou locais com faixa específica para movimento de conversão ou de retorno, com comprimento de 30,00 m; aproximação de ilhas, obstáculos, estruturas de pontes ou viadutos, separação de fluxos; pontes estreitas, ao longo de toda a ponte, sendo o trecho anterior e posterior a ela de no mínimo 15,00 m; curvas acentuadas (vertical e/ou horizontal), quando a ultrapassagem e a transposição da faixa comprometam a segurança.\n\nLMS-2, linha simples seccionada: ordena fluxos de mesmo sentido de circulação, indicando os trechos em que a ultrapassagem e a transposição são permitidas. Cor: branca. Larguras de faixa recomendadas: adjacente à guia, mínima 3,00 m e desejável 3,50 m; não adjacente à guia, mínima 2,70 m e desejável 3,50 m; em rodovias e vias de trânsito rápido, mínima 3,00 m e desejável 3,50 m. Em condições especiais, admite-se larguras variando entre 2,50 m e 4,00 m.\n\nLBO, linha de bordo: delimita, através de linha contínua, a parte da pista destinada ao deslocamento dos veículos, estabelecendo seus limites laterais. Cor: branca. Largura: v < 80 km/h, 0,10 m; v ≥ 80 km/h, 0,15 m. É recomendada: quando o acostamento não for pavimentado; quando o acostamento for pavimentado e de cor semelhante à superfície de rolamento; antes e ao longo de curvas mais acentuadas; na transição da largura da pista; em locais onde existam obstáculos próximos à pista; em locais com condições climáticas adversas à visibilidade; em vias sem guia; em vias com iluminação insuficiente; em rodovias e vias de trânsito rápido; nos trechos urbanos com significativo fluxo de pedestres. Recomenda-se a colocação de 0,10 m a 0,20 m dos limites laterais da pista de rolamento. Quando existir barreira física, a linha de bordo deve distar no mínimo 0,30 m de seu limite em vias urbanas e 0,50 m em vias rurais.\n\nLCO, linha de continuidade: dá continuidade visual às marcações longitudinais principalmente quando há quebra no alinhamento em trechos longos ou em curvas. Cor: branca ou amarela. Deve manter a largura da linha que a antecede. Cadência 1:1; traço e espaçamento de 1,00 m para v ≤ 60 km/h e de 2,00 m para v > 60 km/h. Também é utilizada para dar continuidade à linha de divisão de fluxos no mesmo sentido, quando há supressão ou acréscimo de faixas de rolamento.\n\nMarcas longitudinais específicas: marcação de faixa exclusiva (MFE); marcação de faixa preferencial (MFP); marcação de faixa reversível no contra fluxo (MFR); marcação de ciclofaixa ao longo da via (MCI).\n\nMFE: delimita a faixa de uso exclusivo para determinada espécie e/ou categoria de veículo. Cor: amarela para faixas exclusivas no contra fluxo; branca para faixas exclusivas no fluxo. A marcação de faixa exclusiva no fluxo é constituída por uma linha contínua, com largura que varia entre 0,20 m e 0,30 m. A marcação de faixa exclusiva no contra fluxo é constituída por duas linhas paralelas contínuas com largura e espaçamento entre elas variando entre 0,10 m e 0,15 m. Deve ser contínua em toda a extensão, exceto nos trechos onde for permitida a entrada ou saída da faixa, ou onde houver interseção ou movimento de conversão, onde deve ser utilizada linha de continuidade.\n\nMFP: delimita na pista a faixa de mesmo sentido, de uso preferencial, para determinada espécie e/ou categoria de veículo. Cor: branca. Linha contínua com largura de, no mínimo, 0,20 m e, no máximo, 0,30 m.\n\nMFR: delimita a faixa que pode ter seu sentido de circulação invertido temporariamente, em função da demanda do fluxo de veículos. Cor: amarela. É demarcada por duas linhas seccionadas paralelas, de largura 0,10 m ou 0,15 m, com igual espaçamento entre elas. Pode ser utilizada onde há predominância do volume de tráfego de um sentido em relação ao outro, em determinados períodos. As linhas devem ser colocadas somente nos limites externos da(s) faixa(s) sujeita(s) à reversão de sentido.\n\nMCI: delimita a parte da pista de rolamento destinada à circulação exclusiva de bicicletas, denominada ciclofaixa. Cor: branca, nos bordos da ciclofaixa; vermelha, para contraste. Linha contínua com largura de, no mínimo, 0,20 m e, no máximo, 0,30 m. Recomenda-se para a ciclofaixa de sentido único a largura mínima de 1,50 m, e para ciclofaixa de sentido duplo a largura de 2,50 m, sendo recomendada sua colocação na lateral da pista."
+      },
+      "explicacao": "**LMS, linhas de divisão de fluxos de MESMO sentido (BRANCAS):**\n\n**LMS-1, simples CONTÍNUA:** **proíbe ultrapassagem e transposição de faixa.** Largura **0,10 m (abaixo de 80 km/h)** e **0,15 m (80 km/h ou mais)**; **0,20 a 0,30 m** quando separa **faixas de veículo específico (exclusivas ou segregadas)**. Usada na **aproximação de interseções semaforizadas** (**15 a 30 m a partir da linha de retenção**), em **faixa específica para conversão ou retorno** (**30 m**), na aproximação de **ilhas e obstáculos**, em **pontes estreitas** (**toda a ponte, mais no mínimo 15 m antes e depois**) e em **curvas acentuadas**.\n\n**LMS-2, simples SECCIONADA:** **permite ultrapassagem e transposição.** **Largura da faixa de trânsito:** adjacente à guia **mínima 3,00 m, desejável 3,50 m**; não adjacente à guia **mínima 2,70 m, desejável 3,50 m**; rodovias e vias de trânsito rápido **mínima 3,00 m, desejável 3,50 m**; em condições especiais, **2,50 a 4,00 m**.\n\n**LBO, linha de BORDO (branca, contínua):** delimita **a parte da pista para os veículos**. **Largura 0,10 m (abaixo de 80 km/h) e 0,15 m (80 ou mais).** **Recomendada:** acostamento **não pavimentado** ou pavimentado **de cor semelhante**; antes e ao longo de **curvas acentuadas**; **transição de largura**; **obstáculos** próximos; **chuva e neblina frequentes**; **vias sem guia** ou **mal iluminadas**; **rodovias e vias de trânsito rápido**; trechos urbanos com **muitos pedestres**. **Fica de 0,10 a 0,20 m** dos limites laterais da pista; com **barreira física**, no mínimo **0,30 m (urbana) ou 0,50 m (rural)** dela.\n\n**LCO, linha de CONTINUIDADE (branca ou amarela):** dá **continuidade visual** quando há **quebra de alinhamento**, em trechos longos ou curvas, e quando faixas são **suprimidas ou acrescidas**. **Mantém a largura da linha anterior.** **Cadência 1:1**: **traço e espaço de 1,00 m até 60 km/h** e **2,00 m acima de 60 km/h**.\n\n**Marcas longitudinais específicas:**\n\n**MFE, faixa EXCLUSIVA:** **branca no fluxo** (**uma linha contínua de 0,20 a 0,30 m**); **amarela no contrafluxo** (**duas linhas paralelas contínuas** de **0,10 a 0,15 m**, com espaço igual). Contínua em toda a extensão, **exceto onde a entrada ou saída é permitida ou em interseções** (usa-se a **LCO**).\n\n**MFP, faixa PREFERENCIAL:** **branca**, **linha contínua de 0,20 a 0,30 m**; faixa **de mesmo sentido** de uso **preferencial**.\n\n**MFR, faixa REVERSÍVEL no contrafluxo:** **amarela**, **duas linhas seccionadas paralelas** (**0,10 m ou 0,15 m**), só **nos limites externos** das faixas sujeitas à reversão; usada onde **predomina o volume de um sentido** em certos períodos.\n\n**MCI, CICLOFAIXA ao longo da via:** **branca nos bordos**, **vermelha para contraste**; **linha contínua de 0,20 a 0,30 m**; largura recomendada **mínima de 1,50 m (sentido único)** e **2,50 m (sentido duplo)**, **na lateral da pista**.",
+      "resumo": [
+        "LMS-1: branca, simples contínua, proíbe ultrapassagem e transposição; aproximação de semáforo 15 a 30 m da linha de retenção; pontes estreitas.",
+        "LMS-2: branca, simples seccionada, permite ultrapassagem e transposição; faixa mínima de 3,00 m (2,70 m não adjacente à guia), desejável 3,50 m.",
+        "LBO: branca, contínua, delimita a pista; 0,10 a 0,20 m do limite lateral; com barreira física, 0,30 m (urbana) ou 0,50 m (rural).",
+        "LCO: branca ou amarela; cadência 1:1; traço e espaço de 1,00 m (até 60 km/h) e 2,00 m (acima de 60 km/h).",
+        "MFE: branca no fluxo (uma linha de 0,20 a 0,30 m); amarela no contrafluxo (duas linhas de 0,10 a 0,15 m).",
+        "MFP: branca, contínua, 0,20 a 0,30 m, de mesmo sentido.",
+        "MFR: amarela, duas linhas seccionadas, somente nos limites externos das faixas reversíveis.",
+        "MCI: ciclofaixa, bordos brancos, vermelha para contraste; largura recomendada 1,50 m (um sentido) e 2,50 m (dois sentidos)."
+      ],
+      "macete": "MESMO sentido = BRANCA: LMS-1 contínua (proíbe), LMS-2 seccionada (permite). Bordo = branca contínua. LCO = 1:1 (1 m até 60; 2 m acima). Exclusiva: BRANCA no fluxo / AMARELA no contrafluxo (2 linhas). Reversível = amarela seccionada dupla. Ciclofaixa: 1,50 m / 2,50 m.",
+      "pegadinhas": [
+        "Dizer que a LMS-1 é amarela (as linhas de mesmo sentido são brancas).",
+        "Dizer que a faixa exclusiva no contrafluxo é branca (é amarela, com duas linhas contínuas).",
+        "Dizer que a LCO tem cadência 1:3 (é 1:1).",
+        "Dizer que a linha de bordo é seccionada (é contínua).",
+        "Dizer que a MFR é marcada pelas linhas internas (somente nos limites externos das faixas reversíveis).",
+        "Dizer que a ciclofaixa de sentido duplo tem largura recomendada de 1,50 m (é 2,50 m; 1,50 m é de sentido único)."
+      ],
+      "questoes": [
+        {
+          "id": "a25-q36",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "A LMS-1 é uma linha branca, simples e contínua, que regulamenta a proibição de ultrapassagem e de transposição de faixa entre fluxos de mesmo sentido.",
+          "gabarito": "C",
+          "comentario": "Certo. A LMS-1 é uma linha simples contínua branca que ordena fluxos de mesmo sentido e regulamenta as situações em que são proibidas a ultrapassagem e a transposição de faixa (MBST Vol. IV, item 4.2.1). Largura de 0,10 m (v < 80 km/h) ou 0,15 m (v ≥ 80 km/h).",
+          "dispositivo": "MBST Vol. IV (Anexo IV da Res. CONTRAN 973/2022), 4.2.1"
+        },
+        {
+          "id": "a25-q37",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Na aproximação de interseções semaforizadas, a LMS-1 deve ter comprimento mínimo de 60,00 m e máximo de 30,00 m, contados a partir da linha de retenção.",
+          "gabarito": "E",
+          "comentario": "Errado. O item trocou “15,00 m” por “60,00 m”; o correto é “15,00 m”. (MBST Vol. IV (Anexo IV da Res. CONTRAN 973/2022), 4.2.1).",
+          "dispositivo": "MBST Vol. IV (Anexo IV da Res. CONTRAN 973/2022), 4.2.1"
+        },
+        {
+          "id": "a25-q38",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Nas pontes estreitas, a LMS-1 deve se estender ao longo de toda a ponte, e o trecho anterior e posterior a ela deve ter no mínimo 60,00 m.",
+          "gabarito": "E",
+          "comentario": "Errado. O item trocou “15,00 m” por “60,00 m”; o correto é “15,00 m”. (MBST Vol. IV (Anexo IV da Res. CONTRAN 973/2022), 4.2.1).",
+          "dispositivo": "MBST Vol. IV (Anexo IV da Res. CONTRAN 973/2022), 4.2.1"
+        },
+        {
+          "id": "a25-q39",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "A LMS-2 é uma linha branca seccionada que indica os trechos em que a ultrapassagem e a transposição são permitidas.",
+          "gabarito": "C",
+          "comentario": "Certo. A LMS-2 é uma linha simples seccionada branca que ordena fluxos de mesmo sentido e indica os trechos em que a ultrapassagem e a transposição são permitidas (MBST Vol. IV, item 4.2.2).",
+          "dispositivo": "MBST Vol. IV (Anexo IV da Res. CONTRAN 973/2022), 4.2.2"
+        },
+        {
+          "id": "a25-q40",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "As linhas de divisão de fluxos de mesmo sentido são amarelas, e as de fluxos opostos são brancas.",
+          "gabarito": "E",
+          "comentario": "É o contrário: mesmo sentido é branca; fluxos opostos é amarela.",
+          "dispositivo": "MBST Vol. IV (Anexo IV da Res. CONTRAN 973/2022), 3.4.2"
+        },
+        {
+          "id": "a25-q41",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "A linha de bordo (LBO) é uma linha branca contínua que delimita a parte da pista destinada ao deslocamento dos veículos.",
+          "gabarito": "C",
+          "comentario": "Certo. A linha de bordo (LBO) é uma linha branca contínua que delimita a parte da pista destinada ao deslocamento dos veículos, fixando seus limites laterais (MBST Vol. IV, item 4.3).",
+          "dispositivo": "MBST Vol. IV (Anexo IV da Res. CONTRAN 973/2022), 4.3"
+        },
+        {
+          "id": "a25-q42",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "A LBO é recomendada, entre outros casos, em rodovias e vias de trânsito rápido, em vias sem guia e quando o acostamento não for pavimentado.",
+          "gabarito": "C",
+          "comentario": "Certo. A LBO é recomendada, entre outros casos, quando o acostamento não for pavimentado, antes e ao longo de curvas mais acentuadas, em vias sem guia, com iluminação insuficiente e em rodovias e vias de trânsito rápido (MBST Vol. IV, item 4.3).",
+          "dispositivo": "MBST Vol. IV (Anexo IV da Res. CONTRAN 973/2022), 4.3"
+        },
+        {
+          "id": "a25-q43",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Quando existir barreira física, a linha de bordo deve distar no mínimo 0,45 m dela em vias urbanas e 0,50 m em vias rurais.",
+          "gabarito": "E",
+          "comentario": "Errado. O item trocou “0,30 m” por “0,45 m”; o correto é “0,30 m”. (MBST Vol. IV (Anexo IV da Res. CONTRAN 973/2022), 4.3).",
+          "dispositivo": "MBST Vol. IV (Anexo IV da Res. CONTRAN 973/2022), 4.3"
+        },
+        {
+          "id": "a25-q44",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "A linha de continuidade (LCO) tem cadência 1:3, com traço de 3,00 m e espaçamento de 9,00 m.",
+          "gabarito": "E",
+          "comentario": "A cadência é 1:1, com traço e espaçamento de 1,00 m (v ≤ 60 km/h) ou 2,00 m (v > 60 km/h).",
+          "dispositivo": "MBST Vol. IV (Anexo IV da Res. CONTRAN 973/2022), 4.4"
+        },
+        {
+          "id": "a25-q45",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "A LCO pode ser branca ou amarela e deve manter a largura da linha que a antecede.",
+          "gabarito": "C",
+          "comentario": "Certo. A linha de continuidade (LCO) pode ser branca ou amarela e deve manter a largura da linha que a antecede (MBST Vol. IV, item 4.4). Sua função é dar continuidade visual às marcações em trechos longos ou em curvas.",
+          "dispositivo": "MBST Vol. IV (Anexo IV da Res. CONTRAN 973/2022), 4.4"
+        },
+        {
+          "id": "a25-q46",
+          "tipo": "me",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "A marcação de faixa exclusiva no contrafluxo (MFE) é feita com:",
+          "opcoes": [
+            "uma linha branca contínua de 0,20 a 0,30 m.",
+            "duas linhas paralelas amarelas contínuas, com largura e espaçamento de 0,10 a 0,15 m.",
+            "duas linhas seccionadas amarelas.",
+            "uma linha branca seccionada.",
+            "uma linha vermelha contínua."
+          ],
+          "gabarito": "B",
+          "comentario": "Contrafluxo: amarela, duas linhas contínuas. No fluxo: branca, uma linha contínua de 0,20 a 0,30 m.",
+          "dispositivo": "MBST Vol. IV (Anexo IV da Res. CONTRAN 973/2022), 4.5.1"
+        },
+        {
+          "id": "a25-q47",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "A marcação de faixa reversível (MFR) é feita com duas linhas amarelas seccionadas paralelas, colocadas somente nos limites externos da(s) faixa(s) sujeita(s) à reversão.",
+          "gabarito": "C",
+          "comentario": "Certo. A marcação de faixa reversível no contrafluxo (MFR) é feita com duas linhas amarelas seccionadas paralelas, colocadas somente nos limites externos das faixas sujeitas à reversão (MBST Vol. IV, item 4.5.3).",
+          "dispositivo": "MBST Vol. IV (Anexo IV da Res. CONTRAN 973/2022), 4.5.3"
+        },
+        {
+          "id": "a25-q48",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "A marcação de faixa preferencial (MFP) é amarela e constituída por duas linhas contínuas.",
+          "gabarito": "E",
+          "comentario": "A MFP é branca, constituída por uma linha contínua de 0,20 a 0,30 m.",
+          "dispositivo": "MBST Vol. IV (Anexo IV da Res. CONTRAN 973/2022), 4.5.2"
+        },
+        {
+          "id": "a25-q49",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Para a ciclofaixa de sentido duplo, recomenda-se largura de 3,75 m, e para a de sentido único, largura mínima de 1,50 m.",
+          "gabarito": "E",
+          "comentario": "Errado. O item trocou “2,50 m” por “3,75 m”; o correto é “2,50 m”. (MBST Vol. IV (Anexo IV da Res. CONTRAN 973/2022), 4.5.4).",
+          "dispositivo": "MBST Vol. IV (Anexo IV da Res. CONTRAN 973/2022), 4.5.4"
+        },
+        {
+          "id": "a25-q50",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "A linha de bordo (LBO) é seccionada e deve ser colocada exatamente sobre o limite da pista de rolamento.",
+          "gabarito": "E",
+          "comentario": "A LBO é contínua e é recomendada de 0,10 m a 0,20 m dos limites laterais da pista.",
+          "dispositivo": "MBST Vol. IV (Anexo IV da Res. CONTRAN 973/2022), 4.3"
+        },
+        {
+          "id": "a25-q51",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "A LMS-2 é amarela e proíbe a ultrapassagem e a transposição de faixa.",
+          "gabarito": "E",
+          "comentario": "A LMS-2 é branca, seccionada, e indica os trechos em que ultrapassagem e transposição são permitidas.",
+          "dispositivo": "MBST Vol. IV (Anexo IV da Res. CONTRAN 973/2022), 4.2.2",
+          "soSimulado": true
+        },
+        {
+          "id": "a25-q52",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Na marcação de ciclofaixa ao longo da via (MCI), a linha é amarela e a largura recomendada da ciclofaixa de sentido único é de 2,50 m.",
+          "gabarito": "E",
+          "comentario": "Os bordos são brancos (com vermelho para contraste); a largura mínima recomendada de sentido único é 1,50 m, e a de sentido duplo, 2,50 m.",
+          "dispositivo": "MBST Vol. IV (Anexo IV da Res. CONTRAN 973/2022), 4.5.4",
+          "soSimulado": true
+        },
+        {
+          "id": "a25-q106",
+          "tipo": "me",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "As linhas de divisão de fluxos veiculares no mesmo sentido e as linhas de divisão de fluxos veiculares em sentidos opostos devem ser pintadas, respectivamente, nas cores",
+          "opcoes": [
+            "amarela e branca.",
+            "amarela e amarela.",
+            "amarela e vermelha.",
+            "branca e branca.",
+            "branca e amarela."
+          ],
+          "gabarito": "E",
+          "comentario": "Passo a passo: na sinalização horizontal, as cores seguem a função. As linhas que dividem fluxos de sentidos OPOSTOS são amarelas; as que dividem fluxos do MESMO sentido são brancas. A pergunta pede a ordem \"mesmo sentido, sentidos opostos\": branca e amarela, alternativa E. Macete: amarela separa quem se cruza de frente; branca separa quem vai para o mesmo lado.",
+          "dispositivo": "Manual Brasileiro de Sinalização de Trânsito, Vol. IV (sinalização horizontal)",
+          "soSimulado": true
+        }
+      ],
+      "figuras": [
+        {
+          "src": "/conteudo/legislacao-transito/img/mbst4/pag_025.webp",
+          "legenda": "Página 22 do manual: LMS-1, linha simples contínua de mesmo sentido, e a largura da linha por velocidade.",
+          "alt": "Página 22 do manual: LMS-1, linha simples contínua de mesmo sentido, e a largura da linha por velocidade."
+        },
+        {
+          "src": "/conteudo/legislacao-transito/img/mbst4/pag_029.webp",
+          "legenda": "Página 26 do manual: LBO, linha de bordo, e a largura da linha por velocidade.",
+          "alt": "Página 26 do manual: LBO, linha de bordo, e a largura da linha por velocidade."
+        },
+        {
+          "src": "/conteudo/legislacao-transito/img/mbst4/pag_031.webp",
+          "legenda": "Página 28 do manual: LCO, linha de continuidade, nas interseções.",
+          "alt": "Página 28 do manual: LCO, linha de continuidade, nas interseções."
+        }
+      ]
+    },
+    {
+      "id": "a25-b4",
+      "titulo": "Marcas transversais: LRE, LRV, LDP, FTP, MCC, MAC, MAE e MCF",
+      "incidencia": "alta",
+      "lei": {
+        "artigo": "MBST Vol. IV (Anexo IV da Res. CONTRAN 973/2022), item 5",
+        "texto": "As marcas transversais ordenam os deslocamentos frontais dos veículos e os harmonizam com os deslocamentos de outros veículos e dos pedestres, assim como informam os condutores sobre a necessidade de reduzir a velocidade e indicam travessia de pedestres e posições de parada. Tipos: Linha de Retenção (LRE); Linhas de Estímulo à Redução de Velocidade (LRV); Linha de “Dê a preferência” (LDP); Faixa de Travessia de Pedestres (FTP); Marcação de Cruzamentos Rodocicloviários (MCC); Marcação de Área de Conflito (MAC); Marcação de Área de Cruzamento com Faixa Exclusiva (MAE); Marcação de Cruzamento Rodoferroviário (MCF).\n\nLRE, linha de retenção: indica ao condutor o local limite em que deve parar o veículo. Cor: branca. Largura mínima de 0,30 m e máxima de 0,60 m. Deve ser utilizada: em todas as aproximações de interseções semaforizadas; em cruzamento rodocicloviário; em cruzamento rodoferroviário; junto a faixa de travessia de pedestres; em locais onde houver necessidade por questões de segurança. Quando existir faixa para travessia de pedestres, a LRE deve ser locada a uma distância mínima de 1,60 m do início desta. Quando não existir faixa para travessia de pedestres, a LRE deve ser locada a uma distância mínima de 1,00 m do prolongamento do meio fio da pista de rolamento transversal.\n\nLRV, linhas de estímulo à redução de velocidade: conjunto de linhas paralelas que, pelo efeito visual, induz o condutor a reduzir a velocidade do veículo. Cor: branca. Pode ser utilizada antes de curvas acentuadas, declives acentuados, cruzamentos rodoferroviários, ondulações transversais, ou onde estudos de engenharia indiquem a necessidade. Não é recomendável generalizar o seu uso, preservando assim sua eficácia.\n\nLDP, linha de “Dê a preferência”: indica ao condutor o local limite em que deve parar o veículo, quando necessário, em local sinalizado com o sinal R-2 “Dê a preferência”. Cor: branca. Largura mínima de 0,20 m e máxima de 0,40 m. Deve ter medidas de traço e espaçamento iguais, com dimensões recomendadas de 0,50 m. Deve ser locada a uma distância mínima de 1,60 m do alinhamento do meio fio da pista transversal.\n\nFTP, faixa de travessia de pedestres: delimita a área destinada à travessia de pedestres e regulamenta a prioridade de passagem dos mesmos em relação aos veículos, nos casos previstos pelo CTB. Compreende dois tipos: Zebrada (FTP-1) e Paralela (FTP-2). Cor: branca. FTP-1: a largura das linhas varia de 0,30 m a 0,40 m e a distância entre elas de 0,30 m a 0,80 m; a extensão mínima das linhas é de 3,00 m, sendo recomendada 4,00 m. FTP-2: a largura das linhas varia de 0,40 m a 0,60 m; a distância mínima entre as linhas é de 3,00 m, sendo recomendada 4,00 m. A FTP deve ocupar toda a largura da pista. A FTP-1 deve ser utilizada em locais, semaforizados ou não, onde o volume de pedestres é significativo nas proximidades de escolas ou polos geradores de viagens, em meio de quadra ou onde estudos de engenharia indicarem sua necessidade. A FTP-2 pode ser utilizada somente em interseções semaforizadas. Nos casos em que o volume de pedestres indique a necessidade de uma faixa de travessia com largura superior a 4,00 m, esta deve ser FTP-1. Em interseções, deve ser demarcada no mínimo a 1,00 m do alinhamento da pista transversal.\n\nMCC, marcação de cruzamento rodocicloviário: indica ao condutor de veículo a existência de um cruzamento em nível, entre a pista de rolamento e uma ciclovia ou ciclofaixa. Cor: branca. É composta de duas linhas paralelas constituídas por paralelogramos, de base e altura variando entre 0,40 m e 0,60 m. Deve ser utilizada em todos os cruzamentos rodocicloviários.\n\nMAC, marcação de área de conflito: indica aos condutores a área da pista em que não devem parar os veículos, prejudicando a circulação. Cor: amarela. É utilizada para reforçar a proibição de parada ou estacionamento de veículos na área da interseção que prejudica a circulação.\n\nMAE, marcação de área de cruzamento com faixa exclusiva: indica ao condutor a existência de faixa(s) exclusiva(s) na via que ele vai adentrar ou cruzar. Cor: amarela, para faixas exclusivas no contra fluxo; branca, para faixas exclusivas no fluxo. Os quadrados devem ter no mínimo 1,00 m de lado. Deve ser utilizada para alertar o motorista da existência de faixa(s) exclusiva(s) no contra fluxo de veículos automotores na via que vai adentrar ou cruzar em todas as aproximações não semaforizadas.\n\nMCF, marcação de cruzamento rodoferroviário: indica ao condutor a aproximação de um cruzamento em nível com uma ferrovia e o local de parada do veículo. Cor: branca. Constitui-se de: linha de retenção, com duas linhas de largura de 0,30 m a 0,60 m, cada uma e igual espaçamento entre elas; e retângulo de advertência, que é a área contida entre as linhas longitudinais e duas linhas transversais ao eixo da pista, espaçadas de 15,00 m entre si, onde deve estar inscrito o símbolo “Cruz de Santo André”. A linha de retenção deve ser colocada a uma distância de no mínimo 3,00 m do trilho externo mais próximo e paralela a este. Deve existir um retângulo de advertência para cada faixa de trânsito, o qual precede a linha de retenção a uma distância que pode variar entre 15,00 m e 150,00 m. No trecho entre o primeiro sinal de advertência e a linha de retenção devem ser implantadas as marcas longitudinais correspondentes à proibição de transposição de faixa e ultrapassagem."
+      },
+      "explicacao": "**Marcas transversais:** **ordenam os deslocamentos frontais**, harmonizam com pedestres e outros veículos, **informam sobre redução de velocidade** e **indicam travessia de pedestres e posições de parada**. São oito: **LRE, LRV, LDP, FTP, MCC, MAC, MAE e MCF**.\n\n**LRE, linha de RETENÇÃO (branca, contínua):** **local limite onde o veículo deve parar.** **Largura 0,30 a 0,60 m.** Usa-se **em toda aproximação de interseção semaforizada**, em **cruzamento rodocicloviário**, em **cruzamento rodoferroviário** e **junto à faixa de pedestres**. **Com faixa de pedestres: no mínimo 1,60 m antes dela.** **Sem faixa: no mínimo 1,00 m do prolongamento do meio-fio** da pista transversal. (É a linha que acompanha o **R-1**, da **Aula 23**.)\n\n**LRV, linhas de estímulo à REDUÇÃO DE VELOCIDADE (brancas, paralelas):** **efeito visual** que induz a reduzir. Usadas **antes de curvas acentuadas, declives acentuados, cruzamentos rodoferroviários e ondulações transversais**. **Não generalizar o uso**, para **preservar a eficácia**.\n\n**LDP, linha de “DÊ A PREFERÊNCIA” (branca, TRACEJADA):** **local limite em que deve parar, quando necessário**, com o **R-2**. **Largura 0,20 a 0,40 m**; **traço e espaço iguais, de 0,50 m recomendados**; **mínimo de 1,60 m** do alinhamento do meio-fio da transversal.\n\n**FTP, faixa de TRAVESSIA DE PEDESTRES (branca):** **delimita a travessia e regulamenta a prioridade do pedestre** nos casos previstos no CTB (**art. 214, I**: **não dar preferência ao pedestre na faixa**). **Ocupa toda a largura da pista.**\n\n**FTP-1, ZEBRADA:** linhas de **0,30 a 0,40 m**, distância entre elas **0,30 a 0,80 m**, extensão **mínima de 3,00 m (recomendada 4,00 m)**; usada **com ou sem semáforo**, onde há **muitos pedestres** (escolas, polos geradores, meio de quadra). **FTP-2, PARALELA:** linhas de **0,40 a 0,60 m**, distância mínima entre elas **3,00 m (recomendada 4,00 m)**; **somente em interseções semaforizadas.** **Se a largura necessária passa de 4,00 m, tem de ser FTP-1.** Em interseções, **no mínimo 1,00 m** do alinhamento da pista transversal.\n\n**MCC, cruzamento RODOCICLOVIÁRIO (branca):** **duas linhas de paralelogramos** (**0,40 a 0,60 m**), seguindo os **bordos da ciclovia ou ciclofaixa**; **em todos os cruzamentos** rodocicloviários.\n\n**MAC, ÁREA DE CONFLITO (AMARELA):** área da interseção onde **não se deve parar** (reforça a proibição de **parar ou estacionar** na área de cruzamento: **art. 182, VII**).\n\n**MAE, cruzamento com FAIXA EXCLUSIVA:** **quadrados de no mínimo 1,00 m de lado**; **amarela** para faixa exclusiva **no contrafluxo**, **branca** no fluxo; obrigatória para alertar **faixa exclusiva no contrafluxo** em **todas as aproximações não semaforizadas**.\n\n**MCF, cruzamento RODOFERROVIÁRIO (branca):** **linha de retenção** (**duas linhas de 0,30 a 0,60 m**) a **no mínimo 3,00 m do trilho externo mais próximo**, e **retângulo de advertência** com **15,00 m entre as linhas transversais**, com a **Cruz de Santo André**; **um retângulo por faixa**, **15 a 150 m antes** da linha de retenção; entre o **primeiro sinal de advertência** e a retenção, **marcas de proibição de transposição e ultrapassagem**. (**A-39, A-40 e A-41**: **Aula 24**.)",
+      "resumo": [
+        "Transversais: LRE, LRV, LDP, FTP, MCC, MAC, MAE e MCF.",
+        "LRE: branca, 0,30 a 0,60 m; com faixa de pedestres, mínimo de 1,60 m antes dela; sem faixa, mínimo de 1,00 m do prolongamento do meio-fio.",
+        "LRV: linhas paralelas que induzem a reduzir velocidade (curvas, declives, passagem de nível, ondulações); não generalizar o uso.",
+        "LDP: branca tracejada (traço e espaço de 0,50 m recomendados), com o R-2; largura 0,20 a 0,40 m; mínimo de 1,60 m do meio-fio.",
+        "FTP-1 zebrada (com ou sem semáforo; extensão mínima de 3,00 m, recomendada de 4,00 m); FTP-2 paralela (só em interseção semaforizada); largura necessária acima de 4,00 m exige FTP-1.",
+        "MCC: paralelogramos de 0,40 a 0,60 m em todo cruzamento rodocicloviário.",
+        "MAC: amarela; área em que não se deve parar. MAE: quadrados de pelo menos 1,00 m; amarela no contrafluxo, branca no fluxo.",
+        "MCF: linha de retenção a no mínimo 3,00 m do trilho externo e retângulo de advertência (15,00 m) com a Cruz de Santo André."
+      ],
+      "macete": "Retenção: 1,60 m da faixa (ou 1,00 m do meio-fio, sem faixa). Dê a preferência: TRACEJADA, 1,60 m do meio-fio. Zebrada: com ou sem semáforo; Paralela: SÓ semaforizada; > 4,00 m = zebrada. Área de conflito = AMARELA. Trilho: retenção ≥ 3,00 m; retângulo 15 m.",
+      "pegadinhas": [
+        "Dizer que a linha de “Dê a preferência” é contínua (é tracejada, com traço e espaço iguais).",
+        "Dizer que a FTP-2 (paralela) pode ser usada em qualquer local (somente em interseções semaforizadas).",
+        "Dizer que a marcação de área de conflito (MAC) é branca (é amarela).",
+        "Dizer que a linha de retenção fica a 1,00 m da faixa de pedestres (com faixa: no mínimo 1,60 m; 1,00 m é do meio-fio quando não há faixa).",
+        "Dizer que as linhas de estímulo à redução de velocidade devem ser usadas em todas as vias (não é recomendável generalizar o uso).",
+        "Dizer que a faixa exclusiva no fluxo é marcada em amarela na MAE (branca no fluxo; amarela no contrafluxo)."
+      ],
+      "questoes": [
+        {
+          "id": "a25-q53",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "A linha de retenção (LRE) indica ao condutor o local limite em que deve parar o veículo e é executada na cor branca.",
+          "gabarito": "C",
+          "comentario": "Certo. A linha de retenção (LRE) indica ao condutor o local limite em que deve parar o veículo, e é branca, com largura mínima de 0,30 m e máxima de 0,60 m (MBST Vol. IV, item 5.1).",
+          "dispositivo": "MBST Vol. IV (Anexo IV da Res. CONTRAN 973/2022), 5.1"
+        },
+        {
+          "id": "a25-q54",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "A LRE deve ser utilizada em todas as aproximações de interseções semaforizadas e junto à faixa de travessia de pedestres.",
+          "gabarito": "C",
+          "comentario": "Certo. A LRE deve ser usada em todas as aproximações de interseções semaforizadas, em cruzamento rodocicloviário, em cruzamento rodoferroviário, junto à faixa de travessia de pedestres e onde houver necessidade por segurança (MBST Vol. IV, item 5.1).",
+          "dispositivo": "MBST Vol. IV (Anexo IV da Res. CONTRAN 973/2022), 5.1"
+        },
+        {
+          "id": "a25-q55",
+          "tipo": "me",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Quando existir faixa de travessia de pedestres, a linha de retenção deve ser locada a uma distância mínima do início da faixa de:",
+          "opcoes": [
+            "0,60 m.",
+            "1,00 m.",
+            "1,60 m.",
+            "2,00 m.",
+            "3,00 m."
+          ],
+          "gabarito": "C",
+          "comentario": "Mínimo de 1,60 m. Sem faixa de pedestres, a LRE fica a no mínimo 1,00 m do prolongamento do meio-fio da pista transversal.",
+          "dispositivo": "MBST Vol. IV (Anexo IV da Res. CONTRAN 973/2022), 5.1"
+        },
+        {
+          "id": "a25-q56",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "As linhas de estímulo à redução de velocidade (LRV) devem ser generalizadas em todas as vias, para aumentar sua eficácia.",
+          "gabarito": "E",
+          "comentario": "Não é recomendável generalizar o uso, para preservar a eficácia.",
+          "dispositivo": "MBST Vol. IV (Anexo IV da Res. CONTRAN 973/2022), 5.2"
+        },
+        {
+          "id": "a25-q57",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "A LRV pode ser utilizada antes de curvas acentuadas, declives acentuados, cruzamentos rodoferroviários e ondulações transversais.",
+          "gabarito": "C",
+          "comentario": "Certo. As linhas de estímulo à redução de velocidade (LRV) podem ser usadas antes de curvas acentuadas, declives acentuados, cruzamentos rodoferroviários e ondulações transversais, ou onde estudos de engenharia indiquem a necessidade (MBST Vol. IV, item 5.2). Não se recomenda generalizar o uso, para preservar a eficácia.",
+          "dispositivo": "MBST Vol. IV (Anexo IV da Res. CONTRAN 973/2022), 5.2"
+        },
+        {
+          "id": "a25-q58",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "A linha de “Dê a preferência” (LDP) é tracejada, com traço e espaçamento iguais, de dimensão recomendada de 0,75 m, e deve ser utilizada em local sinalizado com o R-2.",
+          "gabarito": "E",
+          "comentario": "Errado. O item trocou “0,50 m” por “0,75 m”; o correto é “0,50 m”. (MBST Vol. IV (Anexo IV da Res. CONTRAN 973/2022), 5.3).",
+          "dispositivo": "MBST Vol. IV (Anexo IV da Res. CONTRAN 973/2022), 5.3"
+        },
+        {
+          "id": "a25-q59",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "A faixa de travessia de pedestres delimita a área destinada à travessia e regulamenta a prioridade de passagem dos pedestres em relação aos veículos, nos casos previstos pelo CTB.",
+          "gabarito": "C",
+          "comentario": "Certo. A faixa de travessia de pedestres (FTP) delimita a área destinada à travessia e regulamenta a prioridade de passagem dos pedestres em relação aos veículos, nos casos previstos pelo CTB (MBST Vol. IV, item 5.4). Há dois tipos: zebrada (FTP-1) e paralela (FTP-2).",
+          "dispositivo": "MBST Vol. IV (Anexo IV da Res. CONTRAN 973/2022), 5.4"
+        },
+        {
+          "id": "a25-q60",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "A FTP-2 (faixa paralela) pode ser utilizada em qualquer local onde haja travessia de pedestres, semaforizado ou não.",
+          "gabarito": "E",
+          "comentario": "A FTP-2 pode ser utilizada somente em interseções semaforizadas.",
+          "dispositivo": "MBST Vol. IV (Anexo IV da Res. CONTRAN 973/2022), 5.4"
+        },
+        {
+          "id": "a25-q61",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Quando o volume de pedestres indicar a necessidade de faixa de travessia com largura superior a 2,00 m, deve ser utilizada a FTP-1 (zebrada).",
+          "gabarito": "E",
+          "comentario": "Errado. O item trocou “4,00 m” por “2,00 m”; o correto é “4,00 m”. (MBST Vol. IV (Anexo IV da Res. CONTRAN 973/2022), 5.4).",
+          "dispositivo": "MBST Vol. IV (Anexo IV da Res. CONTRAN 973/2022), 5.4"
+        },
+        {
+          "id": "a25-q62",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Na FTP-1, a extensão mínima das linhas é de 2,00 m, sendo recomendada a de 4,00 m.",
+          "gabarito": "E",
+          "comentario": "Errado. O item trocou “3,00 m” por “2,00 m”; o correto é “3,00 m”. (MBST Vol. IV (Anexo IV da Res. CONTRAN 973/2022), 5.4).",
+          "dispositivo": "MBST Vol. IV (Anexo IV da Res. CONTRAN 973/2022), 5.4"
+        },
+        {
+          "id": "a25-q63",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "A marcação de cruzamento rodocicloviário (MCC) é composta de duas linhas paralelas constituídas por paralelogramos e deve ser utilizada em todos os cruzamentos rodocicloviários.",
+          "gabarito": "C",
+          "comentario": "Certo. A marcação de cruzamento rodocicloviário (MCC) é composta de duas linhas paralelas constituídas por paralelogramos e deve ser usada em todos os cruzamentos rodocicloviários (MBST Vol. IV, item 5.5). Indica ao condutor o cruzamento em nível entre a pista e uma ciclovia ou ciclofaixa.",
+          "dispositivo": "MBST Vol. IV (Anexo IV da Res. CONTRAN 973/2022), 5.5"
+        },
+        {
+          "id": "a25-q64",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "A marcação de área de conflito (MAC) é branca e indica a área onde os veículos devem parar para dar preferência.",
+          "gabarito": "E",
+          "comentario": "A MAC é amarela e indica a área da pista em que os veículos não devem parar, prejudicando a circulação.",
+          "dispositivo": "MBST Vol. IV (Anexo IV da Res. CONTRAN 973/2022), 5.6"
+        },
+        {
+          "id": "a25-q65",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Na MAE (área de cruzamento com faixa exclusiva), os quadrados devem ter no mínimo 1,00 m de lado, e a cor é amarela para faixas exclusivas no contrafluxo e branca para faixas exclusivas no fluxo.",
+          "gabarito": "C",
+          "comentario": "Certo. Na marcação de área de cruzamento com faixa exclusiva (MAE), os quadrados têm no mínimo 1,00 m de lado, e a cor é amarela para faixas exclusivas no contrafluxo e branca para as no fluxo (MBST Vol. IV, item 5.7). A mesma regra de cores vale para a MFE (marcação de faixa exclusiva).",
+          "dispositivo": "MBST Vol. IV (Anexo IV da Res. CONTRAN 973/2022), 5.7"
+        },
+        {
+          "id": "a25-q66",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Na marcação de cruzamento rodoferroviário, a linha de retenção deve ficar a no mínimo 3,00 m do trilho externo mais próximo, paralela a este.",
+          "gabarito": "C",
+          "comentario": "Certo. Na marcação de cruzamento rodoferroviário (MCF), a linha de retenção deve ficar a no mínimo 3,00 m do trilho externo mais próximo, paralela a ele (MBST Vol. IV, item 5.8).",
+          "dispositivo": "MBST Vol. IV (Anexo IV da Res. CONTRAN 973/2022), 5.8"
+        },
+        {
+          "id": "a25-q67",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "No retângulo de advertência da MCF, as duas linhas transversais são espaçadas de 15,00 m entre si, com o símbolo Cruz de Santo André inscrito.",
+          "gabarito": "C",
+          "comentario": "Certo. No retângulo de advertência da MCF, as duas linhas transversais são espaçadas de 15,00 m entre si, com o símbolo da Cruz de Santo André inscrito (MBST Vol. IV, item 5.8).",
+          "dispositivo": "MBST Vol. IV (Anexo IV da Res. CONTRAN 973/2022), 5.8"
+        },
+        {
+          "id": "a25-q68",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Na marcação de cruzamento rodoferroviário, a linha de retenção é única, com largura de 1,00 m.",
+          "gabarito": "E",
+          "comentario": "A linha de retenção da MCF é formada por duas linhas, com largura de 0,30 m a 0,60 m cada e igual espaçamento entre elas.",
+          "dispositivo": "MBST Vol. IV (Anexo IV da Res. CONTRAN 973/2022), 5.8",
+          "soSimulado": true
+        },
+        {
+          "id": "a25-q69",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Sem faixa de travessia de pedestres, a linha de retenção deve ser locada a no mínimo 1,60 m do prolongamento do meio-fio da pista transversal.",
+          "gabarito": "E",
+          "comentario": "Sem faixa de pedestres, é no mínimo 1,00 m do prolongamento do meio-fio. A distância de 1,60 m vale em relação ao início da faixa de pedestres.",
+          "dispositivo": "MBST Vol. IV (Anexo IV da Res. CONTRAN 973/2022), 5.1",
+          "soSimulado": true
+        },
+        {
+          "id": "a25-q70",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "A linha de “Dê a preferência” (LDP) é contínua e tem largura de 0,30 m a 0,60 m, como a linha de retenção.",
+          "gabarito": "E",
+          "comentario": "A LDP é tracejada, com largura de 0,20 m a 0,40 m e traço e espaçamento iguais, recomendados de 0,50 m.",
+          "dispositivo": "MBST Vol. IV (Anexo IV da Res. CONTRAN 973/2022), 5.3",
+          "soSimulado": true
+        }
+      ],
+      "figuras": [
+        {
+          "src": "/conteudo/legislacao-transito/img/mbst4/pag_042.webp",
+          "legenda": "Página 39 do manual: LRE, linha de retenção, e sua colocação em relação à faixa de pedestres.",
+          "alt": "Página 39 do manual: LRE, linha de retenção, e sua colocação em relação à faixa de pedestres."
+        },
+        {
+          "src": "/conteudo/legislacao-transito/img/mbst4/pag_044.webp",
+          "legenda": "Página 41 do manual: LRV, linhas de estímulo à redução de velocidade, e a largura da linha por velocidade.",
+          "alt": "Página 41 do manual: LRV, linhas de estímulo à redução de velocidade, e a largura da linha por velocidade."
+        },
+        {
+          "src": "/conteudo/legislacao-transito/img/mbst4/pag_048.webp",
+          "legenda": "Página 45 do manual: LDP, linha de \"Dê a preferência\".",
+          "alt": "Página 45 do manual: LDP, linha de \"Dê a preferência\"."
+        },
+        {
+          "src": "/conteudo/legislacao-transito/img/mbst4/pag_049.webp",
+          "legenda": "Página 46 do manual: FTP, faixa de travessia de pedestres (tipo zebrada e tipo paralela).",
+          "alt": "Página 46 do manual: FTP, faixa de travessia de pedestres (tipo zebrada e tipo paralela)."
+        },
+        {
+          "src": "/conteudo/legislacao-transito/img/mbst4/pag_052.webp",
+          "legenda": "Página 49 do manual: MCC, marcação de cruzamento rodocicloviário.",
+          "alt": "Página 49 do manual: MCC, marcação de cruzamento rodocicloviário."
+        },
+        {
+          "src": "/conteudo/legislacao-transito/img/mbst4/pag_054.webp",
+          "legenda": "Página 51 do manual: MAC, marcação de área de conflito, e suas dimensões.",
+          "alt": "Página 51 do manual: MAC, marcação de área de conflito, e suas dimensões."
+        },
+        {
+          "src": "/conteudo/legislacao-transito/img/mbst4/pag_056.webp",
+          "legenda": "Página 53 do manual: MAE, marcação de área de cruzamento com faixa exclusiva.",
+          "alt": "Página 53 do manual: MAE, marcação de área de cruzamento com faixa exclusiva."
+        },
+        {
+          "src": "/conteudo/legislacao-transito/img/mbst4/pag_057.webp",
+          "legenda": "Página 54 do manual: MCF, marcação de cruzamento rodoferroviário (linha de retenção e retângulo de advertência).",
+          "alt": "Página 54 do manual: MCF, marcação de cruzamento rodoferroviário (linha de retenção e retângulo de advertência)."
+        }
+      ]
+    },
+    {
+      "id": "a25-b5",
+      "titulo": "Marcas de canalização (LCA e ZPA) e de delimitação de parada e estacionamento (LPP, MVE, MER)",
+      "incidencia": "media",
+      "lei": {
+        "artigo": "MBST Vol. IV (Anexo IV da Res. CONTRAN 973/2022), itens 6 e 7",
+        "texto": "As Marcas de Canalização são utilizadas para orientar e regulamentar os fluxos de veículos em uma via, direcionando-os de modo a propiciar maior segurança e melhor desempenho, em situações que exijam uma reorganização de seu caminhamento natural, tais como: quando houver obstáculos à circulação; interseções de vias quando varia a largura das pistas; mudanças de alinhamento; acessos; pistas de transferências e entroncamentos; interseções em rotatórias. As Marcas de Canalização são constituídas pela Linha de Canalização e pelo Zebrado de preenchimento da área de pavimento não utilizável, sendo este aplicado sempre em conjunto com a linha.\n\nLCA, linha de canalização: delimita o pavimento reservado à circulação de veículos, orientando os fluxos de tráfego por motivos de segurança e fluidez. Cor: branca, quando direciona fluxo de mesmo sentido; amarela, quando direciona fluxo de sentido oposto. Largura variando de 0,10 m a 0,30 m.\n\nZPA, zebrado de preenchimento da área de pavimento não utilizável: destaca a área interna às linhas de canalização, reforçando a ideia de área não utilizável para a circulação de veículos, além de direcionar os condutores para o correto posicionamento na via. Cor: branca, quando direciona fluxos de mesmo sentido; amarela, quando direciona fluxos de sentidos opostos. A marcação do zebrado é feita com linhas inclinadas de 45º em relação à direção dos fluxos de tráfego. Deve preencher toda a área de pavimento não utilizável, interna às linhas de canalização.\n\nAplicações do ZPA: marcação de áreas de pavimento não utilizáveis (MAN); marcação de confluências, bifurcações e entroncamentos (MCB); marcação de aproximação de obstáculos permanentes (MAO), em que a extensão é obtida por l = 0,5 x v x d, sendo o afastamento lateral do obstáculo à linha de canalização no mínimo 0,30 m e no máximo 0,60 m, e o comprimento mínimo recomendado de 30,00 m em vias urbanas e de 60,00 m para rodovias e vias expressas; marcação de transição de largura de pista (MTL); marcação de acostamento pavimentado e de canteiros centrais fictícios; marcação de interseção em rotatória (MIR), em que na mini-rotatória a área central não utilizável é delimitada por linha contínua branca na largura de 0,20 m complementada com tachões com espaçamento de 0,25 m a 0,50 m.\n\nAs Marcas de delimitação e controle de estacionamento e/ou parada delimitam e proporcionam melhor controle das áreas onde é proibido ou regulamentado o estacionamento e a parada de veículos, quando associadas à sinalização vertical de regulamentação. Nos casos previstos no CTB, essas marcas têm poder de regulamentação. Tipos: Linha de indicação de proibição de estacionamento e/ou parada (LPP); Marca delimitadora de Parada de veículos específicos (MVE); Marca delimitadora de Estacionamento regulamentado (MER).\n\nLPP: indica a extensão ao longo da pista de rolamento em que é proibido o estacionamento e/ou parada de veículos, estabelecidos pela sinalização vertical de regulamentação correspondente. Cor: amarela. Largura de no mínimo 0,10 m e no máximo 0,20 m. Deve ser aplicada na pista ao longo do limite da superfície destinada à circulação de veículos, junto à sarjeta, acompanhando seu traçado.\n\nMVE: delimita a extensão da pista destinada à operação exclusiva de parada. Deve estar associada ao sinal de regulamentação correspondente, exceto nos pontos de parada de transporte coletivo. Cor: amarela. Para automóveis, recomenda-se que a linha de fechamento se prolongue a uma distância de 2,20 m, contados a partir do meio fio e, para veículos comerciais, a distância é de 2,70 m.\n\nMER: delimita o trecho de pista no qual é permitido o estacionamento estabelecido pelas normas gerais de circulação e conduta ou pelo sinal R-6b – “Estacionamento regulamentado”. Cor: branca. Largura efetiva da vaga: mínima 2,20 m e máxima 2,70 m; largura da linha lateral: mínima 0,10 m e máxima 0,20 m. Marcação de área de estacionamento para motocicletas: largura efetiva da vaga 1,00 m e comprimento 2,20 m. A MER deve ser utilizada quando na via estiver regulamentado o estacionamento de veículos através do R-6b. Pode ser feita paralela ou inclinada em relação ao meio-fio com ângulo até 90º."
+      },
+      "explicacao": "**Canalização:** **orienta e regulamenta os fluxos** quando há **obstáculos**, **variação de largura**, **mudança de alinhamento**, **acessos**, **entroncamentos** e **rotatórias**. É feita pela **linha de canalização (LCA)** **mais** o **zebrado (ZPA)**, **sempre em conjunto**.\n\n**LCA, linha de canalização:** **branca** quando direciona fluxo **de mesmo sentido**; **amarela** quando direciona fluxo **de sentido oposto**. **Largura 0,10 a 0,30 m.**\n\n**ZPA, zebrado de preenchimento da área não utilizável:** **linhas inclinadas a 45º**; **mesma regra de cor** (**branca** mesmo sentido; **amarela** sentidos opostos); **preenche toda a área** interna às linhas de canalização. **Aplicações:** **áreas de pavimento não utilizáveis (MAN)**, **confluências, bifurcações e entroncamentos (MCB)**, **aproximação de obstáculos permanentes (MAO)**, **transição de largura (MTL)**, **acostamento pavimentado e canteiro central fictício**, **rotatórias (MIR)**.\n\n**MAO:** extensão **l = 0,5 × v × d** (v em km/h; d = distância do eixo do obstáculo à borda externa da linha de canalização); **afastamento lateral de 0,30 a 0,60 m**; **comprimento mínimo de 30 m (urbana) e 60 m (rodovias e vias expressas)**. **Mini-rotatória:** **área central delimitada por linha branca contínua de 0,20 m e tachões a cada 0,25 a 0,50 m.**\n\n**Delimitação de parada e estacionamento** (com **sinalização vertical de regulamentação**; **nos casos previstos no CTB têm poder de regulamentação**):\n\n**LPP, linha de PROIBIÇÃO de estacionamento e/ou parada (AMARELA):** largura **0,10 a 0,20 m**; **junto à sarjeta**, no limite da superfície para circulação. **Reforça R-6a e R-6c** (**Aula 23**).\n\n**MVE, parada de VEÍCULOS ESPECÍFICOS (AMARELA):** **pista destinada à operação exclusiva de parada**; **deve estar associada ao sinal de regulamentação, exceto em pontos de parada de transporte coletivo**; linha de fechamento a **2,20 m do meio-fio (automóveis)** e **2,70 m (veículos comerciais)**.\n\n**MER, ESTACIONAMENTO REGULAMENTADO (BRANCA):** **vaga de 2,20 a 2,70 m de largura**; linha lateral **0,10 a 0,20 m**; **motocicletas: vaga de 1,00 × 2,20 m**; **paralela ou inclinada até 90º**; **usada com o R-6b** (**Aula 23**).",
+      "resumo": [
+        "Canalização = linha de canalização (LCA) + zebrado (ZPA), sempre em conjunto.",
+        "LCA: branca (mesmo sentido) ou amarela (sentido oposto); largura 0,10 a 0,30 m.",
+        "ZPA: linhas inclinadas a 45º; preenche toda a área não utilizável; mesma regra de cores da LCA.",
+        "Aproximação de obstáculos: l = 0,5 × v × d; afastamento lateral de 0,30 a 0,60 m; mínimo de 30 m (urbana) e 60 m (rodovias e vias expressas).",
+        "LPP: amarela, 0,10 a 0,20 m, junto à sarjeta; indica proibição de estacionar e/ou parar.",
+        "MVE: amarela; parada exclusiva de veículos específicos; fechamento a 2,20 m (automóveis) e 2,70 m (comerciais).",
+        "MER: branca; estacionamento regulamentado (R-6b); vaga de 2,20 a 2,70 m; moto 1,00 × 2,20 m."
+      ],
+      "macete": "Canalização: LCA (linha) + ZPA (zebrado a 45º) JUNTAS. Branca = mesmo sentido; AMARELA = sentidos opostos. LPP e MVE = AMARELAS (proibição/parada); MER = BRANCA (estacionar permitido). Vaga: 2,20–2,70 m; moto 1,00 × 2,20.",
+      "pegadinhas": [
+        "Dizer que o zebrado de canalização pode ser aplicado sem a linha de canalização (é sempre em conjunto com a linha).",
+        "Dizer que a MER é amarela (é branca; amarelas são LPP e MVE).",
+        "Dizer que a LPP delimita onde o estacionamento é permitido (indica onde é proibido estacionar e/ou parar).",
+        "Dizer que o zebrado é inclinado a 90º (é inclinado a 45º).",
+        "Trocar as cores da canalização (branca: mesmo sentido; amarela: sentidos opostos).",
+        "Dizer que a vaga de motocicleta tem 2,20 m de largura (a largura efetiva é 1,00 m; o comprimento é 2,20 m)."
+      ],
+      "questoes": [
+        {
+          "id": "a25-q71",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "As marcas de canalização são constituídas pela linha de canalização e pelo zebrado de preenchimento da área de pavimento não utilizável, este aplicado sempre em conjunto com a linha.",
+          "gabarito": "C",
+          "comentario": "Certo. As marcas de canalização são constituídas pela linha de canalização (LCA) e pelo zebrado de preenchimento da área de pavimento não utilizável (ZPA), este aplicado sempre em conjunto com a linha (MBST Vol. IV, cap. 6). Servem para orientar e regulamentar os fluxos quando há obstáculos, mudanças de alinhamento ou de largura.",
+          "dispositivo": "MBST Vol. IV (Anexo IV da Res. CONTRAN 973/2022), cap. 6"
+        },
+        {
+          "id": "a25-q72",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "A linha de canalização (LCA) é branca quando direciona fluxo de mesmo sentido e amarela quando direciona fluxo de sentido oposto.",
+          "gabarito": "C",
+          "comentario": "Certo. A linha de canalização (LCA) é branca quando direciona fluxo de mesmo sentido e amarela quando direciona fluxo de sentido oposto (MBST Vol. IV, item 6.1). Largura de 0,10 m a 0,30 m.",
+          "dispositivo": "MBST Vol. IV (Anexo IV da Res. CONTRAN 973/2022), 6.1"
+        },
+        {
+          "id": "a25-q73",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "A largura da linha de canalização varia de 0,12 m a 0,30 m.",
+          "gabarito": "E",
+          "comentario": "Errado. O item trocou “0,10 m” por “0,12 m”; o correto é “0,10 m”. (MBST Vol. IV (Anexo IV da Res. CONTRAN 973/2022), 6.1).",
+          "dispositivo": "MBST Vol. IV (Anexo IV da Res. CONTRAN 973/2022), 6.1"
+        },
+        {
+          "id": "a25-q74",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O zebrado de preenchimento da área de pavimento não utilizável é marcado com linhas inclinadas de 45º em relação à direção dos fluxos de tráfego.",
+          "gabarito": "C",
+          "comentario": "Certo. O zebrado de preenchimento da área de pavimento não utilizável (ZPA) é marcado com linhas inclinadas de 45º em relação à direção dos fluxos de tráfego (MBST Vol. IV, item 6.2), preenchendo toda a área interna às linhas de canalização.",
+          "dispositivo": "MBST Vol. IV (Anexo IV da Res. CONTRAN 973/2022), 6.2"
+        },
+        {
+          "id": "a25-q75",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O zebrado de preenchimento (ZPA) pode ser aplicado isoladamente, sem a linha de canalização, em áreas de pavimento não utilizável.",
+          "gabarito": "E",
+          "comentario": "O zebrado é aplicado sempre em conjunto com a linha de canalização.",
+          "dispositivo": "MBST Vol. IV (Anexo IV da Res. CONTRAN 973/2022), cap. 6"
+        },
+        {
+          "id": "a25-q76",
+          "tipo": "me",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Na marcação de aproximação de obstáculos permanentes, o comprimento mínimo recomendado para a canalização em rodovias e vias expressas é de:",
+          "opcoes": [
+            "15,00 m.",
+            "30,00 m.",
+            "45,00 m.",
+            "60,00 m.",
+            "90,00 m."
+          ],
+          "gabarito": "D",
+          "comentario": "30,00 m em vias urbanas e 60,00 m para rodovias e vias expressas.",
+          "dispositivo": "MBST Vol. IV (Anexo IV da Res. CONTRAN 973/2022), 6.2, MAO"
+        },
+        {
+          "id": "a25-q77",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Na mini-rotatória, a área central não utilizável é delimitada por linha contínua branca de 0,24 m, complementada com tachões espaçados de 0,25 m a 0,50 m.",
+          "gabarito": "E",
+          "comentario": "Errado. O item trocou “0,20 m” por “0,24 m”; o correto é “0,20 m”. (MBST Vol. IV (Anexo IV da Res. CONTRAN 973/2022), 6.2, MIR).",
+          "dispositivo": "MBST Vol. IV (Anexo IV da Res. CONTRAN 973/2022), 6.2, MIR"
+        },
+        {
+          "id": "a25-q78",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "As marcas de delimitação e controle de estacionamento e/ou parada, nos casos previstos no CTB, têm poder de regulamentação.",
+          "gabarito": "C",
+          "comentario": "Certo. As marcas de delimitação e controle de estacionamento e/ou parada, nos casos previstos no CTB, têm poder de regulamentação (MBST Vol. IV, cap. 7). Quando associadas à sinalização vertical de regulamentação, ajudam a controlar as áreas proibidas ou regulamentadas.",
+          "dispositivo": "MBST Vol. IV (Anexo IV da Res. CONTRAN 973/2022), cap. 7"
+        },
+        {
+          "id": "a25-q79",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "A linha de indicação de proibição de estacionamento e/ou parada (LPP) é amarela, com largura de 0,08 m a 0,20 m, aplicada junto à sarjeta.",
+          "gabarito": "E",
+          "comentario": "Errado. O item trocou “0,10 m” por “0,08 m”; o correto é “0,10 m”. (MBST Vol. IV (Anexo IV da Res. CONTRAN 973/2022), 7.1).",
+          "dispositivo": "MBST Vol. IV (Anexo IV da Res. CONTRAN 973/2022), 7.1"
+        },
+        {
+          "id": "a25-q80",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "A marca delimitadora de estacionamento regulamentado (MER) é amarela e delimita o trecho em que o estacionamento é proibido.",
+          "gabarito": "E",
+          "comentario": "A MER é branca e delimita o trecho em que é permitido o estacionamento (R-6b).",
+          "dispositivo": "MBST Vol. IV (Anexo IV da Res. CONTRAN 973/2022), 7.3"
+        },
+        {
+          "id": "a25-q81",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "A marca delimitadora de parada de veículos específicos (MVE) é amarela e, para automóveis, recomenda-se linha de fechamento a 2,20 m do meio-fio.",
+          "gabarito": "C",
+          "comentario": "Certo. A marca delimitadora de parada de veículos específicos (MVE) é amarela e, para automóveis, recomenda-se que a linha de fechamento se prolongue a 2,20 m do meio-fio (MBST Vol. IV, item 7.2). Deve estar associada ao sinal de regulamentação correspondente, exceto nos pontos de parada de transporte coletivo.",
+          "dispositivo": "MBST Vol. IV (Anexo IV da Res. CONTRAN 973/2022), 7.2"
+        },
+        {
+          "id": "a25-q82",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Na marcação de estacionamento para motocicletas, a largura efetiva da vaga é de 1,00 m e o comprimento é de 2,20 m.",
+          "gabarito": "C",
+          "comentario": "Certo. Na marcação de estacionamento regulamentado (MER) para motocicletas, a largura efetiva da vaga é de 1,00 m e o comprimento é de 2,20 m (MBST Vol. IV, item 7.3).",
+          "dispositivo": "MBST Vol. IV (Anexo IV da Res. CONTRAN 973/2022), 7.3"
+        },
+        {
+          "id": "a25-q83",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "A largura efetiva da vaga de estacionamento paralelo ao meio-fio delimitada pela MER varia de 2,20 m a 2,70 m.",
+          "gabarito": "C",
+          "comentario": "Certo. A largura efetiva da vaga de estacionamento paralelo ao meio-fio, delimitada pela MER, varia de 2,20 m a 2,70 m (MBST Vol. IV, item 7.3).",
+          "dispositivo": "MBST Vol. IV (Anexo IV da Res. CONTRAN 973/2022), 7.3"
+        },
+        {
+          "id": "a25-q84",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "A MER deve ser utilizada quando na via estiver regulamentado o estacionamento através do sinal R-6b.",
+          "gabarito": "C",
+          "comentario": "Certo. A MER (marca delimitadora de estacionamento regulamentado) deve ser usada quando na via estiver regulamentado o estacionamento por meio do sinal R-6b (MBST Vol. IV, item 7.3). O R-6b é o de “Estacionamento regulamentado”.",
+          "dispositivo": "MBST Vol. IV (Anexo IV da Res. CONTRAN 973/2022), 7.3"
+        },
+        {
+          "id": "a25-q85",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "A linha de canalização é sempre branca, independentemente do sentido dos fluxos que direciona.",
+          "gabarito": "E",
+          "comentario": "É branca quando direciona fluxo de mesmo sentido e amarela quando direciona fluxo de sentido oposto.",
+          "dispositivo": "MBST Vol. IV (Anexo IV da Res. CONTRAN 973/2022), 6.1"
+        },
+        {
+          "id": "a25-q86",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "A linha de indicação de proibição de estacionamento e/ou parada (LPP) é branca e delimita os locais em que o estacionamento é permitido.",
+          "gabarito": "E",
+          "comentario": "A LPP é amarela e indica a extensão em que o estacionamento e/ou a parada são proibidos.",
+          "dispositivo": "MBST Vol. IV (Anexo IV da Res. CONTRAN 973/2022), 7.1",
+          "soSimulado": true
+        }
+      ],
+      "figuras": [
+        {
+          "src": "/conteudo/legislacao-transito/img/mbst4/pag_062.webp",
+          "legenda": "Página 59 do manual: ZPA, zebrado de preenchimento da área de pavimento não utilizável: dimensões e exemplos.",
+          "alt": "Página 59 do manual: ZPA, zebrado de preenchimento da área de pavimento não utilizável: dimensões e exemplos."
+        },
+        {
+          "src": "/conteudo/legislacao-transito/img/mbst4/pag_071.webp",
+          "legenda": "Página 68 do manual: LPP, linha de indicação de proibição de estacionamento e/ou parada.",
+          "alt": "Página 68 do manual: LPP, linha de indicação de proibição de estacionamento e/ou parada."
+        },
+        {
+          "src": "/conteudo/legislacao-transito/img/mbst4/pag_073.webp",
+          "legenda": "Página 70 do manual: LPP e MVE, marca delimitadora de parada de veículos específicos.",
+          "alt": "Página 70 do manual: LPP e MVE, marca delimitadora de parada de veículos específicos."
+        },
+        {
+          "src": "/conteudo/legislacao-transito/img/mbst4/pag_077.webp",
+          "legenda": "Página 74 do manual: MER, marca delimitadora de estacionamento regulamentado.",
+          "alt": "Página 74 do manual: MER, marca delimitadora de estacionamento regulamentado."
+        }
+      ]
+    },
+    {
+      "id": "a25-b6",
+      "titulo": "Inscrições no pavimento: setas (PEM, MOF, IMC), símbolos (SIP, SIF, SIC, SAS, DEF, IDS, SIRVE) e legendas",
+      "incidencia": "media",
+      "lei": {
+        "artigo": "MBST Vol. IV (Anexo IV da Res. CONTRAN 973/2022), item 8",
+        "texto": "As inscrições no pavimento melhoram a percepção do condutor quanto às condições de operação da via, permitindo-lhe tomar a decisão adequada, no tempo apropriado. Possuem função complementar ao restante da sinalização, orientando e, em alguns casos, advertindo certos tipos de operação ao longo da via. As inscrições no pavimento podem ser de três tipos: setas direcionais; símbolos; legendas.\n\nSetas direcionais: orientam os fluxos de tráfego na via, indicando o correto posicionamento dos veículos nas faixas de trânsito de acordo com os movimentos possíveis e recomendáveis para aquela faixa. Existem três tipos de setas: setas indicativas de posicionamento na pista para a execução de movimentos (PEM); seta indicativa de mudança obrigatória de faixa (MOF); seta indicativa de movimento em curva (IMC). Cor: branca.\n\nPEM: indica em que faixa de trânsito o veículo deve se posicionar, para efetuar o movimento desejado, de forma adequada e sem conflitos com o movimento dos demais veículos. Existem sete conformações diferentes: Siga em Frente; Vire à Esquerda; Vire à Direita; Siga em Frente ou Vire à Esquerda; Siga em Frente ou Vire à Direita; Retorne à Esquerda; Retorne à Direita. Deve existir uma seta para cada faixa de trânsito, posicionada no centro da mesma, com a conformação adequada ao movimento nela permitido. Recomenda-se implantar pelo menos duas em sequência na mesma faixa, sendo opcional a colocação de uma terceira. A seta para pedestre é posicionada intercalada com a FTP, orientando o fluxo de pedestre na travessia (somente a seta direcional “Siga em Frente”).\n\nMOF: indica a necessidade de mudança de faixa em virtude de estreitamento ou obstrução da pista. Deve ser sempre posicionada no centro da faixa a ser suprimida e colocada somente nesta faixa. A ponta da seta deve estar indicando a faixa de trânsito para qual os veículos devem se deslocar. Se as condições físicas da via assim o permitirem devem ser utilizadas no mínimo três setas em cada faixa de trânsito a ser suprimida.\n\nIMC: indica aproximação de curva acentuada ou movimentos circulares. É aplicada no centro de cada faixa para indicar a aproximação de curva acentuada. Recomenda-se implantar pelo menos duas em sequência na mesma faixa, sendo opcional a colocação de uma terceira. A IMC é colocada em mini rotatórias na pista de contorno, alertando os condutores para o sentido de circulação.\n\nSímbolos: Dê a preferência (SIP); Cruz de Santo André (SIF); Bicicleta (SIC); Serviços de saúde (SAS); Deficiente físico (DEF); Idoso (IDS); veículos elétricos (SIRVE); entre outros.\n\nSIP: utilizada como reforço ao sinal de regulamentação R-2 – “Dê a preferência”. Cor: branca. O triângulo deve ser colocado de forma que aponte contra o sentido de circulação, inscrito entre 1,50 m a 15,00 m de distância da interseção, a partir do prolongamento do meio fio da via transversal, no centro da faixa onde estiver inserido.\n\nSIF: indica a aproximação de uma interseção em nível com ferrovia. Cor: branca. O comprimento é constante e igual a 6,00 m independente da velocidade regulamentada na via. Deve estar centralizado na faixa de trânsito a que está destinado; no caso de mais de uma faixa por sentido, adota-se um símbolo por faixa.\n\nSIC: indica a existência de faixa ou pista exclusiva de ciclistas. Cor: branca. Utilizado como reforço do sinal de regulamentação R-34 – “Circulação exclusiva de bicicletas”.\n\nSAS: indica ao condutor a reserva de vagas destinada a estacionamento de veículos e/ou embarque e desembarque de passageiros e/ou pacientes. Composto por uma cruz vermelha inscrita em um círculo branco.\n\nDEF: indica vaga reservada para estacionamento e/ou parada de uso exclusivo para veículos conduzidos ou que transportem pessoas portadoras de deficiência física. Pictograma na cor branca, inserido num quadrado de fundo azul, de 1,20 m de lado.\n\nIDS: indica vaga reservada para estacionamento e/ou parada de uso exclusivo para veículos conduzidos por pessoas com 60 anos ou mais. Pictograma na cor branca, inserido num quadrado de fundo azul.\n\nSIRVE: indica vaga reservada para estacionamento de veículos elétricos, durante o período de recarga. Pictograma na cor branca, inserido num quadrado mínimo de 1,00 metro de lado. Deve estar acompanhado do sinal R-6b – Estacionamento Regulamentado.\n\nLegendas: são formadas a partir de combinações de letras e algarismos, aplicadas no pavimento da pista de rolamento, com o objetivo de advertir os condutores acerca das condições particulares de operação da via. Cor: branca. Altura de letras ou números, vias urbanas: v ≤ 80 km/h, 1,60 m; v > 80 km/h, 2,40 m. Vias rurais: v ≤ 60 km/h, 2,40 m; v > 60 km/h, 4,00 m. Quando a legenda for escrita longitudinalmente ao fluxo de tráfego a altura de letra deve ser de 0,25 m a 0,40 m. As legendas devem conter mensagens simples e curtas. A legenda “PARE” deve ser posicionada, no mínimo, a 1,60 m antes da linha de retenção, centralizada na faixa de circulação em que está inscrita. Deve ser utilizada como reforço ao sinal de regulamentação R-1 – “Parada obrigatória”."
+      },
+      "explicacao": "**Inscrições no pavimento:** **melhoram a percepção** das condições de operação da via; **função complementar**. São **três tipos: setas direcionais, símbolos e legendas.** **Cor: branca** (exceto onde indicado, como o símbolo azul de vaga e a cruz vermelha dos serviços de saúde).\n\n**SETAS, três tipos:**\n\n**PEM, posicionamento para executar movimento:** mostra **em que faixa se posicionar**. **Sete conformações:** **siga em frente; vire à esquerda; vire à direita; siga em frente ou vire à esquerda; siga em frente ou vire à direita; retorne à esquerda; retorne à direita.** **Uma seta por faixa, no centro**, **pelo menos duas em sequência** (a terceira é opcional). **Seta para pedestre:** só **“siga em frente”**, **intercalada com a faixa de pedestres**.\n\n**MOF, mudança OBRIGATÓRIA de faixa:** por **estreitamento ou obstrução da pista**; **no centro da faixa que será suprimida**, **somente nessa faixa**, com a **ponta indicando a faixa para onde ir**; **no mínimo três setas** por faixa suprimida, se a via permitir.\n\n**IMC, movimento em CURVA:** **aproximação de curva acentuada ou movimento circular**; **no centro de cada faixa**, **pelo menos duas** (terceira opcional); **também na pista de contorno de mini-rotatória**, para o **sentido de circulação**.\n\n**SÍMBOLOS:**\n\n**SIP, “Dê a preferência”:** **triângulo** que **reforça o R-2**; aponta **contra o sentido de circulação**, entre **1,50 m e 15,00 m** da interseção, no centro da faixa.\n\n**SIF, Cruz de Santo André:** aproximação de **cruzamento com ferrovia**; **comprimento fixo de 6,00 m**; **um símbolo por faixa**.\n\n**SIC, Bicicleta:** faixa ou pista **exclusiva de ciclistas**; **reforça o R-34** (**Aula 23**).\n\n**SAS, serviços de saúde:** **cruz vermelha em círculo branco**; reserva de vaga para **veículos em serviço de saúde** e **embarque e desembarque de pacientes**.\n\n**DEF, deficiente físico:** **pictograma branco em quadrado azul de 1,20 m**. **IDS, idoso:** vaga para veículos conduzidos por pessoa com **60 anos ou mais**, **pictograma branco em quadrado azul**. **SIRVE, veículos elétricos:** vaga **enquanto estiverem em recarga**; **pictograma branco em quadrado de no mínimo 1,00 m**; acompanha o **R-6b**.\n\n**LEGENDAS (brancas):** **mensagens simples e curtas.** **Altura das letras, via urbana:** **até 80 km/h → 1,60 m; acima de 80 → 2,40 m.** **Via rural:** **até 60 km/h → 2,40 m; acima de 60 → 4,00 m.** **Escrita longitudinal ao fluxo: 0,25 a 0,40 m.** **“PARE”:** **no mínimo 1,60 m antes da linha de retenção**, **centralizada na faixa**, **reforçando o R-1** (**Aula 23**).",
+      "resumo": [
+        "Inscrições no pavimento: setas, símbolos e legendas; função complementar; em geral brancas.",
+        "Setas: PEM (posicionamento; sete conformações; uma por faixa, pelo menos duas em sequência), MOF (mudança obrigatória de faixa; no centro da faixa suprimida; mínimo de três) e IMC (curva acentuada ou movimento circular).",
+        "Seta para pedestre: somente “Siga em frente”, intercalada com a faixa de pedestres.",
+        "SIP reforça o R-2 (1,50 a 15,00 m da interseção); SIF é a Cruz de Santo André (6,00 m; um por faixa); SIC reforça o R-34.",
+        "SAS: cruz vermelha em círculo branco; DEF: pictograma branco em quadrado azul de 1,20 m; IDS: 60 anos ou mais; SIRVE: veículos elétricos em recarga, com R-6b.",
+        "Legendas brancas; altura urbana 1,60 m (até 80 km/h) e 2,40 m (acima); rural 2,40 m (até 60) e 4,00 m (acima); longitudinal 0,25 a 0,40 m.",
+        "Legenda PARE: mínimo de 1,60 m antes da linha de retenção, reforçando o R-1."
+      ],
+      "macete": "Setas: PEM (posiciona, 7 formas), MOF (muda faixa, ≥ 3 setas), IMC (curva). Símbolos: SIP→R-2; SIF=cruz (6 m); SIC→R-34; DEF e IDS = azul; SAS = cruz VERMELHA; SIRVE = elétrico. Legenda urbana 1,60 / 2,40; rural 2,40 / 4,00. PARE: 1,60 m antes da retenção.",
+      "pegadinhas": [
+        "Dizer que a seta de pedestre tem várias conformações (é somente “Siga em frente”).",
+        "Dizer que a MOF é colocada na faixa para a qual os veículos devem ir (é na faixa a ser suprimida, apontando para a faixa de destino).",
+        "Dizer que o símbolo SIP reforça o R-1 (reforça o R-2; o PARE reforça o R-1).",
+        "Dizer que a legenda “PARE” fica sobre a linha de retenção (fica no mínimo 1,60 m antes dela).",
+        "Dizer que o IDS é para 65 anos ou mais (é 60 anos ou mais).",
+        "Dizer que o SIRVE é para estacionar veículos elétricos a qualquer tempo (somente durante a recarga)."
+      ],
+      "questoes": [
+        {
+          "id": "a25-q87",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "As inscrições no pavimento podem ser de três tipos: setas direcionais, símbolos e legendas.",
+          "gabarito": "C",
+          "comentario": "Certo. As inscrições no pavimento são de três tipos: setas direcionais, símbolos e legendas (MBST Vol. IV, cap. 8). Têm função complementar ao restante da sinalização.",
+          "dispositivo": "MBST Vol. IV (Anexo IV da Res. CONTRAN 973/2022), cap. 8"
+        },
+        {
+          "id": "a25-q88",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "As setas indicativas de posicionamento na pista (PEM) têm sete conformações, como “Siga em frente”, “Vire à esquerda” e “Retorne à direita”.",
+          "gabarito": "C",
+          "comentario": "Certo. As setas de posicionamento na pista para a execução de movimentos (PEM) têm sete conformações: Siga em frente; Vire à esquerda; Vire à direita; Siga em frente ou vire à esquerda; Siga em frente ou vire à direita; Retorne à esquerda; Retorne à direita (MBST Vol. IV, item 8.1.1).",
+          "dispositivo": "MBST Vol. IV (Anexo IV da Res. CONTRAN 973/2022), 8.1.1"
+        },
+        {
+          "id": "a25-q89",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Deve existir uma seta PEM para cada faixa de trânsito, posicionada no centro dela, recomendando-se pelo menos duas em sequência na mesma faixa.",
+          "gabarito": "C",
+          "comentario": "Certo. Deve existir uma seta PEM para cada faixa de trânsito, posicionada no centro dela, com a conformação adequada ao movimento permitido, e recomenda-se pelo menos duas em sequência na mesma faixa, sendo opcional uma terceira (MBST Vol. IV, item 8.1.1).",
+          "dispositivo": "MBST Vol. IV (Anexo IV da Res. CONTRAN 973/2022), 8.1.1"
+        },
+        {
+          "id": "a25-q90",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "A seta para pedestre é posicionada intercalada com a faixa de travessia e tem somente a conformação “Siga em frente”.",
+          "gabarito": "C",
+          "comentario": "Certo. A seta para pedestre é posicionada intercalada com a faixa de travessia (FTP) e tem somente a conformação “Siga em frente” (MBST Vol. IV, item 8.1.1). Ela orienta o fluxo de pedestres na travessia.",
+          "dispositivo": "MBST Vol. IV (Anexo IV da Res. CONTRAN 973/2022), 8.1.1"
+        },
+        {
+          "id": "a25-q91",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "A seta MOF (mudança obrigatória de faixa) deve ser posicionada no centro da faixa que será suprimida, com a ponta indicando a faixa para a qual os veículos devem se deslocar.",
+          "gabarito": "C",
+          "comentario": "Certo. A seta MOF (mudança obrigatória de faixa) é posicionada no centro da faixa a ser suprimida, e a ponta indica a faixa para a qual os veículos devem se deslocar (MBST Vol. IV, item 8.1.2). Se as condições físicas permitirem, usam-se no mínimo três setas em cada faixa suprimida.",
+          "dispositivo": "MBST Vol. IV (Anexo IV da Res. CONTRAN 973/2022), 8.1.2"
+        },
+        {
+          "id": "a25-q92",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "A seta MOF é colocada na faixa de destino, para onde os veículos devem se deslocar.",
+          "gabarito": "E",
+          "comentario": "Errado. A seta MOF é colocada somente na faixa a ser suprimida, no centro dela, e não na faixa de destino (MBST Vol. IV, item 8.1.2). O que aponta para a faixa de destino é a ponta da seta.",
+          "dispositivo": "MBST Vol. IV (Anexo IV da Res. CONTRAN 973/2022), 8.1.2"
+        },
+        {
+          "id": "a25-q93",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "A seta IMC indica a aproximação de curva acentuada ou movimentos circulares, podendo ser colocada na pista de contorno de mini-rotatórias.",
+          "gabarito": "C",
+          "comentario": "Certo. A seta IMC indica a aproximação de curva acentuada ou de movimentos circulares, e é colocada, nas mini-rotatórias, na pista de contorno, alertando os condutores para o sentido de circulação (MBST Vol. IV, item 8.1.3).",
+          "dispositivo": "MBST Vol. IV (Anexo IV da Res. CONTRAN 973/2022), 8.1.3"
+        },
+        {
+          "id": "a25-q94",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O símbolo SIP é utilizado como reforço ao sinal R-1 (Parada obrigatória).",
+          "gabarito": "E",
+          "comentario": "Errado. O símbolo SIP (Dê a preferência) é usado como reforço ao sinal R-2 (Dê a preferência), e não ao R-1 (Parada obrigatória) (MBST Vol. IV, item 8.2.1). O triângulo é colocado apontando contra o sentido de circulação.",
+          "dispositivo": "MBST Vol. IV (Anexo IV da Res. CONTRAN 973/2022), 8.2.1"
+        },
+        {
+          "id": "a25-q95",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O triângulo SIP deve ser colocado de forma que aponte contra o sentido de circulação, inscrito entre 2,25 m e 15,00 m da interseção.",
+          "gabarito": "E",
+          "comentario": "Errado. O item trocou “1,50 m” por “2,25 m”; o correto é “1,50 m”. (MBST Vol. IV (Anexo IV da Res. CONTRAN 973/2022), 8.2.1).",
+          "dispositivo": "MBST Vol. IV (Anexo IV da Res. CONTRAN 973/2022), 8.2.1"
+        },
+        {
+          "id": "a25-q96",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O símbolo da Cruz de Santo André (SIF) tem comprimento constante de 12,00 m, independentemente da velocidade regulamentada, e adota-se um símbolo por faixa.",
+          "gabarito": "E",
+          "comentario": "Errado. O item trocou “6,00 m” por “12,00 m”; o correto é “6,00 m”. (MBST Vol. IV (Anexo IV da Res. CONTRAN 973/2022), 8.2.2).",
+          "dispositivo": "MBST Vol. IV (Anexo IV da Res. CONTRAN 973/2022), 8.2.2"
+        },
+        {
+          "id": "a25-q97",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O símbolo SIC (Bicicleta) é utilizado como reforço do sinal R-34 (Circulação exclusiva de bicicletas).",
+          "gabarito": "C",
+          "comentario": "Certo. O símbolo SIC (Bicicleta) indica a existência de faixa ou pista exclusiva de ciclistas e é usado como reforço do sinal R-34 (Circulação exclusiva de bicicletas) (MBST Vol. IV, item 8.2.3).",
+          "dispositivo": "MBST Vol. IV (Anexo IV da Res. CONTRAN 973/2022), 8.2.3"
+        },
+        {
+          "id": "a25-q98",
+          "tipo": "me",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O símbolo que indica vaga reservada para veículos conduzidos por pessoas com 60 anos ou mais é o:",
+          "opcoes": [
+            "SAS.",
+            "DEF.",
+            "IDS.",
+            "SIRVE.",
+            "SIB."
+          ],
+          "gabarito": "C",
+          "comentario": "IDS, pictograma branco em quadrado azul. O DEF é de pessoa com deficiência; o SAS, de serviços de saúde.",
+          "dispositivo": "MBST Vol. IV (Anexo IV da Res. CONTRAN 973/2022), 8.2.8"
+        },
+        {
+          "id": "a25-q99",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O símbolo DEF tem o pictograma branco inserido num quadrado de fundo azul de 1,80 m de lado.",
+          "gabarito": "E",
+          "comentario": "Errado. O item trocou “1,20 m” por “1,80 m”; o correto é “1,20 m”. (MBST Vol. IV (Anexo IV da Res. CONTRAN 973/2022), 8.2.7).",
+          "dispositivo": "MBST Vol. IV (Anexo IV da Res. CONTRAN 973/2022), 8.2.7"
+        },
+        {
+          "id": "a25-q100",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O símbolo SAS é composto por uma cruz vermelha inscrita em um círculo branco.",
+          "gabarito": "C",
+          "comentario": "Certo. O símbolo SAS (Serviços de saúde) é composto por uma cruz vermelha inscrita em um círculo branco, indicando a reserva de vagas para estacionamento ou embarque e desembarque nesses serviços (MBST Vol. IV, item 8.2.6).",
+          "dispositivo": "MBST Vol. IV (Anexo IV da Res. CONTRAN 973/2022), 8.2.6"
+        },
+        {
+          "id": "a25-q101",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O símbolo SIRVE reserva vaga para veículos elétricos a qualquer tempo, ainda que não estejam em recarga.",
+          "gabarito": "E",
+          "comentario": "Errado. No símbolo SIRVE, a vaga é reservada para veículos elétricos somente durante o período de recarga, e não a qualquer tempo (MBST Vol. IV, item 8.2.9).",
+          "dispositivo": "MBST Vol. IV (Anexo IV da Res. CONTRAN 973/2022), 8.2.9"
+        },
+        {
+          "id": "a25-q102",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Em via urbana com velocidade regulamentada de até 80 km/h, a altura das letras e números das legendas é de 1,60 m.",
+          "gabarito": "C",
+          "comentario": "Certo. Em via urbana com velocidade regulamentada de até 80 km/h, a altura das letras e números das legendas é de 1,60 m (MBST Vol. IV, item 8.3). A altura das legendas depende da velocidade regulamentada da via.",
+          "dispositivo": "MBST Vol. IV (Anexo IV da Res. CONTRAN 973/2022), 8.3",
+          "soSimulado": true
+        },
+        {
+          "id": "a25-q103",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "A legenda “PARE” deve ser posicionada sobre a linha de retenção, para reforçar o sinal R-1.",
+          "gabarito": "E",
+          "comentario": "Deve ser posicionada no mínimo a 1,60 m antes da linha de retenção.",
+          "dispositivo": "MBST Vol. IV (Anexo IV da Res. CONTRAN 973/2022), 8.3",
+          "soSimulado": true
+        },
+        {
+          "id": "a25-q104",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "A seta indicativa de movimento em curva (IMC) é utilizada para indicar a necessidade de mudança de faixa por obstrução da pista.",
+          "gabarito": "E",
+          "comentario": "Essa é a função da seta MOF. A IMC indica aproximação de curva acentuada ou movimentos circulares.",
+          "dispositivo": "MBST Vol. IV (Anexo IV da Res. CONTRAN 973/2022), 8.1.2 e 8.1.3",
+          "soSimulado": true
+        },
+        {
+          "id": "a25-q105",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O símbolo DEF é composto de uma cruz vermelha inscrita em um círculo branco.",
+          "gabarito": "E",
+          "comentario": "A cruz vermelha em círculo branco é o símbolo SAS (serviços de saúde). O DEF é pictograma branco em quadrado de fundo azul.",
+          "dispositivo": "MBST Vol. IV (Anexo IV da Res. CONTRAN 973/2022), 8.2.6 e 8.2.7",
+          "soSimulado": true
+        }
+      ],
+      "figuras": [
+        {
+          "src": "/conteudo/legislacao-transito/img/mbst4/pag_085.webp",
+          "legenda": "Página 82 do manual: PEM, setas indicativas de posicionamento na pista para a execução de movimentos.",
+          "alt": "Página 82 do manual: PEM, setas indicativas de posicionamento na pista para a execução de movimentos."
+        },
+        {
+          "src": "/conteudo/legislacao-transito/img/mbst4/pag_092.webp",
+          "legenda": "Página 89 do manual: MOF, seta indicativa de mudança obrigatória de faixa, e a seta para pedestre na faixa de travessia.",
+          "alt": "Página 89 do manual: MOF, seta indicativa de mudança obrigatória de faixa, e a seta para pedestre na faixa de travessia."
+        },
+        {
+          "src": "/conteudo/legislacao-transito/img/mbst4/pag_095.webp",
+          "legenda": "Página 92 do manual: IMC, seta indicativa de movimento em curva.",
+          "alt": "Página 92 do manual: IMC, seta indicativa de movimento em curva."
+        },
+        {
+          "src": "/conteudo/legislacao-transito/img/mbst4/pag_099.webp",
+          "legenda": "Página 96 do manual: SIP, símbolo \"Dê a preferência\".",
+          "alt": "Página 96 do manual: SIP, símbolo \"Dê a preferência\"."
+        },
+        {
+          "src": "/conteudo/legislacao-transito/img/mbst4/pag_100.webp",
+          "legenda": "Página 97 do manual: SIF, símbolo indicativo de cruzamento rodoferroviário, \"Cruz de Santo André\".",
+          "alt": "Página 97 do manual: SIF, símbolo indicativo de cruzamento rodoferroviário, \"Cruz de Santo André\"."
+        },
+        {
+          "src": "/conteudo/legislacao-transito/img/mbst4/pag_102.webp",
+          "legenda": "Página 99 do manual: SIC, símbolo de circulação exclusiva de bicicletas (cor e dimensões), e SIR, símbolo de rota de bicicleta (ciclorrota), nos padrões tipo I e tipo II.",
+          "alt": "Página 99 do manual: SIC, símbolo de circulação exclusiva de bicicletas (cor e dimensões), e SIR, símbolo de rota de bicicleta (ciclorrota), nos padrões tipo I e tipo II."
+        },
+        {
+          "src": "/conteudo/legislacao-transito/img/mbst4/pag_106.webp",
+          "legenda": "Página 103 do manual: SAS, símbolo de serviços de saúde.",
+          "alt": "Página 103 do manual: SAS, símbolo de serviços de saúde."
+        },
+        {
+          "src": "/conteudo/legislacao-transito/img/mbst4/pag_110.webp",
+          "legenda": "Página 107 do manual: DEF e IDS, símbolos de vaga de pessoa com deficiência e de pessoa com 60 anos ou mais.",
+          "alt": "Página 107 do manual: DEF e IDS, símbolos de vaga de pessoa com deficiência e de pessoa com 60 anos ou mais."
+        },
+        {
+          "src": "/conteudo/legislacao-transito/img/mbst4/pag_115.webp",
+          "legenda": "Página 112 do manual: SIRVE, símbolo de local de estacionamento de veículos elétricos durante a recarga.",
+          "alt": "Página 112 do manual: SIRVE, símbolo de local de estacionamento de veículos elétricos durante a recarga."
+        },
+        {
+          "src": "/conteudo/legislacao-transito/img/mbst4/pag_123.webp",
+          "legenda": "Página 120 do manual: Legenda \"PARE\" e legendas como \"MOTO\".",
+          "alt": "Página 120 do manual: Legenda \"PARE\" e legendas como \"MOTO\"."
+        }
+      ]
+    }
+  ]
+}

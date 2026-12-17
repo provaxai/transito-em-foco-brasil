@@ -1,0 +1,27 @@
+{
+  "titulo": "Prova X · Aula 29 · Vidros, películas e visibilidade: Resolução 960/2022",
+  "modelo": "eleven_v4",
+  "vozes": {
+    "ana": "4NRXT5DGqWzIcL6iVqtF",
+    "pedro": "3ULAAai0IVN00DTWA6vF"
+  },
+  "falas": [
+    { "voz": "ana", "texto": "Bem-vindo ao Prova X. Hoje é a Aula 29: vidros, películas e visibilidade, a Resolução 960 de 2022, que substituiu as antigas 216 de 2006, 253 de 2007 e 254 de 2007. Os números campeões da prova são setenta por cento, vinte e oito por cento e mais sete por cento." },
+    { "voz": "pedro", "texto": "A Resolução 960 revogou a 216, a 253 e a 254, entre outras, e está em vigor desde primeiro de junho de dois mil e vinte e dois. As antigas não continuam em vigor." },
+    { "voz": "ana", "texto": "Veículos, reboques e semirreboques saem de fábrica com vidros de segurança conforme a norma ABNT NBR 9491, e isso vale também para reposição. O para-brisa é de vidro de segurança laminado. Os demais vidros podem ser temperados ou laminados. Pegadinha: para-brisa temperado não pode." },
+    { "voz": "pedro", "texto": "A transmitância luminosa mínima é de setenta por cento para o para-brisa e para as áreas indispensáveis à dirigibilidade, e de vinte e oito por cento para os demais vidros. O vinte e oito não vale para o para-brisa." },
+    { "voz": "ana", "texto": "As áreas indispensáveis são o para-brisa e as laterais dianteiras. No para-brisa, não entram na conta a serigrafia, a banda degradê, e uma faixa de vinte centímetros nos veículos de carga acima de três mil e quinhentos quilos, nos micro-ônibus e nos ônibus. Atenção: as laterais dianteiras são setenta, e não vinte e oito." },
+    { "voz": "pedro", "texto": "O vigia, o vidro traseiro, tem limite de vinte e oito por cento, desde que haja retrovisor dos dois lados. Sem retrovisor dos dois lados, o limite de vinte e oito não vale. Os vidros do teto ficam fora dos limites. E há a marcação indelével com a marca do fabricante e o símbolo de conformidade do Inmetro." },
+    { "voz": "ana", "texto": "Películas. É permitida a película não refletiva, se o conjunto vidro e película atender aos mesmos índices: setenta e vinte e oito por cento. Nas áreas indispensáveis, a película tem chancela gravada, com a marca do instalador e o índice de transmitância, legível pelo lado externo." },
+    { "voz": "pedro", "texto": "Fora das áreas indispensáveis, inscrições, pictogramas e painéis decorativos são permitidos, desde que haja retrovisores externos dos dois lados e o índice seja atendido. Nas áreas indispensáveis, inscrição e adesivo são vedados." },
+    { "voz": "ana", "texto": "O que é vedado: película refletiva; película com bolhas na área crítica; inscrição ou adesivo nas áreas indispensáveis; cortinas fechadas com o veículo em movimento, salvo nas áreas não indispensáveis e com retrovisores dos dois lados; e painéis luminosos, exceto a informação de linha em transporte coletivo." },
+    { "voz": "pedro", "texto": "A resolução não se aplica a máquinas agrícolas, rodoviárias e florestais, a veículos fora das vias públicas, e a veículos incompletos, inacabados e de exportação. Os blindados são isentos dos vidros de segurança e da transmitância, e seguem a NBR 16218. Eles não seguem os setenta e os vinte e oito." },
+    { "voz": "ana", "texto": "Danos no para-brisa. Trincas e fraturas de configuração circular são dano. Na área crítica de visão, e numa faixa de dois vírgula cinco centímetros das bordas, não pode haver esses danos, nem recuperados. Nessa região a regra é zero, e não se recupera." },
+    { "voz": "pedro", "texto": "Para ônibus, micro-ônibus e caminhões, a área crítica é de cinquenta por quarenta centímetros, à esquerda. O limite é de no máximo três danos, com trinca de até vinte centímetros e fratura circular de até quatro centímetros." },
+    { "voz": "ana", "texto": "Nos demais veículos, a área crítica é a metade esquerda da varredura das palhetas. O limite é de no máximo dois danos, com trinca de até dez centímetros e fratura circular de até quatro centímetros. O macete: ônibus e caminhão, três danos e vinte centímetros; demais veículos, dois danos e dez centímetros; fratura circular, quatro centímetros nos dois casos." },
+    { "voz": "pedro", "texto": "O medidor de transmitância luminosa, o MTL, mede a transmitância em porcentagem. O modelo é aprovado pelo Inmetro e tem verificação metrológica. O auto de infração traz a medição realizada, o valor considerado e o limite, além da área envidraçada." },
+    { "voz": "ana", "texto": "O valor considerado é a medição realizada mais sete por cento. Ou seja, o valor considerado é igual à medição mais sete por cento. Pegadinha: é mais, e não menos." },
+    { "voz": "pedro", "texto": "As infrações, no artigo duzentos e trinta. Inciso doze, painéis. Inciso quinze, publicidade no para-brisa e no vidro traseiro. Inciso dezesseis, película e adesivos nas áreas indispensáveis. Inciso dezessete, cortinas. Inciso dezoito, dano no para-brisa e ausência de vidro. E o artigo duzentos e trinta e sete, vidro de segurança em desacordo." },
+    { "voz": "ana", "texto": "Película sem chancela é o artigo duzentos e trinta, inciso dezesseis, e não o duzentos e trinta e sete. Resumindo: para-brisa laminado e setenta por cento; laterais dianteiras, setenta; demais vidros, vinte e oito; teto fora dos limites; e medição mais sete por cento. Faça os exercícios. Bons estudos." }
+  ]
+}

@@ -1,0 +1,1747 @@
+{
+  "id": "aula-55",
+  "numero": 53,
+  "titulo": "PNATRANS (Res. CONTRAN 1.004/2023 e art. 326-A do CTB) e disposições finais do CTB",
+  "resumoAula": "O Plano Nacional de Redução de Mortes e Lesões no Trânsito (PNATRANS): objetivo, princípios, Sistema Seguro e Visão Zero, os seis pilares, a meta de reduzir à metade o índice de mortes por cem mil habitantes, a meta anual de 5%, a coordenação pelo órgão máximo executivo de trânsito da União e o art. 326-A do CTB (metas, propostas, divulgação), com as datas comemorativas dos arts. 326 a 326-C; e as disposições finais do CTB que ainda faltavam: arts. 8º, 327, 328 (leilão de veículo não reclamado), 329, 330 e 338.",
+  "edital": "O edital PRF/Cebraspe nº 1/2021 cita a Resolução CONTRAN 740/2018, que dispunha sobre o PNATRANS e foi revogada pela Res. 870/2021, esta revogada pela Resolução CONTRAN 1.004/2023 (art. 13), em vigor desde 2 de janeiro de 2024 (art. 14); por isso a aula ensina a 1.004/2023, que é a regra atual. Texto lido: DOU de 26/12/2023. O Anexo (metodologia, iniciativas e produtos de cada pilar) e a planilha do plano de ações NÃO foram lidos. O art. 326-A do CTB foi lido no CTB compilado que já uso nas demais aulas. O bloco 4 reúne artigos do CTB (8º, 327, 328, 329, 330 e 338) que não apareciam citados nas Aulas 1 a 15; o texto é o do CTB compilado e a Lei 14.071/2020 não foi relida artigo por artigo. Não verifiquei se há alteração do CTB posterior ao compilado que usei. A campanha educativa anual (edital: Res. 806/2020, que já foi revogada e substituída por resoluções anuais) NÃO foi estudada. Em caso de conflito, prevalece a lei.",
+  "tempoEstimadoMin": 60,
+  "radar": {
+    "baseadoEm": "Texto da Resolução CONTRAN 1.004/2023 (DOU de 26/12/2023) e dos arts. 8º, 326, 326-A, 326-B, 326-C, 327, 328, 329, 330 e 338 do CTB. Todas as questões são inéditas.",
+    "peso": "Aula de peso 2. Pegam: Lei 13.614/2018, os seis pilares, Sistema Seguro e Visão Zero, meta de reduzir à metade o índice de mortes por cem mil habitantes (base 2020), meta anual de 5% com tolerância de 10%, prazo de 1º de agosto, índices até 30 de abril, divulgação em setembro; no art. 328, prazos de 60 e 30 dias, 50% do avaliado, estada de seis meses e a ordem de pagamento.",
+    "pegadinhas": [
+      "PNATRANS: Lei 13.614/2018; Res. 1.004/2023 (vigor em 2/1/2024); seis pilares; Pilar 6 é Normatização e Fiscalização.",
+      "Meta: reduzir à metade o índice de mortes por cem mil habitantes em dez anos (base 2020); anual de 5% com tolerância de 10%.",
+      "Propostas de metas diferentes: Cetran, Contrandife e PRF, até 1º de agosto, com audiência pública prévia; índices divulgados até 30 de abril; metas e desempenho divulgados em setembro.",
+      "Leilão: não reclamado em 60 dias; preparação após 30 dias do recolhimento; segundo leilão a partir de 50% do avaliado; sucata não volta a circular; estada limitada a seis meses.",
+      "Débitos do veículo leiloado ficam desvinculados; saldo à disposição do antigo proprietário por cinco anos.",
+      "Certidão criminal dos condutores dos arts. 135 e 136: renovável a cada cinco anos; falta dos livros do art. 330: multa gravíssima."
+    ]
+  },
+  "blocos": [
+    {
+      "id": "a55-b1",
+      "titulo": "PNATRANS: objetivo, princípios, Sistema Seguro e os seis pilares (Res. CONTRAN 1.004/2023, arts. 1º a 6º)",
+      "incidencia": "alta",
+      "lei": {
+        "artigo": "Res. CONTRAN 1.004/2023, arts. 1º a 6º",
+        "texto": "Art. 1º Esta Resolução dispõe sobre o Plano Nacional de Redução de Mortes e Lesões no Trânsito (PNATRANS), instituído pela Lei nº 13.614, de 11 de janeiro de 2018. Art. 2º O PNATRANS tem como objetivo promover ações que aprimorem a segurança viária, visando a redução do número de mortes no trânsito em todo o país. Parágrafo único. O PNATRANS integra o Programa Nacional de Trânsito, de que trata a Lei nº 9.503, de 23 de setembro de 1997, que institui o Código de Trânsito Brasileiro (CTB).\n\nArt. 3º O PNATRANS tem como princípios: I - a proteção da vida, com atenção especial aos mais vulneráveis; II - o compartilhamento de responsabilidades para um trânsito seguro; III - o respeito às realidades regionais e locais; IV - a transparência ativa e a conformidade de ações e resultados; e V - o reconhecimento e distinção das melhores práticas.\n\nArt. 4º O PNATRANS está alinhado com as abordagens de Sistema Seguro e de Visão Zero, conforme disposto no Anexo desta Resolução. § 1º Entende-se por Sistema Seguro e Visão Zero a premissa básica de que o erro humano é inevitável, mas as mortes e ferimentos graves no trânsito não são, com base na compreensão mais profunda das causas das fatalidades e das lesões e com o objetivo de zerar o número de mortos e feridos graves no trânsito. § 2º São princípios de um sistema seguro de mobilidade: I - nenhuma morte no trânsito é aceitável; II - os seres humanos cometem erros; III - os seres humanos são vulneráveis a lesões no trânsito; IV - a responsabilidade por evitar feridos e mortos no trânsito é compartilhada por quem projeta, constrói, gerencia, fiscaliza e usa as vias e os veículos e pelos agentes responsáveis pelo atendimento às vítimas, dentro de suas competências legais; e V - a gestão da segurança no trânsito é integrada e proativa.\n\nArt. 5º As ações do PNATRANS abordam as conexões da segurança no trânsito com a saúde, desenvolvimento, educação, equidade, igualdade de gênero, cidades sustentáveis, meio ambiente e mudança climática, assim como proporcionam o estabelecimento de interfaces com os Objetivos do Desenvolvimento Sustentável (ODS).\n\nArt. 6º O PNATRANS está estruturado em seis pilares: I - Pilar 1: Gestão da Segurança no Trânsito; II - Pilar 2: Vias Seguras; III - Pilar 3: Segurança Veicular; IV - Pilar 4: Educação para o Trânsito; V - Pilar 5: Vigilância, Promoção da Saúde e Atendimento às Vítimas no Trânsito; e VI - Pilar 6: Normatização e Fiscalização. Parágrafo único. Cada pilar do PNATRANS é composto por iniciativas, ações e produtos, conforme metodologia disposta no Anexo desta Resolução."
+      },
+      "explicacao": "**Situação do edital:** o edital cita a **Res. CONTRAN 740/2018**, que dispunha sobre o PNATRANS. Ela foi **revogada pela Res. 870/2021, que por sua vez foi revogada pela Res. CONTRAN 1.004/2023**, **em vigor desde 2 de janeiro de 2024** (art. 14). **É a 1.004/2023 que a aula ensina.** **Texto lido: DOU de 26/12/2023 (3 páginas). O Anexo (metodologia, iniciativas e produtos por pilar) e a planilha do plano de ações NÃO foram lidos.** **Esta aula também traz, no bloco 2, o art. 326-A do CTB, que trata das metas do PNATRANS.**\n\n**O QUE É (arts. 1º e 2º):** **PNATRANS = Plano Nacional de Redução de Mortes e Lesões no Trânsito, instituído pela LEI Nº 13.614/2018. OBJETIVO: promover ações que aprimorem a segurança viária, para REDUZIR o número de MORTES no trânsito em todo o país. Integra o PROGRAMA NACIONAL DE TRÂNSITO do CTB.**\n\n**PRINCÍPIOS (art. 3º), CINCO:** **(I) PROTEÇÃO DA VIDA, com atenção especial aos mais VULNERÁVEIS; (II) COMPARTILHAMENTO de responsabilidades; (III) respeito às realidades REGIONAIS e LOCAIS; (IV) TRANSPARÊNCIA ativa e conformidade de ações e resultados; (V) RECONHECIMENTO e distinção das MELHORES PRÁTICAS.**\n\n**SISTEMA SEGURO E VISÃO ZERO (art. 4º):** **PREMISSA: o ERRO HUMANO é INEVITÁVEL, mas as MORTES e FERIMENTOS GRAVES NÃO são; o objetivo é ZERAR mortos e feridos graves.** **PRINCÍPIOS do sistema seguro (§ 2º): (I) NENHUMA morte é ACEITÁVEL; (II) seres humanos COMETEM ERROS; (III) seres humanos são VULNERÁVEIS a lesões; (IV) a responsabilidade é COMPARTILHADA entre quem PROJETA, CONSTRÓI, GERENCIA, FISCALIZA e USA as vias e veículos e os agentes do ATENDIMENTO ÀS VÍTIMAS, dentro de suas competências; (V) a gestão é INTEGRADA e PROATIVA.**\n\n**CONEXÕES (art. 5º):** **saúde, desenvolvimento, educação, equidade, IGUALDADE DE GÊNERO, cidades sustentáveis, MEIO AMBIENTE e MUDANÇA CLIMÁTICA, e interfaces com os OBJETIVOS DO DESENVOLVIMENTO SUSTENTÁVEL (ODS).**\n\n**OS SEIS PILARES (art. 6º):** **1 GESTÃO DA SEGURANÇA NO TRÂNSITO; 2 VIAS SEGURAS; 3 SEGURANÇA VEICULAR; 4 EDUCAÇÃO PARA O TRÂNSITO; 5 VIGILÂNCIA, PROMOÇÃO DA SAÚDE E ATENDIMENTO ÀS VÍTIMAS; 6 NORMATIZAÇÃO E FISCALIZAÇÃO.** **Cada pilar tem INICIATIVAS, AÇÕES e PRODUTOS (metodologia do Anexo).** **A PRF atua mais no Pilar 6 (normatização e fiscalização), mas o plano é de TODO o Sistema Nacional de Trânsito.**",
+      "resumo": [
+        "O PNATRANS foi instituído pela Lei 13.614/2018; a Res. CONTRAN 1.004/2023, em vigor desde 2/1/2024, o regulamenta e revogou a Res. 870/2021.",
+        "Objetivo: promover ações de segurança viária para reduzir as mortes no trânsito em todo o país; integra o Programa Nacional de Trânsito do CTB.",
+        "Cinco princípios: proteção da vida (atenção aos vulneráveis), compartilhamento de responsabilidades, respeito às realidades regionais e locais, transparência ativa e reconhecimento das melhores práticas.",
+        "Alinha-se ao Sistema Seguro e à Visão Zero: o erro humano é inevitável, mas as mortes e ferimentos graves não são.",
+        "Princípios do sistema seguro: nenhuma morte é aceitável; humanos erram e são vulneráveis; responsabilidade compartilhada; gestão integrada e proativa.",
+        "As ações ligam segurança viária à saúde, educação, igualdade de gênero, cidades sustentáveis, meio ambiente e mudança climática, com interface com os ODS.",
+        "Seis pilares: gestão, vias seguras, segurança veicular, educação para o trânsito, vigilância e atendimento às vítimas, normatização e fiscalização."
+      ],
+      "macete": "PNATRANS: Lei 13.614/2018 · Res. 1.004/2023 (vigor 2/1/2024; revogou a 870/2021). 5 princípios: VIDA · COMPARTILHAR · REGIONAL · TRANSPARÊNCIA · MELHORES PRÁTICAS. Sistema Seguro/Visão Zero: erro humano INEVITÁVEL, morte NÃO. 6 pilares: 1 Gestão · 2 Vias · 3 Veículo · 4 Educação · 5 Saúde/Vítimas · 6 Normatização e Fiscalização.",
+      "pegadinhas": [
+        "Dizer que o PNATRANS foi instituído pelo CTB de 1997 (foi instituído pela Lei 13.614/2018).",
+        "Dizer que a Res. 740/2018 continua regulando o PNATRANS (foi revogada; vale a 1.004/2023).",
+        "Dizer que a Visão Zero parte da ideia de eliminar o erro humano (parte de que o erro humano é inevitável, mas as mortes e ferimentos graves não são).",
+        "Dizer que a responsabilidade pela segurança viária é só do usuário da via (é compartilhada).",
+        "Dizer que o PNATRANS tem cinco pilares (são seis).",
+        "Dizer que o Pilar 6 é Educação para o Trânsito (o Pilar 4 é a educação; o 6 é Normatização e Fiscalização).",
+        "Dizer que o plano é executado só pelos órgãos da União (todos os órgãos do SNT executam produtos)."
+      ],
+      "questoes": [
+        {
+          "id": "a55-p01",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "prova",
+            "texto": "PRF 2021 · Cebraspe (adaptada à lei atual)",
+            "conferido": true
+          },
+          "enunciado": "Ainda com relação às resoluções do CONTRAN e suas alterações, julgue o item subsequente. O Plano Nacional de Trânsito é composto por um rol de iniciativas e de ações, sendo um de seus pilares a mobilidade e a engenharia.",
+          "gabarito": "E",
+          "comentario": "Pela Res. 1.004/2023, que hoje rege o PNATRANS, os seis pilares são: gestão da segurança no trânsito, vias seguras, segurança veicular, educação para o trânsito, vigilância, promoção da saúde e atendimento às vítimas, e normatização e fiscalização. \"Mobilidade e engenharia\" não é um pilar. (Na prova de 2021, pela norma da época, o gabarito foi \"certo\".)",
+          "dispositivo": "Res. CONTRAN 1.004/2023, art. 6º"
+        },
+        {
+          "id": "a55-q001",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O PNATRANS é o Plano Nacional de Redução de Mortes e Lesões no Trânsito, instituído pela Lei nº 13.614/2018.",
+          "gabarito": "C",
+          "comentario": "Certo. O art. 1º diz que a resolução trata do PNATRANS, o Plano Nacional de Redução de Mortes e Lesões no Trânsito, instituído pela Lei 13.614, de 11/01/2018.",
+          "dispositivo": "Res. CONTRAN 1.004/2023, art. 1º"
+        },
+        {
+          "id": "a55-q002",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O PNATRANS foi instituído pela Lei nº 9.503/1997, o Código de Trânsito Brasileiro.",
+          "gabarito": "E",
+          "comentario": "Foi instituído pela Lei nº 13.614/2018; integra o Programa Nacional de Trânsito do CTB.",
+          "dispositivo": "Res. CONTRAN 1.004/2023, art. 1º e art. 2º, p. único"
+        },
+        {
+          "id": "a55-q003",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O objetivo do PNATRANS é promover ações que aprimorem a segurança viária, visando à redução do número de mortes no trânsito em todo o país.",
+          "gabarito": "C",
+          "comentario": "Certo. Art. 2º: o objetivo do PNATRANS é promover ações que melhorem a segurança viária para reduzir o número de mortes no trânsito em todo o país.",
+          "dispositivo": "Res. CONTRAN 1.004/2023, art. 2º"
+        },
+        {
+          "id": "a55-q004",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O PNATRANS integra o Programa Nacional de Trânsito de que trata o CTB.",
+          "gabarito": "C",
+          "comentario": "Certo. Art. 2º, parágrafo único: o PNATRANS integra o Programa Nacional de Trânsito de que trata o CTB.",
+          "dispositivo": "Res. CONTRAN 1.004/2023, art. 2º, p. único"
+        },
+        {
+          "id": "a55-q005",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "A proteção da vida, com atenção especial aos mais vulneráveis, é um dos princípios do PNATRANS.",
+          "gabarito": "C",
+          "comentario": "Certo. Art. 3º, I: proteger a vida, com atenção especial aos mais vulneráveis, é o primeiro dos cinco princípios do PNATRANS.",
+          "dispositivo": "Res. CONTRAN 1.004/2023, art. 3º, I"
+        },
+        {
+          "id": "a55-q006",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O compartilhamento de responsabilidades para um trânsito seguro é um dos princípios do PNATRANS.",
+          "gabarito": "C",
+          "comentario": "Certo. Art. 3º, II: o compartilhamento de responsabilidades para um trânsito seguro é um dos princípios do PNATRANS. Segurança no trânsito não é tarefa de um órgão só.",
+          "dispositivo": "Res. CONTRAN 1.004/2023, art. 3º, II"
+        },
+        {
+          "id": "a55-q007",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O respeito às realidades regionais e locais é um dos princípios do PNATRANS.",
+          "gabarito": "C",
+          "comentario": "Certo. Art. 3º, III: o respeito às realidades regionais e locais é um dos princípios do PNATRANS.",
+          "dispositivo": "Res. CONTRAN 1.004/2023, art. 3º, III"
+        },
+        {
+          "id": "a55-q008",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "A transparência ativa e a conformidade de ações e resultados é um dos princípios do PNATRANS.",
+          "gabarito": "C",
+          "comentario": "Certo. Art. 3º, IV: a transparência ativa e a conformidade de ações e resultados é um dos princípios do PNATRANS.",
+          "dispositivo": "Res. CONTRAN 1.004/2023, art. 3º, IV"
+        },
+        {
+          "id": "a55-q009",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O reconhecimento e a distinção das melhores práticas é um dos princípios do PNATRANS.",
+          "gabarito": "C",
+          "comentario": "Certo. Art. 3º, V: o reconhecimento e a distinção das melhores práticas é o quinto princípio do PNATRANS.",
+          "dispositivo": "Res. CONTRAN 1.004/2023, art. 3º, V"
+        },
+        {
+          "id": "a55-q010",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "A punição exemplar dos infratores é um dos princípios do PNATRANS.",
+          "gabarito": "E",
+          "comentario": "Errado. Os cinco princípios do art. 3º são proteção da vida, compartilhamento de responsabilidades, respeito às realidades locais, transparência ativa e reconhecimento das melhores práticas. A punição exemplar não consta da lista.",
+          "dispositivo": "Res. CONTRAN 1.004/2023, art. 3º"
+        },
+        {
+          "id": "a55-q011",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O PNATRANS está alinhado às abordagens de Sistema Seguro e de Visão Zero.",
+          "gabarito": "C",
+          "comentario": "Certo. Art. 4º: o PNATRANS está alinhado às abordagens de Sistema Seguro e de Visão Zero, detalhadas no Anexo.",
+          "dispositivo": "Res. CONTRAN 1.004/2023, art. 4º"
+        },
+        {
+          "id": "a55-q012",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Sistema Seguro e Visão Zero partem da premissa de que o erro humano é inevitável, mas as mortes e os ferimentos graves no trânsito não são.",
+          "gabarito": "C",
+          "comentario": "Certo. Art. 4º, § 1º: Sistema Seguro e Visão Zero partem da ideia de que o erro humano é inevitável, mas as mortes e os ferimentos graves no trânsito não são, e o objetivo é zerá-los.",
+          "dispositivo": "Res. CONTRAN 1.004/2023, art. 4º, § 1º"
+        },
+        {
+          "id": "a55-q013",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Sistema Seguro e Visão Zero partem da premissa de que o erro humano pode ser eliminado com educação e fiscalização.",
+          "gabarito": "E",
+          "comentario": "Errado. Sistema Seguro e Visão Zero partem da premissa de que o erro humano é inevitável (art. 4º, § 1º), e não de que ele pode ser eliminado. O que se busca evitar são as mortes e os ferimentos graves.",
+          "dispositivo": "Res. CONTRAN 1.004/2023, art. 4º, § 1º"
+        },
+        {
+          "id": "a55-q014",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Nenhuma morte no trânsito é aceitável, segundo os princípios de um sistema seguro de mobilidade.",
+          "gabarito": "C",
+          "comentario": "Certo. Art. 4º, § 2º, I: o primeiro princípio de um sistema seguro de mobilidade é que nenhuma morte no trânsito é aceitável.",
+          "dispositivo": "Res. CONTRAN 1.004/2023, art. 4º, § 2º, I"
+        },
+        {
+          "id": "a55-q015",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Os seres humanos cometem erros e são vulneráveis a lesões no trânsito.",
+          "gabarito": "C",
+          "comentario": "Certo. Art. 4º, § 2º, II e III: os seres humanos cometem erros e são vulneráveis a lesões no trânsito.",
+          "dispositivo": "Res. CONTRAN 1.004/2023, art. 4º, § 2º",
+          "soSimulado": true
+        },
+        {
+          "id": "a55-q016",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "A responsabilidade por evitar feridos e mortos no trânsito é compartilhada por quem projeta, constrói, gerencia, fiscaliza e usa as vias e os veículos e pelos agentes do atendimento às vítimas, dentro de suas competências.",
+          "gabarito": "C",
+          "comentario": "Certo. Art. 4º, § 2º, IV: a responsabilidade por evitar feridos e mortos é compartilhada por quem projeta, constrói, gerencia, fiscaliza e usa as vias e os veículos, e pelos agentes do atendimento às vítimas, dentro de suas competências.",
+          "dispositivo": "Res. CONTRAN 1.004/2023, art. 4º, § 2º, IV",
+          "soSimulado": true
+        },
+        {
+          "id": "a55-q017",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Segundo o sistema seguro, a responsabilidade pela segurança no trânsito é exclusiva do usuário da via.",
+          "gabarito": "E",
+          "comentario": "É compartilhada entre quem projeta, constrói, gerencia, fiscaliza e usa as vias e os veículos.",
+          "dispositivo": "Res. CONTRAN 1.004/2023, art. 4º, § 2º, IV",
+          "soSimulado": true
+        },
+        {
+          "id": "a55-q018",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "A gestão da segurança no trânsito, no sistema seguro, é integrada e proativa.",
+          "gabarito": "C",
+          "comentario": "Certo. Art. 4º, § 2º, V: no sistema seguro, a gestão da segurança no trânsito é integrada e proativa, e não só reativa a sinistros.",
+          "dispositivo": "Res. CONTRAN 1.004/2023, art. 4º, § 2º, V",
+          "soSimulado": true
+        },
+        {
+          "id": "a55-q019",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "As ações do PNATRANS abordam as conexões da segurança no trânsito com a saúde, a educação, a igualdade de gênero, o meio ambiente e a mudança climática, além de interfaces com os ODS.",
+          "gabarito": "C",
+          "comentario": "Certo. Art. 5º: as ações do PNATRANS ligam a segurança no trânsito a saúde, desenvolvimento, educação, equidade, igualdade de gênero, cidades sustentáveis, meio ambiente e mudança climática, com interfaces com os ODS.",
+          "dispositivo": "Res. CONTRAN 1.004/2023, art. 5º",
+          "soSimulado": true
+        },
+        {
+          "id": "a55-q020",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O PNATRANS está estruturado em seis pilares.",
+          "gabarito": "C",
+          "comentario": "Certo. Art. 6º: o PNATRANS está estruturado em seis pilares.",
+          "dispositivo": "Res. CONTRAN 1.004/2023, art. 6º",
+          "soSimulado": true
+        },
+        {
+          "id": "a55-q021",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O PNATRANS está estruturado em cinco pilares.",
+          "gabarito": "E",
+          "comentario": "Errado. O PNATRANS tem seis pilares (art. 6º), e não cinco: Gestão, Vias Seguras, Segurança Veicular, Educação, Vigilância e Saúde, e Normatização e Fiscalização.",
+          "dispositivo": "Res. CONTRAN 1.004/2023, art. 6º",
+          "soSimulado": true
+        },
+        {
+          "id": "a55-q022",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O Pilar 1 do PNATRANS é a Gestão da Segurança no Trânsito, e o Pilar 2, Vias Seguras.",
+          "gabarito": "C",
+          "comentario": "Certo. Art. 6º, I e II: o Pilar 1 é a Gestão da Segurança no Trânsito, e o Pilar 2, Vias Seguras.",
+          "dispositivo": "Res. CONTRAN 1.004/2023, art. 6º",
+          "soSimulado": true
+        },
+        {
+          "id": "a55-q023",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O Pilar 3 do PNATRANS é a Segurança Veicular, e o Pilar 4, Educação para o Trânsito.",
+          "gabarito": "C",
+          "comentario": "Certo. Art. 6º, III e IV: o Pilar 3 é a Segurança Veicular, e o Pilar 4, a Educação para o Trânsito.",
+          "dispositivo": "Res. CONTRAN 1.004/2023, art. 6º",
+          "soSimulado": true
+        },
+        {
+          "id": "a55-q024",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O Pilar 5 do PNATRANS é Vigilância, Promoção da Saúde e Atendimento às Vítimas no Trânsito, e o Pilar 6, Normatização e Fiscalização.",
+          "gabarito": "C",
+          "comentario": "Certo. Art. 6º, V e VI: o Pilar 5 é Vigilância, Promoção da Saúde e Atendimento às Vítimas no Trânsito, e o Pilar 6, Normatização e Fiscalização.",
+          "dispositivo": "Res. CONTRAN 1.004/2023, art. 6º",
+          "soSimulado": true
+        },
+        {
+          "id": "a55-q025",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O Pilar 6 do PNATRANS é a Educação para o Trânsito.",
+          "gabarito": "E",
+          "comentario": "O Pilar 6 é Normatização e Fiscalização; a educação é o Pilar 4.",
+          "dispositivo": "Res. CONTRAN 1.004/2023, art. 6º",
+          "soSimulado": true
+        },
+        {
+          "id": "a55-q026",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Cada pilar do PNATRANS é composto por iniciativas, ações e produtos, conforme a metodologia do Anexo.",
+          "gabarito": "C",
+          "comentario": "Certo. Art. 6º, parágrafo único: cada pilar é composto por iniciativas, ações e produtos, conforme a metodologia do Anexo.",
+          "dispositivo": "Res. CONTRAN 1.004/2023, art. 6º, p. único",
+          "soSimulado": true
+        },
+        {
+          "id": "a55-q027",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O PNATRANS tem como princípio a punição dos infratores reincidentes em todo o país.",
+          "gabarito": "E",
+          "comentario": "Os princípios são proteção da vida, compartilhamento de responsabilidades, respeito às realidades regionais e locais, transparência ativa e reconhecimento das melhores práticas.",
+          "dispositivo": "Res. CONTRAN 1.004/2023, art. 3º",
+          "soSimulado": true
+        },
+        {
+          "id": "a55-q028",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "A Visão Zero admite que mortes no trânsito são inevitáveis, desde que o número seja reduzido a cada ano.",
+          "gabarito": "E",
+          "comentario": "Nenhuma morte no trânsito é aceitável; o que é inevitável é o erro humano.",
+          "dispositivo": "Res. CONTRAN 1.004/2023, art. 4º, § 2º, I",
+          "soSimulado": true
+        },
+        {
+          "id": "a55-q029",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "A Res. CONTRAN 740/2018 é a norma atual sobre o PNATRANS.",
+          "gabarito": "E",
+          "comentario": "Foi revogada pela Res. 870/2021, que foi revogada pela Res. 1.004/2023.",
+          "dispositivo": "Res. CONTRAN 1.004/2023, art. 13",
+          "soSimulado": true
+        },
+        {
+          "id": "a55-q030",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O Pilar 3 do PNATRANS é a Educação para o Trânsito.",
+          "gabarito": "E",
+          "comentario": "Errado. O Pilar 3 é a Segurança Veicular, e a Educação para o Trânsito é o Pilar 4 (art. 6º, III e IV).",
+          "dispositivo": "Res. CONTRAN 1.004/2023, art. 6º",
+          "soSimulado": true
+        }
+      ]
+    },
+    {
+      "id": "a55-b2",
+      "titulo": "PNATRANS: execução, meta de reduzir à metade, índice por cem mil habitantes e coordenação (Res. 1.004/2023, arts. 7º a 14)",
+      "incidencia": "alta",
+      "lei": {
+        "artigo": "Res. CONTRAN 1.004/2023, arts. 7º a 14",
+        "texto": "Art. 7º Todos os órgãos e entidades do Sistema Nacional de Trânsito devem executar produtos no PNATRANS que contribuam efetivamente com a redução de mortes e lesões no trânsito, no limite de suas competências legais, em alinhamento com a nova Década de Ação para a Segurança no Trânsito proclamada pela Organização das Nações Unidas (ONU). § 1º Os órgãos e entidades do Sistema Nacional de Trânsito devem executar os produtos dispostos no Anexo desta Resolução ou propor novos produtos de sua responsabilidade. § 2º Poderão cadastrar produtos no PNATRANS os demais órgãos e entidades governamentais, setor privado, academia, associações de classe, organizações não governamentais e sociedade organizada em geral. § 3º Os procedimentos para cadastramento de produtos e seus resultados serão definidos pelo órgão máximo executivo de trânsito da União.\n\nArt. 8º A meta do PNATRANS é, no período de dez anos, reduzir no mínimo à metade o índice de mortes no trânsito por cem mil habitantes, relativamente ao índice apurado em 2020. Parágrafo único. Para o cálculo do índice de que trata o caput, considera-se a população estimada anualmente pelo Instituto Brasileiro de Geografia e Estatística (IBGE).\n\nArt. 9º O índice de mortes no trânsito de que trata o art. 8º será aplicado em âmbito nacional e a Estados, Distrito Federal e Municípios. § 1º Para cada um dos entes descritos no caput, fica estabelecida a meta anual de redução de cinco por cento do índice de mortes por cem mil habitantes, a contar do índice apurado em 2020, com margem de dez por cento de tolerância sobre o resultado final. § 2º Os Conselhos Estaduais de Trânsito (CETRAN), o Conselho de Trânsito do Distrito Federal (CONTRANDIFE) e a Polícia Rodoviária Federal (PRF), no âmbito de suas respectivas circunscrições, poderão propor ao CONTRAN metas diferentes das dispostas no § 1º, desde que fundamentadas e encaminhadas até o dia 1º de agosto do ano anterior. § 3º O disposto no § 2º não terá validade se as proposições forem encaminhadas sem realização prévia de consulta ou audiência pública para manifestação da sociedade sobre as metas a serem propostas.\n\nArt. 10. O órgão máximo executivo de trânsito da União será o responsável pela coordenação e supervisão do PNATRANS, estabelecendo os procedimentos necessários para o cálculo dos índices de que tratam os arts. 8º e 9º, e os mecanismos para assegurar o devido monitoramento e transparência dos resultados. Parágrafo único. Para o cumprimento do caput, o órgão máximo executivo de trânsito da União contará com o apoio da Câmara Temática de Gestão e Coordenação do PNATRANS.\n\nArt. 11. Ficam delegadas ao órgão máximo executivo de trânsito da União as competências previstas nos §§ 8º, 13 e 14 do art. 326-A da Lei nº 9.503, de 1997. Art. 12. O Anexo desta Resolução está disponível no sítio eletrônico do órgão máximo executivo de trânsito da União. Art. 13. Fica revogada a Resolução CONTRAN nº 870, de 13 de setembro de 2021. Art. 14. Esta Resolução entra em vigor em 2 de janeiro de 2024."
+      },
+      "explicacao": "**QUEM EXECUTA (art. 7º):** **TODOS os órgãos e entidades do SNT devem executar PRODUTOS que contribuam para reduzir mortes e lesões, no limite de suas COMPETÊNCIAS LEGAIS, em alinhamento com a nova DÉCADA DE AÇÃO PARA A SEGURANÇA NO TRÂNSITO da ONU.** **Devem executar os produtos do ANEXO ou PROPOR NOVOS (§ 1º).** **Podem CADASTRAR produtos: demais órgãos governamentais, SETOR PRIVADO, ACADEMIA, associações de classe, ONGs e sociedade organizada (§ 2º); os procedimentos de cadastramento são definidos pelo órgão máximo executivo de trânsito da UNIÃO (§ 3º).**\n\n**A META (art. 8º):** **em DEZ ANOS, REDUZIR NO MÍNIMO À METADE o ÍNDICE de MORTES no trânsito por CEM MIL HABITANTES, em relação ao índice de 2020.** **População: a ESTIMADA anualmente pelo IBGE.**\n\n**O ÍNDICE E A META ANUAL (art. 9º):** **o índice vale para o NACIONAL, ESTADOS, DISTRITO FEDERAL e MUNICÍPIOS.** **META ANUAL: REDUÇÃO DE 5% do índice de mortes por cem mil habitantes, contada a partir do índice de 2020, com MARGEM DE TOLERÂNCIA de 10% sobre o resultado final (§ 1º).** **METAS DIFERENTES: CETRAN, CONTRANDIFE e PRF, em suas circunscrições, podem PROPOR ao CONTRAN, de forma FUNDAMENTADA e ATÉ 1º DE AGOSTO do ano anterior (§ 2º); SEM consulta ou audiência PÚBLICA prévia, a proposta NÃO TEM VALIDADE (§ 3º).**\n\n**COORDENAÇÃO (art. 10):** **o ÓRGÃO MÁXIMO EXECUTIVO DE TRÂNSITO DA UNIÃO COORDENA e SUPERVISIONA o PNATRANS, define os procedimentos de CÁLCULO dos índices e os mecanismos de MONITORAMENTO e TRANSPARÊNCIA; conta com a CÂMARA TEMÁTICA DE GESTÃO E COORDENAÇÃO DO PNATRANS.**\n\n**DELEGAÇÃO E VIGÊNCIA (arts. 11 a 14):** **ficam delegadas ao órgão máximo executivo da União as competências dos §§ 8º, 13 e 14 do ART. 326-A do CTB (fórmulas do índice e metodologia; recomendações sobre ações; classificações e relatório).** **O ANEXO fica no sítio do órgão máximo da União.** **Revoga a RES. 870/2021.** **VIGÊNCIA: 2 de JANEIRO de 2024.**",
+      "resumo": [
+        "Todos os órgãos e entidades do SNT executam produtos do PNATRANS, nos limites de suas competências, ou propõem novos; o setor privado, a academia e as ONGs também podem cadastrar produtos.",
+        "O órgão máximo executivo de trânsito da União define os procedimentos de cadastramento.",
+        "Meta em dez anos: reduzir no mínimo à metade o índice de mortes por cem mil habitantes, em relação a 2020, usando a população estimada pelo IBGE.",
+        "O índice vale para o país, Estados, DF e Municípios; a meta anual é reduzir 5% do índice de 2020, com margem de tolerância de 10% sobre o resultado final.",
+        "CETRAN, CONTRANDIFE e PRF podem propor metas diferentes ao CONTRAN, fundamentadas e até 1º de agosto do ano anterior; sem consulta ou audiência pública prévia, a proposta não vale.",
+        "O órgão máximo executivo de trânsito da União coordena e supervisiona o PNATRANS, com apoio da Câmara Temática de Gestão e Coordenação.",
+        "Estão delegadas a esse órgão as competências dos §§ 8º, 13 e 14 do art. 326-A do CTB.",
+        "A Res. 1.004/2023 revogou a Res. 870/2021 e vale desde 2/1/2024."
+      ],
+      "macete": "META: 10 anos · metade · mortes por 100 MIL habitantes · base 2020 · população IBGE. ANUAL: −5% · tolerância 10%. Metas diferentes: CETRAN/CONTRANDIFE/PRF · fundamentadas · até 1º de agosto · com audiência pública. Coordena: órgão máximo da UNIÃO + Câmara Temática. Delegação: §§ 8º, 13 e 14 do art. 326-A. Vigor: 2/1/2024.",
+      "pegadinhas": [
+        "Dizer que a meta é reduzir o número total de mortes (é o índice de mortes por cem mil habitantes).",
+        "Dizer que a base de comparação é 2018 (é 2020).",
+        "Dizer que a meta anual é de 10% (é de 5%, com margem de tolerância de 10% sobre o resultado final).",
+        "Dizer que o prazo para propor metas diferentes é 30 de abril (é 1º de agosto do ano anterior).",
+        "Dizer que a PRF não pode propor metas diferentes (CETRAN, CONTRANDIFE e PRF podem, em suas circunscrições).",
+        "Dizer que a proposta de meta diferente vale sem audiência pública (sem consulta ou audiência pública prévia não tem validade).",
+        "Dizer que só os órgãos do SNT podem cadastrar produtos (também o setor privado, a academia, associações e ONGs).",
+        "Dizer que o PNATRANS é coordenado pelo CONTRAN (a coordenação e supervisão são do órgão máximo executivo de trânsito da União)."
+      ],
+      "questoes": [
+        {
+          "id": "a55-q031",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Todos os órgãos e entidades do Sistema Nacional de Trânsito devem executar produtos no PNATRANS que contribuam com a redução de mortes e lesões, no limite de suas competências legais.",
+          "gabarito": "C",
+          "comentario": "Certo. Art. 7º: todos os órgãos e entidades do SNT devem executar produtos no PNATRANS que contribuam com a redução de mortes e lesões, no limite de suas competências legais, em alinhamento com a nova Década de Ação da ONU.",
+          "dispositivo": "Res. CONTRAN 1.004/2023, art. 7º"
+        },
+        {
+          "id": "a55-q032",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Os órgãos do SNT devem executar os produtos do Anexo ou propor novos produtos de sua responsabilidade.",
+          "gabarito": "C",
+          "comentario": "Certo. Art. 7º, § 1º: os órgãos do SNT executam os produtos do Anexo ou propõem novos produtos de sua responsabilidade.",
+          "dispositivo": "Res. CONTRAN 1.004/2023, art. 7º, § 1º"
+        },
+        {
+          "id": "a55-q033",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Podem cadastrar produtos no PNATRANS o setor privado, a academia, as associações de classe e as organizações não governamentais.",
+          "gabarito": "C",
+          "comentario": "Certo. Art. 7º, § 2º: além dos órgãos do SNT, podem cadastrar produtos outros órgãos governamentais, o setor privado, a academia, as associações de classe, as ONGs e a sociedade organizada.",
+          "dispositivo": "Res. CONTRAN 1.004/2023, art. 7º, § 2º"
+        },
+        {
+          "id": "a55-q034",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Somente os órgãos e entidades do SNT podem cadastrar produtos no PNATRANS.",
+          "gabarito": "E",
+          "comentario": "Também podem os demais órgãos governamentais, o setor privado, a academia, associações, ONGs e a sociedade organizada.",
+          "dispositivo": "Res. CONTRAN 1.004/2023, art. 7º, § 2º"
+        },
+        {
+          "id": "a55-q035",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Os procedimentos para cadastramento de produtos e resultados são definidos pelo órgão máximo executivo de trânsito da União.",
+          "gabarito": "C",
+          "comentario": "Certo. Art. 7º, § 3º: os procedimentos de cadastramento de produtos e de seus resultados são definidos pelo órgão máximo executivo de trânsito da União.",
+          "dispositivo": "Res. CONTRAN 1.004/2023, art. 7º, § 3º"
+        },
+        {
+          "id": "a55-q036",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "A meta do PNATRANS é, no período de dez anos, reduzir no mínimo à metade o índice de mortes no trânsito por cem mil habitantes, relativamente ao índice apurado em 2020.",
+          "gabarito": "C",
+          "comentario": "Certo. Art. 8º: a meta é reduzir, em dez anos, pelo menos à metade o índice de mortes por cem mil habitantes, tomando como base o índice apurado em 2020.",
+          "dispositivo": "Res. CONTRAN 1.004/2023, art. 8º"
+        },
+        {
+          "id": "a55-q037",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "A meta do PNATRANS é reduzir à metade o número total de mortes, tomando como base o ano de 2018.",
+          "gabarito": "E",
+          "comentario": "A meta é sobre o índice por cem mil habitantes, relativo a 2020.",
+          "dispositivo": "Res. CONTRAN 1.004/2023, art. 8º"
+        },
+        {
+          "id": "a55-q038",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Para o cálculo do índice, considera-se a população estimada anualmente pelo IBGE.",
+          "gabarito": "C",
+          "comentario": "Certo. Art. 8º, parágrafo único: no cálculo do índice, usa-se a população estimada anualmente pelo IBGE.",
+          "dispositivo": "Res. CONTRAN 1.004/2023, art. 8º, p. único"
+        },
+        {
+          "id": "a55-q039",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O índice de mortes é aplicado em âmbito nacional e a Estados, Distrito Federal e Municípios.",
+          "gabarito": "C",
+          "comentario": "Certo. Art. 9º: o índice de mortes se aplica ao âmbito nacional e também a Estados, Distrito Federal e Municípios.",
+          "dispositivo": "Res. CONTRAN 1.004/2023, art. 9º"
+        },
+        {
+          "id": "a55-q040",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Para cada ente, a meta anual é de redução de 20% do índice de mortes por cem mil habitantes, a contar do índice apurado em 2020, com margem de tolerância de 10% sobre o resultado final.",
+          "gabarito": "E",
+          "comentario": "Errado. O item trocou “5%” por “20%”; o correto é “5%”. (Res. CONTRAN 1.004/2023, art. 9º, § 1º).",
+          "dispositivo": "Res. CONTRAN 1.004/2023, art. 9º, § 1º"
+        },
+        {
+          "id": "a55-q041",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "A meta anual de redução do índice é de 10%, com tolerância de 5%.",
+          "gabarito": "E",
+          "comentario": "A meta anual é de 5%, com margem de tolerância de 10% sobre o resultado final.",
+          "dispositivo": "Res. CONTRAN 1.004/2023, art. 9º, § 1º"
+        },
+        {
+          "id": "a55-q042",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "JARI, CONTRANDIFE e PRF, em suas circunscrições, podem propor ao CONTRAN metas diferentes, desde que fundamentadas e encaminhadas até 1º de agosto do ano anterior.",
+          "gabarito": "E",
+          "comentario": "Errado. O item trocou “CETRAN” por “JARI”; o correto é “CETRAN”. (Res. CONTRAN 1.004/2023, art. 9º, § 2º).",
+          "dispositivo": "Res. CONTRAN 1.004/2023, art. 9º, § 2º"
+        },
+        {
+          "id": "a55-q043",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O prazo para os CETRAN, o CONTRANDIFE e a PRF proporem metas diferentes é 30 de abril do ano anterior.",
+          "gabarito": "E",
+          "comentario": "Errado. O prazo para propor metas diferentes é até 1º de agosto do ano anterior (art. 9º, § 2º), e não 30 de abril.",
+          "dispositivo": "Res. CONTRAN 1.004/2023, art. 9º, § 2º"
+        },
+        {
+          "id": "a55-q044",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "A proposta de meta diferente não terá validade se for encaminhada sem consulta ou audiência pública prévia para manifestação da sociedade.",
+          "gabarito": "C",
+          "comentario": "Certo. Art. 9º, § 3º: a proposta de meta diferente não vale se for encaminhada sem consulta ou audiência pública prévia para a sociedade se manifestar.",
+          "dispositivo": "Res. CONTRAN 1.004/2023, art. 9º, § 3º"
+        },
+        {
+          "id": "a55-q045",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "A Polícia Rodoviária Federal não pode propor metas diferentes ao CONTRAN, pois isso cabe apenas aos CETRAN.",
+          "gabarito": "E",
+          "comentario": "Errado. A PRF também pode propor metas diferentes ao CONTRAN, no âmbito de sua circunscrição, junto com os CETRAN e o CONTRANDIFE (art. 9º, § 2º).",
+          "dispositivo": "Res. CONTRAN 1.004/2023, art. 9º, § 2º"
+        },
+        {
+          "id": "a55-q046",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O órgão máximo executivo de trânsito da União é o responsável pela coordenação e supervisão do PNATRANS.",
+          "gabarito": "C",
+          "comentario": "Certo. Art. 10: o órgão máximo executivo de trânsito da União (a Senatran) coordena e supervisiona o PNATRANS.",
+          "dispositivo": "Res. CONTRAN 1.004/2023, art. 10",
+          "soSimulado": true
+        },
+        {
+          "id": "a55-q047",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O órgão máximo executivo de trânsito da União estabelece os procedimentos para o cálculo dos índices e os mecanismos de monitoramento e transparência dos resultados.",
+          "gabarito": "C",
+          "comentario": "Certo. Art. 10: o órgão máximo executivo da União fixa os procedimentos de cálculo dos índices dos arts. 8º e 9º e os mecanismos de monitoramento e de transparência dos resultados.",
+          "dispositivo": "Res. CONTRAN 1.004/2023, art. 10",
+          "soSimulado": true
+        },
+        {
+          "id": "a55-q048",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Para a coordenação, o órgão máximo executivo conta com o apoio da Câmara Temática de Gestão e Coordenação do PNATRANS.",
+          "gabarito": "C",
+          "comentario": "Certo. Art. 10, parágrafo único: para cumprir essa coordenação, o órgão máximo executivo conta com o apoio da Câmara Temática de Gestão e Coordenação do PNATRANS.",
+          "dispositivo": "Res. CONTRAN 1.004/2023, art. 10, p. único",
+          "soSimulado": true
+        },
+        {
+          "id": "a55-q049",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "A coordenação do PNATRANS é do CONTRAN, sem participação do órgão máximo executivo da União.",
+          "gabarito": "E",
+          "comentario": "A coordenação e supervisão são do órgão máximo executivo de trânsito da União.",
+          "dispositivo": "Res. CONTRAN 1.004/2023, art. 10",
+          "soSimulado": true
+        },
+        {
+          "id": "a55-q050",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Ficam delegadas ao órgão máximo executivo de trânsito da União as competências previstas nos §§ 8º, 13 e 14 do art. 326-A do CTB.",
+          "gabarito": "C",
+          "comentario": "Certo. Art. 11: ficam delegadas ao órgão máximo executivo de trânsito da União as competências dos §§ 8º, 13 e 14 do art. 326-A do CTB.",
+          "dispositivo": "Res. CONTRAN 1.004/2023, art. 11",
+          "soSimulado": true
+        },
+        {
+          "id": "a55-q051",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O Anexo da resolução está disponível no sítio eletrônico do órgão máximo executivo de trânsito da União.",
+          "gabarito": "C",
+          "comentario": "Certo. Art. 12: o Anexo da resolução fica disponível no sítio eletrônico do órgão máximo executivo de trânsito da União.",
+          "dispositivo": "Res. CONTRAN 1.004/2023, art. 12",
+          "soSimulado": true
+        },
+        {
+          "id": "a55-q052",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "A Resolução 1.004/2023 revogou a Resolução CONTRAN nº 870/2021.",
+          "gabarito": "C",
+          "comentario": "Certo. Art. 13: a Res. 1.004/2023 revoga a Resolução CONTRAN 870, de 13/09/2021.",
+          "dispositivo": "Res. CONTRAN 1.004/2023, art. 13",
+          "soSimulado": true
+        },
+        {
+          "id": "a55-q053",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "A Resolução 1.004/2023 entrou em vigor em 2 de janeiro de 2024.",
+          "gabarito": "C",
+          "comentario": "Certo. Art. 14: a Res. 1.004/2023 entra em vigor em 2 de janeiro de 2024.",
+          "dispositivo": "Res. CONTRAN 1.004/2023, art. 14",
+          "soSimulado": true
+        },
+        {
+          "id": "a55-q054",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "A Resolução 1.004/2023 entrou em vigor na data da publicação, em 26 de dezembro de 2023.",
+          "gabarito": "E",
+          "comentario": "Errado. A resolução entra em vigor em 2 de janeiro de 2024 (art. 14), e não na data da publicação.",
+          "dispositivo": "Res. CONTRAN 1.004/2023, art. 14",
+          "soSimulado": true
+        },
+        {
+          "id": "a55-q055",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O índice de mortes de que trata a resolução é aplicado apenas em âmbito nacional.",
+          "gabarito": "E",
+          "comentario": "Errado. O índice de mortes se aplica em âmbito nacional e também a Estados, Distrito Federal e Municípios (art. 9º).",
+          "dispositivo": "Res. CONTRAN 1.004/2023, art. 9º",
+          "soSimulado": true
+        },
+        {
+          "id": "a55-q056",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "As proposições de metas diferentes do § 1º do art. 9º dispensam consulta ou audiência pública quando fundamentadas.",
+          "gabarito": "E",
+          "comentario": "Sem consulta ou audiência pública prévia, as proposições não têm validade.",
+          "dispositivo": "Res. CONTRAN 1.004/2023, art. 9º, § 3º",
+          "soSimulado": true
+        },
+        {
+          "id": "a55-q057",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "A coordenação e a supervisão do PNATRANS cabem a cada Cetran, em seu Estado.",
+          "gabarito": "E",
+          "comentario": "Errado. A coordenação e a supervisão do PNATRANS cabem ao órgão máximo executivo de trânsito da União (art. 10), e não a cada CETRAN.",
+          "dispositivo": "Res. CONTRAN 1.004/2023, art. 10",
+          "soSimulado": true
+        }
+      ]
+    },
+    {
+      "id": "a55-b3",
+      "titulo": "CTB: metas do PNATRANS no art. 326-A e datas comemorativas (arts. 326, 326-A, 326-B e 326-C)",
+      "incidencia": "alta",
+      "lei": {
+        "artigo": "CTB, arts. 326, 326-A, 326-B e 326-C",
+        "texto": "Art. 326. A Semana Nacional de Trânsito será comemorada anualmente no período compreendido entre 18 e 25 de setembro.\n\nArt. 326-A. A atuação dos integrantes do Sistema Nacional de Trânsito, no que se refere ao Plano Nacional de Redução de Mortes e Lesões no Trânsito (Pnatrans), deverá ser direcionada prioritariamente para o cumprimento da meta anual de redução do índice de mortes por grupo de habitantes, apurado anualmente por Estado e pelo Distrito Federal, detalhando-se os dados levantados e as ações realizadas em vias federais, estaduais, distritais e municipais, na forma regulamentada pelo Contran. § 1º O objetivo geral do estabelecimento de metas é, ao final de 2030, reduzir à metade, no mínimo, o índice de mortes por grupo de habitantes, relativamente ao índice apurado em 2020. § 2º As metas expressam a diferença a menor, em base percentual, entre os índices mais recentes, oficialmente apurados, e os índices que se pretende alcançar. § 3º A decisão que fixar as metas anuais estabelecerá as respectivas margens de tolerância. § 4º As metas serão fixadas pelo Contran para os Estados e para o Distrito Federal, mediante propostas fundamentadas dos Cetran, do Contrandife e da Polícia Rodoviária Federal, no âmbito das respectivas circunscrições.\n\n§ 5º Antes de submeterem as propostas ao Contran, os Cetran, o Contrandife e a Polícia Rodoviária Federal realizarão consulta ou audiência pública para manifestação da sociedade sobre as metas a serem propostas. § 6º As propostas dos Cetran, do Contrandife e da Polícia Rodoviária Federal serão encaminhadas ao Contran até o dia 1º de agosto de cada ano, conforme regulamentação do Contran. § 7º As metas fixadas serão divulgadas em setembro, durante a Semana Nacional de Trânsito, assim como o desempenho, absoluto e relativo, de cada Estado e do Distrito Federal no cumprimento das metas vigentes no ano anterior, detalhados os dados levantados e as ações realizadas por vias federais, estaduais e municipais, devendo tais informações permanecer à disposição do público na rede mundial de computadores, em sítio eletrônico do órgão máximo executivo de trânsito da União. § 8º O Contran, ouvidos os Cetran, o Contrandife, a Polícia Rodoviária Federal e os demais órgãos do Sistema Nacional de Trânsito, definirá as fórmulas para apuração do índice de que trata este artigo, assim como a metodologia para a coleta e o tratamento dos dados estatísticos necessários para a composição dos termos das fórmulas.\n\n§ 9º Os dados estatísticos coletados em cada Estado e no Distrito Federal serão tratados e consolidados pelos respectivos órgãos ou entidades executivos de trânsito, que os repassarão ao órgão máximo executivo de trânsito da União, conforme regulamentação do Contran. § 10. Os dados estatísticos sujeitos à consolidação pelo órgão ou entidade executivos de trânsito do Estado ou do Distrito Federal compreendem os coletados naquela circunscrição: I - pela Polícia Rodoviária Federal e pelo órgão executivo rodoviário da União; II - pela Polícia Militar e pelo órgão ou entidade executivos rodoviários do Estado ou do Distrito Federal; III - pelos órgãos ou entidades executivos rodoviários e pelos órgãos ou entidades executivos de trânsito dos Municípios. § 11. O cálculo do índice, para cada Estado e para o Distrito Federal, será feito pelo órgão máximo executivo de trânsito da União, ouvidos os Cetran, o Contrandife, a Polícia Rodoviária Federal e os demais órgãos do Sistema Nacional de Trânsito. § 12. Os índices serão divulgados oficialmente até o dia 30 de abril de cada ano.\n\n§ 13. Com base em índices parciais, apurados no decorrer do ano, o Contran, os Cetran e o Contrandife poderão recomendar aos integrantes do Sistema Nacional de Trânsito alterações nas ações, projetos e programas em desenvolvimento ou previstos, com o fim de atingir as metas fixadas para cada um dos Estados e para o Distrito Federal. § 14. A partir da análise de desempenho a que se refere o § 7º deste artigo, o Contran elaborará e divulgará, também durante a Semana Nacional de Trânsito: I - duas classificações ordenadas dos Estados e do Distrito Federal, uma referente ao ano analisado e outra que considere a evolução do desempenho dos Estados e do Distrito Federal desde o início das análises; II - relatório a respeito do cumprimento do objetivo geral do estabelecimento de metas previsto no § 1º deste artigo.\n\nArt. 326-B. É instituída a Semana Nacional de Prevenção a Acidentes com Motociclistas, a ser realizada, anualmente, na semana que compreender o dia 27 do mês de julho, o qual é instituído como o Dia Nacional do Motociclista. Art. 326-C. Fica reconhecido o terceiro domingo do mês de novembro de cada ano como o Dia Mundial em Memória das Vítimas do Trânsito."
+      },
+      "explicacao": "**SEMANA NACIONAL DE TRÂNSITO (art. 326):** **comemorada todo ano entre 18 e 25 de SETEMBRO.**\n\n**O ART. 326-A · METAS DO PNATRANS NO CTB (a lei mãe da Res. 1.004/2023):**\n\n**CAPUT: a atuação dos integrantes do SNT, no PNATRANS, deve ser direcionada PRIORITARIAMENTE para o cumprimento da META ANUAL de redução do ÍNDICE DE MORTES por grupo de habitantes, apurado por ESTADO e pelo DF, detalhando dados e ações em vias FEDERAIS, ESTADUAIS, DISTRITAIS e MUNICIPAIS, na forma regulamentada pelo Contran.**\n\n**OBJETIVO GERAL (§ 1º): ao FINAL DE 2030, REDUZIR À METADE, NO MÍNIMO, o índice de mortes por grupo de habitantes, em relação ao índice de 2020.** **Metas (§ 2º): expressam a DIFERENÇA A MENOR, em BASE PERCENTUAL, entre os índices mais recentes e os pretendidos; a decisão que fixa as metas anuais estabelece as MARGENS DE TOLERÂNCIA (§ 3º).**\n\n**QUEM FIXA E COMO (§§ 4º a 7º):** **as metas são fixadas pelo CONTRAN para ESTADOS e DF, por PROPOSTAS FUNDAMENTADAS dos CETRAN, do CONTRANDIFE e da PRF (§ 4º); ANTES, esses órgãos fazem CONSULTA ou AUDIÊNCIA PÚBLICA (§ 5º); as propostas vão ao CONTRAN ATÉ 1º DE AGOSTO de cada ano (§ 6º).** **As metas fixadas e o DESEMPENHO (absoluto e relativo) de cada Estado e do DF no ano anterior são DIVULGADOS em SETEMBRO, na SEMANA NACIONAL DE TRÂNSITO, em sítio do órgão máximo da União (§ 7º).**\n\n**FÓRMULAS, DADOS E CÁLCULO (§§ 8º a 12):** **o CONTRAN, ouvidos CETRAN, CONTRANDIFE, PRF e demais órgãos, define as FÓRMULAS e a METODOLOGIA de coleta de dados (§ 8º).** **Os dados de cada Estado e do DF são TRATADOS e CONSOLIDADOS pelos órgãos EXECUTIVOS DE TRÂNSITO estaduais e distrital, que os repassam ao órgão máximo da União (§ 9º); incluem os coletados NAQUELA CIRCUNSCRIÇÃO pela PRF e pelo órgão rodoviário da UNIÃO; pela POLÍCIA MILITAR e órgãos rodoviários do Estado ou DF; pelos órgãos rodoviários e de trânsito dos MUNICÍPIOS (§ 10).** **O CÁLCULO do índice de cada Estado e do DF é feito pelo órgão máximo executivo de trânsito da UNIÃO (§ 11).** **Os índices são divulgados ATÉ 30 DE ABRIL de cada ano (§ 12).**\n\n**AJUSTES E RANKING (§§ 13 e 14):** **com índices PARCIAIS no ano, o CONTRAN, os CETRAN e o CONTRANDIFE podem RECOMENDAR alterações nas ações, projetos e programas (§ 13).** **Na Semana Nacional de Trânsito o CONTRAN divulga DUAS CLASSIFICAÇÕES ordenadas dos Estados e do DF (uma do ANO analisado e outra da EVOLUÇÃO do desempenho) e um RELATÓRIO sobre o cumprimento do objetivo geral (§ 14).**\n\n**OUTRAS DATAS:** **ART. 326-B: SEMANA NACIONAL DE PREVENÇÃO A ACIDENTES COM MOTOCICLISTAS, na semana que inclui 27 DE JULHO, instituído como DIA NACIONAL DO MOTOCICLISTA.** **ART. 326-C: TERCEIRO DOMINGO DE NOVEMBRO = DIA MUNDIAL EM MEMÓRIA DAS VÍTIMAS DO TRÂNSITO.**",
+      "resumo": [
+        "A Semana Nacional de Trânsito é comemorada todo ano entre 18 e 25 de setembro.",
+        "O art. 326-A manda que o SNT priorize a meta anual de redução do índice de mortes por grupo de habitantes, apurado por Estado e DF.",
+        "Objetivo geral: ao final de 2030, reduzir à metade, no mínimo, o índice de mortes em relação a 2020; as metas anuais têm margens de tolerância.",
+        "O Contran fixa as metas, a partir de propostas fundamentadas dos Cetran, do Contrandife e da PRF, precedidas de consulta ou audiência pública e enviadas até 1º de agosto.",
+        "As metas e o desempenho do ano anterior são divulgados em setembro, na Semana Nacional de Trânsito.",
+        "O Contran define as fórmulas; os órgãos executivos de trânsito estaduais e distrital consolidam os dados (inclusive os da PRF, da PM e dos municípios); a União calcula o índice, divulgado até 30 de abril.",
+        "Na Semana Nacional de Trânsito o Contran divulga duas classificações dos Estados e do DF e o relatório sobre o objetivo geral.",
+        "A Semana Nacional de Prevenção a Acidentes com Motociclistas inclui 27 de julho (Dia Nacional do Motociclista); o terceiro domingo de novembro é o Dia Mundial em Memória das Vítimas do Trânsito."
+      ],
+      "macete": "Semana Nacional de Trânsito: 18 a 25 de setembro. 326-A: objetivo ao final de 2030 · metade · base 2020 · propostas até 1º de AGOSTO (com audiência pública) · metas divulgadas em SETEMBRO · índices até 30 de ABRIL · cálculo pela UNIÃO · 2 classificações + relatório. Motociclista: semana do dia 27 de JULHO. Memória das vítimas: 3º DOMINGO de NOVEMBRO.",
+      "pegadinhas": [
+        "Dizer que a Semana Nacional de Trânsito é em outubro ou vai de 18 a 25 de agosto (é de 18 a 25 de setembro).",
+        "Dizer que as propostas de metas vão ao Contran até 30 de abril (até 1º de agosto; 30 de abril é a divulgação dos índices).",
+        "Dizer que as metas são fixadas pelos Cetran (o Contran as fixa, a partir das propostas).",
+        "Dizer que a PRF não participa da proposta de metas (os Cetran, o Contrandife e a PRF propõem).",
+        "Dizer que o cálculo do índice de cada Estado é feito pelo Cetran (é feito pelo órgão máximo executivo de trânsito da União).",
+        "Dizer que o objetivo geral é reduzir à metade até 2025 (ao final de 2030).",
+        "Dizer que o Dia Nacional do Motociclista é 27 de junho (27 de julho).",
+        "Dizer que o Dia Mundial em Memória das Vítimas do Trânsito é o primeiro domingo de novembro (é o terceiro)."
+      ],
+      "questoes": [
+        {
+          "id": "a55-q058",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "A Semana Nacional de Trânsito será comemorada anualmente no período compreendido entre 18 e 25 de setembro.",
+          "gabarito": "C",
+          "comentario": "Certo. Art. 326 do CTB: a Semana Nacional de Trânsito é comemorada todo ano entre 18 e 25 de setembro.",
+          "dispositivo": "CTB, art. 326"
+        },
+        {
+          "id": "a55-q059",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "A Semana Nacional de Trânsito é comemorada entre 18 e 25 de outubro.",
+          "gabarito": "E",
+          "comentario": "Errado. A Semana Nacional de Trânsito é entre 18 e 25 de setembro (art. 326), e não de outubro.",
+          "dispositivo": "CTB, art. 326"
+        },
+        {
+          "id": "a55-q060",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "A atuação dos integrantes do SNT, no que se refere ao Pnatrans, deve ser direcionada prioritariamente para o cumprimento da meta anual de redução do índice de mortes por grupo de habitantes, apurado por Estado e pelo DF.",
+          "gabarito": "C",
+          "comentario": "Certo. Art. 326-A, caput: a atuação dos integrantes do SNT quanto ao PNATRANS deve priorizar o cumprimento da meta anual de redução do índice de mortes por grupo de habitantes, apurado por Estado e pelo DF.",
+          "dispositivo": "CTB, art. 326-A"
+        },
+        {
+          "id": "a55-q061",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O objetivo geral do estabelecimento de metas é, ao final de 2030, reduzir à metade, no mínimo, o índice de mortes por grupo de habitantes, relativamente ao índice apurado em 2020.",
+          "gabarito": "C",
+          "comentario": "Certo. Art. 326-A, § 1º: o objetivo geral é, ao final de 2030, reduzir pelo menos à metade o índice de mortes por grupo de habitantes, em comparação com o de 2020.",
+          "dispositivo": "CTB, art. 326-A, § 1º"
+        },
+        {
+          "id": "a55-q062",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O objetivo geral das metas é reduzir à metade o índice de mortes até 2025, com base no índice de 2018.",
+          "gabarito": "E",
+          "comentario": "Errado. O objetivo geral é reduzir à metade o índice de mortes ao final de 2030, tomando como base o índice de 2020 (art. 326-A, § 1º). Não é 2025 nem 2018.",
+          "dispositivo": "CTB, art. 326-A, § 1º"
+        },
+        {
+          "id": "a55-q063",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "As metas expressam a diferença a menor, em base percentual, entre os índices mais recentes oficialmente apurados e os índices que se pretende alcançar.",
+          "gabarito": "C",
+          "comentario": "Certo. Art. 326-A, § 2º: as metas expressam a diferença a menor, em percentual, entre os índices mais recentes oficialmente apurados e os índices que se pretende alcançar.",
+          "dispositivo": "CTB, art. 326-A, § 2º"
+        },
+        {
+          "id": "a55-q064",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "A decisão que fixar as metas anuais estabelecerá as respectivas margens de tolerância.",
+          "gabarito": "C",
+          "comentario": "Certo. Art. 326-A, § 3º: a decisão que fixar as metas anuais estabelece também as margens de tolerância.",
+          "dispositivo": "CTB, art. 326-A, § 3º"
+        },
+        {
+          "id": "a55-q065",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "As metas serão fixadas pelo Contran para os Estados e para o DF, mediante propostas fundamentadas dos Cetran, do Contrandife e da Polícia Militar, no âmbito das respectivas circunscrições.",
+          "gabarito": "E",
+          "comentario": "Errado. O item trocou “Polícia Rodoviária Federal” por “Polícia Militar”; o correto é “Polícia Rodoviária Federal”. (CTB, art. 326-A, § 4º).",
+          "dispositivo": "CTB, art. 326-A, § 4º"
+        },
+        {
+          "id": "a55-q066",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "As metas anuais são fixadas diretamente pelos Cetran, sem necessidade de decisão do Contran.",
+          "gabarito": "E",
+          "comentario": "Errado. As metas são fixadas pelo Contran, mediante propostas fundamentadas dos Cetran, do Contrandife e da PRF (art. 326-A, § 4º). Os Cetran só propõem.",
+          "dispositivo": "CTB, art. 326-A, § 4º"
+        },
+        {
+          "id": "a55-q067",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Antes de submeterem as propostas ao Contran, os Cetran, o Contrandife e a PRF realizarão consulta ou audiência pública para manifestação da sociedade.",
+          "gabarito": "C",
+          "comentario": "Certo. Art. 326-A, § 5º: antes de mandar as propostas ao Contran, os Cetran, o Contrandife e a PRF fazem consulta ou audiência pública para ouvir a sociedade.",
+          "dispositivo": "CTB, art. 326-A, § 5º"
+        },
+        {
+          "id": "a55-q068",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "As propostas dos Cetran, do Contrandife e da PRF serão encaminhadas ao Contran até o dia 1º de agosto de cada ano.",
+          "gabarito": "C",
+          "comentario": "Certo. Art. 326-A, § 6º: as propostas são enviadas ao Contran até 1º de agosto de cada ano, conforme regulamentação do Contran.",
+          "dispositivo": "CTB, art. 326-A, § 6º"
+        },
+        {
+          "id": "a55-q069",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "As propostas de metas devem ser encaminhadas ao Contran até 30 de abril de cada ano.",
+          "gabarito": "E",
+          "comentario": "O prazo é 1º de agosto; 30 de abril é a data limite de divulgação dos índices.",
+          "dispositivo": "CTB, art. 326-A, §§ 6º e 12"
+        },
+        {
+          "id": "a55-q070",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "As metas fixadas serão divulgadas em setembro, durante a Semana Nacional de Trânsito, assim como o desempenho de cada Estado e do DF no cumprimento das metas vigentes no ano anterior.",
+          "gabarito": "C",
+          "comentario": "Certo. Art. 326-A, § 7º: as metas fixadas são divulgadas em setembro, na Semana Nacional de Trânsito, junto com o desempenho de cada Estado e do DF no cumprimento das metas do ano anterior.",
+          "dispositivo": "CTB, art. 326-A, § 7º"
+        },
+        {
+          "id": "a55-q071",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O Contran, ouvidos os Cetran, o Contrandife, a PRF e os demais órgãos do SNT, definirá as fórmulas para apuração do índice e a metodologia para a coleta e o tratamento dos dados estatísticos.",
+          "gabarito": "C",
+          "comentario": "Certo. Art. 326-A, § 8º: o Contran, depois de ouvir os Cetran, o Contrandife, a PRF e os demais órgãos do SNT, define as fórmulas do índice e a metodologia de coleta e tratamento dos dados.",
+          "dispositivo": "CTB, art. 326-A, § 8º"
+        },
+        {
+          "id": "a55-q072",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Os dados estatísticos coletados em cada Estado e no DF serão tratados e consolidados pelos respectivos órgãos ou entidades executivos de trânsito, que os repassarão ao órgão máximo executivo de trânsito da União.",
+          "gabarito": "C",
+          "comentario": "Certo. Art. 326-A, § 9º: os dados de cada Estado e do DF são tratados e consolidados pelos órgãos executivos de trânsito locais, que os repassam ao órgão máximo executivo da União.",
+          "dispositivo": "CTB, art. 326-A, § 9º"
+        },
+        {
+          "id": "a55-q073",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Os dados sujeitos à consolidação estadual incluem os coletados na circunscrição pela PRF e pelo órgão executivo rodoviário da União.",
+          "gabarito": "C",
+          "comentario": "Certo. Art. 326-A, § 10, I: entre os dados consolidados pelo órgão estadual ou distrital estão os coletados na circunscrição pela PRF e pelo órgão executivo rodoviário da União.",
+          "dispositivo": "CTB, art. 326-A, § 10",
+          "soSimulado": true
+        },
+        {
+          "id": "a55-q074",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Os dados coletados pela Polícia Rodoviária Federal não entram na consolidação estadual do Pnatrans.",
+          "gabarito": "E",
+          "comentario": "Entram os dados coletados pela PRF e pelo órgão rodoviário da União na circunscrição do Estado ou do DF.",
+          "dispositivo": "CTB, art. 326-A, § 10, I",
+          "soSimulado": true
+        },
+        {
+          "id": "a55-q075",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O cálculo do índice, para cada Estado e para o DF, será feito pelo órgão máximo executivo de trânsito da União.",
+          "gabarito": "C",
+          "comentario": "Certo. Art. 326-A, § 11: o cálculo do índice de cada Estado e do DF é feito pelo órgão máximo executivo de trânsito da União, ouvidos os Cetran, o Contrandife, a PRF e os demais órgãos do SNT.",
+          "dispositivo": "CTB, art. 326-A, § 11",
+          "soSimulado": true
+        },
+        {
+          "id": "a55-q076",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O cálculo do índice de cada Estado é feito pelo respectivo Cetran.",
+          "gabarito": "E",
+          "comentario": "É feito pelo órgão máximo executivo de trânsito da União, ouvidos os Cetran e os demais órgãos.",
+          "dispositivo": "CTB, art. 326-A, § 11",
+          "soSimulado": true
+        },
+        {
+          "id": "a55-q077",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Os índices serão divulgados oficialmente até o dia 30 de abril de cada ano.",
+          "gabarito": "C",
+          "comentario": "Certo. Art. 326-A, § 12: os índices são divulgados oficialmente até 30 de abril de cada ano.",
+          "dispositivo": "CTB, art. 326-A, § 12",
+          "soSimulado": true
+        },
+        {
+          "id": "a55-q078",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Com base em índices parciais, o Contran, os Cetran e o Contrandife podem recomendar aos integrantes do SNT alterações nas ações, projetos e programas.",
+          "gabarito": "C",
+          "comentario": "Certo. Art. 326-A, § 13: com base em índices parciais, o Contran, os Cetran e o Contrandife podem recomendar aos integrantes do SNT alterações nas ações, projetos e programas.",
+          "dispositivo": "CTB, art. 326-A, § 13",
+          "soSimulado": true
+        },
+        {
+          "id": "a55-q079",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Durante a Semana Nacional de Trânsito, o Contran divulgará duas classificações ordenadas dos Estados e do DF, uma do ano analisado e outra da evolução do desempenho, e um relatório sobre o cumprimento do objetivo geral.",
+          "gabarito": "C",
+          "comentario": "Certo. Art. 326-A, § 14: na Semana Nacional de Trânsito, o Contran divulga duas classificações ordenadas dos Estados e do DF, uma do ano analisado e outra da evolução do desempenho, e um relatório sobre o cumprimento do objetivo geral.",
+          "dispositivo": "CTB, art. 326-A, § 14",
+          "soSimulado": true
+        },
+        {
+          "id": "a55-q080",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O Contran divulga uma única classificação dos Estados, referente apenas ao ano analisado.",
+          "gabarito": "E",
+          "comentario": "São duas classificações: a do ano analisado e a da evolução do desempenho.",
+          "dispositivo": "CTB, art. 326-A, § 14, I",
+          "soSimulado": true
+        },
+        {
+          "id": "a55-q081",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "A Semana Nacional de Prevenção a Acidentes com Motociclistas é realizada anualmente na semana que compreender o dia 27 de julho, instituído como Dia Nacional do Motociclista.",
+          "gabarito": "C",
+          "comentario": "Certo. Art. 326-B: a Semana Nacional de Prevenção a Acidentes com Motociclistas é anual e inclui o dia 27 de julho, o Dia Nacional do Motociclista.",
+          "dispositivo": "CTB, art. 326-B",
+          "soSimulado": true
+        },
+        {
+          "id": "a55-q082",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O Dia Nacional do Motociclista é 27 de junho.",
+          "gabarito": "E",
+          "comentario": "Errado. O Dia Nacional do Motociclista é 27 de julho (art. 326-B), e não 27 de junho.",
+          "dispositivo": "CTB, art. 326-B",
+          "soSimulado": true
+        },
+        {
+          "id": "a55-q083",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O terceiro domingo de novembro é o Dia Mundial em Memória das Vítimas do Trânsito.",
+          "gabarito": "C",
+          "comentario": "Certo. Art. 326-C: o terceiro domingo de novembro é o Dia Mundial em Memória das Vítimas do Trânsito.",
+          "dispositivo": "CTB, art. 326-C",
+          "soSimulado": true
+        },
+        {
+          "id": "a55-q084",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O Dia Mundial em Memória das Vítimas do Trânsito é o primeiro domingo de novembro.",
+          "gabarito": "E",
+          "comentario": "Errado. O Dia Mundial em Memória das Vítimas do Trânsito é o terceiro domingo de novembro (art. 326-C), e não o primeiro.",
+          "dispositivo": "CTB, art. 326-C",
+          "soSimulado": true
+        },
+        {
+          "id": "a55-q085",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O cálculo do índice de cada Estado é divulgado oficialmente até 1º de agosto de cada ano.",
+          "gabarito": "E",
+          "comentario": "Os índices são divulgados até 30 de abril; 1º de agosto é o prazo das propostas de metas.",
+          "dispositivo": "CTB, art. 326-A, §§ 6º e 12",
+          "soSimulado": true
+        },
+        {
+          "id": "a55-q086",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Os dados coletados pela Polícia Militar e pelos órgãos rodoviários do Estado ficam fora da consolidação estadual do Pnatrans.",
+          "gabarito": "E",
+          "comentario": "Entram na consolidação, junto com os da PRF, do órgão rodoviário da União e dos municípios.",
+          "dispositivo": "CTB, art. 326-A, § 10",
+          "soSimulado": true
+        },
+        {
+          "id": "a55-q087",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O Contran não pode recomendar mudanças nas ações em curso durante o ano, só ao final do período.",
+          "gabarito": "E",
+          "comentario": "Com base em índices parciais, o Contran, os Cetran e o Contrandife podem recomendar alterações nas ações, projetos e programas.",
+          "dispositivo": "CTB, art. 326-A, § 13",
+          "soSimulado": true
+        }
+      ]
+    },
+    {
+      "id": "a55-b4",
+      "titulo": "CTB: disposições finais que ainda faltavam: leilão de veículo não reclamado (art. 328), certidão dos condutores, livros dos estabelecimentos e manual do veículo (arts. 8º, 327 a 330 e 338)",
+      "incidencia": "media",
+      "lei": {
+        "artigo": "CTB, arts. 8º, 327, 328, 329, 330 e 338",
+        "texto": "Art. 8º Os Estados, o Distrito Federal e os Municípios organizarão os respectivos órgãos e entidades executivos de trânsito e executivos rodoviários, estabelecendo os limites circunscricionais de suas atuações.\n\nArt. 327. A partir da publicação deste Código, somente poderão ser fabricados e licenciados veículos que obedeçam aos limites de peso e dimensões fixados na forma desta Lei, ressalvados os que vierem a ser regulamentados pelo CONTRAN.\n\nArt. 328. O veículo apreendido ou removido a qualquer título e não reclamado por seu proprietário dentro do prazo de sessenta dias, contado da data de recolhimento, será avaliado e levado a leilão, a ser realizado preferencialmente por meio eletrônico. § 1º Publicado o edital do leilão, a preparação poderá ser iniciada após trinta dias, contados da data de recolhimento do veículo, o qual será classificado em duas categorias: I – conservado, quando apresenta condições de segurança para trafegar; e II – sucata, quando não está apto a trafegar. § 2º Se não houver oferta igual ou superior ao valor da avaliação, o lote será incluído no leilão seguinte, quando será arrematado pelo maior lance, desde que por valor não inferior a cinquenta por cento do avaliado. § 3º Mesmo classificado como conservado, o veículo que for levado a leilão por duas vezes e não for arrematado será leiloado como sucata. § 4º É vedado o retorno do veículo leiloado como sucata à circulação. § 5º A cobrança das despesas com estada no depósito será limitada ao prazo de seis meses.\n\n§ 6º Os valores arrecadados em leilão deverão ser utilizados para custeio da realização do leilão, dividindo-se os custos entre os veículos arrematados, proporcionalmente ao valor da arrematação, e destinando-se os valores remanescentes, na seguinte ordem, para: I – as despesas com remoção e estada; II – os tributos vinculados ao veículo, na forma do § 10; III – os credores trabalhistas, tributários e titulares de crédito com garantia real, segundo a ordem de preferência estabelecida no art. 186 da Lei nº 5.172/1966 (Código Tributário Nacional); IV – as multas devidas ao órgão ou à entidade responsável pelo leilão; V – as demais multas devidas aos órgãos integrantes do Sistema Nacional de Trânsito, segundo a ordem cronológica; e VI – os demais créditos, segundo a ordem de preferência legal. § 7º Sendo insuficiente o valor arrecadado para quitar os débitos incidentes sobre o veículo, a situação será comunicada aos credores. § 8º Os órgãos públicos responsáveis serão comunicados do leilão previamente para que formalizem a desvinculação dos ônus incidentes sobre o veículo no prazo máximo de dez dias. § 9º Os débitos incidentes sobre o veículo antes da alienação administrativa ficam dele automaticamente desvinculados, sem prejuízo da cobrança contra o proprietário anterior. § 10. Aplica-se o disposto no § 9º inclusive ao débito relativo a tributo cujo fato gerador seja a propriedade, o domínio útil, a posse, a circulação ou o licenciamento de veículo.\n\n§ 11. Na hipótese de o antigo proprietário reaver o veículo, por qualquer meio, os débitos serão novamente vinculados ao bem, aplicando-se, nesse caso, o disposto nos §§ 1º, 2º e 3º do art. 271. § 12. Quitados os débitos, o saldo remanescente será depositado em conta específica do órgão responsável pela realização do leilão e ficará à disposição do antigo proprietário, devendo ser expedida notificação a ele, no máximo em trinta dias após a realização do leilão, para o levantamento do valor no prazo de cinco anos, após os quais o valor será transferido, definitivamente, para o fundo a que se refere o parágrafo único do art. 320. § 13. Aplica-se o disposto neste artigo, no que couber, ao animal recolhido, a qualquer título, e não reclamado por seu proprietário no prazo de sessenta dias, a contar da data de recolhimento, conforme regulamentação do CONTRAN. § 14. Se identificada a existência de restrição policial ou judicial sobre o prontuário do veículo, a autoridade responsável pela restrição será notificada para a retirada do bem do depósito, mediante a quitação das despesas com remoção e estada, ou para a autorização do leilão nos termos deste artigo. § 15. Se no prazo de 60 (sessenta) dias, a contar da notificação de que trata o § 14, não houver manifestação da autoridade responsável pela restrição judicial ou policial, estará o órgão de trânsito autorizado a promover o leilão do veículo nos termos deste artigo. § 16. Os veículos, sucatas e materiais inservíveis de bens automotores que se encontrarem nos depósitos há mais de 1 (um) ano poderão ser destinados à reciclagem, independentemente da existência de restrições sobre o veículo.\n\nArt. 329. Os condutores dos veículos de que tratam os arts. 135 e 136, para exercerem suas atividades, deverão apresentar, previamente, certidão negativa do registro de distribuição criminal relativamente aos crimes de homicídio, roubo, estupro e corrupção de menores, renovável a cada cinco anos, junto ao órgão responsável pela respectiva concessão ou autorização.\n\nArt. 330. Os estabelecimentos onde se executem reformas ou recuperação de veículos e os que comprem, vendam ou desmontem veículos, usados ou não, são obrigados a possuir livros de registro de seu movimento de entrada e saída e de uso de placas de experiência, conforme modelos aprovados e rubricados pelos órgãos de trânsito. § 1º Os livros indicarão: I - data de entrada do veículo no estabelecimento; II - nome, endereço e identidade do proprietário ou vendedor; III - data da saída ou baixa, nos casos de desmontagem; IV - nome, endereço e identidade do comprador; V - características do veículo constantes do seu certificado de registro; VI - número da placa de experiência. § 2º Os livros terão suas páginas numeradas tipograficamente e serão encadernados ou em folhas soltas, sendo que, no primeiro caso, conterão termo de abertura e encerramento lavrados pelo proprietário e rubricados pela repartição de trânsito, enquanto, no segundo, todas as folhas serão autenticadas pela repartição de trânsito. § 3º A entrada e a saída de veículos nos estabelecimentos referidos neste artigo registrar-se-ão no mesmo dia em que se verificarem assinaladas, inclusive, as horas a elas correspondentes, podendo os veículos irregulares lá encontrados ou suas sucatas ser apreendidos ou retidos para sua completa regularização. § 4º As autoridades de trânsito e as autoridades policiais terão acesso aos livros sempre que o solicitarem, não podendo, entretanto, retirá-los do estabelecimento. § 5º A falta de escrituração dos livros, o atraso, a fraude ao realizá-lo e a recusa de sua exibição serão punidas com a multa prevista para as infrações gravíssimas, independente das demais cominações legais cabíveis. § 6º Os livros previstos neste artigo poderão ser substituídos por sistema eletrônico, na forma regulamentada pelo Contran.\n\nArt. 338. As montadoras, encarroçadoras, os importadores e fabricantes, ao comerciarem veículos automotores de qualquer categoria e ciclos, são obrigados a fornecer, no ato da comercialização do respectivo veículo, manual contendo normas de circulação, infrações, penalidades, direção defensiva, primeiros socorros e Anexos do Código de Trânsito Brasileiro."
+      },
+      "explicacao": "**Situação do edital:** o edital pede o CTB inteiro e suas alterações, inclusive as da Lei 14.071/2020. **Estes artigos não apareciam citados nas Aulas 1 a 15 (verificado pelo texto da lei de cada aula), por isso foram reunidos aqui. O texto vem do CTB compilado que já tenho; a Lei 14.071/2020 não foi relida artigo por artigo.**\n\n**ART. 8º:** **Estados, DF e Municípios ORGANIZAM os seus órgãos e entidades EXECUTIVOS DE TRÂNSITO e EXECUTIVOS RODOVIÁRIOS e FIXAM os LIMITES CIRCUNSCRICIONAIS de atuação.**\n\n**ART. 327:** **só se fabricam e licenciam veículos dentro dos LIMITES DE PESO E DIMENSÕES da lei, ressalvados os que o CONTRAN regulamentar.**\n\n**ART. 328 · LEILÃO DO VEÍCULO NÃO RECLAMADO:**\n\n**PRAZO: veículo APREENDIDO ou REMOVIDO a qualquer título e NÃO RECLAMADO em 60 DIAS da data do recolhimento é AVALIADO e LEVADO A LEILÃO, de preferência ELETRÔNICO.** **Publicado o EDITAL, a PREPARAÇÃO pode começar após 30 DIAS do recolhimento; o veículo é classificado como CONSERVADO (tem condições de trafegar com segurança) ou SUCATA (não está apto a trafegar) (§ 1º).** **SEM OFERTA igual ou superior à AVALIAÇÃO: o lote vai ao leilão SEGUINTE, vendido pelo MAIOR LANCE, desde que NÃO INFERIOR a 50% do avaliado (§ 2º).** **CONSERVADO levado a leilão DUAS VEZES sem arrematação é leiloado como SUCATA (§ 3º).** **É VEDADO o RETORNO do veículo leiloado como SUCATA à circulação (§ 4º).** **ESTADA no depósito: cobrança LIMITADA a SEIS MESES (§ 5º).**\n\n**DESTINO DO DINHEIRO (§ 6º):** **primeiro CUSTEIA o leilão (custos divididos entre os arrematados, proporcionalmente); o que sobra vai, NA ORDEM, para: (I) DESPESAS de REMOÇÃO e ESTADA; (II) TRIBUTOS vinculados ao veículo; (III) CREDORES trabalhistas, tributários e com garantia real (art. 186 do CTN); (IV) MULTAS devidas ao órgão do leilão; (V) as DEMAIS MULTAS do SNT, por ordem CRONOLÓGICA; (VI) os demais créditos.** **Se o valor não paga os débitos, comunica-se aos CREDORES (§ 7º); os órgãos públicos são comunicados e têm até 10 DIAS para desvincular os ônus (§ 8º).**\n\n**DÉBITOS, SALDO E OUTRAS REGRAS (§§ 9º a 16):** **os débitos anteriores à alienação ficam AUTOMATICAMENTE DESVINCULADOS do veículo, sem prejuízo da cobrança contra o proprietário ANTERIOR (§ 9º), inclusive os TRIBUTOS cujo fato gerador seja propriedade, domínio útil, posse, circulação ou licenciamento (§ 10).** **Se o ANTIGO proprietário REAVER o veículo, os débitos VOLTAM a vincular-se (§ 11).** **SALDO: depositado em conta específica do órgão do leilão, à disposição do antigo proprietário, com NOTIFICAÇÃO em até 30 DIAS do leilão, para levantar em CINCO ANOS, depois TRANSFERIDO ao fundo do parágrafo único do art. 320 (§ 12).** **ANIMAL recolhido e não reclamado em 60 dias: aplica-se, no que couber (§ 13).** **RESTRIÇÃO POLICIAL ou JUDICIAL no prontuário: a autoridade é NOTIFICADA para retirar o bem (pagando remoção e estada) ou autorizar o leilão (§ 14); sem manifestação em 60 DIAS, o órgão de trânsito pode leiloar (§ 15).** **RECICLAGEM: veículos, sucatas e materiais inservíveis nos depósitos há MAIS DE 1 ANO podem ir à reciclagem, mesmo com restrições (§ 16).**\n\n**ART. 329:** **condutores dos veículos de ALUGUEL e de serviço remunerado (art. 135) e de ESCOLARES (art. 136): para exercer a atividade, apresentam previamente CERTIDÃO NEGATIVA do registro de distribuição CRIMINAL de HOMICÍDIO, ROUBO, ESTUPRO e CORRUPÇÃO DE MENORES, RENOVÁVEL a cada CINCO ANOS, ao órgão da concessão ou autorização.**\n\n**ART. 330 · LIVROS DOS ESTABELECIMENTOS:** **oficinas de reforma e recuperação e os que COMPRAM, VENDEM ou DESMONTAM veículos têm LIVROS de registro de ENTRADA e SAÍDA e do uso de PLACAS DE EXPERIÊNCIA, rubricados pelo órgão de trânsito.** **Os livros indicam: DATA de entrada; nome, endereço e identidade do PROPRIETÁRIO/VENDEDOR; data da SAÍDA ou BAIXA (desmontagem); do COMPRADOR; CARACTERÍSTICAS do veículo; número da PLACA DE EXPERIÊNCIA (§ 1º).** **Entrada e saída são registradas NO MESMO DIA, com a HORA (§ 3º); as autoridades de trânsito e POLICIAIS têm ACESSO sempre que pedirem, mas NÃO podem retirar os livros (§ 4º).** **FALTA de escrituração, ATRASO, FRAUDE e RECUSA de exibição: MULTA de infração GRAVÍSSIMA, sem prejuízo de outras cominações (§ 5º).** **Os livros podem ser substituídos por SISTEMA ELETRÔNICO (§ 6º).**\n\n**ART. 338:** **montadoras, encarroçadoras, importadores e fabricantes, ao comerciar veículos automotores de qualquer categoria e CICLOS, entregam, NO ATO DA COMERCIALIZAÇÃO, um MANUAL com normas de circulação, infrações, penalidades, DIREÇÃO DEFENSIVA, PRIMEIROS SOCORROS e os ANEXOS do CTB.**",
+      "resumo": [
+        "Estados, DF e Municípios organizam seus órgãos executivos de trânsito e rodoviários e fixam os limites circunscricionais de atuação (art. 8º).",
+        "Veículo apreendido ou removido e não reclamado em 60 dias é avaliado e levado a leilão, de preferência eletrônico; é classificado como conservado ou sucata.",
+        "Sem oferta igual à avaliação, vai ao leilão seguinte pelo maior lance, não inferior a 50% do avaliado; conservado não arrematado em dois leilões vai como sucata; sucata não volta à circulação.",
+        "A cobrança de estada no depósito é limitada a seis meses.",
+        "O dinheiro do leilão custeia o leilão e depois paga, em ordem, remoção e estada, tributos, credores com preferência, multas do órgão do leilão, demais multas e outros créditos.",
+        "Os débitos anteriores ficam automaticamente desvinculados do veículo, inclusive tributos, mas voltam se o antigo proprietário reaver o bem; o saldo fica cinco anos à disposição, notificado em 30 dias.",
+        "Veículos nos depósitos há mais de um ano podem ir à reciclagem, mesmo com restrições.",
+        "Condutores dos arts. 135 e 136 apresentam certidão negativa criminal (homicídio, roubo, estupro e corrupção de menores), renovável a cada cinco anos.",
+        "Oficinas e comércios de veículos mantêm livros de entrada e saída e de placas de experiência; a falta gera multa gravíssima; fabricantes entregam manual na venda do veículo."
+      ],
+      "macete": "Leilão: 60 DIAS não reclamado · preparação após 30 · 2º leilão ≥50% · conservado 2× vira sucata · estada máx. 6 MESES · débitos desvinculados · saldo 30 dias/5 ANOS · reciclagem >1 ano. Ordem: remoção/estada → tributos → trabalhistas/tributários → multas do órgão → demais multas → outros. Certidão: 5 ANOS · homicídio/roubo/estupro/corrupção de menores. Livros: mesmo dia · multa GRAVÍSSIMA.",
+      "pegadinhas": [
+        "Dizer que o veículo não reclamado vai a leilão em 30 dias (60 dias; os 30 dias são da preparação, depois do edital).",
+        "Dizer que, no segundo leilão, aceita-se qualquer lance (não inferior a 50% do avaliado).",
+        "Dizer que o veículo conservado não arrematado fica indefinidamente no depósito (vai como sucata depois de dois leilões).",
+        "Dizer que a sucata pode voltar a circular depois de recuperada (é vedado).",
+        "Dizer que a estada no depósito pode ser cobrada por 12 meses (limitada a seis meses).",
+        "Dizer que os débitos do veículo seguem com o arrematante (ficam desvinculados, sem prejuízo da cobrança do proprietário anterior).",
+        "Dizer que o saldo do leilão fica à disposição do antigo proprietário por um ano (cinco anos).",
+        "Dizer que a certidão do art. 329 é renovável a cada dois anos (a cada cinco anos).",
+        "Dizer que a falta dos livros do art. 330 gera multa leve (multa de infração gravíssima).",
+        "Dizer que as autoridades podem retirar os livros do estabelecimento (têm acesso, mas não podem retirá-los)."
+      ],
+      "questoes": [
+        {
+          "id": "a55-q088",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Os Estados, o Distrito Federal e os Municípios organizarão os respectivos órgãos executivos de trânsito e executivos rodoviários, estabelecendo os limites circunscricionais de suas atuações.",
+          "gabarito": "C",
+          "comentario": "Certo. Art. 8º do CTB: Estados, DF e Municípios organizam seus órgãos executivos de trânsito e executivos rodoviários e fixam os limites circunscricionais de atuação deles.",
+          "dispositivo": "CTB, art. 8º"
+        },
+        {
+          "id": "a55-q089",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Somente poderão ser fabricados e licenciados veículos que obedeçam aos limites de peso e dimensões fixados na forma do CTB, ressalvados os que vierem a ser regulamentados pelo CONTRAN.",
+          "gabarito": "C",
+          "comentario": "Certo. Art. 327 do CTB: só podem ser fabricados e licenciados veículos que respeitem os limites de peso e dimensões fixados na forma do CTB, ressalvados os que o CONTRAN vier a regulamentar.",
+          "dispositivo": "CTB, art. 327"
+        },
+        {
+          "id": "a55-q090",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O veículo apreendido ou removido a qualquer título e não reclamado pelo proprietário dentro de sessenta dias, contados do recolhimento, será avaliado e levado a leilão, preferencialmente eletrônico.",
+          "gabarito": "C",
+          "comentario": "Certo. Art. 328: o veículo apreendido ou removido e não reclamado em sessenta dias, contados do recolhimento, é avaliado e levado a leilão, preferencialmente eletrônico.",
+          "dispositivo": "CTB, art. 328"
+        },
+        {
+          "id": "a55-q091",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O veículo não reclamado em trinta dias do recolhimento é levado a leilão.",
+          "gabarito": "E",
+          "comentario": "O prazo é de sessenta dias; a preparação do leilão pode começar após trinta dias.",
+          "dispositivo": "CTB, art. 328, caput e § 1º"
+        },
+        {
+          "id": "a55-q092",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Publicado o edital do leilão, a preparação poderá ser iniciada após quinze dias, contados da data de recolhimento do veículo.",
+          "gabarito": "E",
+          "comentario": "Errado. O item trocou “trinta dias” por “quinze dias”; o correto é “trinta dias”. (CTB, art. 328, § 1º).",
+          "dispositivo": "CTB, art. 328, § 1º"
+        },
+        {
+          "id": "a55-q093",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "No leilão, o veículo é classificado como conservado, se apresenta condições de segurança para trafegar, ou como sucata, se não está apto a trafegar.",
+          "gabarito": "C",
+          "comentario": "Certo. Art. 328, § 1º: no leilão, o veículo é classificado como conservado, se tem condições de segurança para trafegar, ou como sucata, se não está apto a trafegar.",
+          "dispositivo": "CTB, art. 328, § 1º"
+        },
+        {
+          "id": "a55-q094",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Se não houver oferta igual ou superior ao valor da avaliação, o lote será incluído no leilão seguinte, quando será arrematado pelo maior lance, desde que não inferior a cinquenta por cento do avaliado.",
+          "gabarito": "C",
+          "comentario": "Certo. Art. 328, § 2º: sem oferta igual ou superior à avaliação, o lote vai ao leilão seguinte, quando é arrematado pelo maior lance, desde que não seja inferior a 50% do avaliado.",
+          "dispositivo": "CTB, art. 328, § 2º"
+        },
+        {
+          "id": "a55-q095",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "No leilão seguinte, o lote pode ser arrematado por qualquer valor, ainda que muito inferior ao avaliado.",
+          "gabarito": "E",
+          "comentario": "O lance não pode ser inferior a cinquenta por cento do avaliado.",
+          "dispositivo": "CTB, art. 328, § 2º"
+        },
+        {
+          "id": "a55-q096",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O veículo classificado como conservado que for levado a leilão por três vezes e não for arrematado será leiloado como sucata.",
+          "gabarito": "E",
+          "comentario": "Errado. O item trocou “duas vezes” por “três vezes”; o correto é “duas vezes”. (CTB, art. 328, § 3º).",
+          "dispositivo": "CTB, art. 328, § 3º"
+        },
+        {
+          "id": "a55-q097",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "É vedado o retorno do veículo leiloado como sucata à circulação.",
+          "gabarito": "C",
+          "comentario": "Certo. Art. 328, § 4º: o veículo leiloado como sucata não pode voltar à circulação.",
+          "dispositivo": "CTB, art. 328, § 4º"
+        },
+        {
+          "id": "a55-q098",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O veículo leiloado como sucata pode voltar a circular depois de recuperado e vistoriado.",
+          "gabarito": "E",
+          "comentario": "Errado. É vedado o retorno à circulação do veículo leiloado como sucata (art. 328, § 4º), mesmo depois de recuperado ou vistoriado.",
+          "dispositivo": "CTB, art. 328, § 4º"
+        },
+        {
+          "id": "a55-q099",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "A cobrança das despesas com estada no depósito será limitada ao prazo de seis meses.",
+          "gabarito": "C",
+          "comentario": "Certo. Art. 328, § 5º: a cobrança das despesas de estada no depósito é limitada a seis meses.",
+          "dispositivo": "CTB, art. 328, § 5º"
+        },
+        {
+          "id": "a55-q100",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Os valores arrecadados em leilão servem para custear o leilão e, depois, pagar, na ordem, as despesas com remoção e estada, os tributos vinculados ao veículo e os credores trabalhistas, tributários e com garantia real.",
+          "gabarito": "C",
+          "comentario": "Certo. Art. 328, § 6º, I a III: o valor do leilão custeia o próprio leilão e depois paga, nesta ordem, as despesas de remoção e estada, os tributos vinculados ao veículo e os credores trabalhistas, tributários e com garantia real.",
+          "dispositivo": "CTB, art. 328, § 6º"
+        },
+        {
+          "id": "a55-q101",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "No destino dos valores do leilão, as multas devidas ao órgão responsável pelo leilão vêm antes das demais multas do SNT, que seguem a ordem cronológica.",
+          "gabarito": "C",
+          "comentario": "Certo. Art. 328, § 6º, IV e V: depois dos credores do inciso III, vêm as multas devidas ao órgão responsável pelo leilão, e só então as demais multas do SNT, em ordem cronológica.",
+          "dispositivo": "CTB, art. 328, § 6º"
+        },
+        {
+          "id": "a55-q102",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "No destino dos valores do leilão, as multas têm preferência sobre as despesas com remoção e estada.",
+          "gabarito": "E",
+          "comentario": "Primeiro vêm as despesas com remoção e estada e os tributos; as multas vêm depois.",
+          "dispositivo": "CTB, art. 328, § 6º"
+        },
+        {
+          "id": "a55-q103",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Os débitos incidentes sobre o veículo antes da alienação administrativa ficam dele automaticamente desvinculados, sem prejuízo da cobrança contra o proprietário anterior.",
+          "gabarito": "C",
+          "comentario": "Certo. Art. 328, § 9º: os débitos que incidiam sobre o veículo antes da alienação administrativa ficam automaticamente desvinculados dele, sem prejuízo da cobrança contra o proprietário anterior.",
+          "dispositivo": "CTB, art. 328, § 9º",
+          "soSimulado": true
+        },
+        {
+          "id": "a55-q104",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "A desvinculação automática alcança inclusive os débitos de tributo cujo fato gerador seja a propriedade, a posse, a circulação ou o licenciamento.",
+          "gabarito": "C",
+          "comentario": "Certo. Art. 328, § 10: a desvinculação alcança também o débito de tributo cujo fato gerador seja a propriedade, o domínio útil, a posse, a circulação ou o licenciamento do veículo.",
+          "dispositivo": "CTB, art. 328, § 10",
+          "soSimulado": true
+        },
+        {
+          "id": "a55-q105",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O arrematante do veículo em leilão assume os débitos de IPVA e multas do proprietário anterior.",
+          "gabarito": "E",
+          "comentario": "Errado. Os débitos anteriores ficam automaticamente desvinculados do veículo arrematado (art. 328, §§ 9º e 10). A cobrança continua contra o proprietário anterior, e não contra o arrematante.",
+          "dispositivo": "CTB, art. 328, §§ 9º e 10",
+          "soSimulado": true
+        },
+        {
+          "id": "a55-q106",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Se o antigo proprietário reaver o veículo, por qualquer meio, os débitos serão novamente vinculados ao bem.",
+          "gabarito": "C",
+          "comentario": "Certo. Art. 328, § 11: se o antigo proprietário reaver o veículo, por qualquer meio, os débitos voltam a ser vinculados ao bem.",
+          "dispositivo": "CTB, art. 328, § 11",
+          "soSimulado": true
+        },
+        {
+          "id": "a55-q107",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O saldo remanescente do leilão fica à disposição do antigo proprietário, que deve ser notificado em até quinze dias do leilão, para levantar o valor em cinco anos.",
+          "gabarito": "E",
+          "comentario": "Errado. O item trocou “trinta dias” por “quinze dias”; o correto é “trinta dias”. (CTB, art. 328, § 12).",
+          "dispositivo": "CTB, art. 328, § 12",
+          "soSimulado": true
+        },
+        {
+          "id": "a55-q108",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O antigo proprietário tem um ano para levantar o saldo do leilão.",
+          "gabarito": "E",
+          "comentario": "O prazo é de cinco anos, depois do qual o valor é transferido ao fundo do parágrafo único do art. 320.",
+          "dispositivo": "CTB, art. 328, § 12",
+          "soSimulado": true
+        },
+        {
+          "id": "a55-q109",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O art. 328 aplica-se, no que couber, ao animal recolhido e não reclamado em quinze dias.",
+          "gabarito": "E",
+          "comentario": "Errado. O item trocou “sessenta dias” por “quinze dias”; o correto é “sessenta dias”. (CTB, art. 328, § 13).",
+          "dispositivo": "CTB, art. 328, § 13",
+          "soSimulado": true
+        },
+        {
+          "id": "a55-q110",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Havendo restrição policial ou judicial no prontuário, a autoridade que a impôs será notificada para retirar o bem do depósito, pagando remoção e estada, ou para autorizar o leilão; sem manifestação em quinze dias, o órgão de trânsito pode promover o leilão.",
+          "gabarito": "E",
+          "comentario": "Errado. O item trocou “sessenta dias” por “quinze dias”; o correto é “sessenta dias”. (CTB, art. 328, §§ 14 e 15).",
+          "dispositivo": "CTB, art. 328, §§ 14 e 15",
+          "soSimulado": true
+        },
+        {
+          "id": "a55-q111",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Veículos, sucatas e materiais inservíveis nos depósitos há mais de um ano podem ser destinados à reciclagem, independentemente de restrições sobre o veículo.",
+          "gabarito": "C",
+          "comentario": "Certo. Art. 328, § 16: veículos, sucatas e materiais inservíveis que estejam há mais de um ano nos depósitos podem ser destinados à reciclagem, independentemente de restrições sobre o veículo.",
+          "dispositivo": "CTB, art. 328, § 16",
+          "soSimulado": true
+        },
+        {
+          "id": "a55-q112",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Os condutores dos veículos dos arts. 135 e 136 devem apresentar previamente certidão negativa do registro de distribuição criminal de homicídio, roubo, estupro e corrupção de menores, renovável a cada sete anos.",
+          "gabarito": "E",
+          "comentario": "Errado. O item trocou “cinco anos” por “sete anos”; o correto é “cinco anos”. (CTB, art. 329).",
+          "dispositivo": "CTB, art. 329",
+          "soSimulado": true
+        },
+        {
+          "id": "a55-q113",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "A certidão negativa criminal do art. 329 é renovável a cada dois anos.",
+          "gabarito": "E",
+          "comentario": "Errado. A certidão negativa criminal do art. 329 é renovável a cada cinco anos, e não a cada dois.",
+          "dispositivo": "CTB, art. 329",
+          "soSimulado": true
+        },
+        {
+          "id": "a55-q114",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Os estabelecimentos que comprem, vendam ou desmontem veículos são obrigados a possuir livros de registro de entrada e saída e de uso de placas de experiência, conforme modelos aprovados e rubricados pelos órgãos de trânsito.",
+          "gabarito": "C",
+          "comentario": "Certo. Art. 330: os estabelecimentos que comprem, vendam ou desmontem veículos devem ter livros de registro de entrada e saída e de uso de placas de experiência, nos modelos aprovados e rubricados pelos órgãos de trânsito.",
+          "dispositivo": "CTB, art. 330",
+          "soSimulado": true
+        },
+        {
+          "id": "a55-q115",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "A entrada e a saída de veículos nos estabelecimentos são registradas no mesmo dia, com indicação das horas.",
+          "gabarito": "C",
+          "comentario": "Certo. Art. 330, § 3º: a entrada e a saída de veículos nos estabelecimentos são registradas no mesmo dia, com a indicação das horas.",
+          "dispositivo": "CTB, art. 330, § 3º",
+          "soSimulado": true
+        },
+        {
+          "id": "a55-q116",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "As autoridades de trânsito e policiais têm acesso aos livros sempre que solicitarem, mas não podem retirá-los do estabelecimento.",
+          "gabarito": "C",
+          "comentario": "Certo. Art. 330, § 4º: as autoridades de trânsito e policiais têm acesso aos livros sempre que pedirem, mas não podem retirá-los do estabelecimento.",
+          "dispositivo": "CTB, art. 330, § 4º",
+          "soSimulado": true
+        },
+        {
+          "id": "a55-q117",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "As autoridades policiais podem levar os livros do estabelecimento para exame na delegacia.",
+          "gabarito": "E",
+          "comentario": "Errado. As autoridades têm acesso aos livros, mas não podem retirá-los do estabelecimento (art. 330, § 4º). O exame é feito no próprio local.",
+          "dispositivo": "CTB, art. 330, § 4º",
+          "soSimulado": true
+        },
+        {
+          "id": "a55-q118",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "A falta de escrituração dos livros, o atraso, a fraude e a recusa de exibição são punidos com a multa prevista para as infrações gravíssimas, sem prejuízo de outras cominações.",
+          "gabarito": "C",
+          "comentario": "Certo. Art. 330, § 5º: falta de escrituração, atraso, fraude e recusa de exibição dos livros são punidos com a multa prevista para as infrações gravíssimas, sem prejuízo de outras cominações.",
+          "dispositivo": "CTB, art. 330, § 5º",
+          "soSimulado": true
+        },
+        {
+          "id": "a55-q119",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "A falta de escrituração dos livros é punida com multa de infração leve.",
+          "gabarito": "E",
+          "comentario": "Errado. A falta de escrituração dos livros é punida com a multa prevista para as infrações gravíssimas (art. 330, § 5º), e não leves.",
+          "dispositivo": "CTB, art. 330, § 5º",
+          "soSimulado": true
+        },
+        {
+          "id": "a55-q120",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Os livros do art. 330 podem ser substituídos por sistema eletrônico, na forma regulamentada pelo Contran.",
+          "gabarito": "C",
+          "comentario": "Certo. Art. 330, § 6º: os livros podem ser substituídos por sistema eletrônico, na forma regulamentada pelo Contran.",
+          "dispositivo": "CTB, art. 330, § 6º",
+          "soSimulado": true
+        },
+        {
+          "id": "a55-q121",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "As montadoras, encarroçadoras, importadores e fabricantes são obrigados a fornecer, no ato da comercialização do veículo, manual com normas de circulação, infrações, penalidades, direção defensiva, primeiros socorros e os Anexos do CTB.",
+          "gabarito": "C",
+          "comentario": "Certo. Art. 338: montadoras, encarroçadoras, importadores e fabricantes devem fornecer, na comercialização do veículo, manual com normas de circulação, infrações, penalidades, direção defensiva, primeiros socorros e os Anexos do CTB.",
+          "dispositivo": "CTB, art. 338",
+          "soSimulado": true
+        },
+        {
+          "id": "a55-q122",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "A obrigação de fornecer o manual do art. 338 alcança apenas os veículos automotores de quatro rodas, e não os ciclos.",
+          "gabarito": "E",
+          "comentario": "Alcança os veículos automotores de qualquer categoria e os ciclos.",
+          "dispositivo": "CTB, art. 338",
+          "soSimulado": true
+        },
+        {
+          "id": "a55-q123",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Em qualquer leilão de veículo não reclamado, o lance mínimo é o valor da avaliação.",
+          "gabarito": "E",
+          "comentario": "No leilão seguinte, o lote pode ser arrematado pelo maior lance, desde que não inferior a 50% do avaliado.",
+          "dispositivo": "CTB, art. 328, § 2º",
+          "soSimulado": true
+        },
+        {
+          "id": "a55-q124",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O saldo do leilão, depois de quitados os débitos, fica à disposição do antigo proprietário por trinta dias.",
+          "gabarito": "E",
+          "comentario": "A notificação é expedida em até trinta dias; o prazo para levantar o valor é de cinco anos.",
+          "dispositivo": "CTB, art. 328, § 12",
+          "soSimulado": true
+        },
+        {
+          "id": "a55-q125",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Os veículos nos depósitos há mais de um ano só podem ser reciclados se não houver restrição sobre eles.",
+          "gabarito": "E",
+          "comentario": "Podem ser destinados à reciclagem independentemente da existência de restrições.",
+          "dispositivo": "CTB, art. 328, § 16",
+          "soSimulado": true
+        },
+        {
+          "id": "a55-q126",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O art. 338 obriga a entrega do manual com normas de circulação apenas por ocasião do licenciamento do veículo.",
+          "gabarito": "E",
+          "comentario": "O manual deve ser fornecido no ato da comercialização do veículo.",
+          "dispositivo": "CTB, art. 338",
+          "soSimulado": true
+        }
+      ]
+    }
+  ]
+}

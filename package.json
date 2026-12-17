@@ -1,0 +1,18 @@
+{
+  "name": "prova-x-legislacao-de-transito",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite --port 5174",
+    "build": "node scripts/validar-conteudo.mjs && vite build && node scripts/proteger-conteudo.mjs",
+    "preview": "vite preview --port 4174",
+    "icones": "node scripts/gerar-icones.mjs",
+    "validar": "node scripts/validar-conteudo.mjs",
+    "teste": "node scripts/teste-plano.mjs && node scripts/teste-revisao.mjs && node scripts/teste-id-questao.mjs && node scripts/teste-cartoes.mjs && node scripts/teste-merge.mjs && node scripts/teste-taf.mjs && node scripts/assinatura/teste-hotmart.mjs && node scripts/assinatura/teste-conteudo-api.mjs && node scripts/assinatura/teste-conteudo-web.mjs && node scripts/conta/teste-sincronia.mjs"
+  },
+  "devDependencies": {
+    "sharp": "^0.33.5",
+    "vite": "^5.4.11"
+  }
+}

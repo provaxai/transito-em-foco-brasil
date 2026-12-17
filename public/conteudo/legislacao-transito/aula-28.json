@@ -1,0 +1,1164 @@
+{
+  "id": "aula-28",
+  "numero": 28,
+  "titulo": "Capacete (Res. 940/2022) e carga ou bicicleta nas partes externas do veículo (Res. 955/2022)",
+  "resumoAula": "O capacete motociclístico segundo a Resolução 940/2022 (certificação, fixação, viseira, óculos de proteção, uso noturno e infrações) e o transporte de cargas e bicicletas nas partes externas de automóveis, caminhonetes, camionetas e utilitários segundo a Resolução 955/2022.",
+  "edital": "O edital PRF/Cebraspe nº 1/2021 cita as Resoluções CONTRAN nº 453/2013 (capacete) e nº 349/2010 (carga nas partes externas de automóveis). A 453/2013 foi revogada pela 940/2022, e a 349/2010, pela 955/2022, ambas em vigor desde 1º de abril de 2022. Texto lido: DOU de 01/04/2022. Os Anexos (especificações técnicas do capacete e figuras do transporte de carga) não foram estudados.",
+  "tempoEstimadoMin": 90,
+  "radar": {
+    "baseadoEm": "Texto integral das Resoluções 940/2022 e 955/2022, conferido com o CTB (arts. 169, 230, 231, 235 e 244). Todas as questões são inéditas.",
+    "peso": "Aula de peso 3. Capacete é tema frequente: jugular por baixo do maxilar, viseira ou óculos de proteção (não de sol), viseira cristal à noite, proibição de película e os incisos do art. 244. Na carga externa, caem os 50 cm no teto, as duas vezes a largura e a vedação de AET.",
+    "pegadinhasClassicas": [
+      "Capacete: INMETRO, cinta jugular por baixo do maxilar, retrorrefletivo (lados e trás), selo ou etiqueta; dispensa de certificação só para numeração acima de 64 comprado no exterior por pessoa física.",
+      "Viseira ou óculos de proteção; óculos de sol ou de grau sozinhos não valem; à noite, viseira cristal; película proibida.",
+      "Art. 169 (capacete mal fixado), 230 X (fora da especificação), 244 I/II (sem capacete) e 244 X/XI (sem viseira ou óculos).",
+      "Carga no teto: até 50 cm já com o bagageiro; na caçamba: altura de até duas vezes a largura do veículo.",
+      "AET não é necessária e é vedada para carga externa em automóveis; régua de sinalização e segunda placa quando a carga encobre a sinalização ou a placa.",
+      "Carga indivisível para trás: luz vermelha e refletor vermelho à noite; balanço traseiro de até 60% do entre-eixos; bicicleta é carga indivisível."
+    ]
+  },
+  "blocos": [
+    {
+      "id": "a28-b1",
+      "titulo": "Capacete motociclístico: obrigatoriedade, certificação e o que o agente confere (Res. 940/2022, arts. 1º a 3º)",
+      "incidencia": "alta",
+      "lei": {
+        "artigo": "Res. CONTRAN 940/2022, arts. 1º a 3º",
+        "texto": "Art. 1º Esta Resolução disciplina o uso de capacete de segurança para condutor e passageiro de motocicletas, motonetas, ciclomotores, triciclos motorizados e quadriciclos motorizados.\n\nParágrafo único. As disposições desta Resolução não se aplicam aos triciclos com cabine fechada e quadriciclos com cabine fechada.\n\nArt. 2º É obrigatório, para circular nas vias públicas, o uso de capacete motociclístico pelo condutor e passageiro de motocicleta, motoneta, ciclomotor, triciclo motorizado e quadriciclo motorizado, devidamente afixado à cabeça pelo conjunto formado pela cinta jugular e engate, por debaixo do maxilar inferior.\n\n§ 1º O capacete motociclístico deve estar certificado por organismo acreditado pelo Instituto Nacional de Metrologia, Qualidade e Tecnologia (INMETRO), de acordo com regulamento de avaliação da conformidade por ele aprovado.\n\n§ 2º Capacetes com numeração superior a 64 (sessenta e quatro) estão dispensados da certificação compulsória quando adquiridos por pessoa física no exterior.\n\nArt. 3º Para fiscalização do cumprimento desta Resolução, as autoridades de trânsito ou seus agentes devem observar:\n\nI - se o capacete motociclístico utilizado é certificado pelo INMETRO;\n\nII - se o capacete motociclístico está devidamente afixado à cabeça;\n\nIII - a aposição de dispositivo retrorrefletivo de segurança nas partes laterais e traseira do capacete motociclístico, conforme especificado no item I do Anexo;\n\nIV - a existência do selo de identificação da conformidade do INMETRO, ou etiqueta interna com a logomarca do INMETRO, especificada na norma da Associação Brasileira de Normas Técnicas (ABNT) NBR 7.471, podendo esta ser afixada no sistema de retenção; e\n\nV - o estado geral do capacete, buscando avarias ou danos que identifiquem a sua inadequação para o uso.\n\nParágrafo único. Os requisitos descritos nos incisos III e IV aplicam-se aos capacetes fabricados a partir de 1º de agosto de 2007.\n\nArt. 6º As especificações dos capacetes motociclísticos, viseiras, óculos de proteção e acessórios estão contidas no Anexo desta Resolução.\n\nArt. 8º Ficam revogadas as Resoluções CONTRAN: I - nº 453, de 26 de setembro de 2013; II - nº 680, de 25 de julho de 2017; e III - nº 846, de 8 de abril de 2021.\n\nArt. 9º Esta Resolução entra em vigor em 1º de abril de 2022."
+      },
+      "explicacao": "**Situação do edital:** a **Resolução 453/2013**, do edital, foi **revogada** (com a 680/2017 e a 846/2021) pela **Resolução CONTRAN 940/2022**, **em vigor desde 1º de abril de 2022**.\n\n**A quem se aplica (art. 1º):** **condutor e passageiro** de **motocicleta, motoneta, ciclomotor, triciclo motorizado e quadriciclo motorizado**. **Não se aplica a triciclos e quadriciclos com CABINE FECHADA.**\n\n**Obrigação (art. 2º):** **capacete motociclístico**, **devidamente afixado à cabeça pelo conjunto formado pela CINTA JUGULAR e ENGATE, POR DEBAIXO DO MAXILAR INFERIOR**. Deve ser **certificado por organismo acreditado pelo INMETRO** (§ 1º). **Exceção (§ 2º):** capacetes **de numeração superior a 64**, **comprados por pessoa física no exterior**, ficam **dispensados da certificação compulsória**.\n\n**O que o agente observa na fiscalização (art. 3º):**\n\n**I.** se o capacete é **certificado pelo INMETRO**;\n\n**II.** se está **devidamente afixado à cabeça**;\n\n**III.** **dispositivo retrorrefletivo de segurança nas partes laterais e traseira** do capacete;\n\n**IV.** **selo de identificação da conformidade do INMETRO**, ou **etiqueta interna com a logomarca do INMETRO** (ABNT NBR 7.471), que **pode estar no sistema de retenção**;\n\n**V.** **estado geral**: **avarias ou danos** que indiquem **inadequação para o uso**.\n\n**Os itens III e IV valem para capacetes fabricados a partir de 1º de agosto de 2007** (parágrafo único). As **especificações técnicas** de capacetes, viseiras e óculos estão no **Anexo** (art. 6º).",
+      "resumo": [
+        "A Res. 940/2022 revogou a 453/2013 (e a 680/2017 e a 846/2021) e está em vigor desde 1º de abril de 2022.",
+        "Aplica-se a condutor e passageiro de motocicleta, motoneta, ciclomotor, triciclo e quadriciclo motorizados; exclui triciclos e quadriciclos com cabine fechada.",
+        "O capacete deve estar afixado à cabeça pela cinta jugular e engate, por debaixo do maxilar inferior.",
+        "Deve ser certificado por organismo acreditado pelo INMETRO.",
+        "Capacetes com numeração superior a 64 comprados por pessoa física no exterior estão dispensados da certificação compulsória.",
+        "O agente observa: certificação, fixação, retrorrefletivo lateral e traseiro, selo ou etiqueta do INMETRO e estado geral.",
+        "Retrorrefletivo e selo ou etiqueta valem para capacetes fabricados a partir de 1º de agosto de 2007."
+      ],
+      "macete": "CAPACETE: INMETRO + CINTA JUGULAR por DEBAIXO do maxilar + RETRORREFLETIVO (lados e trás) + SELO/etiqueta + ESTADO GERAL. Dispensa de certificação: nº > 64 comprado NO EXTERIOR por pessoa física. Exclui cabine fechada.",
+      "pegadinhas": [
+        "Dizer que a Res. 453/2013 continua em vigor (revogada pela 940/2022).",
+        "Dizer que a norma vale também para triciclos e quadriciclos de cabine fechada (não se aplica a eles).",
+        "Dizer que basta o capacete estar sobre a cabeça, sem a cinta jugular afivelada (deve estar afixado pela cinta jugular e engate, por debaixo do maxilar inferior).",
+        "Dizer que o capacete importado de qualquer tamanho dispensa certificação (só os de numeração superior a 64 adquiridos por pessoa física no exterior).",
+        "Dizer que o agente não precisa conferir o selo do INMETRO (é um dos itens da fiscalização).",
+        "Dizer que o retrorrefletivo é exigido de todos os capacetes, mesmo os antigos (aplica-se aos fabricados a partir de 1º/8/2007)."
+      ],
+      "questoes": [
+        {
+          "id": "a28-p04",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "prova",
+            "texto": "PRF 2019 · Cebraspe (gabarito conferido com a Res. 940/2022)",
+            "conferido": true
+          },
+          "enunciado": "No que se refere aos procedimentos para aplicação de penalidades previstos no CTB e nas resoluções do CONTRAN, julgue o item subsecutivo. Situação hipotética: Em operação de fiscalização em uma rodovia federal, a equipe da PRF verificou que o condutor de um quadriciclo não fazia uso do capacete. O policial que abordou o condutor o liberou, considerando que o uso de capacete pelo condutor desse tipo de veículo se restringe à condução em vias urbanas pavimentadas. Assertiva: Nessa situação, foram adequadas as condutas do policial e do condutor.",
+          "gabarito": "E",
+          "comentario": "O capacete é obrigatório para condutor e passageiro de motocicleta, motoneta, ciclomotor, triciclo motorizado e quadriciclo motorizado em todas as vias públicas, e não só nas urbanas pavimentadas. Ficam de fora apenas triciclos e quadriciclos de cabine fechada.",
+          "dispositivo": "Res. CONTRAN 940/2022, arts. 1º e 2º"
+        },
+        {
+          "id": "a28-q01",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "A Resolução CONTRAN nº 940/2022 revogou a Resolução CONTRAN nº 453/2013 e disciplina o uso de capacete para condutor e passageiro de motocicletas e veículos assemelhados.",
+          "gabarito": "C",
+          "comentario": "Certo. A Resolução CONTRAN nº 940/2022 disciplina o uso de capacete de segurança por condutor e passageiro de motocicletas, motonetas, ciclomotores, triciclos e quadriciclos motorizados (art. 1º) e revogou, entre outras, a Resolução nº 453/2013 (art. 8º, I). Entrou em vigor em 1º de abril de 2022 (art. 9º).",
+          "dispositivo": "Res. CONTRAN 940/2022, arts. 1º e 8º"
+        },
+        {
+          "id": "a28-q02",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "A resolução não se aplica aos triciclos com cabine fechada e aos quadriciclos com cabine fechada.",
+          "gabarito": "C",
+          "comentario": "Certo. A Resolução 940/2022 não se aplica aos triciclos com cabine fechada e aos quadriciclos com cabine fechada (art. 1º, parágrafo único). Nesses veículos, o ocupante tem cinto de segurança, e não capacete.",
+          "dispositivo": "Res. CONTRAN 940/2022, art. 1º, p. único"
+        },
+        {
+          "id": "a28-q03",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "É facultativo o uso de capacete motociclístico pelo condutor e passageiro de motocicleta, motoneta, ciclomotor, triciclo motorizado e quadriciclo motorizado.",
+          "gabarito": "E",
+          "comentario": "Errado. O item trocou “obrigatório” por “facultativo”; o correto é “obrigatório”. (Res. CONTRAN 940/2022, art. 2º).",
+          "dispositivo": "Res. CONTRAN 940/2022, art. 2º"
+        },
+        {
+          "id": "a28-q04",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O capacete deve estar afixado à cabeça pelo conjunto formado pela cinta jugular e engate, por debaixo do maxilar inferior.",
+          "gabarito": "C",
+          "comentario": "Certo. O capacete deve estar afixado à cabeça pelo conjunto formado pela cinta jugular e engate, por debaixo do maxilar inferior (art. 2º). Apenas colocar o capacete na cabeça, sem prender a jugular, não atende.",
+          "dispositivo": "Res. CONTRAN 940/2022, art. 2º"
+        },
+        {
+          "id": "a28-q05",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O capacete motociclístico deve ser certificado por organismo acreditado pelo INMETRO.",
+          "gabarito": "C",
+          "comentario": "Certo. O capacete motociclístico deve ser certificado por organismo acreditado pelo Inmetro, de acordo com o regulamento de avaliação da conformidade por ele aprovado (art. 2º, § 1º).",
+          "dispositivo": "Res. CONTRAN 940/2022, art. 2º, § 1º"
+        },
+        {
+          "id": "a28-q06",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Capacetes com numeração inferior a 64 estão dispensados da certificação compulsória quando adquiridos por pessoa física no exterior.",
+          "gabarito": "E",
+          "comentario": "Errado. O item trocou “superior a” por “inferior a”; o correto é “superior a”. (Res. CONTRAN 940/2022, art. 2º, § 2º).",
+          "dispositivo": "Res. CONTRAN 940/2022, art. 2º, § 2º"
+        },
+        {
+          "id": "a28-q07",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Qualquer capacete adquirido por pessoa física no exterior está dispensado da certificação compulsória, independentemente da numeração.",
+          "gabarito": "E",
+          "comentario": "Errado. A dispensa da certificação compulsória vale só para capacetes com numeração superior a 64, quando adquiridos por pessoa física no exterior (art. 2º, § 2º). Não é para qualquer capacete comprado fora.",
+          "dispositivo": "Res. CONTRAN 940/2022, art. 2º, § 2º"
+        },
+        {
+          "id": "a28-q08",
+          "tipo": "me",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Entre os itens que o agente deve observar na fiscalização do capacete, NÃO se inclui:",
+          "opcoes": [
+            "a certificação pelo INMETRO.",
+            "a aposição de dispositivo retrorrefletivo nas partes laterais e traseira.",
+            "o selo ou a etiqueta interna do INMETRO.",
+            "o estado geral do capacete, buscando avarias.",
+            "a cor do capacete, que deve ser branca ou clara."
+          ],
+          "gabarito": "E",
+          "comentario": "A resolução não exige cor específica. Os itens do art. 3º são certificação, fixação, retrorrefletivo, selo ou etiqueta e estado geral.",
+          "dispositivo": "Res. CONTRAN 940/2022, art. 3º"
+        },
+        {
+          "id": "a28-q09",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O dispositivo retrorrefletivo de segurança e o selo ou etiqueta do INMETRO são exigidos dos capacetes fabricados a partir de 1º de agosto de 2007.",
+          "gabarito": "C",
+          "comentario": "Certo. O dispositivo retrorrefletivo de segurança (nas partes laterais e traseira) e o selo ou etiqueta do Inmetro são exigidos dos capacetes fabricados a partir de 1º de agosto de 2007 (art. 3º, parágrafo único, com os incisos III e IV).",
+          "dispositivo": "Res. CONTRAN 940/2022, art. 3º, p. único"
+        },
+        {
+          "id": "a28-q10",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "A etiqueta interna com a logomarca do INMETRO pode ser afixada no sistema de retenção do capacete.",
+          "gabarito": "C",
+          "comentario": "Certo. A etiqueta interna com a logomarca do Inmetro, especificada na NBR 7471 da ABNT, pode ser afixada no sistema de retenção do capacete (art. 3º, IV). O selo de conformidade é a outra forma de comprovar.",
+          "dispositivo": "Res. CONTRAN 940/2022, art. 3º, IV"
+        },
+        {
+          "id": "a28-q11",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Basta que o capacete esteja sobre a cabeça, sendo dispensável o uso da cinta jugular quando o veículo trafega em baixa velocidade.",
+          "gabarito": "E",
+          "comentario": "Deve estar devidamente afixado à cabeça pela cinta jugular e engate, por debaixo do maxilar inferior.",
+          "dispositivo": "Res. CONTRAN 940/2022, art. 2º"
+        },
+        {
+          "id": "a28-q12",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "A resolução continua exigindo o capacete apenas do condutor, sendo facultativo para o passageiro.",
+          "gabarito": "E",
+          "comentario": "Errado. O uso do capacete é obrigatório para o condutor e para o passageiro (art. 2º), e não facultativo para o passageiro.",
+          "dispositivo": "Res. CONTRAN 940/2022, art. 2º"
+        },
+        {
+          "id": "a28-q13",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "As especificações dos capacetes, viseiras, óculos de proteção e acessórios constam do Anexo da resolução.",
+          "gabarito": "C",
+          "comentario": "Certo. As especificações dos capacetes motociclísticos, viseiras, óculos de proteção e acessórios estão contidas no Anexo da resolução (art. 6º).",
+          "dispositivo": "Res. CONTRAN 940/2022, art. 6º"
+        },
+        {
+          "id": "a28-q14",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "A Resolução CONTRAN nº 453/2013 continua em vigor e a Resolução nº 940/2022 trata apenas das viseiras.",
+          "gabarito": "E",
+          "comentario": "A 453/2013 foi revogada pela 940/2022, que disciplina o uso do capacete motociclístico, inclusive viseiras e óculos de proteção.",
+          "dispositivo": "Res. CONTRAN 940/2022, art. 8º"
+        },
+        {
+          "id": "a28-q15",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Capacetes com numeração igual ou inferior a 64 adquiridos no exterior estão dispensados da certificação do INMETRO.",
+          "gabarito": "E",
+          "comentario": "A dispensa é para numeração superior a 64, adquiridos por pessoa física no exterior.",
+          "dispositivo": "Res. CONTRAN 940/2022, art. 2º, § 2º",
+          "soSimulado": true
+        },
+        {
+          "id": "a28-q16",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O selo do INMETRO e o dispositivo retrorrefletivo são exigidos de todos os capacetes, inclusive os fabricados antes de 2007.",
+          "gabarito": "E",
+          "comentario": "Os requisitos aplicam-se aos capacetes fabricados a partir de 1º de agosto de 2007.",
+          "dispositivo": "Res. CONTRAN 940/2022, art. 3º, p. único",
+          "soSimulado": true
+        },
+        {
+          "id": "a28-q70",
+          "tipo": "me",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Segundo a Resolução CONTRAN nº 940/2022, é obrigatório, para circular nas vias públicas, o uso de capacete pelo condutor e passageiro de, EXCETO:",
+          "opcoes": [
+            "motocicleta.",
+            "motoneta.",
+            "quadriciclo motorizado.",
+            "bicicleta elétrica."
+          ],
+          "gabarito": "D",
+          "comentario": "Passo a passo: a Res. 940/2022 obriga o capacete para condutor e passageiro de motocicleta, motoneta, ciclomotor, triciclo motorizado e quadriciclo motorizado (menos os de cabine fechada). Bicicleta elétrica não faz parte dessa lista: ela tem regra própria. Resposta D (a exceção).",
+          "dispositivo": "Res. CONTRAN 940/2022, art. 1º",
+          "soSimulado": true
+        },
+        {
+          "id": "a28-q71",
+          "tipo": "me",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Segundo a Resolução CONTRAN nº 940/2022, capacetes com numeração superior a _______ estão dispensados da certificação compulsória quando adquiridos por pessoa física no exterior.",
+          "opcoes": [
+            "64",
+            "68",
+            "62",
+            "61"
+          ],
+          "gabarito": "A",
+          "comentario": "Passo a passo: capacetes com numeração SUPERIOR a 64 estão dispensados da certificação compulsória quando adquiridos por pessoa física no exterior. Resposta A. Atenção: o caderno original marcava outra letra, mas o número da regra é 64.",
+          "dispositivo": "Res. CONTRAN 940/2022, art. 2º",
+          "soSimulado": true
+        },
+        {
+          "id": "a28-q72",
+          "tipo": "me",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Com base na Resolução CONTRAN nº 940/2022, para fiscalização do cumprimento da norma, as autoridades de trânsito ou seus agentes devem observar, EXCETO:",
+          "opcoes": [
+            "se o capacete motociclístico utilizado é certificado pelo INMETRO.",
+            "a aposição de dispositivo retrorrefletivo de segurança nas partes laterais, traseira e frontal do capacete motociclístico.",
+            "o estado geral do capacete, buscando avarias ou danos que identifiquem a sua inadequação para o uso.",
+            "se o capacete motociclístico está devidamente afixado à cabeça."
+          ],
+          "gabarito": "B",
+          "comentario": "Passo a passo: o agente confere: se o capacete é certificado pelo INMETRO; se está afixado à cabeça; se tem o retrorrefletivo nas partes LATERAIS e TRASEIRA; se tem o selo ou etiqueta do INMETRO; e o estado geral. Na frente o retrorrefletivo NÃO é exigido. Resposta B (a exceção).",
+          "dispositivo": "Res. CONTRAN 940/2022, art. 3º",
+          "soSimulado": true
+        }
+      ]
+    },
+    {
+      "id": "a28-b2",
+      "titulo": "Viseira, óculos de proteção, uso noturno, película e infrações do capacete (arts. 4º e 5º)",
+      "incidencia": "alta",
+      "lei": {
+        "artigo": "Res. CONTRAN 940/2022, arts. 4º e 5º",
+        "texto": "Art. 4º O condutor e o passageiro de motocicleta, motoneta, ciclomotor, triciclo motorizado e quadriciclo motorizado, para circular na via pública, deve utilizar capacete com viseira, ou na ausência desta, óculos de proteção, em boas condições de uso.\n\n§ 1º Entende-se por óculos de proteção aquele que permite ao usuário a utilização simultânea de óculos corretivos ou de sol.\n\n§ 2º Fica proibido o uso de óculos de sol, óculos corretivos ou de segurança do trabalho (EPI) de forma singular, em substituição aos óculos de proteção.\n\n§ 3º Quando o veículo estiver em circulação, a viseira ou óculos de proteção devem estar posicionados de forma a dar proteção total aos olhos, observados os seguintes critérios:\n\nI - quando o veículo estiver imobilizado na via, independentemente do motivo, a viseira pode ser totalmente levantada, devendo ser imediatamente restabelecida à posição frontal aos olhos quando o veículo for colocado em movimento;\n\nII - a viseira deve estar abaixada de tal forma que possibilite a proteção total frontal aos olhos, considerando-se um plano horizontal, permitindo-se, no caso dos capacetes com queixeira, pequena abertura de forma a garantir a circulação de ar; e\n\nIII - no caso dos capacetes modulares, além da viseira, conforme inciso II, a queixeira deve estar totalmente abaixada e travada.\n\nIV - no caso dos capacetes modulares escamoteáveis, cuja queixeira pode ser rebatida para trás, esta deve estar totalmente abaixada e travada na posição frontal ou traseira, além da viseira estar disposta conforme inciso II.\n\n§ 4º No período noturno, é obrigatório o uso de viseira no padrão cristal.\n\n§ 5º É proibida a aposição de película na viseira do capacete e nos óculos de proteção.\n\nArt. 5º O descumprimento do disposto nesta Resolução implicará, conforme o caso, na aplicação ao infrator das penalidades e medidas administrativas previstas no Código de Trânsito Brasileiro - CTB:\n\nI - art. 169: quando dirigir ou conduzir passageiro sem o capacete estar devidamente fixado à cabeça pelo conjunto formado pela cinta jugular e engate, por debaixo do maxilar inferior; de tamanho inadequado ou no caso de queixeira não abaixada ou travada.\n\nII - art. 230, inciso X: quando dirigir ou conduzir passageiro com o capacete fora das especificações contidas no art. 2º, exceto inciso II, combinado com o Anexo;\n\nIII - art. 244, inciso I ou II: quando dirigir ou conduzir passageiro sem o uso de capacete motociclístico, capacete não encaixado na cabeça ou uso de capacete indevido, conforme Anexo; e\n\nIV - art. 244, inciso X ou XI: quando dirigir ou conduzir passageiro utilizando capacete de segurança sem viseira ou óculos de proteção ou com viseira ou óculos de proteção em desacordo com Anexo.\n\nParágrafo único. Os tipos infracionais e as situações descritas nos incisos e alíneas deste artigo não afastam a possibilidade de aplicação de outras infrações, penalidades e medidas administrativas previstas no CTB."
+      },
+      "explicacao": "**Proteção para os olhos (art. 4º):** **capacete COM VISEIRA** ou, **se não tiver viseira, ÓCULOS DE PROTEÇÃO**, **em boas condições de uso**. **Óculos de proteção** = os que permitem **usar junto óculos corretivos ou de sol** (§ 1º). **Proibido** usar **óculos de sol, óculos corretivos ou óculos de segurança do trabalho (EPI), isoladamente, no lugar dos óculos de proteção** (§ 2º).\n\n**Posição (§ 3º), com o veículo em circulação: proteção total aos olhos:**\n\n**Parado na via, por qualquer motivo:** a viseira **pode ficar totalmente levantada**, mas **volta à posição frontal imediatamente** quando o veículo **se move**.\n\n**Viseira abaixada** de modo a dar **proteção total frontal aos olhos** (plano horizontal); **capacete com queixeira pode ter pequena abertura para circulação de ar**.\n\n**Capacete modular:** **além da viseira, a queixeira totalmente abaixada e TRAVADA**. **Modular escamoteável (queixeira que gira para trás):** **abaixada e travada na posição frontal OU traseira**, **com a viseira** como acima.\n\n**Noite (§ 4º):** **obrigatório o uso de viseira no padrão CRISTAL.** **Película (§ 5º):** **proibida** na **viseira** e nos **óculos de proteção**.\n\n**INFRAÇÕES (art. 5º):**\n\n**Art. 169 do CTB** (**dirigir sem atenção ou sem os cuidados indispensáveis**: leve): **capacete NÃO devidamente fixado** (jugular e engate por debaixo do maxilar), **tamanho inadequado** ou **queixeira não abaixada ou travada**.\n\n**Art. 230, X:** capacete **fora das especificações** do art. 2º (a resolução ressalva “**exceto inciso II**”, sem detalhar), combinado com o Anexo.\n\n**Art. 244, I ou II:** **sem capacete**, **capacete não encaixado na cabeça** ou **capacete indevido** (**condutor** = inciso I; **passageiro** = inciso II).\n\n**Art. 244, X ou XI:** capacete **sem viseira ou óculos de proteção**, ou com viseira ou óculos **em desacordo com o Anexo** (**condutor** = X; **passageiro** = XI).\n\n**Parágrafo único:** esses tipos **não impedem outras infrações** do CTB.",
+      "resumo": [
+        "Capacete com viseira ou, sem esta, óculos de proteção em boas condições; óculos de proteção permitem uso simultâneo de óculos corretivos ou de sol.",
+        "Proibido substituir os óculos de proteção por óculos de sol, corretivos ou de segurança do trabalho isoladamente.",
+        "Em circulação, viseira ou óculos dão proteção total aos olhos; parado, a viseira pode ser levantada e deve voltar ao se movimentar.",
+        "Capacete modular: queixeira abaixada e travada; escamoteável: travada na posição frontal ou traseira.",
+        "À noite, viseira no padrão cristal; película é proibida na viseira e nos óculos de proteção.",
+        "Art. 169: capacete mal fixado, tamanho inadequado ou queixeira solta. Art. 230, X: fora das especificações.",
+        "Art. 244, I ou II: sem capacete ou capacete não encaixado ou indevido (condutor ou passageiro). Art. 244, X ou XI: sem viseira ou óculos ou em desacordo."
+      ],
+      "macete": "Viseira OU óculos de proteção (nunca óculos de sol sozinho). Parado: levanta; andando: BAIXA. Modular: queixeira TRAVADA. Noite: CRISTAL. Película: PROIBIDA. Infrações: 169 (mal fixado) · 230 X (fora da especificação) · 244 I/II (sem capacete) · 244 X/XI (sem viseira).",
+      "pegadinhas": [
+        "Dizer que óculos de sol bastam no lugar da viseira (proibido o uso isolado de óculos de sol, corretivos ou EPI).",
+        "Dizer que a viseira deve ficar levantada com o veículo parado e abaixada só em velocidade, sem obrigação de restabelecer (deve voltar imediatamente à posição frontal ao colocar o veículo em movimento).",
+        "Dizer que à noite a viseira pode ser fumê (obrigatório o padrão cristal).",
+        "Dizer que a película na viseira é permitida desde que clara (é proibida a aposição de película).",
+        "Dizer que o capacete mal afivelado é infração do art. 244, I (é do art. 169; o art. 244, I, é a falta de capacete).",
+        "Dizer que o passageiro sem capacete é art. 244, I (é o inciso II; o inciso I é do condutor)."
+      ],
+      "questoes": [
+        {
+          "id": "a28-q17",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Para circular na via pública, o condutor e o passageiro de motocicleta devem utilizar capacete com viseira ou, na ausência desta, óculos de proteção, em boas condições de uso.",
+          "gabarito": "C",
+          "comentario": "Certo. Para circular na via pública, o condutor e o passageiro devem usar capacete com viseira ou, na ausência dela, óculos de proteção, em boas condições de uso (art. 4º, caput). Os óculos de proteção são os que permitem usar óculos corretivos ou de sol ao mesmo tempo.",
+          "dispositivo": "Res. CONTRAN 940/2022, art. 4º"
+        },
+        {
+          "id": "a28-q18",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Entende-se por óculos de proteção aquele que permite ao usuário a utilização simultânea de óculos corretivos ou de sol.",
+          "gabarito": "C",
+          "comentario": "Certo. Óculos de proteção são aqueles que permitem ao usuário a utilização simultânea de óculos corretivos ou de sol (art. 4º, § 1º). Por isso é proibido usar óculos de sol, corretivos ou de segurança do trabalho isoladamente no lugar dos óculos de proteção (§ 2º).",
+          "dispositivo": "Res. CONTRAN 940/2022, art. 4º, § 1º"
+        },
+        {
+          "id": "a28-q19",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "É permitido o uso isolado de óculos de sol em substituição aos óculos de proteção, quando o capacete não possuir viseira.",
+          "gabarito": "E",
+          "comentario": "Fica proibido o uso de óculos de sol, corretivos ou de segurança do trabalho (EPI) de forma singular em substituição aos óculos de proteção.",
+          "dispositivo": "Res. CONTRAN 940/2022, art. 4º, § 2º"
+        },
+        {
+          "id": "a28-q20",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Com o veículo imobilizado na via, a viseira pode ser totalmente levantada, devendo ser imediatamente restabelecida à posição frontal aos olhos quando o veículo for colocado em movimento.",
+          "gabarito": "C",
+          "comentario": "Certo. Com o veículo imobilizado na via, independentemente do motivo, a viseira pode ficar totalmente levantada, e deve ser imediatamente reposta na posição frontal aos olhos quando o veículo for colocado em movimento (art. 4º, § 3º, I).",
+          "dispositivo": "Res. CONTRAN 940/2022, art. 4º, § 3º, I"
+        },
+        {
+          "id": "a28-q21",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "No caso dos capacetes com queixeira, a viseira abaixada pode ter pequena abertura para garantir a circulação de ar.",
+          "gabarito": "C",
+          "comentario": "Certo. No caso dos capacetes com queixeira, a viseira abaixada pode ter pequena abertura, para garantir a circulação de ar, desde que mantenha a proteção total frontal aos olhos (art. 4º, § 3º, II).",
+          "dispositivo": "Res. CONTRAN 940/2022, art. 4º, § 3º, II"
+        },
+        {
+          "id": "a28-q22",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "No capacete modular, além da viseira, a queixeira deve estar totalmente abaixada e travada.",
+          "gabarito": "C",
+          "comentario": "Certo. No capacete modular, além da viseira conforme o inciso II, a queixeira deve estar totalmente abaixada e travada (art. 4º, § 3º, III). Se a queixeira não está abaixada ou travada, aplica-se o art. 169 do CTB (art. 5º, I).",
+          "dispositivo": "Res. CONTRAN 940/2022, art. 4º, § 3º, III"
+        },
+        {
+          "id": "a28-q23",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "No período noturno, é obrigatório o uso de viseira no padrão cristal.",
+          "gabarito": "C",
+          "comentario": "Certo. No período noturno, é obrigatório o uso de viseira no padrão cristal, ou seja, transparente (art. 4º, § 4º). A viseira escurecida não serve à noite.",
+          "dispositivo": "Res. CONTRAN 940/2022, art. 4º, § 4º"
+        },
+        {
+          "id": "a28-q24",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "No período noturno, é permitido o uso de viseira fumê, desde que o veículo esteja equipado com farol de milha.",
+          "gabarito": "E",
+          "comentario": "No período noturno é obrigatória a viseira no padrão cristal.",
+          "dispositivo": "Res. CONTRAN 940/2022, art. 4º, § 4º"
+        },
+        {
+          "id": "a28-q25",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "É proibida a aposição de película na viseira do capacete e nos óculos de proteção.",
+          "gabarito": "C",
+          "comentario": "Certo. É proibida a aposição de película na viseira do capacete e nos óculos de proteção (art. 4º, § 5º).",
+          "dispositivo": "Res. CONTRAN 940/2022, art. 4º, § 5º"
+        },
+        {
+          "id": "a28-q26",
+          "tipo": "me",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Conduzir motocicleta com o capacete sem estar devidamente fixado à cabeça pela cinta jugular e engate, por debaixo do maxilar inferior, caracteriza infração do art.:",
+          "opcoes": [
+            "169 do CTB.",
+            "181 do CTB.",
+            "230, inciso X, do CTB.",
+            "244, inciso VII, do CTB.",
+            "252 do CTB."
+          ],
+          "gabarito": "A",
+          "comentario": "Art. 5º, I: art. 169 (dirigir sem atenção ou sem os cuidados indispensáveis).",
+          "dispositivo": "Res. CONTRAN 940/2022, art. 5º, I"
+        },
+        {
+          "id": "a28-q27",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Dirigir ou conduzir passageiro com capacete fora das especificações do Anexo caracteriza infração do art. 230, inciso X, do CTB.",
+          "gabarito": "C",
+          "comentario": "Certo. Dirigir ou conduzir passageiro com o capacete fora das especificações do Anexo caracteriza infração do art. 230, X, do CTB (art. 5º, II). A infração é do equipamento fora das especificações, e não da falta do capacete.",
+          "dispositivo": "Res. CONTRAN 940/2022, art. 5º, II"
+        },
+        {
+          "id": "a28-q28",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Conduzir motocicleta sem capacete ou com capacete não encaixado na cabeça caracteriza infração do art. 244, inciso I ou II, do CTB.",
+          "gabarito": "C",
+          "comentario": "Certo. Dirigir ou conduzir passageiro sem capacete, com capacete não encaixado na cabeça ou com capacete indevido caracteriza infração do art. 244, I ou II, do CTB (art. 5º, III).",
+          "dispositivo": "Res. CONTRAN 940/2022, art. 5º, III"
+        },
+        {
+          "id": "a28-q29",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Conduzir passageiro de motocicleta utilizando capacete sem viseira ou óculos de proteção caracteriza infração do art. 244, inciso X ou XI, do CTB.",
+          "gabarito": "C",
+          "comentario": "Certo. Dirigir ou conduzir passageiro com capacete sem viseira ou óculos de proteção, ou com viseira ou óculos em desacordo com o Anexo, caracteriza infração do art. 244, X ou XI, do CTB (art. 5º, IV).",
+          "dispositivo": "Res. CONTRAN 940/2022, art. 5º, IV"
+        },
+        {
+          "id": "a28-q30",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Os tipos infracionais do art. 5º impedem a aplicação de outras infrações e penalidades previstas no CTB.",
+          "gabarito": "E",
+          "comentario": "Não afastam a possibilidade de aplicação de outras infrações, penalidades e medidas administrativas do CTB.",
+          "dispositivo": "Res. CONTRAN 940/2022, art. 5º, p. único"
+        },
+        {
+          "id": "a28-q31",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "A queixeira solta no capacete modular ou a falta de travamento caracteriza infração do art. 244, inciso I, do CTB.",
+          "gabarito": "E",
+          "comentario": "A queixeira não abaixada ou travada é hipótese do art. 169 do CTB (art. 5º, I, da resolução).",
+          "dispositivo": "Res. CONTRAN 940/2022, art. 5º, I"
+        },
+        {
+          "id": "a28-q32",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Com a motocicleta parada no semáforo, a viseira pode ficar levantada, mas não precisa ser baixada quando o veículo se movimentar, se a velocidade for baixa.",
+          "gabarito": "E",
+          "comentario": "A viseira deve ser imediatamente restabelecida à posição frontal aos olhos quando o veículo for colocado em movimento.",
+          "dispositivo": "Res. CONTRAN 940/2022, art. 4º, § 3º, I",
+          "soSimulado": true
+        },
+        {
+          "id": "a28-q33",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Conduzir passageiro sem capacete caracteriza infração do art. 244, inciso X, do CTB.",
+          "gabarito": "E",
+          "comentario": "Sem capacete, o passageiro enquadra-se no art. 244, inciso II (o X ou XI trata de capacete sem viseira ou óculos de proteção).",
+          "dispositivo": "Res. CONTRAN 940/2022, art. 5º, III e IV",
+          "soSimulado": true
+        },
+        {
+          "id": "a28-q69",
+          "tipo": "me",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Com base na Resolução CONTRAN nº 940/2022 e no CTB, marque a opção INCORRETA:",
+          "opcoes": [
+            "Os condutores de motocicletas, motonetas e ciclomotores só poderão circular nas vias utilizando capacete de segurança com viseira ou óculos protetores.",
+            "Os condutores de motocicletas, motonetas e ciclomotores só poderão circular nas vias segurando o guidom pelo menos com uma mão.",
+            "Os condutores de motocicletas, motonetas e ciclomotores só poderão circular nas vias utilizando capacete de segurança e óculos protetores, se não existir nele a viseira.",
+            "Os condutores de motocicletas, motonetas e ciclomotores só poderão circular nas vias usando vestuário de proteção, de acordo com as especificações do CONTRAN."
+          ],
+          "gabarito": "B",
+          "comentario": "Passo a passo: o motociclista deve segurar o guidom com AMBAS as mãos (art. 244 do CTB), só podendo soltar eventualmente para indicar manobras. \"Pelo menos com uma mão\" está errado. As outras três afirmações estão certas: capacete com viseira ou, na falta dela, óculos de proteção (Res. 940/2022), e vestuário de proteção conforme o CONTRAN. Resposta B (a incorreta).",
+          "dispositivo": "CTB, arts. 54 e 244; Res. CONTRAN 940/2022",
+          "soSimulado": true
+        },
+        {
+          "id": "a28-q73",
+          "tipo": "me",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Segundo a Resolução CONTRAN nº 940/2022 e o CTB, conduzir o veículo motocicleta com equipamento obrigatório em desacordo com o estabelecido pelo CONTRAN é infração:",
+          "opcoes": [
+            "leve.",
+            "gravíssima.",
+            "grave.",
+            "média."
+          ],
+          "gabarito": "C",
+          "comentario": "Passo a passo: conduzir o veículo com equipamento obrigatório em desacordo com o estabelecido pelo CONTRAN é infração GRAVE (art. 230, X, do CTB), com multa e retenção do veículo para regularização. O capacete é equipamento obrigatório do motociclista. Resposta C.",
+          "dispositivo": "CTB, art. 230, X",
+          "soSimulado": true
+        },
+        {
+          "id": "a28-q74",
+          "tipo": "me",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Segundo a Resolução CONTRAN nº 940/2022, conduzir o veículo motocicleta com o capacete não afixado na cabeça pelo conjunto formado pela cinta jugular e engate é infração:",
+          "opcoes": [
+            "leve.",
+            "gravíssima.",
+            "grave.",
+            "média."
+          ],
+          "gabarito": "A",
+          "comentario": "Passo a passo: conduzir com o capacete não afixado à cabeça pelo conjunto cinta jugular e engate (mal afivelado) é a infração do art. 169, \"dirigir sem atenção ou sem os cuidados indispensáveis à segurança\": infração LEVE. Resposta A. Já dirigir sem capacete ou com capacete indevido é do art. 244, I ou II (gravíssima).",
+          "dispositivo": "CTB, art. 169",
+          "soSimulado": true
+        }
+      ]
+    },
+    {
+      "id": "a28-b3",
+      "titulo": "Carga e bicicleta nas partes externas de automóveis: regras gerais, limites e régua de sinalização (Res. 955/2022, arts. 1º a 5º)",
+      "incidencia": "alta",
+      "lei": {
+        "artigo": "Res. CONTRAN 955/2022, arts. 1º a 5º",
+        "texto": "Art. 1º Esta Resolução dispõe sobre o transporte de cargas ou bicicletas nas partes externas dos veículos dos tipos automóvel, caminhonete, camioneta e utilitário.\n\nArt. 2º O transporte de cargas e de bicicletas nas partes externas dos veículos de que trata esta Resolução deve respeitar: I - o peso máximo especificado para o veículo pelo fabricante ou pela regulamentação; II - as condições, especificações e restrições de instalação de bagageiro ou de suporte estabelecidas pelo fabricante do veículo; e III - as especificações de instalação e o limite de peso estabelecidos pelo fabricante do bagageiro ou do suporte.\n\nParágrafo único. Não devem ser instalados bagageiros ou suportes em veículos cujo fabricante não recomende ou proíba a sua instalação.\n\nArt. 3º A carga ou a bicicleta, transportada nas partes externas dos veículos, deverá estar devidamente acondicionada, amarrada e ancorada de modo que:\n\nI - não coloque em perigo as pessoas nem cause danos a propriedades públicas ou privadas;\n\nII - não seja derramada, lançada ou arrastada sobre a via;\n\nIII - não atrapalhe a visibilidade a frente do condutor nem comprometa a estabilidade ou condução do veículo;\n\nIV - não provoque ruído nem poeira;\n\nV - não oculte as luzes, incluídas as luzes de freio e os indicadores de direção e os dispositivos refletores; ressalvada, entretanto, a ocultação da lanterna de freio elevada (categoria S3);\n\nVI - não exceda a largura máxima do veículo;\n\nVII - não ultrapasse as dimensões autorizadas para veículos estabelecidas em Resolução do CONTRAN que estabeleça os limites de pesos e dimensões;\n\nVIII - todos os acessórios, tais como cabos, correntes, lonas, grades, redes ou outros que sirvam para acondicionar, proteger e fixar a carga deverão estar devidamente ancorados e atender aos requisitos desta Resolução ou de outras resoluções do Contran que regulamentem o transporte de tipos específicos de carga, conforme o caso; e\n\nIX - não se sobressaiam ou se projetem além do veículo pela frente.\n\nParágrafo único. É responsabilidade do condutor do veículo verificar periodicamente durante o percurso se as cargas se mantém amarradas, ancoradas e acondicionadas, tomando as medidas necessárias para garantir a segurança do transporte, inclusive quanto ao tensionamento da amarração.\n\nArt. 4º. Para o transporte de cargas ou bicicletas será proibido ultrapassar as dimensões autorizadas para veículos estabelecidas na Resolução do CONTRAN que estabelece os limites de pesos e dimensões.\n\n§1º. A altura de cargas transportadas no compartimento de carga de caminhonetes e utilitários, medida a partir do plano de apoio das rodas, está limitada a duas vezes a largura do veículo, respeitados os limites máximos previstos no caput.\n\n§2º. Para a realização do transporte de cargas disciplinado por esta Resolução não se faz necessária a obtenção de Autorização Especial de Trânsito - AET.\n\n§3º. É vedada, em qualquer hipótese, a concessão de AET para o transporte de cargas ou bicicletas nas partes externas dos veículos classificados nas espécies automóvel, caminhonete, camioneta e utilitário.\n\nArt. 5º Nos casos em que o transporte de carga indivisível ou de bicicleta nas partes externas do veículo resultar no encobrimento, total ou parcial, quer seja da sinalização traseira do veículo, quer seja de sua placa traseira, será obrigatório o uso de régua de sinalização e, respectivamente, de segunda placa traseira de identificação fixada àquela régua ou à estrutura do veículo.\n\n§ 1º Régua de sinalização é o acessório com características físicas e de forma semelhante a um para-choque traseiro, devendo ter no mínimo um metro de largura e no máximo a largura do veículo, excluídos os retrovisores, e possuir sistema de sinalização paralelo, energizado e semelhante em conteúdo, quantidade, finalidade e funcionamento ao do veículo em que for instalado.\n\n§ 2º A régua de sinalização deverá ter sua superfície coberta com faixas retrorrefletivas oblíquas, com inclinação de 45 graus em relação ao plano horizontal e 50,0 +/- 5,0 mm de largura, nas cores branca e vermelha refletiva, idênticas às dispostas nos para-choques traseiros dos veículos de carga.\n\n§ 3º A fixação da régua de sinalização deve ser feita no veículo, de forma apropriada e segura, por braçadeiras, engates, encaixes e/ou parafusos, podendo ainda ser utilizada a estrutura de transporte de carga ou seu suporte.\n\n§ 4º A segunda placa de identificação deverá atender aos critérios contidos na Resolução do CONTRAN que dispõe sobre o sistema de Placas de Identificação de Veículos - PIV.\n\n§ 5º Fica dispensado da utilização de régua de sinalização o veículo que possuir extensor de caçamba.\n\n§ 6º Extensor de caçamba é o acessório que permite a circulação do veículo com a tampa do compartimento de carga aberta, para impedir a queda da carga na via, sem comprometer a sinalização traseira."
+      },
+      "explicacao": "**Situação do edital:** a **Resolução 349/2010** (e a 589/2016) foi **revogada** pela **Resolução CONTRAN 955/2022**, **em vigor desde 1º de abril de 2022**. Ela trata de **carga ou bicicleta nas PARTES EXTERNAS** de **automóvel, caminhonete, camioneta e utilitário** (**art. 235 do CTB**: conduzir pessoas, animais ou carga nas partes externas do veículo, salvo nos casos autorizados).\n\n**Respeitar (art. 2º):** o **peso máximo do veículo** (fabricante ou regulamentação); as **condições do fabricante do veículo** para **bagageiro ou suporte**; as **especificações e o limite de peso do fabricante do bagageiro ou suporte**. **Não instalar bagageiro ou suporte em veículo cujo fabricante não recomende ou proíba.**\n\n**Como a carga ou bicicleta deve ir (art. 3º): acondicionada, amarrada e ancorada** de modo que:\n\n**não perigue pessoas nem danifique propriedades**; **não seja derramada, lançada ou arrastada**; **não atrapalhe a visibilidade à frente** nem comprometa **estabilidade ou condução**; **não provoque ruído nem poeira**; **não oculte luzes (inclusive de freio e indicadores de direção) nem refletores**, **ressalvada a lanterna de freio elevada (S3)**; **não exceda a LARGURA MÁXIMA do veículo**; **não ultrapasse as dimensões autorizadas** pela resolução de pesos e dimensões (**Aula 19**); **acessórios** (cabos, correntes, lonas, grades, redes) **ancorados**; **não se projete além do veículo pela FRENTE**.\n\n**Responsabilidade do condutor:** **verificar periodicamente, durante o percurso**, se a carga **segue amarrada, ancorada e acondicionada**, inclusive o **tensionamento da amarração**.\n\n**Limites (art. 4º):** **proibido ultrapassar as dimensões autorizadas**. **Altura da carga no compartimento de carga de caminhonetes e utilitários: no máximo DUAS VEZES A LARGURA do veículo**, medida **do plano de apoio das rodas**. **Não precisa de AET** (§ 2º), e **é VEDADA, em qualquer hipótese, a concessão de AET** para carga ou bicicleta nas partes externas desses veículos (§ 3º).\n\n**Régua de sinalização e segunda placa (art. 5º):** **obrigatórias quando carga indivisível ou bicicleta ENCOBRIR, total ou parcialmente, a sinalização traseira ou a placa traseira.** **Régua:** acessório **semelhante a um para-choque traseiro**, **no mínimo 1 metro e no máximo a largura do veículo** (sem os retrovisores), com **sinalização paralela energizada**, **faixas retrorrefletivas oblíquas a 45º, de 50 ± 5 mm, brancas e vermelhas**. **Segunda placa** segue as regras da PIV (**Aula 21**). **Dispensa:** veículo com **extensor de caçamba** (permite andar com a tampa aberta, evitando queda de carga, **sem comprometer a sinalização**).",
+      "resumo": [
+        "A Res. 955/2022 revogou a 349/2010 e a 589/2016: carga e bicicleta nas partes externas de automóvel, caminhonete, camioneta e utilitário.",
+        "Respeitar o peso máximo do veículo e as especificações e limites de peso do fabricante do veículo e do bagageiro ou suporte.",
+        "Carga ou bicicleta acondicionada, amarrada e ancorada; sem ocultar luzes e refletores (exceto a lanterna de freio elevada), sem exceder a largura do veículo nem projetar-se pela frente.",
+        "O condutor verifica periodicamente, durante o percurso, a amarração, inclusive o tensionamento.",
+        "Altura da carga na caçamba de caminhonetes e utilitários: no máximo duas vezes a largura do veículo.",
+        "Não precisa de AET; a concessão de AET para essas cargas é vedada em qualquer hipótese.",
+        "Se a carga indivisível ou a bicicleta encobrir a sinalização ou a placa traseira: régua de sinalização e segunda placa.",
+        "Régua: no mínimo 1 m, no máximo a largura do veículo, faixas retrorrefletivas brancas e vermelhas a 45º; dispensada com extensor de caçamba."
+      ],
+      "macete": "EXTERNA: automóvel/caminhonete/camioneta/utilitário. Carga: amarrada, sem tapar luzes (exceto S3), sem passar a LARGURA nem a FRENTE. Caçamba: altura ≤ 2× a LARGURA. AET: NÃO precisa e NÃO se concede. Tapou luz/placa → RÉGUA (≥ 1 m) + 2ª PLACA.",
+      "pegadinhas": [
+        "Dizer que a Res. 349/2010 continua em vigor (revogada pela 955/2022).",
+        "Dizer que é permitido ocultar a lanterna de freio e os indicadores de direção desde que haja segunda placa (só se ressalva a lanterna de freio elevada, S3).",
+        "Dizer que a altura da carga na caçamba é limitada a duas vezes a altura do veículo (é duas vezes a largura).",
+        "Dizer que é possível pedir AET para transportar carga fora do compartimento (a concessão é vedada em qualquer hipótese).",
+        "Dizer que a régua de sinalização é sempre obrigatória, mesmo sem encobrir luzes ou placa (só quando encobre; é dispensada com extensor de caçamba).",
+        "Dizer que a carga pode se projetar para a frente se estiver bem amarrada (não pode se sobressair pela frente)."
+      ],
+      "questoes": [
+        {
+          "id": "a28-q34",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "A Resolução CONTRAN nº 955/2022 dispõe sobre o transporte de cargas ou bicicletas nas partes externas dos veículos dos tipos automóvel, caminhonete, camioneta e utilitário.",
+          "gabarito": "C",
+          "comentario": "Certo. A Resolução CONTRAN nº 955/2022 dispõe sobre o transporte de cargas ou bicicletas nas partes externas dos veículos dos tipos automóvel, caminhonete, camioneta e utilitário (art. 1º).",
+          "dispositivo": "Res. CONTRAN 955/2022, art. 1º"
+        },
+        {
+          "id": "a28-q35",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O transporte de cargas e bicicletas nas partes externas deve respeitar o peso máximo do veículo e as especificações de instalação do bagageiro ou suporte estabelecidas pelo fabricante do veículo e do próprio bagageiro ou suporte.",
+          "gabarito": "C",
+          "comentario": "Certo. O transporte de cargas e bicicletas nas partes externas deve respeitar o peso máximo do veículo, as condições de instalação do bagageiro ou suporte estabelecidas pelo fabricante do veículo e as especificações e o limite de peso fixados pelo fabricante do bagageiro ou suporte (art. 2º). Não se instala bagageiro em veículo cujo fabricante não o recomende ou o proíba (parágrafo único).",
+          "dispositivo": "Res. CONTRAN 955/2022, art. 2º"
+        },
+        {
+          "id": "a28-q36",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Podem ser instalados bagageiros em veículos cujo fabricante proíba a instalação, desde que respeitado o limite de peso do bagageiro.",
+          "gabarito": "E",
+          "comentario": "Não devem ser instalados bagageiros ou suportes em veículos cujo fabricante não recomende ou proíba a instalação.",
+          "dispositivo": "Res. CONTRAN 955/2022, art. 2º, p. único"
+        },
+        {
+          "id": "a28-q37",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "A carga ou a bicicleta transportada nas partes externas não pode ocultar as luzes, incluídas as de freio e os indicadores de direção, nem os refletores, ressalvada a ocultação da lanterna de freio elevada.",
+          "gabarito": "C",
+          "comentario": "Certo. A carga ou bicicleta transportada nas partes externas não pode ocultar as luzes, incluídas as de freio e os indicadores de direção, nem os refletores, ressalvada a ocultação da lanterna de freio elevada (categoria S3) (art. 3º, V).",
+          "dispositivo": "Res. CONTRAN 955/2022, art. 3º, V"
+        },
+        {
+          "id": "a28-q38",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "A carga transportada nas partes externas não pode exceder a largura máxima do veículo nem se sobressair ou se projetar além do veículo pela frente.",
+          "gabarito": "C",
+          "comentario": "Certo. A carga transportada nas partes externas não pode exceder a largura máxima do veículo (art. 3º, VI) nem se sobressair ou projetar além do veículo pela frente (inciso IX). Também não pode atrapalhar a visibilidade do condutor (inciso III).",
+          "dispositivo": "Res. CONTRAN 955/2022, art. 3º, VI e IX"
+        },
+        {
+          "id": "a28-q39",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "A carga pode se projetar além do veículo pela frente, desde que sinalizada com bandeirola vermelha.",
+          "gabarito": "E",
+          "comentario": "Não pode se sobressair ou se projetar além do veículo pela frente.",
+          "dispositivo": "Res. CONTRAN 955/2022, art. 3º, IX"
+        },
+        {
+          "id": "a28-q40",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "É responsabilidade do condutor verificar periodicamente, durante o percurso, se as cargas se mantêm amarradas, ancoradas e acondicionadas, inclusive quanto ao tensionamento da amarração.",
+          "gabarito": "C",
+          "comentario": "Certo. É responsabilidade do condutor verificar periodicamente, durante o percurso, se as cargas se mantêm amarradas, ancoradas e acondicionadas, tomando as medidas para garantir a segurança, inclusive quanto ao tensionamento da amarração (art. 3º, parágrafo único).",
+          "dispositivo": "Res. CONTRAN 955/2022, art. 3º, p. único"
+        },
+        {
+          "id": "a28-q41",
+          "tipo": "me",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "A altura da carga transportada no compartimento de carga de caminhonetes e utilitários, medida a partir do plano de apoio das rodas, está limitada a:",
+          "opcoes": [
+            "uma vez a largura do veículo.",
+            "duas vezes a largura do veículo.",
+            "duas vezes a altura do veículo.",
+            "2,00 m em qualquer caso.",
+            "4,40 m em qualquer caso."
+          ],
+          "gabarito": "B",
+          "comentario": "Art. 4º, § 1º: duas vezes a largura do veículo, respeitados os limites máximos do caput.",
+          "dispositivo": "Res. CONTRAN 955/2022, art. 4º, § 1º"
+        },
+        {
+          "id": "a28-q42",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Para o transporte de cargas disciplinado pela resolução não se faz necessária a obtenção de Autorização Especial de Trânsito.",
+          "gabarito": "C",
+          "comentario": "Certo. Para o transporte de cargas disciplinado por essa resolução não é necessária a Autorização Especial de Trânsito (AET) (art. 4º, § 2º). Além disso, é vedada, em qualquer hipótese, a concessão de AET para transporte de cargas ou bicicletas nas partes externas desses veículos (§ 3º).",
+          "dispositivo": "Res. CONTRAN 955/2022, art. 4º, § 2º"
+        },
+        {
+          "id": "a28-q43",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "É possível obter AET para transportar carga nas partes externas de caminhonetes, quando a carga exceder as dimensões legais.",
+          "gabarito": "E",
+          "comentario": "É vedada, em qualquer hipótese, a concessão de AET para carga ou bicicletas nas partes externas desses veículos.",
+          "dispositivo": "Res. CONTRAN 955/2022, art. 4º, § 3º"
+        },
+        {
+          "id": "a28-q44",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Quando a carga indivisível ou a bicicleta encobrir, total ou parcialmente, a sinalização traseira ou a placa traseira do veículo, é obrigatório o uso de régua de sinalização e de segunda placa traseira de identificação.",
+          "gabarito": "C",
+          "comentario": "Certo. Se a carga indivisível ou a bicicleta encobrir, total ou parcialmente, a sinalização traseira ou a placa traseira do veículo, é obrigatório o uso de régua de sinalização e, respectivamente, de segunda placa traseira de identificação fixada à régua ou à estrutura do veículo (art. 5º). A falta da segunda placa é infração do art. 230, IV.",
+          "dispositivo": "Res. CONTRAN 955/2022, art. 5º"
+        },
+        {
+          "id": "a28-q45",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "A régua de sinalização deve ter no mínimo um metro de largura e no máximo a largura do veículo, excluídos os retrovisores, com sistema de sinalização paralelo energizado.",
+          "gabarito": "C",
+          "comentario": "Certo. A régua de sinalização deve ter no mínimo um metro de largura e no máximo a largura do veículo, excluídos os retrovisores, com sistema de sinalização paralelo energizado (art. 5º, § 1º).",
+          "dispositivo": "Res. CONTRAN 955/2022, art. 5º, § 1º"
+        },
+        {
+          "id": "a28-q46",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "A régua de sinalização deve ser coberta por faixas retrorrefletivas oblíquas, a 45 graus, nas cores branca e vermelha.",
+          "gabarito": "C",
+          "comentario": "Certo. A régua de sinalização deve ser coberta por faixas retrorrefletivas oblíquas, a 45 graus, nas cores branca e vermelha (art. 5º, § 2º).",
+          "dispositivo": "Res. CONTRAN 955/2022, art. 5º, § 2º"
+        },
+        {
+          "id": "a28-q47",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Fica dispensado da régua de sinalização o veículo que possuir extensor de caçamba, acessório que permite circular com a tampa do compartimento de carga aberta sem comprometer a sinalização traseira.",
+          "gabarito": "C",
+          "comentario": "Certo. O veículo que tiver extensor de caçamba, acessório que permite circular com a tampa do compartimento de carga aberta sem comprometer a sinalização traseira, fica dispensado da régua de sinalização (art. 5º, §§ 5º e 6º).",
+          "dispositivo": "Res. CONTRAN 955/2022, art. 5º, §§ 5º e 6º"
+        },
+        {
+          "id": "a28-q48",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "É permitido ocultar as luzes de freio e os indicadores de direção com a carga, desde que o veículo possua segunda placa de identificação.",
+          "gabarito": "E",
+          "comentario": "A carga não pode ocultar as luzes, salvo a lanterna de freio elevada (S3). A régua de sinalização e a segunda placa são exigidas quando houver encobrimento da sinalização traseira ou da placa.",
+          "dispositivo": "Res. CONTRAN 955/2022, arts. 3º, V, e 5º"
+        },
+        {
+          "id": "a28-q49",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "A altura da carga no compartimento de caminhonetes e utilitários é limitada a duas vezes a altura do veículo.",
+          "gabarito": "E",
+          "comentario": "É limitada a duas vezes a largura do veículo, medida a partir do plano de apoio das rodas.",
+          "dispositivo": "Res. CONTRAN 955/2022, art. 4º, § 1º",
+          "soSimulado": true
+        },
+        {
+          "id": "a28-q50",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "A régua de sinalização é obrigatória sempre que o veículo transportar bicicleta, mesmo que ela não encubra a placa ou a sinalização traseira.",
+          "gabarito": "E",
+          "comentario": "Só é obrigatória quando a carga indivisível ou a bicicleta encobrir, total ou parcialmente, a sinalização traseira ou a placa traseira.",
+          "dispositivo": "Res. CONTRAN 955/2022, art. 5º",
+          "soSimulado": true
+        }
+      ]
+    },
+    {
+      "id": "a28-b4",
+      "titulo": "Teto, caçamba, bicicletas e infrações (Res. 955/2022, arts. 6º a 14)",
+      "incidencia": "media",
+      "lei": {
+        "artigo": "Res. CONTRAN 955/2022, arts. 6º a 14",
+        "texto": "Art. 6º Nos veículos dos tipos automóvel, caminhonete, camioneta e utilitário, permite-se o transporte de cargas acondicionadas em bagageiros ou presas a suportes apropriados devidamente afixados na parte superior externa da carroçaria.\n\n§ 1º O fabricante do bagageiro ou do suporte deve informar as condições de fixação da carga na parte superior externa da carroçaria.\n\n§ 2º As cargas, já considerada a altura do bagageiro ou do suporte, deverão ter altura máxima de cinquenta centímetros e suas dimensões não devem ultrapassar o comprimento da carroçaria e a largura da parte superior da carroçaria.\n\nArt. 7º Nos veículos dos tipos caminhonete e utilitário, será admitido o transporte de carga indivisível além dos limites do compartimento de carga, respeitados os seguintes preceitos:\n\nI - a porção das cargas indivisíveis transportadas no compartimento de carga que venham a se projetar sobre o teto do veículo devem obedecer a altura máxima de cinquenta centímetros e suas dimensões não devem ultrapassar a largura da parte superior da carroçaria;\n\nII - as cargas que sobressaiam ou se projetem além do veículo para trás, deverão estar bem visíveis e sinalizadas e, no período noturno, essa sinalização deverá ser feita por meio de uma luz vermelha e um dispositivo refletor de cor vermelha;\n\nIII- o balanço traseiro não deve exceder 60% do valor da distância entre os dois eixos do veículo.\n\nParágrafo único. Será admitida a circulação do veículo com compartimento de carga aberto apenas durante o transporte de carga indivisível que ultrapasse o comprimento da caçamba ou do compartimento de carga.\n\nArt. 8º A bicicleta poderá ser transportada na parte posterior externa ou sobre o teto, desde que fixada em dispositivo apropriado, móvel ou fixo, aplicado diretamente ao veículo ou acoplado ao gancho de reboque.\n\n§ 1º O transporte de bicicletas na caçamba de caminhonetes deverá respeitar o disposto no Capítulo II desta Resolução.\n\n§ 2º Na hipótese da bicicleta ser transportada sobre o teto, não se aplica a altura especificada no § 2º do art. 6º.\n\nArt. 9º O dispositivo para transporte de bicicletas para aplicação na parte externa dos veículos deverá ser fornecido com instruções precisas sobre: I - forma de instalação, permanente ou temporária, do dispositivo no veículo; II - modo de fixação da bicicleta ao dispositivo de transporte; III - quantidade máxima de bicicletas transportados, com segurança; e IV - cuidados de segurança durante o transporte de forma a preservar a segurança do trânsito, do veículo, dos passageiros e de terceiros.\n\nParágrafo único. O dispositivo de que trata o caput destina-se exclusivamente ao transporte de bicicletas, sendo vedado o seu uso para transporte de qualquer outro tipo de carga.\n\nArt. 10. Para efeito desta Resolução, a bicicleta é considerada carga indivisível.\n\nArt. 11. O descumprimento do disposto nesta Resolução implicará, conforme o caso, na aplicação ao infrator das penalidades e medidas administrativas previstas no Código de Trânsito Brasileiro - CTB:\n\nI - art. 169: transportar cargas ou bicicletas sem estar devidamente amarradas, ancoradas e acondicionadas, ou sem tomar as medidas necessárias para garantir a segurança do transporte, inclusive quanto ao tensionamento da amarração;\n\nII - art. 230, inciso IV: veículo sem a segunda placa de identificação, nos casos em que esta seja obrigatória;\n\nIII - art. 231, inciso II, alínea a: transitar com o veículo derramando, lançando ou arrastando sobre a via, carga que esteja transportando;\n\nIV - art. 231, inciso IV: a) transitar com o veículo, com suas dimensões ou de sua carga superiores aos limites estabelecidos em regulamentação do CONTRAN; b) transportar carga em compartimento de carga de caminhonetes e utilitários com altura superior a duas vezes a largura do veículo; e\n\nV - art. 235: a) transportar cargas, bagagens ou bicicletas que se sobressaiam para a frente do veículo ou que excedam os limites laterais do veículo, quando as dimensões forem menores do que as previstas na Resolução do CONTRAN que estabelece os limites de pesos e dimensões; b) transportar carga indivisível em desacordo com o art. 7º, desde que as dimensões do veículo ou sua carga não ultrapassem os limites estabelecidos pela Resolução do CONTRAN que estabelece os limites de pesos e dimensões.\n\nParágrafo único. Os tipos infracionais e as situações descritas nos incisos e alíneas deste artigo não afastam a possibilidade de aplicação de outras infrações, penalidades e medidas administrativas previstas no CTB.\n\nArt. 13. Ficam revogadas as Resoluções CONTRAN: I - nº 349, de 17 de maio de 2010; e II - nº 589, de 16 de março de 2016.\n\nArt. 14. Esta Resolução entra em vigor em 1º de abril de 2022."
+      },
+      "explicacao": "**Carga no TETO (art. 6º):** permitida **em bagageiro ou presa a suportes apropriados**, **bem afixados na parte superior externa da carroçaria**. O **fabricante** do bagageiro informa a **fixação** (§ 1º). **Altura máxima de 50 cm, JÁ CONSIDERADA a altura do bagageiro ou suporte**; as dimensões **não podem passar do comprimento da carroçaria nem da largura da parte superior** (§ 2º).\n\n**Carga INDIVISÍVEL além do compartimento (art. 7º), só em CAMINHONETE e UTILITÁRIO:**\n\n**I.** a **parte que se projeta sobre o teto**: **altura máxima de 50 cm** e **não ultrapassa a largura da parte superior da carroçaria**;\n\n**II.** a carga que **se projeta PARA TRÁS** deve estar **bem visível e sinalizada**; **à noite: uma luz VERMELHA e um refletor VERMELHO**;\n\n**III.** o **balanço traseiro não pode passar de 60% da distância entre os dois eixos**.\n\n**Parágrafo único:** só se circula com o **compartimento de carga aberto** **durante o transporte de carga indivisível que ultrapasse o comprimento da caçamba**.\n\n**BICICLETAS (arts. 8º a 10):** podem ir **na parte posterior externa** ou **sobre o teto**, **fixadas em dispositivo apropriado** (móvel ou fixo), **aplicado ao veículo** ou **acoplado ao gancho de reboque**. **Na caçamba de caminhonete, seguem o Capítulo II** (regras de carga). **Sobre o teto, não vale o limite de 50 cm** do art. 6º, § 2º. O **dispositivo** deve vir com **instruções** (instalação, fixação, **quantidade máxima**, cuidados) e **só serve para bicicletas**. **A bicicleta é considerada CARGA INDIVISÍVEL.**\n\n**INFRAÇÕES (art. 11):**\n\n**Art. 169:** carga ou bicicleta **sem estar amarrada, ancorada e acondicionada** ou **sem as medidas para garantir a segurança**, **inclusive o tensionamento**.\n\n**Art. 230, IV:** veículo **sem a segunda placa**, onde ela é obrigatória.\n\n**Art. 231, II, “a”:** **derramando, lançando ou arrastando** a carga na via.\n\n**Art. 231, IV:** dimensões do veículo ou da carga **acima do limite do CONTRAN**; ou carga na caçamba de caminhonete/utilitário **com altura maior que duas vezes a largura**.\n\n**Art. 235:** carga, bagagem ou bicicleta que **se projeta pela frente** ou **excede os limites laterais**, quando **dentro dos limites do CONTRAN**; ou **carga indivisível em desacordo com o art. 7º**, se **dentro dos limites do CONTRAN**. (**Art. 235: infração grave, com retenção para transbordo**.)",
+      "resumo": [
+        "Carga no teto: em bagageiro ou suporte apropriado afixado à parte superior da carroçaria; altura máxima de 50 cm já considerando o bagageiro; sem passar do comprimento e da largura da carroçaria.",
+        "Carga indivisível além do compartimento só em caminhonete e utilitário: sobre o teto, até 50 cm; para trás, sinalizada (à noite, luz vermelha e refletor vermelho); balanço traseiro de no máximo 60% da distância entre eixos.",
+        "Compartimento de carga aberto só no transporte de carga indivisível que ultrapasse o comprimento da caçamba.",
+        "Bicicleta: na parte posterior externa ou sobre o teto, em dispositivo apropriado ou no gancho de reboque; não vale o limite de 50 cm sobre o teto; é carga indivisível.",
+        "O dispositivo de bicicletas só pode ser usado para bicicletas e vem com instruções.",
+        "Infrações: art. 169 (amarração), art. 230, IV (sem segunda placa), art. 231, II, a, e IV (derramamento; dimensões; altura acima de 2 vezes a largura), art. 235 (projeção frontal ou lateral; carga indivisível fora do art. 7º)."
+      ],
+      "macete": "TETO: ≤ 50 cm (já com bagageiro). INDIVISÍVEL (caminhonete/utilitário): teto ≤ 50 cm · trás: LUZ VERMELHA + REFLETOR VERMELHO à noite · balanço ≤ 60% do entre-eixos. BICICLETA = CARGA INDIVISÍVEL; no teto não vale o 50 cm. Infrações: 169 · 230 IV · 231 II-a e IV · 235.",
+      "pegadinhas": [
+        "Dizer que a altura de 50 cm do teto não considera o bagageiro (já considerada a altura do bagageiro ou suporte).",
+        "Dizer que o balanço traseiro pode chegar a 100% do entre-eixos (no máximo 60%).",
+        "Dizer que a sinalização noturna da carga projetada para trás é uma luz branca (luz vermelha e refletor vermelho).",
+        "Dizer que a carga indivisível além do compartimento vale para qualquer automóvel (caminhonete e utilitário).",
+        "Dizer que a bicicleta sobre o teto está limitada a 50 cm de altura (não se aplica essa altura).",
+        "Dizer que o dispositivo de bicicletas pode ser usado para qualquer carga (só bicicletas)."
+      ],
+      "questoes": [
+        {
+          "id": "a28-p01",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "prova",
+            "texto": "PRF 2019 · Cebraspe (gabarito conferido com a Res. 955/2022)",
+            "conferido": true
+          },
+          "enunciado": "De acordo com o que dispõem as resoluções do CONTRAN acerca do transporte de bicicletas em veículos automotores, julgue o item que se segue. Não se permite o transporte de bicicleta em veículo com o compartimento de carga aberto, mesmo que o comprimento da bicicleta ultrapasse o comprimento da caçamba ou do referido compartimento.",
+          "gabarito": "E",
+          "comentario": "A bicicleta é considerada carga indivisível. Nas caminhonetes e utilitários, o compartimento de carga aberto é admitido justamente no transporte de carga indivisível que ultrapasse o comprimento da caçamba. Logo, a circulação é permitida.",
+          "dispositivo": "Res. CONTRAN 955/2022, arts. 7º, parágrafo único, e 10"
+        },
+        {
+          "id": "a28-p02",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "prova",
+            "texto": "PRF 2019 · Cebraspe (gabarito conferido com a Res. 955/2022)",
+            "conferido": true
+          },
+          "enunciado": "De acordo com o que dispõem as resoluções do CONTRAN acerca do transporte de bicicletas em veículos automotores, julgue o item que se segue. Independentemente de instruções do fabricante, nos dispositivos instalados na parte traseira externa do veículo, a quantidade de bicicletas que podem ser transportadas depende do comprimento do balanço traseiro ocupado pelas bicicletas, que, de acordo com a legislação pertinente, não pode ultrapassar 60% da distância entre os eixos do veículo transportador.",
+          "gabarito": "E",
+          "comentario": "A quantidade máxima de bicicletas é a que o fabricante do dispositivo informa nas instruções. O balanço traseiro de 60% da distância entre eixos é limite da carga indivisível em caminhonetes e utilitários, e não o critério para o número de bicicletas.",
+          "dispositivo": "Res. CONTRAN 955/2022, arts. 7º, III, e 9º, III"
+        },
+        {
+          "id": "a28-p03",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "prova",
+            "texto": "PRF 2019 · Cebraspe (gabarito conferido com a Res. 955/2022)",
+            "conferido": true
+          },
+          "enunciado": "De acordo com o que dispõem as resoluções do CONTRAN acerca do transporte de bicicletas em veículos automotores, julgue o item que se segue. O transporte de bicicletas em dispositivos fixados no teto de veículos estará em conformidade com a legislação de trânsito caso a altura do sistema veículo-dispositivo-bicicletas não ultrapasse 4,4 metros.",
+          "gabarito": "C",
+          "comentario": "A bicicleta sobre o teto não se submete ao limite de 50 cm das demais cargas; vale a altura máxima do veículo com a carga, que é de 4,40 m (regra geral de dimensões).",
+          "dispositivo": "Res. CONTRAN 955/2022, arts. 3º, VII, e 8º, § 2º; Res. CONTRAN 882/2021, art. 4º"
+        },
+        {
+          "id": "a28-q51",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Nos automóveis, caminhonetes, camionetas e utilitários, permite-se o transporte de cargas acondicionadas em bagageiros ou presas a suportes apropriados devidamente afixados na parte superior externa da carroçaria.",
+          "gabarito": "C",
+          "comentario": "Certo. Nos veículos do tipo automóvel, caminhonete, camioneta e utilitário, permite-se transportar cargas acondicionadas em bagageiros ou presas a suportes apropriados, devidamente afixados na parte superior externa da carroçaria (art. 6º). O fabricante do bagageiro informa as condições de fixação (§ 1º).",
+          "dispositivo": "Res. CONTRAN 955/2022, art. 6º"
+        },
+        {
+          "id": "a28-q52",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "As cargas transportadas na parte superior externa da carroçaria, já considerada a altura do bagageiro ou do suporte, deverão ter altura máxima de cinquenta centímetros.",
+          "gabarito": "C",
+          "comentario": "Certo. As cargas na parte superior externa da carroçaria, já considerada a altura do bagageiro ou do suporte, devem ter altura máxima de cinquenta centímetros, e suas dimensões não podem ultrapassar o comprimento e a largura da parte superior da carroçaria (art. 6º, § 2º).",
+          "dispositivo": "Res. CONTRAN 955/2022, art. 6º, § 2º"
+        },
+        {
+          "id": "a28-q53",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "A altura máxima de cinquenta centímetros da carga no teto é medida sem considerar a altura do bagageiro ou suporte.",
+          "gabarito": "E",
+          "comentario": "Errado. Os cinquenta centímetros de altura máxima já consideram a altura do bagageiro ou do suporte (art. 6º, § 2º). O item disse o contrário, que a altura seria medida sem o bagageiro.",
+          "dispositivo": "Res. CONTRAN 955/2022, art. 6º, § 2º"
+        },
+        {
+          "id": "a28-q54",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Nas caminhonetes e utilitários, é admitido o transporte de carga indivisível além dos limites do compartimento de carga.",
+          "gabarito": "C",
+          "comentario": "Certo. Nas caminhonetes e utilitários, é admitido transportar carga indivisível além dos limites do compartimento de carga, observados os preceitos do art. 7º (altura de 50 cm sobre o teto, sinalização da carga que sobressai para trás e balanço traseiro de até 60% da distância entre eixos).",
+          "dispositivo": "Res. CONTRAN 955/2022, art. 7º"
+        },
+        {
+          "id": "a28-q55",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "A carga que sobressai para trás do veículo deve estar bem visível e sinalizada e, no período noturno, por meio de uma luz vermelha e um dispositivo refletor de cor vermelha.",
+          "gabarito": "C",
+          "comentario": "Certo. As cargas que sobressaem ou se projetam para trás devem estar bem visíveis e sinalizadas e, à noite, a sinalização é feita por uma luz vermelha e um dispositivo refletor de cor vermelha (art. 7º, II).",
+          "dispositivo": "Res. CONTRAN 955/2022, art. 7º, II"
+        },
+        {
+          "id": "a28-q56",
+          "tipo": "me",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Nos termos do art. 7º, o balanço traseiro no transporte de carga indivisível não deve exceder:",
+          "opcoes": [
+            "30% da distância entre os dois eixos.",
+            "50% da distância entre os dois eixos.",
+            "60% da distância entre os dois eixos.",
+            "100% da distância entre os dois eixos.",
+            "1,00 m em qualquer caso."
+          ],
+          "gabarito": "C",
+          "comentario": "Art. 7º, III: 60% do valor da distância entre os dois eixos.",
+          "dispositivo": "Res. CONTRAN 955/2022, art. 7º, III"
+        },
+        {
+          "id": "a28-q57",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "A circulação com o compartimento de carga aberto é admitida apenas durante o transporte de carga indivisível que ultrapasse o comprimento da caçamba.",
+          "gabarito": "C",
+          "comentario": "Certo. A circulação com o compartimento de carga aberto só é admitida durante o transporte de carga indivisível que ultrapasse o comprimento da caçamba ou do compartimento de carga (art. 7º, parágrafo único).",
+          "dispositivo": "Res. CONTRAN 955/2022, art. 7º, p. único"
+        },
+        {
+          "id": "a28-q58",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "A bicicleta pode ser transportada na parte posterior externa ou sobre o teto, fixada em dispositivo apropriado aplicado diretamente ao veículo ou acoplado ao gancho de reboque.",
+          "gabarito": "C",
+          "comentario": "Certo. A bicicleta pode ser transportada na parte posterior externa ou sobre o teto, desde que fixada em dispositivo apropriado, móvel ou fixo, aplicado diretamente ao veículo ou acoplado ao gancho de reboque (art. 8º).",
+          "dispositivo": "Res. CONTRAN 955/2022, art. 8º"
+        },
+        {
+          "id": "a28-q59",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Se a bicicleta for transportada sobre o teto, aplica-se a altura máxima de cinquenta centímetros prevista para as cargas.",
+          "gabarito": "E",
+          "comentario": "Errado. Se a bicicleta for transportada sobre o teto, não se aplica a altura de cinquenta centímetros do art. 6º, § 2º (art. 8º, § 2º). Essa altura vale para as cargas em bagageiros, e não para a bicicleta sobre o teto.",
+          "dispositivo": "Res. CONTRAN 955/2022, art. 8º, § 2º"
+        },
+        {
+          "id": "a28-q60",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O dispositivo para transporte de bicicletas destina-se exclusivamente a esse fim, sendo vedado o seu uso para transporte de qualquer outro tipo de carga.",
+          "gabarito": "C",
+          "comentario": "Certo. O dispositivo de transporte de bicicletas destina-se exclusivamente a esse fim, e é vedado usá-lo para transportar qualquer outro tipo de carga (art. 9º, parágrafo único).",
+          "dispositivo": "Res. CONTRAN 955/2022, art. 9º, p. único"
+        },
+        {
+          "id": "a28-q61",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Para efeito da resolução, a bicicleta é considerada carga indivisível.",
+          "gabarito": "C",
+          "comentario": "Certo. Para os efeitos da resolução, a bicicleta é considerada carga indivisível (art. 10).",
+          "dispositivo": "Res. CONTRAN 955/2022, art. 10"
+        },
+        {
+          "id": "a28-q62",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Transportar cargas ou bicicletas sem estarem devidamente amarradas, ancoradas e acondicionadas caracteriza infração do art. 169 do CTB.",
+          "gabarito": "C",
+          "comentario": "Certo. Transportar cargas ou bicicletas sem estarem devidamente amarradas, ancoradas e acondicionadas, ou sem tomar as medidas necessárias para a segurança do transporte, inclusive o tensionamento, caracteriza infração do art. 169 do CTB (art. 11, I).",
+          "dispositivo": "Res. CONTRAN 955/2022, art. 11, I"
+        },
+        {
+          "id": "a28-q63",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "A ausência da segunda placa de identificação, nos casos em que seja obrigatória, caracteriza infração do art. 230, inciso IV, do CTB.",
+          "gabarito": "C",
+          "comentario": "Certo. Veículo sem a segunda placa de identificação, nos casos em que ela é obrigatória, comete a infração do art. 230, IV, do CTB (art. 11, II).",
+          "dispositivo": "Res. CONTRAN 955/2022, art. 11, II",
+          "soSimulado": true
+        },
+        {
+          "id": "a28-q64",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Transportar carga em compartimento de carga de caminhonetes e utilitários com altura superior a duas vezes a largura do veículo caracteriza infração do art. 231, inciso IV, do CTB.",
+          "gabarito": "C",
+          "comentario": "Certo. Transportar, no compartimento de carga de caminhonetes e utilitários, carga com altura superior a duas vezes a largura do veículo caracteriza infração do art. 231, IV, do CTB (art. 11, IV, b). O limite de altura é de duas vezes a largura do veículo, respeitados os limites máximos de dimensões (art. 4º, § 1º).",
+          "dispositivo": "Res. CONTRAN 955/2022, art. 11, IV",
+          "soSimulado": true
+        },
+        {
+          "id": "a28-q65",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Transportar carga que se sobressaia para a frente do veículo, quando as dimensões forem menores do que as previstas na resolução de pesos e dimensões, caracteriza infração do art. 231, inciso V, do CTB.",
+          "gabarito": "E",
+          "comentario": "Caracteriza infração do art. 235 do CTB (carga nas partes externas).",
+          "dispositivo": "Res. CONTRAN 955/2022, art. 11, V",
+          "soSimulado": true
+        },
+        {
+          "id": "a28-q66",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Na caminhonete, a carga indivisível que se projeta para trás deve ser sinalizada, à noite, por uma luz branca e um refletor branco.",
+          "gabarito": "E",
+          "comentario": "À noite, a sinalização é uma luz vermelha e um dispositivo refletor de cor vermelha.",
+          "dispositivo": "Res. CONTRAN 955/2022, art. 7º, II",
+          "soSimulado": true
+        },
+        {
+          "id": "a28-q67",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O balanço traseiro da carga indivisível pode chegar a 100% da distância entre os eixos do veículo.",
+          "gabarito": "E",
+          "comentario": "Errado. O balanço traseiro da carga indivisível não deve exceder 60% da distância entre os dois eixos do veículo (art. 7º, III), e não 100%.",
+          "dispositivo": "Res. CONTRAN 955/2022, art. 7º, III",
+          "soSimulado": true
+        },
+        {
+          "id": "a28-q68",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O transporte de carga indivisível além dos limites do compartimento é admitido em qualquer automóvel de passeio.",
+          "gabarito": "E",
+          "comentario": "Errado. O transporte de carga indivisível além dos limites do compartimento de carga é admitido somente nos veículos dos tipos caminhonete e utilitário (art. 7º), e não em qualquer automóvel de passeio.",
+          "dispositivo": "Res. CONTRAN 955/2022, art. 7º",
+          "soSimulado": true
+        }
+      ]
+    }
+  ]
+}

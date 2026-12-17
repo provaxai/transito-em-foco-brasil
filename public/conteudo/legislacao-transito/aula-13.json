@@ -1,0 +1,1490 @@
+{
+  "id": "aula-13",
+  "numero": 13,
+  "titulo": "Penalidades e medidas administrativas",
+  "resumoAula": "Os Capítulos XVI e XVII do CTB (arts. 256 a 260, 266 a 268-A e 269 a 279-A): as seis penalidades, quem responde pela infração, o valor das multas e os pontos, a arrecadação, a reciclagem e o RNPC, e as medidas administrativas (retenção, remoção, recolhimento, transbordo), além das regras de álcool, pesagem e fuga. A suspensão e a cassação (arts. 261 a 263) ficam para a próxima aula.",
+  "edital": "Lei nº 9.503/1997 (CTB), Capítulos XVI e XVII, com as alterações das Leis nº 12.760/2012, nº 13.281/2016, nº 13.855/2019, nº 14.071/2020 e nº 14.599/2023 (edital PRF/Cebraspe 2021). Os arts. 261 a 263 e 265 serão estudados na Aula 14.",
+  "tempoEstimadoMin": 95,
+  "radar": {
+    "baseadoEm": "Questões reais de Legislação de Trânsito do banco do Prova X (PRF 2013 e 2019, Detran-AM 2022, FCC, Cebraspe, IAUPE, Consulplan e Serctam). Os gabaritos foram conferidos com o texto atual do CTB. Amostra, não estatística oficial.",
+    "peso": "Aula de peso 4. Os valores das multas, os pontos (7, 5, 4 e 3), a lista de penalidades e a de medidas administrativas, e as regras de retenção e remoção aparecem em quase toda prova. Os prazos (30 dias na retenção, 15 dias na remoção com regularização, 10 dias na notificação, 6 meses de despesas) são o que mais derruba.",
+    "pegadinhasClassicas": [
+      "Penalidades: advertência por escrito, multa, suspensão, cassação da CNH e da PPD e reciclagem. Cassação é penalidade, não medida administrativa.",
+      "Advertência por escrito: só para infração leve ou média, sem outra infração nos últimos 12 meses.",
+      "Multas: gravíssima R$ 293,47; grave R$ 195,23; média R$ 130,16; leve R$ 88,38. Pontos: 7, 5, 4 e 3.",
+      "Sem pontos: infrações punidas de forma específica com suspensão, arts. 221, 232, 233, 240, 241 e 230, VII e XXI, e passageiros de ônibus de longa distância.",
+      "Excesso de peso: transportador (carga de mais de um embarcador ou excesso nos eixos), embarcador (único remetente com peso declarado inferior) e os dois, solidários, se a nota excede o limite.",
+      "Infrator não identificado: 30 dias da notificação; pessoa jurídica sem identificação: nova multa de 2x.",
+      "Veículo licenciado no exterior: multa paga antes de sair do País.",
+      "Retenção: libera no local se sanar; senão, CLA contra recibo e até 30 dias. Remoção com regularização: até 15 dias. Despesas de estada: no máximo 6 meses.",
+      "Transbordo: às expensas do proprietário; condição para prosseguir viagem.",
+      "Álcool: qualquer concentração; a infração pode ser provada por sinais, imagem e vídeo; recusa tem as mesmas sanções do art. 165.",
+      "Fugir da pesagem: art. 209 e volta ao ponto; fugir da polícia: apreensão e art. 210.",
+      "Sinistro com vítima: só o perito oficial retira o disco do registrador."
+    ]
+  },
+  "blocos": [
+    {
+      "id": "a13-b1",
+      "titulo": "As espécies de penalidade, a cumulação e a advertência por escrito (arts. 256, 266 e 267)",
+      "incidencia": "alta",
+      "lei": {
+        "artigo": "CTB, arts. 256, 266 e 267",
+        "texto": "Art. 256. A autoridade de trânsito, na esfera das competências estabelecidas neste Código e dentro de sua circunscrição, deverá aplicar, às infrações nele previstas, as seguintes penalidades:\n\nI - advertência por escrito;\n\nII - multa;\n\nIII - suspensão do direito de dirigir;\n\nV - cassação da Carteira Nacional de Habilitação;\n\nVI - cassação da Permissão para Dirigir;\n\nVII - freqüência obrigatória em curso de reciclagem.\n\n§ 1º A aplicação das penalidades previstas neste Código não elide as punições originárias de ilícitos penais decorrentes de crimes de trânsito, conforme disposições de lei.\n\n§ 3º A imposição da penalidade será comunicada aos órgãos ou entidades executivos de trânsito responsáveis pelo licenciamento do veículo e habilitação do condutor.\n\nArt. 266. Quando o infrator cometer, simultaneamente, duas ou mais infrações, ser-lhe-ão aplicadas, cumulativamente, as respectivas penalidades.\n\nArt. 267. Deverá ser imposta a penalidade de advertência por escrito à infração de natureza leve ou média, passível de ser punida com multa, caso o infrator não tenha cometido nenhuma outra infração nos últimos 12 (doze) meses."
+      },
+      "explicacao": "O art. 256 é **a lista de penalidades**, e **a banca troca “penalidade” por “medida administrativa”**. As **seis penalidades**: **(I) advertência por escrito**, **(II) multa**, **(III) suspensão do direito de dirigir**, **(V) cassação da CNH**, **(VI) cassação da Permissão para Dirigir** e **(VII) frequência obrigatória em curso de reciclagem**. **Cuidado:** **“advertência verbal” não existe** (**é por escrito**), e **cassação é penalidade, e não medida administrativa** (**o CBMDF 2011 cobrou isso**). **O § 1º** é uma pergunta clássica: **as penalidades do CTB não afastam as punições penais decorrentes de crimes de trânsito** (a PRF 2013 cobrou), ou seja, **a mesma conduta pode gerar sanção administrativa e processo criminal**. **O § 3º:** **a imposição da penalidade é comunicada aos órgãos responsáveis pelo licenciamento do veículo e pela habilitação do condutor.** **Art. 266:** **duas ou mais infrações ao mesmo tempo → penalidades aplicadas CUMULATIVAMENTE**. **Art. 267 (advertência por escrito):** **deve ser imposta no lugar da multa** para **infração LEVE ou MÉDIA** **quando o infrator não cometeu nenhuma outra infração nos últimos 12 meses**: **só leve ou média**, **nunca grave ou gravíssima**.",
+      "resumo": [
+        "Penalidades (art. 256): advertência por escrito; multa; suspensão do direito de dirigir; cassação da CNH; cassação da Permissão para Dirigir; frequência obrigatória em curso de reciclagem.",
+        "Advertência é por escrito (não verbal). Cassação é penalidade, não medida administrativa.",
+        "As penalidades do CTB não elidem as punições penais por crimes de trânsito (§ 1º).",
+        "A imposição da penalidade é comunicada aos órgãos de licenciamento do veículo e de habilitação do condutor (§ 3º).",
+        "Duas ou mais infrações simultâneas: penalidades cumulativas (art. 266).",
+        "Advertência por escrito no lugar da multa: infração leve ou média, sem outra infração nos últimos 12 meses (art. 267)."
+      ],
+      "macete": "PENALIDADES: Advertência ESCRITA, Multa, Suspensão, Cassação (CNH e PPD) e Reciclagem. Advertência só para LEVE e MÉDIA, com ficha limpa em 12 meses. Cassação NÃO é medida administrativa.",
+      "pegadinhas": [
+        "Dizer que existe advertência verbal entre as penalidades.",
+        "Dizer que a cassação da CNH é medida administrativa (é penalidade).",
+        "Dizer que a aplicação das penalidades do CTB afasta as punições penais do crime de trânsito.",
+        "Dizer que a advertência por escrito pode substituir multa de infração grave ou gravíssima (só leve ou média).",
+        "Dizer que, em infrações simultâneas, só se aplica a penalidade da mais grave (aplicam-se cumulativamente).",
+        "Dizer que a advertência independe do histórico do condutor (exige nenhuma outra infração nos últimos 12 meses)."
+      ],
+      "questoes": [
+        {
+          "id": "a13-p01",
+          "tipo": "me",
+          "fonte": {
+            "origem": "prova",
+            "texto": "TRF 2ª Região 2017 · Consulplan",
+            "conferido": true
+          },
+          "enunciado": "Considere as penalidades abaixo e assinale V (verdadeiro) para as previstas no CTB e F (falso) para as não previstas:\n( ) Multa.\n( ) Advertência verbal.\n( ) Suspensão do direito de dirigir.\n( ) Cassação da Carteira Nacional de Habilitação.\nA sequência está correta em:",
+          "opcoes": [
+            "V, F, V, V.",
+            "V, F, F, V.",
+            "V, F, V, F.",
+            "F, V, F, V."
+          ],
+          "gabarito": "A",
+          "comentario": "O art. 256 prevê multa, suspensão do direito de dirigir e cassação da CNH. A advertência prevista é por escrito, e não verbal.",
+          "dispositivo": "CTB, art. 256"
+        },
+        {
+          "id": "a13-p02",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "prova",
+            "texto": "PRF 2013 · Cespe",
+            "conferido": true
+          },
+          "enunciado": "A autoridade de trânsito, na esfera de suas atribuições, poderá aplicar, quando cabível, penalidade consistente na frequência obrigatória em curso de reciclagem, sem prejuízo das punições originárias de ilícitos penais decorrentes de crimes de trânsito.",
+          "gabarito": "C",
+          "comentario": "Certo. A frequência obrigatória em curso de reciclagem é uma das penalidades do art. 256 (inciso VII). A aplicação das penalidades do Código não elide as punições originárias de ilícitos penais decorrentes de crimes de trânsito (§ 1º): a sanção administrativa e a penal podem somar-se.",
+          "dispositivo": "CTB, art. 256, VII e § 1º"
+        },
+        {
+          "id": "a13-p03",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "prova",
+            "texto": "CBMDF 2011 · Cebraspe",
+            "conferido": true
+          },
+          "enunciado": "A cassação do documento de habilitação é uma medida administrativa aplicada quando a autoridade de trânsito aplica penalidade de suspensão do direito de dirigir.",
+          "gabarito": "E",
+          "comentario": "A cassação é penalidade (art. 256, V e VI), e não medida administrativa. As medidas estão no art. 269.",
+          "dispositivo": "CTB, arts. 256 e 269"
+        },
+        {
+          "id": "a13-q01",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "São penalidades previstas no CTB a advertência por escrito, a multa, a suspensão do direito de dirigir, a cassação da CNH e da Permissão para Dirigir e a frequência facultativa em curso de reciclagem.",
+          "gabarito": "E",
+          "comentario": "Errado. O item trocou “obrigatória” por “facultativa”; o correto é “obrigatória”. As penalidades do CTB (art. 256) são: advertência por escrito, multa, suspensão do direito de dirigir, cassação da CNH, cassação da Permissão para Dirigir e frequência obrigatória em curso de reciclagem. Retenção, remoção e recolhimento de documentos são medidas administrativas (art. 269), e não penalidades.",
+          "dispositivo": "CTB, art. 256"
+        },
+        {
+          "id": "a13-q02",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "A aplicação das penalidades previstas no CTB afasta as punições decorrentes de crimes de trânsito, em razão do princípio da vedação ao “bis in idem”.",
+          "gabarito": "E",
+          "comentario": "O § 1º do art. 256 diz que a aplicação das penalidades do CTB não elide as punições originárias de ilícitos penais decorrentes de crimes de trânsito.",
+          "dispositivo": "CTB, art. 256, § 1º"
+        },
+        {
+          "id": "a13-q03",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "A imposição da penalidade será comunicada aos órgãos ou entidades executivos de trânsito responsáveis pelo licenciamento do veículo e pela habilitação do condutor.",
+          "gabarito": "C",
+          "comentario": "Certo. A imposição da penalidade é comunicada aos órgãos ou entidades executivos de trânsito responsáveis pelo licenciamento do veículo e pela habilitação do condutor (art. 256, § 3º). Assim, tanto o órgão que licencia o veículo quanto o que cuida da habilitação ficam sabendo da penalidade.",
+          "dispositivo": "CTB, art. 256, § 3º"
+        },
+        {
+          "id": "a13-q04",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Quando o infrator cometer, simultaneamente, duas ou mais infrações, ser-lhe-ão aplicadas, cumulativamente, as respectivas penalidades.",
+          "gabarito": "C",
+          "comentario": "Certo. Quando o infrator comete duas ou mais infrações ao mesmo tempo, as respectivas penalidades são aplicadas cumulativamente (art. 266). Cada infração leva a sua penalidade, e elas se somam.",
+          "dispositivo": "CTB, art. 266"
+        },
+        {
+          "id": "a13-q05",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Deverá ser imposta a penalidade de advertência por escrito à infração de natureza leve ou média, passível de ser punida com multa, caso o infrator não tenha cometido nenhuma outra infração nos últimos 36 meses.",
+          "gabarito": "E",
+          "comentario": "Errado. O item trocou “12 meses” por “36 meses”; o correto é “12 meses”. A advertência por escrito deve ser imposta à infração leve ou média passível de multa quando o infrator não cometeu nenhuma outra infração nos últimos 12 meses (art. 267). Três condições juntas: infração leve ou média, passível de multa, e nenhuma outra infração em 12 meses. Não vale para grave nem gravíssima.",
+          "dispositivo": "CTB, art. 267"
+        },
+        {
+          "id": "a13-q06",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "A penalidade de advertência por escrito pode ser aplicada no lugar da multa em qualquer infração, inclusive gravíssima, se o infrator for primário.",
+          "gabarito": "E",
+          "comentario": "O art. 267 limita a advertência às infrações de natureza leve ou média, sem outra infração nos últimos 12 meses.",
+          "dispositivo": "CTB, art. 267"
+        },
+        {
+          "id": "a13-q62",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "A aplicação das penalidades previstas no CTB não elide as punições originárias de ilícitos penais decorrentes de crimes de trânsito, conforme disposições de lei.",
+          "gabarito": "C",
+          "comentario": "Passo a passo: o art. 256, § 1º, diz que a aplicação das penalidades administrativas previstas no CTB não elide as punições originárias de ilícitos penais decorrentes de crimes de trânsito. Item CERTO. Em português claro: a mesma conduta pode gerar punição administrativa e criminal. A mesma lógica aparece no art. 266 (infrações simultâneas têm penalidades cumulativas).",
+          "dispositivo": "CTB, art. 256, § 1º"
+        },
+        {
+          "id": "a13-p13",
+          "tipo": "me",
+          "fonte": {
+            "origem": "prova",
+            "texto": "BHTrans 2003 · Fumarc",
+            "conferido": true
+          },
+          "enunciado": "No que se refere à imposição de penalidades, é correto afirmar, EXCETO:",
+          "opcoes": [
+            "A responsabilidade pelas infrações decorrentes de atos praticados na direção do veículo caberá ao condutor.",
+            "A aplicação das penalidades previstas no Código de Trânsito Brasileiro não afasta as punições originárias de ilícitos penais decorrentes de crimes de trânsito, conforme disposições de lei.",
+            "São previstas no Código de Trânsito Brasileiro as penalidades de advertência por escrito, multa, suspensão do direito de dirigir, cassação da Carteira Nacional de Habilitação, cassação da Permissão para Dirigir e frequência obrigatória em curso de reciclagem.",
+            "Quando o infrator cometer, simultaneamente, duas ou mais infrações, ser-lhe-á aplicada apenas a penalidade correspondente à infração de maior gravidade."
+          ],
+          "gabarito": "D",
+          "comentario": "Passo a passo: a D é a errada. Pelo art. 266, quando o infrator cometer, simultaneamente, duas ou mais infrações, serão aplicadas, CUMULATIVAMENTE, as respectivas penalidades. Não se escolhe só a mais grave. As outras copiam o Código: o condutor responde pelos atos na direção (art. 257, § 3º); as penalidades administrativas não afastam as punições penais dos crimes de trânsito; e a lista de penalidades inclui advertência por escrito, multa, suspensão, cassação da CNH, cassação da Permissão para Dirigir e curso de reciclagem. Macete: C-CASM (Cassação, Curso de reciclagem, Advertência por escrito, Suspensão, Multa).",
+          "dispositivo": "CTB, art. 266"
+        },
+        {
+          "id": "a13-p19",
+          "tipo": "me",
+          "fonte": {
+            "origem": "prova",
+            "texto": "Pref. de Olinda 2011 · IAUPE",
+            "conferido": true
+          },
+          "enunciado": "Quando o infrator cometer, simultaneamente, duas ou mais infrações, ser-lhe-á(ão) aplicada(s):",
+          "opcoes": [
+            "a penalidade mais grave.",
+            "a penalidade mais leve como medida socioeducativa.",
+            "as respectivas penalidades cumulativamente.",
+            "a penalidade mais grave posterior à mais leve, se for o caso.",
+            "a penalidade de advertência."
+          ],
+          "gabarito": "C",
+          "comentario": "Passo a passo: o art. 266 diz que, quando o infrator cometer, simultaneamente, duas ou mais infrações, serão aplicadas, cumulativamente, as respectivas penalidades. Resposta C. Não existe \"só a mais grave\" nem \"medida socioeducativa\" no CTB.",
+          "dispositivo": "CTB, art. 266"
+        },
+        {
+          "id": "a13-p21",
+          "tipo": "me",
+          "fonte": {
+            "origem": "prova",
+            "texto": "TRF 2 2017 · Consulplan",
+            "conferido": true
+          },
+          "enunciado": "Segundo o CTB, a autoridade de trânsito, na esfera das competências estabelecidas por esse Código e dentro de sua circunscrição, deverá aplicar, às infrações nele previstas, certas penalidades. Acerca dessas penalidades, marque V para as verdadeiras e F para as falsas: ( ) Multa. ( ) Advertência verbal. ( ) Suspensão do direito de dirigir. ( ) Cassação da Carteira Nacional de Habilitação. A sequência correta é:",
+          "opcoes": [
+            "V, F, V, V.",
+            "V, F, F, V.",
+            "V, F, V, F.",
+            "F, V, F, V."
+          ],
+          "gabarito": "A",
+          "comentario": "Passo a passo: as penalidades do art. 256 são advertência por escrito, multa, suspensão do direito de dirigir, cassação da CNH, cassação da Permissão para Dirigir e curso de reciclagem. Multa (V), advertência VERBAL (F, pois a lei fala em advertência por ESCRITO), suspensão (V) e cassação da CNH (V). Sequência V, F, V, V: alternativa A.",
+          "dispositivo": "CTB, art. 256"
+        }
+      ]
+    },
+    {
+      "id": "a13-b2",
+      "titulo": "Quem responde pela infração: condutor, proprietário, embarcador e transportador (art. 257)",
+      "incidencia": "alta",
+      "lei": {
+        "artigo": "CTB, art. 257",
+        "texto": "Art. 257. As penalidades serão impostas ao condutor, ao proprietário do veículo, ao embarcador e ao transportador, salvo os casos de descumprimento de obrigações e deveres impostos a pessoas físicas ou jurídicas expressamente mencionados neste Código.\n\n§ 1º Aos proprietários e condutores de veículos serão impostas concomitantemente as penalidades de que trata este Código toda vez que houver responsabilidade solidária em infração dos preceitos que lhes couber observar, respondendo cada um de per si pela falta em comum que lhes for atribuída.\n\n§ 2º Ao proprietário caberá sempre a responsabilidade pela infração referente à prévia regularização e preenchimento das formalidades e condições exigidas para o trânsito do veículo na via terrestre, conservação e inalterabilidade de suas características, componentes, agregados, habilitação legal e compatível de seus condutores, quando esta for exigida, e outras disposições que deva observar.\n\n§ 3º Ao condutor caberá a responsabilidade pelas infrações decorrentes de atos praticados na direção do veículo.\n\n§ 4º O embarcador é responsável pela infração relativa ao transporte de carga com excesso de peso nos eixos ou no peso bruto total, quando simultaneamente for o único remetente da carga e o peso declarado na nota fiscal, fatura ou manifesto for inferior àquele aferido.\n\n§ 5º O transportador é o responsável pela infração relativa ao transporte de carga com excesso de peso nos eixos ou quando a carga proveniente de mais de um embarcador ultrapassar o peso bruto total.\n\n§ 6º O transportador e o embarcador são solidariamente responsáveis pela infração relativa ao excesso de peso bruto total, se o peso declarado na nota fiscal, fatura ou manifesto for superior ao limite legal.\n\n§ 7º Quando não for imediata a identificação do infrator, o principal condutor ou o proprietário do veículo terá o prazo de 30 (trinta) dias, contado da notificação da autuação, para apresentá-lo, na forma em que dispuser o Contran, e, transcorrido o prazo, se não o fizer, será considerado responsável pela infração o principal condutor ou, em sua ausência, o proprietário do veículo.\n\n§ 8º Após o prazo previsto no § 7º deste artigo, se o infrator não tiver sido identificado, e o veículo for de propriedade de pessoa jurídica, será lavrada nova multa ao proprietário do veículo, mantida a originada pela infração, cujo valor será igual a 2 (duas) vezes o da multa originária, garantidos o direito de defesa prévia e de interposição de recursos previstos neste Código, na forma estabelecida pelo Contran.\n\n§ 9º O fato de o infrator ser pessoa jurídica não o exime do disposto no § 3º do art. 258 e no art. 259.\n\n§ 10. O proprietário poderá indicar ao órgão executivo de trânsito o principal condutor do veículo, o qual, após aceitar a indicação, terá seu nome inscrito em campo próprio do cadastro do veículo no Renavam.\n\n§ 11. O principal condutor será excluído do Renavam:\n\nI - quando houver transferência de propriedade do veículo;\n\nII - mediante requerimento próprio ou do proprietário do veículo;\n\nIII - a partir da indicação de outro principal condutor."
+      },
+      "explicacao": "O art. 257 responde **“quem leva a multa?”**, e **é muito cobrado**. **Regra geral:** **as penalidades são impostas ao condutor, ao proprietário, ao embarcador e ao transportador**, **conforme o caso**. **Divisão de responsabilidades:** **ao PROPRIETÁRIO** cabe **sempre** a responsabilidade pela **regularização e formalidades do veículo** (**documentos, conservação, inalterabilidade das características e habilitação legal e compatível dos condutores**); **ao CONDUTOR**, as infrações **decorrentes de atos praticados na direção** (§§ 2º e 3º). **Responsabilidade solidária (§ 1º)**: **proprietário e condutor recebem as penalidades concomitantemente**, **cada um por sua falta**. **Excesso de peso (§§ 4º a 6º):** **EMBARCADOR**: **quando for o único remetente e o peso declarado na nota for inferior ao aferido** (§ 4º); **TRANSPORTADOR**: **excesso nos eixos, ou quando a carga de mais de um embarcador ultrapassar o PBT** (§ 5º, **cobrado na prova de Vila Velha**); **TRANSPORTADOR E EMBARCADOR, solidariamente**: **excesso de PBT, se o peso declarado na nota for SUPERIOR ao limite legal** (§ 6º). **Identificação do infrator (§§ 7º e 8º):** **o proprietário ou principal condutor tem 30 dias, a contar da notificação da autuação, para apresentar o infrator**; **se não o fizer, o principal condutor (ou, na ausência dele, o proprietário) responde**; **se o veículo for de pessoa jurídica e o infrator não for identificado, lavra-se NOVA multa de 2 vezes o valor** (**mantida a originária**). **§ 9º**: **ser pessoa jurídica não exime da pontuação**. **Principal condutor (§§ 10 e 11)**: **o proprietário pode indicá-lo, e ele é excluído do Renavam** na **transferência de propriedade**, **a pedido** (dele ou do proprietário) ou **na indicação de outro**.",
+      "resumo": [
+        "Penalidades impostas ao condutor, ao proprietário, ao embarcador e ao transportador, conforme o caso.",
+        "Proprietário: regularização e formalidades do veículo, conservação, inalterabilidade, habilitação legal dos condutores. Condutor: atos praticados na direção.",
+        "Embarcador: excesso de peso quando for único remetente e o peso declarado na nota for inferior ao aferido.",
+        "Transportador: excesso nos eixos, ou carga de mais de um embarcador que ultrapasse o PBT.",
+        "Transportador e embarcador: solidários no excesso de PBT, se o peso declarado na nota for superior ao limite legal.",
+        "Infrator não identificado: 30 dias da notificação para indicar; depois, responde o principal condutor ou, na falta, o proprietário.",
+        "Pessoa jurídica sem identificação do infrator: nova multa de 2x o valor, mantida a originária.",
+        "Principal condutor: indicado pelo proprietário, inscrito no Renavam; excluído na transferência, a pedido ou por nova indicação."
+      ],
+      "macete": "PROPRIETÁRIO: o veículo (papéis e conservação). CONDUTOR: o que fez ao volante. Peso: EMBARCADOR mente na nota, TRANSPORTADOR junta cargas de vários, os DOIS respondem se a nota estava acima do limite. Não indicou em 30 dias? Paga a MULTA EM DOBRO (PJ).",
+      "pegadinhas": [
+        "Dizer que o proprietário só responde por infração que ele próprio cometeu (responde sempre pelas formalidades e pela habilitação dos condutores).",
+        "Trocar o responsável quando a carga é de mais de um embarcador (é o transportador, § 5º).",
+        "Dizer que o embarcador responde quando há mais de um remetente (o § 4º exige ser o único remetente).",
+        "Trocar 30 dias por 15 ou 60 dias para identificar o infrator.",
+        "Dizer que a pessoa jurídica fica isenta da pontuação (não fica, § 9º).",
+        "Dizer que a multa de 2x para pessoa jurídica substitui a multa originária (é nova multa, mantida a originária)."
+      ],
+      "questoes": [
+        {
+          "id": "a13-p04",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "prova",
+            "texto": "Pref. de Vila Velha 2008 · Cebraspe",
+            "conferido": true
+          },
+          "enunciado": "O transportador é responsável pela infração relativa ao transporte de carga com excesso de peso, quando a carga for proveniente de mais de um embarcador.",
+          "gabarito": "C",
+          "comentario": "Art. 257, § 5º: o transportador é o responsável quando a carga proveniente de mais de um embarcador ultrapassar o peso bruto total.",
+          "dispositivo": "CTB, art. 257, § 5º"
+        },
+        {
+          "id": "a13-q07",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Ao proprietário caberá sempre a responsabilidade pela infração referente à prévia regularização e preenchimento das formalidades e condições exigidas para o trânsito do veículo, conservação e inalterabilidade de suas características e habilitação legal e compatível de seus condutores.",
+          "gabarito": "C",
+          "comentario": "Certo. Ao proprietário cabe sempre a responsabilidade pela infração referente à prévia regularização e ao preenchimento das formalidades e condições exigidas para o trânsito do veículo, à conservação e inalterabilidade de suas características, componentes e agregados e à habilitação legal e compatível de seus condutores, quando exigida (art. 257, § 2º). Em suma: a situação do veículo e a habilitação de quem o conduz são do proprietário.",
+          "dispositivo": "CTB, art. 257, § 2º"
+        },
+        {
+          "id": "a13-q08",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Ao condutor caberá a responsabilidade pelas infrações decorrentes de atos praticados na direção do veículo.",
+          "gabarito": "C",
+          "comentario": "Certo. Ao condutor cabe a responsabilidade pelas infrações decorrentes de atos praticados na direção do veículo (art. 257, § 3º). Divisão básica: ao proprietário, as obrigações do veículo (§ 2º); ao condutor, os atos na direção (§ 3º).",
+          "dispositivo": "CTB, art. 257, § 3º"
+        },
+        {
+          "id": "a13-q09",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O embarcador é responsável pela infração de excesso de peso quando simultaneamente for o único remetente da carga e o peso declarado na nota fiscal for inferior àquele aferido.",
+          "gabarito": "C",
+          "comentario": "Certo. O embarcador responde pela infração de excesso de peso nos eixos ou no peso bruto total quando, ao mesmo tempo, é o único remetente da carga e o peso declarado na nota fiscal, fatura ou manifesto é inferior ao aferido (art. 257, § 4º). As duas condições valem juntas: único remetente e peso declarado menor que o aferido.",
+          "dispositivo": "CTB, art. 257, § 4º"
+        },
+        {
+          "id": "a13-q10",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O embarcador é sempre o responsável pelo excesso de peso, ainda que a carga provenha de mais de um embarcador.",
+          "gabarito": "E",
+          "comentario": "Nesse caso, o responsável é o transportador (art. 257, § 5º). O embarcador responde quando é o único remetente e o peso declarado é inferior ao aferido (§ 4º).",
+          "dispositivo": "CTB, art. 257, §§ 4º e 5º"
+        },
+        {
+          "id": "a13-q11",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O transportador e o embarcador são solidariamente responsáveis pela infração relativa ao excesso de peso bruto total, se o peso declarado na nota fiscal, fatura ou manifesto for superior ao limite legal.",
+          "gabarito": "C",
+          "comentario": "Certo. Transportador e embarcador respondem solidariamente pela infração de excesso de peso bruto total se o peso declarado na nota fiscal, fatura ou manifesto for superior ao limite legal (art. 257, § 6º). Compare com os outros dois parágrafos: único remetente com peso declarado menor que o aferido é do embarcador (§ 4º); excesso nos eixos, ou carga de mais de um embarcador acima do PBT, é do transportador (§ 5º).",
+          "dispositivo": "CTB, art. 257, § 6º"
+        },
+        {
+          "id": "a13-q12",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Quando não for imediata a identificação do infrator, o principal condutor ou o proprietário do veículo terá o prazo de 60 dias, contado da notificação da autuação, para apresentá-lo.",
+          "gabarito": "E",
+          "comentario": "Errado. O item trocou “30 dias” por “60 dias”; o correto é “30 dias”. Quando a identificação do infrator não é imediata, o principal condutor ou o proprietário tem 30 dias, contados da notificação da autuação, para apresentá-lo, na forma do Contran (art. 257, § 7º). Passado o prazo sem indicação, é considerado responsável o principal condutor ou, na ausência dele, o proprietário.",
+          "dispositivo": "CTB, art. 257, § 7º"
+        },
+        {
+          "id": "a13-q13",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Se o infrator não for identificado no prazo legal e o veículo for de pessoa jurídica, será lavrada nova multa ao proprietário, mantida a originada pela infração, de valor igual a duas vezes o da multa originária.",
+          "gabarito": "C",
+          "comentario": "Certo. Depois do prazo do § 7º, se o infrator não foi identificado e o veículo é de pessoa jurídica, é lavrada nova multa ao proprietário, mantida a originada pela infração, com valor igual a 2 vezes o da multa originária, garantidos a defesa prévia e os recursos (art. 257, § 8º). O fator é 2 vezes, e vale para veículo de pessoa jurídica.",
+          "dispositivo": "CTB, art. 257, § 8º"
+        },
+        {
+          "id": "a13-q14",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O fato de o infrator ser pessoa jurídica o exime da pontuação prevista no art. 259.",
+          "gabarito": "E",
+          "comentario": "O § 9º do art. 257 diz que ser pessoa jurídica não exime do disposto no § 3º do art. 258 e no art. 259.",
+          "dispositivo": "CTB, art. 257, § 9º"
+        },
+        {
+          "id": "a13-q15",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O principal condutor será excluído do Renavam quando houver transferência de propriedade do veículo, mediante requerimento próprio ou do proprietário, ou a partir da indicação de outro principal condutor.",
+          "gabarito": "C",
+          "comentario": "Certo. O principal condutor é excluído do Renavam quando houver transferência de propriedade do veículo, mediante requerimento próprio ou do proprietário, ou a partir da indicação de outro principal condutor (art. 257, § 11, I a III). São três hipóteses de exclusão. A indicação do principal condutor é feita pelo proprietário e depende da aceitação do indicado (§ 10).",
+          "dispositivo": "CTB, art. 257, § 11"
+        },
+        {
+          "id": "a13-q63",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Quando não for imediata a identificação do infrator, o principal condutor ou o proprietário do veículo terá o prazo de 15 dias, contado da notificação da autuação, para apresentá-lo e, transcorrido o prazo, se não o fizer, será considerado responsável pela infração o principal condutor ou, em sua ausência, o proprietário do veículo.",
+          "gabarito": "E",
+          "comentario": "Passo a passo: o art. 257, § 7º, dá ao principal condutor ou ao proprietário o prazo de 30 dias, contado da notificação da autuação, para apresentar o condutor infrator. Se não o fizerem, responde o principal condutor ou, na falta dele, o proprietário. O item diz 15 dias. ERRADO. Se o proprietário for pessoa jurídica e o infrator não for identificado, aplica-se nova multa (§ 8º).",
+          "dispositivo": "CTB, art. 257, § 7º"
+        },
+        {
+          "id": "a13-p14",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "prova",
+            "texto": "Pref. de Vila Velha 2008 · Cespe",
+            "conferido": true
+          },
+          "enunciado": "Ao condutor caberão as responsabilidades decorrentes da conservação do veículo.",
+          "gabarito": "E",
+          "comentario": "Passo a passo: a conservação do veículo e as formalidades e condições exigidas para o trânsito dele na via são responsabilidade do PROPRIETÁRIO (art. 257, § 2º), assim como a habilitação legal e compatível dos condutores. O condutor responde pelas infrações decorrentes de atos praticados na direção (§ 3º). Item ERRADO. Macete: veículo e papelada = dono; volante = motorista.",
+          "dispositivo": "CTB, art. 257, § 2º"
+        },
+        {
+          "id": "a13-p20",
+          "tipo": "me",
+          "fonte": {
+            "origem": "prova",
+            "texto": "CRQ 1ª Região 2015 · IDHTEC",
+            "conferido": true
+          },
+          "enunciado": "O art. 257 do CTB afirma que as penalidades serão impostas ao condutor, ao proprietário do veículo, ao embarcador e ao transportador, salvo os casos de descumprimento de obrigações e deveres impostos a pessoas físicas ou jurídicas expressamente mencionados no Código. Sobre este artigo, é INCORRETO afirmar:",
+          "opcoes": [
+            "Aos proprietários e condutores de veículos serão impostas concomitantemente as penalidades toda vez que houver responsabilidade solidária em infração dos preceitos que lhes couber observar, respondendo cada um de per si pela falta em comum que lhes for atribuída.",
+            "Ao proprietário caberá sempre a responsabilidade pela infração referente à prévia regularização e preenchimento das formalidades e condições exigidas para o trânsito do veículo na via terrestre, conservação e inalterabilidade de suas características, componentes, agregados, habilitação legal e compatível de seus condutores, quando esta for exigida, e outras disposições que deva observar.",
+            "Ao condutor caberá a responsabilidade pelas infrações decorrentes de atos praticados na direção do veículo.",
+            "O embarcador é responsável pela infração relativa ao transporte de carga com excesso de peso nos eixos ou no peso bruto total, quando simultaneamente for o único remetente da carga e o peso declarado na nota fiscal, fatura ou manifesto for inferior àquele aferido.",
+            "O transportador e o embarcador são responsáveis pela infração relativa ao transporte de carga com excesso de peso nos eixos ou quando a carga proveniente de mais de um embarcador ultrapassar o peso bruto total."
+          ],
+          "gabarito": "E",
+          "comentario": "Passo a passo: a E é a errada. Pelo art. 257, § 5º, o TRANSPORTADOR é o responsável pela infração de excesso de peso nos eixos ou quando a carga proveniente de mais de um embarcador ultrapassar o peso bruto total. O embarcador só responde quando for o único remetente e o peso declarado for menor que o aferido (§ 4º, alternativa D). As alternativas A, B e C copiam os §§ 1º a 3º: responsabilidade solidária de proprietário e condutor, do proprietário pelas formalidades e conservação do veículo, e do condutor pelos atos na direção.",
+          "dispositivo": "CTB, art. 257, §§ 1º a 5º"
+        }
+      ]
+    },
+    {
+      "id": "a13-b3",
+      "titulo": "Valor da multa e pontos na CNH (arts. 258 e 259)",
+      "incidencia": "alta",
+      "lei": {
+        "artigo": "CTB, arts. 258 e 259",
+        "texto": "Art. 258. As infrações punidas com multa classificam-se, de acordo com sua gravidade, em quatro categorias:\n\nI - infração de natureza gravíssima, punida com multa no valor de R$ 293,47 (duzentos e noventa e três reais e quarenta e sete centavos);\n\nII - infração de natureza grave, punida com multa no valor de R$ 195,23 (cento e noventa e cinco reais e vinte e três centavos);\n\nIII - infração de natureza média, punida com multa no valor de R$ 130,16 (cento e trinta reais e dezesseis centavos);\n\nIV - infração de natureza leve, punida com multa no valor de R$ 88,38 (oitenta e oito reais e trinta e oito centavos).\n\n§ 2º Quando se tratar de multa agravada, o fator multiplicador ou índice adicional específico é o previsto neste Código.\n\nArt. 259. A cada infração cometida são computados os seguintes números de pontos:\n\nI - gravíssima - sete pontos;\n\nII - grave - cinco pontos;\n\nIII - média - quatro pontos;\n\nIV - leve - três pontos.\n\n§ 4º Ao condutor identificado será atribuída pontuação pelas infrações de sua responsabilidade, nos termos previstos no § 3º do art. 257 deste Código, exceto aquelas:\n\nI - praticadas por passageiros usuários do serviço de transporte rodoviário de passageiros em viagens de longa distância transitando em rodovias com a utilização de ônibus, em linhas regulares intermunicipal, interestadual, internacional e aquelas em viagem de longa distância por fretamento e turismo ou de qualquer modalidade, excluídas as situações regulamentadas pelo Contran conforme disposto no art. 65 deste Código;\n\nII - previstas no art. 221, nos incisos VII e XXI do art. 230 e nos arts. 232, 233, 233-A, 240 e 241 deste Código, sem prejuízo da aplicação das penalidades e medidas administrativas cabíveis;\n\nIII - puníveis de forma específica com suspensão do direito de dirigir."
+      },
+      "explicacao": "Esse é **o bloco das “contas” do capítulo**, e **cai direto**. **Valores da multa (art. 258):** **gravíssima R$ 293,47**, **grave R$ 195,23**, **média R$ 130,16**, **leve R$ 88,38**. **Multa agravada** (aquela em “3 vezes”, “5 vezes”, “10 vezes”): **o fator multiplicador é o do próprio artigo da infração** (§ 2º). **Exemplos práticos:** **sem CNH (art. 162, I): gravíssima 3x = R$ 880,41**; **álcool (art. 165): gravíssima 10x = R$ 2.934,70**. **Pontos (art. 259):** **gravíssima 7**, **grave 5**, **média 4**, **leve 3**. **Pegadinha clássica:** **“gravíssima = 7 pontos”** (a **IAUPE** cobrou): **não são 6, nem 10**. **Quem recebe os pontos (§ 4º):** **o condutor identificado**, pelas infrações de sua responsabilidade (art. 257, § 3º). **Exceções, SEM pontuação:** **(I) passageiros de ônibus de linha de longa distância** (intermunicipal, interestadual, internacional, fretamento e turismo), **ressalvadas as situações do art. 65 regulamentadas pelo CONTRAN**; **(II) infrações “de proprietário”**: **art. 221** (placa em desacordo), **art. 230, VII e XXI** (cor alterada; tara), **arts. 232, 233, 233-A, 240 e 241** (documentos, registro, baixa, cadastro) — **sem prejuízo das penalidades e medidas**; **(III) infrações puníveis de forma específica com suspensão do direito de dirigir** (**nelas a suspensão substitui a pontuação**, como na embriaguez, no racha etc.). **Ligação com a Aula 14:** **os pontos, em 12 meses, geram a suspensão (art. 261)**.",
+      "resumo": [
+        "Multa: gravíssima R$ 293,47; grave R$ 195,23; média R$ 130,16; leve R$ 88,38.",
+        "Multa agravada: fator multiplicador previsto no próprio artigo da infração.",
+        "Pontos: gravíssima 7; grave 5; média 4; leve 3.",
+        "Pontuação ao condutor identificado, pelas infrações de sua responsabilidade.",
+        "Sem pontos: passageiros de ônibus de longa distância (com ressalva do art. 65); art. 221; art. 230, VII e XXI; arts. 232, 233, 233-A, 240 e 241; infrações punidas de forma específica com suspensão do direito de dirigir."
+      ],
+      "macete": "VALORES: 293 (gravíssima), 195 (grave), 130 (média), 88 (leve). PONTOS: 7-5-4-3. Sem ponto: papéis do VEÍCULO (221, 230 VII e XXI, 232, 233, 240, 241), passageiro de ônibus de linha e infração que já tem SUSPENSÃO específica.",
+      "pegadinhas": [
+        "Trocar os pontos (gravíssima 7, grave 5, média 4, leve 3) por outros números.",
+        "Dizer que a gravíssima soma 6 ou 10 pontos.",
+        "Dizer que a multa de infração grave é de R$ 293,47 (é R$ 195,23).",
+        "Dizer que a multa agravada é fixada pela autoridade de trânsito (o fator é o previsto no CTB).",
+        "Dizer que infrações com suspensão específica também somam pontos (não somam, art. 259, § 4º, III).",
+        "Dizer que o proprietário recebe pontos por todas as infrações do veículo (não recebe pelos casos do § 4º, II)."
+      ],
+      "questoes": [
+        {
+          "id": "a13-p05",
+          "tipo": "me",
+          "fonte": {
+            "origem": "prova",
+            "texto": "Pref. de Olinda 2011 · IAUPE",
+            "conferido": true
+          },
+          "enunciado": "Na infração considerada gravíssima, são computados os seguintes números de pontos na Carteira Nacional de Habilitação do infrator:",
+          "opcoes": [
+            "cinco.",
+            "sete.",
+            "quatro.",
+            "três.",
+            "seis."
+          ],
+          "gabarito": "B",
+          "comentario": "Alternativa B. A infração gravíssima soma 7 pontos na CNH (art. 259, I). A tabela completa é: gravíssima 7, grave 5, média 4 e leve 3. As demais alternativas são os pontos de outras gravidades (5, 4 e 3) ou um número que não existe na tabela (6).",
+          "dispositivo": "CTB, art. 259, I"
+        },
+        {
+          "id": "a13-p06",
+          "tipo": "me",
+          "fonte": {
+            "origem": "prova",
+            "texto": "Pref. de Quixadá 2016 · Serctam",
+            "conferido": true
+          },
+          "enunciado": "A não utilização do cinto de segurança por condutor e passageiros, conforme previsto no art. 65 do CTB, acumula quantos pontos na Carteira Nacional de Habilitação do infrator?",
+          "opcoes": [
+            "7.",
+            "5.",
+            "4.",
+            "3.",
+            "6."
+          ],
+          "gabarito": "B",
+          "comentario": "A falta do cinto é infração grave (art. 167), que soma 5 pontos (art. 259, II).",
+          "dispositivo": "CTB, arts. 167 e 259, II"
+        },
+        {
+          "id": "a13-q16",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "A infração de natureza gravíssima é punida com multa no valor de R$ 293,47; a grave, R$ 195,23; a média, R$ 130,16; e a leve, R$ 88,38.",
+          "gabarito": "C",
+          "comentario": "Certo. As multas por gravidade são: gravíssima, R$ 293,47; grave, R$ 195,23; média, R$ 130,16; leve, R$ 88,38 (art. 258, I a IV). Decore a ordem decrescente: 293,47; 195,23; 130,16; 88,38. A multa agravada segue o fator multiplicador previsto no Código (§ 2º).",
+          "dispositivo": "CTB, art. 258"
+        },
+        {
+          "id": "a13-q17",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "A infração de natureza média é punida com multa de R$ 195,23.",
+          "gabarito": "E",
+          "comentario": "A multa da infração média é de R$ 130,16; R$ 195,23 é a da grave (art. 258, II e III).",
+          "dispositivo": "CTB, art. 258, II e III"
+        },
+        {
+          "id": "a13-q18",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Quando se tratar de multa agravada, o fator multiplicador ou índice adicional específico é o previsto no CTB.",
+          "gabarito": "C",
+          "comentario": "Certo. Na multa agravada, o fator multiplicador ou índice adicional específico é o previsto no próprio Código (art. 258, § 2º). Por isso aparecem no texto das infrações expressões como “multa (três vezes)” ou “cinco vezes”.",
+          "dispositivo": "CTB, art. 258, § 2º"
+        },
+        {
+          "id": "a13-q19",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "A cada infração cometida são computados seis pontos para a gravíssima, cinco para a grave, quatro para a média e três para a leve.",
+          "gabarito": "E",
+          "comentario": "Errado. O item trocou “sete pontos” por “seis pontos”; o correto é “sete pontos”. Pontos por infração: gravíssima 7, grave 5, média 4 e leve 3 (art. 259, I a IV). Os pontos acompanham a gravidade: quanto mais grave, mais pontos.",
+          "dispositivo": "CTB, art. 259"
+        },
+        {
+          "id": "a13-q20",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "A infração leve soma quatro pontos e a média, três.",
+          "gabarito": "E",
+          "comentario": "Errado. A leve soma 3 pontos e a média, 4 (art. 259, III e IV). O item inverteu os números. A ordem cresce com a gravidade: leve 3, média 4, grave 5, gravíssima 7.",
+          "dispositivo": "CTB, art. 259, III e IV"
+        },
+        {
+          "id": "a13-q21",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Não é atribuída pontuação ao condutor pelas infrações puníveis de forma específica com suspensão do direito de dirigir.",
+          "gabarito": "C",
+          "comentario": "Certo. Não é atribuída pontuação ao condutor pelas infrações puníveis de forma específica com suspensão do direito de dirigir (art. 259, § 4º, III). Nelas, a consequência é a suspensão, e não os pontos.",
+          "dispositivo": "CTB, art. 259, § 4º, III"
+        },
+        {
+          "id": "a13-q22",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "A pontuação não é atribuída por infrações como a do art. 221 (placa em desacordo), as dos arts. 232, 233, 240 e 241, e as dos incisos VII e XXI do art. 230, sem prejuízo das penalidades e medidas administrativas cabíveis.",
+          "gabarito": "C",
+          "comentario": "Certo. Não se atribui pontuação ao condutor pelas infrações do art. 221, dos incisos VII e XXI do art. 230 e dos arts. 232, 233, 233-A, 240 e 241, sem prejuízo das penalidades e medidas administrativas cabíveis (art. 259, § 4º, II). São infrações ligadas ao veículo, à sua documentação e ao seu cadastro.",
+          "dispositivo": "CTB, art. 259, § 4º, II"
+        },
+        {
+          "id": "a13-q23",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Os passageiros usuários do serviço de transporte rodoviário de passageiros em viagens de longa distância, em ônibus de linhas regulares, não recebem a pontuação pelas infrações, ressalvadas as situações regulamentadas pelo CONTRAN conforme o art. 65.",
+          "gabarito": "C",
+          "comentario": "Certo. Os passageiros usuários do serviço de transporte rodoviário de passageiros em viagens de longa distância, em ônibus de linhas regulares (intermunicipal, interestadual e internacional) e em fretamento e turismo, não recebem a pontuação pelas infrações, ressalvadas as situações regulamentadas pelo CONTRAN conforme o art. 65 (art. 259, § 4º, I). A ressalva remete ao art. 65, o do cinto de segurança.",
+          "dispositivo": "CTB, art. 259, § 4º, I"
+        },
+        {
+          "id": "a13-p11",
+          "tipo": "me",
+          "fonte": {
+            "origem": "prova",
+            "texto": "CRTR-12 2021 · Quadrix",
+            "conferido": true
+          },
+          "enunciado": "A cada infração de trânsito cometida, são computados os seguintes pontos:",
+          "opcoes": [
+            "gravíssima – 7; grave – 5; média – 4; e leve – 3.",
+            "gravíssima – 8; grave – 5; média – 4; e leve – 3.",
+            "gravíssima – 9; grave – 7; média – 5; e leve – 2.",
+            "gravíssima – 7; grave – 6; média – 5; e leve – 2.",
+            "gravíssima – 9; grave – 6; média – 3; e leve – 1."
+          ],
+          "gabarito": "A",
+          "comentario": "Passo a passo: o art. 259 fixa gravíssima = 7 pontos, grave = 5, média = 4 e leve = 3, que é a alternativa A. As outras trocam um ou mais valores (por exemplo, grave 6, leve 2 ou gravíssima 8 e 9). Macete: guarde a sequência 7-5-4-3 e lembre que também é ela que define o limite para a suspensão (art. 261: 20, 30 ou 40 pontos em 12 meses, conforme as gravíssimas na contagem).",
+          "dispositivo": "CTB, art. 259"
+        },
+        {
+          "id": "a13-p12",
+          "tipo": "me",
+          "fonte": {
+            "origem": "prova",
+            "texto": "Pref. de Laranjal Paulista 2022 · AvançaSP",
+            "conferido": true
+          },
+          "enunciado": "De acordo com o art. 259 do CTB, a cada infração cometida são computados os seguintes números de pontos:",
+          "opcoes": [
+            "gravíssima – 5 pontos; grave – 4 pontos; média – 3 pontos; leve – 2 pontos.",
+            "gravíssima – 8 pontos; grave – 6 pontos; média – 4 pontos; leve – 2 pontos.",
+            "gravíssima – 10 pontos; grave – 7 pontos; média – 5 pontos; leve – 3 pontos.",
+            "gravíssima – 7 pontos; grave – 6 pontos; média – 5 pontos; leve – 4 pontos.",
+            "gravíssima – 7 pontos; grave – 5 pontos; média – 4 pontos; leve – 3 pontos."
+          ],
+          "gabarito": "E",
+          "comentario": "Passo a passo: o art. 259 define 7 pontos para a gravíssima, 5 para a grave, 4 para a média e 3 para a leve; é a letra E. As demais alternativas embaralham os números (5-4-3-2, 8-6-4-2, 10-7-5-3 e 7-6-5-4). Macete: 7-5-4-3. A conta dos pontos é a base para saber quando cabe a suspensão do direito de dirigir (art. 261, I).",
+          "dispositivo": "CTB, art. 259"
+        },
+        {
+          "id": "a13-q64",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "A infração de natureza gravíssima é punida com multa no valor de R$ 293,47.",
+          "gabarito": "C",
+          "comentario": "Passo a passo: o art. 258 fixa os valores das multas: gravíssima R$ 293,47; grave R$ 195,23; média R$ 130,16; leve R$ 88,38. O item traz o valor da gravíssima. CERTO. Macete: os valores caem na ordem 293, 195, 130 e 88. O Contran pode corrigi-los pelo IPCA do ano anterior (art. 319-A).",
+          "dispositivo": "CTB, art. 258, I"
+        },
+        {
+          "id": "a13-p24",
+          "tipo": "me",
+          "fonte": {
+            "origem": "prova",
+            "texto": "DETRAN/RJ 2008 · Fesp",
+            "conferido": true
+          },
+          "enunciado": "As infrações punidas com multa classificam-se, de acordo com sua gravidade, em quatro categorias: gravíssima, grave, média e leve. De acordo com o art. 259 do CTB, a cada infração cometida, considerando a sua classificação, são computados ao infrator os seguintes números de pontos:",
+          "opcoes": [
+            "gravíssima - dez pontos, grave - sete pontos, média - cinco pontos e leve - três pontos.",
+            "gravíssima - sete pontos, grave - seis pontos, média - cinco pontos e leve - quatro pontos.",
+            "gravíssima - quinze pontos, grave - dez pontos, média - sete pontos e leve - cinco pontos.",
+            "gravíssima - sete pontos, grave - cinco pontos, média - quatro pontos e leve - três pontos.",
+            "gravíssima - dez pontos, grave - oito pontos, média - seis pontos e leve - quatro pontos."
+          ],
+          "gabarito": "D",
+          "comentario": "Passo a passo: o art. 259 fixa os pontos por infração: gravíssima 7, grave 5, média 4 e leve 3. Resposta D. Macete: 7-5-4-3. Não existe infração de 6 pontos nem de 10.",
+          "dispositivo": "CTB, art. 259"
+        }
+      ]
+    },
+    {
+      "id": "a13-b4",
+      "titulo": "Quem cobra a multa, curso de reciclagem e o cadastro positivo (arts. 260, 268 e 268-A)",
+      "incidencia": "media",
+      "lei": {
+        "artigo": "CTB, arts. 260, 268 e 268-A",
+        "texto": "Art. 260. As multas serão impostas e arrecadadas pelo órgão ou entidade de trânsito com circunscrição sobre a via onde haja ocorrido a infração, de acordo com a competência estabelecida neste Código.\n\n§ 1º As multas decorrentes de infração cometida em unidade da Federação diversa da do licenciamento do veículo serão arrecadadas e compensadas na forma estabelecida pelo CONTRAN.\n\n§ 2º As multas decorrentes de infração cometida em unidade da Federação diversa daquela do licenciamento do veículo poderão ser comunicadas ao órgão ou entidade responsável pelo seu licenciamento, que providenciará a notificação.\n\n§ 4º Quando a infração for cometida com veículo licenciado no exterior, em trânsito no território nacional, a multa respectiva deverá ser paga antes de sua saída do País, respeitado o princípio de reciprocidade.\n\nArt. 268. O infrator será submetido a curso de reciclagem, na forma estabelecida pelo CONTRAN:\n\nII - quando suspenso do direito de dirigir;\n\nIII - quando se envolver em sinistro grave para o qual haja contribuído, independentemente de processo judicial;\n\nIV - quando condenado judicialmente por delito de trânsito;\n\nV - a qualquer tempo, se for constatado que o condutor está colocando em risco a segurança do trânsito.\n\nParágrafo único. Além do curso de reciclagem previsto no caput deste artigo, o infrator será submetido à avaliação psicológica nos casos dos incisos III, IV e V do caput deste artigo.\n\nArt. 268-A. Fica criado o Registro Nacional Positivo de Condutores (RNPC), administrado pelo órgão máximo executivo de trânsito da União, com a finalidade de cadastrar os condutores que não cometeram infração de trânsito sujeita à pontuação prevista no art. 259 deste Código, nos últimos 12 (doze) meses, conforme regulamentação do Contran.\n\n§ 1º O RNPC deverá ser atualizado mensalmente.\n\n§ 2º A abertura de cadastro requer autorização prévia e expressa do potencial cadastrado.\n\n§ 3º Após a abertura do cadastro, a anotação de informação no RNPC independe de autorização e de comunicação ao cadastrado.\n\n§ 4º A exclusão do RNPC dar-se-á:\n\nI - por solicitação do cadastrado;\n\nII - quando for atribuída ao cadastrado pontuação por infração;\n\nIII - quando o cadastrado tiver o direito de dirigir suspenso;\n\nIV - quando a Carteira Nacional de Habilitação do cadastrado estiver cassada ou com validade vencida há mais de 30 (trinta) dias;\n\nV - quando o cadastrado estiver cumprindo pena privativa de liberdade.\n\n§ 5º A consulta ao RNPC é garantida a todos os cidadãos, nos termos da regulamentação do Contran.\n\n§ 6º A União, os Estados, o Distrito Federal e os Municípios poderão utilizar o RNPC para conceder benefícios fiscais ou tarifários aos condutores cadastrados, na forma da legislação específica de cada ente da Federação.\n\n§ 7º O condutor que, ao término do período de validade da Carteira Nacional de Habilitação ou da Autorização para Conduzir Ciclomotor, estiver cadastrado no RNPC terá sua habilitação renovada automaticamente e ficará dispensado dos procedimentos previstos no art. 147 deste Código, com exceção dos exames de aptidão física e mental."
+      },
+      "explicacao": "Três artigos de **“quem cobra, quando se recicla e quem é bom condutor”**. **Art. 260 (a multa):** **é imposta e arrecadada pelo órgão de trânsito com circunscrição sobre a via onde ocorreu a infração**, **de acordo com a competência do CTB** (**Aula 5**): **uma multa dada pela PRF na BR-xxx é arrecadada pela PRF**. **Infração em outra unidade da Federação:** **as multas são arrecadadas e compensadas na forma do CONTRAN** (§ 1º) e **podem ser comunicadas ao órgão de licenciamento, que providencia a notificação** (§ 2º). **Veículo licenciado no exterior (§ 4º):** **a multa deve ser paga antes da saída do País**, **respeitada a reciprocidade** (**Aula 9**, art. 119: **a questão da PRF 2019 é essa**). **Art. 268 (curso de reciclagem):** **quando (II) suspenso o direito de dirigir**; **(III) envolvido em sinistro grave para o qual contribuiu, independentemente de processo judicial**; **(IV) condenado judicialmente por delito de trânsito**; **(V) a qualquer tempo, se for constatado que o condutor coloca em risco a segurança do trânsito**. **Nos incisos III, IV e V, também há AVALIAÇÃO PSICOLÓGICA** (parágrafo único). **Art. 268-A (RNPC, o “cadastro positivo” de condutores):** **cadastra os condutores sem infração com pontuação nos últimos 12 meses**, **administrado pelo órgão máximo executivo da União**, **atualizado mensalmente**; **a abertura exige autorização prévia e expressa do condutor**; **a exclusão ocorre** por **solicitação**, **pontuação por infração**, **suspensão**, **CNH cassada ou vencida há mais de 30 dias** ou **pena privativa de liberdade**; **a consulta é garantida a todos**; **entes públicos podem dar benefícios fiscais ou tarifários**; e quem está no RNPC **tem a habilitação renovada automaticamente**, **dispensado dos procedimentos do art. 147, exceto os exames de aptidão física e mental** (§ 7º).",
+      "resumo": [
+        "Multa: imposta e arrecadada pelo órgão de trânsito com circunscrição sobre a via da infração.",
+        "Infração em UF diversa da do licenciamento: arrecadação e compensação na forma do CONTRAN; comunicação ao órgão de licenciamento para notificação.",
+        "Veículo licenciado no exterior: multa paga antes da saída do País (reciprocidade).",
+        "Reciclagem: quando suspenso; sinistro grave com contribuição; condenado por delito de trânsito; a qualquer tempo, se colocar em risco a segurança.",
+        "Avaliação psicológica adicional: sinistro grave, condenação por delito de trânsito e risco à segurança.",
+        "RNPC: condutores sem infração com pontuação nos últimos 12 meses; abertura com autorização expressa; atualização mensal; consulta por todos.",
+        "Exclusão do RNPC: solicitação; pontuação; suspensão; CNH cassada ou vencida há mais de 30 dias; pena privativa de liberdade.",
+        "RNPC: habilitação renovada automaticamente, dispensados os procedimentos do art. 147, exceto os exames de aptidão física e mental."
+      ],
+      "macete": "Multa: quem manda NA VIA cobra. Exterior: paga ANTES de sair. Reciclagem: suspensão, sinistro grave, condenação e risco. RNPC: 12 meses SEM PONTO; renova sozinho, mas com EXAME MÉDICO.",
+      "pegadinhas": [
+        "Dizer que a multa é arrecadada pelo órgão de licenciamento do veículo (é o órgão com circunscrição sobre a via).",
+        "Dizer que o veículo licenciado no exterior paga a multa no país de origem (paga antes de sair do Brasil).",
+        "Dizer que o curso de reciclagem só ocorre após suspensão (também em sinistro grave, condenação e risco à segurança).",
+        "Dizer que a avaliação psicológica é exigida em toda reciclagem (só nos incisos III, IV e V).",
+        "Dizer que a inclusão no RNPC é automática, sem autorização (exige autorização prévia e expressa).",
+        "Dizer que a renovação automática do RNPC dispensa também os exames de aptidão física e mental (esses continuam)."
+      ],
+      "questoes": [
+        {
+          "id": "a13-q24",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "As multas serão impostas e arrecadadas pelo órgão ou entidade de trânsito com circunscrição sobre a via onde haja ocorrido a infração, de acordo com a competência estabelecida no CTB.",
+          "gabarito": "C",
+          "comentario": "Certo. As multas são impostas e arrecadadas pelo órgão ou entidade de trânsito com circunscrição sobre a via onde ocorreu a infração, de acordo com a competência do Código (art. 260, caput). Quem arrecada é o órgão da via; para infração em outra unidade da Federação, a arrecadação e a compensação seguem o que o Contran estabelecer (§ 1º).",
+          "dispositivo": "CTB, art. 260"
+        },
+        {
+          "id": "a13-q25",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "As multas por infração cometida em unidade da Federação diversa da do licenciamento do veículo serão arrecadadas pelo órgão de licenciamento, que repassará o valor ao órgão autuador.",
+          "gabarito": "E",
+          "comentario": "Pelo art. 260, § 1º, essas multas são arrecadadas e compensadas na forma estabelecida pelo CONTRAN. A regra geral é a arrecadação pelo órgão com circunscrição sobre a via.",
+          "dispositivo": "CTB, art. 260, caput e § 1º"
+        },
+        {
+          "id": "a13-q26",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Quando a infração for cometida com veículo licenciado no exterior, em trânsito no território nacional, a multa deverá ser paga depois de sua saída do País, respeitado o princípio de reciprocidade.",
+          "gabarito": "E",
+          "comentario": "Errado. O item trocou “antes de” por “depois de”; o correto é “antes de”. Quando a infração é cometida com veículo licenciado no exterior, em trânsito no território nacional, a multa deve ser paga antes da saída do País, respeitado o princípio da reciprocidade (art. 260, § 4º). É a mesma ideia do art. 119, § 1º, que impede a saída do veículo sem pagar ou depositar os valores devidos.",
+          "dispositivo": "CTB, art. 260, § 4º"
+        },
+        {
+          "id": "a13-q27",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O infrator será submetido a curso de reciclagem quando suspenso do direito de dirigir, quando se envolver em sinistro grave para o qual haja contribuído, independentemente de processo judicial, quando condenado judicialmente por delito de trânsito e, a qualquer tempo, se constatado que coloca em risco a segurança do trânsito.",
+          "gabarito": "C",
+          "comentario": "Certo. O infrator é submetido a curso de reciclagem quando suspenso do direito de dirigir (art. 268, II), quando se envolve em sinistro grave para o qual contribuiu, independentemente de processo judicial (III), quando condenado judicialmente por delito de trânsito (IV) e, a qualquer tempo, se constatado que coloca em risco a segurança do trânsito (V). Nos casos III, IV e V, também há avaliação psicológica (parágrafo único).",
+          "dispositivo": "CTB, art. 268"
+        },
+        {
+          "id": "a13-q28",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Além do curso de reciclagem, o infrator será submetido à avaliação psicológica nos casos de suspensão do direito de dirigir.",
+          "gabarito": "E",
+          "comentario": "O parágrafo único do art. 268 prevê a avaliação psicológica nos casos dos incisos III (sinistro grave), IV (condenação) e V (risco à segurança), e não na suspensão (inciso II).",
+          "dispositivo": "CTB, art. 268, parágrafo único"
+        },
+        {
+          "id": "a13-q29",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O RNPC cadastra os condutores que não cometeram infração de trânsito sujeita à pontuação do art. 259 nos últimos 6 meses, sendo administrado pelo órgão máximo executivo de trânsito da União.",
+          "gabarito": "E",
+          "comentario": "Errado. O item trocou “12 meses” por “6 meses”; o correto é “12 meses”. O RNPC, o Registro Nacional Positivo de Condutores, cadastra os condutores que não cometeram infração sujeita à pontuação do art. 259 nos últimos 12 meses e é administrado pelo órgão máximo executivo de trânsito da União (art. 268-A, caput). O § 1º manda atualizá-lo mensalmente.",
+          "dispositivo": "CTB, art. 268-A"
+        },
+        {
+          "id": "a13-q30",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "A abertura de cadastro no RNPC requer autorização prévia e expressa do potencial cadastrado.",
+          "gabarito": "C",
+          "comentario": "Certo. A abertura do cadastro no RNPC exige autorização prévia e expressa do potencial cadastrado (art. 268-A, § 2º). Depois de aberto o cadastro, a anotação de informações independe de autorização e de comunicação ao cadastrado (§ 3º).",
+          "dispositivo": "CTB, art. 268-A, § 2º"
+        },
+        {
+          "id": "a13-q31",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O condutor cadastrado no RNPC terá a exclusão do cadastro quando lhe for atribuída pontuação por infração, quando tiver o direito de dirigir suspenso ou quando a CNH estiver cassada ou com validade vencida há mais de 90 dias.",
+          "gabarito": "E",
+          "comentario": "Errado. O item trocou “30 dias” por “90 dias”; o correto é “30 dias”. O condutor é excluído do RNPC quando lhe é atribuída pontuação por infração, quando tem o direito de dirigir suspenso ou quando a CNH está cassada ou com validade vencida há mais de 30 dias (art. 268-A, § 4º, II, III e IV). Há mais duas hipóteses: a solicitação do cadastrado (I) e o cumprimento de pena privativa de liberdade (V).",
+          "dispositivo": "CTB, art. 268-A, § 4º"
+        },
+        {
+          "id": "a13-q32",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O condutor cadastrado no RNPC terá a habilitação renovada automaticamente e ficará dispensado de todos os exames, inclusive os de aptidão física e mental.",
+          "gabarito": "E",
+          "comentario": "O § 7º do art. 268-A ressalva os exames de aptidão física e mental, que continuam exigidos.",
+          "dispositivo": "CTB, art. 268-A, § 7º"
+        },
+        {
+          "id": "a13-q65",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O Registro Nacional Positivo de Condutores (RNPC) deverá ser atualizado semestralmente.",
+          "gabarito": "E",
+          "comentario": "Passo a passo: o art. 268-A, § 1º, manda atualizar o RNPC (cadastro dos condutores sem infração pontuável nos últimos 12 meses) MENSALMENTE, e não a cada seis meses. Item ERRADO. Outras regras: a abertura do cadastro exige autorização prévia e expressa do condutor (§ 2º) e a consulta é garantida a todos os cidadãos (§ 5º).",
+          "dispositivo": "CTB, art. 268-A, § 1º"
+        }
+      ]
+    },
+    {
+      "id": "a13-b5",
+      "titulo": "As medidas administrativas e a retenção do veículo (arts. 269 e 270)",
+      "incidencia": "alta",
+      "lei": {
+        "artigo": "CTB, arts. 269 e 270",
+        "texto": "Art. 269. A autoridade de trânsito ou seus agentes, na esfera das competências estabelecidas neste Código e dentro de sua circunscrição, deverá adotar as seguintes medidas administrativas:\n\nI - retenção do veículo;\n\nII - remoção do veículo;\n\nIII - recolhimento da Carteira Nacional de Habilitação;\n\nIV - recolhimento da Permissão para Dirigir;\n\nV - recolhimento do Certificado de Registro;\n\nVI - recolhimento do Certificado de Licenciamento Anual;\n\nVIII - transbordo do excesso de carga;\n\nIX - realização de teste de dosagem de alcoolemia ou perícia de substância entorpecente ou que determine dependência física ou psíquica;\n\nX - recolhimento de animais que se encontrem soltos nas vias e na faixa de domínio das vias de circulação, restituindo-os aos seus proprietários, após o pagamento de multas e encargos devidos;\n\nXI - realização de exames de aptidão física, mental, de legislação, de prática de primeiros socorros e de direção veicular.\n\n§ 1º A ordem, o consentimento, a fiscalização, as medidas administrativas e coercitivas adotadas pelas autoridades de trânsito e seus agentes terão por objetivo prioritário a proteção à vida e à incolumidade física da pessoa.\n\n§ 2º As medidas administrativas previstas neste artigo não elidem a aplicação das penalidades impostas por infrações estabelecidas neste Código, possuindo caráter complementar a estas.\n\n§ 3º São documentos de habilitação:\n\nI - a Carteira Nacional de Habilitação;\n\nII - a Permissão para Dirigir; e\n\nIII - a Autorização para Conduzir Ciclomotor.\n\n§ 4º Aplica-se aos animais recolhidos na forma do inciso X o disposto nos arts. 271 e 328, no que couber.\n\n§ 5º No caso de documentos em meio digital, as medidas administrativas previstas nos incisos III, IV, V e VI do caput deste artigo serão realizadas por meio de registro no Renach ou Renavam, conforme o caso, na forma estabelecida pelo Contran.\n\nArt. 270. O veículo poderá ser retido nos casos expressos neste Código.\n\n§ 1º Quando a irregularidade puder ser sanada no local da infração, o veículo será liberado tão logo seja regularizada a situação.\n\n§ 2º Quando não for possível sanar a falha no local da infração, o veículo, desde que ofereça condições de segurança para circulação, deverá ser liberado e entregue a condutor regularmente habilitado, mediante recolhimento do Certificado de Licenciamento Anual, contra apresentação de recibo, assinalando-se ao condutor prazo razoável, não superior a 30 (trinta) dias, para regularizar a situação, e será considerado notificado para essa finalidade na mesma ocasião.\n\n§ 3º O Certificado de Licenciamento Anual será devolvido ao condutor no órgão ou entidade aplicadores das medidas administrativas, tão logo o veículo seja apresentado à autoridade devidamente regularizado.\n\n§ 4º Não se apresentando condutor habilitado no local da infração, o veículo será removido a depósito, aplicando-se neste caso o disposto no art. 271.\n\n§ 5º A critério do agente, não se dará a retenção imediata, quando se tratar de veículo de transporte coletivo transportando passageiros ou veículo transportando produto perigoso ou perecível, desde que ofereça condições de segurança para circulação em via pública.\n\n§ 6º Não efetuada a regularização no prazo a que se refere o § 2º, será feito registro de restrição administrativa no Renavam por órgão ou entidade executivo de trânsito dos Estados e do Distrito Federal, que será retirada após comprovada a regularização.\n\n§ 7º O descumprimento das obrigações estabelecidas no § 2º resultará em recolhimento do veículo ao depósito, aplicando-se, nesse caso, o disposto no art. 271."
+      },
+      "explicacao": "As **medidas administrativas** são **“o que o agente faz na hora”**, **diferentes das penalidades** (que são aplicadas depois, em processo). **Art. 269 (a lista de 10):** **(I) retenção do veículo**; **(II) remoção do veículo**; **(III) recolhimento da CNH**; **(IV) recolhimento da Permissão para Dirigir**; **(V) recolhimento do Certificado de Registro**; **(VI) recolhimento do CLA**; **(VIII) transbordo do excesso de carga**; **(IX) teste de dosagem de alcoolemia ou perícia de substância entorpecente**; **(X) recolhimento de animais soltos nas vias e na faixa de domínio**, **restituídos após pagamento das multas e encargos**; **(XI) exames de aptidão física, mental, de legislação, de primeiros socorros e de direção veicular**. **Atenção:** **cassação, suspensão e multa NÃO são medidas administrativas**: **são penalidades**. **§ 1º**: **o objetivo prioritário das medidas é a proteção da vida e da incolumidade física da pessoa**. **§ 2º**: **as medidas não elidem as penalidades; têm caráter COMPLEMENTAR**. **§ 3º**: **documentos de habilitação: CNH, Permissão para Dirigir e Autorização para Conduzir Ciclomotor**. **§ 5º**: **em documento digital, o recolhimento é feito por registro no Renach ou Renavam**. **Art. 270 (retenção do veículo):** **só “nos casos expressos no CTB”**. **Irregularidade sanável no local → o veículo é liberado na hora** (§ 1º). **Não sanável no local → o veículo, se tiver condições de segurança, é liberado a condutor habilitado, mediante recolhimento do CLA, contra recibo, com prazo razoável NÃO superior a 30 dias para regularizar**; **o condutor já se considera notificado** (§ 2º); **o CLA é devolvido quando o veículo for apresentado regularizado** (§ 3º). **Sem condutor habilitado no local → remoção a depósito** (§ 4º). **A critério do agente, não se retém de imediato transporte coletivo com passageiros, ou veículo com produto perigoso ou perecível**, **se houver segurança para circular** (§ 5º). **Prazo vencido sem regularização →** **restrição administrativa no Renavam** (§ 6º) e, **se descumpridas as obrigações do § 2º, recolhimento ao depósito** (§ 7º).",
+      "resumo": [
+        "Medidas administrativas (art. 269): retenção; remoção; recolhimento da CNH, da PPD, do Certificado de Registro e do CLA; transbordo; teste de alcoolemia ou perícia de substância; recolhimento de animais; exames de aptidão, legislação, primeiros socorros e direção.",
+        "Cassação, suspensão e multa não são medidas administrativas, são penalidades.",
+        "Prioridade das medidas: proteção da vida e da incolumidade física; caráter complementar às penalidades.",
+        "Documentos de habilitação: CNH, PPD e Autorização para Conduzir Ciclomotor.",
+        "Retenção: só nos casos expressos; irregularidade sanável no local, liberação imediata.",
+        "Retenção sem sanar no local: libera a condutor habilitado, recolhe o CLA contra recibo, prazo razoável não superior a 30 dias.",
+        "Sem condutor habilitado: remoção a depósito.",
+        "A critério do agente, transporte coletivo com passageiros, produto perigoso ou perecível: sem retenção imediata, se seguro.",
+        "Prazo vencido: restrição administrativa no Renavam."
+      ],
+      "macete": "MEDIDA é o que o agente faz NA HORA (retém, remove, recolhe, transborda, testa, exames). PENALIDADE vem DEPOIS (multa, suspensão, cassação). Retenção: sana no local, libera; senão CLA em troca de RECIBO e até 30 DIAS.",
+      "pegadinhas": [
+        "Colocar suspensão, cassação ou multa entre as medidas administrativas.",
+        "Dizer que as medidas administrativas substituem as penalidades (são complementares).",
+        "Dizer que o prazo para regularizar o veículo retido é de 60 dias (é razoável, não superior a 30 dias).",
+        "Dizer que a retenção é sempre imediata, mesmo para transporte coletivo com passageiros (o agente pode não reter de imediato).",
+        "Dizer que o veículo retido sem condutor habilitado no local é liberado com o CLA (é removido a depósito).",
+        "Esquecer que a Autorização para Conduzir Ciclomotor é documento de habilitação."
+      ],
+      "questoes": [
+        {
+          "id": "a13-p07",
+          "tipo": "me",
+          "fonte": {
+            "origem": "prova",
+            "texto": "Detran-AM 2022 · IBFC",
+            "conferido": true
+          },
+          "enunciado": "A autoridade de trânsito ou seus agentes, na esfera das competências previstas no CTB e dentro de sua circunscrição, deverá adotar, dentre outras, as seguintes medidas administrativas:",
+          "opcoes": [
+            "recolhimento da permissão para dirigir e leilão do veículo sinistrado.",
+            "transbordo do excesso de carga e retenção do veículo.",
+            "recolhimento de adolescentes que estejam na direção de veículo automotor e realização de teste de dosagem de alcoolemia.",
+            "realização de perícia de substância entorpecente e apreensão da carteira de identidade."
+          ],
+          "gabarito": "B",
+          "comentario": "O art. 269 inclui a retenção do veículo (I) e o transbordo do excesso de carga (VIII). Leilão do veículo, recolhimento de adolescentes e apreensão da carteira de identidade não constam do rol.",
+          "dispositivo": "CTB, art. 269, I e VIII"
+        },
+        {
+          "id": "a13-p08",
+          "tipo": "me",
+          "fonte": {
+            "origem": "prova",
+            "texto": "TRF 2ª Região 2007 · FCC",
+            "conferido": true
+          },
+          "enunciado": "É uma medida administrativa presente no CTB, aplicável às infrações de trânsito nele previstas. Trata-se de:",
+          "opcoes": [
+            "cassação da Carteira Nacional de Habilitação.",
+            "suspensão do direito de dirigir.",
+            "frequência obrigatória em curso de reciclagem.",
+            "advertência por escrito.",
+            "remoção do veículo."
+          ],
+          "gabarito": "E",
+          "comentario": "A remoção do veículo é medida administrativa (art. 269, II). As demais alternativas são penalidades (art. 256).",
+          "dispositivo": "CTB, arts. 256 e 269"
+        },
+        {
+          "id": "a13-p09",
+          "tipo": "me",
+          "fonte": {
+            "origem": "prova",
+            "texto": "Agente de Trânsito · Pref. de Abreu e Lima 2008 · IAUPE",
+            "conferido": true
+          },
+          "enunciado": "Ao deter um motorista que exibiu o licenciamento do veículo vencido, o policial efetua o recolhimento do Certificado de Licenciamento Anual mediante:",
+          "opcoes": [
+            "nota fiscal.",
+            "recibo.",
+            "depósito de multa.",
+            "depósito de infração.",
+            "prontuário."
+          ],
+          "gabarito": "B",
+          "comentario": "O recolhimento do CLA dá-se mediante recibo (art. 274, II, e art. 270, § 2º).",
+          "dispositivo": "CTB, arts. 270, § 2º, e 274, II"
+        },
+        {
+          "id": "a13-q33",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "A cassação da CNH, a suspensão do direito de dirigir e a multa são medidas administrativas previstas no art. 269.",
+          "gabarito": "E",
+          "comentario": "São penalidades (art. 256). As medidas administrativas estão no art. 269.",
+          "dispositivo": "CTB, arts. 256 e 269"
+        },
+        {
+          "id": "a13-q34",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "As medidas administrativas previstas no art. 269 não elidem a aplicação das penalidades impostas por infrações estabelecidas no CTB, possuindo caráter complementar a estas.",
+          "gabarito": "C",
+          "comentario": "Certo. As medidas administrativas do art. 269 não elidem as penalidades por infrações do Código e têm caráter complementar a elas (art. 269, § 2º). A penalidade pune; a medida administrativa complementa. As duas se somam.",
+          "dispositivo": "CTB, art. 269, § 2º"
+        },
+        {
+          "id": "a13-q35",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "São documentos de habilitação a Carteira Nacional de Habilitação, a Permissão para Dirigir e a Autorização para Conduzir Ciclomotor.",
+          "gabarito": "C",
+          "comentario": "Certo. São documentos de habilitação a CNH, a Permissão para Dirigir e a Autorização para Conduzir Ciclomotor (art. 269, § 3º). São os três documentos que a lei chama de documentos de habilitação.",
+          "dispositivo": "CTB, art. 269, § 3º"
+        },
+        {
+          "id": "a13-q36",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "A medida administrativa de recolhimento de animais soltos nas vias e na faixa de domínio das vias de circulação restitui os animais aos proprietários, após o pagamento de multas e encargos devidos.",
+          "gabarito": "C",
+          "comentario": "Certo. A medida administrativa do art. 269, X é o recolhimento de animais soltos nas vias e na faixa de domínio das vias de circulação, restituindo-os aos proprietários após o pagamento de multas e encargos devidos. Aos animais recolhidos aplicam-se os arts. 271 e 328, no que couber (§ 4º).",
+          "dispositivo": "CTB, art. 269, X"
+        },
+        {
+          "id": "a13-q37",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Quando a irregularidade puder ser sanada no local da infração, o veículo retido será liberado tão logo seja regularizada a situação.",
+          "gabarito": "C",
+          "comentario": "Certo. Quando a irregularidade puder ser sanada no local da infração, o veículo retido é liberado tão logo regularizada a situação (art. 270, § 1º). Quando a falha não pode ser sanada ali, vale o § 2º: liberação ao condutor habilitado mediante recolhimento do CLA e prazo de até 30 dias.",
+          "dispositivo": "CTB, art. 270, § 1º"
+        },
+        {
+          "id": "a13-q38",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Quando não for possível sanar a falha no local da infração, o veículo, desde que ofereça condições de segurança, será liberado a condutor habilitado mediante recolhimento do CLA, contra recibo, com prazo razoável, não superior a 90 dias, para regularizar a situação.",
+          "gabarito": "E",
+          "comentario": "Errado. O item trocou “30 dias” por “90 dias”; o correto é “30 dias”. Quando não é possível sanar a falha no local, o veículo, desde que ofereça condições de segurança, é liberado e entregue a condutor habilitado mediante recolhimento do Certificado de Licenciamento Anual, contra recibo, com prazo razoável, não superior a 30 dias, para regularizar a situação (art. 270, § 2º). Se não houver condutor habilitado no local, o veículo é removido a depósito (§ 4º). Na remoção, o prazo equivalente do art. 271, § 9º-A é de 15 dias.",
+          "dispositivo": "CTB, art. 270, § 2º"
+        },
+        {
+          "id": "a13-q39",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Não se apresentando condutor habilitado no local da infração, o veículo retido será liberado mediante recolhimento do CLA.",
+          "gabarito": "E",
+          "comentario": "O § 4º do art. 270 determina a remoção a depósito (art. 271).",
+          "dispositivo": "CTB, art. 270, § 4º",
+          "soSimulado": true
+        },
+        {
+          "id": "a13-q40",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "A critério do agente, não se dará a retenção imediata quando se tratar de veículo de transporte coletivo transportando passageiros ou veículo transportando produto perigoso ou perecível, desde que ofereça condições de segurança para circulação.",
+          "gabarito": "C",
+          "comentario": "Certo. A critério do agente, não se faz a retenção imediata de veículo de transporte coletivo transportando passageiros, nem de veículo transportando produto perigoso ou perecível, desde que ofereça condições de segurança para circulação em via pública (art. 270, § 5º). A exceção depende do critério do agente e das condições de segurança.",
+          "dispositivo": "CTB, art. 270, § 5º",
+          "soSimulado": true
+        },
+        {
+          "id": "a13-q66",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "A realização de teste de dosagem de alcoolemia ou perícia de substância entorpecente ou que determine dependência física ou psíquica é uma penalidade que poderá ser aplicada ao condutor.",
+          "gabarito": "E",
+          "comentario": "Passo a passo: o art. 269, IX, lista a realização de teste de dosagem de alcoolemia ou perícia de substância entorpecente como MEDIDA ADMINISTRATIVA. As penalidades estão no art. 256 (advertência por escrito, multa, suspensão do direito de dirigir, cassação da CNH ou da PPD e curso de reciclagem). Item ERRADO. Pegadinha da banca: trocar o nome do instituto. As medidas administrativas têm caráter complementar às penalidades (art. 269, § 2º).",
+          "dispositivo": "CTB, art. 269, IX",
+          "soSimulado": true
+        },
+        {
+          "id": "a13-q67",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Quando não for possível sanar a falha no local da infração, o veículo, desde que ofereça condições de segurança para circulação, deverá ser liberado e entregue a condutor regularmente habilitado, mediante recolhimento do Certificado de Licenciamento Anual, contra apresentação de recibo, assinalando-se ao condutor prazo razoável, não superior a 90 dias, para regularizar a situação.",
+          "gabarito": "E",
+          "comentario": "Errado. O item trocou “30 dias” por “90 dias”; o correto é “30 dias”. (CTB, art. 270, § 2º).",
+          "dispositivo": "CTB, art. 270, § 2º",
+          "soSimulado": true
+        },
+        {
+          "id": "a13-p15",
+          "tipo": "me",
+          "fonte": {
+            "origem": "prova",
+            "texto": "TRT 1 2011 · FCC",
+            "conferido": true
+          },
+          "enunciado": "NÃO é considerada uma penalidade, pelo Código de Trânsito Brasileiro, aplicada às infrações de trânsito:",
+          "opcoes": [
+            "retenção do veículo.",
+            "cassação da Carteira Nacional de Habilitação.",
+            "suspensão do direito de dirigir.",
+            "multa.",
+            "advertência por escrito."
+          ],
+          "gabarito": "A",
+          "comentario": "Passo a passo: o art. 256 lista as penalidades: advertência por escrito, multa, suspensão do direito de dirigir, cassação da CNH, cassação da Permissão para Dirigir e frequência obrigatória em curso de reciclagem. A RETENÇÃO do veículo é medida administrativa (art. 269, I). Resposta A. Macete: o que começa com \"re\" (retenção, remoção, recolhimento) é medida administrativa; o transbordo de carga também.",
+          "dispositivo": "CTB, arts. 256 e 269"
+        },
+        {
+          "id": "a13-p16",
+          "tipo": "me",
+          "fonte": {
+            "origem": "prova",
+            "texto": "TRT 4 2011 · FCC",
+            "conferido": true
+          },
+          "enunciado": "É considerada uma penalidade pelo Código de Trânsito Brasileiro:",
+          "opcoes": [
+            "o transbordo do excesso de carga.",
+            "o recolhimento do Certificado de Licenciamento Anual.",
+            "a remoção do veículo.",
+            "a retenção do veículo.",
+            "a cassação da Permissão para Dirigir."
+          ],
+          "gabarito": "E",
+          "comentario": "Passo a passo: das opções, só a cassação da Permissão para Dirigir é penalidade (art. 256, VI). Transbordo do excesso de carga, recolhimento do CLA, remoção e retenção do veículo são medidas administrativas do art. 269. Resposta E.",
+          "dispositivo": "CTB, art. 256, VI"
+        },
+        {
+          "id": "a13-p17",
+          "tipo": "me",
+          "fonte": {
+            "origem": "prova",
+            "texto": "TRF 4 2010 · FCC",
+            "conferido": true
+          },
+          "enunciado": "Em conformidade com o Código de Trânsito Brasileiro, NÃO é penalidade para uma infração de trânsito:",
+          "opcoes": [
+            "remoção do veículo.",
+            "multa.",
+            "frequência obrigatória em curso de reciclagem.",
+            "suspensão do direito de dirigir.",
+            "advertência por escrito."
+          ],
+          "gabarito": "A",
+          "comentario": "Passo a passo: multa, curso de reciclagem, suspensão do direito de dirigir e advertência por escrito são penalidades (art. 256). A REMOÇÃO do veículo é medida administrativa (art. 269, II). Resposta A.",
+          "dispositivo": "CTB, arts. 256 e 269"
+        },
+        {
+          "id": "a13-p18",
+          "tipo": "me",
+          "fonte": {
+            "origem": "prova",
+            "texto": "TRF 4 2006 · FCC",
+            "conferido": true
+          },
+          "enunciado": "Uma penalidade passível de ser aplicada às infrações de trânsito é:",
+          "opcoes": [
+            "remoção do veículo.",
+            "retenção do veículo.",
+            "suspensão do direito de dirigir.",
+            "recolhimento da Carteira Nacional de Habilitação.",
+            "recolhimento do Certificado de Licenciamento Anual."
+          ],
+          "gabarito": "C",
+          "comentario": "Passo a passo: a suspensão do direito de dirigir é penalidade (art. 256, III). Remoção, retenção e recolhimento da CNH ou do CLA são medidas administrativas do art. 269. Resposta C.",
+          "dispositivo": "CTB, art. 256, III"
+        },
+        {
+          "id": "a13-p22",
+          "tipo": "me",
+          "fonte": {
+            "origem": "prova",
+            "texto": "TRF 4 2008 · FCC",
+            "conferido": true
+          },
+          "enunciado": "Uma das penalidades previstas, a ser aplicada às infrações de trânsito, é",
+          "opcoes": [
+            "a remoção do veículo.",
+            "a suspensão do direito de dirigir.",
+            "o recolhimento do Certificado de Licenciamento Anual.",
+            "o recolhimento do Certificado de Registro.",
+            "a retenção do veículo."
+          ],
+          "gabarito": "B",
+          "comentario": "Passo a passo: o art. 256 lista as penalidades: advertência por escrito, multa, suspensão do direito de dirigir, cassação da CNH, cassação da Permissão para Dirigir e curso de reciclagem. Das opções, só a suspensão do direito de dirigir é penalidade (alternativa B). Remoção, recolhimento (do CLA e do Certificado de Registro) e retenção são medidas administrativas do art. 269. Macete: as medidas administrativas começam com RE (retenção, remoção, recolhimento) ou são o transbordo de carga.",
+          "dispositivo": "CTB, art. 256"
+        },
+        {
+          "id": "a13-p23",
+          "tipo": "me",
+          "fonte": {
+            "origem": "prova",
+            "texto": "TRF 2 2007 · FCC",
+            "conferido": true
+          },
+          "enunciado": "O motorista que conduz veículo sem os documentos de porte obrigatório pelo Código de Trânsito Brasileiro estará cometendo infração de gravidade e penalidade, respectivamente,",
+          "opcoes": [
+            "média e multa.",
+            "leve e multa.",
+            "média, multa e apreensão do veículo.",
+            "grave, multa e apreensão do veículo.",
+            "leve e advertência por escrito."
+          ],
+          "gabarito": "B",
+          "comentario": "Passo a passo: conduzir o veículo sem os documentos de porte obrigatório é infração LEVE, punida com multa (art. 232). Resposta B. É uma das poucas infrações leves que a banca cobra: lembre que a CNH vencida há mais de 30 dias, por exemplo, é outra coisa (gravíssima, art. 162, V).",
+          "dispositivo": "CTB, art. 232"
+        }
+      ]
+    },
+    {
+      "id": "a13-b6",
+      "titulo": "Remoção do veículo, recolhimento de documentos, transbordo e veículo abandonado (arts. 271 a 275 e 279-A)",
+      "incidencia": "alta",
+      "lei": {
+        "artigo": "CTB, arts. 271 a 275 e 279-A",
+        "texto": "Art. 271. O veículo será removido, nos casos previstos neste Código, para o depósito fixado pelo órgão ou entidade competente, com circunscrição sobre a via.\n\n§ 1º A restituição do veículo removido só ocorrerá mediante prévio pagamento de multas, taxas e despesas com remoção e estada, além de outros encargos previstos na legislação específica.\n\n§ 2º A liberação do veículo removido é condicionada ao reparo de qualquer componente ou equipamento obrigatório que não esteja em perfeito estado de funcionamento.\n\n§ 3º Se o reparo referido no § 2º demandar providência que não possa ser tomada no depósito, a autoridade responsável pela remoção liberará o veículo para reparo, na forma transportada, mediante autorização, assinalando prazo para reapresentação.\n\n§ 4º Os serviços de remoção, depósito e guarda de veículo poderão ser realizados por órgão público, diretamente, ou por particular contratado por licitação pública, sendo o proprietário do veículo o responsável pelo pagamento dos custos desses serviços.\n\n§ 5º O proprietário ou o condutor deverá ser notificado, no ato de remoção do veículo, sobre as providências necessárias à sua restituição e sobre o disposto no art. 328, conforme regulamentação do CONTRAN.\n\n§ 6º Caso o proprietário ou o condutor não esteja presente no momento da remoção do veículo, a autoridade de trânsito, no prazo de 10 (dez) dias contado da data da remoção, deverá expedir ao proprietário a notificação prevista no § 5º, por remessa postal ou por outro meio tecnológico hábil que assegure a sua ciência, e, caso reste frustrada, a notificação poderá ser feita por edital.\n\n§ 7º A notificação devolvida por desatualização do endereço do proprietário do veículo ou por recusa desse de recebê-la será considerada recebida para todos os efeitos.\n\n§ 8º Em caso de veículo licenciado no exterior, a notificação será feita por edital.\n\n§ 9º Não caberá remoção nos casos em que a irregularidade for sanada no local da infração.\n\n§ 9º-A. Quando não for possível sanar a irregularidade no local da infração, o veículo, desde que ofereça condições de segurança para circulação, será liberado e entregue a condutor regularmente habilitado, mediante recolhimento do Certificado de Licenciamento Anual, contra a apresentação de recibo, e prazo razoável, não superior a 15 (quinze) dias, será assinalado ao condutor para regularizar a situação, o qual será considerado notificado para essa finalidade na mesma ocasião.\n\n§ 9º-B. O disposto no § 9º-A deste artigo não se aplica às infrações previstas no inciso V do caput do art. 230 e no inciso VIII do caput do art. 231 deste Código.\n\n§ 9º-C. Não efetuada a regularização no prazo referido no § 9º-A deste artigo, será feito registro de restrição administrativa no Renavam por órgão ou entidade executivos de trânsito dos Estados ou do Distrito Federal, o qual será retirado após comprovada a regularização.\n\n§ 9º-D. O descumprimento da obrigação estabelecida no § 9º-A deste artigo resultará em recolhimento do veículo ao depósito, aplicando-se, nesse caso, o disposto neste artigo.\n\n§ 10. O pagamento das despesas de remoção e estada será correspondente ao período integral, contado em dias, em que efetivamente o veículo permanecer em depósito, limitado ao prazo de 6 (seis) meses.\n\n§ 11. Os custos dos serviços de remoção e estada prestados por particulares poderão ser pagos pelo proprietário diretamente ao contratado.\n\n§ 12. O disposto no § 11 não afasta a possibilidade de o respectivo ente da Federação estabelecer a cobrança por meio de taxa instituída em lei.\n\n§ 13. No caso de o proprietário do veículo objeto do recolhimento comprovar, administrativa ou judicialmente, que o recolhimento foi indevido ou que houve abuso no período de retenção em depósito, é da responsabilidade do ente público a devolução das quantias pagas por força deste artigo, segundo os mesmos critérios da devolução de multas indevidas.\n\nArt. 272. O recolhimento da Carteira Nacional de Habilitação e da Permissão para Dirigir dar-se-á mediante recibo, além dos casos previstos neste Código, quando houver suspeita de sua inautenticidade ou adulteração.\n\nArt. 273. O recolhimento do Certificado de Registro dar-se-á mediante recibo, além dos casos previstos neste Código, quando:\n\nI - houver suspeita de inautenticidade ou adulteração;\n\nII - se, alienado o veículo, não for transferida sua propriedade no prazo de trinta dias.\n\nArt. 274. O recolhimento do Certificado de Licenciamento Anual dar-se-á mediante recibo, além dos casos previstos neste Código, quando:\n\nI - houver suspeita de inautenticidade ou adulteração;\n\nII - se o prazo de licenciamento estiver vencido;\n\nIII - no caso de retenção do veículo, se a irregularidade não puder ser sanada no local.\n\nArt. 275. O transbordo da carga com peso excedente é condição para que o veículo possa prosseguir viagem e será efetuado às expensas do proprietário do veículo, sem prejuízo da multa aplicável.\n\nParágrafo único. Não sendo possível desde logo atender ao disposto neste artigo, o veículo será recolhido ao depósito, sendo liberado após sanada a irregularidade e pagas as despesas de remoção e estada.\n\nArt. 279-A. O veículo em estado de abandono ou sinistrado poderá ser removido para o depósito fixado pelo órgão ou entidade competente do Sistema Nacional de Trânsito independentemente da existência de infração à legislação de trânsito, nos termos da regulamentação do Contran.\n\n§ 1º A remoção do veículo sinistrado será realizada quando não houver responsável por ele no local do sinistro.\n\n§ 2º Aplicam-se à remoção de veículo em estado de abandono ou sinistrado as disposições constantes do art. 328, sem prejuízo das demais disposições deste Código."
+      },
+      "explicacao": "Esse bloco é **o dia a dia do pátio e da balança**. **Art. 271 (remoção):** **o veículo vai para o depósito fixado pelo órgão com circunscrição sobre a via**; **a restituição só ocorre com pagamento prévio de multas, taxas e despesas de remoção e estada** (§ 1º); **a liberação depende do reparo de componente ou equipamento obrigatório com defeito** (§ 2º), podendo o veículo ser **liberado “na forma transportada” para o reparo**, com prazo para reapresentar (§ 3º). **Quem paga os serviços de remoção, depósito e guarda é o PROPRIETÁRIO** (§ 4º). **Notificação:** **no ato da remoção**, **ou, se ausente, em até 10 DIAS**, por **correio, meio tecnológico ou edital** (§§ 5º e 6º); **notificação devolvida por endereço desatualizado ou por recusa conta como recebida** (§ 7º); **veículo licenciado no exterior: edital** (§ 8º). **Não cabe remoção se a irregularidade for sanada no local** (§ 9º). **Novidade do § 9º-A: se não der para sanar no local, o veículo com segurança é liberado a condutor habilitado, mediante recolhimento do CLA contra recibo, com prazo razoável NÃO superior a 15 DIAS** (**atenção:** **na retenção do art. 270, § 2º, o prazo é de 30 dias; na remoção do art. 271, § 9º-A, é de 15**), **exceto nas infrações do art. 230, V (sem registro e licenciamento) e do art. 231, VIII (transporte remunerado sem licença)** (§ 9º-B). **Vencido o prazo, restrição administrativa no Renavam** (§ 9º-C), **e descumprir resulta em recolhimento ao depósito** (§ 9º-D). **Despesas de remoção e estada: pelo período efetivo, limitadas a 6 meses** (§ 10). **Remoção indevida: o ente público devolve** (§ 13). **Recolhimento de documentos (arts. 272 a 274), sempre mediante RECIBO:** **CNH e PPD**: **além dos casos legais, em suspeita de inautenticidade ou adulteração**; **Certificado de Registro**: **suspeita de falsidade, ou veículo alienado sem transferência no prazo de 30 dias**; **CLA**: **suspeita de falsidade, prazo de licenciamento vencido, ou retenção não sanada no local**. **Transbordo (art. 275):** **condição para o veículo prosseguir viagem**, **às expensas do proprietário**, **sem prejuízo da multa**; **se não for possível desde logo, o veículo é recolhido ao depósito** (**art. 231, V e parágrafo único**, Aula 12). **Art. 279-A:** **veículo em estado de abandono ou sinistrado pode ser removido independentemente de infração** (Aula 4), **o sinistrado, quando não houver responsável no local**.",
+      "resumo": [
+        "Remoção: depósito fixado pelo órgão com circunscrição sobre a via; restituição após pagar multas, taxas e despesas de remoção e estada; liberação condicionada ao reparo de equipamento obrigatório com defeito.",
+        "Custos de remoção, depósito e guarda: proprietário.",
+        "Notificação da remoção: no ato, ou em até 10 dias; veículo licenciado no exterior: edital.",
+        "Remoção com possibilidade de regularização (§ 9º-A): liberação a condutor habilitado, com recolhimento do CLA contra recibo, prazo razoável não superior a 15 dias; exceção: art. 230, V e art. 231, VIII.",
+        "Despesas de remoção e estada: período efetivo, limitado a 6 meses.",
+        "Recolhimento de CNH, PPD, Certificado de Registro e CLA: mediante recibo; suspeita de falsidade; Certificado de Registro também por falta de transferência em 30 dias; CLA também por licenciamento vencido ou retenção não sanada.",
+        "Transbordo: condição para prosseguir viagem; às expensas do proprietário; sem prejuízo da multa.",
+        "Veículo abandonado ou sinistrado: pode ser removido independentemente de infração."
+      ],
+      "macete": "Retenção (art. 270): até 30 DIAS. Remoção com regularização (271 § 9º-A): até 15 DIAS. Despesas: no máximo 6 MESES. Notificação da remoção: 10 DIAS. Transbordo: por conta do PROPRIETÁRIO. Documento recolhido: sempre com RECIBO.",
+      "pegadinhas": [
+        "Trocar os prazos: retenção (30 dias) e remoção com regularização (15 dias).",
+        "Dizer que a restituição do veículo removido ocorre sem pagar as despesas de remoção e estada.",
+        "Dizer que o transbordo é por conta do órgão de trânsito (é por conta do proprietário).",
+        "Dizer que o recolhimento de documento dispensa recibo.",
+        "Dizer que a notificação da remoção pode ocorrer em até 30 dias (são 10 dias).",
+        "Dizer que o veículo abandonado só pode ser removido se houver infração (pode ser independentemente)."
+      ],
+      "questoes": [
+        {
+          "id": "a13-q41",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O veículo será removido, nos casos previstos no CTB, para o depósito fixado pelo órgão ou entidade competente, com circunscrição sobre a via.",
+          "gabarito": "C",
+          "comentario": "Certo. O veículo é removido, nos casos previstos no Código, para o depósito fixado pelo órgão ou entidade competente, com circunscrição sobre a via (art. 271, caput). Quem fixa o depósito é o órgão com circunscrição sobre a via, e a remoção só ocorre nos casos previstos no Código.",
+          "dispositivo": "CTB, art. 271"
+        },
+        {
+          "id": "a13-q42",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "A restituição do veículo removido só ocorrerá mediante prévio pagamento de multas, taxas e despesas com remoção e estada, além de outros encargos previstos na legislação específica.",
+          "gabarito": "C",
+          "comentario": "Certo. A restituição do veículo removido só ocorre mediante prévio pagamento de multas, taxas e despesas com remoção e estada, além de outros encargos previstos na legislação específica (art. 271, § 1º). O pagamento vem antes da restituição.",
+          "dispositivo": "CTB, art. 271, § 1º"
+        },
+        {
+          "id": "a13-q43",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "A liberação do veículo removido é condicionada ao reparo de qualquer componente ou equipamento obrigatório que não esteja em perfeito estado de funcionamento.",
+          "gabarito": "C",
+          "comentario": "Certo. A liberação do veículo removido é condicionada ao reparo de qualquer componente ou equipamento obrigatório que não esteja em perfeito estado de funcionamento (art. 271, § 2º). Se o reparo não puder ser feito no depósito, a autoridade libera o veículo para reparo, na forma transportada, com autorização e prazo para reapresentação (§ 3º).",
+          "dispositivo": "CTB, art. 271, § 2º"
+        },
+        {
+          "id": "a13-q44",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Os serviços de remoção, depósito e guarda de veículo poderão ser realizados por órgão público ou por particular contratado por licitação pública, sendo o proprietário do veículo o responsável pelo pagamento dos custos desses serviços.",
+          "gabarito": "C",
+          "comentario": "Certo. Os serviços de remoção, depósito e guarda de veículo podem ser feitos por órgão público, diretamente, ou por particular contratado por licitação pública, e o proprietário é quem paga os custos (art. 271, § 4º). Os custos dos serviços prestados por particulares podem ser pagos diretamente ao contratado (§ 11).",
+          "dispositivo": "CTB, art. 271, § 4º"
+        },
+        {
+          "id": "a13-q45",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Caso o proprietário ou o condutor não esteja presente no momento da remoção, a autoridade de trânsito deverá expedir a notificação ao proprietário no prazo de 20 dias contado da data da remoção.",
+          "gabarito": "E",
+          "comentario": "Errado. O item trocou “10 dias” por “20 dias”; o correto é “10 dias”. Se o proprietário ou condutor não está presente na remoção, a autoridade de trânsito deve expedir ao proprietário a notificação em até 10 dias, contados da remoção, por remessa postal ou outro meio tecnológico que assegure a ciência; se frustrada, por edital (art. 271, § 6º). A notificação devolvida por endereço desatualizado ou recusa é considerada recebida (§ 7º).",
+          "dispositivo": "CTB, art. 271, § 6º"
+        },
+        {
+          "id": "a13-q46",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Em caso de veículo licenciado no exterior, a notificação da remoção será feita por edital.",
+          "gabarito": "C",
+          "comentario": "Certo. Em caso de veículo licenciado no exterior, a notificação da remoção é feita por edital (art. 271, § 8º). É a exceção à regra de notificação por remessa postal ou outro meio tecnológico do § 6º.",
+          "dispositivo": "CTB, art. 271, § 8º"
+        },
+        {
+          "id": "a13-q47",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O pagamento das despesas de remoção e estada será correspondente ao período integral, contado em dias, em que efetivamente o veículo permanecer em depósito, limitado ao prazo de 7 meses.",
+          "gabarito": "E",
+          "comentario": "Errado. O item trocou “6 meses” por “7 meses”; o correto é “6 meses”. O pagamento das despesas de remoção e estada corresponde ao período integral, contado em dias, em que o veículo efetivamente permanecer em depósito, limitado a 6 meses (art. 271, § 10). Duas pistas: conta-se por dia, e o limite é de seis meses.",
+          "dispositivo": "CTB, art. 271, § 10"
+        },
+        {
+          "id": "a13-q48",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O recolhimento da CNH e da Permissão para Dirigir dar-se-á mediante recibo, além dos casos previstos no CTB, quando houver suspeita de inautenticidade ou adulteração.",
+          "gabarito": "C",
+          "comentario": "Certo. O recolhimento da CNH e da Permissão para Dirigir ocorre mediante recibo, além dos casos previstos no Código, quando há suspeita de inautenticidade ou adulteração (art. 272). Nos documentos em meio digital, o recolhimento é feito por registro no Renach (art. 269, § 5º).",
+          "dispositivo": "CTB, art. 272"
+        },
+        {
+          "id": "a13-q49",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O recolhimento do Certificado de Registro dar-se-á mediante recibo quando, alienado o veículo, não for transferida sua propriedade no prazo de trinta dias.",
+          "gabarito": "C",
+          "comentario": "Certo. O recolhimento do Certificado de Registro ocorre mediante recibo quando, alienado o veículo, a propriedade não for transferida no prazo de 30 dias (art. 273, II). O prazo de 30 dias é o mesmo da transferência de propriedade (art. 123, § 1º).",
+          "dispositivo": "CTB, art. 273, II"
+        },
+        {
+          "id": "a13-q50",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O recolhimento do Certificado de Licenciamento Anual dar-se-á mediante recibo, entre outros casos, se o prazo de licenciamento estiver vencido.",
+          "gabarito": "C",
+          "comentario": "Certo. O recolhimento do Certificado de Licenciamento Anual ocorre mediante recibo, entre outros casos, se o prazo de licenciamento estiver vencido (art. 274, II). Nos documentos em meio digital, o recolhimento é feito por registro no Renavam (art. 269, § 5º).",
+          "dispositivo": "CTB, art. 274, II"
+        },
+        {
+          "id": "a13-q51",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O transbordo da carga com peso excedente é condição para que o veículo possa prosseguir viagem e será efetuado às expensas do órgão de trânsito, sem prejuízo da multa aplicável.",
+          "gabarito": "E",
+          "comentario": "O art. 275 diz que o transbordo é efetuado às expensas do proprietário do veículo.",
+          "dispositivo": "CTB, art. 275"
+        },
+        {
+          "id": "a13-q52",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O veículo em estado de abandono ou sinistrado poderá ser removido para o depósito independentemente da existência de infração à legislação de trânsito, nos termos da regulamentação do CONTRAN.",
+          "gabarito": "C",
+          "comentario": "Certo. O veículo em estado de abandono ou sinistrado pode ser removido para o depósito independentemente da existência de infração à legislação de trânsito, nos termos da regulamentação do CONTRAN (art. 279-A). É a exceção à regra de que a remoção ocorre “nos casos previstos no Código” (art. 271): aqui basta o abandono ou o sinistro. Pelo Anexo I, veículo em estado de abandono é o estacionado na via ou em estacionamento público, sem capacidade de locomoção por meios próprios, que ofereça risco à saúde pública, à segurança pública ou ao meio ambiente, mesmo em local permitido.",
+          "dispositivo": "CTB, art. 279-A"
+        }
+      ]
+    },
+    {
+      "id": "a13-b7",
+      "titulo": "Álcool e recusa, evasão da pesagem, fuga, receptação e registrador (arts. 276 a 279)",
+      "incidencia": "alta",
+      "lei": {
+        "artigo": "CTB, arts. 276 a 279",
+        "texto": "Art. 276. Qualquer concentração de álcool por litro de sangue ou por litro de ar alveolar sujeita o condutor às penalidades previstas no art. 165.\n\nParágrafo único. O Contran disciplinará as margens de tolerância quando a infração for apurada por meio de aparelho de medição, observada a legislação metrológica.\n\nArt. 277. O condutor de veículo automotor envolvido em sinistro de trânsito ou que for alvo de fiscalização de trânsito poderá ser submetido a teste, exame clínico, perícia ou outro procedimento que, por meios técnicos ou científicos, na forma disciplinada pelo Contran, permita certificar influência de álcool ou outra substância psicoativa que determine dependência.\n\n§ 2º A infração prevista no art. 165 também poderá ser caracterizada mediante imagem, vídeo, constatação de sinais que indiquem, na forma disciplinada pelo Contran, alteração da capacidade psicomotora ou produção de quaisquer outras provas em direito admitidas.\n\n§ 3º Serão aplicadas as penalidades e medidas administrativas estabelecidas no art. 165-A deste Código ao condutor que se recusar a se submeter a qualquer dos procedimentos previstos no caput deste artigo.\n\nArt. 278. Ao condutor que se evadir da fiscalização, não submetendo veículo à pesagem obrigatória nos pontos de pesagem, fixos ou móveis, será aplicada a penalidade prevista no art. 209, além da obrigação de retornar ao ponto de evasão para fim de pesagem obrigatória.\n\nParágrafo único. No caso de fuga do condutor à ação policial, a apreensão do veículo dar-se-á tão logo seja localizado, aplicando-se, além das penalidades em que incorre, as estabelecidas no art. 210.\n\nArt. 278-A. O condutor que se utilize de veículo para a prática do crime de receptação, descaminho, contrabando, previstos nos arts. 180, 334 e 334-A do Decreto-Lei nº 2.848, de 7 de dezembro de 1940 (Código Penal), condenado por um desses crimes em decisão judicial transitada em julgado, terá cassado seu documento de habilitação ou será proibido de obter a habilitação para dirigir veículo automotor pelo prazo de 5 (cinco) anos.\n\n§ 1º O condutor condenado poderá requerer sua reabilitação, submetendo-se a todos os exames necessários à habilitação, na forma deste Código.\n\n§ 2º No caso do condutor preso em flagrante na prática dos crimes de que trata o caput, poderá o juiz, em qualquer fase da investigação ou da ação penal, se houver necessidade para a garantia da ordem pública, como medida cautelar, de ofício, ou a requerimento do Ministério Público ou ainda mediante representação da autoridade policial, decretar, em decisão motivada, a suspensão da permissão ou da habilitação para dirigir veículo automotor, ou a proibição de sua obtenção.\n\nArt. 279. Em caso de sinistro com vítima envolvendo veículo equipado com registrador instantâneo de velocidade e tempo, somente o perito oficial encarregado do levantamento pericial poderá retirar o disco ou unidade armazenadora do registro."
+      },
+      "explicacao": "Esse bloco **fecha as medidas e é muito do campo da PRF**. **Art. 276 (tolerância zero):** **qualquer concentração de álcool por litro de sangue ou de ar alveolar sujeita o condutor às penalidades do art. 165** (Aula 12). **O CONTRAN disciplina as margens de tolerância dos aparelhos de medição**, **observada a legislação metrológica** (**Aula 17**: Resolução CONTRAN 1.031/2026, que substituiu a Resolução 432/2013). **Art. 277 (como se constata):** **o condutor envolvido em sinistro ou alvo de fiscalização pode ser submetido a teste, exame clínico, perícia ou outro procedimento técnico ou científico**; **§ 2º (ponto de prova, PRF 2019):** **a infração do art. 165 também pode ser caracterizada por imagem, vídeo, constatação de sinais que indiquem alteração da capacidade psicomotora (na forma do CONTRAN) ou outras provas em direito admitidas**: **o etilômetro com pane NÃO impede a autuação**; **§ 3º**: **quem se recusa a qualquer dos procedimentos sofre as penalidades e medidas do art. 165-A**. **Art. 278 (evasão e fuga):** **quem se evade da fiscalização, sem submeter o veículo à pesagem obrigatória, recebe a penalidade do art. 209 e tem a obrigação de retornar ao ponto de evasão para pesar**; **no caso de fuga à ação policial, o veículo é apreendido tão logo localizado, e se aplicam as sanções do art. 210** (bloqueio policial). **Art. 278-A (receptação, descaminho e contrabando):** **o condutor que usa veículo para esses crimes, condenado com trânsito em julgado, tem a habilitação CASSADA ou fica PROIBIDO de obtê-la por 5 anos**; **pode requerer reabilitação**, **com todos os exames**; **preso em flagrante, o juiz pode, como medida cautelar, decretar a suspensão ou a proibição de obter a habilitação** (**Aula 15**: crimes). **Art. 279 (registrador):** **em sinistro COM VÍTIMA, só o PERITO OFICIAL encarregado do levantamento pericial pode retirar o disco ou unidade armazenadora** (**Aula 8**: registrador instantâneo).",
+      "resumo": [
+        "Qualquer concentração de álcool por litro de sangue ou de ar alveolar sujeita o condutor às penalidades do art. 165.",
+        "Margens de tolerância dos aparelhos: disciplinadas pelo CONTRAN, observada a legislação metrológica.",
+        "Teste, exame clínico, perícia ou outro procedimento: sinistro de trânsito ou fiscalização.",
+        "A infração do art. 165 também pode ser caracterizada por imagem, vídeo, constatação de sinais de alteração psicomotora ou outras provas.",
+        "Recusa a qualquer procedimento: penalidades e medidas do art. 165-A.",
+        "Evasão da pesagem: penalidade do art. 209 e retorno ao ponto de evasão; fuga à ação policial: apreensão do veículo e sanções do art. 210.",
+        "Receptação, descaminho ou contrabando com uso de veículo, condenação transitada em julgado: cassação ou proibição de obter habilitação por 5 anos (reabilitação possível).",
+        "Sinistro com vítima e registrador: só o perito oficial retira o disco ou a unidade armazenadora."
+      ],
+      "macete": "ÁLCOOL: qualquer concentração. Etilômetro quebrou? Vale SINAL, imagem e vídeo. Fugiu da balança: art. 209 + VOLTA para pesar. Fugiu da polícia: apreensão + art. 210. Sinistro com vítima: só o PERITO tira o disco.",
+      "pegadinhas": [
+        "Dizer que só o teste do etilômetro ou do exame de sangue pode caracterizar a infração do art. 165 (também sinais, imagem, vídeo e outras provas).",
+        "Dizer que, com o etilômetro inservível, o policial fica impedido de autuar.",
+        "Dizer que existe limite mínimo de álcool para a infração (qualquer concentração, art. 276, com tolerância do aparelho regulamentada pelo CONTRAN).",
+        "Dizer que a recusa ao teste gera sanção menor que a embriaguez (aplicam-se as do art. 165-A, as mesmas do art. 165).",
+        "Dizer que o condutor que evadiu da pesagem não precisa retornar ao ponto de evasão.",
+        "Dizer que, em sinistro com vítima, o próprio agente da PRF pode retirar o disco do tacógrafo (só o perito oficial)."
+      ],
+      "questoes": [
+        {
+          "id": "a13-p10",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "prova",
+            "texto": "PRF 2019 · Cebraspe",
+            "conferido": true
+          },
+          "enunciado": "Em uma operação de fiscalização, na abordagem de um veículo automotor, o policial rodoviário federal, ao notar que o condutor do veículo apresentava vermelhidão nos olhos, odor de álcool no hálito, desordem nas vestes e fala alterada, solicitou que o motorista se submetesse ao competente teste, mas o etilômetro apresentou súbita pane, tornando-se inservível para o teste. Nessa situação, diante da impossibilidade de confirmar alteração da capacidade psicomotora do condutor, o policial ficou impedido de lavrar o auto de infração pela conduta de direção sob a influência de álcool prevista no CTB.",
+          "gabarito": "E",
+          "comentario": "O art. 277, § 2º, permite caracterizar a infração do art. 165 também por imagem, vídeo, constatação de sinais que indiquem alteração da capacidade psicomotora, na forma disciplinada pelo CONTRAN, ou outras provas em direito admitidas. O policial não fica impedido de autuar.",
+          "dispositivo": "CTB, art. 277, § 2º"
+        },
+        {
+          "id": "a13-q53",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Qualquer concentração de álcool por litro de sangue ou por litro de ar alveolar sujeita o condutor às penalidades previstas no art. 165.",
+          "gabarito": "C",
+          "comentario": "Certo. Qualquer concentração de álcool por litro de sangue ou por litro de ar alveolar sujeita o condutor às penalidades do art. 165 (art. 276, caput). A expressão-chave é “qualquer concentração”. O Contran disciplina as margens de tolerância quando a medição é feita por aparelho (parágrafo único).",
+          "dispositivo": "CTB, art. 276"
+        },
+        {
+          "id": "a13-q54",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O CONTRAN disciplinará as margens de tolerância quando a infração for apurada por meio de aparelho de medição, observada a legislação metrológica.",
+          "gabarito": "C",
+          "comentario": "Certo. O Contran disciplina as margens de tolerância quando a infração é apurada por aparelho de medição, observada a legislação metrológica (art. 276, parágrafo único). A regra geral é “qualquer concentração”, e a tolerância cuida da margem do aparelho de medição.",
+          "dispositivo": "CTB, art. 276, parágrafo único"
+        },
+        {
+          "id": "a13-q55",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O condutor de veículo automotor envolvido em sinistro de trânsito ou que for alvo de fiscalização de trânsito poderá ser submetido a teste, exame clínico, perícia ou outro procedimento que permita certificar influência de álcool ou outra substância psicoativa que determine dependência.",
+          "gabarito": "C",
+          "comentario": "Certo. O condutor de veículo automotor envolvido em sinistro de trânsito ou que for alvo de fiscalização de trânsito pode ser submetido a teste, exame clínico, perícia ou outro procedimento que, por meios técnicos ou científicos, permita certificar influência de álcool ou outra substância psicoativa que determine dependência (art. 277, caput). O § 2º acrescenta que o art. 165 também pode ser caracterizado por imagem, vídeo, constatação de sinais de alteração da capacidade psicomotora ou outras provas admitidas em direito.",
+          "dispositivo": "CTB, art. 277"
+        },
+        {
+          "id": "a13-q56",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "A infração prevista no art. 165 somente poderá ser caracterizada mediante teste de etilômetro ou exame de sangue.",
+          "gabarito": "E",
+          "comentario": "O § 2º do art. 277 admite também imagem, vídeo, constatação de sinais de alteração psicomotora e outras provas em direito admitidas.",
+          "dispositivo": "CTB, art. 277, § 2º"
+        },
+        {
+          "id": "a13-q57",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Serão aplicadas as penalidades e medidas administrativas estabelecidas no art. 165-A ao condutor que se recusar a se submeter a qualquer dos procedimentos previstos no caput do art. 277.",
+          "gabarito": "C",
+          "comentario": "Certo. Ao condutor que se recusa a se submeter a qualquer dos procedimentos do art. 277, caput, aplicam-se as penalidades e medidas administrativas do art. 165-A (art. 277, § 3º). A recusa tem consequência própria: infração gravíssima, com multa de dez vezes e suspensão do direito de dirigir, com recolhimento da CNH (art. 165-A).",
+          "dispositivo": "CTB, art. 277, § 3º"
+        },
+        {
+          "id": "a13-q58",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Ao condutor que se evadir da fiscalização, não submetendo o veículo à pesagem obrigatória nos pontos de pesagem, fixos ou móveis, será aplicada a penalidade prevista no art. 209, além da obrigação de retornar ao ponto de evasão para fim de pesagem obrigatória.",
+          "gabarito": "C",
+          "comentario": "Certo. Ao condutor que se evade da fiscalização, não submetendo o veículo à pesagem obrigatória nos pontos de pesagem, fixos ou móveis, aplica-se a penalidade do art. 209, além da obrigação de retornar ao ponto de evasão para a pesagem (art. 278, caput). O art. 209 é infração grave, punida com multa.",
+          "dispositivo": "CTB, art. 278"
+        },
+        {
+          "id": "a13-q59",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "No caso de fuga do condutor à ação policial, a apreensão do veículo dar-se-á tão logo seja localizado, aplicando-se, além das penalidades em que incorre, as estabelecidas no art. 210.",
+          "gabarito": "C",
+          "comentario": "Certo. Na fuga do condutor à ação policial, o veículo é apreendido tão logo seja localizado, aplicando-se, além das penalidades em que incorre, as do art. 210 (art. 278, parágrafo único). O art. 210 é a infração gravíssima de transpor, sem autorização, bloqueio viário policial, com multa, apreensão do veículo e suspensão do direito de dirigir.",
+          "dispositivo": "CTB, art. 278, parágrafo único"
+        },
+        {
+          "id": "a13-q60",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O condutor que se utilize de veículo para a prática do crime de receptação, descaminho ou contrabando, condenado por decisão transitada em julgado, terá cassado seu documento de habilitação ou será proibido de obter a habilitação pelo prazo de 6 anos.",
+          "gabarito": "E",
+          "comentario": "Errado. O item trocou “5 anos” por “6 anos”; o correto é “5 anos”. O condutor que usa veículo para praticar receptação, descaminho ou contrabando (arts. 180, 334 e 334-A do Código Penal), condenado por decisão transitada em julgado, tem cassado o documento de habilitação ou fica proibido de obter a habilitação por 5 anos (art. 278-A). O número é 5 anos, e a condenação precisa ter transitado em julgado. O condutor condenado pode requerer a reabilitação, submetendo-se a todos os exames (§ 1º).",
+          "dispositivo": "CTB, art. 278-A"
+        },
+        {
+          "id": "a13-q61",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Em caso de sinistro com vítima envolvendo veículo equipado com registrador instantâneo de velocidade e tempo, somente o perito oficial encarregado do levantamento pericial poderá retirar o disco ou unidade armazenadora do registro.",
+          "gabarito": "C",
+          "comentario": "Certo. Em caso de sinistro com vítima envolvendo veículo equipado com registrador instantâneo de velocidade e tempo, somente o perito oficial encarregado do levantamento pericial pode retirar o disco ou a unidade armazenadora do registro (art. 279). A palavra-chave é “somente”: é privativo do perito oficial.",
+          "dispositivo": "CTB, art. 279"
+        }
+      ]
+    }
+  ]
+}

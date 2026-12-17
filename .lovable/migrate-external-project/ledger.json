@@ -1,0 +1,102 @@
+{
+  "source": {
+    "type": "github",
+    "repository": "https://github.com/toledigital01-del/prova-x-legislacao-transito.git",
+    "branch": "main",
+    "stack": "HTML, CSS, JavaScript, Vite 5, PWA",
+    "routes": "Hash routes preserved in src/main.js"
+  },
+  "capabilities": [
+    {
+      "capability": "code",
+      "source": "GitHub working tree",
+      "outcome": "Imported the complete application without rebuilding it",
+      "status": "completed",
+      "next_action": "Wait for stage 1 approval before refining the internal discipline page"
+    },
+    {
+      "capability": "schema",
+      "source": "supabase/migracoes and existing Supabase project",
+      "outcome": "Preserve files and existing remote schema without applying changes",
+      "status": "preserved",
+      "next_action": "No database changes are permitted by the visual-only request"
+    },
+    {
+      "capability": "records",
+      "source": "Bundled JSON content and existing Supabase records",
+      "outcome": "Preserve bundled content and remote reads; no record export was supplied",
+      "status": "preserved",
+      "next_action": "Do not replace real data or import records during this visual-only request"
+    },
+    {
+      "capability": "auth_identities",
+      "source": "Existing Supabase authentication",
+      "outcome": "Preserve the current authentication implementation and accounts",
+      "status": "preserved",
+      "next_action": "No authentication changes are permitted by the visual-only request"
+    },
+    {
+      "capability": "authorization",
+      "source": "Existing Supabase RLS and subscription access checks",
+      "outcome": "Preserve access boundaries and paid-content behavior",
+      "status": "preserved",
+      "next_action": "Verify representative navigation without modifying permissions"
+    },
+    {
+      "capability": "uploaded_file_bytes",
+      "source": "public images, icons, audio and course content",
+      "outcome": "Preserved all bundled application media and documents",
+      "status": "verified",
+      "next_action": "No further action in this visual-only stage"
+    },
+    {
+      "capability": "external_providers",
+      "source": "Supabase, Hotmart, Resend, Cloudflare and optional Meta Pixel",
+      "outcome": "Preserve provider integrations and configuration",
+      "status": "preserved",
+      "next_action": "No provider migration or secret changes during this visual-only request"
+    },
+    {
+      "capability": "public_endpoints",
+      "source": "api, worker and Supabase functions",
+      "outcome": "Preserve content, podcast, webhook, email and account endpoints",
+      "status": "preserved",
+      "next_action": "Verify local content routes; live webhook verification is outside this visual-only stage"
+    },
+    {
+      "capability": "callbacks_webhooks",
+      "source": "Hotmart webhook and authentication return links",
+      "outcome": "Preserve callback URLs and handlers",
+      "status": "preserved",
+      "next_action": "No cutover or URL changes"
+    },
+    {
+      "capability": "schedules",
+      "source": "Supabase scheduled-email support files",
+      "outcome": "Preserve scheduling implementation without applying migrations",
+      "status": "preserved",
+      "next_action": "No schedule changes"
+    },
+    {
+      "capability": "secrets",
+      "source": "Server environment variable names",
+      "outcome": "No secrets copied into source; existing public client configuration preserved",
+      "status": "preserved",
+      "next_action": "Request secrets only if later live provider verification requires them"
+    },
+    {
+      "capability": "cutover",
+      "source": "Existing production deployment",
+      "outcome": "No deploy, publish, DNS or production cutover",
+      "status": "blocked_by_user_approval",
+      "next_action": "Wait for explicit user authorization"
+    },
+    {
+      "capability": "verification",
+      "source": "Imported app",
+      "outcome": "Verified production build, original tests, discipline dashboard, search, lesson opening and routes at desktop, tablet and mobile sizes",
+      "status": "verified",
+      "next_action": "Repeat visual and functional checks in stage 2 after user approval"
+    }
+  ]
+}

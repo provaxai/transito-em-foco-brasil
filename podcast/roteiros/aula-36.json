@@ -1,0 +1,21 @@
+{
+  "titulo": "Prova X · Aula 36 · Transporte de cargas de sólidos a granel: Resolução 946/2022",
+  "modelo": "eleven_v4",
+  "vozes": {
+    "ana": "4NRXT5DGqWzIcL6iVqtF",
+    "pedro": "3ULAAai0IVN00DTWA6vF"
+  },
+  "falas": [
+    { "voz": "ana", "texto": "Bem-vindo ao Prova X. Hoje é a Aula 36: transporte de cargas de sólidos a granel, a Resolução 946 de 2022, que substituiu a antiga 441 de 2013." },
+    { "voz": "pedro", "texto": "A Resolução 946 revogou as Resoluções 441 de 2013, 499 de 2014, 618 de 2016 e 664 de 2017. Ela trata do transporte de sólidos a granel em vias abertas à circulação pública, e entrou em vigor em primeiro de abril de dois mil e vinte e dois. A 441 não continua em vigor." },
+    { "voz": "ana", "texto": "Sólido a granel é a carga sólida fracionada, fragmentada ou em grãos, transportada diretamente na carroceria, sem embalagem." },
+    { "voz": "pedro", "texto": "Se a carroceria não for inteiramente fechada, só pode ter guardas laterais fechadas, ou guardas laterais com telas metálicas que impeçam o derramamento de fragmentos." },
+    { "voz": "ana", "texto": "E a carga deve estar totalmente coberta por lona ou dispositivo similar, de acionamento manual, mecânico ou automático, ancorado à carroceria, que cubra tudo de forma eficaz e segura e esteja em bom estado. Cobrir só a parte de cima não basta, e a lona não dispensa as guardas ou as telas: as exigências são cumulativas." },
+    { "voz": "pedro", "texto": "A lona não pode prejudicar a eficiência dos demais equipamentos obrigatórios, e a carga não pode exceder os limites da carroceria, mesmo coberta. Cargas com regulamentação específica ficam fora das regras do artigo segundo." },
+    { "voz": "ana", "texto": "Cana-de-açúcar. As cordas só valem para cana inteira, de um vírgula cinquenta a três metros, e a distância máxima entre as cordas é de um vírgula cinquenta metro. É máxima, e não mínima." },
+    { "voz": "pedro", "texto": "Agora as infrações. A resolução não cria multa: ela indica os artigos do Código aplicáveis. Descumprir os incisos, o parágrafo primeiro ou o parágrafo segundo do artigo segundo é o artigo duzentos e trinta, inciso nove ou dez: grave, com multa e retenção para regularização. Lona inadequada não é infração leve." },
+    { "voz": "ana", "texto": "Derramar carga sobre a via é o artigo duzentos e trinta e um, inciso dois: gravíssima, com multa e retenção para regularização." },
+    { "voz": "pedro", "texto": "Carga que ultrapassa os limites da carroceria e também um ou mais limites de dimensões do Contran é o artigo duzentos e trinta e um, inciso quatro: grave, com multa e retenção para regularização. Já a carga que ultrapassa só os limites da carroceria, sem ultrapassar os limites de dimensões do Contran, é o artigo duzentos e trinta e cinco: grave, com multa e retenção para transbordo." },
+    { "voz": "ana", "texto": "As infrações da resolução não afastam outras penalidades previstas no Código. O macete: cobertura ou carroceria errada, duzentos e trinta, inciso nove ou dez, grave; derramando, duzentos e trinta e um, inciso dois, gravíssima; passa da carroceria e do limite do Contran, duzentos e trinta e um, inciso quatro; passa só da carroceria, duzentos e trinta e cinco, com transbordo. Faça os exercícios. Bons estudos." }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "titulo": "Prova X · Amostra de voz · Aula 1",
+  "modelo": "eleven_v4",
+  "vozes": {
+    "ana": "4NRXT5DGqWzIcL6iVqtF",
+    "pedro": "3ULAAai0IVN00DTWA6vF"
+  },
+  "falas": [
+    { "voz": "ana", "texto": "Bem-vindo ao Prova X. Hoje é a Aula 1: disposições preliminares, vias e velocidades." },
+    { "voz": "pedro", "texto": "E já começamos pelo conceito de trânsito, que a banca adora." },
+    { "voz": "ana", "texto": "Pelo artigo primeiro, trânsito é o uso das vias por pessoas, veículos e animais, isolados ou em grupos, conduzidos ou não, para circulação, parada, estacionamento e operação de carga e descarga." },
+    { "voz": "pedro", "texto": "Dá para guardar com \"PVA faz CPEO\": Pessoas, Veículos e Animais fazem Circulação, Parada, Estacionamento e Operação de carga e descarga." },
+    { "voz": "ana", "texto": "E a pegadinha está no \"conduzidos ou não\". O animal solto também entra no conceito." },
+    { "voz": "pedro", "texto": "Mas só vale em via terrestre aberta à circulação. Propriedade particular fechada fica de fora." }
+  ]
+}

@@ -1,0 +1,829 @@
+{
+  "id": "aula-06",
+  "numero": 6,
+  "titulo": "Pedestres, ciclistas e o cidadão",
+  "resumoAula": "Como o pedestre circula e atravessa (e quando o ciclista é equiparado a ele), o direito de petição do cidadão aos órgãos de trânsito, a educação para o trânsito e a propaganda educativa obrigatória.",
+  "edital": "Lei nº 9.503/1997 (CTB), Capítulos IV, V e VI (arts. 68 a 79), com as alterações da Lei nº 14.071/2020 (edital PRF/Cebraspe 2021).",
+  "tempoEstimadoMin": 50,
+  "radar": {
+    "baseadoEm": "Questões reais de Legislação de Trânsito do banco do Prova X. Os capítulos aparecem pouco no banco como assunto próprio: o pedestre cai misturado a outras regras (preferência, faixa, infrações). Amostra, não estatística oficial.",
+    "peso": "Aula de peso 2: poucos artigos, mas de leitura rápida e de itens que dependem de detalhes (50 metros, sentido contrário na via rural, educação até o 3º grau, “por escrito”). Vale como pontuação segura. O que mais pesa é a travessia (arts. 69 e 70), que se conecta com a preferência do pedestre e as infrações.",
+    "pegadinhasClassicas": [
+      "Ciclista desmontado empurrando a bicicleta = pedestre. Ciclista montado = condutor.",
+      "Via rural sem acostamento: pedestre pelos bordos, em fila única, em sentido contrário ao dos veículos.",
+      "Faixa de pedestres a até 50 metros: uso obrigatório. Sem faixa: travessia perpendicular ao eixo.",
+      "Semáforo: preferência a quem não concluiu a travessia, mesmo com a mudança da luz.",
+      "Prioridade do pedestre na faixa: não vale nos locais semaforizados; ali valem as regras do Código.",
+      "Direito de petição: por escrito, para cidadão ou entidade civil; o CTB não fixa prazo em dias.",
+      "Educação para o trânsito: pré-escola até o 3º grau, sem “facultativo”.",
+      "Campanha de primeiros socorros: Ministério da Saúde (e não Educação), pelo SUS.",
+      "Propaganda: mensagem educativa obrigatória; outdoor em rodovia vale para qualquer anunciante; suspensão da propaganda até 60 dias."
+    ]
+  },
+  "blocos": [
+    {
+      "id": "a6-b1",
+      "titulo": "O pedestre na via: passeios, acostamentos, bordos e o ciclista desmontado",
+      "incidencia": "media",
+      "lei": {
+        "artigo": "CTB, art. 68",
+        "texto": "Art. 68. É assegurada ao pedestre a utilização dos passeios ou passagens apropriadas das vias urbanas e dos acostamentos das vias rurais para circulação, podendo a autoridade competente permitir a utilização de parte da calçada para outros fins, desde que não seja prejudicial ao fluxo de pedestres.\n\n§ 1º O ciclista desmontado empurrando a bicicleta equipara-se ao pedestre em direitos e deveres.\n\n§ 2º Nas áreas urbanas, quando não houver passeios ou quando não for possível a utilização destes, a circulação de pedestres na pista de rolamento será feita com prioridade sobre os veículos, pelos bordos da pista, em fila única, exceto em locais proibidos pela sinalização e nas situações em que a segurança ficar comprometida.\n\n§ 3º Nas vias rurais, quando não houver acostamento ou quando não for possível a utilização dele, a circulação de pedestres, na pista de rolamento, será feita com prioridade sobre os veículos, pelos bordos da pista, em fila única, em sentido contrário ao deslocamento de veículos, exceto em locais proibidos pela sinalização e nas situações em que a segurança ficar comprometida.\n\n§ 5º Nos trechos urbanos de vias rurais e nas obras de arte a serem construídas, deverá ser previsto passeio destinado à circulação dos pedestres, que não deverão, nessas condições, usar o acostamento.\n\n§ 6º Onde houver obstrução da calçada ou da passagem para pedestres, o órgão ou entidade com circunscrição sobre a via deverá assegurar a devida sinalização e proteção para circulação de pedestres."
+      },
+      "explicacao": "O pedestre tem **lugar próprio**: nas **vias urbanas**, os **passeios ou passagens apropriadas**; nas **vias rurais**, o **acostamento**. Se faltar esse espaço, ele pode ir pela **pista de rolamento, com prioridade sobre os veículos**, **pelos bordos, em fila única**. A diferença entre urbano e rural é o ponto de prova: **na área urbana** o texto **não diz o sentido** da caminhada; **na via rural**, o pedestre anda **em sentido contrário ao dos veículos** (assim vê o veículo vindo e pode se afastar). Em ambos os casos há duas exceções: **locais proibidos pela sinalização** e situações em que **a segurança ficar comprometida**. O **§ 1º** é um favorito das bancas: o **ciclista desmontado, empurrando a bicicleta**, **equipara-se ao pedestre em direitos e deveres**. Se estiver **montado**, ele é condutor e vale a regra de ciclista. O **§ 5º** manda **prever passeio** nos **trechos urbanos de vias rurais** e nas **obras de arte** (pontes e viadutos) a construir, e o pedestre **não deve usar o acostamento** nesse caso. E o **§ 6º** dá o dever ao **órgão com circunscrição**: se a calçada ou a passagem estiver **obstruída**, ele **sinaliza e protege** o pedestre.",
+      "resumo": [
+        "Pedestre usa passeios ou passagens (vias urbanas) e acostamentos (vias rurais).",
+        "Autoridade pode permitir uso de parte da calçada para outros fins, sem prejudicar o fluxo de pedestres.",
+        "Ciclista desmontado, empurrando a bicicleta: equipara-se ao pedestre em direitos e deveres.",
+        "Sem passeio (urbano): pista de rolamento, com prioridade, pelos bordos, em fila única.",
+        "Sem acostamento (rural): igual, mas em sentido contrário ao dos veículos.",
+        "Exceções: locais proibidos pela sinalização e situações de risco à segurança.",
+        "Obstrução da calçada: o órgão com circunscrição sinaliza e protege o pedestre."
+      ],
+      "macete": "Via RURAL sem acostamento: pedestre anda de FRENTE para o trânsito (sentido CONTRÁRIO). Ciclista a pé = PEDESTRE.",
+      "pegadinhas": [
+        "Dizer que o pedestre da via rural anda no mesmo sentido dos veículos.",
+        "Equiparar ao pedestre o ciclista que está montado na bicicleta.",
+        "Esquecer as exceções (sinalização proibitiva e comprometimento da segurança).",
+        "Dizer que o pedestre circula pela pista “em qualquer formação”: a lei exige fila única, pelos bordos.",
+        "Dizer que a autoridade nunca pode usar a calçada para outros fins: pode, desde que não prejudique o fluxo de pedestres.",
+        "Atribuir ao pedestre a responsabilidade pela sinalização da calçada obstruída: é do órgão com circunscrição."
+      ],
+      "questoes": [
+        {
+          "id": "a6-p02",
+          "tipo": "me",
+          "fonte": {
+            "origem": "prova",
+            "texto": "PRF 2009 · Funrio",
+            "conferido": true
+          },
+          "enunciado": "É assegurada ao pedestre a utilização dos passeios ou passagens apropriadas das vias urbanas e dos acostamentos das vias rurais para circulação, podendo a autoridade competente permitir a utilização de parte da calçada para outros fins, desde que não seja prejudicial ao fluxo de pedestres. Em relação aos pedestres e aos condutores de veículos não motorizados é correto afirmar que",
+          "opcoes": [
+            "nas áreas rurais, quando não houver passeios ou quando não for possível a utilização destes, a circulação de pedestres na pista de rolamento será feita com prioridade sobre os veículos, pelos bordos da pista, em fila única, e também em locais proibidos pela sinalização e nas situações em que a segurança ficar comprometida.",
+            "nas vias urbanas, quando não houver acostamento ou quando não for possível a utilização dele, a circulação de pedestres, na pista de rolamento, será feita com prioridade sobre os veículos, pelos bordos da pista, em fila única, em sentido contrário ao deslocamento de veículos, e também em locais proibidos pela sinalização e nas situações em que a segurança ficar comprometida.",
+            "nos trechos urbanos de vias rurais e nas obras de arte a serem construídas, deverá ser previsto passeio destinado à circulação dos pedestres, que deverão, nessas condições, usar o acostamento.",
+            "onde não houver obstrução da calçada ou da passagem para pedestres, o órgão ou entidade com circunscrição sobre a via deverá assegurar a devida sinalização e proteção para circulação de pedestres.",
+            "o ciclista desmontado empurrando a bicicleta equipara-se ao pedestre em direitos e deveres."
+          ],
+          "gabarito": "E",
+          "comentario": "O ciclista desmontado, empurrando a bicicleta, equipara-se ao pedestre em direitos e deveres. As outras alternativas misturam as regras: sem passeio nas áreas urbanas, o pedestre usa os bordos da pista, em fila única (§ 2º); nas vias rurais, sem acostamento, vai em sentido contrário ao dos veículos (§ 3º); nos trechos urbanos de vias rurais, os pedestres não devem usar o acostamento (§ 5º); e é onde HÁ obstrução da calçada que o órgão deve sinalizar e proteger o pedestre (§ 6º).",
+          "dispositivo": "CTB, art. 68, §§ 1º a 3º, 5º e 6º"
+        },
+        {
+          "id": "a6-p01",
+          "tipo": "me",
+          "fonte": {
+            "origem": "prova",
+            "texto": "Pref. de Pindamonhangaba 2023 · Vunesp",
+            "conferido": true
+          },
+          "enunciado": "O ciclista desmontado empurrando a bicicleta equipara-se, em direitos e deveres, ao:",
+          "opcoes": [
+            "automóvel.",
+            "motociclista.",
+            "ciclomotor.",
+            "motonetas.",
+            "pedestre."
+          ],
+          "gabarito": "E",
+          "comentario": "Alternativa E. O ciclista desmontado empurrando a bicicleta equipara-se ao pedestre em direitos e deveres (art. 68, § 1º). O que importa é estar desmontado e empurrando: o ciclista montado continua sendo condutor de veículo e não se equipara ao pedestre. As demais alternativas (automóvel, motociclista, ciclomotor e motoneta) são veículos ou condutores de veículos motorizados.",
+          "dispositivo": "CTB, art. 68, § 1º"
+        },
+        {
+          "id": "a6-q01",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "É assegurada ao pedestre a utilização dos passeios ou passagens apropriadas das vias urbanas e dos acostamentos das vias rurais para circulação.",
+          "gabarito": "C",
+          "comentario": "Certo. O pedestre tem assegurada a utilização dos passeios ou passagens apropriadas das vias urbanas e dos acostamentos das vias rurais (art. 68, caput). Via urbana: passeio; via rural: acostamento. Quando eles não existem ou não dá para usá-los, a circulação na pista segue os §§ 2º (via urbana) e 3º (via rural), sempre com prioridade sobre os veículos e pelos bordos da pista.",
+          "dispositivo": "CTB, art. 68, caput"
+        },
+        {
+          "id": "a6-q02",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O ciclista que conduz a bicicleta montado na calçada equipara-se ao pedestre em direitos e deveres.",
+          "gabarito": "E",
+          "comentario": "A equiparação do § 1º vale para o ciclista desmontado, empurrando a bicicleta.",
+          "dispositivo": "CTB, art. 68, § 1º"
+        },
+        {
+          "id": "a6-q03",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Nas áreas urbanas, quando não houver passeios ou quando não for possível a utilização destes, a circulação de pedestres na pista de rolamento será feita com prioridade sobre os veículos, pelos bordos da pista, em fila única, exceto em locais proibidos pela sinalização e nas situações em que a segurança ficar comprometida.",
+          "gabarito": "C",
+          "comentario": "Certo. Na área urbana, quando não há passeio ou não é possível usá-lo, o pedestre circula na pista de rolamento com prioridade sobre os veículos, pelos bordos, em fila única, exceto em locais proibidos pela sinalização e quando a segurança ficar comprometida (art. 68, § 2º). Na via rural a regra tem um detalhe a mais: o pedestre vai em sentido contrário ao dos veículos (§ 3º).",
+          "dispositivo": "CTB, art. 68, § 2º"
+        },
+        {
+          "id": "a6-q04",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Nas vias rurais, quando não houver acostamento, os pedestres devem circular pelos bordos da pista de rolamento, em fila única, no mesmo sentido do deslocamento dos veículos.",
+          "gabarito": "E",
+          "comentario": "Na via rural, a circulação pelos bordos é em sentido contrário ao deslocamento dos veículos.",
+          "dispositivo": "CTB, art. 68, § 3º"
+        },
+        {
+          "id": "a6-q05",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "A prioridade do pedestre que circula pela pista de rolamento por falta de passeio ou acostamento vale mesmo em locais em que a sinalização proíbe essa circulação.",
+          "gabarito": "E",
+          "comentario": "A prioridade tem duas exceções: locais proibidos pela sinalização e situações em que a segurança ficar comprometida.",
+          "dispositivo": "CTB, art. 68, §§ 2º e 3º"
+        },
+        {
+          "id": "a6-q06",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Nos trechos urbanos de vias rurais e nas obras de arte a serem construídas, deverá ser previsto passeio destinado à circulação dos pedestres, que não deverão, nessas condições, usar o acostamento.",
+          "gabarito": "C",
+          "comentario": "Certo. Nos trechos urbanos de vias rurais e nas obras de arte a serem construídas, deve ser previsto passeio para a circulação dos pedestres, que nessas condições não devem usar o acostamento (art. 68, § 5º). Um item que dissesse que o pedestre pode sempre usar o acostamento da via rural estaria errado.",
+          "dispositivo": "CTB, art. 68, § 5º"
+        },
+        {
+          "id": "a6-q07",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Onde houver obstrução da calçada ou da passagem para pedestres, o órgão ou entidade com circunscrição sobre a via deverá assegurar a devida sinalização e proteção para a circulação de pedestres.",
+          "gabarito": "C",
+          "comentario": "Certo. Onde houver obstrução da calçada ou da passagem para pedestres, o órgão ou entidade com circunscrição sobre a via deve assegurar a devida sinalização e proteção para a circulação dos pedestres (art. 68, § 6º). O dever é do órgão que cuida da via.",
+          "dispositivo": "CTB, art. 68, § 6º"
+        },
+        {
+          "id": "a6-q08",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "A autoridade competente pode permitir a utilização de parte da calçada para outros fins, desde que não seja prejudicial ao fluxo de pedestres.",
+          "gabarito": "C",
+          "comentario": "Certo. A autoridade competente pode permitir o uso de parte da calçada para outros fins, desde que isso não prejudique o fluxo de pedestres (art. 68, caput). A condição é não prejudicar o fluxo de pedestres.",
+          "dispositivo": "CTB, art. 68, caput"
+        },
+        {
+          "id": "a6-q41",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Nas vias rurais, quando não houver acostamento ou quando não for possível a utilização dele, a circulação de pedestres, na pista de rolamento, será feita com prioridade sobre os veículos, pelos bordos da pista, em fila única, no mesmo sentido do deslocamento dos veículos, exceto em locais proibidos pela sinalização e nas situações em que a segurança ficar comprometida.",
+          "gabarito": "E",
+          "comentario": "Passo a passo: o art. 68, § 3º, trata das vias rurais sem acostamento: os pedestres circulam pelos bordos da pista, em fila única e em SENTIDO CONTRÁRIO ao deslocamento dos veículos (para ver os veículos de frente). O item diz \"no mesmo sentido\", o que é o erro. ERRADO. Contraste: na área urbana (§ 2º) a regra é pelos bordos, em fila única, mas sem essa regra de sentido.",
+          "dispositivo": "CTB, art. 68, § 3º"
+        },
+        {
+          "id": "a6-p03",
+          "tipo": "me",
+          "fonte": {
+            "origem": "prova",
+            "texto": "TRF 2ª Região 2020 · Consulplan",
+            "conferido": true
+          },
+          "enunciado": "Segundo o CTB, assinale a alternativa INCORRETA.",
+          "opcoes": [
+            "O ciclista desmontado empurrando a bicicleta equipara-se ao pedestre em direitos e deveres.",
+            "É assegurada ao pedestre a utilização dos passeios ou passagens apropriadas das vias urbanas e dos acostamentos das vias rurais para circulação, podendo a autoridade competente permitir a utilização de parte da calçada para outros fins, desde que não seja prejudicial ao fluxo de pedestres.",
+            "Nas áreas urbanas, quando não houver passeios ou quando não for possível a utilização destes, a circulação de pedestres na pista de rolamento será feita com prioridade sobre os veículos, pelos bordos da pista, em fila única, exceto em locais proibidos pela sinalização e nas situações em que a segurança ficar comprometida.",
+            "Nas vias rurais, quando não houver acostamento ou quando não for possível a utilização dele, a circulação de pedestres, na pista de rolamento, será feita sem prioridade sobre os veículos, pelos bordos da pista, em fila única, no mesmo sentido ao deslocamento de veículos, exceto em locais proibidos pela sinalização e nas situações em que a segurança ficar comprometida."
+          ],
+          "gabarito": "D",
+          "comentario": "Passo a passo: a questão pede a INCORRETA. A D erra em dois pontos do art. 68, § 3º: nas vias rurais sem acostamento a circulação de pedestres na pista é feita COM prioridade sobre os veículos e em SENTIDO CONTRÁRIO ao deslocamento dos veículos. As outras estão certas: A (art. 68, § 1º), B (art. 68, caput) e C (art. 68, § 2º, área urbana, com prioridade, pelos bordos e em fila única).",
+          "dispositivo": "CTB, art. 68"
+        }
+      ]
+    },
+    {
+      "id": "a6-b2",
+      "titulo": "A travessia: faixas, 50 metros, semáforo e a prioridade do pedestre",
+      "incidencia": "alta",
+      "lei": {
+        "artigo": "CTB, arts. 69 a 71",
+        "texto": "Art. 69. Para cruzar a pista de rolamento o pedestre tomará precauções de segurança, levando em conta, principalmente, a visibilidade, a distância e a velocidade dos veículos, utilizando sempre as faixas ou passagens a ele destinadas sempre que estas existirem numa distância de até cinqüenta metros dele, observadas as seguintes disposições:\n\nI - onde não houver faixa ou passagem, o cruzamento da via deverá ser feito em sentido perpendicular ao de seu eixo;\n\nII - para atravessar uma passagem sinalizada para pedestres ou delimitada por marcas sobre a pista:\n\na) onde houver foco de pedestres, obedecer às indicações das luzes;\n\nb) onde não houver foco de pedestres, aguardar que o semáforo ou o agente de trânsito interrompa o fluxo de veículos;\n\nIII - nas interseções e em suas proximidades, onde não existam faixas de travessia, os pedestres devem atravessar a via na continuação da calçada, observadas as seguintes normas:\n\na) não deverão adentrar na pista sem antes se certificar de que podem fazê-lo sem obstruir o trânsito de veículos;\n\nb) uma vez iniciada a travessia de uma pista, os pedestres não deverão aumentar o seu percurso, demorar-se ou parar sobre ela sem necessidade.\n\nArt. 70. Os pedestres que estiverem atravessando a via sobre as faixas delimitadas para esse fim terão prioridade de passagem, exceto nos locais com sinalização semafórica, onde deverão ser respeitadas as disposições deste Código.\n\nParágrafo único. Nos locais em que houver sinalização semafórica de controle de passagem será dada preferência aos pedestres que não tenham concluído a travessia, mesmo em caso de mudança do semáforo liberando a passagem dos veículos.\n\nArt. 71. O órgão ou entidade com circunscrição sobre a via manterá, obrigatoriamente, as faixas e passagens de pedestres em boas condições de visibilidade, higiene, segurança e sinalização."
+      },
+      "explicacao": "Esse bloco tem **números e regras de comportamento** que viram item de prova. Primeiro, a **precaução**: ao cruzar a pista, o pedestre considera **visibilidade, distância e velocidade** dos veículos e **deve usar sempre a faixa ou passagem** que estiver **a até 50 metros** dele. Depois, três cenários. **1) Sem faixa ou passagem:** cruzar em **sentido perpendicular ao eixo** da via (o caminho mais curto). **2) Com passagem sinalizada ou delimitada:** se houver **foco de pedestres**, **obedece às luzes**; se não houver, **espera o semáforo ou o agente de trânsito interromper** o fluxo de veículos. **3) Em interseções sem faixa:** atravessa **na continuação da calçada**, só entra na pista **se puder fazê-lo sem obstruir o trânsito** e, **iniciada a travessia, não aumenta o percurso nem demora ou para** sem necessidade. A **prioridade** (art. 70) é do pedestre que **atravessa sobre as faixas** delimitadas, **exceto nos locais com semáforo**, onde valem as regras do Código. Mas o **parágrafo único** protege o pedestre que **já começou**: com semáforo, **tem preferência quem não concluiu a travessia**, **mesmo que a luz tenha mudado** para liberar os veículos. Por fim, o **dever do órgão** (art. 71): **manter obrigatoriamente** as faixas e passagens com **visibilidade, higiene, segurança e sinalização**.",
+      "resumo": [
+        "Pedestre usa a faixa ou passagem quando houver uma a até 50 metros.",
+        "Sem faixa: atravessar perpendicularmente ao eixo da via.",
+        "Com foco de pedestres: obedecer às luzes. Sem foco: aguardar o semáforo ou o agente interromper o fluxo.",
+        "Interseção sem faixa: atravessar na continuação da calçada; não entrar sem se certificar de que não obstrui; não aumentar o percurso nem demorar-se.",
+        "Prioridade do pedestre na faixa; exceção: locais com sinalização semafórica.",
+        "Com semáforo: preferência a quem não concluiu a travessia, mesmo com mudança do semáforo.",
+        "Órgão com circunscrição: mantém faixas em boas condições de visibilidade, higiene, segurança e sinalização."
+      ],
+      "macete": "Faixa até 50 m: USE. Sem faixa: PERPENDICULAR. Semáforo mudou, mas o pedestre já está no meio: PREFERÊNCIA dele.",
+      "pegadinhas": [
+        "Trocar 50 metros por 100 ou 30 metros.",
+        "Dizer que o pedestre tem prioridade absoluta na faixa, inclusive onde há semáforo.",
+        "Dizer que, trocado o semáforo, o pedestre que não concluiu perde a preferência.",
+        "Dizer que, sem faixa, o pedestre deve cruzar na diagonal ou em qualquer ângulo.",
+        "Esquecer que, em interseções sem faixa, a travessia é na continuação da calçada.",
+        "Atribuir ao pedestre a manutenção das faixas: é obrigação do órgão com circunscrição."
+      ],
+      "questoes": [
+        {
+          "id": "a6-q09",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Para cruzar a pista de rolamento, o pedestre deve utilizar sempre as faixas ou passagens a ele destinadas, sempre que estas existirem numa distância de até sessenta metros dele.",
+          "gabarito": "E",
+          "comentario": "Errado. O item trocou “cinquenta metros” por “sessenta metros”; o correto é “cinquenta metros”. Para cruzar a pista de rolamento, o pedestre deve usar sempre as faixas ou passagens destinadas a ele quando existirem a até 50 metros de distância (art. 69, caput). Antes de cruzar, ele toma precauções de segurança, considerando principalmente a visibilidade, a distância e a velocidade dos veículos. O número cobrado é 50 metros.",
+          "dispositivo": "CTB, art. 69, caput"
+        },
+        {
+          "id": "a6-q10",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O pedestre só é obrigado a usar a faixa de travessia quando ela estiver a até cem metros de distância.",
+          "gabarito": "E",
+          "comentario": "Errado. A distância é de até cinquenta metros, e não de cem (art. 69, caput). O item trocou 50 por 100. Se há faixa ou passagem a até 50 metros, o pedestre deve usá-la; se não há, atravessa em sentido perpendicular ao eixo da via (inciso I).",
+          "dispositivo": "CTB, art. 69, caput"
+        },
+        {
+          "id": "a6-q11",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Onde não houver faixa ou passagem, o cruzamento da via deverá ser feito em sentido perpendicular ao de seu eixo.",
+          "gabarito": "C",
+          "comentario": "Certo. Onde não houver faixa ou passagem, o pedestre deve cruzar a via em sentido perpendicular ao eixo dela (art. 69, I), ou seja, em linha reta, e não na diagonal.",
+          "dispositivo": "CTB, art. 69, I"
+        },
+        {
+          "id": "a6-q12",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Para atravessar uma passagem sinalizada para pedestres, onde houver foco de pedestres, o pedestre deve obedecer às indicações das luzes; onde não houver, deve aguardar que o semáforo ou o agente de trânsito interrompa o fluxo de veículos.",
+          "gabarito": "C",
+          "comentario": "Certo. Na passagem sinalizada para pedestres ou delimitada por marcas sobre a pista, o pedestre obedece às luzes onde houver foco de pedestres; onde não houver, aguarda que o semáforo ou o agente de trânsito interrompa o fluxo de veículos (art. 69, II, a e b). Em nenhum dos casos o pedestre atravessa por conta própria no meio do fluxo.",
+          "dispositivo": "CTB, art. 69, II"
+        },
+        {
+          "id": "a6-q13",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Nas interseções e em suas proximidades, onde não existam faixas de travessia, os pedestres devem atravessar a via na continuação da calçada.",
+          "gabarito": "C",
+          "comentario": "Certo. Nas interseções e em suas proximidades onde não há faixas de travessia, os pedestres atravessam na continuação da calçada (art. 69, III), sem entrar na pista antes de se certificar de que podem fazê-lo sem obstruir o trânsito de veículos (alínea a).",
+          "dispositivo": "CTB, art. 69, III"
+        },
+        {
+          "id": "a6-q14",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Iniciada a travessia de uma pista, os pedestres não deverão aumentar o seu percurso, demorar-se ou parar sobre ela sem necessidade.",
+          "gabarito": "C",
+          "comentario": "Certo. Iniciada a travessia, o pedestre não deve aumentar o percurso, demorar-se nem parar na pista sem necessidade (art. 69, III, b). O dever de atravessar sem demora vale para as interseções e proximidades onde não há faixa de travessia, que é o caso do inciso III.",
+          "dispositivo": "CTB, art. 69, III, “b”"
+        },
+        {
+          "id": "a6-q15",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Os pedestres que estiverem atravessando a via sobre as faixas delimitadas para esse fim terão prioridade de passagem, inclusive nos locais com sinalização semafórica, independentemente do que dispuser o Código.",
+          "gabarito": "E",
+          "comentario": "A prioridade do art. 70 tem exceção: nos locais com sinalização semafórica, devem ser respeitadas as disposições do Código.",
+          "dispositivo": "CTB, art. 70, caput"
+        },
+        {
+          "id": "a6-q16",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Nos locais com sinalização semafórica de controle de passagem, será dada preferência aos pedestres que não tenham concluído a travessia, mesmo em caso de mudança do semáforo liberando a passagem dos veículos.",
+          "gabarito": "C",
+          "comentario": "Certo. Onde há sinalização semafórica de controle de passagem, a preferência é dos pedestres que ainda não concluíram a travessia, mesmo que o semáforo já tenha mudado para liberar os veículos (art. 70, parágrafo único). O caput dá prioridade ao pedestre na faixa, exceto nos locais com semáforo, onde valem as disposições do Código; o parágrafo único completa: nesses locais, quem ainda não terminou de atravessar tem preferência.",
+          "dispositivo": "CTB, art. 70, parágrafo único"
+        },
+        {
+          "id": "a6-q17",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O órgão ou entidade com circunscrição sobre a via manterá, obrigatoriamente, as faixas e passagens de pedestres em boas condições de visibilidade, higiene, segurança e sinalização.",
+          "gabarito": "C",
+          "comentario": "Certo. É dever obrigatório do órgão ou entidade com circunscrição sobre a via manter as faixas e passagens de pedestres em boas condições de visibilidade, higiene, segurança e sinalização (art. 71). Os quatro requisitos são visibilidade, higiene, segurança e sinalização.",
+          "dispositivo": "CTB, art. 71"
+        }
+      ]
+    },
+    {
+      "id": "a6-b3",
+      "titulo": "O cidadão: pedido por escrito e dever de resposta dos órgãos",
+      "incidencia": "media",
+      "lei": {
+        "artigo": "CTB, arts. 72 e 73",
+        "texto": "Art. 72. Todo cidadão ou entidade civil tem o direito de solicitar, por escrito, aos órgãos ou entidades do Sistema Nacional de Trânsito, sinalização, fiscalização e implantação de equipamentos de segurança, bem como sugerir alterações em normas, legislação e outros assuntos pertinentes a este Código.\n\nArt. 73. Os órgãos ou entidades pertencentes ao Sistema Nacional de Trânsito têm o dever de analisar as solicitações e responder, por escrito, dentro de prazos mínimos, sobre a possibilidade ou não de atendimento, esclarecendo ou justificando a análise efetuada, e, se pertinente, informando ao solicitante quando tal evento ocorrerá.\n\nParágrafo único. As campanhas de trânsito devem esclarecer quais as atribuições dos órgãos e entidades pertencentes ao Sistema Nacional de Trânsito e como proceder a tais solicitações."
+      },
+      "explicacao": "O Capítulo V tem só **dois artigos**, e é **pergunta de leitura atenta**. O **direito de petição** (art. 72) é de **todo cidadão ou entidade civil** (não só de pessoa física) e deve ser feito **por escrito**. O que se pode pedir: **sinalização**, **fiscalização** e **implantação de equipamentos de segurança**; e também **sugerir alterações em normas e legislação**. O **dever do órgão** (art. 73) tem quatro partes: **analisar** a solicitação, **responder por escrito**, **dentro de prazos mínimos**, dizendo se **é possível ou não atender**, **justificando** a análise e, **se pertinente**, **informando quando** o pedido será realizado. Note o detalhe: a lei fala em “**prazos mínimos**” e **não fixa um número de dias**. Qualquer item com “prazo máximo de 30 dias” **não está no CTB**. O parágrafo único completa a ideia: as **campanhas de trânsito** devem **explicar as atribuições** de cada órgão e **como fazer esses pedidos**.",
+      "resumo": [
+        "Todo cidadão ou entidade civil pode solicitar, por escrito, aos órgãos do SNT: sinalização, fiscalização e equipamentos de segurança.",
+        "Também pode sugerir alterações em normas, legislação e outros assuntos pertinentes ao CTB.",
+        "Órgãos do SNT têm o dever de analisar e responder por escrito, dentro de prazos mínimos.",
+        "A resposta diz se há ou não possibilidade de atendimento, justifica a análise e, se pertinente, informa quando o pedido será atendido.",
+        "O CTB não fixa número de dias para a resposta.",
+        "Campanhas de trânsito devem esclarecer as atribuições dos órgãos e como proceder aos pedidos."
+      ],
+      "macete": "PEDIU por ESCRITO, recebe resposta por ESCRITO, com JUSTIFICATIVA. Prazo em dias? O CTB não diz.",
+      "pegadinhas": [
+        "Dizer que o pedido pode ser apenas verbal.",
+        "Fixar prazo de dias para a resposta (o CTB só fala em prazos mínimos).",
+        "Limitar o direito de pedir a pessoas físicas: entidades civis também têm esse direito.",
+        "Dizer que o órgão pode responder sem justificar a análise.",
+        "Omitir que o cidadão pode também sugerir alterações em normas e legislação.",
+        "Dizer que as campanhas de trânsito não precisam explicar como fazer as solicitações."
+      ],
+      "questoes": [
+        {
+          "id": "a6-q18",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Todo cidadão ou entidade civil tem o direito de solicitar, por escrito, aos órgãos ou entidades do Sistema Nacional de Trânsito, sinalização, fiscalização e implantação de equipamentos de segurança, bem como sugerir alterações em normas e legislação.",
+          "gabarito": "C",
+          "comentario": "Certo. Todo cidadão ou entidade civil pode pedir por escrito aos órgãos do SNT sinalização, fiscalização e implantação de equipamentos de segurança, e também sugerir mudanças em normas, legislação e outros assuntos pertinentes ao Código (art. 72). Dois pontos: o direito é de qualquer cidadão ou entidade civil, e o pedido é por escrito.",
+          "dispositivo": "CTB, art. 72"
+        },
+        {
+          "id": "a6-q19",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O direito de solicitar sinalização e fiscalização aos órgãos do SNT pertence apenas às pessoas físicas, não alcançando as entidades civis.",
+          "gabarito": "E",
+          "comentario": "O art. 72 garante o direito a todo cidadão ou entidade civil.",
+          "dispositivo": "CTB, art. 72"
+        },
+        {
+          "id": "a6-q20",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "A solicitação de sinalização ou fiscalização a órgão do SNT pode ser feita verbalmente, sem necessidade de pedido escrito.",
+          "gabarito": "E",
+          "comentario": "Errado. A solicitação deve ser feita por escrito, e não verbalmente (art. 72). O item trocou “por escrito” por “verbalmente”. O art. 73 completa: o órgão também responde por escrito.",
+          "dispositivo": "CTB, art. 72"
+        },
+        {
+          "id": "a6-q21",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Os órgãos do SNT têm o dever de analisar as solicitações e responder por escrito sobre a possibilidade ou não de atendimento, esclarecendo ou justificando a análise efetuada.",
+          "gabarito": "C",
+          "comentario": "Certo. Os órgãos do SNT têm o dever de analisar as solicitações e responder por escrito, dentro de prazos mínimos, sobre a possibilidade ou não de atendimento, esclarecendo ou justificando a análise efetuada (art. 73, caput). São duas obrigações: analisar e responder por escrito, justificando a análise.",
+          "dispositivo": "CTB, art. 73"
+        },
+        {
+          "id": "a6-q22",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O CTB fixa o prazo máximo de trinta dias para o órgão do SNT responder, por escrito, às solicitações de cidadãos.",
+          "gabarito": "E",
+          "comentario": "O art. 73 fala em resposta “dentro de prazos mínimos” e não estabelece número de dias.",
+          "dispositivo": "CTB, art. 73"
+        },
+        {
+          "id": "a6-q23",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Na resposta ao solicitante, o órgão deve, se pertinente, informar quando o evento solicitado ocorrerá.",
+          "gabarito": "C",
+          "comentario": "Certo. Na resposta, o órgão deve, se pertinente, informar ao solicitante quando o evento solicitado vai ocorrer (art. 73, caput, parte final). A expressão “se pertinente” importa: a informação do prazo só é devida quando faz sentido, como quando o pedido será atendido.",
+          "dispositivo": "CTB, art. 73"
+        },
+        {
+          "id": "a6-q24",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "As campanhas de trânsito devem esclarecer quais as atribuições dos órgãos e entidades do SNT e como proceder a solicitações dos cidadãos.",
+          "gabarito": "C",
+          "comentario": "Certo. As campanhas de trânsito devem esclarecer quais são as atribuições dos órgãos e entidades do SNT e como proceder às solicitações dos cidadãos (art. 73, parágrafo único). Liga-se ao art. 72: o cidadão pode solicitar por escrito, e as campanhas ensinam como fazê-lo.",
+          "dispositivo": "CTB, art. 73, parágrafo único"
+        },
+        {
+          "id": "a6-q42",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Os órgãos ou entidades pertencentes ao Sistema Nacional de Trânsito têm o dever de analisar as solicitações do cidadão e responder, por escrito, dentro de 30 dias, sobre a possibilidade ou não de atendimento, esclarecendo ou justificando a análise efetuada.",
+          "gabarito": "E",
+          "comentario": "Passo a passo: o art. 73 obriga os órgãos do SNT a analisar as solicitações do cidadão e responder por escrito \"dentro de prazos mínimos\". A lei não fixa 30 dias. Item ERRADO. Pegadinha da banca: inventar um número onde a lei usa expressão genérica. O parágrafo único completa: as campanhas de trânsito devem esclarecer as atribuições dos órgãos e como fazer essas solicitações.",
+          "dispositivo": "CTB, art. 73"
+        }
+      ]
+    },
+    {
+      "id": "a6-b4",
+      "titulo": "Educação para o trânsito: direito de todos, escolas e currículo",
+      "incidencia": "media",
+      "lei": {
+        "artigo": "CTB, arts. 74 e 76",
+        "texto": "Art. 74. A educação para o trânsito é direito de todos e constitui dever prioritário para os componentes do Sistema Nacional de Trânsito.\n\n§ 1º É obrigatória a existência de coordenação educacional em cada órgão ou entidade componente do Sistema Nacional de Trânsito.\n\n§ 2º Os órgãos ou entidades executivos de trânsito deverão promover, dentro de sua estrutura organizacional ou mediante convênio, o funcionamento de Escolas Públicas de Trânsito, nos moldes e padrões estabelecidos pelo CONTRAN.\n\nArt. 76. A educação para o trânsito será promovida na pré-escola e nas escolas de 1º, 2º e 3º graus, por meio de planejamento e ações coordenadas entre os órgãos e entidades do Sistema Nacional de Trânsito e de Educação, da União, dos Estados, do Distrito Federal e dos Municípios, nas respectivas áreas de atuação.\n\nParágrafo único. Para a finalidade prevista neste artigo, o Ministério da Educação, mediante proposta do Contran e do Conselho de Reitores das Universidades Brasileiras, diretamente ou mediante convênio, promoverá:\n\nI - a adoção, em todos os níveis de ensino, de um currículo interdisciplinar com conteúdo programático sobre segurança de trânsito;\n\nII - a adoção de conteúdos relativos à educação para o trânsito nas escolas de formação para o magistério e o treinamento de professores e multiplicadores;\n\nIII - a criação de corpos técnicos interprofissionais para levantamento e análise de dados estatísticos relativos ao trânsito;\n\nIV - a elaboração de planos de redução de sinistros de trânsito com os núcleos interdisciplinares universitários de trânsito, com vistas à integração universidades-sociedade na área de trânsito."
+      },
+      "explicacao": "A educação para o trânsito é, pela lei, **direito de todos** e **dever prioritário** de quem integra o SNT. Duas obrigações práticas aparecem no art. 74: **cada órgão ou entidade do SNT** deve ter **coordenação educacional** (obrigatória), e os **órgãos executivos de trânsito** devem promover o funcionamento de **Escolas Públicas de Trânsito**, **dentro da própria estrutura ou por convênio**, **nos moldes do CONTRAN**. O art. 76 define **onde** a educação acontece: **pré-escola e escolas de 1º, 2º e 3º graus**, ou seja, **a lei não torna facultativo o ensino superior**. Isso é **pegadinha clássica**. E **quem faz o quê**: o **Ministério da Educação**, **mediante proposta do CONTRAN e do Conselho de Reitores**, promove (**diretamente ou por convênio**) quatro ações: **currículo interdisciplinar** em todos os níveis; **conteúdo nas escolas de formação para o magistério** e **treinamento de professores e multiplicadores**; **corpos técnicos interprofissionais** para levantamento de dados estatísticos; e **planos de redução de sinistros** com **núcleos universitários de trânsito**.",
+      "resumo": [
+        "Educação para o trânsito: direito de todos e dever prioritário dos componentes do SNT.",
+        "Coordenação educacional: obrigatória em cada órgão ou entidade do SNT.",
+        "Escolas Públicas de Trânsito: promovidas pelos órgãos executivos de trânsito, na estrutura ou por convênio, nos moldes do CONTRAN.",
+        "Promovida na pré-escola e nas escolas de 1º, 2º e 3º graus.",
+        "MEC, mediante proposta do CONTRAN e do Conselho de Reitores: currículo interdisciplinar; magistério e multiplicadores; corpos técnicos; planos de redução de sinistros."
+      ],
+      "macete": "Educação de trânsito vai da PRÉ-ESCOLA ao 3º GRAU: nada é “facultativo”. Quem propõe ao MEC: CONTRAN + Conselho de Reitores.",
+      "pegadinhas": [
+        "Dizer que a educação para o trânsito é facultativa no 3º grau.",
+        "Dizer que a coordenação educacional é facultativa nos órgãos do SNT.",
+        "Atribuir ao Ministério da Saúde as ações do parágrafo único do art. 76 (são do MEC).",
+        "Trocar “conforme normas do CONTRAN” por normas do Município nas Escolas Públicas de Trânsito.",
+        "Dizer que a educação é dever só dos órgãos de educação.",
+        "Dizer que o MEC age sozinho: a proposta é do CONTRAN e do Conselho de Reitores."
+      ],
+      "questoes": [
+        {
+          "id": "a6-q25",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "A educação para o trânsito é direito de todos e constitui dever prioritário para os componentes do Sistema Nacional de Trânsito.",
+          "gabarito": "C",
+          "comentario": "Certo. A educação para o trânsito é direito de todos e dever prioritário dos componentes do Sistema Nacional de Trânsito (art. 74, caput). Duas expressões fortes: “direito de todos” (e não só de alunos ou motoristas) e “dever prioritário” dos órgãos do Sistema.",
+          "dispositivo": "CTB, art. 74"
+        },
+        {
+          "id": "a6-q26",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "É facultativa a existência de coordenação educacional em cada órgão ou entidade componente do Sistema Nacional de Trânsito.",
+          "gabarito": "E",
+          "comentario": "Errado. O item trocou “obrigatória” por “facultativa”; o correto é “obrigatória”. Cada órgão ou entidade componente do SNT é obrigado a ter coordenação educacional (art. 74, § 1º). A palavra é “obrigatória”, e vale para todos os componentes do Sistema, e não só para os órgãos executivos.",
+          "dispositivo": "CTB, art. 74, § 1º"
+        },
+        {
+          "id": "a6-q27",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Os órgãos ou entidades executivos de trânsito deverão promover, dentro de sua estrutura organizacional ou mediante convênio, o funcionamento de Escolas Públicas de Trânsito, nos moldes e padrões estabelecidos pelo CONTRAN.",
+          "gabarito": "C",
+          "comentario": "Certo. Os órgãos executivos de trânsito devem promover, dentro da sua estrutura organizacional ou por convênio, o funcionamento de Escolas Públicas de Trânsito, nos moldes e padrões estabelecidos pelo CONTRAN (art. 74, § 2º). A obrigação é dos órgãos executivos de trânsito, e quem define os moldes é o CONTRAN. Os Municípios também podem criar escolas públicas de trânsito (art. 24, XXIII).",
+          "dispositivo": "CTB, art. 74, § 2º"
+        },
+        {
+          "id": "a6-q28",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "A educação para o trânsito será promovida na pré-escola e nas escolas de 1º e 2º graus, sendo facultada nas escolas de 3º grau.",
+          "gabarito": "E",
+          "comentario": "O art. 76 inclui a pré-escola e as escolas de 1º, 2º e 3º graus, sem tornar o 3º grau facultativo.",
+          "dispositivo": "CTB, art. 76, caput"
+        },
+        {
+          "id": "a6-q29",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Cabe ao Ministério da Saúde, mediante proposta do CONTRAN e do Conselho de Reitores das Universidades Brasileiras, promover a adoção, em todos os níveis de ensino, de um currículo interdisciplinar com conteúdo programático sobre segurança de trânsito.",
+          "gabarito": "E",
+          "comentario": "Errado. O item trocou “Ministério da Educação” por “Ministério da Saúde”; o correto é “Ministério da Educação”. Cabe ao Ministério da Educação, mediante proposta do CONTRAN e do Conselho de Reitores das Universidades Brasileiras, promover um currículo interdisciplinar com conteúdo programático sobre segurança de trânsito em todos os níveis de ensino (art. 76, parágrafo único, I). Quem propõe é o CONTRAN com o Conselho de Reitores; quem promove é o Ministério da Educação, diretamente ou por convênio.",
+          "dispositivo": "CTB, art. 76, parágrafo único, I"
+        },
+        {
+          "id": "a6-q30",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Cabe ao Ministério da Saúde promover a criação de corpos técnicos interprofissionais para levantamento e análise de dados estatísticos relativos ao trânsito.",
+          "gabarito": "E",
+          "comentario": "Errado. O item trocou “Ministério da Educação” por “Ministério da Saúde”; o correto é “Ministério da Educação”. Cabe ao Ministério da Educação promover a criação de corpos técnicos interprofissionais para levantamento e análise de dados estatísticos relativos ao trânsito (art. 76, parágrafo único, III). Está na mesma lista de providências do MEC: currículo (I), formação de professores (II), corpos técnicos (III) e planos de redução de sinistros com as universidades (IV).",
+          "dispositivo": "CTB, art. 76, parágrafo único, III"
+        },
+        {
+          "id": "a6-q31",
+          "tipo": "me",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Segundo o parágrafo único do art. 76 do CTB, NÃO está entre as ações que o Ministério da Educação promoverá, diretamente ou mediante convênio:",
+          "opcoes": [
+            "a adoção de currículo interdisciplinar com conteúdo sobre segurança de trânsito em todos os níveis de ensino.",
+            "a adoção de conteúdos de educação para o trânsito nas escolas de formação para o magistério.",
+            "a criação de corpos técnicos interprofissionais para análise de dados estatísticos do trânsito.",
+            "a elaboração de planos de redução de sinistros com os núcleos interdisciplinares universitários de trânsito.",
+            "a aplicação de multas aos infratores identificados nas escolas."
+          ],
+          "gabarito": "E",
+          "comentario": "Aplicar multas não é ação educacional do MEC. As demais alternativas reproduzem os incisos I a IV do parágrafo único do art. 76.",
+          "dispositivo": "CTB, art. 76, parágrafo único"
+        },
+        {
+          "id": "a6-q43",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "A educação para o trânsito é direito de todos e constitui dever prioritário para os componentes do Sistema Nacional de Trânsito, sendo facultativa a existência de coordenação educacional em cada órgão ou entidade componente do Sistema.",
+          "gabarito": "E",
+          "comentario": "Errado. O item trocou “obrigatória” por “facultativa”; o correto é “obrigatória”. (CTB, art. 74, caput e § 1º).",
+          "dispositivo": "CTB, art. 74, caput e § 1º"
+        },
+        {
+          "id": "a6-q44",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "A educação para o trânsito será promovida na pré-escola e nas escolas de 1º e 2º graus, por meio de planejamento e ações coordenadas entre os órgãos e entidades do Sistema Nacional de Trânsito e de Educação, da União, dos Estados, do Distrito Federal e dos Municípios, nas respectivas áreas de atuação.",
+          "gabarito": "E",
+          "comentario": "Passo a passo: o art. 76 manda promover a educação para o trânsito na pré-escola e nas escolas de 1º, 2º e 3º graus. O item cita só 1º e 2º graus. ERRADO. Pegadinha da banca: omitir um nível de ensino. O resto do artigo (planejamento coordenado entre os órgãos do SNT e de Educação dos quatro entes) está correto.",
+          "dispositivo": "CTB, art. 76"
+        },
+        {
+          "id": "a6-p04",
+          "tipo": "me",
+          "fonte": {
+            "origem": "prova",
+            "texto": "Detran-CE 2020 · UECE-CEV",
+            "conferido": true
+          },
+          "enunciado": "A educação para o trânsito será promovida na pré-escola e nas escolas de 1º, 2º e 3º graus, por meio de planejamento e ações coordenadas entre os órgãos e entidades do Sistema Nacional de Trânsito e de Educação, da União, dos Estados, do Distrito Federal e dos Municípios, nas respectivas áreas de atuação. Considerando as ações a serem promovidas pelo Ministério da Educação, mediante proposta do CONTRAN e do Conselho de Reitores das Universidades Brasileiras, analise os itens listados a seguir e assinale-os com V ou F conforme sejam verdadeiros ou falsos. ( ) Adoção, em todos os níveis de ensino, de um currículo interdisciplinar com conteúdo programático sobre segurança de trânsito. ( ) Elaboração de planos de prevenção de acidentes de trânsito junto aos núcleos interdisciplinares universitários de trânsito, com vistas à integração universidades-sociedade na área de trânsito. ( ) Adoção de conteúdos relativos à educação para o trânsito nas escolas de formação para o magistério e o treinamento de professores, estudantes e multiplicadores. ( ) Criação de corpos técnicos interprofissionais para levantamento e análise de dados estatísticos relativos ao trânsito. Está correta, de cima para baixo, a seguinte sequência:",
+          "opcoes": [
+            "F, V, F, V.",
+            "V, F, F, V.",
+            "V, F, V, F.",
+            "F, V, V, F."
+          ],
+          "gabarito": "B",
+          "comentario": "Passo a passo: o art. 76, parágrafo único, lista as ações do Ministério da Educação, mediante proposta do CONTRAN e do Conselho de Reitores das Universidades Brasileiras: (I) currículo interdisciplinar sobre segurança de trânsito em todos os níveis de ensino; (II) conteúdos de educação para o trânsito nas escolas de formação para o magistério e treinamento de PROFESSORES E MULTIPLICADORES; (III) corpos técnicos interprofissionais para levantar e analisar dados estatísticos; (IV) planos de REDUÇÃO de acidentes (hoje, de sinistros) com os núcleos interdisciplinares universitários. 1ª verdadeira; 2ª falsa, porque a lei fala em \"redução\" e não em \"prevenção\"; 3ª falsa, porque o treinamento é de professores e multiplicadores (não de \"estudantes\"); 4ª verdadeira. Sequência V, F, F, V: letra B. Pegadinha da banca: pequenas trocas de palavras em itens que parecem ser do artigo.",
+          "dispositivo": "CTB, art. 76, parágrafo único"
+        }
+      ]
+    },
+    {
+      "id": "a6-b5",
+      "titulo": "Campanhas, primeiros socorros, propaganda educativa e convênios",
+      "incidencia": "baixa",
+      "lei": {
+        "artigo": "CTB, arts. 75, 77 a 79",
+        "texto": "Art. 75. O CONTRAN estabelecerá, anualmente, os temas e os cronogramas das campanhas de âmbito nacional que deverão ser promovidas por todos os órgãos ou entidades do Sistema Nacional de Trânsito, em especial nos períodos referentes às férias escolares, feriados prolongados e à Semana Nacional de Trânsito.\n\n§ 1º Os órgãos ou entidades do Sistema Nacional de Trânsito deverão promover outras campanhas no âmbito de sua circunscrição e de acordo com as peculiaridades locais.\n\n§ 2º As campanhas de que trata este artigo são de caráter permanente, e os serviços de rádio e difusão sonora de sons e imagens explorados pelo poder público são obrigados a difundi-las gratuitamente, com a freqüência recomendada pelos órgãos competentes do Sistema Nacional de Trânsito.\n\nArt. 77. No âmbito da educação para o trânsito, caberá ao Ministério da Saúde, mediante proposta do Contran, estabelecer campanha nacional para esclarecer condutas a serem seguidas nos primeiros socorros em caso de sinistros de trânsito.\n\nParágrafo único. As campanhas terão caráter permanente por intermédio do Sistema Único de Saúde - SUS, sendo intensificadas nos períodos e na forma estabelecidos no art. 76.\n\nArt. 77-A. São assegurados aos órgãos ou entidades componentes do Sistema Nacional de Trânsito os mecanismos instituídos nos arts. 77-B a 77-E para a veiculação de mensagens educativas de trânsito em todo o território nacional, em caráter suplementar às campanhas previstas nos arts. 75 e 77.\n\nArt. 77-B. Toda peça publicitária destinada à divulgação ou promoção, nos meios de comunicação social, de produto oriundo da indústria automobilística ou afim, incluirá, obrigatoriamente, mensagem educativa de trânsito a ser conjuntamente veiculada.\n\n§ 1º Para os efeitos dos arts. 77-A a 77-E, consideram-se produtos oriundos da indústria automobilística ou afins:\n\nI – os veículos rodoviários automotores de qualquer espécie, incluídos os de passageiros e os de carga;\n\nII – os componentes, as peças e os acessórios utilizados nos veículos mencionados no inciso I.\n\n§ 2º O disposto no caput deste artigo aplica-se à propaganda de natureza comercial, veiculada por iniciativa do fabricante do produto, em qualquer das seguintes modalidades:\n\nI – rádio;\n\nII – televisão;\n\nIII – jornal;\n\nIV – revista;\n\nV – outdoor.\n\n§ 3º Para efeito do disposto no § 2º, equiparam-se ao fabricante o montador, o encarroçador, o importador e o revendedor autorizado dos veículos e demais produtos discriminados no § 1º deste artigo.\n\nArt. 77-C. Quando se tratar de publicidade veiculada em outdoor instalado à margem de rodovia, dentro ou fora da respectiva faixa de domínio, a obrigação prevista no art. 77-B estende-se à propaganda de qualquer tipo de produto e anunciante, inclusive àquela de caráter institucional ou eleitoral.\n\nArt. 77-D. O Conselho Nacional de Trânsito (Contran) especificará o conteúdo e o padrão de apresentação das mensagens, bem como os procedimentos envolvidos na respectiva veiculação, em conformidade com as diretrizes fixadas para as campanhas educativas de trânsito a que se refere o art. 75.\n\nArt. 77-E. A veiculação de publicidade feita em desacordo com as condições fixadas nos arts. 77-A a 77-D constitui infração punível com as seguintes sanções:\n\nI – advertência por escrito;\n\nII – suspensão, nos veículos de divulgação da publicidade, de qualquer outra propaganda do produto, pelo prazo de até 60 (sessenta) dias;\n\nIII - multa de R$ 1.627,00 (mil, seiscentos e vinte e sete reais) a R$ 8.135,00 (oito mil, cento e trinta e cinco reais), cobrada do dobro até o quíntuplo em caso de reincidência.\n\n§ 1º As sanções serão aplicadas isolada ou cumulativamente, conforme dispuser o regulamento.\n\n§ 2º Sem prejuízo do disposto no caput deste artigo, qualquer infração acarretará a imediata suspensão da veiculação da peça publicitária até que sejam cumpridas as exigências fixadas nos arts. 77-A a 77-D.\n\nArt. 78. Os Ministérios da Saúde, da Educação, do Trabalho e Emprego, dos Transportes e da Justiça e Segurança Pública, por intermédio do Contran, desenvolverão e implementarão programas destinados à prevenção de sinistros.\n\nParágrafo único. Será repassado, mensalmente, ao Coordenador do Sistema Nacional de Trânsito, para aplicação nos programas de que trata o caput deste artigo e na divulgação do SPVAT, o montante equivalente a até 5% (cinco por cento) do total dos valores arrecadados destinados à Seguridade Social dos prêmios do Seguro Obrigatório para Proteção de Vítimas de Acidentes de Trânsito (SPVAT).\n\nArt. 79. Os órgãos e entidades executivos de trânsito poderão firmar convênio com os órgãos de educação da União, dos Estados, do Distrito Federal e dos Municípios, objetivando o cumprimento das obrigações estabelecidas neste capítulo."
+      },
+      "explicacao": "Aqui estão as **campanhas** e a **propaganda educativa obrigatória**. O **CONTRAN** define **todo ano** os **temas e cronogramas** das campanhas **nacionais**, que **todos os órgãos do SNT** promovem, **em especial** nas **férias escolares**, **feriados prolongados** e na **Semana Nacional de Trânsito**. Os órgãos também fazem **campanhas locais** conforme as peculiaridades. As campanhas são **permanentes**, e **rádio e TV explorados pelo poder público** devem **difundi-las gratuitamente**. A **saúde** entra com a **campanha nacional de primeiros socorros** (Ministério da Saúde, **mediante proposta do CONTRAN**), **permanente, por intermédio do SUS**. Agora a regra da **publicidade** (arts. 77-A a 77-E): **toda peça publicitária de produto da indústria automobilística ou afim** (veículos, componentes, peças e acessórios) deve levar uma **mensagem educativa de trânsito**. Vale para **propaganda comercial do fabricante** em **rádio, televisão, jornal, revista e outdoor**, e **equipara-se ao fabricante** o **montador, encarroçador, importador e revendedor autorizado**. **Outdoor à beira de rodovia** (dentro ou fora da faixa de domínio): a obrigação vale para **qualquer produto e anunciante**, **inclusive institucional ou eleitoral**. O **CONTRAN** padroniza o conteúdo. **Sanções** pelo descumprimento: **advertência por escrito**, **suspensão de qualquer outra propaganda do produto por até 60 dias** e **multa** de **R$ 1.627,00 a R$ 8.135,00** (**dobro a quíntuplo na reincidência**), aplicadas **isolada ou cumulativamente**; qualquer infração leva à **suspensão imediata** da peça. O **art. 78** manda **Saúde, Educação, Trabalho e Emprego, Transportes e Justiça e Segurança Pública**, **por intermédio do CONTRAN**, fazerem programas de **prevenção de sinistros**, financiados por **até 5%** do que se arrecada do SPVAT destinado à Seguridade Social. O **art. 79** permite **convênio** com os órgãos de educação.",
+      "resumo": [
+        "CONTRAN define, anualmente, temas e cronogramas das campanhas nacionais (férias, feriados prolongados e Semana Nacional de Trânsito).",
+        "Campanhas permanentes; rádio e TV do poder público difundem gratuitamente.",
+        "Ministério da Saúde (proposta do CONTRAN): campanha nacional de primeiros socorros; permanente, pelo SUS.",
+        "Propaganda de produto automobilístico ou afim: mensagem educativa obrigatória (rádio, TV, jornal, revista e outdoor).",
+        "Outdoor à margem de rodovia: vale para qualquer produto e anunciante, inclusive institucional ou eleitoral.",
+        "Sanções: advertência; suspensão de outras propagandas do produto por até 60 dias; multa de R$ 1.627,00 a R$ 8.135,00 (dobro a quíntuplo na reincidência).",
+        "Art. 78: Saúde, Educação, Trabalho e Emprego, Transportes e Justiça e Segurança Pública, via CONTRAN, fazem programas de prevenção de sinistros.",
+        "Art. 79: convênio com os órgãos de educação."
+      ],
+      "macete": "Propaganda de carro: SEMPRE com mensagem educativa. Outdoor na rodovia: QUALQUER anunciante, até político. Suspensão: até 60 dias.",
+      "pegadinhas": [
+        "Dizer que o Ministério da Educação faz a campanha de primeiros socorros (é o da Saúde).",
+        "Limitar o outdoor à beira de rodovia à propaganda de veículos.",
+        "Esquecer a internet: não está no rol do art. 77-B, § 2º (rádio, televisão, jornal, revista e outdoor).",
+        "Trocar 60 dias por 90 dias na suspensão da propaganda.",
+        "Dizer que as campanhas só são feitas no período de férias, e não permanentemente.",
+        "Dizer que as sanções só podem ser aplicadas uma de cada vez, nunca cumulativamente."
+      ],
+      "questoes": [
+        {
+          "id": "a6-q32",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O CONTRAN estabelecerá, anualmente, os temas e os cronogramas das campanhas de âmbito nacional que deverão ser promovidas por todos os órgãos ou entidades do SNT, em especial nos períodos referentes às férias escolares, feriados prolongados e à Semana Nacional de Trânsito.",
+          "gabarito": "C",
+          "comentario": "Certo. O CONTRAN estabelece, anualmente, os temas e cronogramas das campanhas de âmbito nacional que todos os órgãos do SNT devem promover, em especial nas férias escolares, nos feriados prolongados e na Semana Nacional de Trânsito (art. 75). Palavras-chave: “anualmente”, “âmbito nacional” e “todos os órgãos”. Os órgãos também promovem campanhas locais, conforme as peculiaridades (§ 1º).",
+          "dispositivo": "CTB, art. 75"
+        },
+        {
+          "id": "a6-q33",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Os serviços de rádio e difusão sonora de sons e imagens explorados pelo poder público são obrigados a difundir gratuitamente as campanhas educativas de trânsito, com a frequência recomendada pelos órgãos competentes do SNT.",
+          "gabarito": "C",
+          "comentario": "Certo. As campanhas educativas têm caráter permanente, e os serviços de rádio e difusão sonora de sons e imagens explorados pelo poder público são obrigados a difundi-las gratuitamente, com a frequência recomendada pelos órgãos do SNT (art. 75, § 2º). A obrigação atinge os serviços explorados pelo poder público, e a gratuidade é o ponto cobrado.",
+          "dispositivo": "CTB, art. 75, § 2º"
+        },
+        {
+          "id": "a6-q34",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Cabe ao Ministério da Educação, mediante proposta do CONTRAN, estabelecer campanha nacional para esclarecer as condutas a serem seguidas nos primeiros socorros em caso de sinistros de trânsito.",
+          "gabarito": "E",
+          "comentario": "A campanha nacional de primeiros socorros é do Ministério da Saúde (art. 77), mediante proposta do CONTRAN.",
+          "dispositivo": "CTB, art. 77"
+        },
+        {
+          "id": "a6-q35",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Toda peça publicitária destinada à divulgação ou promoção, nos meios de comunicação social, de produto oriundo da indústria automobilística ou afim, incluirá, obrigatoriamente, mensagem educativa de trânsito a ser conjuntamente veiculada.",
+          "gabarito": "C",
+          "comentario": "Certo. Toda peça publicitária destinada à divulgação ou promoção, nos meios de comunicação social, de produto da indústria automobilística ou afim deve incluir mensagem educativa de trânsito, veiculada junto (art. 77-B, caput). São produtos os veículos rodoviários automotores e seus componentes, peças e acessórios (§ 1º). A regra vale para a propaganda comercial por iniciativa do fabricante em rádio, televisão, jornal, revista e outdoor (§ 2º).",
+          "dispositivo": "CTB, art. 77-B"
+        },
+        {
+          "id": "a6-q36",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Para fins da obrigação de mensagem educativa na propaganda, equiparam-se ao fabricante o montador, o encarroçador, o importador e o revendedor autorizado dos veículos e demais produtos.",
+          "gabarito": "C",
+          "comentario": "Certo. Para a obrigação da mensagem educativa, equiparam-se ao fabricante o montador, o encarroçador, o importador e o revendedor autorizado dos veículos e demais produtos (art. 77-B, § 3º). Os quatro equiparados são montador, encarroçador, importador e revendedor autorizado.",
+          "dispositivo": "CTB, art. 77-B, § 3º"
+        },
+        {
+          "id": "a6-q37",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Em publicidade veiculada em outdoor instalado à margem de rodovia, a obrigação de mensagem educativa de trânsito alcança apenas a propaganda de produtos da indústria automobilística.",
+          "gabarito": "E",
+          "comentario": "No outdoor à margem de rodovia, a obrigação se estende à propaganda de qualquer tipo de produto e anunciante, inclusive institucional ou eleitoral (art. 77-C).",
+          "dispositivo": "CTB, art. 77-C"
+        },
+        {
+          "id": "a6-q38",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Entre as sanções para a publicidade veiculada em desacordo com as regras de mensagem educativa está a suspensão, nos veículos de divulgação, de qualquer outra propaganda do produto, pelo prazo de até 90 dias.",
+          "gabarito": "E",
+          "comentario": "Errado. A suspensão de qualquer outra propaganda do produto nos veículos de divulgação é de até 60 dias, e não de 90 (art. 77-E, II). As sanções para a publicidade em desacordo são: advertência por escrito (I), suspensão por até 60 dias (II) e multa (III). O item trocou 60 por 90.",
+          "dispositivo": "CTB, art. 77-E, II"
+        },
+        {
+          "id": "a6-q39",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Qualquer infração às regras de mensagem educativa na publicidade acarretará a imediata suspensão da veiculação da peça publicitária até que sejam cumpridas as exigências legais.",
+          "gabarito": "C",
+          "comentario": "Certo. Qualquer infração às regras da mensagem educativa na publicidade acarreta a imediata suspensão da veiculação da peça publicitária até que sejam cumpridas as exigências legais (art. 77-E, § 2º). A palavra-chave é “imediata”: a peça só volta a ser veiculada depois de cumpridas as exigências.",
+          "dispositivo": "CTB, art. 77-E, § 2º"
+        },
+        {
+          "id": "a6-q40",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Os órgãos e entidades executivos de trânsito poderão firmar convênio com os órgãos de educação da União, dos Estados, do Distrito Federal e dos Municípios, para o cumprimento das obrigações relativas à educação para o trânsito.",
+          "gabarito": "C",
+          "comentario": "Certo. Os órgãos e entidades executivos de trânsito podem firmar convênio com os órgãos de educação da União, dos Estados, do DF e dos Municípios para cumprir as obrigações da educação para o trânsito (art. 79). O convênio é o instrumento que une o trânsito e a educação, como o art. 76 já prevê ao falar em ações coordenadas entre os órgãos do Sistema Nacional de Trânsito e de Educação.",
+          "dispositivo": "CTB, art. 79"
+        },
+        {
+          "id": "a6-q45",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "A veiculação de publicidade feita em desacordo com as regras de mensagem educativa de trânsito constitui infração punível com suspensão, nos veículos de divulgação, de qualquer outra propaganda do produto pelo prazo de até 90 dias.",
+          "gabarito": "E",
+          "comentario": "Passo a passo: o art. 77-E prevê, para a publicidade feita em desacordo com as regras de mensagem educativa: advertência por escrito (I); suspensão de qualquer outra propaganda do produto nos veículos de divulgação por até 60 dias (II); e multa (III). O item diz 90 dias, por isso está ERRADO. Pegadinha da banca: trocar o prazo da suspensão.",
+          "dispositivo": "CTB, art. 77-E, II"
+        },
+        {
+          "id": "a6-q46",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Os Ministérios da Saúde, da Educação, do Trabalho e Emprego, dos Transportes e da Justiça e Segurança Pública, por intermédio do Contran, desenvolverão e implementarão programas destinados à prevenção de sinistros.",
+          "gabarito": "C",
+          "comentario": "Passo a passo: o art. 78, caput, dá aos Ministérios da Saúde, da Educação, do Trabalho e Emprego, dos Transportes e da Justiça e Segurança Pública, por intermédio do Contran, a missão de desenvolver e implementar programas destinados à prevenção de sinistros. O item repete a lei. CERTO. Pegadinha da banca: trocar a lista de ministérios ou atribuir o papel a outro órgão.",
+          "dispositivo": "CTB, art. 78, caput"
+        },
+        {
+          "id": "a6-q47",
+          "tipo": "me",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Toda peça publicitária destinada à divulgação ou promoção, nos meios de comunicação social, de produto oriundo da indústria automobilística ou afim, incluirá, obrigatoriamente, mensagem educativa de trânsito a ser conjuntamente veiculada. Isso pode ocorrer em qualquer um dos meios abaixo, exceto:",
+          "opcoes": [
+            "rádio.",
+            "televisão.",
+            "internet.",
+            "revista.",
+            "jornal impresso."
+          ],
+          "gabarito": "C",
+          "comentario": "Passo a passo: o art. 77-B, § 2º, diz que a obrigação de incluir mensagem educativa de trânsito aplica-se à propaganda comercial veiculada por iniciativa do fabricante em rádio, televisão, jornal, revista ou outdoor. A internet não está na lista. A pergunta pede o \"exceto\": resposta C. Jornal impresso (como qualquer jornal de grande circulação) está incluído. Pegadinha da banca: acreditar que \"todos os meios\" são alcançados.",
+          "dispositivo": "CTB, art. 77-B, § 2º"
+        }
+      ]
+    }
+  ]
+}

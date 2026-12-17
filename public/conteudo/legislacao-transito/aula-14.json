@@ -1,0 +1,1317 @@
+{
+  "id": "aula-14",
+  "numero": 14,
+  "titulo": "Processo administrativo e suspensão do direito de dirigir",
+  "resumoAula": "A suspensão e a cassação (arts. 261, 263 e 265) e o processo administrativo do Capítulo XVIII (arts. 280 a 290-A): pontos e prazos da suspensão, motorista profissional, cassação e reabilitação, auto de infração, notificações, prazos de 180 e 360 dias, desconto de 20% e de 40%, recursos à JARI e ao CETRAN e o encerramento da instância.",
+  "edital": "Lei nº 9.503/1997 (CTB), arts. 261, 263 e 265 e Capítulo XVIII (arts. 280 a 290-A), na redação vigente em 28/10/2026 (inclui as alterações das Leis nº 13.281/2016, nº 14.071/2020 e posteriores). Os prazos e descontos do processo foram bastante alterados desde o edital de 2021; o texto aqui é o atual.",
+  "tempoEstimadoMin": 100,
+  "radar": {
+    "baseadoEm": "Questões reais de Legislação de Trânsito do banco do Prova X (PRF 2019, TRT-5 2022, Funiversa 2010, IAUPE 2008, Cebraspe 2006). Os gabaritos foram conferidos com o texto atual; várias provas antigas trazem prazos e regras que mudaram.",
+    "peso": "Aula de peso 2, mas com várias contas e prazos que derrubam: 20-30-40 pontos, as faixas de suspensão, 2 anos para reabilitação, 30 dias de arquivamento do auto e de recurso, 180 e 360 dias de notificação, 80% e 60% da multa, 24 meses de julgamento. A PRF 2019 cobrou duas vezes (concessionária e dispensa de notificação).",
+    "pegadinhasClassicas": [
+      "Suspensão por pontos em 12 meses: 20 (2 ou mais gravíssimas), 30 (1 gravíssima), 40 (nenhuma gravíssima). Faça a conta: gravíssima 7, grave 5, média 4, leve 3.",
+      "Motorista profissional: suspensão aos 40 pontos, independentemente da natureza; curso preventivo facultado aos 30 pontos, uma vez por 12 meses; a concessionária tem direito de ser informada dos pontos.",
+      "Suspensão por pontos: 6 meses a 1 ano (reincidência: 8 meses a 2 anos). Suspensão específica: 2 a 8 meses (reincidência: 8 a 18).",
+      "Cassação: dirigir suspenso; reincidência em 12 meses de 162 III, 163, 164, 165, 173, 174 e 175; condenação por delito de trânsito. Reabilitação: dois anos e todos os exames.",
+      "Suspensão e cassação: decisão fundamentada, processo administrativo, ampla defesa (não na estrada).",
+      "Auto de infração: assinatura do infrator vale como notificação; sem notificação da autuação em 30 dias, arquiva; defesa prévia de no mínimo 30 dias.",
+      "Notificação da penalidade: recurso de no mínimo 30 dias; devolvida por endereço desatualizado é válida; multa de condutor vai ao proprietário.",
+      "Prazo de notificação das penalidades: 180 dias (360 com defesa prévia); perdeu: decadência.",
+      "Multa: 80% até o vencimento; 60% com adesão ao sistema eletrônico e renúncia a defesa e recurso; pagar não é renunciar a recorrer (exceto no 60%); sem juros e sem restrição enquanto a instância estiver aberta.",
+      "Recurso: efeito suspensivo; JARI recebe em 10 dias e julga em 24 meses; segunda instância em 30 dias (colegiado especial da União, CETRAN, CONTRANDIFE); prazo vencido: prescrição."
+    ]
+  },
+  "blocos": [
+    {
+      "id": "a14-b1",
+      "titulo": "Suspensão do direito de dirigir: pontos e prazos (art. 261, caput e §§ 1º a 3º)",
+      "incidencia": "alta",
+      "lei": {
+        "artigo": "CTB, art. 261, caput e §§ 1º a 3º",
+        "texto": "Art. 261. A penalidade de suspensão do direito de dirigir será imposta nos seguintes casos:\n\nI - sempre que, conforme a pontuação prevista no art. 259 deste Código, o infrator atingir, no período de 12 (doze) meses, a seguinte contagem de pontos:\n\na) 20 (vinte) pontos, caso constem 2 (duas) ou mais infrações gravíssimas na pontuação;\n\nb) 30 (trinta) pontos, caso conste 1 (uma) infração gravíssima na pontuação;\n\nc) 40 (quarenta) pontos, caso não conste nenhuma infração gravíssima na pontuação;\n\nII - por transgressão às normas estabelecidas neste Código, cujas infrações preveem, de forma específica, a penalidade de suspensão do direito de dirigir.\n\n§ 1º Os prazos para aplicação da penalidade de suspensão do direito de dirigir são os seguintes:\n\nI - no caso do inciso I do caput: de 6 (seis) meses a 1 (um) ano e, no caso de reincidência no período de 12 (doze) meses, de 8 (oito) meses a 2 (dois) anos;\n\nII - no caso do inciso II do caput: de 2 (dois) a 8 (oito) meses, exceto para as infrações com prazo descrito no dispositivo infracional, e, no caso de reincidência no período de 12 (doze) meses, de 8 (oito) a 18 (dezoito) meses, respeitado o disposto no inciso II do art. 263.\n\n§ 2º Quando ocorrer a suspensão do direito de dirigir, a Carteira Nacional de Habilitação será devolvida a seu titular imediatamente após cumprida a penalidade e o curso de reciclagem.\n\n§ 3º A imposição da penalidade de suspensão do direito de dirigir elimina a quantidade de pontos computados, prevista no inciso I do caput ou no § 5º deste artigo, para fins de contagem subsequente."
+      },
+      "explicacao": "O art. 261 é **a “conta” que mais cai na prova**, e junta duas ideias da **Aula 13**: **os pontos** (7, 5, 4 e 3) e **a suspensão**. **Duas portas para a suspensão (caput):** **(I) por pontos** e **(II) por infração que prevê suspensão de forma específica** (como **álcool, recusa, racha, forçar passagem**, que você viu na **Aula 12**). **Por pontos**, a contagem é **em 12 meses** e **depende de quantas gravíssimas** há na pontuação: **20 pontos, se houver 2 ou mais gravíssimas**; **30 pontos, se houver 1 gravíssima**; **40 pontos, se não houver nenhuma gravíssima**. Mnemônico: **“20-30-40”**, **quanto mais gravíssimas, menos pontos para suspender**. **Faça a conta como na prova:** **9 infrações (2 leves, 3 médias e 4 graves) = 6 + 12 + 20 = 38 pontos, sem gravíssima** → **não chega a 40, não há suspensão** (**FCC, TRT-5 2022**); **5 médias + 2 gravíssimas = 20 + 14 = 34 pontos, com 2 gravíssimas** → **passou de 20, há suspensão** (**Funiversa 2010**); **2 gravíssimas + 1 grave = 19 pontos** → **fica 1 ponto abaixo de 20, sem suspensão**. **Prazos (§ 1º):** **por pontos**: **6 meses a 1 ano**, e **na reincidência em 12 meses, 8 meses a 2 anos**; **por infração com suspensão específica**: **2 a 8 meses** (**exceto se o próprio artigo da infração fixa prazo**, como os **12 meses** do art. 165), e **na reincidência em 12 meses, 8 a 18 meses**. **§ 2º:** **a CNH só volta depois de cumprida a penalidade E o curso de reciclagem**. **§ 3º:** **suspender elimina os pontos**, para a contagem seguinte.",
+      "resumo": [
+        "Suspensão por pontos, em 12 meses: 20 pontos (2 ou mais gravíssimas), 30 pontos (1 gravíssima), 40 pontos (nenhuma gravíssima).",
+        "Suspensão por infração que a prevê de forma específica (art. 261, II).",
+        "Prazo da suspensão por pontos: 6 meses a 1 ano; reincidência em 12 meses: 8 meses a 2 anos.",
+        "Prazo da suspensão específica: 2 a 8 meses, exceto prazo próprio do dispositivo; reincidência em 12 meses: 8 a 18 meses.",
+        "CNH devolvida após cumprida a penalidade e o curso de reciclagem.",
+        "A suspensão elimina os pontos computados, para a contagem subsequente."
+      ],
+      "macete": "20-30-40: com 2 GRAVÍSSIMAS basta 20; com 1 GRAVÍSSIMA, 30; sem gravíssima, 40. Contas: 7 gravíssima, 5 grave, 4 média, 3 leve. Prazo: pontos 6 meses a 1 ano; suspensão específica 2 a 8 meses.",
+      "pegadinhas": [
+        "Dizer que a suspensão ocorre aos 20 pontos, qualquer que seja a natureza das infrações (depende da quantidade de gravíssimas).",
+        "Errar a soma dos pontos (gravíssima 7, grave 5, média 4, leve 3).",
+        "Contar os pontos em prazo diferente de 12 meses.",
+        "Dizer que a suspensão por pontos dura de 2 a 8 meses (é de 6 meses a 1 ano).",
+        "Dizer que a CNH é devolvida imediatamente após o prazo, sem o curso de reciclagem.",
+        "Dizer que, depois de suspenso, o condutor mantém os pontos já acumulados (a suspensão os elimina)."
+      ],
+      "questoes": [
+        {
+          "id": "a14-p01",
+          "tipo": "me",
+          "fonte": {
+            "origem": "prova",
+            "texto": "TRT 5ª Região 2022 · FCC",
+            "conferido": true
+          },
+          "enunciado": "José Leôncio, no período de 12 meses, cometeu 9 infrações de trânsito, sendo duas infrações leves, três médias e quatro graves. Quanto à penalidade de suspensão do direito de dirigir, é correto afirmar que para José Leôncio:",
+          "opcoes": [
+            "será imposta a penalidade de suspensão do direito de dirigir pelo fato de ter ultrapassado a contagem de 40 pontos e por constar 2 ou mais infrações graves na pontuação.",
+            "não será imposta a penalidade de suspensão do direito de dirigir.",
+            "será imposta a penalidade de suspensão do direito de dirigir pelo fato de ter ultrapassado a contagem de 30 pontos e por constar 3 infrações graves na pontuação.",
+            "será imposta a penalidade de suspensão do direito de dirigir pelo fato de ter ultrapassado a contagem de 20 pontos e por constar 2 ou mais infrações graves na pontuação.",
+            "será imposta a penalidade de suspensão do direito de dirigir pelo fato de ter ultrapassado a contagem de 20 pontos."
+          ],
+          "gabarito": "B",
+          "comentario": "Pontos: 2 leves (6) + 3 médias (12) + 4 graves (20) = 38. Como não consta nenhuma gravíssima, o limite é 40 pontos (art. 261, I, “c”). Com 38 pontos não há suspensão.",
+          "dispositivo": "CTB, arts. 259 e 261, I, “c”"
+        },
+        {
+          "id": "a14-p02",
+          "tipo": "me",
+          "fonte": {
+            "origem": "prova",
+            "texto": "Terracap/DF 2010 · Funiversa",
+            "conferido": true
+          },
+          "enunciado": "Estará sujeito à suspensão do direito de dirigir o condutor que cometer:",
+          "opcoes": [
+            "6 infrações leves.",
+            "5 infrações médias e duas gravíssimas.",
+            "3 infrações graves e 1 infração leve.",
+            "2 infrações gravíssimas e 1 infração grave.",
+            "3 infrações graves e 1 infração média."
+          ],
+          "gabarito": "B",
+          "comentario": "5 médias (20) + 2 gravíssimas (14) = 34 pontos, com 2 gravíssimas: passa de 20 e há suspensão. As demais somam 18, 18, 19 e 19 pontos: nenhuma chega a 20 com duas gravíssimas, nem a 40 sem gravíssima.",
+          "dispositivo": "CTB, arts. 259 e 261, I, “a”"
+        },
+        {
+          "id": "a14-q01",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "A penalidade de suspensão do direito de dirigir será imposta sempre que o infrator atingir, no período de 6 meses, 20 pontos, caso constem 2 ou mais infrações gravíssimas na pontuação.",
+          "gabarito": "E",
+          "comentario": "Errado. O item trocou “12 meses” por “6 meses”; o correto é “12 meses”. A suspensão do direito de dirigir por pontos ocorre quando o infrator atinge, em 12 meses, 20 pontos, se constarem 2 ou mais infrações gravíssimas na pontuação (art. 261, I, a). A escada depende de quantas gravíssimas há: 2 ou mais, 20 pontos; 1, 30 pontos; nenhuma, 40 pontos.",
+          "dispositivo": "CTB, art. 261, I, “a”"
+        },
+        {
+          "id": "a14-q02",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "A penalidade de suspensão do direito de dirigir será imposta quando o infrator atingir, no período de 3 meses, 30 pontos, caso conste 1 infração gravíssima na pontuação.",
+          "gabarito": "E",
+          "comentario": "Errado. O item trocou “12 meses” por “3 meses”; o correto é “12 meses”. Com 1 infração gravíssima na pontuação, a suspensão vem aos 30 pontos em 12 meses (art. 261, I, b). Quanto mais gravíssimas, menos pontos bastam: 2 ou mais, 20 pontos (a); 1, 30 pontos (b); nenhuma, 40 pontos (c).",
+          "dispositivo": "CTB, art. 261, I, “b”"
+        },
+        {
+          "id": "a14-q03",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "A penalidade de suspensão do direito de dirigir será imposta quando o infrator atingir, no período de 6 meses, 40 pontos, caso não conste nenhuma infração gravíssima na pontuação.",
+          "gabarito": "E",
+          "comentario": "Errado. O item trocou “12 meses” por “6 meses”; o correto é “12 meses”. Se não consta nenhuma infração gravíssima, o limite é de 40 pontos em 12 meses (art. 261, I, c). É o limite mais alto da escada, e é também o que vale para o condutor que exerce atividade remunerada ao veículo, independentemente da natureza das infrações (§ 5º).",
+          "dispositivo": "CTB, art. 261, I, “c”"
+        },
+        {
+          "id": "a14-q04",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Atingidos 20 pontos em 12 meses, a suspensão do direito de dirigir é imposta independentemente da natureza das infrações cometidas.",
+          "gabarito": "E",
+          "comentario": "Os 20 pontos só bastam quando há 2 ou mais infrações gravíssimas; com 1 gravíssima são 30 pontos, e sem gravíssima, 40 (art. 261, I). A regra “independentemente da natureza” vale para o condutor que exerce atividade remunerada ao veículo (§ 5º), no limite de 40 pontos.",
+          "dispositivo": "CTB, art. 261, I e § 5º"
+        },
+        {
+          "id": "a14-q05",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "A suspensão do direito de dirigir imposta por pontos tem prazo de 6 meses a 1 ano e, em caso de reincidência no período de 12 meses, de 8 meses a 2 anos.",
+          "gabarito": "C",
+          "comentario": "Certo. A suspensão por pontos vai de 6 meses a 1 ano e, na reincidência em 12 meses, de 8 meses a 2 anos (art. 261, § 1º, I). São dois pares de números: 6 meses a 1 ano e, na reincidência, 8 meses a 2 anos.",
+          "dispositivo": "CTB, art. 261, § 1º, I"
+        },
+        {
+          "id": "a14-q06",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "A suspensão por infração que preveja essa penalidade de forma específica tem prazo de 2 a 8 meses, exceto para as infrações com prazo descrito no dispositivo infracional e, na reincidência em 12 meses, de 8 a 18 meses.",
+          "gabarito": "C",
+          "comentario": "Certo. A suspensão por infração que a preveja de forma específica vai de 2 a 8 meses, exceto para infrações com prazo descrito no próprio dispositivo, e, na reincidência em 12 meses, de 8 a 18 meses (art. 261, § 1º, II). Compare: por pontos, 6 meses a 1 ano (e 8 meses a 2 anos na reincidência); por infração específica, 2 a 8 meses (e 8 a 18 meses).",
+          "dispositivo": "CTB, art. 261, § 1º, II"
+        },
+        {
+          "id": "a14-q07",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Quando ocorrer a suspensão do direito de dirigir, a CNH será devolvida ao titular imediatamente após cumprida a penalidade, independentemente de curso de reciclagem.",
+          "gabarito": "E",
+          "comentario": "O § 2º exige que sejam cumpridos a penalidade e o curso de reciclagem.",
+          "dispositivo": "CTB, art. 261, § 2º"
+        },
+        {
+          "id": "a14-q08",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "A imposição da penalidade de suspensão do direito de dirigir elimina a quantidade de pontos computados, para fins de contagem subsequente.",
+          "gabarito": "C",
+          "comentario": "Certo. A imposição da suspensão do direito de dirigir elimina os pontos computados, para fins de contagem subsequente (art. 261, § 3º). Depois da suspensão, a contagem recomeça do zero. A CNH é devolvida imediatamente após cumpridos a penalidade e o curso de reciclagem (§ 2º).",
+          "dispositivo": "CTB, art. 261, § 3º"
+        },
+        {
+          "id": "a14-q60",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "É possível aplicar a suspensão do direito de dirigir se o condutor atingir 30 pontos em 12 meses e constarem duas ou mais infrações gravíssimas na pontuação.",
+          "gabarito": "C",
+          "comentario": "Passo a passo: o art. 261, I, a, fixa a suspensão aos 20 pontos em 12 meses quando constarem duas ou mais infrações gravíssimas. Quem tem 30 pontos e duas ou mais gravíssimas na contagem já ultrapassou os 20: a suspensão é possível. Item CERTO. As outras faixas são 30 pontos com uma gravíssima (b) e 40 pontos sem nenhuma (c). Pegadinha da banca: achar que 30 pontos exigem uma só gravíssima.",
+          "dispositivo": "CTB, art. 261, I, a"
+        },
+        {
+          "id": "a14-q66",
+          "tipo": "me",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "A penalidade de suspensão do direito de dirigir será imposta nos seguintes casos: sempre que o infrator ultrapassar a contagem de ____________, no período de 12 meses, caso constem duas ou mais infrações gravíssimas na pontuação.",
+          "opcoes": [
+            "20 pontos.",
+            "25 pontos.",
+            "14 pontos.",
+            "30 pontos."
+          ],
+          "gabarito": "A",
+          "comentario": "Passo a passo: a suspensão do direito de dirigir por pontos depende do que consta na pontuação dos últimos 12 meses: 20 pontos se houver duas ou mais infrações gravíssimas; 30 pontos se houver uma gravíssima; 40 pontos se não houver nenhuma gravíssima (art. 261 do CTB e art. 3º da Res. 723/2018). Resposta A. Macete: 20-30-40, e quanto mais gravíssimas, menor o limite.",
+          "dispositivo": "CTB, art. 261, I, a; Res. CONTRAN 723/2018, art. 3º"
+        }
+      ]
+    },
+    {
+      "id": "a14-b2",
+      "titulo": "Motorista profissional, curso preventivo e demais regras da suspensão (art. 261, §§ 5º a 11)",
+      "incidencia": "alta",
+      "lei": {
+        "artigo": "CTB, art. 261, §§ 5º a 11",
+        "texto": "§ 5º No caso do condutor que exerce atividade remunerada ao veículo, a penalidade de suspensão do direito de dirigir de que trata o caput deste artigo será imposta quando o infrator atingir o limite de pontos previsto na alínea c do inciso I do caput deste artigo, independentemente da natureza das infrações cometidas, facultado a ele participar de curso preventivo de reciclagem sempre que, no período de 12 (doze) meses, atingir 30 (trinta) pontos, conforme regulamentação do Contran.\n\n§ 6º Concluído o curso de reciclagem previsto no § 5º, o condutor terá eliminados os pontos que lhe tiverem sido atribuídos, para fins de contagem subsequente.\n\n§ 7º O motorista que optar pelo curso previsto no § 5º não poderá fazer nova opção no período de 12 (doze) meses.\n\n§ 8º A pessoa jurídica concessionária ou permissionária de serviço público tem o direito de ser informada dos pontos atribuídos, na forma do art. 259, aos motoristas que integrem seu quadro funcional, exercendo atividade remunerada ao volante, na forma que dispuser o Contran.\n\n§ 9º Incorrerá na infração prevista no inciso II do art. 162 o condutor que, notificado da penalidade de que trata este artigo, dirigir veículo automotor em via pública.\n\n§ 10. O processo de suspensão do direito de dirigir a que se refere o inciso II do caput deste artigo deverá ser instaurado concomitantemente ao processo de aplicação da penalidade de multa, e ambos serão de competência do órgão ou entidade responsável pela aplicação da multa, na forma definida pelo Contran.\n\n§ 11. O Contran regulamentará as disposições deste artigo."
+      },
+      "explicacao": "Esse bloco trata de **como a suspensão funciona para o motorista profissional e outros detalhes**. **§ 5º:** **para o condutor que exerce atividade remunerada ao veículo** (**motorista de ônibus, caminhoneiro, taxista**), **a suspensão ocorre quando ele atinge o limite da alínea “c”, 40 pontos**, **independentemente da natureza das infrações** (**mesmo que haja gravíssimas**: **a regra “20-30-40” não se aplica a ele**). **Em compensação:** **ele pode, a qualquer momento em que chegar a 30 pontos em 12 meses, optar por um curso preventivo de reciclagem**, **conforme regulamento do CONTRAN**. **§ 6º:** **concluído o curso, os pontos são ELIMINADOS** para a contagem seguinte. **§ 7º:** **quem opta pelo curso não pode fazer nova opção em 12 meses**. **§ 8º (a PRF 2019 cobrou):** **a pessoa jurídica concessionária ou permissionária de serviço público tem o DIREITO de ser informada dos pontos de seus motoristas** (que exercem atividade remunerada ao volante), **na forma que o CONTRAN dispuser**: **não depende de autorização do motorista**, **a informação não é “personalíssima”** para esse fim. **§ 9º:** **o condutor que, notificado da suspensão, dirigir veículo automotor em via pública incorre na infração do art. 162, II** (**dirigir com CNH suspensa**, **gravíssima, multa 3x, recolhimento e retenção**; **Aula 12**) — e **pode ter a CNH CASSADA** (**art. 263, I**, no próximo bloco). **§ 10:** **o processo de suspensão por infração com penalidade específica é instaurado junto com o da multa**, **ambos de competência do órgão que aplica a multa**. Isso conversa com a **Aula 5**: **a PRF aplica a suspensão quando a infração a prevê de forma específica** (**art. 20, XII**).",
+      "resumo": [
+        "Condutor que exerce atividade remunerada: suspensão ao atingir 40 pontos, independentemente da natureza das infrações.",
+        "Curso preventivo de reciclagem: facultado ao atingir 30 pontos em 12 meses.",
+        "Concluído o curso preventivo, os pontos são eliminados.",
+        "Quem opta pelo curso não pode fazer nova opção em 12 meses.",
+        "Concessionária ou permissionária de serviço público tem direito de ser informada dos pontos de seus motoristas.",
+        "Dirigir após ser notificado da suspensão: infração do art. 162, II.",
+        "Suspensão por infração com penalidade específica: processo instaurado junto com o da multa, pelo órgão que aplica a multa."
+      ],
+      "macete": "PROFISSIONAL: 40 pontos SEMPRE, curso ao chegar em 30 (e pontos zeram), uma opção por ano. A EMPRESA (concessionária) tem direito à informação, sem pedir licença ao motorista.",
+      "pegadinhas": [
+        "Dizer que o motorista profissional é suspenso com 20 pontos se tiver duas gravíssimas (para ele o limite é 40, qualquer natureza).",
+        "Dizer que a concessionária só pode saber a pontuação com autorização do empregado.",
+        "Dizer que o curso preventivo é obrigatório aos 30 pontos (é facultado).",
+        "Dizer que o curso preventivo não elimina os pontos.",
+        "Dizer que o motorista pode optar pelo curso preventivo quantas vezes quiser (uma vez a cada 12 meses).",
+        "Dizer que dirigir após ser notificado da suspensão não é infração específica (é a do art. 162, II)."
+      ],
+      "questoes": [
+        {
+          "id": "a14-p03",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "prova",
+            "texto": "PRF 2019 · Cebraspe",
+            "conferido": true
+          },
+          "enunciado": "Para que uma concessionária de serviço público de transporte de passageiros conheça a pontuação de infrações atribuída a um motorista de seu quadro funcional, que, no exercício da atividade remunerada ao volante, tenha tido seu direito de dirigir suspenso, ela deve ter autorização do respectivo empregado, uma vez que essa informação é personalíssima.",
+          "gabarito": "E",
+          "comentario": "O art. 261, § 8º, dá à pessoa jurídica concessionária ou permissionária de serviço público o direito de ser informada dos pontos atribuídos aos motoristas de seu quadro funcional que exerçam atividade remunerada ao volante, na forma que dispuser o CONTRAN. Não há exigência de autorização do empregado.",
+          "dispositivo": "CTB, art. 261, § 8º"
+        },
+        {
+          "id": "a14-q09",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Para o condutor que exerce atividade remunerada ao veículo, a suspensão do direito de dirigir é imposta quando o infrator atingir 10 pontos, independentemente da natureza das infrações cometidas.",
+          "gabarito": "E",
+          "comentario": "Errado. O item trocou “40 pontos” por “10 pontos”; o correto é “40 pontos”. Para o condutor que exerce atividade remunerada ao veículo, a suspensão é imposta ao atingir 40 pontos em 12 meses, independentemente da natureza das infrações (art. 261, § 5º). Ele não tem a escada de 20, 30 e 40: o limite é sempre 40 pontos, sem olhar quantas gravíssimas há.",
+          "dispositivo": "CTB, art. 261, § 5º"
+        },
+        {
+          "id": "a14-q10",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O condutor que exerce atividade remunerada ao veículo e acumula duas infrações gravíssimas é suspenso ao atingir 20 pontos em 12 meses.",
+          "gabarito": "E",
+          "comentario": "Para ele, o limite é o da alínea “c” (40 pontos), independentemente da natureza das infrações (art. 261, § 5º).",
+          "dispositivo": "CTB, art. 261, § 5º"
+        },
+        {
+          "id": "a14-q11",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O condutor que exerce atividade remunerada ao veículo pode participar de curso preventivo de reciclagem sempre que, no período de 6 meses, atingir 30 pontos, conforme regulamentação do CONTRAN.",
+          "gabarito": "E",
+          "comentario": "Errado. O item trocou “12 meses” por “6 meses”; o correto é “12 meses”. O condutor que exerce atividade remunerada ao veículo pode participar de curso preventivo de reciclagem sempre que, em 12 meses, atingir 30 pontos, conforme a regulamentação do Contran (art. 261, § 5º, parte final). Concluído o curso, os pontos são eliminados (§ 6º), e quem optar pelo curso não pode fazer nova opção em 12 meses (§ 7º).",
+          "dispositivo": "CTB, art. 261, § 5º"
+        },
+        {
+          "id": "a14-q12",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Concluído o curso preventivo de reciclagem, o condutor terá eliminados os pontos que lhe tiverem sido atribuídos, para fins de contagem subsequente.",
+          "gabarito": "C",
+          "comentario": "Certo. Concluído o curso preventivo de reciclagem, o condutor tem eliminados os pontos que lhe foram atribuídos, para fins de contagem subsequente (art. 261, § 6º). Quem faz a opção pelo curso não pode repeti-la no período de 12 meses (§ 7º).",
+          "dispositivo": "CTB, art. 261, § 6º"
+        },
+        {
+          "id": "a14-q13",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O motorista que optar pelo curso preventivo de reciclagem pode fazer nova opção a qualquer tempo, sem limite.",
+          "gabarito": "E",
+          "comentario": "O § 7º do art. 261 impede nova opção no período de 12 meses.",
+          "dispositivo": "CTB, art. 261, § 7º"
+        },
+        {
+          "id": "a14-q14",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Incorrerá na infração prevista no inciso II do art. 162 o condutor que, notificado da penalidade de suspensão do direito de dirigir, dirigir veículo automotor em via pública.",
+          "gabarito": "C",
+          "comentario": "Certo. Incorre na infração do art. 162, II (dirigir com a habilitação suspensa) o condutor que, notificado da suspensão, dirigir veículo automotor em via pública (art. 261, § 9º). O art. 162, II é gravíssimo, com multa (três vezes), recolhimento do documento de habilitação e retenção do veículo. Conduzir qualquer veículo estando suspenso o direito de dirigir leva ainda à cassação (art. 263, I).",
+          "dispositivo": "CTB, art. 261, § 9º"
+        },
+        {
+          "id": "a14-q15",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O processo de suspensão do direito de dirigir, quando a infração a prevê de forma específica, deverá ser instaurado concomitantemente ao processo de aplicação da multa, e ambos serão de competência do órgão responsável pela aplicação da multa.",
+          "gabarito": "C",
+          "comentario": "Certo. O processo de suspensão por infração que a prevê de forma específica deve ser instaurado ao mesmo tempo que o processo da multa, e ambos são de competência do órgão responsável pela aplicação da multa (art. 261, § 10). O processo corre junto com o da multa e no mesmo órgão.",
+          "dispositivo": "CTB, art. 261, § 10"
+        },
+        {
+          "id": "a14-q61",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "No caso do condutor que exerce atividade remunerada ao veículo, a suspensão do direito de dirigir será imposta quando o infrator atingir 160 pontos, independentemente da natureza das infrações, facultado a ele participar de curso preventivo de reciclagem sempre que, no período de 12 meses, atingir 30 pontos.",
+          "gabarito": "E",
+          "comentario": "Errado. O item trocou “40 pontos” por “160 pontos”; o correto é “40 pontos”. (CTB, art. 261, § 5º).",
+          "dispositivo": "CTB, art. 261, § 5º"
+        }
+      ]
+    },
+    {
+      "id": "a14-b3",
+      "titulo": "Cassação, reabilitação e a regra da decisão fundamentada (arts. 263 e 265)",
+      "incidencia": "alta",
+      "lei": {
+        "artigo": "CTB, arts. 263 e 265",
+        "texto": "Art. 263. A cassação do documento de habilitação dar-se-á:\n\nI - quando, suspenso o direito de dirigir, o infrator conduzir qualquer veículo;\n\nII - no caso de reincidência, no prazo de doze meses, das infrações previstas no inciso III do art. 162 e nos arts. 163, 164, 165, 173, 174 e 175;\n\nIII - quando condenado judicialmente por delito de trânsito, observado o disposto no art. 160.\n\n§ 1º Constatada, em processo administrativo, a irregularidade na expedição do documento de habilitação, a autoridade expedidora promoverá o seu cancelamento.\n\n§ 2º Decorridos dois anos da cassação da Carteira Nacional de Habilitação, o infrator poderá requerer sua reabilitação, submetendo-se a todos os exames necessários à habilitação, na forma estabelecida pelo CONTRAN.\n\nArt. 265. As penalidades de suspensão do direito de dirigir e de cassação do documento de habilitação serão aplicadas por decisão fundamentada da autoridade de trânsito competente, em processo administrativo, assegurado ao infrator amplo direito de defesa."
+      },
+      "explicacao": "A **cassação** é **o fim da habilitação**, e **o art. 263 lista três situações**. **(I) Suspenso o direito de dirigir, conduzir QUALQUER veículo**: **dirigiu suspenso, perdeu a CNH** (**e o § 9º do art. 261 também faz incorrer no art. 162, II**). **(II) Reincidência, no prazo de 12 meses, das infrações do art. 162, III (categoria diferente) e dos arts. 163, 164 (entregar a direção ou permitir a posse a quem está nas condições do 162), 165 (álcool), 173 (corrida), 174 (competição sem permissão) e 175 (manobra perigosa)**: **“CPAC-RCM”: as infrações mais graves da Aula 12**. **(III) Condenado judicialmente por delito de trânsito**, **observado o art. 160** (**Aula 10**: novos exames). **Atenção ao que NÃO cassa:** **pontos não cassam, suspendem**; **uma única embriaguez não cassa, mas a reincidência em 12 meses sim**. **§ 1º:** **irregularidade na expedição do documento, constatada em processo administrativo, gera CANCELAMENTO** pela **autoridade expedidora** (não é cassação). **§ 2º (ponto de prova):** **a REABILITAÇÃO só pode ser requerida DECORRIDOS DOIS ANOS da cassação**, **submetendo-se a todos os exames de habilitação**: **a banca troca “dois anos” por “um ano”**. **Art. 265:** **suspensão e cassação são aplicadas por decisão FUNDAMENTADA da autoridade de trânsito competente, em processo administrativo, com amplo direito de defesa**: **não são aplicadas na hora, pelo agente na estrada**. **Lembre:** **o agente aplica a MEDIDA ADMINISTRATIVA (recolhe a CNH)**; **a penalidade (suspensão, cassação) vem do processo**.",
+      "resumo": [
+        "Cassação: (I) suspenso, conduzir qualquer veículo; (II) reincidência em 12 meses das infrações do art. 162, III e dos arts. 163, 164, 165, 173, 174 e 175; (III) condenação judicial por delito de trânsito (art. 160).",
+        "Irregularidade na expedição do documento: cancelamento pela autoridade expedidora, em processo administrativo.",
+        "Reabilitação: só depois de dois anos da cassação, com todos os exames.",
+        "Suspensão e cassação: decisão fundamentada da autoridade de trânsito competente, em processo administrativo, com amplo direito de defesa."
+      ],
+      "macete": "CASSA: dirigiu SUSPENSO; REINCIDIU em 12 meses (categoria diferente, entregar/permitir, ÁLCOOL, RACHA, evento, manobra); foi CONDENADO por crime de trânsito. REABILITAÇÃO: DOIS anos e todos os exames.",
+      "pegadinhas": [
+        "Dizer que a reabilitação pode ser requerida depois de um ano da cassação (são dois anos).",
+        "Dizer que a reabilitação dispensa os exames de habilitação (exige todos).",
+        "Dizer que a cassação ocorre ao atingir pontos (por pontos é suspensão).",
+        "Dizer que a primeira infração de embriaguez já cassa a CNH (a cassação é na reincidência em 12 meses).",
+        "Dizer que a cassação é medida administrativa (é penalidade).",
+        "Dizer que o agente de trânsito aplica a suspensão ou a cassação na hora da abordagem (exige decisão fundamentada em processo administrativo)."
+      ],
+      "questoes": [
+        {
+          "id": "a14-p04",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "prova",
+            "texto": "Detran-PA 2006 · Cebraspe",
+            "conferido": true
+          },
+          "enunciado": "Decorrido um ano da cassação da Carteira Nacional de Habilitação, o infrator pode requerer sua reabilitação, submetendo-se a todos os exames necessários à habilitação, na forma estabelecida pelo CONTRAN.",
+          "gabarito": "E",
+          "comentario": "Pelo art. 263, § 2º, a reabilitação só pode ser requerida decorridos dois anos da cassação.",
+          "dispositivo": "CTB, art. 263, § 2º"
+        },
+        {
+          "id": "a14-q16",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "A cassação do documento de habilitação dar-se-á quando, suspenso o direito de dirigir, o infrator conduzir qualquer veículo.",
+          "gabarito": "C",
+          "comentario": "Certo. A cassação do documento de habilitação ocorre quando, suspenso o direito de dirigir, o infrator conduz qualquer veículo (art. 263, I). A expressão importante é “qualquer veículo”. Dirigir automotor depois de notificada a suspensão é, além disso, a infração do art. 162, II (art. 261, § 9º).",
+          "dispositivo": "CTB, art. 263, I"
+        },
+        {
+          "id": "a14-q17",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "A cassação do documento de habilitação dar-se-á no caso de reincidência, no prazo de 48 meses, das infrações previstas no inciso III do art. 162 e nos arts. 163, 164, 165, 173, 174 e 175.",
+          "gabarito": "E",
+          "comentario": "Errado. O item trocou “12 meses” por “48 meses”; o correto é “12 meses”. A cassação ocorre na reincidência, no prazo de 12 meses, das infrações do art. 162, III e dos arts. 163, 164, 165, 173, 174 e 175 (art. 263, II). São infrações de habilitação, de entregar ou permitir a direção a quem não pode dirigir, de álcool, de racha, de competição e de manobra perigosa.",
+          "dispositivo": "CTB, art. 263, II"
+        },
+        {
+          "id": "a14-q18",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "A cassação do documento de habilitação dar-se-á quando o condutor for condenado judicialmente por delito de trânsito, observado o disposto no art. 160.",
+          "gabarito": "C",
+          "comentario": "Certo. A cassação ocorre também quando o condutor é condenado judicialmente por delito de trânsito, observado o art. 160 (art. 263, III). O art. 160 exige novos exames do condutor condenado por delito de trânsito para que possa voltar a dirigir.",
+          "dispositivo": "CTB, art. 263, III"
+        },
+        {
+          "id": "a14-q19",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O condutor que atingir 40 pontos em 12 meses, sem infração gravíssima na pontuação, terá a CNH cassada.",
+          "gabarito": "E",
+          "comentario": "Atingir o limite de pontos gera suspensão do direito de dirigir (art. 261, I), e não cassação.",
+          "dispositivo": "CTB, arts. 261, I, e 263"
+        },
+        {
+          "id": "a14-q20",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Constatada, em processo administrativo, a irregularidade na expedição do documento de habilitação, a autoridade expedidora promoverá o seu cancelamento.",
+          "gabarito": "C",
+          "comentario": "Certo. Constatada em processo administrativo a irregularidade na expedição do documento de habilitação, a autoridade expedidora promove o seu cancelamento (art. 263, § 1º). Cancelamento é diferente de cassação: o cancelamento decorre de irregularidade na expedição do documento; a cassação é penalidade por infração.",
+          "dispositivo": "CTB, art. 263, § 1º"
+        },
+        {
+          "id": "a14-q21",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Decorridos quatro anos da cassação da CNH, o infrator poderá requerer sua reabilitação, submetendo-se a todos os exames necessários à habilitação.",
+          "gabarito": "E",
+          "comentario": "Errado. O item trocou “dois anos” por “quatro anos”; o correto é “dois anos”. Decorridos dois anos da cassação da CNH, o infrator pode requerer a reabilitação, submetendo-se a todos os exames necessários à habilitação, na forma estabelecida pelo CONTRAN (art. 263, § 2º). O prazo é de 2 anos, e a reabilitação exige todos os exames.",
+          "dispositivo": "CTB, art. 263, § 2º"
+        },
+        {
+          "id": "a14-q22",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "As penalidades de suspensão do direito de dirigir e de cassação do documento de habilitação serão aplicadas por decisão fundamentada da autoridade de trânsito competente, em processo administrativo, assegurado ao infrator amplo direito de defesa.",
+          "gabarito": "C",
+          "comentario": "Certo. A suspensão do direito de dirigir e a cassação do documento de habilitação são aplicadas por decisão fundamentada da autoridade de trânsito competente, em processo administrativo, assegurado ao infrator amplo direito de defesa (art. 265). São três exigências: decisão fundamentada, processo administrativo e amplo direito de defesa.",
+          "dispositivo": "CTB, art. 265"
+        },
+        {
+          "id": "a14-q23",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O policial rodoviário federal, na abordagem, aplica a penalidade de cassação da CNH ao condutor que dirige com o direito de dirigir suspenso.",
+          "gabarito": "E",
+          "comentario": "A cassação é penalidade aplicada em processo administrativo, por decisão fundamentada (art. 265). Na abordagem, o agente lavra o auto de infração do art. 162, II, e aplica as medidas administrativas (recolhimento do documento e retenção do veículo).",
+          "dispositivo": "CTB, arts. 162, II, 263, I, e 265"
+        },
+        {
+          "id": "a14-q62",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Determinado condutor foi condenado pelo crime de trânsito de omissão de socorro, mas não era reincidente. Assim, não terá a suspensão do direito de dirigir aplicada pelo juiz como pena do crime, mas poderá ter a cassação do documento de habilitação aplicada pela autoridade de trânsito.",
+          "gabarito": "C",
+          "comentario": "Passo a passo: o art. 304 pune a omissão de socorro com detenção ou multa, sem prever suspensão ou proibição de habilitar-se; e o art. 296 só manda aplicar a suspensão ao réu reincidente. Por isso o juiz não aplica a suspensão a quem não é reincidente. Já o art. 263, III, manda cassar o documento de habilitação de quem é condenado judicialmente por delito de trânsito, o que é feito pela autoridade de trânsito. O item descreve esse quadro. CERTO. Pegadinha da banca: misturar a pena do juiz com a penalidade administrativa.",
+          "dispositivo": "CTB, arts. 263, III, 296 e 304"
+        },
+        {
+          "id": "a14-p11",
+          "tipo": "me",
+          "fonte": {
+            "origem": "prova",
+            "texto": "CEB/DF 2010 · Funiversa",
+            "conferido": true
+          },
+          "enunciado": "O condutor que tiver sua Carteira Nacional de Habilitação (CNH) cassada:",
+          "opcoes": [
+            "poderá requerer sua reabilitação após decorrido o prazo de dois anos da cassação.",
+            "poderá requerer sua reabilitação após decorrido o prazo de cinco anos da cassação.",
+            "poderá requerer sua reabilitação após decorrido o prazo de um ano da cassação.",
+            "não poderá requerer sua reabilitação.",
+            "somente poderá, após três anos da cassação, habilitar-se a um novo processo, desde o início, com uma CNH nova."
+          ],
+          "gabarito": "A",
+          "comentario": "Passo a passo: o art. 263, § 2º, diz que, decorridos dois anos da cassação da CNH, o infrator poderá requerer a reabilitação, submetendo-se a todos os exames necessários à habilitação, na forma do CONTRAN. Resposta A. Um ano, três anos ou cinco anos não existem, e a cassação não é eterna. Macete: suspensão tem prazo curto; cassação, dois anos para voltar a pedir.",
+          "dispositivo": "CTB, art. 263, § 2º"
+        },
+        {
+          "id": "a14-p16",
+          "tipo": "me",
+          "fonte": {
+            "origem": "prova",
+            "texto": "Pref. de Salvador 2003 · Senasp",
+            "conferido": true
+          },
+          "enunciado": "As penalidades de suspensão do direito de dirigir e de cassação do documento de habilitação serão aplicadas da seguinte maneira:",
+          "opcoes": [
+            "por decisão fundamentada da autoridade de trânsito competente, em processo administrativo, assegurado ao infrator o direito de defesa.",
+            "por decisão fundamentada da autoridade de trânsito competente, em processo judicial, assegurado ao infrator o direito de defesa.",
+            "por decisão fundamentada da autoridade de trânsito competente, em processo administrativo, não assegurado ao infrator o direito de defesa.",
+            "por decisão fundamentada da autoridade de trânsito competente, sem processo.",
+            "somente mediante decisão judicial e mesmo assim só quando transitar em julgado a decisão."
+          ],
+          "gabarito": "A",
+          "comentario": "Passo a passo: o art. 265 manda aplicar a suspensão do direito de dirigir e a cassação do documento de habilitação por decisão fundamentada da autoridade de trânsito competente, em processo ADMINISTRATIVO, assegurado ao infrator amplo direito de defesa. Resposta A. A D está certa, mas incompleta: a A traz o processo administrativo e a defesa. Não é preciso processo judicial.",
+          "dispositivo": "CTB, art. 265"
+        }
+      ]
+    },
+    {
+      "id": "a14-b4",
+      "titulo": "O auto de infração e o julgamento de sua consistência (arts. 280, 281 e 281-A)",
+      "incidencia": "alta",
+      "lei": {
+        "artigo": "CTB, arts. 280, 281 e 281-A",
+        "texto": "Art. 280. Ocorrendo infração prevista na legislação de trânsito, lavrar-se-á auto de infração, do qual constará:\n\nI - tipificação da infração;\n\nII - local, data e hora do cometimento da infração;\n\nIII - caracteres da placa de identificação do veículo, sua marca e espécie, e outros elementos julgados necessários à sua identificação;\n\nIV - o prontuário do condutor, sempre que possível;\n\nV - identificação do órgão ou entidade e da autoridade ou agente autuador ou equipamento que comprovar a infração;\n\nVI - assinatura do infrator, sempre que possível, valendo esta como notificação do cometimento da infração.\n\n§ 2º A infração deverá ser comprovada por declaração da autoridade ou do agente da autoridade de trânsito, por aparelho eletrônico ou por equipamento audiovisual, reações químicas ou qualquer outro meio tecnologicamente disponível, previamente regulamentado pelo CONTRAN.\n\n§ 3º Não sendo possível a autuação em flagrante, o agente de trânsito relatará o fato à autoridade no próprio auto de infração, informando os dados a respeito do veículo, além dos constantes nos incisos I, II e III, para o procedimento previsto no artigo seguinte.\n\n§ 4º O agente da autoridade de trânsito competente para lavrar o auto de infração poderá ser servidor civil, estatutário ou celetista ou, ainda, policial militar designado pela autoridade de trânsito com jurisdição sobre a via no âmbito de sua competência.\n\n§ 6º Não há infração de circulação, parada ou estacionamento relativa aos veículos destinados a socorro de incêndio e salvamento, aos de polícia, aos de fiscalização e operação de trânsito e às ambulâncias, ainda que não identificados ostensivamente.\n\nArt. 281. A autoridade de trânsito, na esfera da competência estabelecida neste Código e dentro de sua circunscrição, julgará a consistência do auto de infração e aplicará a penalidade cabível.\n\n§ 1º O auto de infração será arquivado e seu registro julgado insubsistente:\n\nI - se considerado inconsistente ou irregular;\n\nII - se, no prazo máximo de trinta dias, não for expedida a notificação da autuação.\n\n§ 2º O prazo para expedição da notificação da autuação referente às penalidades de suspensão do direito de dirigir e de cassação do documento de habilitação será contado a partir da data da instauração do processo destinado à aplicação dessas penalidades.\n\nArt. 281-A. Na notificação de autuação e no auto de infração, quando valer como notificação de autuação, deverá constar o prazo para apresentação de defesa prévia, que não será inferior a 30 (trinta) dias, contado da data de expedição da notificação."
+      },
+      "explicacao": "Esse é **o bloco do “papel do policial”**. **Art. 280 (auto de infração):** **lavra-se quando ocorre infração**, **com seis elementos**: **(I) tipificação**; **(II) local, data e hora**; **(III) placa, marca, espécie e outros dados do veículo**; **(IV) prontuário do condutor, sempre que possível**; **(V) identificação do órgão e do agente (ou equipamento) autuador**; **(VI) assinatura do infrator, sempre que possível, que VALE COMO NOTIFICAÇÃO do cometimento da infração**. **É daí que vem a questão da PRF 2019:** **o condutor assinou o auto**, **que já traz o prazo para defesa**, **logo a notificação da autuação fica dispensada** (**art. 280, VI, e art. 281-A**). **§ 2º:** **a infração é comprovada por declaração do agente, aparelho eletrônico, equipamento audiovisual, reações químicas ou outro meio tecnologicamente disponível**, **previamente regulamentado pelo CONTRAN**. **§ 3º:** **sem autuação em flagrante, o agente relata o fato no próprio auto**. **§ 4º:** **o agente que lavra o auto pode ser servidor civil (estatutário ou celetista) ou policial militar designado**. **§ 6º:** **veículos de socorro, polícia, fiscalização e ambulâncias não cometem infração de circulação, parada ou estacionamento, mesmo sem identificação ostensiva**. **Art. 281 (julgamento):** **a autoridade julga a consistência do auto**; **o auto é ARQUIVADO e o registro julgado INSUBSISTENTE** se **(I) inconsistente ou irregular** ou se **(II) a notificação da autuação não for expedida em até 30 DIAS**. **A banca troca 30 por 90** (IAUPE 2008). **§ 2º:** **para suspensão e cassação, o prazo conta da instauração do processo**. **Art. 281-A:** **na notificação de autuação (e no auto que valer como tal) deve constar o prazo para DEFESA PRÉVIA, não inferior a 30 dias da expedição**.",
+      "resumo": [
+        "Auto de infração: tipificação; local, data e hora; dados do veículo; prontuário do condutor (sempre que possível); identificação do órgão e do agente ou equipamento; assinatura do infrator (sempre que possível), que vale como notificação.",
+        "Prova da infração: declaração do agente, aparelho eletrônico, equipamento audiovisual, reações químicas ou outro meio previamente regulamentado pelo CONTRAN.",
+        "Agente autuador: servidor civil (estatutário ou celetista) ou policial militar designado.",
+        "Veículos de socorro, polícia, fiscalização e ambulâncias: sem infração de circulação, parada ou estacionamento, ainda que sem identificação ostensiva.",
+        "Auto arquivado e registro insubsistente: inconsistente ou irregular; ou notificação da autuação não expedida em 30 dias.",
+        "Prazo para defesa prévia: não inferior a 30 dias, contado da expedição da notificação (ou do auto, quando valer como notificação)."
+      ],
+      "macete": "ASSINOU o auto? Já está NOTIFICADO (e o auto traz o prazo de defesa). Sem notificação em 30 DIAS: ARQUIVA. Defesa prévia: NO MÍNIMO 30 dias.",
+      "pegadinhas": [
+        "Dizer que o auto de infração é arquivado se a notificação não for expedida em 90 dias (são 30).",
+        "Dizer que, mesmo com a assinatura do infrator no auto, a notificação da autuação é sempre obrigatória.",
+        "Dizer que a assinatura do infrator é requisito absoluto do auto (é “sempre que possível”).",
+        "Dizer que só o policial civil ou o servidor estatutário podem lavrar o auto (também o celetista e o PM designado).",
+        "Dizer que o prazo de defesa prévia é de 15 dias (não é inferior a 30).",
+        "Dizer que a prova da infração exige sempre a presença do agente (também por aparelho, audiovisual e outros meios regulamentados)."
+      ],
+      "questoes": [
+        {
+          "id": "a14-p09",
+          "tipo": "me",
+          "fonte": {
+            "origem": "prova",
+            "texto": "PRF 2009 · Funrio",
+            "conferido": true
+          },
+          "enunciado": "Quando da ocorrência de infração prevista na legislação de trânsito, deverá ser lavrado auto de infração, devendo nele constar, obrigatoriamente, alguns dados. Exemplo de informação a ser fornecida quando possível (não obrigatória) é",
+          "opcoes": [
+            "a tipicação da infração.",
+            "a data e a hora da ocorrência.",
+            "os caracteres da placa do veículo.",
+            "o prontuário do condutor.",
+            "a identificação do agente autuador. Página: 15 CADERNO 1 Policial Rodoviário Federal"
+          ],
+          "gabarito": "D",
+          "comentario": "No auto de infração, são obrigatórios a tipificação, o local, a data e a hora, os caracteres da placa e a identificação do agente ou do equipamento autuador. O prontuário do condutor e a assinatura do infrator constam apenas \"sempre que possível\".",
+          "dispositivo": "CTB, art. 280"
+        },
+        {
+          "id": "a14-p10",
+          "tipo": "me",
+          "fonte": {
+            "origem": "prova",
+            "texto": "PRF 2009 · Funrio",
+            "conferido": true
+          },
+          "enunciado": "Marcos Vinicius, proprietário de veículo automotor, residente em Corumbá, recebeu guia de pagamento referente à infração cometida quando trafegava pela BR-101, entre as Cidades do Rio de Janeiro e Angra dos Reis, no dia 15 de julho de 2009, às 15h30min. A referida guia estabelecia o prazo de 15 dias para a efetivação do pagamento de multa no valor apontado, além da aplicação de 7 pontos, na forma como determina a Lei. Inconformado, recorreu Marcos Vinicius, sustentando não ter recebido notificação da autuação para apresentação de defesa prévia, sendo este apelo recusado. Em face dessa decisão administrativa, Marcos Vinicius ajuizou ação judicial, apresentando todos os documentos cabíveis, satisfazendo todos os pressupostos processuais. Dessa forma, com base na Orientação Jurisprudencial dominante, a decisão a ser proferida deverá ser",
+          "opcoes": [
+            "desfavorável, na medida em que, no processo administrativo, para imposição de multa de trânsito, não são necessárias as notificações da autuação e da aplicação da pena decorrente da infração.",
+            "favorável, na medida em que, no processo administrativo, para imposição de multa de trânsito, quando o infrator reside em outro Estado da Federação do local de ocorrência, é necessária a notificação da autuação decorrente da infração.",
+            "desfavorável, na medida em que, no processo fiscal para imposição de multa de trânsito, são somente necessárias as notificações da autuação e da aplicação da pena, decorrente da infração, quando estas implicarem em pontuação inferior a 5 pontos.",
+            "favorável, na medida em que, no processo administrativo, para imposição de multa de trânsito, são necessárias as notificações da autuação e da aplicação da pena decorrente da infração.",
+            "favorável, na medida em que, no processo fiscal para imposição de multa de trânsito, é necessária a notificação da autuação, através de servidor especialmente designado, de forma a atestar o seu recebimento."
+          ],
+          "gabarito": "D",
+          "comentario": "O STJ entende que, no processo administrativo para imposição de multa de trânsito, são necessárias as duas notificações: a da autuação (que abre a defesa prévia) e a da aplicação da penalidade (que abre o recurso). Sem a notificação da autuação, o apelo de Marcos Vinicius deveria ser acolhido.",
+          "dispositivo": "Súmula 312 do STJ; CTB, arts. 281 e 282"
+        },
+        {
+          "id": "a14-p05",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "prova",
+            "texto": "PRF 2019 · Cebraspe",
+            "conferido": true
+          },
+          "enunciado": "Ao abordar um veículo em rodovia federal, o policial rodoviário federal constatou que o condutor, que era o proprietário do veículo, dirigia sem utilizar o cinto de segurança. O policial lavrou o auto de infração, que continha a assinatura do condutor e especificava o prazo para apresentação da defesa da autuação. Nessa situação, fica a PRF dispensada de expedir a notificação da autuação ao proprietário do veículo.",
+          "gabarito": "C",
+          "comentario": "A assinatura do infrator no auto, sempre que possível, vale como notificação do cometimento da infração (art. 280, VI). E o auto, quando vale como notificação de autuação, deve conter o prazo para a defesa prévia (art. 281-A), o que ocorreu na situação.",
+          "dispositivo": "CTB, arts. 280, VI, e 281-A"
+        },
+        {
+          "id": "a14-p06",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "prova",
+            "texto": "Pref. de Camaragibe 2008 · IAUPE",
+            "conferido": true
+          },
+          "enunciado": "O auto de infração será arquivado, e seu registro, julgado insubsistente, se, no prazo máximo de noventa dias, não for expedida a notificação da autuação.",
+          "gabarito": "E",
+          "comentario": "Errado. O auto de infração é arquivado, e o registro julgado insubsistente, se no prazo máximo de trinta dias não for expedida a notificação da autuação (art. 281, § 1º, II). O item trocou 30 por 90 dias. O outro caso de arquivamento é o auto considerado inconsistente ou irregular (inciso I).",
+          "dispositivo": "CTB, art. 281, § 1º, II"
+        },
+        {
+          "id": "a14-q24",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O auto de infração conterá a tipificação da infração, o local, a data e a hora do cometimento, os dados do veículo, o prontuário do condutor, sempre que possível, a identificação do órgão e do agente autuador e a assinatura do infrator, sempre que possível.",
+          "gabarito": "C",
+          "comentario": "Certo. O auto de infração contém: tipificação da infração; local, data e hora; caracteres da placa, marca e espécie do veículo; prontuário do condutor, sempre que possível; identificação do órgão e do agente autuador ou do equipamento; e assinatura do infrator, sempre que possível, valendo como notificação do cometimento (art. 280, I a VI). Duas informações dependem do “sempre que possível”: o prontuário e a assinatura.",
+          "dispositivo": "CTB, art. 280"
+        },
+        {
+          "id": "a14-q25",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "A assinatura do infrator no auto de infração é requisito indispensável, não podendo o auto ser lavrado sem ela.",
+          "gabarito": "E",
+          "comentario": "O art. 280, VI, exige a assinatura “sempre que possível”, e ela vale como notificação do cometimento da infração.",
+          "dispositivo": "CTB, art. 280, VI"
+        },
+        {
+          "id": "a14-q26",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "A infração deverá ser comprovada por declaração da autoridade ou do agente da autoridade de trânsito, por aparelho eletrônico ou por equipamento audiovisual, reações químicas ou qualquer outro meio tecnologicamente disponível, previamente regulamentado pelo CONTRAN.",
+          "gabarito": "C",
+          "comentario": "Certo. A infração é comprovada por declaração da autoridade ou do agente da autoridade de trânsito, por aparelho eletrônico, por equipamento audiovisual, por reações químicas ou por qualquer outro meio tecnologicamente disponível, previamente regulamentado pelo CONTRAN (art. 280, § 2º). O meio de prova precisa estar previamente regulamentado pelo CONTRAN.",
+          "dispositivo": "CTB, art. 280, § 2º"
+        },
+        {
+          "id": "a14-q27",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O agente da autoridade de trânsito competente para lavrar o auto de infração poderá ser servidor civil, estatutário ou celetista ou, ainda, policial militar designado pela autoridade de trânsito com jurisdição sobre a via no âmbito de sua competência.",
+          "gabarito": "C",
+          "comentario": "Certo. O agente da autoridade de trânsito competente para lavrar o auto de infração pode ser servidor civil, estatutário ou celetista ou, ainda, policial militar designado pela autoridade de trânsito com jurisdição sobre a via no âmbito de sua competência (art. 280, § 4º). O policial rodoviário federal também é agente da autoridade de trânsito, nos termos do Anexo I.",
+          "dispositivo": "CTB, art. 280, § 4º"
+        },
+        {
+          "id": "a14-q28",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Não há infração de circulação, parada ou estacionamento relativa aos veículos destinados a socorro de incêndio e salvamento, aos de polícia, aos de fiscalização e operação de trânsito e às ambulâncias, ainda que não identificados ostensivamente.",
+          "gabarito": "C",
+          "comentario": "Certo. Não há infração de circulação, parada ou estacionamento relativa aos veículos destinados a socorro de incêndio e salvamento, aos de polícia, aos de fiscalização e operação de trânsito e às ambulâncias, ainda que não identificados ostensivamente (art. 280, § 6º). Atenção ao alcance: a regra é para circulação, parada e estacionamento.",
+          "dispositivo": "CTB, art. 280, § 6º"
+        },
+        {
+          "id": "a14-q29",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "A autoridade de trânsito julgará a consistência do auto de infração e o arquivará, julgando insubsistente o registro, se for considerado inconsistente ou irregular.",
+          "gabarito": "C",
+          "comentario": "Certo. A autoridade de trânsito julga a consistência do auto de infração e aplica a penalidade cabível (art. 281, caput); se o auto é considerado inconsistente ou irregular, ele é arquivado e o registro é julgado insubsistente (§ 1º, I). O outro motivo de arquivamento é a falta de notificação da autuação em 30 dias (inciso II).",
+          "dispositivo": "CTB, art. 281, § 1º, I"
+        },
+        {
+          "id": "a14-q30",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Na notificação de autuação e no auto de infração, quando valer como notificação de autuação, deverá constar o prazo para apresentação de defesa prévia, que não será inferior a 90 dias, contado da data de expedição da notificação.",
+          "gabarito": "E",
+          "comentario": "Errado. O item trocou “30 dias” por “90 dias”; o correto é “30 dias”. Na notificação de autuação (e no auto de infração, quando valer como notificação) deve constar o prazo para apresentação de defesa prévia, que não será inferior a 30 dias, contado da data de expedição da notificação (art. 281-A). O prazo mínimo é de 30 dias, contados da expedição.",
+          "dispositivo": "CTB, art. 281-A"
+        },
+        {
+          "id": "a14-q31",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O prazo para apresentação da defesa prévia na notificação de autuação é de 15 dias.",
+          "gabarito": "E",
+          "comentario": "Errado. O prazo da defesa prévia não será inferior a 30 dias (art. 281-A), e não de 15 dias. O item reduziu o prazo.",
+          "dispositivo": "CTB, art. 281-A"
+        },
+        {
+          "id": "a14-p12",
+          "tipo": "me",
+          "fonte": {
+            "origem": "prova",
+            "texto": "Pref. de Jaboatão dos Guararapes 2003 · IAUPE",
+            "conferido": true
+          },
+          "enunciado": "O agente da autoridade de trânsito, competente para lavrar o auto de infração, NÃO poderá ser:",
+          "opcoes": [
+            "servidor civil.",
+            "servidor estatutário.",
+            "servidor inativo.",
+            "servidor celetista.",
+            "policial militar."
+          ],
+          "gabarito": "C",
+          "comentario": "Passo a passo: o art. 280, § 4º, diz que o agente da autoridade de trânsito competente para lavrar o auto de infração poderá ser servidor civil, estatutário ou celetista ou, ainda, policial militar designado pela autoridade de trânsito com jurisdição sobre a via. Servidor inativo (aposentado) não está na lista. Resposta C.",
+          "dispositivo": "CTB, art. 280, § 4º"
+        },
+        {
+          "id": "a14-p13",
+          "tipo": "me",
+          "fonte": {
+            "origem": "prova",
+            "texto": "TRT 2 2004 · FCC",
+            "conferido": true
+          },
+          "enunciado": "O prazo para expedição, pelo órgão de trânsito, da notificação da autuação por infração de trânsito é de:",
+          "opcoes": [
+            "15 dias.",
+            "20 dias.",
+            "30 dias.",
+            "40 dias.",
+            "60 dias."
+          ],
+          "gabarito": "C",
+          "comentario": "Passo a passo: o art. 281 manda arquivar o auto de infração e julgar insubsistente o registro se, no prazo máximo de 30 dias, não for expedida a notificação da autuação. Resposta C. Atenção para não confundir com os prazos da notificação da PENALIDADE (art. 282), que são outros.",
+          "dispositivo": "CTB, art. 281, § 1º, II"
+        }
+      ]
+    },
+    {
+      "id": "a14-b5",
+      "titulo": "Notificação da penalidade, prazos de 180 e 360 dias e notificação eletrônica (arts. 282 e 282-A)",
+      "incidencia": "alta",
+      "lei": {
+        "artigo": "CTB, arts. 282 e 282-A",
+        "texto": "Art. 282. Caso a defesa prévia seja indeferida ou não seja apresentada no prazo estabelecido, será aplicada a penalidade e expedida notificação ao proprietário do veículo ou ao infrator, por remessa postal ou por qualquer outro meio tecnológico hábil que assegure a ciência da imposição da penalidade.\n\n§ 1º A notificação devolvida por desatualização do endereço do proprietário do veículo ou por recusa em recebê-la será considerada válida para todos os efeitos.\n\n§ 2º A notificação a pessoal de missões diplomáticas, de repartições consulares de carreira e de representações de organismos internacionais e de seus integrantes será remetida ao Ministério das Relações Exteriores para as providências cabíveis e cobrança dos valores, no caso de multa.\n\n§ 3º Sempre que a penalidade de multa for imposta a condutor, à exceção daquela de que trata o § 1º do art. 259, a notificação será encaminhada ao proprietário do veículo, responsável pelo seu pagamento.\n\n§ 4º Da notificação deverá constar a data do término do prazo para apresentação de recurso pelo responsável pela infração, que não será inferior a trinta dias contados da data da notificação da penalidade.\n\n§ 5º No caso de penalidade de multa, a data estabelecida no parágrafo anterior será a data para o recolhimento de seu valor.\n\n§ 6º O prazo para expedição das notificações das penalidades previstas no art. 256 deste Código é de 180 (cento e oitenta) dias ou, se houver interposição de defesa prévia, de 360 (trezentos e sessenta) dias, contado:\n\nI - no caso das penalidades previstas nos incisos I e II do caput do art. 256 deste Código, da data do cometimento da infração;\n\nII - no caso das demais penalidades previstas no art. 256 deste Código, da conclusão do processo administrativo da penalidade que lhe der causa.\n\n§ 6º-A. Para fins de aplicação do inciso I do § 6º deste artigo, no caso das autuações que não sejam em flagrante, o prazo será contado da data do conhecimento da infração pelo órgão de trânsito responsável pela aplicação da penalidade, na forma definida pelo Contran.\n\n§ 7º O descumprimento dos prazos previstos no § 6º deste artigo implicará a decadência do direito de aplicar a respectiva penalidade.\n\nArt. 282-A. O órgão do Sistema Nacional de Trânsito responsável pela autuação deverá oferecer ao proprietário do veículo ou ao condutor autuado a opção de notificação por meio eletrônico, na forma definida pelo Contran.\n\n§ 1º O proprietário e o condutor autuado deverão manter seu cadastro atualizado no órgão executivo de trânsito do Estado ou do Distrito Federal.\n\n§ 2º Na hipótese de notificação prevista no caput deste artigo, o proprietário ou o condutor autuado será considerado notificado 30 (trinta) dias após a inclusão da informação no sistema eletrônico e do envio da respectiva mensagem.\n\n§ 3º O sistema previsto no caput será certificado digitalmente, atendidos os requisitos de autenticidade, integridade, validade jurídica e interoperabilidade da Infraestrutura de Chaves Públicas Brasileira (ICP-Brasil).\n\n§ 4º A coordenação do sistema de que trata o caput deste artigo é de responsabilidade do órgão máximo executivo de trânsito da União."
+      },
+      "explicacao": "Esse bloco é **a “linha do tempo” do processo**, e **foi bastante alterado pela Lei 14.071/2020** (confira o texto atual). **A sequência:** **(1) autuação** (**art. 280**); **(2) notificação da autuação**, com **prazo de defesa prévia ≥ 30 dias** (**art. 281-A**); **(3) julgamento**: **se a defesa prévia é indeferida ou não é apresentada, aplica-se a penalidade e expede-se a NOTIFICAÇÃO DA PENALIDADE** ao proprietário ou ao infrator, **por correio ou outro meio tecnológico hábil** (**art. 282**). **Detalhes de prova:** **notificação devolvida por endereço desatualizado ou recusa → VÁLIDA** (§ 1º); **missões diplomáticas, consulados e organismos internacionais: notificação via Ministério das Relações Exteriores** (§ 2º); **multa imposta a condutor: a notificação vai para o PROPRIETÁRIO, responsável pelo pagamento** (§ 3º); **na notificação consta a data final do prazo de RECURSO, de NO MÍNIMO 30 dias da notificação da penalidade** (§ 4º), **que, na multa, é também a data de recolhimento** (§ 5º). **PRAZOS DE EXPEDIÇÃO (§§ 6º e 7º):** **180 DIAS** (**ou 360 DIAS, se houve defesa prévia**) **para notificar as penalidades do art. 256**: **para advertência e multa**, **conta-se da data do cometimento da infração**; **para as demais** (**suspensão, cassação, reciclagem**), **da conclusão do processo administrativo**. **Nas autuações não em flagrante**, **conta da data do conhecimento da infração pelo órgão** (§ 6º-A). **Perdeu o prazo → DECADÊNCIA do direito de aplicar a penalidade** (§ 7º). **Notificação ELETRÔNICA (art. 282-A):** **o órgão deve oferecer a opção**; **quem adere mantém o cadastro atualizado**; **é considerado NOTIFICADO 30 dias após a inclusão no sistema e o envio da mensagem**; **o sistema tem certificação digital (ICP-Brasil)**; **a coordenação é do órgão máximo executivo de trânsito da União**.",
+      "resumo": [
+        "Defesa prévia indeferida ou não apresentada: aplica-se a penalidade e expede-se a notificação da penalidade (correio ou meio tecnológico hábil).",
+        "Notificação devolvida por endereço desatualizado ou recusa: considerada válida.",
+        "Missões diplomáticas, consulados e organismos internacionais: notificação remetida ao Ministério das Relações Exteriores.",
+        "Multa imposta a condutor: notificação ao proprietário, responsável pelo pagamento.",
+        "Prazo de recurso na notificação da penalidade: não inferior a 30 dias; na multa, é também a data de recolhimento.",
+        "Prazo para expedir as notificações das penalidades: 180 dias (360 se houve defesa prévia); advertência e multa contam do cometimento; as demais, da conclusão do processo.",
+        "Descumprir o prazo: decadência do direito de aplicar a penalidade.",
+        "Notificação eletrônica: considera-se notificado 30 dias após a inclusão no sistema e o envio da mensagem; coordenação pela União."
+      ],
+      "macete": "DEFESA PRÉVIA (30 dias) → PENALIDADE → NOTIFICAÇÃO DA PENALIDADE → RECURSO (30 dias). Notificar em 180 dias (360 com defesa); perdeu, DECAI. Eletrônica: notificado em 30 DIAS.",
+      "pegadinhas": [
+        "Dizer que o prazo mínimo para recurso é de 15 ou 20 dias (é não inferior a 30 dias).",
+        "Dizer que a notificação devolvida por endereço desatualizado é inválida (é válida).",
+        "Dizer que a notificação de multa imposta ao condutor vai sempre ao condutor (vai ao proprietário, responsável pelo pagamento).",
+        "Dizer que o prazo de 180 dias vale para a suspensão e a cassação contado do cometimento da infração (para elas conta da conclusão do processo).",
+        "Dizer que o descumprimento do prazo de notificação gera apenas multa ao órgão (gera decadência).",
+        "Dizer que o notificado eletronicamente se considera notificado na hora em que a mensagem é enviada (30 dias após a inclusão e o envio)."
+      ],
+      "questoes": [
+        {
+          "id": "a14-p07",
+          "tipo": "me",
+          "fonte": {
+            "origem": "prova",
+            "texto": "Motorista · Terracap/DF 2010 · Funiversa",
+            "conferido": true
+          },
+          "enunciado": "Da notificação da penalidade, constará prazo para apresentação de recurso, que será de, no mínimo:",
+          "opcoes": [
+            "5 dias.",
+            "10 dias.",
+            "15 dias.",
+            "30 dias.",
+            "60 dias."
+          ],
+          "gabarito": "D",
+          "comentario": "Art. 282, § 4º: o prazo para recurso não será inferior a trinta dias, contados da data da notificação da penalidade.",
+          "dispositivo": "CTB, art. 282, § 4º"
+        },
+        {
+          "id": "a14-q32",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Caso a defesa prévia seja indeferida ou não seja apresentada no prazo estabelecido, será aplicada a penalidade e expedida notificação ao proprietário do veículo ou ao infrator, por remessa postal ou por qualquer outro meio tecnológico hábil que assegure a ciência da imposição da penalidade.",
+          "gabarito": "C",
+          "comentario": "Certo. Se a defesa prévia é indeferida ou não é apresentada no prazo, a penalidade é aplicada e é expedida a notificação ao proprietário ou ao infrator, por remessa postal ou outro meio tecnológico hábil que assegure a ciência da imposição da penalidade (art. 282, caput). É a notificação da penalidade, que vem depois da notificação da autuação.",
+          "dispositivo": "CTB, art. 282"
+        },
+        {
+          "id": "a14-q33",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "A notificação devolvida por desatualização do endereço do proprietário do veículo ou por recusa em recebê-la será considerada válida para todos os efeitos.",
+          "gabarito": "C",
+          "comentario": "Certo. A notificação devolvida por desatualização do endereço do proprietário do veículo ou por recusa em recebê-la é considerada válida para todos os efeitos (art. 282, § 1º). Na remoção do veículo, o art. 271, § 7º tem a mesma regra.",
+          "dispositivo": "CTB, art. 282, § 1º"
+        },
+        {
+          "id": "a14-q34",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "A notificação a pessoal de missões diplomáticas, de repartições consulares de carreira e de representações de organismos internacionais e de seus integrantes será remetida ao Ministério das Relações Exteriores para as providências cabíveis e cobrança dos valores, no caso de multa.",
+          "gabarito": "C",
+          "comentario": "Certo. A notificação ao pessoal de missões diplomáticas, repartições consulares de carreira e representações de organismos internacionais, e a seus integrantes, é remetida ao Ministério das Relações Exteriores para as providências cabíveis e cobrança dos valores, no caso de multa (art. 282, § 2º). Quem recebe é o Ministério das Relações Exteriores.",
+          "dispositivo": "CTB, art. 282, § 2º"
+        },
+        {
+          "id": "a14-q35",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Sempre que a penalidade de multa for imposta a condutor, a notificação, como regra, será encaminhada ao proprietário do veículo, responsável pelo seu pagamento.",
+          "gabarito": "C",
+          "comentario": "Art. 282, § 3º, que ressalva apenas a hipótese a que se refere o § 1º do art. 259.",
+          "dispositivo": "CTB, art. 282, § 3º"
+        },
+        {
+          "id": "a14-q36",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O prazo para expedição das notificações das penalidades do art. 256 é de 90 dias ou, se houver interposição de defesa prévia, de 360 dias, contado, para as penalidades de advertência e multa, da data do cometimento da infração.",
+          "gabarito": "E",
+          "comentario": "Errado. O item trocou “180 dias” por “90 dias”; o correto é “180 dias”. O prazo para expedir as notificações das penalidades do art. 256 é de 180 dias ou, havendo defesa prévia, de 360 dias; para advertência e multa, conta-se da data do cometimento da infração (art. 282, § 6º, I). Para as demais penalidades (como suspensão e cassação), conta-se da conclusão do processo administrativo (inciso II). Se a autuação não for em flagrante, o prazo conta do conhecimento da infração pelo órgão (§ 6º-A).",
+          "dispositivo": "CTB, art. 282, § 6º, I"
+        },
+        {
+          "id": "a14-q37",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Para as penalidades de suspensão do direito de dirigir e de cassação, o prazo de expedição da notificação é contado da data do cometimento da infração.",
+          "gabarito": "E",
+          "comentario": "Para as demais penalidades do art. 256 (como suspensão e cassação), o prazo é contado da conclusão do processo administrativo da penalidade que lhe der causa (art. 282, § 6º, II).",
+          "dispositivo": "CTB, art. 282, § 6º, II"
+        },
+        {
+          "id": "a14-q38",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O descumprimento dos prazos de expedição das notificações das penalidades implicará a decadência do direito de aplicar a respectiva penalidade.",
+          "gabarito": "C",
+          "comentario": "Certo. O descumprimento dos prazos de expedição das notificações das penalidades implica a decadência do direito de aplicar a respectiva penalidade (art. 282, § 7º). Os prazos são os do § 6º: 180 dias ou, havendo defesa prévia, 360 dias.",
+          "dispositivo": "CTB, art. 282, § 7º"
+        },
+        {
+          "id": "a14-q39",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Na notificação eletrônica, o proprietário ou o condutor autuado será considerado notificado 40 dias após a inclusão da informação no sistema eletrônico e do envio da respectiva mensagem.",
+          "gabarito": "E",
+          "comentario": "Errado. O item trocou “30 dias” por “40 dias”; o correto é “30 dias”. Na notificação por meio eletrônico, o proprietário ou o condutor autuado é considerado notificado 30 dias após a inclusão da informação no sistema eletrônico e do envio da respectiva mensagem (art. 282-A, § 2º). Para isso, o proprietário e o condutor devem manter o cadastro atualizado no órgão executivo de trânsito do Estado ou do DF (§ 1º). A coordenação do sistema é do órgão máximo executivo de trânsito da União (§ 4º).",
+          "dispositivo": "CTB, art. 282-A, § 2º"
+        },
+        {
+          "id": "a14-q40",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "A coordenação do sistema de notificação eletrônica é de responsabilidade do órgão executivo de trânsito do Estado onde ocorreu a infração.",
+          "gabarito": "E",
+          "comentario": "A coordenação é do órgão máximo executivo de trânsito da União (art. 282-A, § 4º).",
+          "dispositivo": "CTB, art. 282-A, § 4º"
+        },
+        {
+          "id": "a14-q63",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Caso a defesa prévia seja indeferida ou não seja apresentada no prazo estabelecido, será aplicada a penalidade e expedida a notificação ao proprietário do veículo ou ao infrator no prazo máximo de 360 dias, contado da data do cometimento da infração.",
+          "gabarito": "E",
+          "comentario": "Passo a passo: o prazo do art. 282 para a notificação da penalidade é de 180 dias contados da infração, e só sobe para 360 dias se o infrator apresentou defesa prévia em tempo hábil (§ 6º). Quando a defesa não é apresentada no prazo, vale o prazo de 180 dias. O item aplica 360 dias a esse caso. ERRADO. O descumprimento dos prazos gera decadência do direito de aplicar a penalidade (§ 7º).",
+          "dispositivo": "CTB, art. 282, § 6º"
+        },
+        {
+          "id": "a14-p15",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "prova",
+            "texto": "DETRAN/DF 2003 · Cespe",
+            "conferido": true
+          },
+          "enunciado": "Aplicada uma penalidade pela autoridade de trânsito competente, o infrator deve ser notificado da aplicação. Se a notificação não for recebida pelo infrator em decorrência da desatualização do endereço do proprietário do veículo perante o órgão executivo de trânsito, ainda assim a notificação será considerada válida para todos os efeitos.",
+          "gabarito": "C",
+          "comentario": "Passo a passo: o art. 282, § 1º, diz que a notificação devolvida por desatualização do endereço do proprietário do veículo será considerada válida para todos os efeitos. Por isso o proprietário deve manter o endereço atualizado (art. 123, § 2º). CERTO.",
+          "dispositivo": "CTB, art. 282, § 1º"
+        }
+      ]
+    },
+    {
+      "id": "a14-b6",
+      "titulo": "Pagar a multa: desconto de 20% e de 40%, juros e a regra de não restringir (art. 284)",
+      "incidencia": "alta",
+      "lei": {
+        "artigo": "CTB, art. 284",
+        "texto": "Art. 284. O pagamento da multa poderá ser efetuado até a data do vencimento expressa na notificação, por oitenta por cento do seu valor.\n\n§ 1º Caso o infrator declare pelo sistema de notificação eletrônica de que trata o art. 282-A deste Código a opção por não apresentar defesa prévia nem recurso, reconhecendo o cometimento da infração, o pagamento da multa poderá ser efetuado por 60% (sessenta por cento) do seu valor, em qualquer fase do processo, até o vencimento do prazo de pagamento da multa, desde que a adesão ao sistema seja realizada antes do correspondente envio da notificação da autuação.\n\n§ 2º O recolhimento do valor da multa não implica renúncia ao questionamento administrativo, que pode ser realizado a qualquer momento, respeitado o disposto no § 1º.\n\n§ 3º Não incidirá cobrança moratória e não poderá ser aplicada qualquer restrição, inclusive para fins de licenciamento e transferência, enquanto não for encerrada a instância administrativa de julgamento de infrações e penalidades.\n\n§ 4º Encerrada a instância administrativa de julgamento de infrações e penalidades, a multa não paga até o vencimento será acrescida de juros de mora equivalentes à taxa referencial do Sistema Especial de Liquidação e de Custódia (Selic) para títulos federais acumulada mensalmente, calculados a partir do mês subsequente ao da consolidação até o mês anterior ao do pagamento, e de 1% (um por cento) relativamente ao mês em que o pagamento estiver sendo efetuado.\n\n§ 5º O sistema de notificação eletrônica de que trata o art. 282-A deste Código deve disponibilizar, na mesma plataforma, campo destinado à apresentação de defesa prévia e de recurso, quando o infrator não reconhecer o cometimento da infração, na forma regulamentada pelo Contran.\n\n§ 6º O desconto previsto no § 1º deste artigo será concedido ainda que o órgão responsável pela aplicação da penalidade de multa não tiver aderido ao sistema de notificação eletrônica de que trata o art. 282-A deste Código, desde que o infrator tenha cumprido os requisitos nele descritos."
+      },
+      "explicacao": "O **art. 284 é o “bolso”** do capítulo, e **foi o que mais mudou**. **Regra geral (caput):** **pagar até a data de vencimento da notificação dá desconto: paga-se 80% do valor (desconto de 20%)**. **Novidade (§ 1º):** **quem declara, pelo sistema de notificação eletrônica, a opção por NÃO apresentar defesa prévia nem recurso, reconhecendo a infração, paga 60% (desconto de 40%)**, **em qualquer fase do processo, até o vencimento do prazo de pagamento**, **desde que a adesão ao sistema ocorra ANTES do envio da notificação da autuação**; **vale mesmo se o órgão autuador não tiver aderido ao sistema** (§ 6º). **§ 2º:** **pagar a multa NÃO é renunciar ao questionamento administrativo**: **pode-se pagar com desconto e depois recorrer** (**respeitado o § 1º**: **no desconto de 60%, a pessoa já abriu mão de defesa e recurso**). **§ 3º (proteção do condutor):** **enquanto não for encerrada a instância administrativa, NÃO incide cobrança moratória, e NENHUMA restrição pode ser aplicada**, **inclusive para licenciamento e transferência**. **§ 4º:** **encerrada a instância, a multa não paga até o vencimento recebe juros de mora: Selic acumulada e 1% no mês do pagamento**. **§ 5º:** **o sistema eletrônico deve ter campo, na mesma plataforma, para defesa prévia e recurso**, para quem não reconhece a infração. **Conta rápida (Aula 13):** **multa grave R$ 195,23 → a 80%, R$ 156,18**; **a 60%, R$ 117,14** (arredondando centavos). **A Funiversa 2010 perguntou o desconto: 20%.**",
+      "resumo": [
+        "Pagamento até o vencimento da notificação: 80% do valor (desconto de 20%).",
+        "Opção pelo sistema eletrônico de não apresentar defesa prévia nem recurso, reconhecendo a infração: 60% do valor, desde que a adesão seja anterior ao envio da notificação da autuação.",
+        "O desconto de 60% vale mesmo que o órgão autuador não tenha aderido ao sistema eletrônico, se cumpridos os requisitos.",
+        "Pagar a multa não implica renúncia ao questionamento administrativo (respeitado o § 1º).",
+        "Enquanto a instância administrativa não for encerrada: sem cobrança moratória e sem restrição (licenciamento e transferência).",
+        "Encerrada a instância: multa não paga até o vencimento recebe juros (Selic mais 1% no mês do pagamento).",
+        "O sistema eletrônico deve ter campo para defesa prévia e recurso."
+      ],
+      "macete": "ATÉ O VENCIMENTO: paga 80% (desconto 20%). Reconheceu e abriu mão de defesa/recurso pelo SISTEMA: 60% (desconto 40%). Pagou, pode recorrer (exceto no 60%). Instância aberta: SEM juros e SEM restrição.",
+      "pegadinhas": [
+        "Dizer que o desconto do pagamento até o vencimento é de 40% (a regra geral é 20%; o de 40% exige a opção pelo sistema eletrônico).",
+        "Dizer que pagar a multa implica renúncia ao recurso (não implica, salvo a opção do § 1º).",
+        "Dizer que o desconto de 60% exige que o órgão autuador tenha aderido ao sistema (vale mesmo sem a adesão do órgão).",
+        "Dizer que, na pendência de recurso, o veículo pode ser impedido de licenciar por causa da multa (§ 3º: sem restrição enquanto a instância não se encerra).",
+        "Dizer que os juros de mora incidem desde a autuação (só após encerrada a instância administrativa).",
+        "Dizer que a adesão ao sistema eletrônico pode ser feita depois do envio da notificação da autuação (precisa ser antes)."
+      ],
+      "questoes": [
+        {
+          "id": "a14-p08",
+          "tipo": "me",
+          "fonte": {
+            "origem": "prova",
+            "texto": "Motorista · Terracap/DF 2010 · Funiversa",
+            "conferido": true
+          },
+          "enunciado": "Se a multa de trânsito for paga até o dia de seu vencimento, expresso na notificação, haverá um desconto sobre o seu valor no total de:",
+          "opcoes": [
+            "5%.",
+            "10%.",
+            "15%.",
+            "20%.",
+            "50%."
+          ],
+          "gabarito": "D",
+          "comentario": "Art. 284, caput: o pagamento até o vencimento expresso na notificação é feito por 80% do valor, ou seja, desconto de 20%.",
+          "dispositivo": "CTB, art. 284, caput"
+        },
+        {
+          "id": "a14-q41",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O pagamento da multa poderá ser efetuado até a data do vencimento expressa na notificação, por oitenta por cento do seu valor.",
+          "gabarito": "C",
+          "comentario": "Certo. O pagamento da multa pode ser feito até a data do vencimento expressa na notificação por 80% do valor (art. 284, caput). É o desconto de 20%. O § 1º traz outro, de 40%, para quem opta pela notificação eletrônica sem defesa nem recurso: pagamento por 60% do valor.",
+          "dispositivo": "CTB, art. 284"
+        },
+        {
+          "id": "a14-q42",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O infrator que declara, pelo sistema de notificação eletrônica, a opção por não apresentar defesa prévia nem recurso, reconhecendo a infração, pode pagar a multa por 70% do seu valor, desde que a adesão ao sistema seja realizada antes do envio da notificação da autuação.",
+          "gabarito": "E",
+          "comentario": "Errado. O item trocou “60%” por “70%”; o correto é “60%”. O infrator que declara, pelo sistema de notificação eletrônica, a opção por não apresentar defesa prévia nem recurso, reconhecendo a infração, pode pagar a multa por 60% do valor, em qualquer fase do processo, até o vencimento do prazo de pagamento, desde que a adesão ao sistema seja feita antes do envio da notificação da autuação (art. 284, § 1º). O desconto é de 40%; o do caput é de 20%. Ele vale mesmo se o órgão autuador não aderiu ao sistema eletrônico, desde que cumpridos os requisitos (§ 6º).",
+          "dispositivo": "CTB, art. 284, § 1º"
+        },
+        {
+          "id": "a14-q43",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O recolhimento do valor da multa implica renúncia ao questionamento administrativo em qualquer hipótese.",
+          "gabarito": "E",
+          "comentario": "O § 2º diz que o recolhimento não implica renúncia ao questionamento administrativo, respeitado o disposto no § 1º (a opção pelo desconto de 60% já afasta defesa e recurso).",
+          "dispositivo": "CTB, art. 284, § 2º"
+        },
+        {
+          "id": "a14-q44",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Enquanto não for encerrada a instância administrativa de julgamento de infrações e penalidades, não incidirá cobrança moratória e não poderá ser aplicada qualquer restrição, inclusive para fins de licenciamento e transferência.",
+          "gabarito": "C",
+          "comentario": "Certo. Enquanto não for encerrada a instância administrativa de julgamento, não incide cobrança moratória e não pode ser aplicada qualquer restrição, inclusive para fins de licenciamento e transferência (art. 284, § 3º). Só depois de encerrada a instância administrativa, a multa não paga até o vencimento recebe juros (§ 4º).",
+          "dispositivo": "CTB, art. 284, § 3º"
+        },
+        {
+          "id": "a14-q45",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Encerrada a instância administrativa, a multa não paga até o vencimento será acrescida de juros de mora equivalentes à taxa Selic acumulada mensalmente e de 6% relativamente ao mês em que o pagamento estiver sendo efetuado.",
+          "gabarito": "E",
+          "comentario": "Errado. O item trocou “1%” por “6%”; o correto é “1%”. Encerrada a instância administrativa, a multa não paga até o vencimento é acrescida de juros de mora equivalentes à taxa Selic acumulada mensalmente, calculados do mês seguinte ao da consolidação até o mês anterior ao do pagamento, e de 1% relativamente ao mês em que o pagamento é feito (art. 284, § 4º). Os juros são a Selic mais 1% no mês do pagamento, e só depois de encerrada a instância administrativa.",
+          "dispositivo": "CTB, art. 284, § 4º"
+        },
+        {
+          "id": "a14-q46",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O desconto de 60% previsto no § 1º do art. 284 só é concedido se o órgão responsável pela aplicação da multa tiver aderido ao sistema de notificação eletrônica.",
+          "gabarito": "E",
+          "comentario": "O § 6º diz que o desconto será concedido ainda que o órgão não tenha aderido ao sistema, desde que o infrator tenha cumprido os requisitos.",
+          "dispositivo": "CTB, art. 284, § 6º"
+        },
+        {
+          "id": "a14-q47",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O sistema de notificação eletrônica deve disponibilizar, na mesma plataforma, campo destinado à apresentação de defesa prévia e de recurso, quando o infrator não reconhecer o cometimento da infração.",
+          "gabarito": "C",
+          "comentario": "Certo. O sistema de notificação eletrônica deve disponibilizar, na mesma plataforma, campo para apresentação de defesa prévia e de recurso, quando o infrator não reconhecer o cometimento da infração (art. 284, § 5º). Quem reconhece a infração e opta por não recorrer tem o desconto de 40%; quem não reconhece usa o campo de defesa e recurso.",
+          "dispositivo": "CTB, art. 284, § 5º"
+        }
+      ]
+    },
+    {
+      "id": "a14-b7",
+      "titulo": "Recursos: JARI, CETRAN, prazos e o encerramento da instância (arts. 285 a 290-A)",
+      "incidencia": "alta",
+      "lei": {
+        "artigo": "CTB, arts. 285 a 290-A",
+        "texto": "Art. 285. O recurso contra a penalidade imposta nos termos do art. 282 deste Código será interposto perante a autoridade que imputou a penalidade e terá efeito suspensivo.\n\n§ 1º O recurso intempestivo ou interposto por parte ilegítima não terá efeito suspensivo.\n\n§ 2º Recebido o recurso tempestivo, a autoridade o remeterá à Jari, no prazo de 10 (dez) dias, contado da data de sua interposição.\n\n§ 4º Na apresentação de defesa ou recurso, em qualquer fase do processo, para efeitos de admissibilidade, não serão exigidos documentos ou cópia de documentos emitidos pelo órgão responsável pela autuação.\n\n§ 5º O recurso intempestivo será arquivado.\n\n§ 6º O recurso de que trata o caput deste artigo deverá ser julgado no prazo de 24 (vinte e quatro) meses, contado do recebimento do recurso pelo órgão julgador.\n\nArt. 286. O recurso contra a imposição de multa poderá ser interposto no prazo legal, sem o recolhimento do seu valor.\n\n§ 1º No caso de não provimento do recurso, aplicar-se-á o estabelecido no parágrafo único do art. 284.\n\n§ 2º Se o infrator recolher o valor da multa e apresentar recurso, se julgada improcedente a penalidade, ser-lhe-á devolvida a importância paga, atualizada em UFIR ou por índice legal de correção dos débitos fiscais.\n\nArt. 287. Se a infração for cometida em localidade diversa daquela do licenciamento do veículo, o recurso poderá ser apresentado junto ao órgão ou entidade de trânsito da residência ou domicílio do infrator.\n\nParágrafo único. A autoridade de trânsito que receber o recurso deverá remetê-lo, de pronto, à autoridade que impôs a penalidade acompanhado das cópias dos prontuários necessários ao julgamento.\n\nArt. 288. Das decisões da JARI cabe recurso a ser interposto, na forma do artigo seguinte, no prazo de trinta dias contado da publicação ou da notificação da decisão.\n\n§ 1º O recurso será interposto, da decisão do não provimento, pelo responsável pela infração, e da decisão de provimento, pela autoridade que impôs a penalidade.\n\nArt. 289. O recurso de que trata o art. 288 deste Código deverá ser julgado no prazo de 24 (vinte e quatro) meses, contado do recebimento do recurso pelo órgão julgador:\n\nI - tratando-se de penalidade imposta por órgão ou entidade da União, por colegiado especial integrado pelo Coordenador-Geral da Jari, pelo Presidente da Junta que apreciou o recurso e por mais um Presidente de Junta;\n\nII - tratando-se de penalidade imposta por órgão ou entidade de trânsito estadual, municipal ou do Distrito Federal, pelos CETRAN E CONTRANDIFE, respectivamente.\n\nParágrafo único. No caso do inciso I do caput deste artigo:\n\nI - quando houver apenas 1 (uma) Jari, o recurso será julgado por seus membros;\n\nII - quando necessário, novos colegiados especiais poderão ser formados, compostos pelo Presidente da Junta que apreciou o recurso e por mais 2 (dois) Presidentes de Junta, na forma estabelecida pelo Contran.\n\nArt. 289-A. O não julgamento dos recursos nos prazos previstos no § 6º do art. 285 e no caput do art. 289 deste Código ensejará a prescrição da pretensão punitiva.\n\nArt. 290. Implicam encerramento da instância administrativa de julgamento de infrações e penalidades:\n\nI - o julgamento do recurso de que tratam os arts. 288 e 289;\n\nII - a não interposição do recurso no prazo legal; e\n\nIII - o pagamento da multa, com reconhecimento da infração e requerimento de encerramento do processo na fase em que se encontra, sem apresentação de defesa ou recurso.\n\nParágrafo único. Esgotados os recursos, as penalidades aplicadas nos termos deste Código serão cadastradas no RENACH.\n\nArt. 290-A. Os prazos processuais de que trata este Código não se suspendem, salvo por motivo de força maior devidamente comprovado, nos termos de regulamento do Contran."
+      },
+      "explicacao": "Esse é **o bloco dos recursos**, **cheio de números e de mudanças da Lei 14.071/2020**. **Primeira instância (art. 285):** **o recurso contra a penalidade é interposto perante a autoridade que a imputou e TEM efeito suspensivo** (**atenção: prova antiga dizia que não tinha**; **hoje tem**). **Recurso intempestivo ou de parte ilegítima: sem efeito suspensivo**, e **o intempestivo é ARQUIVADO** (§§ 1º e 5º). **Tempestivo:** **a autoridade o remete à JARI em 10 DIAS** (§ 2º); **não se exigem documentos emitidos pelo próprio órgão autuador** (§ 4º); **a JARI julga em 24 MESES** (§ 6º). **Multa (art. 286):** **o recurso pode ser interposto SEM o recolhimento do valor**; **quem paga e recorre, se vencer, recebe de volta o valor atualizado** (§ 2º). **Infração fora do local do licenciamento (art. 287):** **o recurso pode ser apresentado no órgão de trânsito da RESIDÊNCIA ou DOMICÍLIO do infrator**, que **remete de pronto à autoridade que impôs a penalidade**, **com as cópias dos prontuários**. **Segunda instância (arts. 288 e 289):** **das decisões da JARI cabe recurso, em 30 DIAS da publicação ou notificação**; **quem recorre**: **o responsável pela infração, se a JARI não deu provimento**; **a autoridade que impôs a penalidade, se deu provimento** (§ 1º). **Quem julga:** **penalidade da UNIÃO: colegiado especial** (**Coordenador-Geral da JARI, Presidente da Junta que apreciou e mais um Presidente de Junta**); **penalidade de órgão ESTADUAL, MUNICIPAL ou DO DF: CETRAN ou CONTRANDIFE**; **prazo de 24 meses**. **Art. 289-A:** **não julgar nos prazos ENSEJA a PRESCRIÇÃO da pretensão punitiva**. **Art. 290 (encerra a instância administrativa):** **(I) julgamento do recurso dos arts. 288 e 289**; **(II) não interposição do recurso no prazo legal**; **(III) pagamento da multa com reconhecimento da infração e requerimento de encerramento, sem defesa ou recurso**. **PU:** **esgotados os recursos, as penalidades são cadastradas no RENACH**. **Art. 290-A:** **os prazos processuais NÃO se suspendem, salvo força maior comprovada**. **Ligação com a Aula 5:** **JARI julga o recurso do infrator; CETRAN julga o recurso contra a decisão da JARI** (**art. 14, V**).",
+      "resumo": [
+        "Recurso contra a penalidade: perante a autoridade que imputou a penalidade; tem efeito suspensivo.",
+        "Recurso intempestivo ou de parte ilegítima: sem efeito suspensivo; o intempestivo é arquivado.",
+        "Autoridade remete o recurso tempestivo à JARI em 10 dias; JARI julga em 24 meses.",
+        "Recurso contra multa: sem necessidade de recolher o valor; recolhida e procedente o recurso, devolução atualizada.",
+        "Infração fora do local do licenciamento: recurso pode ser apresentado no órgão do domicílio ou residência do infrator.",
+        "Das decisões da JARI cabe recurso em 30 dias; segunda instância: colegiado especial (União), CETRAN ou CONTRANDIFE (estaduais, municipais e DF); prazo de 24 meses.",
+        "Não julgamento dos recursos nos prazos: prescrição da pretensão punitiva.",
+        "Encerram a instância administrativa: julgamento do recurso de segunda instância; não interposição no prazo; pagamento com reconhecimento e requerimento de encerramento.",
+        "Esgotados os recursos, penalidades cadastradas no RENACH. Prazos processuais não se suspendem, salvo força maior."
+      ],
+      "macete": "RECURSO: tem efeito SUSPENSIVO; JARI em 10 dias (remessa) e 24 meses (julgamento); 2ª instância em 30 dias: UNIÃO = colegiado especial; ESTADO, MUNICÍPIO e DF = CETRAN/CONTRANDIFE. Estourou o prazo? PRESCRIÇÃO.",
+      "pegadinhas": [
+        "Dizer que o recurso contra a penalidade não tem efeito suspensivo (hoje tem; a prova antiga dizia o contrário).",
+        "Dizer que, para recorrer da multa, é preciso antes recolher o valor.",
+        "Dizer que o recurso contra a decisão da JARI vai para o CONTRAN (vai para o colegiado especial da União, ou para o CETRAN ou CONTRANDIFE).",
+        "Dizer que, se a JARI der provimento, ninguém mais pode recorrer (a autoridade que impôs a penalidade pode).",
+        "Dizer que o não julgamento no prazo gera nulidade do auto (gera prescrição da pretensão punitiva).",
+        "Dizer que os prazos processuais se suspendem em férias ou recesso (não se suspendem, salvo força maior comprovada)."
+      ],
+      "questoes": [
+        {
+          "id": "a14-q48",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O recurso contra a penalidade imposta será interposto perante a autoridade que imputou a penalidade e terá efeito suspensivo.",
+          "gabarito": "C",
+          "comentario": "Certo. O recurso contra a penalidade imposta é interposto perante a autoridade que imputou a penalidade e tem efeito suspensivo (art. 285, caput). Dois pontos: quem recebe o recurso é a autoridade que aplicou a penalidade, e ele suspende a penalidade. O recurso intempestivo ou de parte ilegítima não tem efeito suspensivo (§ 1º).",
+          "dispositivo": "CTB, art. 285"
+        },
+        {
+          "id": "a14-q49",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O recurso intempestivo ou interposto por parte ilegítima não terá efeito suspensivo, sendo o intempestivo arquivado.",
+          "gabarito": "C",
+          "comentario": "Certo. O recurso intempestivo ou interposto por parte ilegítima não tem efeito suspensivo, e o intempestivo é arquivado (art. 285, §§ 1º e 5º). Intempestivo é o recurso apresentado fora do prazo.",
+          "dispositivo": "CTB, art. 285, §§ 1º e 5º"
+        },
+        {
+          "id": "a14-q50",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Recebido o recurso tempestivo, a autoridade o remeterá à JARI no prazo de 5 dias, contado da data de sua interposição.",
+          "gabarito": "E",
+          "comentario": "Errado. O item trocou “10 dias” por “5 dias”; o correto é “10 dias”. Recebido o recurso tempestivo, a autoridade o remete à JARI em 10 dias, contados da interposição (art. 285, § 2º). O prazo de 10 dias é da autoridade que recebe o recurso; o da JARI para julgar é de 24 meses (§ 6º).",
+          "dispositivo": "CTB, art. 285, § 2º"
+        },
+        {
+          "id": "a14-q51",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O recurso contra a penalidade deverá ser julgado pela JARI no prazo de 72 meses, contado do recebimento do recurso pelo órgão julgador.",
+          "gabarito": "E",
+          "comentario": "Errado. O item trocou “24 meses” por “72 meses”; o correto é “24 meses”. O recurso deve ser julgado pela JARI em 24 meses, contados do recebimento pelo órgão julgador (art. 285, § 6º). O mesmo prazo de 24 meses vale para o recurso contra a decisão da JARI (art. 289). O não julgamento nesses prazos enseja a prescrição da pretensão punitiva (art. 289-A).",
+          "dispositivo": "CTB, art. 285, § 6º"
+        },
+        {
+          "id": "a14-q52",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O recurso contra a imposição de multa só pode ser interposto depois do recolhimento do seu valor.",
+          "gabarito": "E",
+          "comentario": "O art. 286 permite interpor o recurso no prazo legal sem o recolhimento do valor.",
+          "dispositivo": "CTB, art. 286"
+        },
+        {
+          "id": "a14-q53",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Se o infrator recolher o valor da multa e apresentar recurso, julgada improcedente a penalidade, ser-lhe-á devolvida a importância paga, atualizada por índice legal de correção dos débitos fiscais.",
+          "gabarito": "C",
+          "comentario": "Certo. Se o infrator recolhe o valor da multa e apresenta recurso, e a penalidade é julgada improcedente, a importância paga é devolvida, atualizada em UFIR ou por índice legal de correção dos débitos fiscais (art. 286, § 2º). Pagar a multa não impede o recurso: o recurso pode ser interposto sem recolher o valor (art. 286, caput), e o recolhimento também não implica renúncia ao questionamento administrativo (art. 284, § 2º).",
+          "dispositivo": "CTB, art. 286, § 2º"
+        },
+        {
+          "id": "a14-q54",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Se a infração for cometida em localidade diversa daquela do licenciamento do veículo, o recurso poderá ser apresentado junto ao órgão ou entidade de trânsito da residência ou domicílio do infrator.",
+          "gabarito": "C",
+          "comentario": "Certo. Se a infração é cometida em localidade diversa da do licenciamento do veículo, o recurso pode ser apresentado junto ao órgão ou entidade de trânsito da residência ou domicílio do infrator (art. 287). O órgão que recebe deve remetê-lo, de pronto, à autoridade que impôs a penalidade, com as cópias dos prontuários necessários ao julgamento (parágrafo único).",
+          "dispositivo": "CTB, art. 287"
+        },
+        {
+          "id": "a14-q55",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Das decisões da JARI cabe recurso, no prazo de 90 dias contado da publicação ou da notificação da decisão, interposto pelo responsável pela infração, no caso de não provimento, e pela autoridade que impôs a penalidade, no caso de provimento.",
+          "gabarito": "E",
+          "comentario": "Errado. O item trocou “30 dias” por “90 dias”; o correto é “30 dias”. Das decisões da JARI cabe recurso em 30 dias, contados da publicação ou da notificação da decisão (art. 288). Quem recorre: o responsável pela infração, quando a JARI nega provimento; a autoridade que impôs a penalidade, quando a JARI dá provimento (§ 1º).",
+          "dispositivo": "CTB, art. 288"
+        },
+        {
+          "id": "a14-q56",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O recurso contra decisão da JARI sobre penalidade imposta por órgão estadual, municipal ou do Distrito Federal é julgado pelos CETRAN e CONTRANDIFE, respectivamente; se a penalidade foi imposta por órgão da União, por colegiado especial.",
+          "gabarito": "C",
+          "comentario": "Certo. O recurso contra decisão da JARI é julgado pelos CETRAN e CONTRANDIFE, respectivamente, quando a penalidade foi imposta por órgão estadual, municipal ou do DF, e por colegiado especial quando foi imposta por órgão ou entidade da União (art. 289, I e II). O colegiado especial da União é formado pelo Coordenador-Geral da Jari, pelo Presidente da Junta que apreciou o recurso e por mais um Presidente de Junta.",
+          "dispositivo": "CTB, art. 289"
+        },
+        {
+          "id": "a14-q57",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O não julgamento dos recursos nos prazos previstos ensejará a prescrição da pretensão punitiva.",
+          "gabarito": "C",
+          "comentario": "Certo. O não julgamento dos recursos nos prazos do art. 285, § 6º e do art. 289 enseja a prescrição da pretensão punitiva (art. 289-A). Os dois prazos são de 24 meses: um para a JARI e outro para o recurso contra a decisão da JARI. Prescrição da pretensão punitiva é a perda do direito de punir.",
+          "dispositivo": "CTB, art. 289-A"
+        },
+        {
+          "id": "a14-q58",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Implicam encerramento da instância administrativa o julgamento do recurso de que tratam os arts. 288 e 289, a não interposição do recurso no prazo legal e o pagamento da multa com reconhecimento da infração e requerimento de encerramento do processo, sem apresentação de defesa ou recurso.",
+          "gabarito": "C",
+          "comentario": "Certo. Encerram a instância administrativa: o julgamento do recurso dos arts. 288 e 289 (I), a não interposição do recurso no prazo legal (II) e o pagamento da multa com reconhecimento da infração e requerimento de encerramento do processo, sem defesa nem recurso (III) (art. 290). Encerrada a instância, a multa não paga passa a ter juros (art. 284, § 4º).",
+          "dispositivo": "CTB, art. 290"
+        },
+        {
+          "id": "a14-q59",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Os prazos processuais previstos no CTB se suspendem durante o recesso e as férias forenses.",
+          "gabarito": "E",
+          "comentario": "O art. 290-A diz que os prazos processuais não se suspendem, salvo por motivo de força maior devidamente comprovado, nos termos de regulamento do CONTRAN.",
+          "dispositivo": "CTB, art. 290-A"
+        },
+        {
+          "id": "a14-q64",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "No caso de penalidade imposta por órgão ou entidade da União, o recurso contra a decisão da Jari é julgado por colegiado especial integrado pelo Coordenador-Geral da Jari, pelo Presidente da Junta que apreciou o recurso e por mais um Presidente de Junta.",
+          "gabarito": "C",
+          "comentario": "Passo a passo: o art. 289, I, diz que, nas penalidades impostas por órgão ou entidade da União, o recurso contra a decisão da JARI é julgado por colegiado especial integrado pelo Coordenador-Geral da Jari, pelo Presidente da Junta que apreciou o recurso e por mais um Presidente de Junta. Nas penalidades estaduais, municipais ou do DF, quem julga é o CETRAN ou o CONTRANDIFE (inciso II). O item reproduz o inciso I. CERTO. Hoje o Contran não julga mais recursos de multas.",
+          "dispositivo": "CTB, art. 289, I"
+        },
+        {
+          "id": "a14-p14",
+          "tipo": "me",
+          "fonte": {
+            "origem": "prova",
+            "texto": "Pref. de Jaboatão dos Guararapes 2003 · IAUPE",
+            "conferido": true
+          },
+          "enunciado": "Assinale a alternativa correta.",
+          "opcoes": [
+            "A notificação devolvida por desatualização do endereço do proprietário do veículo será considerada não válida para todos os efeitos.",
+            "A notificação a pessoal de missões diplomáticas, de repartições consulares de carreira e de representações de organismos internacionais e de seus integrantes será remetida ao Ministério dos Transportes.",
+            "O recurso contra a imposição de multa poderá ser interposto no prazo legal, com o recolhimento do seu valor.",
+            "Se a infração for cometida em localidade diversa daquela do licenciamento do veículo, o recurso poderá ser apresentado junto ao órgão ou à entidade de trânsito da residência ou domicílio do infrator.",
+            "O pagamento da multa poderá ser efetuado até a data do vencimento, expressa na notificação, com cinquenta por cento do seu valor."
+          ],
+          "gabarito": "D",
+          "comentario": "Passo a passo: a D copia o art. 287: se a infração for cometida em localidade diversa daquela do licenciamento, o recurso pode ser apresentado junto ao órgão de trânsito da residência ou domicílio do infrator. A A erra: a notificação devolvida por desatualização do endereço do proprietário é VÁLIDA para todos os efeitos (art. 282, § 1º). A B erra: a notificação do pessoal diplomático vai para o Ministério das Relações Exteriores (art. 282, § 2º). A C erra: o recurso contra multa é interposto SEM o recolhimento do valor (art. 286). A E erra: o pagamento até o vencimento é por 80% do valor (art. 284), e não 50%.",
+          "dispositivo": "CTB, arts. 282, 284, 286 e 287"
+        },
+        {
+          "id": "a14-q65",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "A apreciação do 2º recurso não encerra a instância administrativa de julgamento de infrações e penalidades, pois além do recurso contra a notificação, terão ainda dois recursos contra a aplicação da multa.",
+          "gabarito": "E",
+          "comentario": "Passo a passo: o art. 290 diz que implicam encerramento da instância administrativa de julgamento de infrações e penalidades o julgamento do recurso de que tratam os arts. 288 e 289 (segundo recurso, ao CETRAN ou CONTRAN). Ou seja, a instância se encerra com o segundo recurso. O item diz o contrário. ERRADO.",
+          "dispositivo": "CTB, arts. 288 e 290"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "titulo": "Prova X · Aula 27 · Tempo de direção e descanso do motorista profissional: Resolução 525/2015",
+  "modelo": "eleven_v4",
+  "vozes": {
+    "ana": "4NRXT5DGqWzIcL6iVqtF",
+    "pedro": "3ULAAai0IVN00DTWA6vF"
+  },
+  "falas": [
+    { "voz": "ana", "texto": "Bem-vindo ao Prova X. Hoje é a Aula 27: tempo de direção e descanso do motorista profissional, a Resolução 525 de 2015 do Contran. É conta de horas e minutos, então atenção aos números." },
+    { "voz": "pedro", "texto": "A Resolução 525 regulamenta a fiscalização dos artigos 67-A, 67-C e 67-E do Código, que vieram com a Lei 13.103 de 2015. Ela segue em vigor." },
+    { "voz": "ana", "texto": "Ela se aplica ao transporte de escolares, ao transporte de passageiros em veículos com mais de dez lugares, e ao transporte de carga com peso bruto total superior a quatro mil quinhentos e trinta e seis quilos. Não vale para o condutor de carro de passeio." },
+    { "voz": "pedro", "texto": "Motorista profissional é o condutor que exerce atividade remunerada ao veículo. Tempo de direção é o período efetivamente ao volante, com o veículo em movimento. E no intervalo de descanso, não contam as interrupções involuntárias, como engarrafamento, semáforo e sinalização." },
+    { "voz": "ana", "texto": "Meios de fiscalização. O principal é o registrador, em disco, fita ou meio eletrônico. Os outros são o diário de bordo, a papeleta ou a ficha externa, e a ficha do autônomo. Diário, papeleta e ficha do autônomo só valem quando é impossível comprovar pelo registrador do próprio veículo." },
+    { "voz": "pedro", "texto": "O autônomo porta a ficha das últimas vinte e quatro horas, e não dos últimos sete dias. O erro máximo do registrador é de dois minutos a cada vinte e quatro horas e dez minutos a cada sete dias, descontados da medição." },
+    { "voz": "ana", "texto": "Agora o núcleo da resolução, o artigo terceiro. É proibido dirigir mais de cinco horas e meia ininterruptas veículo de transporte coletivo de passageiros ou de cargas. O limite não é de seis horas, é de cinco horas e meia." },
+    { "voz": "pedro", "texto": "Os descansos. No transporte de carga: trinta minutos de descanso dentro de cada seis horas, podendo ser fracionados, sem passar cinco horas e meia contínuas ao volante. No transporte de passageiros: trinta minutos de descanso a cada quatro horas, também fracionáveis. O macete: carga, seis horas; passageiros, quatro horas." },
+    { "voz": "ana", "texto": "Existe uma válvula de escape. Em situação excepcional, justificada e registrada, é possível estender o tempo de direção até um local seguro, desde que isso não comprometa a segurança." },
+    { "voz": "pedro", "texto": "O descanso diário é de no mínimo onze horas em vinte e quatro horas. Elas podem ser fracionadas e usufruídas no veículo, com oito horas ininterruptas no primeiro período. Pegadinha: oito horas é só o primeiro período, e não o descanso total." },
+    { "voz": "ana", "texto": "A viagem só começa depois de cumprido o descanso. E nem o transportador, nem o embarcador, nem outras pessoas podem ordenar o contrário, ainda que o motorista seja subcontratado. Não é só o motorista que responde." },
+    { "voz": "pedro", "texto": "O descanso de onze horas é com o veículo estacionado. A exceção é quando há dois motoristas: aí o repouso é de no mínimo seis horas consecutivas fora do veículo, ou na cabine-leito com o veículo parado, a cada setenta e duas horas." },
+    { "voz": "ana", "texto": "A não observância do descanso sujeita às penalidades do artigo duzentos e trinta, inciso vinte e três, do Código. O motorista controla e registra, e a guarda e a exatidão do registrador são responsabilidade do condutor. Esse artigo trata do tempo ao volante e dos intervalos de descanso, e não de excesso de velocidade." },
+    { "voz": "pedro", "texto": "Agora refeição e competência. No transporte de passageiros, o intervalo de condução pode ser fracionado em períodos de no mínimo cinco minutos, e a refeição é de no mínimo uma hora, que pode ser dividida em dois períodos." },
+    { "voz": "ana", "texto": "Quem fiscaliza é o órgão de trânsito com circunscrição sobre a via em que ocorrer a abordagem. Não é só a Polícia Rodoviária Federal." },
+    { "voz": "pedro", "texto": "A penalidade é a do artigo duzentos e trinta, inciso vinte e três: multa e retenção do veículo para cumprimento do descanso. A retenção é de trinta minutos quando se desrespeitam os incisos dois e três do artigo terceiro, e de onze horas quando se desrespeita o inciso cinco." },
+    { "voz": "ana", "texto": "A retenção de onze horas pode ser feita em depósito do órgão fiscalizador, nos termos do artigo duzentos e setenta, parágrafo quarto, do Código. O macete: trinta minutos, descanso de trinta minutos; onze horas, descanso diário, e essa pode ir para o depósito." },
+    { "voz": "pedro", "texto": "Não se aplica a retenção se outro condutor habilitado, que observou os tempos, continuar a viagem. E se houver local próximo para descanso, o veículo é liberado para ir até lá, com recolhimento do CRLV, que é devolvido depois do período de descanso. Atenção: recolhe-se o CRLV, e não a CNH." },
+    { "voz": "ana", "texto": "E quem não apresenta os meios de fiscalização do artigo segundo incide nas mesmas penas, a critério do agente. No caso dos trinta minutos, não há retenção imediata de transporte coletivo, de carga perecível e de produtos perigosos." },
+    { "voz": "pedro", "texto": "Resumindo: cinco horas e meia ao volante; carga, trinta minutos a cada seis horas; passageiros, trinta minutos a cada quatro; onze horas de descanso por dia; e a infração é o artigo duzentos e trinta, inciso vinte e três. Faça os exercícios. Bons estudos." }
+  ]
+}

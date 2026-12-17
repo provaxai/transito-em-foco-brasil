@@ -1,0 +1,678 @@
+{
+  "id": "aula-56",
+  "numero": 54,
+  "titulo": "CTB: disposições finais e transitórias que faltavam (arts. 313 a 341)",
+  "resumoAula": "Os artigos do CTB que nenhuma aula anterior citava: a correção das multas pelo IPCA (art. 319-A), o destino da receita das multas (art. 320), a integração dos órgãos na fiscalização (art. 320-A), a guarda e a digitalização dos documentos (art. 325), o apoio aos conselhos (arts. 332 e 337), as competências do art. 338-A e as normas de transição, vigência e revogações dos arts. 313 a 341.",
+  "edital": "O edital PRF/Cebraspe nº 1/2021 pede o CTB e suas alterações, inclusive as da Lei 14.071/2020. Fiz uma varredura de todos os artigos do CTB com conteúdo (excluídos os vetados e revogados), comparando com o texto das Aulas 1 a 53: ficaram 19 sem citação, todos nas disposições finais e transitórias (arts. 313 a 341), reunidos nesta aula. A varredura mede se o artigo é citado, não se foi estudado por completo; os demais artigos foram estudados nas aulas anteriores. O texto é o do CTB compilado do Planalto já usado nas outras aulas; não verifiquei se há alteração posterior. O bloco 2 é de baixa incidência (regras de transição já esgotadas). Em caso de conflito, prevalece a lei.",
+  "tempoEstimadoMin": 30,
+  "radar": {
+    "baseadoEm": "Texto dos arts. 313 a 317, 319, 319-A, 320, 320-A, 323, 325, 331, 332, 334, 336 a 341 do CTB compilado. Todas as questões são inéditas.",
+    "peso": "Aula de peso 1 a 2. Pegam: a correção das multas (IPCA, 90 dias), as finalidades da receita das multas e os 5% ao fundo nacional, os 5 anos de guarda dos documentos, a data do art. 338-A (1/1/2024) e a vigência do CTB (120 dias).",
+    "pegadinhas": [
+      "Multas: correção limitada ao IPCA do exercício anterior, com aviso de 90 dias.",
+      "Receita das multas: aplicada exclusivamente nas finalidades do art. 320; 5% mensais ao fundo nacional.",
+      "Documentos de habilitação, registro, licenciamento e autos de infração: guarda mínima de cinco anos, podendo ser digitais com ICP-Brasil.",
+      "CTB: vigência 120 dias após a publicação; resoluções anteriores valem se não conflitarem."
+    ]
+  },
+  "blocos": [
+    {
+      "id": "a56-b1",
+      "titulo": "Dinheiro das multas, correção das multas, documentos e apoio aos conselhos (arts. 319-A, 320, 320-A, 325, 332, 337 e 338-A)",
+      "incidencia": "alta",
+      "lei": {
+        "artigo": "CTB, arts. 319-A, 320, 320-A, 325, 332, 337 e 338-A",
+        "texto": "Art. 319-A. Os valores de multas constantes deste Código poderão ser corrigidos monetariamente pelo Contran, respeitado o limite da variação do Índice Nacional de Preços ao Consumidor Amplo (IPCA) no exercício anterior. Parágrafo único. Os novos valores decorrentes do disposto no caput serão divulgados pelo Contran com, no mínimo, 90 (noventa) dias de antecedência de sua aplicação.\n\nArt. 320. A receita arrecadada com a cobrança das multas de trânsito será aplicada, exclusivamente, em sinalização, em engenharia de tráfego, em engenharia de campo, em policiamento, em fiscalização, em renovação de frota circulante, em educação de trânsito e em custeio do processo de habilitação de condutores de baixa renda. § 1º O percentual de cinco por cento do valor das multas de trânsito arrecadadas será depositado, mensalmente, na conta de fundo de âmbito nacional destinado à segurança e educação de trânsito. § 2º O órgão responsável deverá publicar, anualmente, na rede mundial de computadores (internet), dados sobre a receita arrecadada com a cobrança de multas de trânsito e sua destinação. § 3º O valor total destinado à recomposição das perdas de receita das concessionárias de rodovias e vias urbanas, em decorrência do não pagamento de pedágio por usuários da via, não poderá ultrapassar o montante total arrecadado por meio das multas aplicadas com fundamento no art. 209-A deste Código, ressalvado o previsto em regulamento do Poder Executivo. § 4º O custeio do processo de habilitação de condutores a que se refere o caput deste artigo contemplará as taxas e demais despesas relativas ao processo de formação de condutores e de concessão do documento de habilitação para candidatos de baixa renda. § 5º O candidato de baixa renda de que trata o § 4º deste artigo será caracterizado pela sua inclusão no Cadastro Único para Programas Sociais do Governo Federal (CadÚnico).\n\nArt. 320-A. Os órgãos e as entidades do Sistema Nacional de Trânsito poderão integrar-se para a ampliação e o aprimoramento da fiscalização de trânsito, inclusive por meio do compartilhamento da receita arrecadada com a cobrança das multas de trânsito.\n\nArt. 325. As repartições de trânsito conservarão por, no mínimo, 5 (cinco) anos os documentos relativos à habilitação de condutores, ao registro e ao licenciamento de veículos e aos autos de infração de trânsito. § 1º Os documentos previstos no caput poderão ser gerados e tramitados eletronicamente, bem como arquivados e armazenados em meio digital, desde que assegurada a autenticidade, a fidedignidade, a confiabilidade e a segurança das informações, e serão válidos para todos os efeitos legais, sendo dispensada, nesse caso, a sua guarda física. § 2º O Contran regulamentará a geração, a tramitação, o arquivamento, o armazenamento e a eliminação de documentos eletrônicos e físicos gerados em decorrência da aplicação das disposições deste Código. § 3º Na hipótese prevista nos §§ 1º e 2º, o sistema deverá ser certificado digitalmente, atendidos os requisitos de autenticidade, integridade, validade jurídica e interoperabilidade da Infraestrutura de Chaves Públicas Brasileira (ICP-Brasil).\n\nArt. 332. Os órgãos e entidades integrantes do Sistema Nacional de Trânsito proporcionarão aos membros do CONTRAN, CETRAN e CONTRANDIFE, em serviço, todas as facilidades para o cumprimento de sua missão, fornecendo-lhes as informações que solicitarem, permitindo-lhes inspecionar a execução de quaisquer serviços e deverão atender prontamente suas requisições. Art. 337. Os CETRAN terão suporte técnico e financeiro dos Estados e Municípios que os compõem e, o CONTRANDIFE, do Distrito Federal.\n\nArt. 338-A. As competências previstas no inciso XV do caput do art. 21 e no inciso XXII do caput do art. 24 deste Código serão atribuídas aos órgãos ou entidades descritos no caput dos referidos artigos a partir de 1º de janeiro de 2024. Parágrafo único. Até 31 de dezembro de 2023, as competências a que se refere o caput deste artigo serão exercidas pelos órgãos e entidades executivos de trânsito dos Estados e do Distrito Federal."
+      },
+      "explicacao": "**Situação do edital:** o edital pede o **CTB e suas alterações, inclusive as da Lei 14.071/2020**. **Varri todos os artigos do CTB com conteúdo (não vetados nem revogados) contra o texto das Aulas 1 a 53: sobraram 19 sem citação, todos nas disposições finais e transitórias. Esta aula reúne os que ainda valem (bloco 1) e o resto, de natureza transitória ou histórica (bloco 2). O texto vem do CTB compilado do Planalto que já usei nas outras aulas.**\n\n**ART. 319-A · CORREÇÃO DAS MULTAS:** **o CONTRAN PODE corrigir MONETARIAMENTE os valores das multas, respeitado o LIMITE da variação do IPCA do EXERCÍCIO ANTERIOR; os novos valores são divulgados com NO MÍNIMO 90 DIAS de antecedência.**\n\n**ART. 320 · PARA ONDE VAI O DINHEIRO DAS MULTAS:**\n\n**A receita é aplicada EXCLUSIVAMENTE em: SINALIZAÇÃO; ENGENHARIA DE TRÁFEGO; ENGENHARIA DE CAMPO; POLICIAMENTO; FISCALIZAÇÃO; RENOVAÇÃO DE FROTA CIRCULANTE; EDUCAÇÃO DE TRÂNSITO; e CUSTEIO DO PROCESSO DE HABILITAÇÃO de condutores de BAIXA RENDA.** **5% do valor arrecadado vão MENSALMENTE para a conta do FUNDO NACIONAL de segurança e educação de trânsito (§ 1º; é o FUNSET da Aula 49).** **O órgão responsável PUBLICA ANUALMENTE na internet a receita e sua destinação (§ 2º).** **Recomposição de perdas de CONCESSIONÁRIAS por usuário que não paga PEDÁGIO: o total NÃO pode passar do montante arrecadado com as multas do ART. 209-A, ressalvado regulamento (§ 3º).** **Habilitação de baixa renda: contempla TAXAS e demais despesas da FORMAÇÃO e da concessão do documento (§ 4º); baixa renda = inclusão no CADÚNICO (§ 5º).**\n\n**ART. 320-A:** **os órgãos do SNT PODEM INTEGRAR-SE para ampliar e aprimorar a FISCALIZAÇÃO, inclusive COMPARTILHANDO a receita das multas.**\n\n**ART. 325 · GUARDA DE DOCUMENTOS:** **as repartições de trânsito conservam por NO MÍNIMO 5 ANOS os documentos de HABILITAÇÃO, REGISTRO e LICENCIAMENTO e os AUTOS DE INFRAÇÃO (redação da Lei 13.281/2016).** **Podem ser gerados, tramitados e ARQUIVADOS em MEIO DIGITAL, com autenticidade, fidedignidade, confiabilidade e segurança, e VALEM para todos os efeitos, DISPENSADA a guarda física (§ 1º).** **O CONTRAN regulamenta (§ 2º); o sistema deve ser CERTIFICADO DIGITALMENTE, no padrão ICP-BRASIL (§ 3º).**\n\n**ARTS. 332 e 337:** **os órgãos do SNT dão aos membros do CONTRAN, CETRAN e CONTRANDIFE, EM SERVIÇO, todas as facilidades: INFORMAÇÕES, INSPEÇÃO de serviços e atendimento PRONTO das requisições (art. 332).** **Os CETRAN têm SUPORTE TÉCNICO e FINANCEIRO dos ESTADOS e MUNICÍPIOS que os compõem; o CONTRANDIFE, do DISTRITO FEDERAL (art. 337).**\n\n**ART. 338-A:** **as competências do ART. 21, XV, e do ART. 24, XXII, passaram aos órgãos ali descritos A PARTIR DE 1º DE JANEIRO DE 2024; até 31/12/2023 eram exercidas pelos órgãos executivos de trânsito dos ESTADOS e do DF.**",
+      "resumo": [
+        "O Contran pode corrigir as multas pelo IPCA do exercício anterior, divulgando os novos valores com 90 dias de antecedência.",
+        "A receita das multas só vai para sinalização, engenharia de tráfego e de campo, policiamento, fiscalização, renovação de frota, educação de trânsito e habilitação de baixa renda.",
+        "5% das multas vão por mês para o fundo nacional de segurança e educação de trânsito; a destinação da receita é publicada anualmente na internet.",
+        "A recomposição de perdas das concessionárias por falta de pagamento de pedágio não pode passar do total arrecadado com as multas do art. 209-A.",
+        "Candidato de baixa renda é o inscrito no CadÚnico, e o custeio inclui as taxas e despesas da formação e da habilitação.",
+        "Os órgãos do SNT podem se integrar para ampliar a fiscalização, inclusive compartilhando a receita das multas.",
+        "As repartições guardam por no mínimo cinco anos os documentos de habilitação, registro, licenciamento e os autos de infração, que podem ser digitais, com certificação ICP-Brasil.",
+        "Os órgãos do SNT facilitam o trabalho dos membros do Contran, Cetran e Contrandife; os Cetran têm apoio técnico e financeiro de Estados e Municípios.",
+        "As competências do art. 21, XV, e do art. 24, XXII, passaram aos órgãos ali descritos em 1º de janeiro de 2024."
+      ],
+      "macete": "Multas: correção pelo IPCA do ano anterior · aviso de 90 dias. Receita (art. 320): sinalização · engenharia de tráfego e de campo · policiamento · fiscalização · frota · educação · habilitação de baixa renda (CadÚnico). 5% mensais ao fundo nacional. Concessionárias: teto = multas do 209-A. Documentos: 5 ANOS · digital válido · ICP-Brasil. 338-A: 1/1/2024.",
+      "pegadinhas": [
+        "Dizer que o Contran pode reajustar as multas sem limite (limite da variação do IPCA do exercício anterior).",
+        "Dizer que o aviso do novo valor das multas é de 30 dias (no mínimo 90 dias).",
+        "Dizer que a receita das multas pode pagar despesas gerais do órgão (aplica-se exclusivamente nas finalidades do art. 320).",
+        "Dizer que o fundo nacional recebe 10% das multas (5%, mensalmente).",
+        "Dizer que baixa renda se prova por declaração (é a inclusão no CadÚnico).",
+        "Dizer que os documentos do trânsito são guardados por 2 anos (no mínimo cinco).",
+        "Dizer que o arquivo digital exige a guarda física paralela (é dispensada a guarda física quando atendidos os requisitos).",
+        "Dizer que os Cetran são mantidos só pela União (têm apoio técnico e financeiro dos Estados e Municípios que os compõem)."
+      ],
+      "questoes": [
+        {
+          "id": "a56-q001",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Os valores das multas do CTB podem ser corrigidos monetariamente pelo Contran, respeitado o limite da variação do IPCA no exercício anterior.",
+          "gabarito": "C",
+          "comentario": "Certo. Art. 319-A: o Contran pode corrigir monetariamente os valores das multas do CTB, mas só até a variação do IPCA do exercício anterior.",
+          "dispositivo": "CTB, art. 319-A"
+        },
+        {
+          "id": "a56-q002",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Os novos valores das multas decorrentes da correção são divulgados pelo Contran com, no mínimo, 180 dias de antecedência de sua aplicação.",
+          "gabarito": "E",
+          "comentario": "Errado. O item trocou “90 dias” por “180 dias”; o correto é “90 dias”. (CTB, art. 319-A, p. único).",
+          "dispositivo": "CTB, art. 319-A, p. único"
+        },
+        {
+          "id": "a56-q003",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O Contran pode corrigir os valores das multas por índice livremente escolhido, sem teto.",
+          "gabarito": "E",
+          "comentario": "Deve respeitar o limite da variação do IPCA do exercício anterior.",
+          "dispositivo": "CTB, art. 319-A"
+        },
+        {
+          "id": "a56-q004",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Os novos valores das multas são divulgados com antecedência mínima de 30 dias.",
+          "gabarito": "E",
+          "comentario": "Errado. Os novos valores das multas são divulgados com antecedência mínima de 90 dias (art. 319-A, parágrafo único), e não 30.",
+          "dispositivo": "CTB, art. 319-A, p. único"
+        },
+        {
+          "id": "a56-q005",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "A receita arrecadada com as multas de trânsito será aplicada exclusivamente em sinalização, engenharia de tráfego e de campo, policiamento, fiscalização, renovação de frota circulante, educação de trânsito e custeio do processo de habilitação de condutores de baixa renda.",
+          "gabarito": "C",
+          "comentario": "Certo. Art. 320: a receita das multas só pode ser aplicada em sinalização, engenharia de tráfego e de campo, policiamento, fiscalização, renovação de frota circulante, educação de trânsito e custeio da habilitação de condutores de baixa renda.",
+          "dispositivo": "CTB, art. 320"
+        },
+        {
+          "id": "a56-q006",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "A receita das multas pode ser usada livremente pelo órgão arrecadador, inclusive para o pagamento de pessoal administrativo.",
+          "gabarito": "E",
+          "comentario": "Errado. A receita das multas é aplicada exclusivamente nas finalidades do art. 320, entre as quais não está o pagamento de pessoal administrativo.",
+          "dispositivo": "CTB, art. 320"
+        },
+        {
+          "id": "a56-q007",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Cinco por cento do valor das multas arrecadadas será depositado, mensalmente, na conta de fundo de âmbito nacional destinado à segurança e educação de trânsito.",
+          "gabarito": "C",
+          "comentario": "Certo. Art. 320, § 1º: 5% do valor das multas arrecadadas é depositado, todo mês, na conta do fundo nacional de segurança e educação de trânsito (FUNSET).",
+          "dispositivo": "CTB, art. 320, § 1º"
+        },
+        {
+          "id": "a56-q008",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O percentual das multas destinado ao fundo nacional de segurança e educação de trânsito é de 10%.",
+          "gabarito": "E",
+          "comentario": "Errado. O percentual destinado ao fundo nacional de segurança e educação de trânsito é de 5% (art. 320, § 1º), e não 10%.",
+          "dispositivo": "CTB, art. 320, § 1º"
+        },
+        {
+          "id": "a56-q009",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O órgão responsável deve publicar, anualmente, na internet, dados sobre a receita arrecadada com multas e sua destinação.",
+          "gabarito": "C",
+          "comentario": "Certo. Art. 320, § 2º: o órgão responsável deve publicar na internet, todo ano, os dados sobre a receita arrecadada com as multas e sobre sua destinação.",
+          "dispositivo": "CTB, art. 320, § 2º"
+        },
+        {
+          "id": "a56-q010",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O valor destinado à recomposição das perdas de receita das concessionárias por não pagamento de pedágio não pode ultrapassar o total arrecadado com as multas aplicadas com fundamento no art. 209-A, ressalvado o previsto em regulamento.",
+          "gabarito": "C",
+          "comentario": "Certo. Art. 320, § 3º: o valor destinado a recompor as perdas das concessionárias por não pagamento de pedágio não pode passar do total arrecadado com as multas do art. 209-A, ressalvado o previsto em regulamento do Poder Executivo.",
+          "dispositivo": "CTB, art. 320, § 3º"
+        },
+        {
+          "id": "a56-q011",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O custeio do processo de habilitação de baixa renda contempla as taxas e demais despesas da formação de condutores e da concessão do documento de habilitação.",
+          "gabarito": "C",
+          "comentario": "Certo. Art. 320, § 4º: o custeio da habilitação de baixa renda cobre as taxas e demais despesas da formação de condutores e da concessão do documento de habilitação.",
+          "dispositivo": "CTB, art. 320, § 4º"
+        },
+        {
+          "id": "a56-q012",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O candidato de baixa renda é caracterizado pela sua inclusão no Cadastro Único para Programas Sociais do Governo Federal.",
+          "gabarito": "C",
+          "comentario": "Certo. Art. 320, § 5º: o candidato de baixa renda é caracterizado por sua inclusão no CadÚnico (Cadastro Único para Programas Sociais do Governo Federal).",
+          "dispositivo": "CTB, art. 320, § 5º"
+        },
+        {
+          "id": "a56-q013",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O candidato de baixa renda é caracterizado por simples declaração de renda perante o órgão de trânsito.",
+          "gabarito": "E",
+          "comentario": "Errado. O candidato de baixa renda é caracterizado pela inclusão no CadÚnico (art. 320, § 5º), e não por simples declaração de renda.",
+          "dispositivo": "CTB, art. 320, § 5º"
+        },
+        {
+          "id": "a56-q014",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Os órgãos e entidades do SNT podem integrar-se para a ampliação e o aprimoramento da fiscalização de trânsito, inclusive por meio do compartilhamento da receita arrecadada com as multas.",
+          "gabarito": "C",
+          "comentario": "Certo. Art. 320-A: os órgãos do SNT podem se integrar para ampliar e melhorar a fiscalização, inclusive compartilhando a receita arrecadada com as multas.",
+          "dispositivo": "CTB, art. 320-A"
+        },
+        {
+          "id": "a56-q015",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "As repartições de trânsito conservarão por, no mínimo, vinte anos os documentos relativos à habilitação de condutores, ao registro e ao licenciamento de veículos e aos autos de infração de trânsito.",
+          "gabarito": "E",
+          "comentario": "Errado. O item trocou “cinco anos” por “vinte anos”; o correto é “cinco anos”. (CTB, art. 325).",
+          "dispositivo": "CTB, art. 325"
+        },
+        {
+          "id": "a56-q016",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "As repartições de trânsito conservam esses documentos por, no mínimo, dois anos.",
+          "gabarito": "E",
+          "comentario": "Errado. As repartições de trânsito conservam esses documentos por no mínimo cinco anos (art. 325), e não dois.",
+          "dispositivo": "CTB, art. 325",
+          "soSimulado": true
+        },
+        {
+          "id": "a56-q017",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Os documentos podem ser gerados, tramitados e arquivados em meio digital, valendo para todos os efeitos legais e sendo dispensada a guarda física, desde que assegurada a autenticidade e a segurança das informações.",
+          "gabarito": "C",
+          "comentario": "Certo. Art. 325, § 1º: os documentos podem ser gerados, tramitados e arquivados em meio digital, valem para todos os efeitos legais e dispensam a guarda física, desde que se assegurem autenticidade, fidedignidade, confiabilidade e segurança.",
+          "dispositivo": "CTB, art. 325, § 1º",
+          "soSimulado": true
+        },
+        {
+          "id": "a56-q018",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O arquivamento digital dos documentos só vale se mantida, em paralelo, a guarda física de todos eles.",
+          "gabarito": "E",
+          "comentario": "É dispensada a guarda física quando atendidos os requisitos.",
+          "dispositivo": "CTB, art. 325, § 1º",
+          "soSimulado": true
+        },
+        {
+          "id": "a56-q019",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O sistema de documentos eletrônicos deve ser certificado digitalmente, atendidos os requisitos da ICP-Brasil.",
+          "gabarito": "C",
+          "comentario": "Certo. Art. 325, § 3º: nesses casos, o sistema deve ter certificação digital, atendendo aos requisitos de autenticidade, integridade, validade jurídica e interoperabilidade da ICP-Brasil.",
+          "dispositivo": "CTB, art. 325, § 3º",
+          "soSimulado": true
+        },
+        {
+          "id": "a56-q020",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Os órgãos do SNT devem proporcionar aos membros do CONTRAN, CETRAN e CONTRANDIFE, em serviço, todas as facilidades, fornecendo informações, permitindo inspecionar serviços e atendendo prontamente suas requisições.",
+          "gabarito": "C",
+          "comentario": "Certo. Art. 332: os órgãos do SNT devem dar aos membros do CONTRAN, CETRAN e CONTRANDIFE, em serviço, todas as facilidades, fornecendo informações, permitindo inspecionar serviços e atendendo prontamente suas requisições.",
+          "dispositivo": "CTB, art. 332",
+          "soSimulado": true
+        },
+        {
+          "id": "a56-q021",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Os JARI terão suporte técnico e financeiro dos Estados e Municípios que os compõem, e o CONTRANDIFE, do Distrito Federal.",
+          "gabarito": "E",
+          "comentario": "Errado. O item trocou “CETRAN” por “JARI”; o correto é “CETRAN”. (CTB, art. 337).",
+          "dispositivo": "CTB, art. 337",
+          "soSimulado": true
+        },
+        {
+          "id": "a56-q022",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Os CETRAN são mantidos exclusivamente com recursos da União.",
+          "gabarito": "E",
+          "comentario": "Têm suporte técnico e financeiro dos Estados e Municípios que os compõem.",
+          "dispositivo": "CTB, art. 337",
+          "soSimulado": true
+        },
+        {
+          "id": "a56-q023",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "As competências do inciso XV do art. 21 e do inciso XXII do art. 24 do CTB foram atribuídas aos órgãos nele descritos a partir de 1º de janeiro de 2024.",
+          "gabarito": "C",
+          "comentario": "Certo. O art. 338-A atribuiu, a partir de 1º de janeiro de 2024, as competências do art. 21, XV, e do art. 24, XXII, do CTB aos órgãos neles descritos.",
+          "dispositivo": "CTB, art. 338-A",
+          "soSimulado": true
+        },
+        {
+          "id": "a56-q024",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Até 31 de dezembro de 2023, as competências do art. 338-A eram exercidas pelos órgãos executivos de trânsito dos Estados e do Distrito Federal.",
+          "gabarito": "C",
+          "comentario": "Certo. Art. 338-A, parágrafo único: até 31 de dezembro de 2023, essas competências eram exercidas pelos órgãos executivos de trânsito dos Estados e do DF.",
+          "dispositivo": "CTB, art. 338-A, p. único",
+          "soSimulado": true
+        },
+        {
+          "id": "a56-q025",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "A recomposição das perdas das concessionárias por não pagamento de pedágio pode ultrapassar o total arrecadado com as multas do art. 209-A, se o órgão assim decidir.",
+          "gabarito": "E",
+          "comentario": "Não pode ultrapassar o montante arrecadado com as multas do art. 209-A, ressalvado o previsto em regulamento do Poder Executivo.",
+          "dispositivo": "CTB, art. 320, § 3º",
+          "soSimulado": true
+        },
+        {
+          "id": "a56-q026",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Os órgãos do SNT não podem compartilhar a receita das multas, que pertence exclusivamente ao órgão autuador.",
+          "gabarito": "E",
+          "comentario": "Podem integrar-se para ampliar a fiscalização, inclusive compartilhando a receita arrecadada.",
+          "dispositivo": "CTB, art. 320-A",
+          "soSimulado": true
+        },
+        {
+          "id": "a56-q027",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O Contran regulamenta a geração, tramitação, arquivamento e eliminação dos documentos eletrônicos e físicos decorrentes do CTB.",
+          "gabarito": "C",
+          "comentario": "Certo. Art. 325, § 2º: o Contran regulamenta a geração, a tramitação, o arquivamento, o armazenamento e a eliminação de documentos eletrônicos e físicos decorrentes do CTB.",
+          "dispositivo": "CTB, art. 325, § 2º",
+          "soSimulado": true
+        }
+      ]
+    },
+    {
+      "id": "a56-b2",
+      "titulo": "Normas de transição e fecho do CTB: prazos antigos, vigência e revogações (arts. 313 a 317, 319, 323, 331, 334, 336 e 339 a 341)",
+      "incidencia": "baixa",
+      "lei": {
+        "artigo": "CTB, arts. 313 a 317, 319, 323, 331, 334, 336 e 339 a 341",
+        "texto": "Art. 313. O Poder Executivo promoverá a nomeação dos membros do CONTRAN no prazo de sessenta dias da publicação deste Código. Art. 314. O Contran tem prazo de 240 (duzentos e quarenta) dias a partir da publicação deste Código para expedir as resoluções necessárias à sua melhor execução, bem como para revisar todas as resoluções anteriores à sua publicação, dando prioridade àquelas que visam a diminuir o número de sinistros e a assegurar a proteção de pedestres. Parágrafo único. As resoluções do CONTRAN, existentes até a data de publicação deste Código, continuam em vigor naquilo em que não conflitem com ele.\n\nArt. 315. O Ministério da Educação, mediante proposta do Contran, deverá, no prazo de 240 (duzentos e quarenta) dias contado da publicação deste Código, estabelecer o currículo com conteúdo programático relativo à segurança e à educação de trânsito, a fim de atender ao disposto neste Código. Art. 316. O prazo de notificação previsto no inciso II do parágrafo único do art. 281 só entrará em vigor após duzentos e quarenta dias contados da publicação desta Lei. Art. 317. Os órgãos e entidades de trânsito concederão prazo de até um ano para a adaptação dos veículos de condução de escolares e de aprendizagem às normas do inciso III do art. 136 e art. 154, respectivamente.\n\nArt. 319. Enquanto não forem baixadas novas normas pelo CONTRAN, continua em vigor o disposto no art. 92 do Regulamento do Código Nacional de Trânsito - Decreto nº 62.127, de 16 de janeiro de 1968. Art. 323. O CONTRAN, em cento e oitenta dias, fixará a metodologia de aferição de peso de veículos, estabelecendo percentuais de tolerância, sendo durante este período suspensa a vigência das penalidades previstas no inciso V do art. 231, aplicando-se a penalidade de vinte UFIR por duzentos quilogramas ou fração de excesso.\n\nArt. 331. Até a nomeação e posse dos membros que passarão a integrar os colegiados destinados ao julgamento dos recursos administrativos previstos na Seção II do Capítulo XVIII deste Código, o julgamento dos recursos ficará a cargo dos órgãos ora existentes. Art. 334. As ondulações transversais existentes deverão ser homologadas pelo órgão ou entidade competente no prazo de um ano, a partir da publicação deste Código, devendo ser retiradas em caso contrário. Art. 336. Aplicam-se os sinais de trânsito previstos no Anexo II até a aprovação pelo CONTRAN, no prazo de trezentos e sessenta dias da publicação desta Lei, após a manifestação da Câmara Temática de Engenharia, de Vias e Veículos e obedecidos os padrões internacionais.\n\nArt. 339. Fica o Poder Executivo autorizado a abrir crédito especial no valor de R$ 264.954,00 (duzentos e sessenta e quatro mil, novecentos e cinquenta e quatro reais), em favor do ministério ou órgão a que couber a coordenação máxima do Sistema Nacional de Trânsito, para atender as despesas decorrentes da implantação deste Código. Art. 340. Este Código entra em vigor cento e vinte dias após a data de sua publicação. Art. 341. Ficam revogadas as Leis nºs 5.108/1966, 5.693/1971, 5.820/1972, 6.124/1974, 6.308/1975, 6.369/1976, 6.731/1979, 7.031/1982, 7.052/1982 e 8.102/1990, os arts. 1º a 6º e 11 do Decreto-lei nº 237/1967, e os Decretos-leis nºs 584/1969, 912/1969 e 2.448/1988."
+      },
+      "explicacao": "**Esta parte é de BAIXA incidência: são regras de TRANSIÇÃO, cujos prazos já se esgotaram. Servem para o aluno reconhecer a questão-armadilha e para saber o que o texto diz.**\n\n**PRAZOS DE IMPLANTAÇÃO (arts. 313 a 317):** **Poder Executivo nomeia os membros do CONTRAN em 60 DIAS (art. 313).** **CONTRAN tem 240 DIAS para expedir as resoluções necessárias e REVISAR as anteriores ao CTB, com PRIORIDADE para as que diminuem SINISTROS e protegem PEDESTRES; as resoluções ANTERIORES continuam em vigor NO QUE NÃO CONFLITAREM com o Código (art. 314 e parágrafo único).** **MINISTÉRIO DA EDUCAÇÃO, por proposta do Contran, define em 240 DIAS o CURRÍCULO sobre segurança e educação de trânsito (art. 315).** **O prazo de NOTIFICAÇÃO do art. 281, parágrafo único, II, só passou a valer após 240 DIAS da publicação (art. 316).** **Adaptação dos veículos de ESCOLARES (art. 136, III) e de APRENDIZAGEM (art. 154): até UM ANO (art. 317).**\n\n**OUTRAS TRANSIÇÕES:** **art. 319: continuou em vigor o art. 92 do Regulamento do Código Nacional de Trânsito (Decreto 62.127/1968) até novas normas do Contran.** **Art. 323: o CONTRAN fixaria em 180 DIAS a METODOLOGIA de aferição de peso, com percentuais de TOLERÂNCIA; no período ficou SUSPENSA a penalidade do art. 231, V, aplicando-se 20 UFIR por 200 kg ou fração de excesso.** **Art. 331: até a nomeação dos novos colegiados (JARI), os recursos eram julgados pelos órgãos EXISTENTES.** **Art. 334: as ONDULAÇÕES TRANSVERSAIS existentes deviam ser HOMOLOGADAS em UM ANO, ou RETIRADAS.** **Art. 336: valiam os SINAIS do ANEXO II até a aprovação pelo CONTRAN, em 360 DIAS, ouvida a Câmara Temática de Engenharia, de Vias e Veículos e obedecidos os PADRÕES INTERNACIONAIS.**\n\n**FECHO (arts. 339 a 341):** **art. 339: autoriza crédito especial de R$ 264.954,00 para implantar o Código.** **Art. 340: entra em vigor 120 DIAS após a publicação.** **Art. 341: revoga as Leis 5.108/1966, 5.693/1971, 5.820/1972, 6.124/1974, 6.308/1975, 6.369/1976, 6.731/1979, 7.031/1982, 7.052/1982 e 8.102/1990, os arts. 1º a 6º e 11 do Decreto-lei 237/1967 e os Decretos-leis 584/1969, 912/1969 e 2.448/1988.**",
+      "resumo": [
+        "O Poder Executivo nomearia os membros do Contran em 60 dias; o Contran teria 240 dias para expedir as resoluções necessárias e revisar as anteriores, com prioridade para sinistros e pedestres.",
+        "As resoluções anteriores ao CTB continuam em vigor no que não conflitem com ele.",
+        "O Ministério da Educação definiria em 240 dias o currículo de segurança e educação de trânsito.",
+        "O prazo de notificação do art. 281, parágrafo único, II só valeria 240 dias depois da publicação; veículos escolares e de aprendizagem tiveram até um ano para se adaptar.",
+        "Houve prazos para a metodologia de pesagem (180 dias, com penalidade provisória de 20 UFIR por 200 kg), homologação ou retirada das ondulações transversais (um ano) e aprovação dos sinais do Anexo II (360 dias).",
+        "Até a instalação dos colegiados de recursos, o julgamento ficou com os órgãos então existentes.",
+        "O CTB entrou em vigor 120 dias após a publicação e revogou dez leis e alguns decretos-leis listados no art. 341."
+      ],
+      "macete": "Transição do CTB: Contran nomeado em 60 dias · resoluções e revisão 240 dias (resolução antiga vale se não conflita) · MEC 240 dias · escolares/aprendizagem 1 ano · pesagem 180 dias (20 UFIR/200 kg) · ondulações 1 ano · sinais 360 dias · vigência 120 dias após publicação.",
+      "pegadinhas": [
+        "Dizer que as resoluções anteriores ao CTB foram todas revogadas por ele (continuam em vigor no que não conflitem).",
+        "Dizer que o CTB entrou em vigor na data da publicação (120 dias depois).",
+        "Dizer que o prazo do Contran para as resoluções necessárias era de 60 dias (240 dias; 60 dias era o prazo da nomeação dos membros).",
+        "Dizer que o MEC definiria o currículo em 120 dias (240 dias).",
+        "Dizer que as ondulações transversais existentes foram todas mantidas (deviam ser homologadas em um ano ou retiradas).",
+        "Dizer que a penalidade provisória do excesso de peso era de 10 UFIR por 100 kg (20 UFIR por 200 kg ou fração)."
+      ],
+      "questoes": [
+        {
+          "id": "a56-q028",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O Poder Executivo promoveria a nomeação dos membros do CONTRAN no prazo de sessenta dias da publicação do CTB.",
+          "gabarito": "C",
+          "comentario": "Certo. Art. 313: o Poder Executivo nomearia os membros do CONTRAN em sessenta dias da publicação do CTB. É norma de transição, já cumprida.",
+          "dispositivo": "CTB, art. 313"
+        },
+        {
+          "id": "a56-q029",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O Contran tinha 60 dias a partir da publicação do CTB para expedir as resoluções necessárias e revisar as anteriores, dando prioridade às que visam a diminuir o número de sinistros e a assegurar a proteção de pedestres.",
+          "gabarito": "E",
+          "comentario": "Errado. O item trocou “240 dias” por “60 dias”; o correto é “240 dias”. (CTB, art. 314).",
+          "dispositivo": "CTB, art. 314"
+        },
+        {
+          "id": "a56-q030",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O prazo do Contran para expedir as resoluções necessárias à execução do CTB era de sessenta dias.",
+          "gabarito": "E",
+          "comentario": "Era de 240 dias; sessenta dias era o prazo da nomeação dos membros.",
+          "dispositivo": "CTB, arts. 313 e 314"
+        },
+        {
+          "id": "a56-q031",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "As resoluções do CONTRAN existentes até a publicação do CTB continuam em vigor naquilo em que não conflitem com ele.",
+          "gabarito": "C",
+          "comentario": "Certo. Art. 314, parágrafo único: as resoluções do CONTRAN anteriores ao CTB continuaram em vigor no que não conflitassem com ele.",
+          "dispositivo": "CTB, art. 314, p. único"
+        },
+        {
+          "id": "a56-q032",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Com a publicação do CTB, todas as resoluções do CONTRAN anteriores foram revogadas.",
+          "gabarito": "E",
+          "comentario": "Continuam em vigor naquilo em que não conflitem com o Código.",
+          "dispositivo": "CTB, art. 314, p. único"
+        },
+        {
+          "id": "a56-q033",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O Ministério da Educação, mediante proposta do Contran, deveria estabelecer em 60 dias o currículo com conteúdo programático de segurança e educação de trânsito.",
+          "gabarito": "E",
+          "comentario": "Errado. O item trocou “240 dias” por “60 dias”; o correto é “240 dias”. (CTB, art. 315).",
+          "dispositivo": "CTB, art. 315"
+        },
+        {
+          "id": "a56-q034",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Os órgãos de trânsito concederiam prazo de até um ano para a adaptação dos veículos de condução de escolares e de aprendizagem.",
+          "gabarito": "C",
+          "comentario": "Certo. Art. 317: os órgãos de trânsito concederiam prazo de até um ano para adaptar os veículos de condução de escolares (art. 136, III) e de aprendizagem (art. 154).",
+          "dispositivo": "CTB, art. 317"
+        },
+        {
+          "id": "a56-q035",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O prazo de notificação do inciso II do parágrafo único do art. 281 só entraria em vigor após duzentos e quarenta dias da publicação da lei.",
+          "gabarito": "C",
+          "comentario": "Certo. Art. 316: o prazo de notificação do art. 281, parágrafo único, II, só entraria em vigor depois de 240 dias da publicação da lei.",
+          "dispositivo": "CTB, art. 316"
+        },
+        {
+          "id": "a56-q036",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O CONTRAN fixaria em cento e oitenta dias a metodologia de aferição de peso de veículos, estabelecendo percentuais de tolerância.",
+          "gabarito": "C",
+          "comentario": "Certo. Art. 323: o CONTRAN fixaria em cento e oitenta dias a metodologia de aferição de peso de veículos, com percentuais de tolerância.",
+          "dispositivo": "CTB, art. 323"
+        },
+        {
+          "id": "a56-q037",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Durante o prazo do art. 323, aplicava-se a penalidade de vinte UFIR por duzentos quilogramas ou fração de excesso.",
+          "gabarito": "C",
+          "comentario": "Certo. Art. 323: durante esse período, ficava suspensa a penalidade do art. 231, V, aplicando-se a de vinte UFIR por duzentos quilogramas ou fração de excesso.",
+          "dispositivo": "CTB, art. 323"
+        },
+        {
+          "id": "a56-q038",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Durante o prazo do art. 323, a penalidade por excesso de peso era de dez UFIR por cem quilogramas.",
+          "gabarito": "E",
+          "comentario": "Era de vinte UFIR por duzentos quilogramas ou fração de excesso.",
+          "dispositivo": "CTB, art. 323"
+        },
+        {
+          "id": "a56-q039",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Até a instalação dos novos colegiados de julgamento de recursos, o julgamento ficava a cargo dos órgãos então existentes.",
+          "gabarito": "C",
+          "comentario": "Certo. Art. 331: até a nomeação e posse dos membros dos novos colegiados de recurso (Seção II do Capítulo XVIII), o julgamento ficava a cargo dos órgãos então existentes.",
+          "dispositivo": "CTB, art. 331"
+        },
+        {
+          "id": "a56-q040",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "As ondulações transversais existentes deveriam ser homologadas em um ano da publicação do CTB, devendo ser retiradas em caso contrário.",
+          "gabarito": "C",
+          "comentario": "Certo. Art. 334: as ondulações transversais existentes deveriam ser homologadas pelo órgão competente em um ano da publicação do CTB, ou então retiradas.",
+          "dispositivo": "CTB, art. 334"
+        },
+        {
+          "id": "a56-q041",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Aplicam-se os sinais de trânsito do Anexo II até a aprovação pelo CONTRAN, no prazo de trezentos e sessenta dias, obedecidos os padrões internacionais.",
+          "gabarito": "C",
+          "comentario": "Certo. Art. 336: valem os sinais de trânsito do Anexo II até a aprovação pelo CONTRAN, no prazo de trezentos e sessenta dias, depois da manifestação da Câmara Temática e obedecidos os padrões internacionais.",
+          "dispositivo": "CTB, art. 336"
+        },
+        {
+          "id": "a56-q042",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O CTB entrou em vigor na data de sua publicação.",
+          "gabarito": "E",
+          "comentario": "Entrou em vigor cento e vinte dias após a data de sua publicação.",
+          "dispositivo": "CTB, art. 340"
+        },
+        {
+          "id": "a56-q043",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O CTB entra em vigor cento e vinte dias após a data de sua publicação.",
+          "gabarito": "C",
+          "comentario": "Certo. Art. 340: o CTB entra em vigor cento e vinte dias depois de sua publicação.",
+          "dispositivo": "CTB, art. 340",
+          "soSimulado": true
+        },
+        {
+          "id": "a56-q044",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O art. 341 revogou as Leis 5.108/1966, 5.693/1971 e 5.820/1972, entre outras, bem como os arts. 1º a 6º e 11 do Decreto-lei 237/1967.",
+          "gabarito": "C",
+          "comentario": "Certo. Art. 341: o CTB revogou as Leis 5.108/1966, 5.693/1971, 5.820/1972, entre outras, e os arts. 1º a 6º e 11 do Decreto-lei 237/1967.",
+          "dispositivo": "CTB, art. 341",
+          "soSimulado": true
+        },
+        {
+          "id": "a56-q045",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O art. 339 autorizou o Poder Executivo a abrir crédito especial para atender as despesas decorrentes da implantação do CTB.",
+          "gabarito": "C",
+          "comentario": "Certo. Art. 339: autorizou o Poder Executivo a abrir crédito especial para atender as despesas da implantação do CTB, em favor do ministério ou órgão que coordena o SNT.",
+          "dispositivo": "CTB, art. 339",
+          "soSimulado": true
+        },
+        {
+          "id": "a56-q046",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O prazo de adaptação dos veículos de escolares e de aprendizagem foi de seis meses.",
+          "gabarito": "E",
+          "comentario": "Errado. O prazo de adaptação dos veículos de escolares e de aprendizagem foi de até um ano (art. 317), e não de seis meses.",
+          "dispositivo": "CTB, art. 317",
+          "soSimulado": true
+        },
+        {
+          "id": "a56-q047",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "As ondulações transversais existentes à época do CTB estavam dispensadas de homologação.",
+          "gabarito": "E",
+          "comentario": "Errado. As ondulações transversais existentes deveriam ser homologadas em um ano ou retiradas (art. 334). Não estavam dispensadas de homologação.",
+          "dispositivo": "CTB, art. 334",
+          "soSimulado": true
+        },
+        {
+          "id": "a56-q048",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O Ministério da Educação definiria o currículo de educação de trânsito em 60 dias.",
+          "gabarito": "E",
+          "comentario": "Errado. O prazo do Ministério da Educação para estabelecer o currículo de segurança e educação de trânsito era de 240 dias (art. 315), e não 60.",
+          "dispositivo": "CTB, art. 315",
+          "soSimulado": true
+        }
+      ]
+    }
+  ]
+}

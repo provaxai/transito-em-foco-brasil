@@ -1,0 +1,31 @@
+{
+  "titulo": "Prova X · Aula 1 · CTB: disposições preliminares, vias e velocidades",
+  "modelo": "eleven_v4",
+  "vozes": {
+    "ana": "4NRXT5DGqWzIcL6iVqtF",
+    "pedro": "3ULAAai0IVN00DTWA6vF"
+  },
+  "falas": [
+    { "voz": "ana", "texto": "Bem-vindo ao Prova X. Hoje é a Aula 1: disposições preliminares, vias e velocidades do Código de Trânsito Brasileiro. É a base de tudo, e cai muito na prova." },
+    { "voz": "pedro", "texto": "Então vamos por partes. Primeiro, o conceito de trânsito, lá no artigo primeiro." },
+    { "voz": "ana", "texto": "Trânsito é o uso das vias por pessoas, veículos e animais, isolados ou em grupos, conduzidos ou não, para circulação, parada, estacionamento e operação de carga ou descarga. O macete é: PVA faz CPEO. Pessoas, Veículos e Animais fazem Circulação, Parada, Estacionamento e Operação de carga e descarga." },
+    { "voz": "pedro", "texto": "E as pegadinhas aqui são três. A primeira: conduzidos ou não. O animal solto também entra no conceito. A segunda: carga e descarga faz parte do trânsito, mesmo sem deslocamento. E a terceira: o Código só rege o trânsito nas vias terrestres abertas à circulação. Propriedade particular fechada fica de fora." },
+    { "voz": "ana", "texto": "Ainda no artigo primeiro: o trânsito seguro é direito de todos, e dever dos órgãos do Sistema Nacional de Trânsito. A responsabilidade desses órgãos é objetiva, dentro das suas competências, e a prioridade é a defesa da vida, incluída a saúde e o meio ambiente." },
+    { "voz": "pedro", "texto": "Guarde assim: direito de todos, dever dos órgãos, responsabilidade objetiva, prioridade à vida. A banca troca objetiva por subjetiva, ou diz que o dever é só dos condutores, ou põe a fluidez do tráfego no lugar da vida. Tudo errado. E atenção: o parágrafo quarto foi vetado, então não existe." },
+    { "voz": "ana", "texto": "Agora, o artigo segundo: o que é via terrestre. São ruas, avenidas, logradouros, caminhos, passagens, estradas e rodovias. E também entram como via: a praia aberta à circulação pública, o condomínio de unidades autônomas e o estacionamento de uso coletivo de estabelecimentos privados." },
+    { "voz": "pedro", "texto": "O macete é PCE: Praia, Condomínio e Estacionamento. Mas cuidado com as palavras. A praia tem que ser aberta à circulação pública, e o condomínio precisa ser de unidades autônomas." },
+    { "voz": "ana", "texto": "Os artigos terceiro e quarto são simples. O terceiro diz que o Código vale para qualquer veículo, nacional ou estrangeiro, para proprietários e condutores, e para as pessoas nele mencionadas. O quarto manda buscar as definições no Anexo I. Dúvida de palavra? Vá ao Anexo I, e não às resoluções do Contran." },
+    { "voz": "pedro", "texto": "E o Anexo I é cobrado a toda hora. Via é a casa inteira: pista, calçada, acostamento, ilha e canteiro central. Pista é só a parte normalmente usada pelos veículos. Via e pista não são sinônimos, e a banca adora essa troca." },
+    { "voz": "ana", "texto": "Mais duas definições. Acostamento é a parte da via para parada ou estacionamento em emergência, e não para circulação regular. E a diferença entre parada e estacionamento é o tempo: parada é o tempo estritamente necessário para embarque ou desembarque, e estacionamento é um tempo superior a esse." },
+    { "voz": "pedro", "texto": "Agora via rural e via urbana. Via rural é estrada e rodovia. Rodovia é a rural pavimentada, e estrada é a rural não pavimentada. O macete: rodovia tem asfalto, estrada é terra. Já a via urbana tem imóveis edificados ao longo dela." },
+    { "voz": "ana", "texto": "O artigo sessenta traz as quatro vias urbanas. Trânsito rápido, que não tem interseção em nível, nem acesso direto aos lotes, nem travessia de pedestres em nível. Arterial, com interseções em nível, geralmente com semáforo. Coletora, que coleta e distribui o trânsito. E local, com interseções sem semáforo, para acesso local ou áreas restritas." },
+    { "voz": "pedro", "texto": "E essa ordem, da mais livre à mais caseira, é a mesma das velocidades. Sem placa, o limite é oitenta quilômetros por hora na via de trânsito rápido, sessenta na arterial, quarenta na coletora e trinta na local. Oitenta, sessenta, quarenta e trinta." },
+    { "voz": "ana", "texto": "Mas atenção, que é pegadinha clássica: esses limites só valem se não houver sinalização regulamentadora. A velocidade máxima é a que a placa indica. E o órgão com circunscrição sobre a via pode regulamentar velocidades superiores ou inferiores, e não apenas reduzir." },
+    { "voz": "pedro", "texto": "Agora as rodovias. Em pista dupla, o limite é cento e dez quilômetros por hora para automóveis, camionetas, caminhonetes e motocicletas, e noventa para os demais veículos. Em pista simples, é cem para esses mesmos veículos, e noventa para os demais. Nas estradas, sessenta para qualquer veículo." },
+    { "voz": "ana", "texto": "O macete: pista dupla é cento e dez, simples é cem, demais veículos é noventa nos dois casos, e estrada é sessenta para todos. Ônibus e caminhões são demais veículos, então noventa. E cuidado com questões antigas, que trazem os valores de antes da Lei quatorze mil quatrocentos e quarenta, de dois mil e vinte e dois." },
+    { "voz": "pedro", "texto": "Por fim, o artigo sessenta e dois: a velocidade mínima. É a metade da máxima estabelecida. Cento e dez vira cinquenta e cinco, cem vira cinquenta, noventa vira quarenta e cinco, e sessenta vira trinta. Mas tem ressalva: as condições operacionais de trânsito e da via." },
+    { "voz": "ana", "texto": "Então, se a questão disser que a mínima vale em nenhuma situação, ou sempre, desconfie. O artigo sessenta e dois tem ressalva." },
+    { "voz": "pedro", "texto": "Para fechar: trânsito é PVA fazendo CPEO, via é a casa inteira e pista é só a sala dos veículos, rodovia tem asfalto e estrada é terra, e as velocidades são oitenta, sessenta, quarenta e trinta nas urbanas." },
+    { "voz": "ana", "texto": "Agora é com você. Faça as questões do bloco, marque o que errou e volte nos macetes. Bons estudos, e até a próxima aula." }
+  ]
+}

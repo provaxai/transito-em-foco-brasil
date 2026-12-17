@@ -1,0 +1,838 @@
+{
+  "id": "aula-37",
+  "numero": 37,
+  "titulo": "Passageiros em veículo de carga ou misto: Resolução 508/2014",
+  "resumoAula": "A Resolução 508/2014: autorização precária (até 12 meses, sem linha de ônibus), requisitos de adaptação do veículo, lotação de 35 dm² por pessoa, vedações, habilitação do condutor e as infrações do CTB aplicáveis.",
+  "edital": "O edital PRF/Cebraspe nº 1/2021 cita a Resolução CONTRAN nº 508/2014. No índice oficial de resoluções do CONTRAN que consultei, ela não aparece como revogada (revogou a Res. 82/1998); não encontrei alteração posterior no índice. Texto lido: a resolução inteira (dez artigos). Conferi no texto do CTB os arts. 108, 162 III, 168, 230 II, 232 e 235. Art. 231, VII (lotação excedente): gravíssima, multa de R$ 293,47, 7 pontos e remoção do veículo, conferido no texto do CTB (bloco de penalidade dos incisos VII e VIII, arts. 258 e 259) e confirmado pela informação trazida pelo usuário. A resolução remete, no art. 8º, V, ao inciso II do art. 6º para o curso especializado, mas o curso está no inciso III; mantive o texto oficial. A aula também não estudou a Res. 205/2006 e a Res. 268/2008, citadas pela 508.",
+  "tempoEstimadoMin": 60,
+  "radar": {
+    "baseadoEm": "Texto integral da Resolução 508/2014 e CTB, arts. 108, 162 III, 168, 230 II, 232 e 235. Todas as questões são inéditas.",
+    "peso": "Aula de peso 2. Caem o prazo de 12 meses, a regra de só valer sem linha de ônibus, as vedações (menor de 10 anos, em pé, basculante) e a relação entre cada irregularidade e o artigo do CTB.",
+    "pegadinhas": [
+      "Autorização precária: no máximo 12 meses, só onde não há linha regular de ônibus, mesmo município ou municípios limítrofes.",
+      "Veículo: bancos com cinto, cobertura, proteção lateral rígida de 2,10 m, escada, ventilação; CSV de ITL e vistoria.",
+      "Lotação: 35 dm² por pessoa, incluindo o encarregado da cobrança.",
+      "Vedado: menor de 10 anos, em pé, carga junto, basculante e boiadeiro, combinação, partes externas.",
+      "CNH: B até 3.500 kg e 8 lugares; C acima de 3.500 kg; D com curso acima de 8 lugares.",
+      "Sem autorização ou vencida: art. 230, II; menor de 10 anos: art. 168; categoria errada: art. 162, III; partes externas: art. 235."
+    ]
+  },
+  "blocos": [
+    {
+      "id": "a37-b1",
+      "titulo": "Autorização precária, adaptação do veículo e documento de autorização (Res. 508/2014, arts. 1º a 4º)",
+      "incidencia": "alta",
+      "lei": {
+        "artigo": "Res. CONTRAN 508/2014, arts. 1º a 4º; CTB, art. 108",
+        "texto": "Art. 1º A autoridade com circunscrição sobre a via poderá autorizar, eventualmente e a título precário, a circulação de veículo de carga ou misto transportando passageiros no compartimento de cargas, desde que sejam cumpridos os requisitos estabelecidos nesta Resolução.\n\n§1º A autorização será expedida pelo órgão com circunscrição sobre a via não podendo ultrapassar o prazo previsto no parágrafo único do Art. 108 do CTB.\n\n§2º Em trajeto que utilize mais de uma via com autoridades de trânsito com circunscrição diversa, a autorização deve ser concedida por cada uma das autoridades para o respectivo trecho a ser utilizado.\n\nArt. 2º A circulação de que trata o artigo 1º só poderá ser autorizada entre localidades de origem e destino que estiverem situadas em um mesmo município ou entre municípios limítrofes, quando não houver linha regular de ônibus.\n\nArt. 3º Os veículos a serem utilizados no transporte de que trata esta Resolução devem ser adaptados, no mínimo, com: I. bancos, na quantidade suficiente para todos os passageiros, revestidos de espuma, com encosto e cinto de segurança, fixados na estrutura da carroceria; II. carroceria com cobertura, barra de apoio para as mãos, proteção lateral rígida, com dois metros e dez centímetros de altura livre, de material de boa qualidade e resistência estrutural, que evite o esmagamento e a projeção de pessoas em caso de acidente com o veículo; III. escada para acesso, com corrimão; IV. cabine e carroceria com ventilação, garantida a comunicação entre motorista e passageiros; V. compartimento resistente e fixo para a guarda das ferramentas e materiais, separado dos passageiros, no caso de transporte de trabalhadores; VI. sinalização luminosa, na forma do inciso VIII do artigo 29 do CTB e da Resolução nº 268, de 15 de fevereiro de 2008, no caso de transporte de pessoas vinculadas à prestação de serviço em obras na via.\n\nParágrafo único. Os veículos referidos neste artigo só poderão ser utilizados após expedição do Certificado de Segurança Veicular - CSV, expedido por Instituição Técnica Licenciada - ITL, e vistoria da autoridade competente para conceder a autorização de trânsito.\n\nArt. 4º Satisfeitos os requisitos enumerados no artigo anterior, a autoridade com circunscrição sobre a via, declarando a não existência de linha regular de ônibus, estabelecerá no documento de autorização os seguintes elementos técnicos: I. identificação do órgão de trânsito e da autoridade; II. marca, modelo, espécie, ano de fabricação, placa e UF do veículo; III. identificação do proprietário do veículo; IV. o número de passageiros (lotação a ser transportado; V. o local de origem e de destino do transporte; VI. o itinerário a ser percorrido; e VII. o prazo de validade da autorização.\n\n§1º O número máximo de pessoas admitidas no transporte será calculado na base de 35dm2 (trinta e cinco decímetros quadrados) do espaço útil da carroceria por pessoa, incluindo-se o encarregado da cobrança de passagem e atendimento aos passageiros.\n\n§2º A autorização de que trata este artigo é de porte obrigatório.\n\nCTB, art. 108 (conferido): Onde não houver linha regular de ônibus, a autoridade com circunscrição sobre a via poderá autorizar, a título precário, o transporte de passageiros em veículo de carga ou misto, desde que obedecidas as condições de segurança estabelecidas neste Código e pelo CONTRAN.\n\nParágrafo único. A autorização citada no caput não poderá exceder a doze meses, prazo a partir do qual a autoridade pública responsável deverá implantar o serviço regular de transporte coletivo de passageiros, em conformidade com a legislação pertinente e com os dispositivos deste Código."
+      },
+      "explicacao": "**Situação do edital:** a **Resolução CONTRAN 508/2014** consta do edital e, no índice oficial do CONTRAN que consultei, **não aparece como revogada** (ela própria **revogou a Resolução 82/1998**). Eu **li a resolução inteira**. Não encontrei, no índice, alteração posterior. A base legal é o **art. 108 do CTB**.\n\n**A ideia central:** **transportar PESSOAS na carroceria (compartimento de carga) de um veículo de CARGA ou MISTO** é **proibido por regra** (**art. 230, II, do CTB**), mas a autoridade pode **autorizar, EVENTUALMENTE e A TÍTULO PRECÁRIO**, **onde NÃO houver linha regular de ônibus** (**art. 108 do CTB** e **art. 1º** da resolução).\n\n**QUEM autoriza e POR QUANTO TEMPO (art. 1º):** **a autoridade com circunscrição sobre a via**; a autorização **não pode ultrapassar 12 MESES** (**parágrafo único do art. 108 do CTB**), prazo a partir do qual a autoridade **deve implantar o serviço regular de transporte coletivo**. **Trajeto com mais de uma via e autoridades diferentes:** **cada autoridade autoriza o SEU trecho** (§ 2º).\n\n**ONDE (art. 2º):** **só entre origem e destino no MESMO município ou em municípios LIMÍTROFES**, **quando não houver linha regular de ônibus**.\n\n**O VEÍCULO TEM DE SER ADAPTADO (art. 3º), no mínimo, com:**\n\n**(I)** **bancos** em quantidade suficiente para **todos**, **com espuma, encosto e CINTO DE SEGURANÇA**, **fixados na estrutura da carroceria**;\n\n**(II)** **carroceria com COBERTURA**, **barra de apoio para as mãos** e **proteção lateral RÍGIDA com 2,10 m de altura livre**, que evite **esmagamento e projeção** de pessoas;\n\n**(III)** **escada de acesso, com corrimão**;\n\n**(IV)** **cabine e carroceria com VENTILAÇÃO**, **garantida a comunicação entre motorista e passageiros**;\n\n**(V)** **compartimento resistente e fixo para ferramentas e materiais, SEPARADO dos passageiros** (transporte de **trabalhadores**);\n\n**(VI)** **sinalização luminosa** (transporte de pessoas vinculadas a **obras na via**).\n\n**ANTES DE USAR (parágrafo único):** **Certificado de Segurança Veicular (CSV)**, expedido por **Instituição Técnica Licenciada (ITL)**, **e vistoria** da autoridade que concede a autorização.\n\n**O DOCUMENTO DE AUTORIZAÇÃO (art. 4º)**, depois de **declarada a inexistência de linha regular de ônibus**, traz: **órgão e autoridade**; **marca, modelo, espécie, ano, placa e UF**; **proprietário**; **número de passageiros (lotação)**; **origem e destino**; **itinerário**; **prazo de validade**.\n\n**LOTAÇÃO (§ 1º):** **35 dm² do espaço útil da carroceria POR PESSOA**, **incluindo o encarregado da cobrança e atendimento**. **A autorização é de PORTE OBRIGATÓRIO (§ 2º).**",
+      "resumo": [
+        "A autoridade com circunscrição sobre a via pode autorizar, eventualmente e a título precário, o transporte de passageiros no compartimento de carga de veículo de carga ou misto, onde não houver linha regular de ônibus.",
+        "A autorização não pode exceder 12 meses (art. 108, parágrafo único, do CTB); cada autoridade autoriza o seu trecho.",
+        "Só vale entre origem e destino no mesmo município ou em municípios limítrofes, quando não houver linha regular de ônibus.",
+        "O veículo deve ter bancos com espuma, encosto e cinto fixados na carroceria, cobertura, barra de apoio, proteção lateral rígida de 2,10 m de altura livre, escada com corrimão, ventilação e comunicação com o motorista.",
+        "Para trabalhadores, compartimento fixo e separado para ferramentas; para obras na via, sinalização luminosa.",
+        "Antes do uso, exige-se o CSV de ITL e vistoria da autoridade que concede a autorização.",
+        "O documento traz órgão, veículo, proprietário, lotação, origem e destino, itinerário e prazo de validade.",
+        "Lotação: 35 dm² de espaço útil da carroceria por pessoa, incluindo o encarregado; a autorização é de porte obrigatório."
+      ],
+      "macete": "PRECÁRIO = no máx. 12 MESES, só SEM linha de ônibus, MESMO município ou LIMÍTROFES. Veículo: banco + CINTO · cobertura · lateral RÍGIDA 2,10 m · escada · ventilação · CSV (ITL) + vistoria. Lotação: 35 dm² por pessoa. Autorização: PORTE OBRIGATÓRIO.",
+      "pegadinhas": [
+        "Dizer que a autorização pode durar mais de 12 meses (limite do art. 108, parágrafo único, do CTB).",
+        "Dizer que pode ser autorizada entre quaisquer municípios (mesmo município ou limítrofes).",
+        "Dizer que pode ser autorizada havendo linha regular de ônibus (só quando não houver).",
+        "Dizer que uma só autoridade autoriza o trajeto inteiro, em vias de circunscrições diferentes (cada uma autoriza o seu trecho).",
+        "Trocar a altura da proteção lateral (2,10 m de altura livre).",
+        "Esquecer que o encarregado da cobrança entra no cálculo da lotação.",
+        "Dizer que o CSV dispensa a vistoria da autoridade (exige CSV e vistoria)."
+      ],
+      "questoes": [
+        {
+          "id": "a37-q01",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "A autoridade com circunscrição sobre a via poderá autorizar, eventualmente e a título precário, a circulação de veículo de carga ou misto transportando passageiros no compartimento de cargas, desde que cumpridos os requisitos da resolução.",
+          "gabarito": "C",
+          "comentario": "Certo. A autoridade com circunscrição sobre a via pode autorizar, eventualmente e a título precário, a circulação de veículo de carga ou misto transportando passageiros no compartimento de cargas, desde que cumpridos os requisitos da resolução (Res. 508/2014, art. 1º). Isso espelha o art. 108 do CTB, que vale onde não há linha regular de ônibus.",
+          "dispositivo": "Res. CONTRAN 508/2014, art. 1º"
+        },
+        {
+          "id": "a37-q02",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "A autorização não pode ultrapassar o prazo previsto no parágrafo único do art. 108 do CTB, que é de doze meses.",
+          "gabarito": "C",
+          "comentario": "Certo. A autorização não pode ultrapassar o prazo do parágrafo único do art. 108 do CTB, que é de doze meses (Res. 508/2014, art. 1º, § 1º, e CTB, art. 108, parágrafo único). Ela é expedida pelo órgão com circunscrição sobre a via.",
+          "dispositivo": "Res. CONTRAN 508/2014, art. 1º, § 1º; CTB, art. 108"
+        },
+        {
+          "id": "a37-q03",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "A autorização para transporte de passageiros em veículo de carga pode ser concedida por até dois anos, renovável por igual período.",
+          "gabarito": "E",
+          "comentario": "Errado. A autorização para transportar passageiros em veículo de carga ou misto não pode exceder doze meses (CTB, art. 108, parágrafo único), e não dois anos com renovação por igual período. Ela é a título precário e eventual.",
+          "dispositivo": "CTB, art. 108, p. único"
+        },
+        {
+          "id": "a37-q04",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Em trajeto que utilize mais de uma via com autoridades de trânsito de circunscrições diversas, a autorização deve ser concedida por cada uma delas para o respectivo trecho.",
+          "gabarito": "C",
+          "comentario": "Certo. Em trajeto que utilize mais de uma via com autoridades de trânsito de circunscrições diversas, a autorização deve ser concedida por cada uma delas para o respectivo trecho (Res. 508/2014, art. 1º, § 2º).",
+          "dispositivo": "Res. CONTRAN 508/2014, art. 1º, § 2º"
+        },
+        {
+          "id": "a37-q05",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "A circulação só poderá ser autorizada entre localidades de origem e destino situadas em um mesmo município ou entre municípios limítrofes, quando não houver linha regular de ônibus.",
+          "gabarito": "C",
+          "comentario": "Certo. A circulação só pode ser autorizada entre localidades de origem e destino situadas no mesmo município ou entre municípios limítrofes, quando não houver linha regular de ônibus (art. 2º).",
+          "dispositivo": "Res. CONTRAN 508/2014, art. 2º"
+        },
+        {
+          "id": "a37-q06",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "A autorização pode ligar municípios que não sejam limítrofes, desde que o trajeto seja curto.",
+          "gabarito": "E",
+          "comentario": "Errado. A autorização só vale entre localidades do mesmo município ou de municípios limítrofes (art. 2º). A brevidade do trajeto não substitui essa condição.",
+          "dispositivo": "Res. CONTRAN 508/2014, art. 2º"
+        },
+        {
+          "id": "a37-q07",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Havendo linha regular de ônibus, a autoridade pode ainda autorizar o transporte de passageiros em veículo de carga, a título precário.",
+          "gabarito": "E",
+          "comentario": "A autorização só é possível onde não houver linha regular de ônibus.",
+          "dispositivo": "CTB, art. 108; Res. CONTRAN 508/2014, art. 2º"
+        },
+        {
+          "id": "a37-q08",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Os veículos devem ter bancos, em quantidade suficiente para todos os passageiros, revestidos de espuma, com encosto e cinto de segurança, fixados na estrutura da carroceria.",
+          "gabarito": "C",
+          "comentario": "Certo. Os veículos devem ser adaptados, no mínimo, com bancos em quantidade suficiente para todos os passageiros, revestidos de espuma, com encosto e cinto de segurança, fixados na estrutura da carroceria (art. 3º, I). Se a adaptação não está adequada, aplica-se o art. 230, II (art. 8º, I, c).",
+          "dispositivo": "Res. CONTRAN 508/2014, art. 3º, I"
+        },
+        {
+          "id": "a37-q09",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "A carroceria deve ter cobertura, barra de apoio para as mãos e proteção lateral rígida com sete metros e dez centímetros de altura livre.",
+          "gabarito": "E",
+          "comentario": "Errado. O item trocou “dois metros” por “sete metros”; o correto é “dois metros”. (Res. CONTRAN 508/2014, art. 3º, II).",
+          "dispositivo": "Res. CONTRAN 508/2014, art. 3º, II"
+        },
+        {
+          "id": "a37-q10",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "A proteção lateral da carroceria deve ter altura livre de um metro e dez centímetros.",
+          "gabarito": "E",
+          "comentario": "Errado. A proteção lateral rígida da carroceria deve ter dois metros e dez centímetros de altura livre, e não um metro e dez (art. 3º, II). O objetivo é evitar o esmagamento e a projeção de pessoas em caso de acidente.",
+          "dispositivo": "Res. CONTRAN 508/2014, art. 3º, II"
+        },
+        {
+          "id": "a37-q11",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Os veículos devem ter escada de acesso com corrimão, e cabine e carroceria com ventilação, garantida a comunicação entre motorista e passageiros.",
+          "gabarito": "C",
+          "comentario": "Certo. Os veículos devem ter escada de acesso com corrimão (inciso III) e cabine e carroceria com ventilação, garantida a comunicação entre motorista e passageiros (inciso IV) (art. 3º).",
+          "dispositivo": "Res. CONTRAN 508/2014, art. 3º, III e IV"
+        },
+        {
+          "id": "a37-q12",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "No transporte de trabalhadores, deve haver compartimento resistente e fixo para guarda de ferramentas e materiais, separado dos passageiros.",
+          "gabarito": "C",
+          "comentario": "Certo. No transporte de trabalhadores, deve haver compartimento resistente e fixo para a guarda das ferramentas e materiais, separado dos passageiros (art. 3º, V).",
+          "dispositivo": "Res. CONTRAN 508/2014, art. 3º, V"
+        },
+        {
+          "id": "a37-q13",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Os veículos só poderão ser utilizados após a expedição do Certificado de Segurança Veicular por Instituição Técnica Licenciada e a vistoria da autoridade competente para conceder a autorização.",
+          "gabarito": "C",
+          "comentario": "Certo. Os veículos só podem ser usados depois da expedição do Certificado de Segurança Veicular (CSV), por Instituição Técnica Licenciada (ITL), e da vistoria da autoridade competente para conceder a autorização (art. 3º, parágrafo único). São duas exigências cumulativas.",
+          "dispositivo": "Res. CONTRAN 508/2014, art. 3º, p. único"
+        },
+        {
+          "id": "a37-q14",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Com o Certificado de Segurança Veicular, fica dispensada a vistoria da autoridade que concede a autorização.",
+          "gabarito": "E",
+          "comentario": "Errado. O CSV não dispensa a vistoria da autoridade que concede a autorização: exigem-se o CSV e também a vistoria da autoridade competente (art. 3º, parágrafo único).",
+          "dispositivo": "Res. CONTRAN 508/2014, art. 3º, p. único"
+        },
+        {
+          "id": "a37-q15",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "No documento de autorização constam, entre outros elementos, o número de passageiros, o local de origem e de destino, o itinerário e o prazo de validade.",
+          "gabarito": "C",
+          "comentario": "Certo. No documento de autorização constam, entre outros elementos, a identificação do órgão e da autoridade, os dados do veículo e do proprietário, o número de passageiros (lotação), o local de origem e de destino, o itinerário e o prazo de validade (art. 4º, I a VII). A autoridade declara a inexistência de linha regular de ônibus.",
+          "dispositivo": "Res. CONTRAN 508/2014, art. 4º"
+        },
+        {
+          "id": "a37-q16",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O número máximo de pessoas admitidas é calculado na base de 35 dm² do espaço útil da carroceria por pessoa, incluindo o encarregado da cobrança de passagem e atendimento aos passageiros.",
+          "gabarito": "C",
+          "comentario": "Certo. O número máximo de pessoas admitidas é calculado na base de 35 dm² do espaço útil da carroceria por pessoa, incluindo o encarregado da cobrança de passagem e do atendimento aos passageiros (art. 4º, § 1º). Exceder o número autorizado é infração do art. 231, VII (art. 8º, II).",
+          "dispositivo": "Res. CONTRAN 508/2014, art. 4º, § 1º",
+          "soSimulado": true
+        },
+        {
+          "id": "a37-q17",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O encarregado da cobrança de passagem não entra no cálculo da lotação do compartimento.",
+          "gabarito": "E",
+          "comentario": "O cálculo inclui o encarregado da cobrança e do atendimento aos passageiros.",
+          "dispositivo": "Res. CONTRAN 508/2014, art. 4º, § 1º",
+          "soSimulado": true
+        },
+        {
+          "id": "a37-q18",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "A autorização de que trata o art. 4º é de porte obrigatório.",
+          "gabarito": "C",
+          "comentario": "Certo. A autorização de que trata o art. 4º é de porte obrigatório (art. 4º, § 2º). Quem não a porta, junto com a falta do curso especializado, responde pelo art. 232 do CTB (art. 8º, V).",
+          "dispositivo": "Res. CONTRAN 508/2014, art. 4º, § 2º",
+          "soSimulado": true
+        },
+        {
+          "id": "a37-q19",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "A autorização a título precário é concedida em caráter permanente, enquanto o veículo estiver adaptado.",
+          "gabarito": "E",
+          "comentario": "É eventual e a título precário, com prazo que não pode exceder doze meses.",
+          "dispositivo": "Res. CONTRAN 508/2014, art. 1º; CTB, art. 108",
+          "soSimulado": true
+        },
+        {
+          "id": "a37-q20",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Os bancos do compartimento devem ser fixados na estrutura da carroceria e dispensam cinto de segurança, por serem de uso eventual.",
+          "gabarito": "E",
+          "comentario": "Devem ter espuma, encosto e cinto de segurança, fixados na estrutura da carroceria.",
+          "dispositivo": "Res. CONTRAN 508/2014, art. 3º, I",
+          "soSimulado": true
+        },
+        {
+          "id": "a37-q21",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "A autorização de trânsito pode ser guardada na sede da empresa, não sendo de porte obrigatório no veículo.",
+          "gabarito": "E",
+          "comentario": "Errado. A autorização é de porte obrigatório (art. 4º, § 2º), e deve acompanhar o veículo, e não ficar na sede da empresa.",
+          "dispositivo": "Res. CONTRAN 508/2014, art. 4º, § 2º",
+          "soSimulado": true
+        },
+        {
+          "id": "a37-q22",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O CSV a que se refere o art. 3º é expedido por Instituição Técnica Licenciada.",
+          "gabarito": "C",
+          "comentario": "Certo. O CSV a que se refere o art. 3º é expedido por Instituição Técnica Licenciada (ITL) (art. 3º, parágrafo único).",
+          "dispositivo": "Res. CONTRAN 508/2014, art. 3º, p. único",
+          "soSimulado": true
+        },
+        {
+          "id": "a37-q54",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Nos termos da Resolução CONTRAN nº 508/2014, a circulação de veículo de carga ou misto transportando passageiros no compartimento de cargas, em trajeto que utilize mais de uma via com autoridades de trânsito com circunscrição diversa, deverá ser autorizada por cada uma das autoridades com circunscrição sobre os trechos a serem utilizados.",
+          "gabarito": "C",
+          "comentario": "Passo a passo: a Resolução CONTRAN nº 508/2014 (art. 1º, § 2º) manda que, em trajeto que utilize mais de uma via com autoridades de trânsito de circunscrição diversa, cada autoridade autorize o seu trecho. Não basta uma autorização única. CERTO.",
+          "dispositivo": "Res. CONTRAN 508/2014, art. 1º, § 2º",
+          "soSimulado": true
+        },
+        {
+          "id": "a37-q55",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O veículo de carga ou misto que transporte passageiros no compartimento de cargas deverá passar por adaptações, nos termos da Resolução CONTRAN nº 508/2014. Nesse sentido, fixação na estrutura da carroceria, revestimento em espuma, cinto de segurança e encosto para cabeça são obrigatórios sobre os bancos.",
+          "gabarito": "E",
+          "comentario": "Passo a passo: o veículo deve ser adaptado, no mínimo, com bancos em quantidade suficiente para todos os passageiros, revestidos de espuma, com encosto (mas NÃO encosto de cabeça) e cinto de segurança, fixados na estrutura da carroceria. O item acrescenta \"encosto para cabeça\". ERRADO.",
+          "dispositivo": "Res. CONTRAN 508/2014, art. 2º",
+          "soSimulado": true
+        },
+        {
+          "id": "a37-q56",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Segundo a Resolução CONTRAN nº 508/2014, o número máximo de pessoas admitidas no transporte será calculado na base de 30 dm² do espaço útil da carroceria por pessoa, incluindo-se o encarregado da cobrança de passagem e atendimento aos passageiros.",
+          "gabarito": "E",
+          "comentario": "Passo a passo: o número máximo de pessoas é calculado na base de 35 dm² do espaço útil da carroceria por pessoa, incluindo o encarregado da cobrança de passagem e atendimento aos passageiros (art. 4º, § 1º). O item fala em 30 dm². ERRADO. Macete: 35.",
+          "dispositivo": "Res. CONTRAN 508/2014, art. 4º, § 1º",
+          "soSimulado": true
+        }
+      ]
+    },
+    {
+      "id": "a37-b2",
+      "titulo": "Vedações, habilitação do condutor e infrações (Res. 508/2014, arts. 5º a 10)",
+      "incidencia": "alta",
+      "lei": {
+        "artigo": "Res. CONTRAN 508/2014, arts. 5º a 10; CTB, arts. 162, III, 168, 230, II, 231, VII, 232 e 235",
+        "texto": "Art. 5º Além das exigências estabelecidas nos demais artigos desta Resolução, para o transporte de passageiros em veículos de carga ou misto, é vedado: I. transportar passageiros com idade inferior a 10 anos; II. transportar passageiros em pé; III. transportar cargas no mesmo ambiente dos passageiros; IV. utilizar veículos de carga tipo basculante e boiadeiro; V. utilizar combinação de veículos. VI. transportar passageiros nas partes externas.\n\nArt. 6º Para a circulação de veículos de que trata o artigo 1º, o condutor deve estar habilitado: I. na categoria B, se o transporte for realizado em veículo cujo peso bruto total não exceda a três mil e quinhentos quilogramas e cuja lotação não exceda a oito lugares, excluído o do condutor; II. na categoria C, se o transporte for realizado em veículo cujo peso bruto total exceda a três mil e quinhentos quilogramas; III. na categoria D e ter o curso especializado para o transporte coletivo de passageiros, se o transporte for realizado em veículo cuja lotação exceda a oito lugares, excluído o do condutor;\n\nParágrafo único. Para determinação da lotação de que tratam os incisos deste artigo deverá ser considerada, além da lotação do compartimento de passageiros, a lotação do compartimento de carga após a adaptação.\n\nArt. 7º As autoridades com circunscrição sobre as vias a serem utilizadas no percurso pretendido são competentes para autorizar, permitir e fiscalizar esse transporte por meio de seus órgãos próprios.\n\nArt. 8º Pela inobservância ao disposto nesta Resolução, fica o proprietário ou o condutor do veículo, nos termos do artigo 257 do CTB, independentemente das demais penalidades previstas e outras legislações, sujeitos às penalidades e medidas administrativas previstas nos seguintes artigos: I. art. 230, inciso II, do CTB: a) transporte de passageiro em compartimento de carga sem autorização ou com a autorização vencida; b) inobservância do itinerário; c) se o veículo não estiver devidamente adaptado na forma estabelecida no artigo 3º desta Resolução; d) utilização dos veículos previstos nos incisos V e VI do art. 5º; transportar passageiros em pé. II. art. 231, inciso VII, do CTB, por exceder o número de passageiros autorizado pela autoridade competente; III. art. 168 do CTB, se o (s) passageiro(s) transportado no compartimento de carga for menor de 10 (dez) anos; e IV. art. 162, inciso III, do CTB, se o condutor possuir habilitação de categoria diferente da do veículo que esteja conduzindo, conforme art. 6º; V. artigo 232 do CTB, combinado com o artigo 2º da Resolução nº 205, de 20 de outubro de 2006, se o condutor não possuir o curso especializado para o transporte coletivo de passageiros, conforme inciso II do art. 6º, e se não portar a autorização de trânsito. VI. artigo 235 do CTB, por transportar passageiros, animais ou cargas nas partes externas dos veículos.\n\nArt. 9º Esta Resolução entra em vigor na data de sua publicação.\n\nArt. 10 Fica revogada a Resolução CONTRAN nº 82/1998.\n\nCTB (conferido): Art. 230, II - transportando passageiros em compartimento de carga, salvo por motivo de força maior, com permissão da autoridade competente e na forma estabelecida pelo CONTRAN: Infração - gravíssima; Penalidade - multa e apreensão do veículo; Medida administrativa - remoção do veículo. Art. 162, III - com Carteira Nacional de Habilitação ou Permissão para Dirigir de categoria diferente da do veículo que esteja conduzindo: Infração - gravíssima; Penalidade - multa (duas vezes); Medida administrativa - retenção do veículo até a apresentação de condutor habilitado. Art. 168 - Transportar crianças em veículo automotor sem observância das normas de segurança especiais estabelecidas neste Código: Infração - gravíssima; Penalidade - multa; Medida administrativa - retenção do veículo até que a irregularidade seja sanada. Art. 232 - Conduzir veículo sem os documentos de porte obrigatório referidos neste Código: Infração - leve; Penalidade - multa; Medida administrativa - retenção do veículo até a apresentação do documento. Art. 235 - Conduzir pessoas, animais ou carga nas partes externas do veículo, salvo nos casos devidamente autorizados: Infração - grave; Penalidade - multa; Medida administrativa - retenção do veículo para transbordo. Art. 231: VII - com lotação excedente; VIII - efetuando transporte remunerado de pessoas ou bens, quando não for licenciado para esse fim, salvo casos de força maior ou com permissão da autoridade competente: Infração - gravíssima; Penalidade - multa; Medida administrativa - remoção do veículo. Art. 258: infração de natureza gravíssima, punida com multa no valor de R$ 293,47. Art. 259: gravíssima - sete pontos."
+      },
+      "explicacao": "**O QUE É PROIBIDO (art. 5º), mesmo com autorização:**\n\n**(I)** passageiros com **menos de 10 ANOS**;\n\n**(II)** passageiros **EM PÉ**;\n\n**(III)** **carga no MESMO AMBIENTE** dos passageiros;\n\n**(IV)** veículos de carga **BASCULANTE** e **BOIADEIRO**;\n\n**(V)** **COMBINAÇÃO de veículos**;\n\n**(VI)** passageiros **nas partes EXTERNAS**.\n\n**HABILITAÇÃO DO CONDUTOR (art. 6º):**\n\n**Categoria B:** veículo com **PBT de até 3.500 kg** **e lotação de até 8 lugares** (**sem contar o condutor**).\n\n**Categoria C:** veículo com **PBT acima de 3.500 kg**.\n\n**Categoria D + curso especializado para transporte coletivo de passageiros:** veículo com **lotação acima de 8 lugares** (**sem contar o condutor**).\n\n**Para a lotação, conta também a do compartimento de carga depois da adaptação** (parágrafo único): **não só a cabine**.\n\n**Quem fiscaliza (art. 7º):** **as autoridades com circunscrição sobre as vias do percurso** autorizam, permitem e fiscalizam.\n\n**INFRAÇÕES (art. 8º)**, aplicadas ao **proprietário ou ao condutor, nos termos do art. 257 do CTB**, **sem prejuízo de outras penalidades**:\n\n**Art. 230, II, do CTB** (**gravíssima, multa e APREENSÃO do veículo, remoção**): **transportar passageiro em compartimento de carga SEM autorização ou com autorização VENCIDA**; **inobservar o ITINERÁRIO**; **veículo NÃO adaptado conforme o art. 3º**; **usar combinação de veículos ou levar passageiros nas partes externas (art. 5º, V e VI)**; **passageiros em pé**.\n\n**Art. 231, VII, do CTB** (**lotação excedente**; **gravíssima, multa (R$ 293,47) e 7 pontos, remoção do veículo**): **exceder o número de passageiros autorizado**.\n\n**Art. 168 do CTB** (**gravíssima, multa e retenção até sanar**): **passageiro menor de 10 anos** no compartimento de carga.\n\n**Art. 162, III, do CTB** (**gravíssima, multa 2 vezes, retenção até condutor habilitado**): **habilitação de categoria diferente da do veículo**, conforme o art. 6º.\n\n**Art. 232 do CTB** (**leve, multa, retenção até apresentar o documento**), combinado com o **art. 2º da Res. 205/2006**: **condutor sem o curso especializado** para transporte coletivo e **sem portar a autorização de trânsito**. **Observação: no texto da resolução, essa alínea remete ao \"inciso II do art. 6º\", mas o curso especializado está no inciso III; ficou assim no texto oficial.**\n\n**Art. 235 do CTB** (**grave, multa, retenção para transbordo**): **passageiros, animais ou cargas nas partes EXTERNAS**.\n\n**Revogação:** a **Res. 508/2014** **revogou a Res. 82/1998** (art. 10) e entrou em vigor **na data da publicação** (art. 9º).\n\n**Sobre o art. 231, VII:** no texto do CTB, os incisos **VII (lotação excedente)** e **VIII (transporte remunerado sem licença para isso)** **dividem o mesmo bloco de penalidade**: **infração gravíssima, multa e remoção do veículo**. Gravíssima vale **R$ 293,47 e 7 pontos** (**art. 258 e art. 259 do CTB**).",
+      "resumo": [
+        "Mesmo com autorização, é vedado: passageiros com menos de 10 anos, em pé, carga no mesmo ambiente, veículo basculante ou boiadeiro, combinação de veículos e passageiros nas partes externas.",
+        "Habilitação: B (PBT até 3.500 kg e até 8 lugares, sem contar o condutor); C (PBT acima de 3.500 kg); D com curso especializado de transporte coletivo (mais de 8 lugares, sem contar o condutor).",
+        "Para a lotação, conta também o compartimento de carga após a adaptação.",
+        "As autoridades com circunscrição sobre as vias do percurso autorizam, permitem e fiscalizam.",
+        "Art. 230, II do CTB: sem autorização ou vencida, inobservância do itinerário, veículo não adaptado, combinação, passageiros externos e em pé (gravíssima, multa e apreensão).",
+        "Art. 231, VII: exceder o número de passageiros autorizado (gravíssima, multa de R$ 293,47, 7 pontos e remoção do veículo).",
+        "Art. 168: passageiro menor de 10 anos; art. 162, III: categoria diferente; art. 232: sem curso especializado e sem a autorização; art. 235: partes externas.",
+        "A Res. 508/2014 revogou a Res. 82/1998 e entrou em vigor na publicação."
+      ],
+      "macete": "PROIBIDO: menor de 10 · em pé · carga junto · basculante/boiadeiro · combinação · parte externa. CNH: B (até 3.500 kg e 8 lugares) · C (acima de 3.500 kg) · D + curso (mais de 8 lugares). Sem autorização/vencida/itinerário/não adaptado = 230, II. Menor de 10 = 168. Categoria errada = 162, III.",
+      "pegadinhas": [
+        "Dizer que crianças de 8 anos podem ir no compartimento (veda menores de 10 anos).",
+        "Dizer que passageiros em pé são permitidos se o trajeto é curto (vedado).",
+        "Dizer que basculante é permitido com cobertura (vedado, assim como boiadeiro).",
+        "Dizer que categoria B serve para veículo com PBT de 5.000 kg (acima de 3.500 kg exige C).",
+        "Esquecer que a lotação inclui o compartimento de carga após a adaptação.",
+        "Dizer que passageiro menor de 10 anos é infração do art. 230, II (a resolução remete ao art. 168).",
+        "Trocar o art. 235 (partes externas) com o art. 230, II."
+      ],
+      "questoes": [
+        {
+          "id": "a37-p01",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "prova",
+            "texto": "PRF 2021 · Cebraspe",
+            "conferido": true
+          },
+          "enunciado": "Ainda com relação às resoluções do CONTRAN e suas alterações, julgue o item subsequente. A circulação de veículos em via pode ocorrer a título precário, sendo vedado o transporte de passageiro que esteja em pé no veículo ou que tenha menos de dezoito anos de idade no caso de transporte de passageiros em veículos de carga ou misto.",
+          "gabarito": "E",
+          "comentario": "Mesmo com a autorização precária, a resolução veda passageiros em pé e passageiros com menos de 10 anos. O item troca esse limite por 18 anos.",
+          "dispositivo": "Res. CONTRAN 508/2014, art. 5º"
+        },
+        {
+          "id": "a37-q23",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Mesmo com autorização, é vedado transportar passageiros com idade inferior a 40 anos no compartimento de carga.",
+          "gabarito": "E",
+          "comentario": "Errado. O item trocou “10 anos” por “40 anos”; o correto é “10 anos”. (Res. CONTRAN 508/2014, art. 5º, I).",
+          "dispositivo": "Res. CONTRAN 508/2014, art. 5º, I"
+        },
+        {
+          "id": "a37-q24",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "É vedado transportar passageiros em pé, utilizar veículos de carga tipo basculante e boiadeiro e utilizar combinação de veículos.",
+          "gabarito": "C",
+          "comentario": "Certo. Nesse transporte, é vedado transportar passageiros em pé (inciso II), utilizar veículos de carga do tipo basculante e boiadeiro (inciso IV) e utilizar combinação de veículos (inciso V) (art. 5º).",
+          "dispositivo": "Res. CONTRAN 508/2014, art. 5º"
+        },
+        {
+          "id": "a37-q25",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "É vedado transportar cargas no mesmo ambiente dos passageiros e transportar passageiros nas partes externas.",
+          "gabarito": "C",
+          "comentario": "Certo. Também é vedado transportar cargas no mesmo ambiente dos passageiros (inciso III) e transportar passageiros nas partes externas (inciso VI) (art. 5º). Há ainda a vedação de passageiros com idade inferior a 10 anos (inciso I).",
+          "dispositivo": "Res. CONTRAN 508/2014, art. 5º"
+        },
+        {
+          "id": "a37-q26",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "É permitido transportar passageiros em pé, se a carroceria tiver barra de apoio para as mãos.",
+          "gabarito": "E",
+          "comentario": "Errado. É vedado transportar passageiros em pé (art. 5º, II), mesmo com barra de apoio para as mãos. A barra é exigência da adaptação (art. 3º, II), e não permite o transporte em pé.",
+          "dispositivo": "Res. CONTRAN 508/2014, art. 5º, II"
+        },
+        {
+          "id": "a37-q27",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O veículo de carga do tipo basculante pode ser utilizado para o transporte de passageiros, desde que adaptado conforme o art. 3º.",
+          "gabarito": "E",
+          "comentario": "Errado. É vedada a utilização de veículos de carga do tipo basculante e boiadeiro para esse transporte (art. 5º, IV), ainda que adaptados conforme o art. 3º.",
+          "dispositivo": "Res. CONTRAN 508/2014, art. 5º, IV"
+        },
+        {
+          "id": "a37-q28",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Pode ser autorizado o transporte de crianças de 8 anos no compartimento de carga, desde que acompanhadas por um adulto.",
+          "gabarito": "E",
+          "comentario": "É vedado transportar passageiros com idade inferior a 10 anos.",
+          "dispositivo": "Res. CONTRAN 508/2014, art. 5º, I"
+        },
+        {
+          "id": "a37-q29",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O condutor deve ter habilitação na categoria B se o veículo tiver peso bruto total de até 1.750 kg e lotação de até oito lugares, excluído o do condutor.",
+          "gabarito": "E",
+          "comentario": "Errado. O item trocou “3.500 kg” por “1.750 kg”; o correto é “3.500 kg”. (Res. CONTRAN 508/2014, art. 6º, I).",
+          "dispositivo": "Res. CONTRAN 508/2014, art. 6º, I"
+        },
+        {
+          "id": "a37-q30",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O condutor deve ter habilitação na categoria C se o veículo tiver peso bruto total superior a 875 kg.",
+          "gabarito": "E",
+          "comentario": "Errado. O item trocou “3.500 kg” por “875 kg”; o correto é “3.500 kg”. (Res. CONTRAN 508/2014, art. 6º, II).",
+          "dispositivo": "Res. CONTRAN 508/2014, art. 6º, II"
+        },
+        {
+          "id": "a37-q31",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Se a lotação do veículo exceder oito lugares, excluído o do condutor, exige-se categoria D e curso especializado para o transporte coletivo de passageiros.",
+          "gabarito": "C",
+          "comentario": "Certo. Se a lotação do veículo exceder oito lugares, excluído o do condutor, exige-se habilitação na categoria D e o curso especializado para o transporte coletivo de passageiros (art. 6º, III). Para até oito lugares e PBT de até 3.500 kg, basta a categoria B (inciso I), e acima de 3.500 kg de PBT, a categoria C (inciso II).",
+          "dispositivo": "Res. CONTRAN 508/2014, art. 6º, III"
+        },
+        {
+          "id": "a37-q32",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Para a determinação da lotação, considera-se, além da lotação do compartimento de passageiros, a lotação do compartimento de carga após a adaptação.",
+          "gabarito": "C",
+          "comentario": "Certo. Para determinar a lotação, considera-se, além da lotação do compartimento de passageiros, a lotação do compartimento de carga após a adaptação (art. 6º, parágrafo único). A lotação total define a categoria exigida do condutor.",
+          "dispositivo": "Res. CONTRAN 508/2014, art. 6º, p. único"
+        },
+        {
+          "id": "a37-q33",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Para determinar a lotação, considera-se apenas a cabine do veículo, já que o compartimento de carga não é destinado a passageiros.",
+          "gabarito": "E",
+          "comentario": "Considera-se também a lotação do compartimento de carga após a adaptação.",
+          "dispositivo": "Res. CONTRAN 508/2014, art. 6º, p. único"
+        },
+        {
+          "id": "a37-q34",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Veículo de carga com peso bruto total de 5.000 kg e lotação de seis lugares pode ser conduzido por habilitado na categoria B.",
+          "gabarito": "E",
+          "comentario": "Com peso bruto total acima de 3.500 kg exige-se a categoria C.",
+          "dispositivo": "Res. CONTRAN 508/2014, art. 6º, II"
+        },
+        {
+          "id": "a37-q35",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "As autoridades com circunscrição sobre as vias do percurso são competentes para autorizar, permitir e fiscalizar esse transporte.",
+          "gabarito": "C",
+          "comentario": "Certo. As autoridades com circunscrição sobre as vias do percurso são competentes para autorizar, permitir e fiscalizar esse transporte, por meio de seus órgãos próprios (art. 7º).",
+          "dispositivo": "Res. CONTRAN 508/2014, art. 7º"
+        },
+        {
+          "id": "a37-q36",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Transportar passageiro em compartimento de carga sem autorização ou com a autorização vencida enseja a aplicação do art. 230, inciso II, do CTB.",
+          "gabarito": "C",
+          "comentario": "Certo. Transportar passageiro em compartimento de carga sem autorização ou com a autorização vencida enseja a aplicação do art. 230, II, do CTB (art. 8º, I, a).",
+          "dispositivo": "Res. CONTRAN 508/2014, art. 8º, I",
+          "soSimulado": true
+        },
+        {
+          "id": "a37-q37",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "A inobservância do itinerário e a inadequação do veículo ao art. 3º também ensejam a aplicação do art. 230, II, do CTB.",
+          "gabarito": "C",
+          "comentario": "Certo. A inobservância do itinerário (alínea b) e o veículo não adaptado na forma do art. 3º (alínea c) também levam ao art. 230, II, do CTB (art. 8º, I). A alínea d inclui ainda a utilização dos veículos vedados (combinação ou passageiros nas partes externas) e o transporte de passageiros em pé.",
+          "dispositivo": "Res. CONTRAN 508/2014, art. 8º, I",
+          "soSimulado": true
+        },
+        {
+          "id": "a37-q38",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O art. 230, II, do CTB é infração gravíssima, com multa e apreensão do veículo, e remoção como medida administrativa.",
+          "gabarito": "C",
+          "comentario": "Certo. O art. 230, II, do CTB é infração gravíssima, com penalidade de multa e apreensão do veículo e medida administrativa de remoção do veículo (CTB, art. 230, II).",
+          "dispositivo": "CTB, art. 230, II",
+          "soSimulado": true
+        },
+        {
+          "id": "a37-q39",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Exceder o número de passageiros autorizado pela autoridade competente enseja a aplicação do art. 231, inciso VII, do CTB.",
+          "gabarito": "C",
+          "comentario": "Certo. Exceder o número de passageiros autorizado pela autoridade competente enseja a aplicação do art. 231, VII, do CTB (art. 8º, II). O art. 231, VII é infração gravíssima, com multa e remoção do veículo.",
+          "dispositivo": "Res. CONTRAN 508/2014, art. 8º, II",
+          "soSimulado": true
+        },
+        {
+          "id": "a37-q40",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Se o passageiro transportado no compartimento de carga for menor de 11 anos, aplica-se o art. 168 do CTB.",
+          "gabarito": "E",
+          "comentario": "Errado. O item trocou “10 anos” por “11 anos”; o correto é “10 anos”. (Res. CONTRAN 508/2014, art. 8º, III).",
+          "dispositivo": "Res. CONTRAN 508/2014, art. 8º, III",
+          "soSimulado": true
+        },
+        {
+          "id": "a37-q41",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Se o condutor possuir habilitação de categoria diferente da do veículo que conduz, conforme o art. 6º, aplica-se o art. 162, inciso III, do CTB.",
+          "gabarito": "C",
+          "comentario": "Certo. Se o condutor tem habilitação de categoria diferente da do veículo que conduz, conforme o art. 6º, aplica-se o art. 162, III, do CTB (art. 8º, IV). É infração gravíssima, com multa (duas vezes).",
+          "dispositivo": "Res. CONTRAN 508/2014, art. 8º, IV",
+          "soSimulado": true
+        },
+        {
+          "id": "a37-q42",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O art. 162, III, do CTB é infração gravíssima, com multa (quatro vezes) e retenção do veículo até a apresentação de condutor habilitado.",
+          "gabarito": "E",
+          "comentario": "Errado. O item trocou “duas vezes” por “quatro vezes”; o correto é “duas vezes”. (CTB, art. 162, III).",
+          "dispositivo": "CTB, art. 162, III",
+          "soSimulado": true
+        },
+        {
+          "id": "a37-q43",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Transportar passageiros, animais ou cargas nas partes externas dos veículos enseja a aplicação do art. 235 do CTB.",
+          "gabarito": "C",
+          "comentario": "Certo. Transportar passageiros, animais ou cargas nas partes externas dos veículos enseja a aplicação do art. 235 do CTB (art. 8º, VI). É infração grave, com multa e retenção do veículo para transbordo.",
+          "dispositivo": "Res. CONTRAN 508/2014, art. 8º, VI",
+          "soSimulado": true
+        },
+        {
+          "id": "a37-q44",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Transportar passageiro menor de 10 anos no compartimento de carga enseja a aplicação do art. 235 do CTB, pois a criança viaja na carroceria.",
+          "gabarito": "E",
+          "comentario": "Errado. Transportar passageiro menor de 10 anos no compartimento de carga enseja a aplicação do art. 168 do CTB (transportar crianças sem observar as normas de segurança), e não do art. 235 (art. 8º, III). O art. 235 é para quem viaja nas partes externas do veículo.",
+          "dispositivo": "Res. CONTRAN 508/2014, art. 8º, III",
+          "soSimulado": true
+        },
+        {
+          "id": "a37-q45",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Transportar passageiros no compartimento de carga com autorização vencida é infração leve, com aplicação do art. 232 do CTB.",
+          "gabarito": "E",
+          "comentario": "Com autorização vencida aplica-se o art. 230, II, do CTB (gravíssima).",
+          "dispositivo": "Res. CONTRAN 508/2014, art. 8º, I, \"a\"",
+          "soSimulado": true
+        },
+        {
+          "id": "a37-q46",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O condutor que não possuir o curso especializado para o transporte coletivo de passageiros e não portar a autorização de trânsito sujeita-se ao art. 232 do CTB, combinado com o art. 2º da Resolução 205/2006.",
+          "gabarito": "C",
+          "comentario": "Certo. O condutor que não possua o curso especializado para o transporte coletivo de passageiros, e o que não porte a autorização de trânsito, sujeita-se ao art. 232 do CTB, combinado com o art. 2º da Resolução 205/2006 (art. 8º, V).",
+          "dispositivo": "Res. CONTRAN 508/2014, art. 8º, V",
+          "soSimulado": true
+        },
+        {
+          "id": "a37-q47",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "A Resolução 508/2014 entrou em vigor na data de sua publicação e revogou a Resolução CONTRAN 82/1998.",
+          "gabarito": "C",
+          "comentario": "Certo. A Resolução 508/2014 entrou em vigor na data da publicação (art. 9º) e revogou a Resolução CONTRAN 82/1998 (art. 10).",
+          "dispositivo": "Res. CONTRAN 508/2014, arts. 9º e 10",
+          "soSimulado": true
+        },
+        {
+          "id": "a37-q48",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "A Resolução 82/1998 continua em vigor, em conjunto com a Resolução 508/2014.",
+          "gabarito": "E",
+          "comentario": "Errado. A Resolução 82/1998 foi revogada pela Resolução 508/2014 (art. 10), e não continua em vigor em conjunto com ela.",
+          "dispositivo": "Res. CONTRAN 508/2014, art. 10",
+          "soSimulado": true
+        },
+        {
+          "id": "a37-q49",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Para veículo com lotação de dez lugares, excluído o do condutor, basta a categoria B, por não haver cobrança de passagem.",
+          "gabarito": "E",
+          "comentario": "Lotação acima de oito lugares exige categoria D e curso especializado.",
+          "dispositivo": "Res. CONTRAN 508/2014, art. 6º, III",
+          "soSimulado": true
+        },
+        {
+          "id": "a37-q50",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Exceder o número de passageiros autorizado enseja o art. 168 do CTB.",
+          "gabarito": "E",
+          "comentario": "Enseja o art. 231, VII, do CTB; o art. 168 é para o passageiro menor de 10 anos.",
+          "dispositivo": "Res. CONTRAN 508/2014, art. 8º, II e III",
+          "soSimulado": true
+        },
+        {
+          "id": "a37-q51",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Transitar com o veículo com lotação excedente é infração gravíssima, com multa e remoção do veículo.",
+          "gabarito": "C",
+          "comentario": "CTB, art. 231, VII, com o bloco de penalidade dos incisos VII e VIII.",
+          "dispositivo": "CTB, art. 231, VII",
+          "soSimulado": true
+        },
+        {
+          "id": "a37-q52",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Transitar com lotação excedente é infração média, com retenção do veículo para transbordo.",
+          "gabarito": "E",
+          "comentario": "Errado. Transitar com lotação excedente é infração gravíssima, com multa e remoção do veículo (art. 231, VII, do CTB). O item errou a gravidade (média) e a medida (retenção para transbordo, que é a do art. 235).",
+          "dispositivo": "CTB, art. 231, VII",
+          "soSimulado": true
+        },
+        {
+          "id": "a37-q53",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "A infração gravíssima do art. 231, VII, do CTB gera 7 pontos na CNH e multa de R$ 293,47.",
+          "gabarito": "C",
+          "comentario": "Certo. O art. 231, VII, do CTB é infração gravíssima, que soma 7 pontos na CNH (art. 259, I) e tem multa de natureza gravíssima, de R$ 293,47 (art. 258, I). A pontuação é de 7 para gravíssima, 5 para grave, 4 para média e 3 para leve.",
+          "dispositivo": "CTB, arts. 231, VII, 258 e 259",
+          "soSimulado": true
+        },
+        {
+          "id": "a37-q57",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Nos termos da Resolução CONTRAN nº 508/2014, para o transporte de passageiros em veículos de carga ou misto, são vedados, entre outros, transportar passageiros com idade inferior a 10 anos e passageiros em pé.",
+          "gabarito": "C",
+          "comentario": "Passo a passo: o art. 5º veda, mesmo com autorização: transportar passageiros com idade inferior a 10 anos; transportar passageiros em pé; transportar cargas no mesmo ambiente dos passageiros; utilizar veículos de carga tipo basculante e boiadeiro; utilizar combinação de veículos; e transportar passageiros nas partes externas. CERTO.",
+          "dispositivo": "Res. CONTRAN 508/2014, art. 5º",
+          "soSimulado": true
+        },
+        {
+          "id": "a37-q58",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Para a circulação de veículo de carga ou misto transportando passageiros no compartimento de cargas, se o transporte for realizado em veículo cujo peso bruto total exceda a três mil e quinhentos quilogramas, é requerida do condutor a habilitação na categoria C.",
+          "gabarito": "C",
+          "comentario": "Passo a passo: o condutor precisa de CNH categoria B se o veículo tiver PBT de até 3.500 kg e até 8 lugares (sem contar o condutor); categoria C se o PBT exceder 3.500 kg; e categoria D, com curso especializado de transporte coletivo, se tiver mais de 8 lugares. Acima de 3.500 kg, exige-se a C. CERTO.",
+          "dispositivo": "Res. CONTRAN 508/2014, art. 6º",
+          "soSimulado": true
+        },
+        {
+          "id": "a37-p02",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "prova",
+            "texto": "DETRAN/CE 2018 · Funece",
+            "conferido": true
+          },
+          "enunciado": "Acerca dos requisitos de segurança para a circulação, a título precário, de veículo de carga ou misto transportando passageiros no compartimento de cargas (Resolução CONTRAN nº 508/2014), é vedado transportar passageiros sentados, transportar cargas em ambiente diferente dos passageiros, utilizar veículos de carga tipo basculante e boiadeiro e transportar passageiros nas partes internas.",
+          "gabarito": "E",
+          "comentario": "Passo a passo: o art. 5º veda transportar passageiros EM PÉ (e não sentados: os bancos são obrigatórios), transportar cargas NO MESMO ambiente dos passageiros (e não em ambiente diferente) e transportar passageiros nas partes EXTERNAS (e não nas internas). Só o veto aos veículos basculantes e boiadeiros está certo. O item troca três vedações. ERRADO.",
+          "dispositivo": "Res. CONTRAN 508/2014, art. 5º"
+        }
+      ]
+    }
+  ]
+}

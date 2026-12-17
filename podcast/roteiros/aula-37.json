@@ -1,0 +1,24 @@
+{
+  "titulo": "Prova X · Aula 37 · Passageiros em veículo de carga ou misto: Resolução 508/2014",
+  "modelo": "eleven_v4",
+  "vozes": {
+    "ana": "4NRXT5DGqWzIcL6iVqtF",
+    "pedro": "3ULAAai0IVN00DTWA6vF"
+  },
+  "falas": [
+    { "voz": "ana", "texto": "Bem-vindo ao Prova X. Hoje é a Aula 37: transporte de passageiros em veículo de carga ou misto, a Resolução 508 de 2014." },
+    { "voz": "pedro", "texto": "A autoridade com circunscrição sobre a via pode autorizar, eventualmente e a título precário, o transporte de passageiros no compartimento de carga de veículo de carga ou misto, onde não houver linha regular de ônibus. A Resolução 508 revogou a 82 de 1998 e entrou em vigor na publicação." },
+    { "voz": "ana", "texto": "A autorização não pode exceder doze meses, pelo artigo cento e oito, parágrafo único, do Código. E cada autoridade autoriza o seu trecho: uma só autoridade não autoriza o trajeto inteiro, quando as vias são de circunscrições diferentes." },
+    { "voz": "pedro", "texto": "Ela só vale entre origem e destino no mesmo município ou em municípios limítrofes, e só quando não houver linha regular de ônibus. O macete: precário, no máximo doze meses; sem linha de ônibus; mesmo município ou limítrofes." },
+    { "voz": "ana", "texto": "O veículo deve ter bancos com espuma, encosto e cinto fixados na carroceria, cobertura, barra de apoio, proteção lateral rígida de dois vírgula dez metros de altura livre, escada com corrimão, ventilação e comunicação com o motorista." },
+    { "voz": "pedro", "texto": "Para trabalhadores, é exigido compartimento fixo e separado para ferramentas. Para obras na via, sinalização luminosa. Antes do uso, exige-se o CSV de uma ITL e a vistoria da autoridade que concede a autorização. O CSV não dispensa a vistoria." },
+    { "voz": "ana", "texto": "O documento de autorização traz órgão, veículo, proprietário, lotação, origem e destino, itinerário e prazo de validade. E é de porte obrigatório." },
+    { "voz": "pedro", "texto": "A lotação é de trinta e cinco decímetros quadrados de espaço útil da carroceria por pessoa, incluindo o encarregado da cobrança. Para a lotação, conta também o compartimento de carga após a adaptação." },
+    { "voz": "ana", "texto": "Mesmo com autorização, é vedado: passageiros com menos de dez anos; passageiros em pé; carga no mesmo ambiente; veículo basculante ou boiadeiro; combinação de veículos; e passageiros nas partes externas. Basculante com cobertura também não pode, e trajeto curto não libera passageiro em pé." },
+    { "voz": "pedro", "texto": "A habilitação do condutor. Categoria B para peso bruto total até três mil e quinhentos quilos e até oito lugares, sem contar o condutor. Categoria C para peso bruto total acima de três mil e quinhentos quilos. E categoria D, com curso especializado de transporte coletivo, para mais de oito lugares, sem contar o condutor." },
+    { "voz": "ana", "texto": "As autoridades com circunscrição sobre as vias do percurso autorizam, permitem e fiscalizam." },
+    { "voz": "pedro", "texto": "As infrações. Artigo duzentos e trinta, inciso dois do Código: sem autorização ou vencida, inobservância do itinerário, veículo não adaptado, combinação, passageiros externos e em pé. É gravíssima, com multa e apreensão." },
+    { "voz": "ana", "texto": "Artigo duzentos e trinta e um, inciso sete: exceder o número de passageiros autorizado. É gravíssima, com multa de duzentos e noventa e três reais e quarenta e sete centavos, sete pontos e remoção do veículo." },
+    { "voz": "pedro", "texto": "Artigo cento e sessenta e oito: passageiro menor de dez anos. Artigo cento e sessenta e dois, inciso três: categoria diferente. Artigo duzentos e trinta e dois: sem curso especializado e sem a autorização. Artigo duzentos e trinta e cinco: partes externas. Resumindo: proibido menor de dez anos, em pé, carga junto, basculante, combinação e parte externa; categoria B até três mil e quinhentos quilos e oito lugares; menor de dez anos é o artigo cento e sessenta e oito. Faça os exercícios. Bons estudos." }
+  ]
+}

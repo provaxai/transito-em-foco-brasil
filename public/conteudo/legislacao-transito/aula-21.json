@@ -1,0 +1,1238 @@
+{
+  "id": "aula-21",
+  "numero": 21,
+  "titulo": "Placas de identificação de veículos: Resolução 969/2022 (antiga 780/2019)",
+  "resumoAula": "A Resolução CONTRAN 969/2022, que revogou a 780/2019: quantas placas cada veículo leva, QR Code, segunda placa traseira, quando a PIV é obrigatória, credenciamento de fabricantes e estampadores, placas de autoridades e diplomáticas, PIV-Fab e PIV-Exp, veículo clonado e as infrações de placa.",
+  "edital": "O edital PRF/Cebraspe nº 1/2021 cita a Resolução CONTRAN nº 780/2019, revogada pela Resolução CONTRAN nº 969/2022 (art. 64), em vigor desde 1º de julho de 2022. Texto lido: DOU de 24/06/2022. Os Anexos (especificações técnicas, cores, medidas, regras de fixação, tabela de conversão da PNU e requisitos de credenciamento) não foram lidos. O índice oficial do CONTRAN, de 28/10/2026, não registra alteração posterior da 969 nem revogação; confira o texto consolidado antes da prova.",
+  "tempoEstimadoMin": 100,
+  "radar": {
+    "baseadoEm": "Texto integral dos arts. 1º a 65 da Resolução 969/2022. Todas as questões são inéditas. A pista de que a segunda placa traseira vale para veículos com engate de reboque ou carroceria intercambiável (itens da PRF 2021) foi conferida: hoje está no art. 4º da 969, na forma “transportando eventualmente carga que cobrir a PIV traseira”.",
+    "peso": "Aula de peso 3. Para o PRF, o bloco das infrações (art. 60) e o da segunda placa e do QR Code são os mais úteis na estrada; credenciamento e placas especiais caem em itens de conceito.",
+    "pegadinhasClassicas": [
+      "A 780/2019 foi revogada pela 969/2022; PNU não precisa ser trocada (só nas hipóteses do art. 56); QR Code é o lacre eletrônico.",
+      "Só PIV traseira: reboque, semirreboque, moto, motoneta, ciclomotor, cicloelétrico, triciclo, quadriciclo e guindaste.",
+      "Segunda PIV traseira: engate de reboque ou carroceria intercambiável, quando a carga ou o engate encobrem a PIV traseira; sem ela, art. 230, IV.",
+      "PIV obrigatória em circulação: mudança de categoria, furto, extravio, roubo ou dano, mudança de Município ou UF, segunda placa; a substituição por furto pode ser feita em qualquer UF.",
+      "Fabricante é credenciado pela União e estampador pelo Estado ou DF; credenciamento de 5 anos; sanções: advertência, suspensão de 30 dias, cassação; novo credenciamento só após 2 anos.",
+      "Veículo diplomático: Estado ou DF registra com autorização do Cerimonial do Ministério das Relações Exteriores.",
+      "PIV-Fab: testes de produto, técnico ou engenheiro, sem limite de horário. PIV-Exp: estabelecimentos do art. 330, só na UF do órgão, livro autenticado até o dia 10.",
+      "Clonagem: processo administrativo; CL no fim do VIN e do motor; original ganha novo RENAVAM e nova PIV; pontos do clone saem do prontuário; débitos do clone não são cobrados.",
+      "Infrações: 221 (irregular, desgastada), 230 I (falsa, adulterada, raspada), 230 IV (sem placa ou encoberta sem a segunda), 230 VI (ilegível), 250 III (sem luz à noite); GPS com radares cadastrados não é infração."
+    ]
+  },
+  "blocos": [
+    {
+      "id": "a21-b1",
+      "titulo": "PIV: quem leva uma placa, quem leva duas, QR Code e segunda placa (arts. 1º a 5º)",
+      "incidencia": "alta",
+      "lei": {
+        "artigo": "Res. CONTRAN 969/2022, arts. 1º a 5º",
+        "texto": "Art. 1º Esta Resolução dispõe sobre o sistema de Placas de Identificação de Veículos (PIV), registrados no território nacional.\n\nArt. 2º Após o registro no respectivo órgão ou entidade executivo de trânsito do Estado ou do Distrito Federal, cada veículo será identificado por PIV dianteira e traseira, de acordo com os requisitos estabelecidos nesta Resolução.\n\n§ 1º Os reboques, semirreboques, motocicletas, motonetas, ciclomotores, cicloelétricos, triciclos, quadriciclos e guindastes serão identificados apenas pela PIV traseira.\n\n§ 2º As especificações técnicas das PIV estão contidas no Anexo I.\n\n§ 3º Excetuadas as situações descritas no art. 56, não será obrigatória a substituição da Placa Nacional Única (PNU), modelo de placa anteriormente estabelecido identificada por uma sequência de três caracteres alfabéticos e quatro caracteres numéricos no padrão \"AAA-1111\", pelo modelo de PIV previsto nesta Resolução.\n\n§ 4º Caso os proprietários de veículos que estejam em circulação identificados pela PNU desejem adotar voluntariamente o modelo de PIV previsto nesta Resolução, haverá a substituição automática do segundo caractere numérico da PNU, conforme padrão previsto no Anexo II.\n\n§ 5º Os veículos de coleção classificados como originais, conforme regulamentação específica do CONTRAN, podem ser identificados com placa específica para uso restrito ao território nacional, conforme disposições apresentadas no Anexo I.\n\nArt. 3º O código de barras bidimensionais dinâmico (Quick Response Code - QR Code) de que trata o art. 5º é o lacre eletrônico da placa e substituirá o lacre previsto no art. 115 do CTB.\n\nArt. 4º É obrigatório o uso de segunda PIV traseira nos veículos equipados com engates para reboques ou carroceria intercambiável, transportando eventualmente carga que cobrir, total ou parcialmente, a PIV traseira.\n\n§ 1º A segunda PIV deve ser disposta em local visível, podendo ser instalada:\n\nI - no caso de engate de reboque, no para-choque ou carroceria, admitida a utilização de suportes adaptadores;\n\nII - no caso de transporte de cargas ou bicicletas nas partes externas dos veículos dos tipos automóvel, caminhonete, camioneta e utilitário, ou de carroceria intercambiável, nos termos de regulamentação específica do CONTRAN.\n\n§ 2º A segunda PIV também deverá atender os requisitos de instalação de que trata o item 5 do Anexo I.\n\nArt. 5º Todas as PIV deverão possuir QR Code contendo números de série e acesso às informações do banco de dados do fabricante, especificados no Anexo I, com a finalidade de controlar a produção, logística, estampagem e instalação das PIV nos respectivos veículos, além da verificação da sua autenticidade.\n\nParágrafo único. O órgão máximo executivo de trânsito da União disponibilizará aplicativo aos órgãos e entidades do Sistema Nacional de Trânsito (SNT) para leitura do QR Code de que trata o caput."
+      },
+      "explicacao": "**Situação do edital:** a **Resolução 780/2019**, que está no edital da PRF de 2021, **foi revogada pela Resolução 969/2022** (art. 64), **em vigor desde 1º de julho de 2022** (art. 65). Esta aula ensina **a norma vigente**. **PIV** é a **Placa de Identificação de Veículos**; **PNU** é a **Placa Nacional Única**, o modelo antigo no padrão “AAA-1111”.\n\n**Quantas placas (art. 2º):** após o registro, cada veículo leva **PIV dianteira e traseira**. **Só a traseira** para **reboques, semirreboques, motocicletas, motonetas, ciclomotores, cicloelétricos, triciclos, quadriciclos e guindastes** (§ 1º).\n\n**PNU não precisa ser trocada (§§ 3º e 4º):** **excetuadas as situações do art. 56**, **não é obrigatório** trocar a PNU pela PIV. Quem **quiser trocar voluntariamente** recebe a **substituição automática do segundo caractere numérico** da PNU (Anexo II).\n\n**Veículo de coleção (§ 5º):** os de coleção **classificados como originais** podem ter **placa específica de uso restrito ao território nacional**.\n\n**QR Code (arts. 3º e 5º):** o **QR Code é o lacre eletrônico da placa** e **substitui o lacre do art. 115 do CTB**. **Todas as PIV** têm QR Code com **números de série e acesso ao banco de dados do fabricante**, para **controlar produção, logística, estampagem e instalação** e **verificar a autenticidade**. O **órgão máximo executivo de trânsito da União** (a **Senatran**) **disponibiliza aplicativo** aos órgãos do SNT **para ler o QR Code**: é a ferramenta do agente na fiscalização.\n\n**Segunda placa traseira (art. 4º):** é **obrigatória** nos veículos **equipados com engate para reboque ou carroceria intercambiável**, que **transportem, eventualmente, carga que cubra total ou parcialmente** a PIV traseira. **A banca testa a expressão “eventualmente”**: a segunda placa serve para quando **a carga ou o engate encobrem a primeira**. **Onde fica (§ 1º):** em **local visível**; **no engate de reboque, no para-choque ou na carroceria** (admitidos **suportes adaptadores**); **no transporte de cargas ou bicicletas nas partes externas** de automóvel, caminhonete, camioneta e utilitário, ou de carroceria intercambiável, conforme regulamentação do CONTRAN. **§ 2º:** a segunda placa também cumpre os **requisitos de instalação do item 5 do Anexo I**.",
+      "resumo": [
+        "A Res. 969/2022 revogou a Res. 780/2019 e vale desde 1º de julho de 2022.",
+        "Após o registro, o veículo leva PIV dianteira e traseira.",
+        "Só a PIV traseira: reboques, semirreboques, motocicletas, motonetas, ciclomotores, cicloelétricos, triciclos, quadriciclos e guindastes.",
+        "A PNU (AAA-1111) não precisa ser trocada, salvo as situações do art. 56; a troca voluntária muda automaticamente o segundo caractere numérico.",
+        "Veículos de coleção originais podem ter placa específica de uso restrito ao território nacional.",
+        "O QR Code é o lacre eletrônico e substitui o lacre do art. 115 do CTB; contém números de série e acesso ao banco de dados do fabricante.",
+        "A União disponibiliza aplicativo de leitura do QR Code aos órgãos do SNT.",
+        "Segunda PIV traseira: obrigatória em veículos com engate para reboque ou carroceria intercambiável que eventualmente transportem carga encobrindo a PIV traseira."
+      ],
+      "macete": "DUAS placas (frente e trás); UMA só (trás) para reboque, semirreboque, moto, motoneta, ciclomotor, cicloelétrico, triciclo, quadriciclo e guindaste. PNU NÃO PRECISA TROCAR. QR Code = LACRE. SEGUNDA PLACA = quando a carga ou o engate ENCOBREM a primeira.",
+      "pegadinhas": [
+        "Dizer que a Res. 780/2019 continua em vigor (foi revogada pela 969/2022).",
+        "Dizer que motocicleta leva PIV dianteira e traseira (só a traseira).",
+        "Dizer que toda PNU deve ser trocada pela PIV (a troca só é obrigatória nas situações do art. 56).",
+        "Dizer que o lacre do art. 115 do CTB continua exigido junto ao QR Code (o QR Code o substitui).",
+        "Dizer que a segunda PIV é facultativa quando o engate ou a carga encobre a placa (é obrigatória).",
+        "Dizer que a segunda PIV dispensa os requisitos de instalação do Anexo I (também os cumpre).",
+        "Dizer que o QR Code só serve para identificar o fabricante (serve também para verificar a autenticidade e controlar produção, estampagem e instalação)."
+      ],
+      "questoes": [
+        {
+          "id": "a21-p01",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "prova",
+            "texto": "PRF 2021 · Cebraspe",
+            "conferido": true
+          },
+          "enunciado": "Ainda com relação às resoluções do CONTRAN e suas alterações, julgue o item subsequente. Como os reboques e os semirreboques são identificados somente por placa de identificação veicular (PIV) traseira, caso seja necessário, veículos equipados com engates para reboques ou com carroceria intercambiável deverão obrigatoriamente usar uma segunda PIV traseira.",
+          "gabarito": "C",
+          "comentario": "Reboques e semirreboques levam só a PIV traseira. Em veículo com engate para reboque ou com carroceria intercambiável que eventualmente leve carga cobrindo a PIV traseira, é obrigatória uma segunda PIV traseira. É essa a ligação feita pelo item (\"caso seja necessário\").",
+          "dispositivo": "Res. CONTRAN 969/2022, arts. 2º, § 1º, e 4º"
+        },
+        {
+          "id": "a21-q01",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "A Resolução CONTRAN nº 780/2019 foi revogada pela Resolução CONTRAN nº 969/2022, que dispõe sobre o sistema de Placas de Identificação de Veículos (PIV), em vigor desde 1º de julho de 2022.",
+          "gabarito": "C",
+          "comentario": "Certo. A Resolução CONTRAN nº 969/2022 dispõe sobre o sistema de Placas de Identificação de Veículos (PIV) e revogou a Resolução nº 780/2019 (arts. 64 e 65), entrando em vigor em 1º de julho de 2022. É a norma da placa Mercosul, que substituiu a anterior.",
+          "dispositivo": "Res. 969/2022, arts. 64 e 65"
+        },
+        {
+          "id": "a21-q02",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Após o registro no órgão executivo de trânsito do Estado ou do Distrito Federal, cada veículo será identificado por PIV dianteira e traseira.",
+          "gabarito": "C",
+          "comentario": "Certo. Depois do registro no órgão executivo de trânsito do Estado ou do DF, cada veículo é identificado por PIV dianteira e traseira (art. 2º, caput). A regra geral é de duas placas, e as exceções do § 1º usam só a traseira.",
+          "dispositivo": "Res. 969/2022, art. 2º"
+        },
+        {
+          "id": "a21-q03",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Os reboques, semirreboques, motocicletas, motonetas, ciclomotores, cicloelétricos, triciclos, quadriciclos e guindastes serão identificados apenas pela PIV traseira.",
+          "gabarito": "C",
+          "comentario": "Certo. Reboques, semirreboques, motocicletas, motonetas, ciclomotores, cicloelétricos, triciclos, quadriciclos e guindastes são identificados apenas pela PIV traseira (art. 2º, § 1º). Automóveis, caminhonetes, caminhões e ônibus levam duas placas.",
+          "dispositivo": "Res. 969/2022, art. 2º, § 1º"
+        },
+        {
+          "id": "a21-q04",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "As motocicletas são identificadas por PIV dianteira e traseira.",
+          "gabarito": "E",
+          "comentario": "As motocicletas são identificadas apenas pela PIV traseira (art. 2º, § 1º).",
+          "dispositivo": "Res. 969/2022, art. 2º, § 1º"
+        },
+        {
+          "id": "a21-q05",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Excetuadas as situações do art. 56, não é obrigatória a substituição da Placa Nacional Única (PNU), no padrão AAA-1111, pelo modelo de PIV.",
+          "gabarito": "C",
+          "comentario": "Certo. Salvo nas situações do art. 56, não é obrigatória a substituição da Placa Nacional Única (PNU), no padrão “AAA-1111”, pelo modelo de PIV (art. 2º, § 3º). Quem tem a placa antiga pode continuar com ela, e os Estados não podem exigir a troca (art. 57, § 2º).",
+          "dispositivo": "Res. 969/2022, art. 2º, § 3º"
+        },
+        {
+          "id": "a21-q06",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O proprietário de veículo com PNU que adotar voluntariamente a PIV terá a substituição automática do segundo caractere numérico da PNU, conforme o Anexo II.",
+          "gabarito": "C",
+          "comentario": "Certo. Se o proprietário de veículo com PNU adotar voluntariamente a PIV, ocorre a substituição automática do segundo caractere numérico da PNU, conforme o Anexo II (art. 2º, § 4º). A adoção é voluntária, e o novo formato é gerado a partir do antigo.",
+          "dispositivo": "Res. 969/2022, art. 2º, § 4º"
+        },
+        {
+          "id": "a21-q07",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O QR Code das PIV é o lacre eletrônico da placa e substitui o lacre previsto no art. 115 do CTB.",
+          "gabarito": "C",
+          "comentario": "Certo. O QR Code dinâmico das PIV é o lacre eletrônico da placa e substitui o lacre previsto no art. 115 do CTB (art. 3º). Assim, a placa nova não leva o lacre de arame.",
+          "dispositivo": "Res. 969/2022, art. 3º"
+        },
+        {
+          "id": "a21-q08",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Todas as PIV deverão possuir QR Code contendo números de série e acesso às informações do banco de dados do fabricante, para controlar a produção, a logística, a estampagem e a instalação e verificar a autenticidade da placa.",
+          "gabarito": "C",
+          "comentario": "Certo. Todas as PIV devem ter QR Code com números de série e acesso às informações do banco de dados do fabricante, para controlar a produção, a logística, a estampagem e a instalação, além de verificar a autenticidade da placa (art. 5º, caput). O órgão máximo executivo de trânsito da União disponibiliza aplicativo para leitura do QR Code (parágrafo único).",
+          "dispositivo": "Res. 969/2022, art. 5º"
+        },
+        {
+          "id": "a21-q09",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O órgão máximo executivo de trânsito dos Estados disponibilizará aplicativo aos órgãos e entidades do SNT para leitura do QR Code das PIV.",
+          "gabarito": "E",
+          "comentario": "Errado. O item trocou “da União” por “dos Estados”; o correto é “da União”. (Res. 969/2022, art. 5º, parágrafo único).",
+          "dispositivo": "Res. 969/2022, art. 5º, parágrafo único"
+        },
+        {
+          "id": "a21-q10",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "É facultativo o uso de segunda PIV traseira nos veículos equipados com engates para reboques ou carroceria intercambiável, transportando eventualmente carga que cobrir, total ou parcialmente, a PIV traseira.",
+          "gabarito": "E",
+          "comentario": "Errado. O item trocou “obrigatório” por “facultativo”; o correto é “obrigatório”. (Res. 969/2022, art. 4º).",
+          "dispositivo": "Res. 969/2022, art. 4º"
+        },
+        {
+          "id": "a21-q11",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "A segunda PIV traseira é facultativa para o veículo com engate para reboque que encobre a PIV traseira, desde que o condutor porte o comprovante da placa original.",
+          "gabarito": "E",
+          "comentario": "A segunda PIV traseira é obrigatória nessa situação (art. 4º). Sem ela, aplica-se o art. 230, IV, do CTB (art. 60, IV, “c”).",
+          "dispositivo": "Res. 969/2022, arts. 4º e 60, IV"
+        },
+        {
+          "id": "a21-q12",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "No caso de engate de reboque, a segunda PIV pode ser instalada no para-choque ou na carroceria, admitida a utilização de suportes adaptadores, e deve atender aos requisitos de instalação do item 5 do Anexo I.",
+          "gabarito": "C",
+          "comentario": "Certo. No caso de engate de reboque, a segunda PIV pode ser instalada no para-choque ou na carroceria, admitidos suportes adaptadores (art. 4º, § 1º, I), e deve atender aos requisitos de instalação do item 5 do Anexo I (§ 2º). A segunda placa é obrigatória quando a carga ou o engate encobre a traseira (art. 4º, caput).",
+          "dispositivo": "Res. 969/2022, art. 4º, §§ 1º e 2º"
+        }
+      ]
+    },
+    {
+      "id": "a21-b2",
+      "titulo": "Quando a PIV passa a ser obrigatória e o que vale para a PNU (arts. 25, 56 a 58)",
+      "incidencia": "alta",
+      "lei": {
+        "artigo": "Res. CONTRAN 969/2022, arts. 25 e 56 a 58",
+        "texto": "Art. 25. No caso de extravio, furto ou roubo de qualquer das PIV, o proprietário, possuidor ou condutor do veículo poderá requerer a substituição em qualquer Unidade da Federação onde o veículo estiver circulando, independentemente do Município ou Unidade da Federação onde o veículo estiver registrado.\n\nParágrafo único. Aplica-se o disposto no caput a veículo que estiver legalmente retido ou recolhido a depósito em outra Unidade da Federação ou Município e necessite ser regularizado para voltar a circular em via pública.\n\nArt. 56. O sistema de PIV de que trata esta Resolução deve ser implementado pelos órgãos ou entidades executivos de trânsito dos Estados e do Distrito Federal e será exigida no primeiro emplacamento do veículo.\n\n§ 1º A PIV de que trata o caput também será exigida para os veículos em circulação, nos seguintes casos:\n\nI - substituição de qualquer das placas em decorrência de:\n\na) mudança de categoria do veículo; ou\n\nb) furto, extravio, roubo ou dano da placa ou de qualquer dos seus elementos;\n\nII - mudança de Município ou de Unidade da Federação; ou\n\nIII - necessidade de instalação da segunda placa traseira de que trata os arts. 4º e 25.\n\n§ 2º Havendo necessidade de aquisição de nova PIV em razão da alínea \"b\" do inciso I ou do inciso III do § 1º, o proprietário do veículo poderá adquiri-la em outra Unidade da Federação, mediante intermediação do órgão ou entidade executivo de trânsito de registro do veículo.\n\nArt. 57. Os veículos em circulação que utilizem a PNU poderão circular até o seu sucateamento sem necessidade de substituição das placas e, a qualquer tempo, optar voluntariamente pelo novo modelo de PIV de que trata esta Resolução, ressalvado o disposto no § 1º do art. 56.\n\n§ 1º No caso de adoção do sistema da PIV de que trata esta Resolução, os caracteres originais alfanuméricos da PIV deverão ser mantidos no cadastro do veículo e constar no campo \"placa anterior\" do CRLV-e, atribuindo-se a nova combinação alfanumérica na forma do Anexo II, de modo a permitir a consulta e demais transações referentes ao veículo por meio de ambas as combinações.\n\n§ 2º É vedado aos órgãos ou entidades executivos de trânsito dos Estados e do Distrito Federal e aos estampadores exigirem a substituição da PNU pela PIV, exceto nas situações previstas no § 1º do art. 56.\n\nArt. 58. As empresas credenciadas nos termos de normativos anteriores à presente Resolução continuarão a prestar seus serviços até o fim do prazo de credenciamento, sendo vedada a prorrogação do credenciamento em desacordo com esta Resolução."
+      },
+      "explicacao": "**Regra:** a **PIV é exigida no primeiro emplacamento** (art. 56). Quem já circula com **PNU** só **troca** nas situações abaixo.\n\n**Veículo em circulação passa a precisar de PIV (art. 56, § 1º):** **(I) ao substituir qualquer das placas por: (a) MUDANÇA DE CATEGORIA do veículo; (b) FURTO, EXTRAVIO, ROUBO ou DANO** da placa ou de qualquer de seus elementos; **(II) MUDANÇA DE MUNICÍPIO ou de UNIDADE DA FEDERAÇÃO**; **(III) necessidade de instalar a SEGUNDA PLACA traseira** (arts. 4º e 25). **Mnemônico: “categoria, perdeu a placa, mudou de lugar, segunda placa”.**\n\n**Comprar a placa em outra UF (§ 2º):** nos casos de **furto, extravio, roubo ou dano (I, “b”)** e de **segunda placa (III)**, o proprietário pode **adquirir a nova PIV em outra UF**, **por intermédio do órgão de trânsito do registro** do veículo.\n\n**Substituição em qualquer UF (art. 25):** em caso de **extravio, furto ou roubo** de qualquer PIV, o **proprietário, possuidor ou condutor** pode pedir a substituição **em qualquer UF onde o veículo esteja circulando**, **independentemente de onde está registrado**; vale também para **veículo legalmente retido ou recolhido a depósito em outra UF ou Município** que precise ser regularizado para voltar a circular. **É o caso do PRF na estrada com o veículo retido longe de casa.**\n\n**PNU (art. 57):** pode **circular até o sucateamento**, sem trocar as placas, e **a qualquer tempo optar** pela PIV, **ressalvado o art. 56, § 1º**. **§ 1º:** na adoção da PIV, **os caracteres originais ficam no cadastro** e constam no campo **“placa anterior” do CRLV-e**, com **nova combinação** (Anexo II), para que **se consulte o veículo pelas duas combinações**. **§ 2º:** é **VEDADO** aos órgãos de trânsito e aos estampadores **exigir** a troca da PNU pela PIV, **exceto** nas situações do § 1º do art. 56.\n\n**Transição (art. 58):** as empresas credenciadas **antes da resolução continuam** até o **fim do prazo de credenciamento**, **vedada prorrogação em desacordo** com a nova norma.",
+      "resumo": [
+        "A PIV é exigida no primeiro emplacamento.",
+        "Veículo em circulação precisa de PIV na substituição por mudança de categoria, furto, extravio, roubo ou dano; na mudança de Município ou UF; e na necessidade de segunda placa traseira.",
+        "Nos casos de furto, extravio, roubo ou dano e de segunda placa, a PIV pode ser comprada em outra UF por intermédio do órgão de registro.",
+        "Extravio, furto ou roubo: a substituição pode ser pedida em qualquer UF onde o veículo circule; vale para veículo retido ou em depósito em outra UF.",
+        "A PNU pode circular até o sucateamento e ser trocada voluntariamente a qualquer tempo.",
+        "Os caracteres originais ficam no cadastro e no campo placa anterior do CRLV-e.",
+        "É vedado exigir a troca da PNU pela PIV fora das hipóteses do art. 56, § 1º."
+      ],
+      "macete": "PIV OBRIGATÓRIA: 1º emplacamento + CATEGORIA, PERDEU/ROUBOU, MUDOU de cidade/UF, SEGUNDA placa. PNU: roda até a SUCATA. Placa perdida: pede em QUALQUER UF.",
+      "pegadinhas": [
+        "Dizer que toda PNU deve ser trocada em prazo fixo (pode circular até o sucateamento).",
+        "Dizer que o órgão de trânsito pode exigir a troca da PNU a qualquer tempo (é vedado, exceto nas hipóteses do art. 56, § 1º).",
+        "Dizer que a mudança de Município não exige PIV (exige).",
+        "Dizer que, em caso de furto da placa em outra UF, o proprietário deve voltar ao Estado de registro (pode pedir a substituição onde estiver circulando).",
+        "Dizer que o campo placa anterior do CRLV-e é apagado após a troca (os caracteres originais ficam no cadastro e no campo placa anterior).",
+        "Dizer que o pedido de substituição por furto só pode ser feito pelo proprietário (também o possuidor ou o condutor)."
+      ],
+      "questoes": [
+        {
+          "id": "a21-q13",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O sistema de PIV será exigido no primeiro emplacamento do veículo.",
+          "gabarito": "C",
+          "comentario": "Certo. O sistema de PIV é exigido no primeiro emplacamento do veículo (art. 56, caput). Veículos já em circulação só passam a exigir a PIV nas situações do § 1º.",
+          "dispositivo": "Res. 969/2022, art. 56"
+        },
+        {
+          "id": "a21-q14",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "A PIV será exigida para os veículos em circulação na substituição de qualquer das placas por mudança de categoria do veículo ou por furto, extravio, roubo ou dano da placa ou de qualquer dos seus elementos.",
+          "gabarito": "C",
+          "comentario": "Certo. A PIV é exigida de veículo em circulação na substituição de qualquer das placas por mudança de categoria do veículo ou por furto, extravio, roubo ou dano da placa ou de qualquer dos seus elementos (art. 56, § 1º, I, a e b).",
+          "dispositivo": "Res. 969/2022, art. 56, § 1º, I"
+        },
+        {
+          "id": "a21-q15",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "A mudança de Município ou de Unidade da Federação torna exigível a PIV para o veículo em circulação.",
+          "gabarito": "C",
+          "comentario": "Certo. A mudança de Município ou de Unidade da Federação torna exigível a PIV para o veículo em circulação (art. 56, § 1º, II). Mudar de cidade, mesmo dentro do mesmo Estado, já conta.",
+          "dispositivo": "Res. 969/2022, art. 56, § 1º, II"
+        },
+        {
+          "id": "a21-q16",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "A necessidade de instalação da segunda placa traseira torna exigível a PIV para o veículo em circulação.",
+          "gabarito": "C",
+          "comentario": "Certo. A necessidade de instalar a segunda placa traseira (arts. 4º e 25) torna exigível a PIV para o veículo em circulação (art. 56, § 1º, III). É o terceiro caso do rol, ao lado da substituição por dano ou mudança de categoria (inciso I) e da mudança de Município ou UF (inciso II).",
+          "dispositivo": "Res. 969/2022, art. 56, § 1º, III"
+        },
+        {
+          "id": "a21-q17",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Havendo necessidade de nova PIV por furto, extravio, roubo ou dano, ou por necessidade de segunda placa, o proprietário poderá adquiri-la em outra Unidade da Federação, mediante intermediação do órgão de trânsito de registro do veículo.",
+          "gabarito": "C",
+          "comentario": "Certo. Se a nova PIV é necessária por furto, extravio, roubo ou dano (inciso I, b) ou por necessidade de segunda placa (inciso III), o proprietário pode adquiri-la em outra UF, mediante intermediação do órgão de trânsito de registro do veículo (art. 56, § 2º). A mudança de categoria e a mudança de local não estão nessa facilidade.",
+          "dispositivo": "Res. 969/2022, art. 56, § 2º"
+        },
+        {
+          "id": "a21-q18",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "No caso de extravio, furto ou roubo de qualquer das PIV, o proprietário, possuidor ou condutor poderá requerer a substituição em qualquer Unidade da Federação onde o veículo estiver circulando, independentemente de onde esteja registrado.",
+          "gabarito": "C",
+          "comentario": "Certo. Em caso de extravio, furto ou roubo de qualquer das PIV, o proprietário, possuidor ou condutor pode requerer a substituição em qualquer UF onde o veículo esteja circulando, independentemente do Município ou da UF do registro (art. 25, caput).",
+          "dispositivo": "Res. 969/2022, art. 25"
+        },
+        {
+          "id": "a21-q19",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "A substituição de PIV em outra Unidade da Federação também se aplica ao veículo legalmente retido ou recolhido a depósito em outro Município ou Unidade da Federação que necessite ser regularizado para voltar a circular.",
+          "gabarito": "C",
+          "comentario": "Certo. A regra do art. 25, caput, também vale para veículo legalmente retido ou recolhido a depósito em outra UF ou Município, que precise ser regularizado para voltar a circular em via pública (art. 25, parágrafo único).",
+          "dispositivo": "Res. 969/2022, art. 25, parágrafo único"
+        },
+        {
+          "id": "a21-q20",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Os veículos em circulação que utilizem a PNU poderão circular até o seu sucateamento sem necessidade de substituição das placas.",
+          "gabarito": "C",
+          "comentario": "Certo. Os veículos em circulação com PNU podem circular até o sucateamento, sem precisar trocar as placas, e podem aderir voluntariamente à PIV a qualquer tempo, ressalvado o § 1º do art. 56 (art. 57, caput).",
+          "dispositivo": "Res. 969/2022, art. 57"
+        },
+        {
+          "id": "a21-q21",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Na adoção voluntária da PIV, os caracteres originais da PNU devem ser mantidos no cadastro do veículo e constar no campo placa anterior do CRLV-e.",
+          "gabarito": "C",
+          "comentario": "Certo. Na adoção voluntária da PIV, os caracteres alfanuméricos originais da placa antiga são mantidos no cadastro do veículo e constam no campo “placa anterior” do CRLV-e, e é atribuída a nova combinação conforme o Anexo II (art. 57, § 1º). Assim, o veículo pode ser consultado pelas duas combinações.",
+          "dispositivo": "Res. 969/2022, art. 57, § 1º"
+        },
+        {
+          "id": "a21-q22",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Os órgãos de trânsito e os estampadores podem exigir, a qualquer tempo, a substituição da PNU pela PIV.",
+          "gabarito": "E",
+          "comentario": "É vedado exigir a substituição, exceto nas situações do § 1º do art. 56 (art. 57, § 2º).",
+          "dispositivo": "Res. 969/2022, art. 57, § 2º"
+        },
+        {
+          "id": "a21-q23",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "As empresas credenciadas por normas anteriores à resolução continuam a prestar seus serviços até o fim do prazo de credenciamento, vedada a prorrogação em desacordo com a nova norma.",
+          "gabarito": "C",
+          "comentario": "Certo. As empresas credenciadas por normas anteriores continuam prestando serviço até o fim do prazo de credenciamento, e é vedada a prorrogação em desacordo com a nova resolução (art. 58).",
+          "dispositivo": "Res. 969/2022, art. 58"
+        }
+      ]
+    },
+    {
+      "id": "a21-b3",
+      "titulo": "Quem fabrica e quem estampa a placa: credenciamento e sanções (arts. 6º a 24)",
+      "incidencia": "media",
+      "lei": {
+        "artigo": "Res. CONTRAN 969/2022, arts. 6º (I, II e VI), 7º a 9º, 12, 13, 16, 19, 20 e 24 (trechos)",
+        "texto": "Art. 6º Para fins desta Resolução, adotam-se as seguintes definições:\n\nI - estampador de PIV: empresa credenciada pelo órgão ou entidade executivo de trânsito dos Estados ou do Distrito Federal com uso de sistema informatizado do órgão máximo executivo de trânsito da União, responsável por exercer, exclusivamente, o serviço de acabamento final das PIV e sua comercialização junto aos proprietários dos veículos;\n\nII - fabricante de PIV: empresa credenciada pelo órgão máximo executivo de trânsito da União para exercer a atividade de fabricação, operação logística, gerenciamento informatizado e distribuição das PIV semiacabadas para os estampadores credenciados;\n\n(...)\n\nVI - veículo clonado: veículo original cuja combinação alfanumérica da PIV foi utilizada em outro veículo;\n\nVII - veículo dublê ou clone: veículo que utiliza a combinação alfanumérica da PIV do veículo clonado (original), apresentando ou não as mesmas características do veículo original (marca, modelo, cor, dentre outras), com adulteração ou não do Número de Identificação Veicular (VIN) gravado no chassi; e\n\n(...)\n\nArt. 7º Compete ao órgão máximo executivo de trânsito da União: (...) II - credenciar, mediante análise do requerimento devidamente instruído e protocolado, as empresas fabricantes de PIV conforme critérios estabelecidos no Anexo III; (...)\n\nArt. 8º Compete aos órgãos ou entidades executivos de trânsito dos Estados e do Distrito Federal: (...) II - credenciar as empresas estampadoras de PIV no âmbito de sua circunscrição, utilizando sistema informatizado disponibilizado pelo órgão máximo executivo de trânsito da União; (...)\n\nArt. 9º É vedado ao órgão máximo executivo de trânsito da União e aos órgãos ou entidades executivos de trânsito dos Estados e do Distrito Federal:\n\nI - credenciar empresa que não possua objeto social para a atividade de fabricação ou estampagem de PIV; e\n\nII - estabelecer critérios adicionais aos contidos no Anexo III.\n\nParágrafo único. Além das vedações previstas no caput, é vedado aos órgãos ou entidades executivos de trânsito dos Estados e do Distrito Federal estabelecerem a atividade de intermediários na execução das atividades de que trata esta Resolução.\n\nArt. 12. É vedado aos fabricantes firmarem contratos de exclusividade com os estampadores, sob pena de descredenciamento.\n\nArt. 13. Os fabricantes somente poderão fornecer PIV para estampadores credenciados pelos órgãos ou entidades executivos de trânsito dos Estados e do Distrito Federal, para que estes realizem a estampagem e o acabamento final.\n\nArt. 16. Os estampadores deverão emitir a nota fiscal diretamente ao consumidor final, sendo vedada a sub-rogação dessa responsabilidade.\n\nArt. 19. O credenciamento das empresas fabricantes e estampadoras terá validade de cinco anos, podendo ser cassado a qualquer tempo, se não mantidos, no todo ou em parte, os requisitos exigidos para o credenciamento conforme Anexo III, observado o devido processo administrativo.\n\nParágrafo único. O credenciamento poderá ser renovado, a pedido, por igual período, sem limite de renovações, desde que atendidos os requisitos de credenciamento estabelecidos no Anexo III, bem como o cumprimento das demais disposições desta Resolução.\n\nArt. 20. O descumprimento, no todo ou em parte, das regras previstas nesta Resolução, sujeitará os fabricantes e os estampadores de PIV credenciados às seguintes sanções administrativas, conforme a gravidade da conduta, assegurado o devido processo administrativo, sem prejuízo de sanções cíveis ou penais cabíveis:\n\nI - advertência;\n\nII - suspensão do credenciamento por trinta dias; e\n\nIII - cassação do credenciamento.\n\n§ 1º Constatado o descumprimento, de menor gravidade, das regras previstas nesta Resolução, será expedida a advertência ao credenciado, determinando-lhe que sane a irregularidade.\n\n§ 2º Caso não seja sanada a irregularidade que ensejou a advertência no prazo de trinta dias, será aplicada a penalidade de suspensão do credenciamento.\n\n§ 3º Durante o período de suspensão, o credenciado não poderá produzir, estampar ou comercializar as PIV.\n\n§ 4º Constatado o cometimento de irregularidade grave, ou em caso de persistência do motivo da suspensão, será cassado o credenciamento da empresa.\n\n§ 5º No caso de cassação do credenciamento, a empresa punida poderá requerer novo credenciamento depois de transcorridos dois anos da cassação, ficando sujeita à análise, pelo órgão competente, das causas da penalidade, sem prejuízo do integral ressarcimento à Administração e aos usuários dos prejuízos causados com as irregularidades perpetradas.\n\n§ 6º Enquanto perdurarem as penalidades de suspensão ou de cassação de credenciamento, ou ainda no caso de não haver sua renovação, será bloqueado o acesso ao sistema informatizado de emplacamento.\n\nArt. 24. Todas as etapas do processo produtivo devem possuir trilhas de auditoria comprobatórias, desde a fabricação e estampagem da PIV até a sua vinculação ao veículo e inserção dos dados no sistema informatizado de emplacamento, nos termos estabelecidos pelo órgão máximo executivo de trânsito da União."
+      },
+      "explicacao": "**Duas empresas, dois credenciadores.** **Fabricante de PIV:** empresa **credenciada pelo órgão máximo executivo de trânsito da União** para fabricar, fazer a logística, gerenciar o sistema e **distribuir as PIV semiacabadas** aos estampadores. **Estampador de PIV:** empresa **credenciada pelo órgão executivo de trânsito do Estado ou do DF**, com o sistema da União, **exclusivamente** para o **acabamento final** e a **venda ao proprietário**. **Mnemônico: fabricante = União; estampador = Estado/DF.**\n\n**Competências:** a **União** **credencia os fabricantes** (critérios do Anexo III), fiscaliza, mantém o sistema de emplacamento e aplica sanções aos fabricantes; os **Estados e o DF** **credenciam os estampadores** da sua circunscrição, fiscalizam e aplicam sanções a eles.\n\n**Vedações (art. 9º):** nenhum dos dois pode **(I) credenciar empresa sem objeto social para fabricar ou estampar PIV**; **(II) criar critérios adicionais** aos do Anexo III. **Os Estados e o DF não podem criar intermediários (parágrafo único).** **Fabricantes:** **proibidos contratos de exclusividade com estampadores**, sob pena de descredenciamento (art. 12); **só fornecem PIV a estampadores credenciados** (art. 13). **Estampadores:** **emitem a nota fiscal direto ao consumidor final**, sem sub-rogar essa responsabilidade (art. 16).\n\n**Prazo (art. 19):** o credenciamento vale **5 anos**, **renovável a pedido por igual período, sem limite de renovações**, e **pode ser cassado a qualquer tempo** se os requisitos não forem mantidos, **com devido processo administrativo**.\n\n**Sanções (art. 20):** **advertência**; **suspensão do credenciamento por 30 dias**; **cassação**. **§ 1º:** irregularidade **de menor gravidade** gera **advertência**, para sanar. **§ 2º:** não sanada **em 30 dias**, **suspensão**. **§ 3º:** na suspensão, **não pode produzir, estampar ou comercializar**. **§ 4º:** irregularidade **grave** ou persistência do motivo da suspensão: **cassação**. **§ 5º:** após cassação, **novo credenciamento só depois de 2 anos**, com ressarcimento dos prejuízos. **§ 6º:** na suspensão ou cassação (ou não renovação), **bloqueia-se o acesso ao sistema de emplacamento**.\n\n**Rastreabilidade (art. 24):** todas as etapas têm **trilhas de auditoria**, da fabricação até a **vinculação do QR Code ao veículo**.",
+      "resumo": [
+        "Fabricante de PIV: credenciado pela União; fabrica, faz logística e distribui PIV semiacabadas.",
+        "Estampador de PIV: credenciado pelo Estado ou DF; faz o acabamento final e vende ao proprietário.",
+        "Vedado credenciar empresa sem objeto social para a atividade e criar critérios além do Anexo III; Estados e DF não podem criar intermediários.",
+        "Fabricantes não podem ter contrato de exclusividade com estampadores e só fornecem a estampadores credenciados.",
+        "O estampador emite a nota fiscal direto ao consumidor final.",
+        "Credenciamento: 5 anos, renovável por igual período sem limite, cassável a qualquer tempo com devido processo.",
+        "Sanções: advertência, suspensão por 30 dias e cassação; advertência não sanada em 30 dias vira suspensão; novo credenciamento depois de 2 anos da cassação.",
+        "Todas as etapas têm trilha de auditoria."
+      ],
+      "macete": "FABRICANTE = UNIÃO. ESTAMPADOR = ESTADO/DF. Credenciamento: 5 ANOS. Sanções: ADVERTÊNCIA → SUSPENSÃO de 30 DIAS → CASSAÇÃO (volta só em 2 ANOS).",
+      "pegadinhas": [
+        "Trocar quem credencia: fabricante é credenciado pela União e estampador, pelo Estado ou DF.",
+        "Dizer que o credenciamento vale 10 anos ou é por prazo indeterminado (é de cinco anos).",
+        "Dizer que o credenciamento só pode ser renovado uma vez (é sem limite de renovações).",
+        "Dizer que a suspensão é de 60 ou 90 dias (é de trinta dias).",
+        "Dizer que, após a cassação, a empresa nunca mais pode ser credenciada (pode requerer após dois anos).",
+        "Dizer que o fabricante pode vender a placa direto ao proprietário (o estampador faz o acabamento e a venda).",
+        "Dizer que o Estado pode criar critérios próprios de credenciamento (é vedado criar critérios além do Anexo III)."
+      ],
+      "questoes": [
+        {
+          "id": "a21-q24",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O fabricante de PIV é a empresa credenciada pelo órgão máximo executivo de trânsito dos Estados para fabricar, fazer a logística, gerenciar o sistema e distribuir as PIV semiacabadas aos estampadores.",
+          "gabarito": "E",
+          "comentario": "Errado. O item trocou “da União” por “dos Estados”; o correto é “da União”. (Res. 969/2022, art. 6º, II).",
+          "dispositivo": "Res. 969/2022, art. 6º, II"
+        },
+        {
+          "id": "a21-q25",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O estampador de PIV é a empresa credenciada pelo órgão ou entidade executivo de trânsito do Estado ou do Distrito Federal, responsável exclusivamente pelo acabamento final das PIV e por sua comercialização junto aos proprietários dos veículos.",
+          "gabarito": "C",
+          "comentario": "Certo. O estampador de PIV é a empresa credenciada pelo órgão executivo de trânsito do Estado ou do DF, com uso do sistema informatizado do órgão máximo executivo da União, responsável exclusivamente pelo acabamento final das PIV e por sua comercialização aos proprietários (art. 6º, I). O fabricante é credenciado pelo órgão máximo da União (inciso II).",
+          "dispositivo": "Res. 969/2022, art. 6º, I"
+        },
+        {
+          "id": "a21-q26",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Compete ao órgão máximo executivo de trânsito da União credenciar os estampadores de PIV em todo o território nacional.",
+          "gabarito": "E",
+          "comentario": "Os estampadores são credenciados pelos órgãos executivos de trânsito dos Estados e do DF (art. 8º, II); a União credencia os fabricantes (art. 7º, II).",
+          "dispositivo": "Res. 969/2022, arts. 7º, II, e 8º, II"
+        },
+        {
+          "id": "a21-q27",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "É vedado aos órgãos de trânsito credenciar empresa que não possua objeto social para a atividade de fabricação ou estampagem de PIV e estabelecer critérios adicionais aos contidos no Anexo III.",
+          "gabarito": "C",
+          "comentario": "Certo. É vedado aos órgãos de trânsito credenciar empresa que não tenha objeto social para fabricar ou estampar PIV (inciso I) e estabelecer critérios adicionais aos do Anexo III (inciso II) (art. 9º). Os Estados também não podem criar atividade de intermediários (parágrafo único).",
+          "dispositivo": "Res. 969/2022, art. 9º"
+        },
+        {
+          "id": "a21-q28",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "É vedado aos fabricantes firmarem contratos de exclusividade com os estampadores, sob pena de descredenciamento.",
+          "gabarito": "C",
+          "comentario": "Certo. É vedado aos fabricantes firmar contratos de exclusividade com os estampadores, sob pena de descredenciamento (art. 12). Os fabricantes só fornecem PIV a estampadores credenciados pelos órgãos dos Estados e do DF (art. 13).",
+          "dispositivo": "Res. 969/2022, art. 12"
+        },
+        {
+          "id": "a21-q29",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Os estampadores deverão emitir a nota fiscal diretamente ao consumidor final, sendo vedada a sub-rogação dessa responsabilidade.",
+          "gabarito": "C",
+          "comentario": "Certo. Os estampadores devem emitir a nota fiscal diretamente ao consumidor final, e a sub-rogação dessa responsabilidade é vedada (art. 16).",
+          "dispositivo": "Res. 969/2022, art. 16"
+        },
+        {
+          "id": "a21-q30",
+          "tipo": "me",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O credenciamento das empresas fabricantes e estampadoras de PIV tem validade de:",
+          "opcoes": [
+            "um ano.",
+            "dois anos.",
+            "três anos.",
+            "cinco anos.",
+            "dez anos."
+          ],
+          "gabarito": "D",
+          "comentario": "Art. 19, caput: cinco anos, renovável a pedido por igual período, sem limite de renovações.",
+          "dispositivo": "Res. 969/2022, art. 19"
+        },
+        {
+          "id": "a21-q31",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O credenciamento pode ser renovado, a pedido, por igual período, sem limite de renovações, desde que atendidos os requisitos do Anexo III.",
+          "gabarito": "C",
+          "comentario": "Certo. O credenciamento de fabricantes e estampadores vale por cinco anos e pode ser renovado, a pedido, por igual período, sem limite de renovações, desde que atendidos os requisitos do Anexo III e as demais disposições da resolução (art. 19, parágrafo único). Pode ser cassado a qualquer tempo, com devido processo administrativo, se não mantidos os requisitos (caput).",
+          "dispositivo": "Res. 969/2022, art. 19, parágrafo único"
+        },
+        {
+          "id": "a21-q32",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Os fabricantes e estampadores credenciados sujeitam-se, conforme a gravidade, a advertência, suspensão do credenciamento por sessenta dias e cassação do credenciamento, assegurado o devido processo administrativo.",
+          "gabarito": "E",
+          "comentario": "Errado. O item trocou “trinta dias” por “sessenta dias”; o correto é “trinta dias”. (Res. 969/2022, art. 20).",
+          "dispositivo": "Res. 969/2022, art. 20"
+        },
+        {
+          "id": "a21-q33",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Não sanada, no prazo de trinta dias, a irregularidade que ensejou a advertência, será aplicada a suspensão do credenciamento.",
+          "gabarito": "C",
+          "comentario": "Certo. Se a irregularidade que motivou a advertência não for sanada em trinta dias, aplica-se a suspensão do credenciamento (art. 20, § 2º). As sanções são graduadas conforme a gravidade da conduta, com devido processo administrativo (art. 20, caput).",
+          "dispositivo": "Res. 969/2022, art. 20, § 2º"
+        },
+        {
+          "id": "a21-q34",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Cassado o credenciamento, a empresa punida poderá requerer novo credenciamento depois de transcorridos três anos da cassação.",
+          "gabarito": "E",
+          "comentario": "Errado. O item trocou “dois anos” por “três anos”; o correto é “dois anos”. (Res. 969/2022, art. 20, § 5º).",
+          "dispositivo": "Res. 969/2022, art. 20, § 5º"
+        },
+        {
+          "id": "a21-q35",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Durante o período de suspensão, o credenciado pode continuar produzindo e estampando PIV, ficando impedido apenas de comercializá-las.",
+          "gabarito": "E",
+          "comentario": "Durante a suspensão o credenciado não poderá produzir, estampar ou comercializar as PIV (art. 20, § 3º).",
+          "dispositivo": "Res. 969/2022, art. 20, § 3º"
+        }
+      ]
+    },
+    {
+      "id": "a21-b4",
+      "titulo": "Placas de autoridades e de representação diplomática (arts. 26 a 34)",
+      "incidencia": "media",
+      "lei": {
+        "artigo": "Res. CONTRAN 969/2022, arts. 26 a 34",
+        "texto": "Art. 26. Os veículos de representação dos Presidentes dos Tribunais Federais, dos Governadores, dos Prefeitos, dos Secretários Estaduais e Municipais, dos Presidentes das Assembleias Legislativas e das Câmaras Municipais, dos Presidentes dos Tribunais Estaduais e do Distrito Federal, e do respectivo chefe do Ministério Público deverão ser identificados pelos modelos de placa constantes do Anexo I.\n\nArt. 27. Poderão ser utilizados os mesmos modelos de placas de que trata o art. 26 para os veículos oficiais dos Vice-Governadores e dos Vice-Prefeitos, assim como para os dos Ministros dos Tribunais Federais, dos Senadores e dos Deputados, mediante solicitação dos Presidentes de suas respectivas instituições.\n\nArt. 28. Os veículos de representação indicados no art. 26 deverão estar registrados junto ao Registro Nacional de Veículos Automotores (RENAVAM).\n\nArt. 29. Os veículos de representação dos Secretários de Estado do Governo Federal deverão ser identificados pelo modelo de placa constante na figura 10 do Anexo I.\n\nArt. 30. Os veículos de representação dos Comandantes da Marinha do Brasil, do Exército Brasileiro, da Aeronáutica e dos Oficiais Generais das Forças Armadas deverão ser identificados pelos modelos de placas constantes na figura 9 do Anexo I.\n\nArt. 31. Os veículos de representação diplomática serão registrados, emplacados e licenciados pelos órgãos e entidades executivos de trânsito dos Estados e do Distrito Federal, e a estes será concedida PIV de representação diplomática da qual trata este Capítulo, conforme especificações constantes do Anexo I.\n\nParágrafo único. Fazem jus ao uso da PIV de que trata este Capítulo os seguintes veículos de representação diplomática:\n\nI - de uso de Chefes de Missão Diplomática e de Delegações Especiais;\n\nII - pertencentes a Missão Diplomática, a Delegações Especiais e a agentes diplomáticos;\n\nIII - pertencentes a Repartições Consulares de Carreira e a agentes consulares de carreira;\n\nIV - pertencentes às Representações de Organismos Internacionais, aos Organismos Internacionais com sede no Brasil e a seus representantes;\n\nV - pertencentes a funcionários administrativos e técnicos estrangeiros de Missões Diplomáticas, Delegações Especiais, Repartições Consulares de Carreira, Representações de Organismos Internacionais e Organismos Internacionais com sede no Brasil; e\n\nVI - pertencentes a peritos estrangeiros, sem residência permanente, que venham ao Brasil no âmbito de Acordo de Cooperação Internacional.\n\nArt. 32. O registro do veículo, a expedição do Certificado de Registro e Licenciamento de Veículo em meio digital (CRLV-e) e a designação da combinação alfanumérica da PIV serão realizadas pelos órgãos e entidades executivos de trânsito dos Estados e do Distrito Federal mediante a apresentação de autorização expedida pelo Cerimonial do Ministério das Relações Exteriores.\n\n§ 1º Além da expedição da autorização de que trata o caput deste artigo, o Cerimonial do Ministério das Relações Exteriores providenciará o pré-cadastro do veículo no RENAVAM com as informações necessárias para o registro do veículo nos órgãos e entidades executivos de trânsito dos Estados e do Distrito Federal.\n\n§ 2º Os veículos de que trata este Capítulo serão registrados na \"de representação diplomática, de repartições consulares de carreira ou organismos internacionais acreditados junto ao Governo brasileiro\", conforme disposto na alínea \"b\" do inciso III do art. 96 do CTB.\n\nArt. 33. Os procedimentos alusivos à mudança de propriedade ou à mudança de categoria dos veículos de que trata este Capítulo serão realizados pelos órgãos e entidades executivos de trânsito dos Estados e do Distrito Federal, condicionados ao cumprimento das seguintes exigências:\n\nI - autorização pelo Cerimonial do Ministério das Relações Exteriores;\n\nII - indicação da liberação da transação no RENAVAM, que deverá ser procedida pelo Cerimonial do Ministério das Relações Exteriores; e\n\nIII - adequação do veículo à legislação de trânsito vigente.\n\nArt. 34. Os veículos registrados e emplacados conforme disposto neste Capítulo deverão ser licenciados anualmente, observando-se os casos de imunidade e isenções previstos na legislação e nos atos internacionais em vigor, devidamente declarados por intermédio do Cerimonial do Ministério das Relações Exteriores.\n\nParágrafo único. O licenciamento anual de que trata o caput somente será efetivado quando não houver restrição por parte do Cerimonial do Ministério das Relações Exteriores."
+      },
+      "explicacao": "**Placas de representação de autoridades (arts. 26 a 30):** os veículos de **representação** de **presidentes de tribunais federais, governadores, prefeitos, secretários estaduais e municipais, presidentes de assembleias legislativas e câmaras municipais, presidentes de tribunais estaduais e do DF e do chefe do Ministério Público** usam **modelos de placa do Anexo I**. **Podem usar os mesmos modelos**, **mediante solicitação dos presidentes de suas instituições**, os veículos oficiais de **vice-governadores, vice-prefeitos, ministros dos tribunais federais, senadores e deputados** (art. 27). **Todos devem estar registrados no RENAVAM** (art. 28). **Secretários de Estado do Governo Federal:** modelo da **figura 10** do Anexo I (art. 29). **Comandantes da Marinha, do Exército e da Aeronáutica e oficiais-generais das Forças Armadas:** modelos da **figura 9** (art. 30).\n\n**Representação diplomática (arts. 31 a 34):** os veículos **diplomáticos** são **registrados, emplacados e licenciados pelos órgãos de trânsito dos Estados e do DF**, que concedem a **PIV de representação diplomática** (Anexo I). **Têm direito:** **(I) chefes de missão diplomática e de delegações especiais; (II) missão diplomática, delegações especiais e agentes diplomáticos; (III) repartições consulares de carreira e agentes consulares de carreira; (IV) representações de organismos internacionais, organismos internacionais com sede no Brasil e seus representantes; (V) funcionários administrativos e técnicos estrangeiros dessas missões e organismos; (VI) peritos estrangeiros, sem residência permanente, em acordo de cooperação internacional**.\n\n**Quem autoriza (art. 32):** o **registro, o CRLV-e e a designação da combinação alfanumérica** dependem de **autorização do Cerimonial do Ministério das Relações Exteriores**, que também faz o **pré-cadastro no RENAVAM**. **Categoria:** “**de representação diplomática, de repartições consulares de carreira ou organismos internacionais acreditados junto ao Governo brasileiro**” (art. 96, III, “b”, do CTB). **Mudança de propriedade ou de categoria (art. 33):** autorização do **Cerimonial**, **liberação da transação no RENAVAM** por ele e **adequação do veículo à legislação**. **Licenciamento anual (art. 34):** respeitadas **imunidades e isenções** declaradas por intermédio do Cerimonial, e **só se não houver restrição do Cerimonial**.\n\n**Lembre da Aula 14:** a notificação de multa a missões diplomáticas vai ao **Ministério das Relações Exteriores** (art. 282, § 2º, do CTB).",
+      "resumo": [
+        "Veículos de representação de presidentes de tribunais, governadores, prefeitos, secretários, presidentes de assembleias e câmaras e chefe do Ministério Público usam placas do Anexo I e devem estar no RENAVAM.",
+        "Vice-governadores, vice-prefeitos, ministros de tribunais federais, senadores e deputados podem usar os mesmos modelos, a pedido dos presidentes de suas instituições.",
+        "Secretários de Estado do Governo Federal: figura 10 do Anexo I. Comandantes das Forças e oficiais-generais: figura 9.",
+        "Veículos diplomáticos são registrados, emplacados e licenciados pelos Estados e DF, com autorização do Cerimonial do Ministério das Relações Exteriores, que faz o pré-cadastro no RENAVAM.",
+        "Fazem jus à placa diplomática chefes de missão, missões e agentes diplomáticos, repartições consulares, organismos internacionais, funcionários administrativos e técnicos estrangeiros e peritos estrangeiros em cooperação.",
+        "Mudança de propriedade ou categoria exige autorização e liberação do Cerimonial e adequação do veículo.",
+        "Licenciamento anual com imunidades e isenções declaradas pelo Cerimonial, e só se não houver restrição dele."
+      ],
+      "macete": "REPRESENTAÇÃO: governador, prefeito, presidente de tribunal... (Anexo I); vice e parlamentar só a PEDIDO. DIPLOMÁTICA: Estado/DF registra, CERIMONIAL (Itamaraty) AUTORIZA.",
+      "pegadinhas": [
+        "Dizer que o veículo diplomático é registrado pelo Ministério das Relações Exteriores (é pelo Estado ou DF, com autorização do Cerimonial).",
+        "Dizer que os veículos de representação dispensam o RENAVAM (devem estar registrados).",
+        "Dizer que senadores e deputados usam a placa de representação automaticamente (mediante solicitação do presidente da instituição).",
+        "Dizer que o licenciamento anual dos diplomáticos é dispensado (é anual, com imunidades e isenções declaradas pelo Cerimonial).",
+        "Dizer que a transferência de veículo diplomático independe do Cerimonial (exige sua autorização e a liberação no RENAVAM)."
+      ],
+      "questoes": [
+        {
+          "id": "a21-q36",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Os veículos de representação dos Governadores, dos Prefeitos e dos Presidentes dos Tribunais Estaduais deverão ser identificados pelos modelos de placa constantes do Anexo I e estar registrados no RENAVAM.",
+          "gabarito": "C",
+          "comentario": "Certo. Os veículos de representação dos Governadores, Prefeitos e Presidentes dos Tribunais Estaduais (entre outras autoridades) usam os modelos de placa do Anexo I (art. 26) e devem estar registrados no RENAVAM (art. 28).",
+          "dispositivo": "Res. 969/2022, arts. 26 e 28"
+        },
+        {
+          "id": "a21-q37",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Os veículos oficiais dos Senadores e dos Deputados podem usar os mesmos modelos de placas de representação, mediante solicitação dos Presidentes de suas respectivas instituições.",
+          "gabarito": "C",
+          "comentario": "Certo. Os mesmos modelos de placa de representação podem ser usados pelos veículos oficiais de Vice-Governadores, Vice-Prefeitos, Ministros dos Tribunais Federais, Senadores e Deputados, mediante solicitação dos Presidentes de suas respectivas instituições (art. 27). É faculdade (“poderão”), e depende da solicitação.",
+          "dispositivo": "Res. 969/2022, art. 27"
+        },
+        {
+          "id": "a21-q38",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Os veículos de representação dos Comandantes da Marinha, do Exército e da Aeronáutica e dos Oficiais Generais das Forças Armadas usam os modelos de placas da figura 9 do Anexo I.",
+          "gabarito": "C",
+          "comentario": "Certo. Os veículos de representação dos Comandantes da Marinha, do Exército e da Aeronáutica e dos Oficiais Generais das Forças Armadas usam os modelos de placas da figura 9 do Anexo I (art. 30). Os Secretários de Estado do Governo Federal usam o modelo da figura 10 (art. 29).",
+          "dispositivo": "Res. 969/2022, art. 30"
+        },
+        {
+          "id": "a21-q39",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Os veículos de representação diplomática serão registrados, emplacados e licenciados pelos órgãos e entidades executivos de trânsito dos Municípios e do Distrito Federal.",
+          "gabarito": "E",
+          "comentario": "Errado. O item trocou “dos Estados” por “dos Municípios”; o correto é “dos Estados”. (Res. 969/2022, art. 31).",
+          "dispositivo": "Res. 969/2022, art. 31"
+        },
+        {
+          "id": "a21-q40",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Fazem jus à PIV de representação diplomática os veículos pertencentes a repartições consulares de carreira e a agentes consulares de carreira.",
+          "gabarito": "C",
+          "comentario": "Certo. Fazem jus à PIV de representação diplomática, entre outros, os veículos pertencentes a Repartições Consulares de Carreira e a agentes consulares de carreira (art. 31, parágrafo único, III). A lista tem seis incisos, de chefes de missão a peritos estrangeiros.",
+          "dispositivo": "Res. 969/2022, art. 31, parágrafo único, III"
+        },
+        {
+          "id": "a21-q41",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O registro, a expedição do CRLV-e e a designação da combinação alfanumérica da PIV dos veículos diplomáticos dependem de autorização expedida pelo Cerimonial do Ministério das Relações Exteriores.",
+          "gabarito": "C",
+          "comentario": "Certo. O registro do veículo, a expedição do CRLV-e e a designação da combinação alfanumérica da PIV dos veículos diplomáticos são feitos pelos órgãos de trânsito dos Estados e do DF mediante autorização expedida pelo Cerimonial do Ministério das Relações Exteriores (art. 32, caput).",
+          "dispositivo": "Res. 969/2022, art. 32"
+        },
+        {
+          "id": "a21-q42",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O Cerimonial do Ministério das Relações Exteriores providenciará o pré-cadastro do veículo diplomático no RENAVAM.",
+          "gabarito": "C",
+          "comentario": "Certo. Além da autorização, o Cerimonial do Ministério das Relações Exteriores providencia o pré-cadastro do veículo no RENAVAM, com as informações necessárias ao registro nos órgãos de trânsito (art. 32, § 1º).",
+          "dispositivo": "Res. 969/2022, art. 32, § 1º"
+        },
+        {
+          "id": "a21-q43",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "A mudança de propriedade ou de categoria dos veículos diplomáticos depende de autorização do Cerimonial, de liberação da transação no RENAVAM e de adequação do veículo à legislação de trânsito.",
+          "gabarito": "C",
+          "comentario": "Certo. A mudança de propriedade ou de categoria dos veículos diplomáticos depende de autorização do Cerimonial, de liberação da transação no RENAVAM e de adequação do veículo à legislação de trânsito (art. 33, I a III). São três condições, e todas são necessárias.",
+          "dispositivo": "Res. 969/2022, art. 33"
+        },
+        {
+          "id": "a21-q44",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Os veículos diplomáticos estão dispensados do licenciamento anual por força das imunidades previstas em atos internacionais.",
+          "gabarito": "E",
+          "comentario": "Devem ser licenciados anualmente, observados os casos de imunidade e isenção declarados por intermédio do Cerimonial (art. 34).",
+          "dispositivo": "Res. 969/2022, art. 34"
+        },
+        {
+          "id": "a21-q45",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O licenciamento anual dos veículos diplomáticos somente será efetivado quando não houver restrição por parte do Cerimonial do Ministério das Relações Exteriores.",
+          "gabarito": "C",
+          "comentario": "Certo. O licenciamento anual dos veículos diplomáticos só é efetivado quando não houver restrição por parte do Cerimonial do Ministério das Relações Exteriores (art. 34, parágrafo único).",
+          "dispositivo": "Res. 969/2022, art. 34, parágrafo único"
+        }
+      ]
+    },
+    {
+      "id": "a21-b5",
+      "titulo": "Placas de fabricante (PIV-Fab) e de experiência (PIV-Exp) (arts. 35 a 49)",
+      "incidencia": "media",
+      "lei": {
+        "artigo": "Res. CONTRAN 969/2022, arts. 35 a 49 (trechos)",
+        "texto": "Art. 35. A Placa de Identificação de Veículos de Fabricante (PIV-Fab), será usada pelos fabricantes, montadoras, encarroçadores de veículos ou pelos fabricantes de sistemas, conjuntos, subconjuntos, pneus automotivos, peças, acessórios e implementos, para a realização de testes destinados ao aprimoramento de seus produtos.\n\n§ 4º O comodante e o comodatário de veículo dotado de PIV-Fab respondem solidariamente pelos danos eventualmente causados a terceiros e nas violações da legislação de trânsito.\n\nArt. 36. A utilização da PIV-Fab independerá de horário, situação geográfica ou restrições de qualquer natureza, respeitado o disposto no art. 35.\n\nArt. 38. No uso da PIV-Fab, observar-se-á o seguinte:\n\nI - o veículo dotado de PIV-Fab somente poderá ser conduzido e ocupado por técnicos ou engenheiros do fabricante ou das empresas a que se refere o § 1º do art. 35, dos quais poderá ser exigida a identificação pessoal e profissional;\n\nII - o fabricante e as empresas de que trata o art. 35 ficam obrigadas a manter em condições hábeis de informação e exibição, registro do uso da PIV-Fab, no qual deverá constar relação nominal dos condutores, dia e hora de uso da placa;\n\n(...)\n\n§ 1º Do condutor de veículo portador de PIV-Fab deverá ser exigida a apresentação da autorização emitida pelo fabricante ou pela empresa de que trata o § 1º do art. 35.\n\n§ 3º A realização de testes ou experiências fora das condições normais de uso do veículo ou de trânsito dependerá de prévia autorização da autoridade de trânsito com circunscrição sobre a via onde o teste será realizado e conterá especificamente as condições de sua realização, local e horário.\n\nArt. 39. Os estabelecimentos a que se refere o art. 330 do CTB poderão utilizar Placas de Identificação Veicular de Experiência (PIV-Exp), conforme especificações constantes do Anexo I.\n\nArt. 40. A concessão da PIV-Exp está condicionada à prévia solicitação ao órgão ou entidade executivo de trânsito do Estado ou do Distrito Federal, mediante requerimento e apresentação, pelo estabelecimento interessado, do sistema de controle a ser empregado.\n\nArt. 41. O controle do uso das PIV-Exp deverá ser realizado por meio do livro de registro do movimento de entrada e saída e de uso das PIV-Exp, o qual poderá ser físico ou digital, podendo o respectivo órgão ou entidade executivo de trânsito regulamentar a forma e modelos.\n\nArt. 42. A circulação de veículos utilizando as PIV-Exp é restrita às vias da Unidade de Federação de circunscrição do órgão ou entidade executivo de trânsito que as expedir e estarão sujeitas a todas as exigências referentes à circulação, inclusive as relativas à categoria de habilitação.\n\nArt. 44. A ausência de identificação do condutor do veículo portador de PIV-Exp envolvido em acidente de trânsito, que tenha cometido infração de trânsito ou envolvido em qualquer situação de anormalidade durante o uso da PIV-Exp impõe ao proprietário do estabelecimento a responsabilidade administrativa pela ocorrência, sem, no entanto, afastar o infrator das cominações civil e penal decorrentes do fato.\n\nArt. 45. Os dados registrados no livro, escriturado a partir da ordem de serviço, deverá conter todos elementos elencados nos incisos do caput do art. 43 e ser submetido à apreciação e autenticação pelo órgão ou entidade executivo de trânsito até o décimo dia do mês seguinte ao de referência.\n\nArt. 46. A via original da ordem de serviço e seus complementos serão arquivadas pelo estabelecimento, em meio físico ou digital, pelo prazo de doze meses, contados do primeiro dia do mês subsequente ao de sua emissão.\n\nArt. 47. As listagens vistadas pelo órgão ou entidade executivo de trânsito, ou os arquivos digitais correspondentes, serão arquivadas pelo prazo de cinco anos.\n\nArt. 49. A falta de escrituração dos livros de que trata o art. 41, o atraso, a fraude ao realizá-lo e a recusa de sua exibição são punidas com a multa prevista para as infrações gravíssimas, independentemente das demais cominações legais."
+      },
+      "explicacao": "**PIV-Fab (placa de fabricante), arts. 35 a 38:** usada por **fabricantes, montadoras, encarroçadores e fabricantes de sistemas, peças, pneus, acessórios e implementos** **para testes destinados ao aprimoramento dos produtos**. **Comodante e comodatário** do veículo com PIV-Fab **respondem solidariamente** por danos a terceiros e por violações da legislação de trânsito (art. 35, § 4º). **Uso (art. 36):** **independe de horário, situação geográfica ou restrições**, respeitado o art. 35. **Condutor (art. 38, I):** só **técnicos ou engenheiros** do fabricante ou das empresas contratadas, que podem ser obrigados a **identificar-se pessoal e profissionalmente**; o condutor deve **apresentar a autorização emitida pelo fabricante** (§ 1º). **Registro (art. 38, II):** **relação nominal dos condutores, dia e hora de uso**. **Testes fora das condições normais (§ 3º):** dependem de **autorização prévia da autoridade de trânsito com circunscrição sobre a via**, com condições, local e horário.\n\n**PIV-Exp (placa de experiência), arts. 39 a 49:** usada pelos **estabelecimentos do art. 330 do CTB** (**quem faz reforma ou recuperação de veículos e quem compra, vende ou desmonta veículos, usados ou não**). **Concessão (art. 40):** **solicitação ao órgão de trânsito do Estado ou DF**, com **requerimento e o sistema de controle** que será usado. **Controle (art. 41):** **livro de registro** de entrada, saída e uso (físico ou digital). **Circulação (art. 42):** **restrita às vias da UF do órgão que expediu**, com **todas as exigências**, **inclusive a categoria de habilitação**. **Acidente ou infração sem identificar o condutor (art. 44):** **responsabilidade administrativa do proprietário do estabelecimento**, sem afastar as **responsabilidades civil e penal** do infrator. **Prazos (arts. 45 a 47):** livro **autenticado pelo órgão até o 10º dia do mês seguinte** ao de referência; **ordem de serviço guardada por 12 meses**; **listagens vistadas guardadas por 5 anos**. **Infração (art. 49):** **falta de escrituração do livro, atraso, fraude ou recusa de exibição** são punidos com **multa de infração gravíssima**, sem prejuízo de outras cominações (e o art. 60, VI, liga isso ao art. 238 do CTB).",
+      "resumo": [
+        "PIV-Fab: usada por fabricantes, montadoras, encarroçadores e fabricantes de peças, pneus e implementos para testes de aprimoramento de produtos.",
+        "Comodante e comodatário do veículo com PIV-Fab respondem solidariamente.",
+        "PIV-Fab só é conduzida por técnicos ou engenheiros, com autorização do fabricante e registro nominal de condutores, dia e hora; testes fora das condições normais exigem autorização prévia da autoridade da via.",
+        "PIV-Exp: para estabelecimentos do art. 330 do CTB (reforma, recuperação, compra, venda e desmontagem de veículos), concedida pelo Estado ou DF.",
+        "Controle da PIV-Exp por livro de registro, autenticado até o 10º dia do mês seguinte; ordens de serviço por 12 meses; listagens por 5 anos.",
+        "PIV-Exp só circula nas vias da UF do órgão que a expediu, com todas as exigências, inclusive a categoria de habilitação.",
+        "Sem identificação do condutor, o proprietário do estabelecimento responde administrativamente.",
+        "Falta de escrituração do livro, atraso, fraude ou recusa de exibição: multa de infração gravíssima (art. 238 do CTB)."
+      ],
+      "macete": "FAB = TESTE de produto (técnico/engenheiro, sem limite de horário). EXP = LOJA/OFICINA (art. 330): só na UF, livro autenticado até o DIA 10, 12 meses (ordens), 5 anos (listagens).",
+      "pegadinhas": [
+        "Dizer que a PIV-Fab pode ser conduzida por qualquer pessoa autorizada (só técnicos ou engenheiros do fabricante ou das empresas contratadas).",
+        "Dizer que a PIV-Fab só pode circular em horário comercial (independe de horário e situação geográfica).",
+        "Dizer que a PIV-Exp vale em todo o território nacional (restrita às vias da UF do órgão que expediu).",
+        "Dizer que o veículo com PIV-Exp dispensa a habilitação do condutor na categoria (estão sujeitos a todas as exigências, inclusive de categoria).",
+        "Dizer que a falta de identificação do condutor afasta a responsabilidade do estabelecimento (impõe ao proprietário a responsabilidade administrativa).",
+        "Trocar os prazos: dia 10 do mês seguinte, 12 meses, 5 anos.",
+        "Dizer que a falta de escrituração do livro gera apenas advertência (é multa de infração gravíssima)."
+      ],
+      "questoes": [
+        {
+          "id": "a21-q46",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "A PIV-Fab é usada pelos fabricantes, montadoras, encarroçadores e fabricantes de sistemas, peças, pneus, acessórios e implementos para a realização de testes destinados ao aprimoramento de seus produtos.",
+          "gabarito": "C",
+          "comentario": "Certo. A PIV-Fab (placa de fabricante) é usada por fabricantes, montadoras, encarroçadores e fabricantes de sistemas, conjuntos, pneus, peças, acessórios e implementos, para testes destinados ao aprimoramento dos produtos (art. 35, caput). A PIV-Exp (de experiência) é de outro público: os estabelecimentos do art. 330 do CTB (art. 39).",
+          "dispositivo": "Res. 969/2022, art. 35"
+        },
+        {
+          "id": "a21-q47",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O comodante e o comodatário de veículo dotado de PIV-Fab respondem solidariamente pelos danos eventualmente causados a terceiros e pelas violações da legislação de trânsito.",
+          "gabarito": "C",
+          "comentario": "Certo. O comodante e o comodatário de veículo com PIV-Fab respondem solidariamente pelos danos causados a terceiros e pelas violações da legislação de trânsito (art. 35, § 4º). A responsabilidade solidária significa que ambos respondem pelo todo.",
+          "dispositivo": "Res. 969/2022, art. 35, § 4º"
+        },
+        {
+          "id": "a21-q48",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "A utilização da PIV-Fab independe de horário, situação geográfica ou restrições de qualquer natureza, respeitado o art. 35.",
+          "gabarito": "C",
+          "comentario": "Certo. O uso da PIV-Fab independe de horário, situação geográfica ou restrições de qualquer natureza, respeitado o art. 35 (art. 36). Isso não vale para a PIV-Exp, que fica restrita à UF do órgão que a expediu (art. 42).",
+          "dispositivo": "Res. 969/2022, art. 36"
+        },
+        {
+          "id": "a21-q49",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O veículo dotado de PIV-Fab somente poderá ser conduzido e ocupado por técnicos ou engenheiros do fabricante ou das empresas a que se refere o § 1º do art. 35.",
+          "gabarito": "C",
+          "comentario": "Certo. O veículo com PIV-Fab só pode ser conduzido e ocupado por técnicos ou engenheiros do fabricante ou das empresas do § 1º do art. 35, dos quais pode ser exigida a identificação pessoal e profissional (art. 38, I). O condutor deve apresentar a autorização emitida pelo fabricante ou pela empresa (§ 1º).",
+          "dispositivo": "Res. 969/2022, art. 38, I"
+        },
+        {
+          "id": "a21-q50",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "A realização de testes com PIV-Fab fora das condições normais de uso ou de trânsito dependerá de prévia autorização da autoridade de trânsito com circunscrição sobre a via onde o teste será realizado.",
+          "gabarito": "C",
+          "comentario": "Certo. Testes ou experiências fora das condições normais de uso do veículo ou de trânsito dependem de prévia autorização da autoridade de trânsito com circunscrição sobre a via onde o teste será realizado, e a autorização traz as condições, o local e o horário (art. 38, § 3º).",
+          "dispositivo": "Res. 969/2022, art. 38, § 3º"
+        },
+        {
+          "id": "a21-q51",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Os estabelecimentos de que trata o art. 330 do CTB poderão utilizar a Placa de Identificação Veicular de Experiência (PIV-Exp), concedida pelo órgão ou entidade executivo de trânsito do Estado ou do Distrito Federal.",
+          "gabarito": "C",
+          "comentario": "Certo. Os estabelecimentos a que se refere o art. 330 do CTB podem usar a PIV-Exp (art. 39), concedida mediante prévio requerimento ao órgão executivo de trânsito do Estado ou do DF, com a apresentação do sistema de controle a ser empregado (art. 40).",
+          "dispositivo": "Res. 969/2022, arts. 39 e 40"
+        },
+        {
+          "id": "a21-q52",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "A circulação de veículos com PIV-Exp é restrita às vias da Unidade da Federação de circunscrição do órgão que a expediu, e eles se sujeitam a todas as exigências, inclusive as relativas à categoria de habilitação.",
+          "gabarito": "C",
+          "comentario": "Certo. A circulação de veículos com PIV-Exp é restrita às vias da UF de circunscrição do órgão que a expediu, e eles se sujeitam a todas as exigências de circulação, inclusive as relativas à categoria de habilitação (art. 42).",
+          "dispositivo": "Res. 969/2022, art. 42"
+        },
+        {
+          "id": "a21-q53",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "A circulação de veículo com PIV-Exp é permitida em todo o território nacional, independentemente da Unidade da Federação do órgão que a expediu.",
+          "gabarito": "E",
+          "comentario": "Errado. A circulação com PIV-Exp é restrita às vias da UF de circunscrição do órgão que a expediu (art. 42). O item trocou a regra por permissão em todo o território nacional.",
+          "dispositivo": "Res. 969/2022, art. 42"
+        },
+        {
+          "id": "a21-q54",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "A ausência de identificação do condutor do veículo com PIV-Exp envolvido em acidente ou infração impõe ao proprietário do estabelecimento a responsabilidade administrativa pela ocorrência, sem afastar as cominações civil e penal do infrator.",
+          "gabarito": "C",
+          "comentario": "Certo. Se não houver identificação do condutor do veículo com PIV-Exp envolvido em acidente, que tenha cometido infração ou em qualquer anormalidade, o proprietário do estabelecimento responde administrativamente, sem afastar as cominações civil e penal do infrator (art. 44).",
+          "dispositivo": "Res. 969/2022, art. 44"
+        },
+        {
+          "id": "a21-q55",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Os dados do livro de registro da PIV-Exp devem ser submetidos à apreciação e autenticação do órgão de trânsito até o décimo dia do mês seguinte ao de referência.",
+          "gabarito": "C",
+          "comentario": "Certo. Os dados do livro de registro da PIV-Exp, escriturado a partir da ordem de serviço, devem ser submetidos à apreciação e autenticação do órgão de trânsito até o décimo dia do mês seguinte ao de referência (art. 45). O livro pode ser físico ou digital (art. 41).",
+          "dispositivo": "Res. 969/2022, art. 45"
+        },
+        {
+          "id": "a21-q56",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "A via original da ordem de serviço da PIV-Exp é arquivada pelo estabelecimento por doze meses, e as listagens vistadas pelo órgão de trânsito, por sete anos.",
+          "gabarito": "E",
+          "comentario": "Errado. O item trocou “cinco anos” por “sete anos”; o correto é “cinco anos”. (Res. 969/2022, arts. 46 e 47).",
+          "dispositivo": "Res. 969/2022, arts. 46 e 47"
+        },
+        {
+          "id": "a21-q57",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "A falta de escrituração do livro de registro da PIV-Exp, o atraso, a fraude ou a recusa de exibição são punidos com a multa prevista para as infrações gravíssimas.",
+          "gabarito": "C",
+          "comentario": "Certo. A falta de escrituração do livro de registro da PIV-Exp, o atraso, a fraude ou a recusa de exibição são punidos com a multa prevista para as infrações gravíssimas (art. 49). O art. 60, VI, remete esses casos ao art. 238 do CTB.",
+          "dispositivo": "Res. 969/2022, art. 49"
+        }
+      ]
+    },
+    {
+      "id": "a21-b6",
+      "titulo": "Veículo clonado: como se troca a placa (arts. 50 a 55 e 62)",
+      "incidencia": "alta",
+      "lei": {
+        "artigo": "Res. CONTRAN 969/2022, arts. 50 a 55 e 62",
+        "texto": "Art. 50. Nos casos em que for comprovada a existência de outro veículo automotor circulando com combinação alfanumérica de PIV igual à do veículo original, a troca das PIV, com a substituição de caracteres alfanuméricos de identificação, será realizada mediante a instauração de processo administrativo pelo órgão ou entidade executivo de trânsito de registro do veículo.\n\nArt. 51. A instauração do processo administrativo de que trata o art. 50 terá início com a apresentação de requerimento pelo proprietário do veículo, acompanhado da documentação comprobatória da existência de veículo dublê ou clone.\n\nParágrafo único. Após a instauração do processo administrativo e enquanto não for realizada a troca de placas, será inserida restrição administrativa de \"suspeita de clonagem\" no cadastro do veículo original, sendo facultada a retirada da restrição a pedido do proprietário do veículo.\n\nArt. 52. O requerimento indicado no art. 51 deve ser instruído com os seguintes documentos: (...) II - fotografias coloridas da frente, da traseira e das laterais do veículo de propriedade do requerente, para confronto com os demais documentos, devendo ser descritos ou indicados todos os pontos divergentes entre o veículo clonado e o veículo dublê ou clone; (...) V - laudo de vistoria de identificação veicular, nos moldes da regulamentação do CONTRAN que disponha sobre vistoria de identificação veicular, para a constatação da originalidade dos caracteres de identificação (chassi e seus agregados), com a coleta das respectivas imagens; e VI - laudo pericial, elaborado pelo Instituto de Criminalística competente, com as características do veículo.\n\nArt. 53. Concluído o processo administrativo com a comprovação da existência de veículo dublê ou clone, deverá o órgão ou entidade executivo de trânsito do Estado ou do Distrito Federal:\n\nI - inserir os caracteres \"CL\" ao final do Número de Identificação do Veículo (VIN) e do número de motor no registro do veículo original;\n\nII - criar novo registro no sistema RENAVAM para o veículo original, com as mesmas informações do registro anterior, exceto pelos caracteres CL nas 2 últimas posições do VIN e do número do motor, gerando novo número de RENAVAM e nova PIV;\n\nIII - realizar novo emplacamento do veículo original, com a nova PIV;\n\nIV - retirar os dados do proprietário do registro cujo VIN termine em CL, incluindo no campo relativo à propriedade a expressão \"Registro de veículo clonado\";\n\nV - anotar a restrição administrativa \"Registro de veículo clonado\" no registro cujo VIN termine em CL; e\n\nVI - realizar a \"baixa por clonagem\" do registro do veículo cujo VIN termine em CL.\n\n§ 1º Nos casos em que incidir gravame financeiro sobre o veículo, a instituição financeira credora, ou o responsável pelo gerenciamento eletrônico do gravame deverão ser oficiadas, a fim de que seja suspensa ou cancelada a restrição financeira, cabendo à instituição financeira credora a responsabilidade exclusiva para a inclusão da restrição sobre a nova placa designada.\n\n§ 2º Nos casos em que incidir restrição judicial sobre o veículo, o juízo responsável pela restrição deverá ser informado acerca das alterações realizadas no registro do veículo original.\n\n§ 3º Nos casos em que incidir restrição \"RFB\" sobre o registro do veículo, a Receita Federal do Brasil (RFB) deverá ser informada acerca das alterações realizadas no registro do veículo original.\n\nArt. 54. A troca das PIV dos veículos de que trata este Capítulo deverá ser precedida do pagamento de todos os débitos, impostos, taxas e multas vinculados ao registro do veículo automotor, exceto aqueles gerados pelo veículo dublê ou clone.\n\nArt. 55. Os procedimentos administrativos em curso relativos às infrações cometidas com o veículo original serão migrados para o novo cadastro do veículo.\n\nParágrafo único. A pontuação relativa às multas por infrações que tenham sido comprovadamente cometidas com o veículo dublê ou clone deverá ser excluída do prontuário do proprietário ou condutor, conforme o caso.\n\nArt. 62. As infrações cometidas pelo veículo dublê ou clone serão registradas para o veículo que possua os caracteres CL ao final do VIN registrado no RENAVAM, para eventual atribuição de responsabilidade aos infratores."
+      },
+      "explicacao": "**Os dois veículos (art. 6º, VI e VII):** **veículo clonado** é o **original**, cuja combinação alfanumérica da PIV foi usada em outro; **veículo dublê ou clone** é o que **usa a combinação da PIV do clonado**, com as mesmas características ou não, **com adulteração do VIN ou não**. **O dono honesto é o “clonado”.**\n\n**Como começa (arts. 50 e 51):** a **troca das PIV**, com **substituição dos caracteres de identificação**, é feita mediante **processo administrativo** instaurado pelo **órgão de trânsito do registro do veículo**, que **começa por requerimento do proprietário**, **com a documentação que comprove** o dublê ou clone. **Enquanto não troca a placa:** é inserida a **restrição administrativa “suspeita de clonagem”** no cadastro do veículo original, **que o proprietário pode pedir para retirar**.\n\n**O que instrui o pedido (art. 52, destaques):** **fotografias coloridas da frente, traseira e laterais** do veículo do requerente, com os **pontos divergentes** entre o clonado e o dublê; **laudo de vistoria de identificação veicular** (chassi e agregados, com imagens); **laudo pericial do Instituto de Criminalística**. Também documentos pessoais ou da empresa, CRLV-e, notificação de autuação indevida e recurso, se houver.\n\n**Conclusão do processo (art. 53):** o órgão do Estado ou DF **(I) insere “CL” ao final do VIN e do número do motor** no registro **original**; **(II) cria novo registro no RENAVAM** para o veículo original, **com novo RENAVAM e nova PIV**, mas com “CL” nas **duas últimas posições do VIN e do motor**; **(III) novo emplacamento do original com a nova PIV**; **(IV) retira os dados do proprietário do registro com VIN terminado em CL** e anota **“Registro de veículo clonado”**; **(V) restrição “Registro de veículo clonado”** nesse registro; **(VI) “baixa por clonagem”** do registro com final CL. **Atenção para quem lê:** o **registro com final “CL”** é o **registro antigo (que continua sendo da “identidade” usada pelo clone)**, **baixado por clonagem**; **o veículo original ganha novo registro limpo**. **Gravame financeiro:** a **instituição financeira** é oficiada para **suspender ou cancelar** e **inclui a restrição na nova placa**; **restrição judicial:** o **juízo** é informado; **restrição “RFB”:** a **Receita Federal** é informada.\n\n**Débitos (art. 54):** a **troca das PIV** é **precedida do pagamento de todos os débitos, impostos, taxas e multas** do registro, **exceto os gerados pelo dublê ou clone**.\n\n**Infrações (arts. 55 e 62):** os procedimentos em curso sobre infrações do **veículo original** **migram para o novo cadastro**; a **pontuação** de infrações **comprovadamente cometidas pelo dublê ou clone** é **excluída do prontuário** do proprietário ou condutor; **as infrações do dublê ou clone** são **registradas no veículo com “CL” ao final do VIN**, **para atribuir responsabilidade aos infratores**.",
+      "resumo": [
+        "Veículo clonado é o original; dublê ou clone é o que usa a combinação da PIV do clonado.",
+        "A troca das PIV é feita por processo administrativo no órgão de registro, a requerimento do proprietário com documentação do clone.",
+        "Durante o processo, o cadastro do original recebe a restrição suspeita de clonagem, que o proprietário pode pedir para retirar.",
+        "O pedido leva fotos coloridas, laudo de vistoria de identificação veicular e laudo pericial do Instituto de Criminalística.",
+        "Concluído: CL no fim do VIN e do motor do registro antigo, novo RENAVAM e nova PIV para o original, novo emplacamento, dados do proprietário retirados e baixa por clonagem do registro com CL.",
+        "Gravame financeiro, restrição judicial e restrição RFB são comunicados aos responsáveis.",
+        "A troca das PIV exige antes o pagamento dos débitos do registro, exceto os gerados pelo dublê ou clone.",
+        "Procedimentos do original migram para o novo cadastro; a pontuação das infrações do clone é excluída do prontuário.",
+        "As infrações do clone são registradas no veículo com final CL."
+      ],
+      "macete": "CLONADO = o ORIGINAL (vítima). DUBLÊ/CLONE = o falso. \"CL\" no fim do VIN e do motor. Original ganha NOVO RENAVAM e NOVA PLACA. Multa do clone: pontos SAEM do prontuário. Débitos do clone: NÃO se cobra.",
+      "pegadinhas": [
+        "Trocar os conceitos: clonado é o original; dublê ou clone é o que usa a combinação.",
+        "Dizer que a troca da placa do clonado é automática, sem processo (exige processo administrativo a requerimento).",
+        "Dizer que o proprietário deve pagar as multas geradas pelo clone antes da troca (exceto as geradas pelo dublê ou clone).",
+        "Dizer que os pontos das infrações do clone permanecem no prontuário do proprietário (são excluídos, se comprovadamente do clone).",
+        "Dizer que o novo registro do original também recebe “CL” (o CL fica no registro antigo; o original ganha novo registro com os mesmos dados, exceto o CL, e nova PIV).",
+        "Dizer que a restrição de suspeita de clonagem não pode ser retirada a pedido do proprietário (é facultada a retirada).",
+        "Dizer que o laudo pericial é dispensado (o requerimento é instruído com laudo de vistoria e laudo pericial)."
+      ],
+      "questoes": [
+        {
+          "id": "a21-q58",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Veículo clonado é o veículo original cuja combinação alfanumérica da PIV foi utilizada em outro veículo, e veículo dublê ou clone é o que utiliza a combinação alfanumérica da PIV do veículo clonado.",
+          "gabarito": "C",
+          "comentario": "Certo. Veículo clonado é o veículo original cuja combinação alfanumérica da PIV foi usada em outro veículo (art. 6º, VI). Veículo dublê ou clone é o que usa a combinação alfanumérica do veículo clonado, com as mesmas características ou não, com ou sem adulteração do VIN (inciso VII). O clonado é a vítima, e o dublê é o que copiou.",
+          "dispositivo": "Res. 969/2022, art. 6º, VI e VII"
+        },
+        {
+          "id": "a21-q59",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Comprovada a existência de outro veículo circulando com a mesma combinação alfanumérica de PIV, a troca das PIV será realizada mediante processo administrativo instaurado pelo órgão de trânsito de registro do veículo, a partir de requerimento do proprietário.",
+          "gabarito": "C",
+          "comentario": "Certo. Comprovada a existência de outro veículo circulando com a mesma combinação alfanumérica, a troca das PIV é feita mediante processo administrativo instaurado pelo órgão de trânsito do registro do veículo (art. 50), a partir de requerimento do proprietário com a documentação que comprove a existência de dublê ou clone (art. 51).",
+          "dispositivo": "Res. 969/2022, arts. 50 e 51"
+        },
+        {
+          "id": "a21-q60",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Após a instauração do processo e enquanto não houver a troca de placas, será inserida no cadastro do veículo original a restrição administrativa de suspeita de clonagem, podendo o proprietário pedir a retirada da restrição.",
+          "gabarito": "C",
+          "comentario": "Certo. Instaurado o processo e enquanto não houver a troca de placas, é inserida no cadastro do veículo original a restrição administrativa de “suspeita de clonagem”, e o proprietário pode pedir a retirada dessa restrição (art. 51, parágrafo único).",
+          "dispositivo": "Res. 969/2022, art. 51, parágrafo único"
+        },
+        {
+          "id": "a21-q61",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O requerimento de troca de PIV por clonagem deve ser instruído, entre outros documentos, com fotografias coloridas da frente, da traseira e das laterais do veículo, laudo de vistoria de identificação veicular e laudo pericial do Instituto de Criminalística competente.",
+          "gabarito": "C",
+          "comentario": "Certo. O requerimento de troca por clonagem é instruído, entre outros documentos, com fotografias coloridas da frente, da traseira e das laterais do veículo (inciso II), laudo de vistoria de identificação veicular (inciso V) e laudo pericial do Instituto de Criminalística competente (inciso VI) (art. 52). Os pontos divergentes entre clonado e clone devem ser descritos.",
+          "dispositivo": "Res. 969/2022, art. 52"
+        },
+        {
+          "id": "a21-q62",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Concluído o processo, o órgão deve inserir os caracteres CL ao final do VIN e do número do motor no registro do veículo original e criar novo registro no RENAVAM para o veículo original, com novo número de RENAVAM e nova PIV.",
+          "gabarito": "C",
+          "comentario": "Art. 53, I e II. O registro com final CL é o antigo, baixado por clonagem; o original ganha novo registro.",
+          "dispositivo": "Res. 969/2022, art. 53, I e II"
+        },
+        {
+          "id": "a21-q63",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Concluído o processo, o veículo original é novamente emplacado com a nova PIV, e o registro cujo VIN termine em CL recebe a restrição Registro de veículo clonado e a baixa por clonagem.",
+          "gabarito": "C",
+          "comentario": "Certo. Concluído o processo, o veículo original é emplacado de novo, com a nova PIV (art. 53, III). O registro cujo VIN termina em “CL” recebe a restrição “Registro de veículo clonado” (inciso V) e passa pela “baixa por clonagem” (inciso VI).",
+          "dispositivo": "Res. 969/2022, art. 53, III, V e VI"
+        },
+        {
+          "id": "a21-q64",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Havendo gravame financeiro sobre o veículo, a instituição financeira credora será oficiada para suspender ou cancelar a restrição, cabendo-lhe a responsabilidade exclusiva pela inclusão da restrição na nova placa.",
+          "gabarito": "C",
+          "comentario": "Certo. Se houver gravame financeiro, a instituição credora (ou o responsável pelo gerenciamento eletrônico do gravame) é oficiada para suspender ou cancelar a restrição, e cabe a ela, com responsabilidade exclusiva, incluir a restrição na nova placa (art. 53, § 1º).",
+          "dispositivo": "Res. 969/2022, art. 53, § 1º"
+        },
+        {
+          "id": "a21-q65",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "A troca das PIV do veículo clonado deve ser precedida do pagamento de todos os débitos, impostos, taxas e multas vinculados ao registro, inclusive os gerados pelo veículo dublê ou clone.",
+          "gabarito": "E",
+          "comentario": "Exceto os débitos gerados pelo veículo dublê ou clone (art. 54).",
+          "dispositivo": "Res. 969/2022, art. 54"
+        },
+        {
+          "id": "a21-q66",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "A pontuação relativa às multas por infrações comprovadamente cometidas com o veículo dublê ou clone deve ser excluída do prontuário do proprietário ou condutor.",
+          "gabarito": "C",
+          "comentario": "Certo. A pontuação relativa às multas por infrações comprovadamente cometidas com o veículo dublê ou clone deve ser excluída do prontuário do proprietário ou condutor (art. 55, parágrafo único). O dono do veículo clonado não responde pelas infrações do clone.",
+          "dispositivo": "Res. 969/2022, art. 55, parágrafo único"
+        },
+        {
+          "id": "a21-q67",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "As infrações cometidas pelo veículo dublê ou clone serão registradas para o veículo que possua os caracteres CL ao final do VIN, para eventual atribuição de responsabilidade aos infratores.",
+          "gabarito": "C",
+          "comentario": "Certo. As infrações cometidas pelo veículo dublê ou clone são registradas para o veículo com os caracteres “CL” ao final do VIN, para eventual atribuição de responsabilidade aos infratores (art. 62).",
+          "dispositivo": "Res. 969/2022, art. 62"
+        },
+        {
+          "id": "a21-q68",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O proprietário do veículo clonado só pode obter a troca das placas por decisão judicial, sendo vedado o processo administrativo.",
+          "gabarito": "E",
+          "comentario": "A troca é feita mediante processo administrativo instaurado pelo órgão de trânsito de registro, a requerimento do proprietário (arts. 50 e 51).",
+          "dispositivo": "Res. 969/2022, arts. 50 e 51"
+        }
+      ]
+    },
+    {
+      "id": "a21-b7",
+      "titulo": "As infrações de placa: art. 221, art. 230 e art. 250 (art. 60)",
+      "incidencia": "alta",
+      "lei": {
+        "artigo": "Res. CONTRAN 969/2022, art. 60",
+        "texto": "Art. 60. O descumprimento do disposto nesta Resolução implicará, conforme o caso, na aplicação ao infrator das seguintes penalidades e medidas administrativas previstas no CTB:\n\nI - art. 221:\n\na) veículo utilizando PIV com seus elementos, material, caracteres, cores, dimensões ou qualquer outra especificação técnica em desacordo com o estabelecido nesta Resolução ou, ainda, com cores de fundo ou dos caracteres diversos dos especificados para a categoria e/ou espécie do veículo;\n\nb) veículo utilizando PIV com QR Code arranhado, desgastado ou com outro defeito que impossibilite a sua leitura correta por aplicativo disponibilizado pelo órgão máximo executivo de trânsito da União;\n\nc) veículo utilizando PIV-Fab, PIV-Exp, placa de representação ou de coleção indevidamente, ou em desacordo com as especificações de uso descritas nesta Resolução;\n\nd) veículo utilizando PNU sem lacre, com o lacre ou seu arame danificado por ação do tempo; sem tarjeta do Município ou com esta ilegível, danificada ou de Município diverso do de registro do veículo; ou ainda com qualquer especificação em desacordo com as aplicáveis ao modelo de placa;\n\ne) veículo com a PIV fixada em desacordo com as especificações de fixação estabelecidas nesta Resolução;\n\nII - art. 230, inciso I:\n\na) veículo utilizando PIV com QR Code violado, intencionalmente adulterado, raspado, suprimido ou falsificado;\n\nb) veículo utilizando PNU com lacre não fixado em sua estrutura, violado, falsificado ou com lacre diferente do padrão do órgão ou entidade executivo de trânsito;\n\nc) veículo utilizando placa com inscrição alfanumérica diferente de seu registro ou com aposição de qualquer material ou remoção parcial da pintura que induza à leitura equivocada de um ou mais caracteres;\n\nd) veículo com placa não registrada;\n\nIII - art. 230, inciso III: veículo com equipamento, dispositivo, aparelho ou objeto que neutralize, iniba, detecte a ação de medidores de velocidade, ou ainda que dificulte a leitura da placa, com exceção de aparelho de GPS ou software de navegação que informe a localização dos medidores de velocidade, previamente cadastrados;\n\nIV - art. 230, inciso IV:\n\na) veículo registrado sem possuir qualquer uma das placas;\n\nb) veículo efetuando transporte de carga, bicicleta ou com carroceria intercambiável (camper) encobrindo, total ou parcialmente a PIV traseira, sem possuir a segunda PIV; e\n\nc) veículo que possua engate para reboque, encobrindo a PIV traseira, sem possuir a segunda PIV;\n\nV - art. 230, inciso VI: veículo com qualquer uma das PIV com os caracteres alfanuméricos total ou parcialmente sem visibilidade ou legibilidade;\n\nVI - art. 238: quando for constatada a falta de escrituração dos livros de que trata o art. 41, o atraso, a fraude ao realizá-lo e a recusa de sua exibição; e\n\nVII - art. 250, inciso III: quando o veículo estiver em movimento à noite, sem que a PIV traseira esteja iluminada.\n\nParágrafo único. As situações infracionais descritas neste artigo não afastam a possibilidade de aplicação de outras penalidades previstas no CTB."
+      },
+      "explicacao": "Este é **o bloco que o PRF usa na estrada**: **o art. 60 liga cada defeito de placa ao artigo do CTB** (você viu esses artigos nas **Aulas 12 e 13**). A diferença central: **art. 221** é **placa irregular**, e **art. 230, I** é **placa adulterada ou falsa**.\n\n**Art. 221 (placa fora do padrão):** **(a)** PIV fora das **especificações** (elementos, material, caracteres, cores, dimensões) ou com **cor de fundo ou de caracteres diversa** da categoria; **(b)** **QR Code arranhado, desgastado** ou com defeito que **impeça a leitura** pelo aplicativo da União; **(c)** uso **indevido** de **PIV-Fab, PIV-Exp, placa de representação ou de coleção**; **(d)** **PNU sem lacre**, com **lacre ou arame danificado pelo tempo**, **sem tarjeta do Município** ou com tarjeta **ilegível, danificada ou de outro Município**; **(e)** PIV **fixada em desacordo** com as especificações.\n\n**Art. 230, I (placa adulterada, falsa ou fraudada):** **(a)** **QR Code violado, adulterado, raspado, suprimido ou falsificado**; **(b)** PNU com **lacre não fixado, violado, falsificado ou fora do padrão**; **(c)** placa com **inscrição diferente do registro** ou com **material aposto ou pintura parcialmente removida** que induza **leitura equivocada**; **(d)** **placa não registrada**.\n\n**Art. 230, III:** equipamento que **neutralize, iniba ou detecte medidores de velocidade**, ou que **dificulte a leitura da placa** — **com exceção de GPS ou software de navegação** que informe a localização dos medidores **previamente cadastrados**.\n\n**Art. 230, IV (ausência de placa):** **(a)** veículo registrado **sem qualquer das placas**; **(b)** **carga, bicicleta ou carroceria intercambiável (camper)** encobrindo total ou parcialmente a PIV traseira **sem a segunda PIV**; **(c)** **engate para reboque** encobrindo a PIV traseira **sem a segunda PIV**. **Art. 230, VI:** PIV com os **caracteres total ou parcialmente sem visibilidade ou legibilidade**.\n\n**Art. 238:** **falta de escrituração do livro da PIV-Exp, atraso, fraude ou recusa de exibição**. **Art. 250, III:** **em movimento à noite, sem a PIV traseira iluminada**.\n\n**Parágrafo único:** essas situações **não afastam outras penalidades** do CTB.\n\n**Como diferenciar:** **“desgastada, ilegível, sem lacre, tarjeta errada” = art. 221 ou art. 230, VI**; **“falsa, raspada, adulterada, leitura enganosa” = art. 230, I**; **“sem placa, ou placa coberta sem a segunda” = art. 230, IV**.",
+      "resumo": [
+        "Art. 221: PIV fora de especificação, QR Code ilegível por desgaste, uso indevido de placas especiais, PNU sem lacre ou sem tarjeta regular, fixação irregular.",
+        "Art. 230, I: QR Code violado ou falsificado, lacre falso ou fora do padrão, inscrição diferente do registro ou que induza leitura equivocada, placa não registrada.",
+        "Art. 230, III: equipamento que neutralize, iniba ou detecte medidores de velocidade ou dificulte a leitura da placa, salvo GPS ou software com medidores previamente cadastrados.",
+        "Art. 230, IV: sem qualquer placa; ou carga, bicicleta, camper ou engate encobrindo a PIV traseira sem a segunda PIV.",
+        "Art. 230, VI: caracteres total ou parcialmente sem visibilidade ou legibilidade.",
+        "Art. 238: livro da PIV-Exp. Art. 250, III: em movimento à noite sem a PIV traseira iluminada.",
+        "Essas situações não afastam outras penalidades do CTB."
+      ],
+      "macete": "DESGASTADA/IRREGULAR = 221. FALSA/ADULTERADA/RASPADA = 230, I. SEM PLACA ou ENCOBERTA sem a 2ª = 230, IV. ILEGÍVEL = 230, VI. SEM LUZ à noite = 250, III. GPS que avisa radar CADASTRADO não é infração.",
+      "pegadinhas": [
+        "Dizer que o QR Code arranhado ou desgastado é adulteração do art. 230, I (é o art. 221; a adulteração, raspagem ou falsificação é o 230, I).",
+        "Dizer que o aplicativo de GPS que informa radares é sempre infração do art. 230, III (há exceção para GPS ou software com medidores previamente cadastrados).",
+        "Dizer que o engate encobrindo a placa sem a segunda PIV é art. 221 (é o art. 230, IV).",
+        "Dizer que a placa com inscrição diferente do registro é art. 221 (é o art. 230, I).",
+        "Dizer que a PIV traseira sem luz à noite é art. 230, VI (é o art. 250, III).",
+        "Dizer que a PNU sem tarjeta do Município é art. 230, I (é o art. 221).",
+        "Dizer que, aplicadas as penalidades desse artigo, nenhuma outra do CTB pode ser aplicada (o parágrafo único diz o contrário)."
+      ],
+      "questoes": [
+        {
+          "id": "a21-q69",
+          "tipo": "me",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Segundo a Resolução CONTRAN nº 969/2022, o veículo utilizando PIV com QR Code arranhado ou desgastado, que impossibilite a leitura correta pelo aplicativo da União, sujeita-se ao:",
+          "opcoes": [
+            "art. 221 do CTB.",
+            "art. 230, inciso I, do CTB.",
+            "art. 230, inciso IV, do CTB.",
+            "art. 230, inciso VI, do CTB.",
+            "art. 250, inciso III, do CTB."
+          ],
+          "gabarito": "A",
+          "comentario": "Art. 60, I, “b”. A violação, adulteração, raspagem, supressão ou falsificação do QR Code é o art. 230, I (art. 60, II, “a”).",
+          "dispositivo": "Res. 969/2022, art. 60, I, “b”"
+        },
+        {
+          "id": "a21-q70",
+          "tipo": "me",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O veículo com engate para reboque que encobre a PIV traseira, sem possuir a segunda PIV, sujeita-se ao:",
+          "opcoes": [
+            "art. 221 do CTB.",
+            "art. 230, inciso I, do CTB.",
+            "art. 230, inciso IV, do CTB.",
+            "art. 230, inciso VI, do CTB.",
+            "art. 250, inciso III, do CTB."
+          ],
+          "gabarito": "C",
+          "comentario": "Alternativa C. O veículo com engate para reboque que encobre a PIV traseira, sem ter a segunda PIV, enquadra-se no art. 230, IV, do CTB (art. 60, IV, c). O inciso IV também cobre o veículo registrado sem qualquer das placas (alínea a) e o que transporta carga, bicicleta ou camper encobrindo a traseira sem a segunda placa (alínea b).",
+          "dispositivo": "Res. 969/2022, art. 60, IV, “c”"
+        },
+        {
+          "id": "a21-q71",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O veículo utilizando PIV com QR Code violado, intencionalmente adulterado, raspado, suprimido ou falsificado sujeita-se ao art. 230, inciso I, do CTB.",
+          "gabarito": "C",
+          "comentario": "Certo. PIV com QR Code violado, intencionalmente adulterado, raspado, suprimido ou falsificado enquadra-se no art. 230, I, do CTB (art. 60, II, a). Se o QR Code só estiver arranhado ou desgastado, sem intenção, mas impossibilitando a leitura, o enquadramento é o art. 221 (art. 60, I, b).",
+          "dispositivo": "Res. 969/2022, art. 60, II, “a”"
+        },
+        {
+          "id": "a21-q72",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O veículo utilizando placa com inscrição alfanumérica diferente de seu registro, ou com aposição de material que induza à leitura equivocada de caracteres, sujeita-se ao art. 230, inciso I, do CTB.",
+          "gabarito": "C",
+          "comentario": "Certo. Placa com inscrição alfanumérica diferente do registro, ou com material aposto ou remoção parcial da pintura que induza à leitura equivocada de caracteres, enquadra-se no art. 230, I, do CTB (art. 60, II, c). Está ligada à adulteração dos caracteres.",
+          "dispositivo": "Res. 969/2022, art. 60, II, “c”"
+        },
+        {
+          "id": "a21-q73",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O veículo com placa não registrada sujeita-se ao art. 230, inciso I, do CTB.",
+          "gabarito": "C",
+          "comentario": "Certo. Veículo com placa não registrada enquadra-se no art. 230, I, do CTB (art. 60, II, d).",
+          "dispositivo": "Res. 969/2022, art. 60, II, “d”"
+        },
+        {
+          "id": "a21-q74",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O veículo utilizando PNU sem tarjeta do Município, ou com tarjeta ilegível, danificada ou de Município diverso do de registro, sujeita-se ao art. 221 do CTB.",
+          "gabarito": "C",
+          "comentario": "Certo. PNU sem tarjeta do Município, ou com tarjeta ilegível, danificada ou de Município diverso do de registro, enquadra-se no art. 221 do CTB (art. 60, I, d). Esse mesmo item cobre PNU sem lacre ou com lacre ou arame danificado pelo tempo. Já lacre violado ou falsificado vai para o art. 230, I (inciso II, b).",
+          "dispositivo": "Res. 969/2022, art. 60, I, “d”"
+        },
+        {
+          "id": "a21-q75",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O veículo utilizando PIV-Fab, PIV-Exp, placa de representação ou de coleção indevidamente, ou em desacordo com as especificações de uso, sujeita-se ao art. 221 do CTB.",
+          "gabarito": "C",
+          "comentario": "Certo. Usar PIV-Fab, PIV-Exp, placa de representação ou de coleção indevidamente, ou em desacordo com as especificações de uso, enquadra-se no art. 221 do CTB (art. 60, I, c).",
+          "dispositivo": "Res. 969/2022, art. 60, I, “c”"
+        },
+        {
+          "id": "a21-q76",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Equipamento que neutralize, iniba ou detecte a ação de medidores de velocidade configura infração do art. 230, III, do CTB, com exceção de aparelho de GPS ou software de navegação que informe a localização de medidores previamente cadastrados.",
+          "gabarito": "C",
+          "comentario": "Certo. Equipamento, dispositivo, aparelho ou objeto que neutralize, iniba ou detecte a ação de medidores de velocidade, ou dificulte a leitura da placa, configura o art. 230, III, do CTB, com exceção de GPS ou software de navegação que informe a localização de medidores previamente cadastrados (art. 60, III). O aplicativo que avisa onde há radar, portanto, não é infração.",
+          "dispositivo": "Res. 969/2022, art. 60, III"
+        },
+        {
+          "id": "a21-q77",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Qualquer aplicativo que informe a localização de radares configura a infração do art. 230, III, sem exceção.",
+          "gabarito": "E",
+          "comentario": "A exceção vale para GPS ou software de navegação que informe a localização dos medidores previamente cadastrados (art. 60, III).",
+          "dispositivo": "Res. 969/2022, art. 60, III"
+        },
+        {
+          "id": "a21-q78",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O veículo com qualquer das PIV com os caracteres alfanuméricos total ou parcialmente sem visibilidade ou legibilidade sujeita-se ao art. 230, inciso VI, do CTB.",
+          "gabarito": "C",
+          "comentario": "Certo. Veículo com qualquer das PIV cujos caracteres alfanuméricos estejam total ou parcialmente sem visibilidade ou legibilidade sujeita-se ao art. 230, VI, do CTB (art. 60, V).",
+          "dispositivo": "Res. 969/2022, art. 60, V"
+        },
+        {
+          "id": "a21-q79",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O veículo em movimento à noite, sem que a PIV traseira esteja iluminada, sujeita-se ao art. 250, inciso III, do CTB.",
+          "gabarito": "C",
+          "comentario": "Certo. Veículo em movimento à noite, sem a PIV traseira iluminada, sujeita-se ao art. 250, III, do CTB (art. 60, VII). Com isso, a placa precisa estar iluminada para ser lida à noite.",
+          "dispositivo": "Res. 969/2022, art. 60, VII"
+        },
+        {
+          "id": "a21-q80",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "As situações infracionais do art. 60 afastam a aplicação de outras penalidades previstas no CTB.",
+          "gabarito": "E",
+          "comentario": "O parágrafo único do art. 60 diz que não afastam a possibilidade de aplicação de outras penalidades do CTB.",
+          "dispositivo": "Res. 969/2022, art. 60, parágrafo único"
+        }
+      ]
+    }
+  ]
+}

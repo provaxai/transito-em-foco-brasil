@@ -1,0 +1,28 @@
+{
+  "titulo": "Prova X · Aula 40, parte 2 · Sinalização de indicação: quilométrica, divisas, orientação de destino, educativas, serviços, turismo e fiscalização",
+  "modelo": "eleven_v4",
+  "vozes": {
+    "ana": "4NRXT5DGqWzIcL6iVqtF",
+    "pedro": "3ULAAai0IVN00DTWA6vF"
+  },
+  "falas": [
+    { "voz": "ana", "texto": "Bem-vindo de volta ao Prova X. Este é o segundo episódio da Aula 40: placa quilométrica, limites e divisas, pedágio, orientação de destino, e as placas educativas, de serviços, de turismo e de fiscalização." },
+    { "voz": "pedro", "texto": "A placa quilométrica é azul, com km e número. Informa a posição em relação ao início da via ou à divisa de estados, e em rodovia federal pode trazer a sigla do estado. Não é verde." },
+    { "voz": "ana", "texto": "Usa-se em vias rurais e em vias urbanas de trânsito rápido, a cada quilômetro, nos dois sentidos, com tolerância de cem metros. Se for impossível, é omitida. A tolerância não é de quinhentos metros." },
+    { "voz": "pedro", "texto": "Na travessia urbana, a contagem interrompe-se no perímetro urbano e retoma-se acrescida da extensão do trecho. Não recomeça do zero. Na sobreposição de rodovias, prevalece a de maior hierarquia: pan-americana, federal, estadual e municipal." },
+    { "voz": "ana", "texto": "Placa de limite, divisa, fronteira ou perímetro urbano: azul, uma para cada sentido, no ponto em que a linha divisória atravessa a via. Embaixo, primeiro vai o lugar em que se entra, e depois o de que se sai. A de perímetro urbano traz apenas o município em que se entra, e fica voltada para o fluxo que entra na área urbana. Elas devem ser utilizadas em todas as rodovias." },
+    { "voz": "pedro", "texto": "As placas de pedágio são azuis, ficam antes das praças e nelas, suspensas ou à direita, e podem trazer tarifas, cabines e sistemas de cobrança." },
+    { "voz": "ana", "texto": "Orientação de destino. As placas são verdes, com legendas, setas, tarjas e orla interna brancas, e o campo de rodovia é azul. As placas de destino não são azuis." },
+    { "voz": "pedro", "texto": "A pré-sinalização informa antecipadamente as saídas e ordena o uso das faixas. Em rodovias, pode trazer o número da saída, que é o quilômetro do eixo, com letras A, B, C. Em vias rurais, não se usam setas." },
+    { "voz": "ana", "texto": "As distâncias da pré-sinalização. Via de trânsito rápido: trezentos a quinhentos metros. Arteriais e coletoras: mínimo de setenta e cinco metros. Rodovias: quinhentos metros, um quilômetro ou dois quilômetros antes da faixa de desaceleração. Estradas: trezentos a quinhentos metros." },
+    { "voz": "pedro", "texto": "A confirmação de saída indica o ponto de mudança de direção, e fica do lado da saída, o mais próximo possível dela. A confirmação em frente indica destinos na diretriz da via, e fica do lado oposto à saída: à esquerda quando a saída é à direita, e vice-versa." },
+    { "voz": "ana", "texto": "O posicionamento na pista usa seta para baixo no eixo da faixa, ou legenda de faixa em rodovias e vias de trânsito rápido, em placa suspensa sobre as faixas. A seta é vertical, para baixo, e não horizontal." },
+    { "voz": "pedro", "texto": "As placas de distância trazem a distância em quilômetros, em até três mensagens, em ordem crescente de cima para baixo, medidas até o marco central. Em rodovias, ficam a mil metros após a faixa de aceleração. Em estradas e vias de trânsito rápido, a quinhentos metros após a entrada." },
+    { "voz": "ana", "texto": "As placas diagramadas mostram o desenho da interseção. Via de trânsito rápido: trezentos a quinhentos metros. Arteriais e coletoras: mínimo de cinquenta metros. Rodovias: mínimo de quinhentos metros. Estradas: trezentos a quinhentos metros. Não confunda: setenta e cinco metros é a pré-sinalização das arteriais e coletoras, e cinquenta é da diagramada." },
+    { "voz": "pedro", "texto": "Placas educativas: fundo e orla externa brancos; legenda, pictograma, orla interna e tarja pretos. A exceção é o pictograma de pessoas com deficiência, que é azul com sinal branco. Ficam ao longo das vias e onde há desobediência, e as dirigidas a pedestres ficam transversais ao caminho." },
+    { "voz": "ana", "texto": "Serviços auxiliares: fundo azul, com pictograma do serviço e distância ou seta. Para condutores, seguem os critérios da pré-sinalização e da confirmação de sentido. Para pedestres, são usadas quando a travessia ou o serviço não é visível de imediato, e quando há barreiras físicas que orientam à travessia mais segura." },
+    { "voz": "pedro", "texto": "Atrativos turísticos: fundo marrom, com pictograma. São três tipos: identificação, sentido e distância. Os atrativos são definidos pelo órgão público gestor do turismo, e não pela Polícia Rodoviária Federal nem pelo Detran. A placa de identificação fica na calçada, em frente ao atrativo, voltada para o fluxo de veículos." },
+    { "voz": "ana", "texto": "Postos de fiscalização: placas azuis, para polícia rodoviária, posto de pesagem e fiscalização fazendária. Na pré-sinalização do posto, vai o nome em cima e a distância embaixo, com mínimo de quinhentos metros. A confirmação de saída fica no início da faixa de desaceleração, e a identificação junto às instalações." },
+    { "voz": "pedro", "texto": "Resumindo: educativa é branca; serviços, azul; turismo, marrom; fiscalização, azul; destino, verde. Pré-sinalização do posto, no mínimo quinhentos metros. Faça os exercícios. Bons estudos." }
+  ]
+}

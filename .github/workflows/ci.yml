@@ -1,0 +1,27 @@
+# Roda a cada push e pull request: testes e um build igual ao da Cloudflare, para pegar erro antes de publicar.
+name: CI
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+jobs:
+  testar:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci
+      - run: npm run teste
+      # Build como na Cloudflare, com a cobrança ligada: valida o conteúdo e confere que nada pago sobra em dist/conteudo.
+      - run: npm run build
+        env:
+          VITE_COBRANCA: '1'
+          WORKERS_CI: '1'
+      - name: Conferir que a aula paga não está aberta no site
+        run: |
+          test ! -f dist/conteudo/legislacao-transito/aula-02.json
+          test -f dist/conteudo-pago/legislacao-transito/aula-02.json

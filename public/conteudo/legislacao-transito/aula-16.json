@@ -1,0 +1,1232 @@
+{
+  "id": "aula-16",
+  "numero": 16,
+  "titulo": "Resolução 735/2018: CTV e CTVP",
+  "resumoAula": "A Resolução CONTRAN nº 735/2018, que fixa os requisitos de segurança das combinações para transporte de veículos (CTV) e de veículos e cargas paletizadas (CTVP): quando a AET é exigida, documentos e validade, limites de altura, largura e comprimento, horário e velocidade, amarração e carga, e as infrações do CTB ligadas a ela.",
+  "edital": "Resolução CONTRAN nº 735, de 05 de junho de 2018 (item do edital PRF/Cebraspe nº 1/2021). Texto conferido no PDF oficial publicado em gov.br, enviado em 01/11/2026. O índice oficial de resoluções do CONTRAN, de 28/10/2026, não mostra revogação ou substituição da 735.",
+  "tempoEstimadoMin": 80,
+  "radar": {
+    "baseadoEm": "Texto integral da Resolução 735/2018. O banco do Prova X só traz 12 itens de uma prova “PRF 2020” sem banca registrada sobre essa resolução; por isso eles foram usados apenas como pista dos pontos cobrados (horário noturno, validade da AET, cintas de 20 tf, definição de CTV e CTVP). Todas as questões desta aula são inéditas.",
+    "peso": "Aula de peso 4: a resolução é curta, cobrada com números (4,95 m, 2,60 m e 3,0 m, 14 m e 23 m, 19,80 m, 80 km/h, validade de 1 ano, cintas de 20 tf) e com a regra de horário e suas exceções.",
+    "pegadinhasClassicas": [
+      "CTV leva só veículos e chassis; CTVP leva também cargas paletizadas. CTV não vira CTVP.",
+      "AET só quando as dimensões excedem os limites da Res. 210; até 4,70 m de altura há dispensa; de 4,71 m a 4,95 m a dispensa depende do órgão executivo rodoviário.",
+      "AET: requerimento em 3 vias, planta em escala 1:50, memória com ação do vento, laudo de engenheiro mecânico ou automotivo com ART; validade máxima de 1 ano.",
+      "Altura 4,95 m (a critério dos órgãos executivos rodoviários); largura 2,60 m ou 3,0 m (ônibus, chassis de ônibus e caminhões); comprimento 14 m (simples), 23 m (articulado, eixos extremos até 18 m) e 23 m (com reboque).",
+      "Amanhecer ao pôr do sol e 80 km/h; sem restrição de horário até 19,80 m; acima disso, noite só em pista dupla com separadores físicos e duas ou mais faixas por sentido, ou em pista simples vazia ou com carga na plataforma inferior.",
+      "Cintas das rodas com ruptura de no mínimo o dobro do peso do veículo; cintas de nylon da CTVP com 20 tf; carga da CTVP até 10 m × 2,40 m × 2,25 m; sider só na CTVP.",
+      "Corda no lugar dos dispositivos de fixação: art. 230, IX. AET vencida ou com dados divergentes: art. 231, VI. Sem AET expedida: art. 231, IV. Sem portar a AET: art. 232."
+    ]
+  },
+  "blocos": [
+    {
+      "id": "a16-b1",
+      "titulo": "O que são CTV e CTVP e quando precisam de AET (arts. 1º, 7º, 8º e 9º)",
+      "incidencia": "alta",
+      "lei": {
+        "artigo": "Res. CONTRAN 735/2018, arts. 1º, 7º, 8º e 9º",
+        "texto": "Art. 1º As Combinações de Transporte de Veículos – CTV e as Combinações de Transporte de Veículos e Cargas Paletizadas – CTVP, cujas dimensões excedam aos limites previstos na Resolução CONTRAN nº 210, de 13 de novembro de 2006 e suas sucedâneas, só poderão circular nas vias portando Autorização Especial de Trânsito – AET, em conformidade com esta Resolução.\n\n§ 1º Entende-se por Combinações de Transporte de Veículos – CTV o veículo ou combinação de veículos construídos ou adaptados especial e exclusivamente para o transporte de veículos e chassis.\n\n§ 2º Entende-se por Combinações de Transporte de Veículos e Cargas Paletizadas – CTVP a combinação de veículos concebida e construída especialmente para o transporte de veículos acabados e cargas unitizadas sobre paletes ou racks.\n\n§ 3º Ficam dispensadas da emissão de Autorização Especial de Trânsito – AET as Combinações de Transporte de Veículos – CTV e as Combinações de Transporte de Veículos e Cargas Paletizadas – CTVP com até 4,70 m (quatro metros e setenta centímetros) de altura, e que atendam aos limites de largura e comprimento previstos no art. 3º desta Resolução.\n\n§ 4º Por deliberação e a critério dos órgãos e entidades executivos rodoviários da União, dos Estados, do Distrito Federal e dos Municípios, poderão ser dispensadas de Autorização Especial de Trânsito – AET as Combinações de Transporte de Veículos – CTV e as Combinações de Transporte de Veículos e Cargas Paletizadas – CTVP com altura entre 4,71 m (quatro metros e setenta e um centímetros) e 4,95 m (quatro metros e noventa e cinco centímetros) que atendam aos limites de largura e comprimento previstos no art. 3º desta Resolução.\n\n§ 5º O caminhão-trator adaptado para o transporte de outro veículo sobre a cabine, na forma prevista no Anexo I desta Resolução, deve submeter-se à inspeção de segurança veicular para obtenção do novo Certificado de Registro de Veículo – CRV e Certificado de Registro e Licenciamento de Veículo – CRLV.\n\n§ 6º Tanto a estrutura de apoio quanto o veículo transportado sobre a cabine não poderão ultrapassar o ponto mais avançado do para-choque dianteiro do caminhão ou caminhão-trator.\n\nArt. 7º São dispensadas da emissão da Autorização Especial de Trânsito – AET as combinações que atendam as dimensões máximas fixadas pela Resolução CONTRAN nº 210, de 30 de novembro de 2006 e suas sucedâneas, as Combinações de Transporte de Veículos – CTV e as Combinações de Transporte de Veículos e Cargas Paletizadas – CTVP com até 4,70 m (quatro metros e setenta centímetros) de altura e que atendam aos limites de largura e comprimento previstos no art. 3º desta Resolução.\n\nArt. 8º Não será concedida Autorização Especial de Trânsito – AET para combinações que não atendam integralmente ao disposto nesta Resolução.\n\nArt. 9º O proprietário do veículo, usuário de Autorização Especial de Trânsito – AET, será responsável pelos danos que o veículo venha causar à via, à sua sinalização e a terceiros, como também responderá integralmente pela utilização indevida de vias que, pelo seu gabarito e sua geometria, não permitam o trânsito dessas combinações."
+      },
+      "explicacao": "Essa resolução trata das **“cegonhas”**, os caminhões que levam **carros e outras cargas** em plataformas de vários andares. São duas siglas e **a diferença entre elas é o que mais cai**. **CTV (Combinação de Transporte de Veículos):** **veículo ou combinação construído ou adaptado ESPECIAL e EXCLUSIVAMENTE para transportar veículos e chassis**. **CTVP (Combinação de Transporte de Veículos e Cargas Paletizadas):** **combinação concebida e construída especialmente para transportar veículos acabados E cargas unitizadas sobre paletes ou racks**. **Mnemônico: o “P” é de PALETIZADA**. **Quando precisa de AET (art. 1º):** **somente quando as dimensões EXCEDEM os limites da Resolução 210/2006 (e sucedâneas)**: **não é toda CTV/CTVP que precisa de AET** (**a banca troca por “só poderão circular com AET”: ERRADO**, porque a regra tem condição). **Dispensas de AET:** **(§ 3º e art. 7º) altura até 4,70 m**, **desde que respeitados os limites de largura e comprimento do art. 3º**; **(§ 4º) entre 4,71 m e 4,95 m, a dispensa é “por deliberação e a critério dos órgãos e entidades executivos rodoviários” da União, Estados, DF e Municípios** (**não é automática**). **Caminhão-trator adaptado para levar outro veículo SOBRE A CABINE (§ 5º):** **passa por inspeção de segurança veicular e recebe novo CRV e CRLV**. **§ 6º:** **a estrutura de apoio e o veículo transportado sobre a cabine NÃO podem ultrapassar o ponto mais avançado do para-choque dianteiro**. **Art. 8º:** **sem cumprir TODA a resolução, não se concede a AET**. **Art. 9º:** **o proprietário responde pelos danos à via, à sinalização e a terceiros, e pelo uso indevido de vias cujo gabarito e geometria não permitam o trânsito** (**responsabilidade do proprietário, e não só do motorista**).",
+      "resumo": [
+        "CTV: veículo ou combinação construído ou adaptado especial e exclusivamente para transportar veículos e chassis.",
+        "CTVP: combinação concebida e construída especialmente para transportar veículos acabados e cargas unitizadas sobre paletes ou racks.",
+        "AET é exigida quando as dimensões excedem os limites da Resolução CONTRAN 210/2006 e sucedâneas.",
+        "Dispensa de AET: altura até 4,70 m (respeitadas largura e comprimento do art. 3º).",
+        "Altura de 4,71 m a 4,95 m: dispensa a critério dos órgãos executivos rodoviários.",
+        "Caminhão-trator adaptado para transportar veículo sobre a cabine: inspeção de segurança veicular e novo CRV e CRLV.",
+        "A estrutura e o veículo sobre a cabine não podem passar do ponto mais avançado do para-choque dianteiro.",
+        "Não se concede AET para combinação que não cumpra integralmente a resolução.",
+        "O proprietário responde pelos danos à via, à sinalização e a terceiros."
+      ],
+      "macete": "CTV = só VEÍCULOS e chassis. CTVP = veículos + cargas PALETIZADAS. AET só se EXCEDER os limites da Res. 210. Dispensa: até 4,70 m (automática); 4,71 a 4,95 m (a critério do órgão).",
+      "pegadinhas": [
+        "Dizer que toda CTV e CTVP precisa de AET (só as que excedem os limites da Resolução 210).",
+        "Trocar CTV por CTVP (a CTVP é a que transporta também cargas paletizadas).",
+        "Dizer que a dispensa de AET entre 4,71 m e 4,95 m é automática (é a critério dos órgãos executivos rodoviários).",
+        "Dizer que o veículo transportado sobre a cabine pode passar do para-choque dianteiro (não pode).",
+        "Dizer que o caminhão-trator adaptado para levar veículo sobre a cabine só precisa de vistoria comum (exige inspeção de segurança veicular e novo CRV e CRLV).",
+        "Dizer que a AET pode ser concedida mesmo que a combinação descumpra parte da resolução (art. 8º veda).",
+        "Dizer que só o motorista responde pelos danos à via (o art. 9º responsabiliza o proprietário do veículo)."
+      ],
+      "questoes": [
+        {
+          "id": "a16-q01",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "As Combinações de Transporte de Veículos (CTV) são o veículo ou a combinação de veículos construídos ou adaptados especial e exclusivamente para o transporte de veículos e chassis.",
+          "gabarito": "C",
+          "comentario": "Certo. CTV (Combinação de Transporte de Veículos) é o veículo ou a combinação de veículos construídos ou adaptados especial e exclusivamente para o transporte de veículos e chassis (art. 1º, § 1º). A palavra-chave é “exclusivamente”: o equipamento serve ao transporte de veículos e chassis, e não de cargas em geral.",
+          "dispositivo": "Res. 735/2018, art. 1º, § 1º"
+        },
+        {
+          "id": "a16-q02",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "A Combinação de Transporte de Veículos e Cargas Paletizadas (CTVP) é a combinação de veículos concebida e construída especialmente para o transporte de veículos acabados e cargas unitizadas sobre paletes ou racks.",
+          "gabarito": "C",
+          "comentario": "Certo. CTVP (Combinação de Transporte de Veículos e Cargas Paletizadas) é a combinação concebida e construída especialmente para transportar veículos acabados e também cargas unitizadas sobre paletes ou racks (art. 1º, § 2º). A diferença para a CTV é essa carga paletizada, que a CTV só transporta nos limites do art. 11.",
+          "dispositivo": "Res. 735/2018, art. 1º, § 2º"
+        },
+        {
+          "id": "a16-q03",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "A Combinação de Transporte de Veículos (CTV) é a que transporta veículos acabados e também cargas unitizadas sobre paletes ou racks.",
+          "gabarito": "E",
+          "comentario": "Essa é a definição da CTVP. A CTV é construída ou adaptada especial e exclusivamente para o transporte de veículos e chassis.",
+          "dispositivo": "Res. 735/2018, art. 1º, §§ 1º e 2º"
+        },
+        {
+          "id": "a16-q04",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "As CTV e as CTVP cujas dimensões excedam os limites da Resolução CONTRAN nº 210/2006 e suas sucedâneas só poderão circular nas vias portando Autorização Especial de Trânsito (AET).",
+          "gabarito": "C",
+          "comentario": "Certo. Se as dimensões da CTV ou da CTVP excedem os limites da Resolução CONTRAN nº 210/2006 e suas sucedâneas, ela só circula portando a Autorização Especial de Trânsito, a AET (art. 1º, caput). Combinação dentro dos limites comuns não precisa de AET.",
+          "dispositivo": "Res. 735/2018, art. 1º"
+        },
+        {
+          "id": "a16-q05",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Todas as CTV e CTVP, qualquer que seja a altura, só podem circular nas vias portando Autorização Especial de Trânsito.",
+          "gabarito": "E",
+          "comentario": "A AET é exigida quando as dimensões excedem os limites da Resolução 210; há dispensa para as combinações com até 4,70 m de altura que respeitem a largura e o comprimento do art. 3º.",
+          "dispositivo": "Res. 735/2018, art. 1º, §§ 3º e 4º, e art. 7º"
+        },
+        {
+          "id": "a16-q06",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Ficam dispensadas da emissão de AET as CTV e as CTVP com até 5,20 m de altura que atendam aos limites de largura e comprimento previstos no art. 3º da resolução.",
+          "gabarito": "E",
+          "comentario": "Errado. O item trocou “4,70 m” por “5,20 m”; o correto é “4,70 m”. (Res. 735/2018, art. 1º, § 3º).",
+          "dispositivo": "Res. 735/2018, art. 1º, § 3º"
+        },
+        {
+          "id": "a16-q07",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "As CTV e CTVP com altura entre 4,71 m e 4,95 m são automaticamente dispensadas de AET, em todo o território nacional.",
+          "gabarito": "E",
+          "comentario": "Para essa faixa de altura a dispensa é por deliberação e a critério dos órgãos e entidades executivos rodoviários da União, dos Estados, do DF e dos Municípios (art. 1º, § 4º).",
+          "dispositivo": "Res. 735/2018, art. 1º, § 4º"
+        },
+        {
+          "id": "a16-q08",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O caminhão-trator adaptado para o transporte de outro veículo sobre a cabine deve submeter-se à inspeção de segurança veicular para obtenção do novo CRV e CRLV.",
+          "gabarito": "C",
+          "comentario": "Certo. O caminhão-trator adaptado para carregar outro veículo sobre a cabine passa por inspeção de segurança veicular para obter novo CRV e novo CRLV (art. 1º, § 5º). A adaptação muda o veículo, e por isso os documentos precisam ser refeitos.",
+          "dispositivo": "Res. 735/2018, art. 1º, § 5º"
+        },
+        {
+          "id": "a16-q09",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Tanto a estrutura de apoio quanto o veículo transportado sobre a cabine não poderão ultrapassar o ponto mais avançado do para-choque dianteiro do caminhão ou caminhão-trator.",
+          "gabarito": "C",
+          "comentario": "Certo. Nem a estrutura de apoio nem o veículo transportado sobre a cabine podem passar do ponto mais avançado do para-choque dianteiro do caminhão ou caminhão-trator (art. 1º, § 6º). O limite é a frente do para-choque dianteiro.",
+          "dispositivo": "Res. 735/2018, art. 1º, § 6º"
+        },
+        {
+          "id": "a16-q10",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Não será concedida AET para combinações que não atendam integralmente ao disposto na resolução.",
+          "gabarito": "C",
+          "comentario": "Certo. A AET não é concedida às combinações que não cumpram integralmente a resolução (art. 8º). A palavra “integralmente” importa: cumprir parte das regras não basta.",
+          "dispositivo": "Res. 735/2018, art. 8º"
+        },
+        {
+          "id": "a16-q11",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O proprietário do veículo, usuário de AET, será responsável pelos danos que o veículo venha a causar à via, à sua sinalização e a terceiros.",
+          "gabarito": "C",
+          "comentario": "Certo. O proprietário do veículo que usa a AET responde pelos danos causados à via, à sua sinalização e a terceiros (art. 9º). O mesmo artigo acrescenta que ele responde integralmente pelo uso indevido de vias que, pelo gabarito e pela geometria, não comportem a combinação.",
+          "dispositivo": "Res. 735/2018, art. 9º"
+        },
+        {
+          "id": "a16-q12",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O proprietário do veículo com AET não responde pela utilização de vias que, pelo gabarito e geometria, não permitam o trânsito da combinação, pois a escolha do trajeto é do motorista.",
+          "gabarito": "E",
+          "comentario": "O art. 9º diz que o proprietário responderá integralmente pela utilização indevida de vias que, pelo seu gabarito e sua geometria, não permitam o trânsito dessas combinações.",
+          "dispositivo": "Res. 735/2018, art. 9º"
+        },
+        {
+          "id": "a16-q72",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "As Combinações de Transporte de Veículos (CTV) e as Combinações de Transporte de Veículos e Cargas Paletizadas (CTVP) só poderão circular nas vias portando Autorização Especial de Trânsito.",
+          "gabarito": "E",
+          "comentario": "Passo a passo: a AET só é exigida quando as dimensões da combinação excedem os limites da Resolução CONTRAN nº 210/2006 (e sucedâneas). Há dispensa de AET, por exemplo, para altura até 4,70 m, respeitados os limites de largura e comprimento. Não é toda CTV ou CTVP que precisa de AET. ERRADO.",
+          "dispositivo": "Res. CONTRAN 735/2018, arts. 1º e 7º"
+        },
+        {
+          "id": "a16-q78",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O condutor do veículo, usuário de Autorização Especial de Trânsito, será responsável pelos danos que o veículo venha causar à via, à sua sinalização e a terceiros, como também responderá integralmente pela utilização indevida de vias que, pelo seu gabarito e sua geometria, não permitam o trânsito dessas combinações.",
+          "gabarito": "E",
+          "comentario": "Passo a passo: pela resolução, o PROPRIETÁRIO do veículo responde pelos danos causados à via, à sinalização e a terceiros, e pela utilização indevida de vias cujo gabarito e geometria não permitam o trânsito da combinação. A afirmação atribui isso ao condutor. ERRADO.",
+          "dispositivo": "Res. CONTRAN 735/2018, art. 8º"
+        }
+      ]
+    },
+    {
+      "id": "a16-b2",
+      "titulo": "Como pedir a AET: documentos, laudo técnico e validade (arts. 2º e 6º)",
+      "incidencia": "alta",
+      "lei": {
+        "artigo": "Res. CONTRAN 735/2018, arts. 2º e 6º",
+        "texto": "Art. 2º As empresas e transportadores autônomos de veículos deverão requerer a Autorização Especial de Trânsito – AET perante à autoridade competente, juntando a seguinte documentação:\n\nI - requerimento, em 3 (três) vias, indicando nome e endereço do proprietário, devidamente assinado por responsável ou representante credenciado do proprietário;\n\nII - cópia do Certificado de Registro e Licenciamento do Veículo – CRLV;\n\nIII - memória de cálculo comprobatório da estabilidade do equipamento com carga considerando a ação do vento firmada por engenheiro que se responsabilizará pelas condições de estabilidade e segurança operacional do veículo;\n\nIV - planta dimensional da combinação, na escala 1:50, com o equipamento carregado nas condições mais desfavoráveis indicando:\n\na) dimensões;\n\nb) distância entre eixos e comprimento dos balanços dianteiro e traseiro;\n\nV - distribuição de peso por eixo;\n\nVI - apresentação do Laudo Técnico conforme o § 2º do Art. 6º desta Resolução.\n\n§ 1º Somente será admitido o acoplamento de reboque e semirreboque, especialmente construídos para utilização nesses tipos de Combinação para Transporte de Veículos – CTV e Combinações de Transporte de Veículos e Cargas Paletizadas – CTVP, quando devidamente homologados pelo órgão máximo executivo de trânsito da União, com códigos específicos na tabela de marca/modelo do RENAVAM, que enviará atestado técnico de aprovação aos órgãos e entidades executivos rodoviários da União, dos Estados, do Distrito Federal e dos Municípios.\n\nArt. 6º A Autorização Especial de Trânsito – AET expedida pela autoridade competente terá validade máxima de 1 (um) ano.\n\n§ 1º Na data da entrada em vigor desta Resolução será assegurada a renovação da Autorização Especial de Trânsito – AET, mediante a apresentação do Laudo Técnico descrito no parágrafo abaixo e do Certificado de Registro e Licenciamento dos Veículos – CRLV.\n\n§ 2º O Laudo Técnico, acompanhado pela respectiva Anotação de Responsabilidade Técnica – ART, deverá ser elaborado e assinado pelo engenheiro mecânico ou automotivo responsável pelo projeto, que emitirá declaração de conformidade junto com o proprietário do veículo, atestando que a operação se desenvolve dentro das condições de segurança estabelecidas nesta Resolução.\n\n§ 3º A autorização somente será concedida ou renovada após apresentação de Laudo Técnico da Combinação para Transporte de Veículos – CTV ou da Combinação de Transporte de Veículos e Cargas Paletizadas – CTVP."
+      },
+      "explicacao": "Esse bloco é **a “lista de compras” da AET**, e **a banca adora cobrar um item** da lista. **Quem pede (art. 2º):** **empresas e transportadores autônomos de veículos, perante a autoridade competente**. **Documentos (seis itens):** **(I) requerimento em 3 VIAS**, com nome e endereço do proprietário, assinado por responsável ou representante credenciado; **(II) cópia do CRLV**; **(III) memória de cálculo comprobatório da estabilidade do equipamento com carga, considerando a AÇÃO DO VENTO, firmada por engenheiro** que se responsabiliza pela estabilidade e segurança operacional; **(IV) planta dimensional na ESCALA 1:50, com o equipamento carregado nas condições mais desfavoráveis**, indicando dimensões, distância entre eixos e comprimento dos balanços dianteiro e traseiro; **(V) distribuição de peso por eixo; (VI) Laudo Técnico (art. 6º, § 2º)**. **§ 1º:** **reboque e semirreboque só podem ser acoplados se forem especialmente construídos para esses tipos de combinação e HOMOLOGADOS pelo órgão máximo executivo de trânsito da União** (o DENATRAN, hoje Senatran), **com códigos específicos na tabela de marca/modelo do RENAVAM**. **Validade (art. 6º):** **a AET vale NO MÁXIMO 1 ANO** (**a banca troca por “6 meses”**). **Laudo Técnico (§ 2º):** **elaborado e assinado por engenheiro MECÂNICO ou AUTOMOTIVO responsável pelo projeto, com ART (Anotação de Responsabilidade Técnica)**, **junto com declaração de conformidade do proprietário**. **§ 3º:** **a AET só é concedida ou renovada DEPOIS da apresentação do Laudo Técnico** (vale para **a concessão e para a renovação**).",
+      "resumo": [
+        "A AET é requerida por empresas e transportadores autônomos, perante a autoridade competente.",
+        "Documentos: requerimento em 3 vias; cópia do CRLV; memória de cálculo da estabilidade com ação do vento; planta dimensional em escala 1:50; distribuição de peso por eixo; Laudo Técnico.",
+        "Reboque e semirreboque só acoplados se especialmente construídos e homologados pelo órgão máximo executivo de trânsito da União, com códigos específicos no RENAVAM.",
+        "Validade máxima da AET: 1 ano.",
+        "Laudo Técnico com ART, assinado por engenheiro mecânico ou automotivo responsável pelo projeto, com declaração de conformidade junto com o proprietário.",
+        "AET só é concedida ou renovada após apresentação do Laudo Técnico."
+      ],
+      "macete": "AET: 3 VIAS, escala 1:50, memória com VENTO, 6 itens. Validade MÁXIMA: 1 ANO. Laudo: engenheiro MECÂNICO ou AUTOMOTIVO + ART, na concessão E na renovação.",
+      "pegadinhas": [
+        "Dizer que a validade da AET é de 6 meses ou de 2 anos (é máxima de 1 ano).",
+        "Dizer que o requerimento é em 2 ou em 4 vias (são 3 vias).",
+        "Dizer que a planta dimensional é na escala 1:100 ou 1:10 (é 1:50).",
+        "Dizer que a memória de cálculo dispensa a ação do vento (considera a ação do vento).",
+        "Dizer que o laudo pode ser assinado por qualquer engenheiro (mecânico ou automotivo responsável pelo projeto).",
+        "Dizer que o laudo é exigido só na concessão (também na renovação).",
+        "Dizer que reboque e semirreboque são homologados pelo órgão executivo do Estado (pelo órgão máximo executivo de trânsito da União)."
+      ],
+      "questoes": [
+        {
+          "id": "a16-q13",
+          "tipo": "me",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "De acordo com a Resolução CONTRAN nº 735/2018, a Autorização Especial de Trânsito (AET) expedida pela autoridade competente para uma CTV ou CTVP terá validade máxima de:",
+          "opcoes": [
+            "3 meses.",
+            "6 meses.",
+            "1 ano.",
+            "2 anos.",
+            "5 anos."
+          ],
+          "gabarito": "C",
+          "comentario": "Alternativa C. A AET expedida pela autoridade competente tem validade máxima de 1 (um) ano (art. 6º, caput). Quem marcou 6 meses ou 2 anos errou o prazo: o texto fixa um ano, e esse é o máximo.",
+          "dispositivo": "Res. 735/2018, art. 6º"
+        },
+        {
+          "id": "a16-q14",
+          "tipo": "me",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Na documentação exigida para requerer a AET de uma CTV ou CTVP, a planta dimensional da combinação deve ser apresentada na escala:",
+          "opcoes": [
+            "1:10.",
+            "1:20.",
+            "1:50.",
+            "1:100.",
+            "1:500."
+          ],
+          "gabarito": "C",
+          "comentario": "Art. 2º, IV: planta dimensional da combinação, na escala 1:50, com o equipamento carregado nas condições mais desfavoráveis.",
+          "dispositivo": "Res. 735/2018, art. 2º, IV"
+        },
+        {
+          "id": "a16-q15",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "As empresas e os transportadores autônomos de veículos deverão requerer a AET perante a autoridade competente.",
+          "gabarito": "C",
+          "comentario": "Certo. Empresas e transportadores autônomos requerem a AET à autoridade competente, juntando a documentação listada no art. 2º (caput). O pedido é feito por quem opera o transporte, e não pelo fabricante do equipamento.",
+          "dispositivo": "Res. 735/2018, art. 2º"
+        },
+        {
+          "id": "a16-q16",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O requerimento da AET deve ser apresentado em 3 vias, indicando nome e endereço do proprietário, e assinado por responsável ou representante credenciado do proprietário.",
+          "gabarito": "C",
+          "comentario": "Certo. O requerimento é feito em 3 vias, indicando nome e endereço do proprietário, e assinado por responsável ou representante credenciado do proprietário (art. 2º, I). É o primeiro item da lista de documentos da AET.",
+          "dispositivo": "Res. 735/2018, art. 2º, I"
+        },
+        {
+          "id": "a16-q17",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "A memória de cálculo comprobatório da estabilidade do equipamento com carga deve considerar a ação do vento e ser firmada por engenheiro que se responsabilizará pelas condições de estabilidade e segurança operacional do veículo.",
+          "gabarito": "C",
+          "comentario": "Certo. A memória de cálculo da estabilidade do equipamento com carga deve considerar a ação do vento e ser firmada por engenheiro, que se responsabiliza pela estabilidade e pela segurança operacional do veículo (art. 2º, III). Dois detalhes cobrados: a ação do vento e o engenheiro como responsável.",
+          "dispositivo": "Res. 735/2018, art. 2º, III"
+        },
+        {
+          "id": "a16-q18",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Entre os documentos para requerer a AET estão a cópia do CRLV, a distribuição de peso por eixo e o Laudo Técnico.",
+          "gabarito": "C",
+          "comentario": "Certo. Entre os documentos do pedido de AET estão a cópia do CRLV (inciso II), a distribuição de peso por eixo (inciso V) e o Laudo Técnico (inciso VI). O rol do art. 2º ainda tem requerimento, memória de cálculo e planta dimensional.",
+          "dispositivo": "Res. 735/2018, art. 2º"
+        },
+        {
+          "id": "a16-q19",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Somente será admitido o acoplamento de reboque e semirreboque, especialmente construídos para essas combinações, quando homologados pelo órgão máximo executivo de trânsito da União, com códigos específicos na tabela de marca/modelo do RENAVAM.",
+          "gabarito": "C",
+          "comentario": "Certo. Só se admite acoplar reboque e semirreboque construídos especialmente para essas combinações quando homologados pelo órgão máximo executivo de trânsito da União, com códigos específicos na tabela de marca/modelo do RENAVAM (art. 2º, § 1º). Esse órgão envia atestado técnico de aprovação aos órgãos rodoviários.",
+          "dispositivo": "Res. 735/2018, art. 2º, § 1º"
+        },
+        {
+          "id": "a16-q20",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "A homologação dos reboques e semirreboques das CTV e CTVP é feita pelo órgão executivo rodoviário do Estado onde o veículo está registrado.",
+          "gabarito": "E",
+          "comentario": "A homologação é do órgão máximo executivo de trânsito da União (art. 2º, § 1º).",
+          "dispositivo": "Res. 735/2018, art. 2º, § 1º"
+        },
+        {
+          "id": "a16-q21",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "A AET expedida para CTV e CTVP tem validade de seis meses, renovável por igual período.",
+          "gabarito": "E",
+          "comentario": "Errado. A validade máxima da AET é de um ano (art. 6º, caput), e não de seis meses. O item também inventou a renovação “por igual período”: o texto fala em validade máxima de um ano e, para conceder ou renovar, exige o Laudo Técnico (§ 3º).",
+          "dispositivo": "Res. 735/2018, art. 6º"
+        },
+        {
+          "id": "a16-q22",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O Laudo Técnico, acompanhado da respectiva ART, deverá ser elaborado e assinado pelo engenheiro mecânico ou automotivo responsável pelo projeto, que emitirá declaração de conformidade junto com o proprietário do veículo.",
+          "gabarito": "C",
+          "comentario": "Certo. O Laudo Técnico vem com a ART (Anotação de Responsabilidade Técnica) e é elaborado e assinado pelo engenheiro mecânico ou automotivo responsável pelo projeto, que emite declaração de conformidade junto com o proprietário do veículo (art. 6º, § 2º). A declaração atesta que a operação se desenvolve dentro das condições de segurança da resolução.",
+          "dispositivo": "Res. 735/2018, art. 6º, § 2º"
+        },
+        {
+          "id": "a16-q23",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O Laudo Técnico da CTV ou da CTVP é exigido somente na primeira concessão da AET, sendo dispensado na renovação.",
+          "gabarito": "E",
+          "comentario": "O art. 6º, § 3º, diz que a autorização somente será concedida ou renovada após a apresentação do Laudo Técnico.",
+          "dispositivo": "Res. 735/2018, art. 6º, § 3º"
+        },
+        {
+          "id": "a16-q24",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O Laudo Técnico da combinação pode ser elaborado e assinado por qualquer profissional habilitado do órgão de trânsito.",
+          "gabarito": "E",
+          "comentario": "O laudo é elaborado e assinado pelo engenheiro mecânico ou automotivo responsável pelo projeto, com ART (art. 6º, § 2º).",
+          "dispositivo": "Res. 735/2018, art. 6º, § 2º"
+        },
+        {
+          "id": "a16-q77",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "A Autorização Especial de Trânsito para CTV e CTVP, expedida pela autoridade competente, terá validade de 6 meses.",
+          "gabarito": "E",
+          "comentario": "Passo a passo: a validade máxima da AET para CTV e CTVP é de 1 ANO, e não de 6 meses. ERRADO. Lembre-se também de que a AET só é concedida ou renovada após apresentação do Laudo Técnico.",
+          "dispositivo": "Res. CONTRAN 735/2018, art. 6º"
+        }
+      ]
+    },
+    {
+      "id": "a16-b3",
+      "titulo": "Limites para circular: altura, largura, comprimento e equipamentos (art. 3º)",
+      "incidencia": "alta",
+      "lei": {
+        "artigo": "Res. CONTRAN 735/2018, art. 3º",
+        "texto": "Art. 3º Para a circulação e a concessão da Autorização Especial de Trânsito – AET deverão ser observados os seguintes limites:\n\nI - poderá ser admitida, a critério dos órgãos e entidades executivos rodoviários, a altura máxima do conjunto carregado de 4,95 m (quatro metros e noventa e cinco centímetros);\n\nII - largura: 2,60 m (dois metros e sessenta centímetros) ou até 3,0 m (três metros) quando se tratar de Combinação para Transporte de Veículos – CTV e Combinações de Transporte de Veículos e Cargas Paletizadas – CTVP destinada ao transporte de ônibus, chassis de ônibus e de caminhões;\n\nIII - comprimento - medido do para-choque dianteiro à extremidade posterior (plano inferior e superior) da carroceria do veículo:\n\na) veículo simples: 14,00 m (quatorze metros);\n\nb) veículo articulado: até 23,00 m (vinte e três metros), desde que a distância entre os eixos extremos não ultrapasse a 18,00 m (dezoito metros);\n\nc) veículo com reboque: até 23,00 m (vinte e três metros);\n\nIV - os limites legais de Peso Bruto Total Combinado – PBTC e peso por eixo previstos na Resolução CONTRAN nº 210, de 13 de novembro de 2006 e suas sucedâneas;\n\nV - a compatibilidade do limite da Capacidade Máxima de Tração – CMT do caminhão-trator, determinada pelo seu fabricante, com o Peso Bruto Total Combinado – PBTC, nos termos do Anexo II;\n\nVI - as combinações deverão estar equipadas com sistemas de freios conjugados entre si e com o caminhão-trator, atendendo o disposto na Resolução CONTRAN nº 210, de 13 de novembro de 2006 e suas sucedâneas;\n\nVII - os acoplamentos dos veículos rebocados deverão ser do tipo automático, conforme NBR 11410/11411, e estar reforçados com correntes ou cabos de aço de segurança;\n\nVIII - os acoplamentos dos veículos articulados com pino-rei e quinta roda deverão obedecer ao disposto na ABNT NBR NM ISO 337/2001 e suas atualizações;\n\nIX - contar com sinalização especial na traseira do conjunto veicular, na forma do Anexo III, para Combinações com comprimento superior a 19,80 m (dezenove metros e oitenta centímetros);\n\nX - estar provido de lanternas laterais, colocadas em intervalos regulares de no máximo 3,00 m (três metros) entre si, que permitam a sinalização do comprimento total do conjunto."
+      },
+      "explicacao": "O **art. 3º é a “tabela de medidas”** da resolução e **o campeão em números**. **Altura (I):** **pode ser admitida, a critério dos órgãos e entidades executivos rodoviários, a altura máxima do conjunto carregado de 4,95 m** (**a banca troca “órgãos executivos rodoviários” por “Polícia Rodoviária Federal”**). **Largura (II):** **2,60 m, ou até 3,0 m quando a CTV ou a CTVP for destinada ao transporte de ÔNIBUS, chassis de ônibus e de CAMINHÕES** (**a regra dos 3,0 m vale para CTV e para CTVP**, e não só para a CTVP). **Comprimento (III), medido do para-choque dianteiro à extremidade posterior (plano inferior e superior) da carroceria:** **(a) veículo SIMPLES: 14,00 m; (b) veículo ARTICULADO: até 23,00 m, desde que a distância entre os eixos extremos não passe de 18,00 m; (c) veículo com REBOQUE: até 23,00 m**. **Pesos (IV):** **valem os limites de PBTC e peso por eixo da Resolução 210/2006 e sucedâneas**. **(V):** **a Capacidade Máxima de Tração (CMT) do caminhão-trator, definida pelo fabricante, tem que ser compatível com o PBTC, nos termos do Anexo II (cálculo da capacidade de rampa)**. **Freios e acoplamentos (VI a VIII):** **freios conjugados entre si e com o caminhão-trator; acoplamentos dos rebocados do tipo AUTOMÁTICO (NBR 11410/11411), reforçados com correntes ou cabos de aço; pino-rei e quinta roda conforme ABNT NBR NM ISO 337/2001**. **Sinalização (IX e X):** **sinalização especial na traseira (Anexo III) para combinações com comprimento SUPERIOR A 19,80 m; lanternas laterais em intervalos de NO MÁXIMO 3,00 m entre si**, que permitam sinalizar o comprimento total. **Número-chave:** **19,80 m aparece de novo no art. 4º, no horário de circulação**.",
+      "resumo": [
+        "Altura máxima do conjunto carregado: 4,95 m, a critério dos órgãos executivos rodoviários.",
+        "Largura: 2,60 m; até 3,0 m para CTV e CTVP destinadas ao transporte de ônibus, chassis de ônibus e caminhões.",
+        "Comprimento: veículo simples 14,00 m; articulado até 23,00 m (eixos extremos até 18,00 m); com reboque até 23,00 m.",
+        "PBTC e peso por eixo: limites da Resolução 210/2006 e sucedâneas.",
+        "CMT do caminhão-trator compatível com o PBTC (Anexo II).",
+        "Freios conjugados; acoplamentos automáticos reforçados com correntes ou cabos de aço.",
+        "Sinalização especial traseira para combinações acima de 19,80 m; lanternas laterais a cada 3,00 m no máximo."
+      ],
+      "macete": "ALTURA 4,95 (a critério do órgão). LARGURA 2,60 ou 3,0 (ônibus, chassis, caminhões). COMPRIMENTO: simples 14; articulado 23 (eixos extremos 18); reboque 23. Acima de 19,80: sinal traseiro. Lanternas: no máximo a cada 3 m.",
+      "pegadinhas": [
+        "Atribuir à Polícia Rodoviária Federal a decisão sobre a altura de 4,95 m (é dos órgãos e entidades executivos rodoviários).",
+        "Dizer que a largura de 3,0 m vale só para a CTVP (vale para CTV e CTVP destinadas a ônibus, chassis de ônibus e caminhões).",
+        "Dizer que a largura de 3,0 m vale para qualquer carga (é para o transporte de ônibus, chassis de ônibus e caminhões).",
+        "Dizer que o veículo simples pode ter 23,00 m (é 14,00 m).",
+        "Dizer que o articulado pode ter 23,00 m sem limite de distância entre eixos (precisa que os eixos extremos não passem de 18,00 m).",
+        "Trocar 19,80 m por 20,00 m ou 18,00 m na sinalização traseira.",
+        "Dizer que as lanternas laterais ficam a no máximo 5 m umas das outras (é 3,00 m)."
+      ],
+      "questoes": [
+        {
+          "id": "a16-q25",
+          "tipo": "me",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Segundo a Resolução CONTRAN nº 735/2018, o comprimento máximo de uma CTV ou CTVP que seja veículo simples, medido do para-choque dianteiro à extremidade posterior da carroceria, é de:",
+          "opcoes": [
+            "12,00 m.",
+            "14,00 m.",
+            "18,00 m.",
+            "19,80 m.",
+            "23,00 m."
+          ],
+          "gabarito": "B",
+          "comentario": "Alternativa B. Para veículo simples, o comprimento máximo é de 14,00 m, medido do para-choque dianteiro à extremidade posterior da carroceria (art. 3º, III, a). Os 23,00 m valem para o veículo articulado (desde que a distância entre eixos extremos não passe de 18,00 m) e para o veículo com reboque.",
+          "dispositivo": "Res. 735/2018, art. 3º, III, “a”"
+        },
+        {
+          "id": "a16-q26",
+          "tipo": "me",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "A sinalização especial de advertência na traseira do conjunto é obrigatória, nas CTV e CTVP, para combinações com comprimento superior a:",
+          "opcoes": [
+            "14,00 m.",
+            "18,00 m.",
+            "19,80 m.",
+            "21,00 m.",
+            "23,00 m."
+          ],
+          "gabarito": "C",
+          "comentario": "Art. 3º, IX: sinalização especial na traseira, na forma do Anexo III, para combinações com comprimento superior a 19,80 m.",
+          "dispositivo": "Res. 735/2018, art. 3º, IX"
+        },
+        {
+          "id": "a16-q27",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Para a circulação e a concessão da AET, poderá ser admitida, a critério dos órgãos e entidades executivos rodoviários, a altura máxima do conjunto carregado de 5,45 m.",
+          "gabarito": "E",
+          "comentario": "Errado. O item trocou “4,95 m” por “5,45 m”; o correto é “4,95 m”. (Res. 735/2018, art. 3º, I).",
+          "dispositivo": "Res. 735/2018, art. 3º, I"
+        },
+        {
+          "id": "a16-q28",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "A altura máxima do conjunto carregado de 4,95 m é concedida a critério da Polícia Rodoviária Federal, em qualquer via do país.",
+          "gabarito": "E",
+          "comentario": "A admissão da altura de 4,95 m é a critério dos órgãos e entidades executivos rodoviários, e não da PRF (art. 3º, I).",
+          "dispositivo": "Res. 735/2018, art. 3º, I"
+        },
+        {
+          "id": "a16-q29",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "A largura admitida para a combinação é de 3,12 m, ou até 3,0 m quando se tratar de CTV ou CTVP destinada ao transporte de ônibus, chassis de ônibus e de caminhões.",
+          "gabarito": "E",
+          "comentario": "Errado. O item trocou “2,60 m” por “3,12 m”; o correto é “2,60 m”. (Res. 735/2018, art. 3º, II).",
+          "dispositivo": "Res. 735/2018, art. 3º, II"
+        },
+        {
+          "id": "a16-q30",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "A largura de até 3,0 m é admitida apenas para a CTVP, não se aplicando à CTV.",
+          "gabarito": "E",
+          "comentario": "O art. 3º, II, aplica a largura de até 3,0 m à CTV e à CTVP destinadas ao transporte de ônibus, chassis de ônibus e de caminhões.",
+          "dispositivo": "Res. 735/2018, art. 3º, II"
+        },
+        {
+          "id": "a16-q31",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O veículo articulado poderá ter comprimento de até 92,00 m, desde que a distância entre os eixos extremos não ultrapasse 18,00 m.",
+          "gabarito": "E",
+          "comentario": "Errado. O item trocou “23,00 m” por “92,00 m”; o correto é “23,00 m”. (Res. 735/2018, art. 3º, III, “b”).",
+          "dispositivo": "Res. 735/2018, art. 3º, III, “b”"
+        },
+        {
+          "id": "a16-q32",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O veículo com reboque poderá ter comprimento de até 69,00 m.",
+          "gabarito": "E",
+          "comentario": "Errado. O item trocou “23,00 m” por “69,00 m”; o correto é “23,00 m”. (Res. 735/2018, art. 3º, III, “c”).",
+          "dispositivo": "Res. 735/2018, art. 3º, III, “c”"
+        },
+        {
+          "id": "a16-q33",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O veículo simples poderá ter comprimento de até 23,00 m, desde que a distância entre os eixos extremos não ultrapasse 18,00 m.",
+          "gabarito": "E",
+          "comentario": "O veículo simples tem o limite de 14,00 m; a regra dos 23,00 m e dos 18,00 m entre eixos extremos é a do veículo articulado.",
+          "dispositivo": "Res. 735/2018, art. 3º, III"
+        },
+        {
+          "id": "a16-q34",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "A Capacidade Máxima de Tração (CMT) do caminhão-trator, determinada pelo fabricante, deve ser compatível com o Peso Bruto Total Combinado (PBTC), nos termos do Anexo II.",
+          "gabarito": "C",
+          "comentario": "Certo. A Capacidade Máxima de Tração (CMT) do caminhão-trator, definida pelo fabricante, precisa ser compatível com o Peso Bruto Total Combinado (PBTC), nos termos do Anexo II (art. 3º, V). O conjunto não pode pesar mais do que o cavalo mecânico consegue tracionar.",
+          "dispositivo": "Res. 735/2018, art. 3º, V"
+        },
+        {
+          "id": "a16-q35",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Os acoplamentos dos veículos rebocados deverão ser do tipo automático, conforme as NBR 11410/11411, e estar reforçados com correntes ou cabos de aço de segurança.",
+          "gabarito": "C",
+          "comentario": "Certo. Os acoplamentos dos veículos rebocados devem ser do tipo automático, conforme as NBR 11410 e 11411, e reforçados com correntes ou cabos de aço de segurança (art. 3º, VII). Os acoplamentos com pino-rei e quinta roda seguem outra norma (inciso VIII).",
+          "dispositivo": "Res. 735/2018, art. 3º, VII"
+        },
+        {
+          "id": "a16-q36",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "As combinações deverão estar providas de lanternas laterais, colocadas em intervalos regulares de no máximo 6,00 m entre si, que permitam a sinalização do comprimento total do conjunto.",
+          "gabarito": "E",
+          "comentario": "Errado. O item trocou “3,00 m” por “6,00 m”; o correto é “3,00 m”. (Res. 735/2018, art. 3º, X).",
+          "dispositivo": "Res. 735/2018, art. 3º, X"
+        },
+        {
+          "id": "a16-q73",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Para a circulação e a concessão da AET a uma CTV ou CTVP, poderá ser admitida, a critério da Polícia Rodoviária Federal, a altura máxima do conjunto carregado de 4,95 m e a largura de 2,60 m, ou até 3,0 m quando se tratar exclusivamente de CTVP destinada ao transporte de ônibus, chassis de ônibus e de caminhões.",
+          "gabarito": "E",
+          "comentario": "Passo a passo: o art. 3º admite a altura máxima do conjunto carregado de 4,95 m e largura de 2,60 m (até 3,0 m para CTV e CTVP destinadas a ônibus, chassis de ônibus e caminhões), a critério dos órgãos e entidades executivos RODOVIÁRIOS, e não da PRF. ERRADO. Pegadinha da banca: trocar o órgão que decide.",
+          "dispositivo": "Res. CONTRAN 735/2018, art. 3º"
+        }
+      ]
+    },
+    {
+      "id": "a16-b4",
+      "titulo": "Horário e velocidade: do amanhecer ao pôr do sol e 80 km/h (arts. 4º e 5º)",
+      "incidencia": "alta",
+      "lei": {
+        "artigo": "Res. CONTRAN 735/2018, arts. 4º e 5º",
+        "texto": "Art. 4º O trânsito de Combinações para Transporte de Veículos – CTV e de Combinações de Transporte de Veículos e Cargas Paletizadas – CTVP de que trata esta Resolução será do amanhecer ao pôr do sol, e sua velocidade máxima de 80 km/h.\n\n§ 1º Não se aplica a restrição quanto ao horário de trânsito contida no caput para Combinações cujo comprimento seja de no máximo 19,80 m (dezenove metros e oitenta centímetros).\n\n§ 2º Será admitido o trânsito noturno das Combinações que apresentem comprimento superior a 19,80 m (dezenove metros e oitenta centímetros) até 23,00 m (vinte três metros) nas vias com pista dupla e duplo sentido de circulação, dotadas de separadores físicos, que possuam duas ou mais faixas de circulação no mesmo sentido.\n\n§ 3º Nos trechos rodoviários de pista simples será permitido também o trânsito noturno, quando vazio, ou com carga apenas na plataforma inferior, devidamente ancorada e ativada toda a sinalização do equipamento transportador.\n\n§ 4º Poderão ser adotados horários distintos dos estabelecidos por esta Resolução em trechos específicos, mediante proposição da autoridade competente com circunscrição sobre a via.\n\nArt. 5º Nos veículos articulados ou com reboque, ocorrendo pane ou qualquer outro evento que impeça a utilização do caminhão-trator, será permitida sua substituição exclusivamente para a complementação da viagem."
+      },
+      "explicacao": "Esse é **o bloco com mais “ratinhos” de prova**: **a regra e as exceções da noite**. **Regra (art. 4º):** **o trânsito é do AMANHECER ao PÔR DO SOL, com velocidade máxima de 80 km/h**. **Exceções ao horário:** **(§ 1º) combinações com comprimento de NO MÁXIMO 19,80 m não têm restrição de horário** (**circulam à noite**); **(§ 2º) combinações MAIORES que 19,80 m, até 23,00 m, podem trafegar à noite nas vias com PISTA DUPLA e DUPLO SENTIDO, com SEPARADORES FÍSICOS e DUAS OU MAIS FAIXAS no mesmo sentido**; **(§ 3º) em PISTA SIMPLES, o trânsito noturno é permitido quando a combinação está VAZIA ou com carga apenas na PLATAFORMA INFERIOR, devidamente ANCORADA e com TODA a sinalização ativada**; **(§ 4º) horários distintos em trechos específicos, mediante PROPOSIÇÃO da autoridade competente com circunscrição sobre a via**. **A velocidade de 80 km/h é a máxima nas hipóteses desta resolução**, e **não há exceção de velocidade nos parágrafos** (**só de horário**). **Cuidado com os erros de prova:** **dizer que a regra do § 2º vale “em qualquer via de pista dupla”** (precisa de separadores físicos e duas ou mais faixas por sentido) **ou que “toda” CTV/CTVP só circula de dia** (a ≤ 19,80 m não tem restrição). **Art. 5º (pane):** **nos veículos ARTICULADOS ou COM REBOQUE, havendo pane ou evento que impeça o uso do caminhão-trator, é permitida a SUBSTITUIÇÃO “exclusivamente para a complementação da viagem”**.",
+      "resumo": [
+        "Regra: circulação do amanhecer ao pôr do sol, com velocidade máxima de 80 km/h.",
+        "Combinações com até 19,80 m de comprimento: sem restrição de horário.",
+        "Acima de 19,80 m até 23,00 m: trânsito noturno em pista dupla e duplo sentido, com separadores físicos e duas ou mais faixas no mesmo sentido.",
+        "Pista simples: trânsito noturno apenas vazia, ou com carga só na plataforma inferior ancorada e com sinalização ativada.",
+        "Horários distintos em trechos específicos: por proposição da autoridade com circunscrição sobre a via.",
+        "Pane do caminhão-trator em veículo articulado ou com reboque: substituição exclusivamente para completar a viagem."
+      ],
+      "macete": "DIA e 80 km/h. Até 19,80 m: livre à noite. Acima: noite só em pista dupla, duplo sentido, separador físico, 2+ faixas; em pista simples só VAZIA ou carga na plataforma INFERIOR.",
+      "pegadinhas": [
+        "Dizer que qualquer CTV ou CTVP só pode circular de dia (as de até 19,80 m não têm restrição de horário).",
+        "Dizer que o trânsito noturno é permitido em qualquer via de pista dupla (exige duplo sentido, separadores físicos e duas ou mais faixas no mesmo sentido).",
+        "Dizer que a velocidade máxima é 90 km/h ou 100 km/h (é 80 km/h).",
+        "Dizer que, em pista simples, o trânsito noturno é permitido com carga em qualquer plataforma (só vazia ou com carga na plataforma inferior).",
+        "Dizer que o trânsito noturno em pista simples dispensa a sinalização do equipamento (exige ancoragem e toda a sinalização ativada).",
+        "Dizer que a substituição do caminhão-trator na pane vale para o uso permanente (é exclusivamente para a complementação da viagem).",
+        "Dizer que a substituição do caminhão-trator na pane vale para qualquer combinação (o art. 5º trata dos veículos articulados ou com reboque)."
+      ],
+      "questoes": [
+        {
+          "id": "a16-p01",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "prova",
+            "texto": "PRF 2019 · Cebraspe",
+            "conferido": true
+          },
+          "enunciado": "No dia 3/1/2019, às 21 horas, um policial rodoviário federal, em rodovia federal de pista simples, abordou um veículo do tipo cegonha — combinação de um caminhão-trator e um semirreboque —, com 22 metros de comprimento e distância entre eixos extremos de 18 metros, que transportava veículos nas plataformas inferior e superior. O disco-diagrama do registrador instantâneo e inalterável de velocidade e tempo do veículo mostrava superposição de registros, o que impossibilitava a leitura do tempo de movimentação do veículo e de suas interrupções. Na ficha de trabalho de autônomo do condutor constavam: data de saída = 3/1/2019 e hora de saída = 17 horas. Além disso, a autorização especial de trânsito de posse do condutor não permitia o tráfego em local e horário distintos do que prevê a norma aplicável. Considerando essa situação hipotética, julgue o próximo item, à luz do CTB e das resoluções do CONTRAN. Haja vista o horário e o local da vistoria, bem como as condições de transporte do veículo, o policial rodoviário federal deverá lavrar auto de infração pelo descumprimento da restrição de tráfego, cabendo a aplicação de penalidades previstas no CTB.",
+          "gabarito": "C",
+          "comentario": "A combinação de 22 m passa de 19,80 m: circula do amanhecer ao pôr do sol e, à noite, só em pista dupla de duplo sentido com separadores físicos e duas ou mais faixas por sentido (em pista simples, só vazia ou com carga apenas na plataforma inferior). Às 21h, em pista simples e carregada nas duas plataformas, descumpre a restrição: auto de infração por desrespeito à autorização especial.",
+          "dispositivo": "Res. CONTRAN 735/2018, art. 4º, §§ 2º e 3º; CTB, art. 231, VI"
+        },
+        {
+          "id": "a16-q37",
+          "tipo": "me",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Segundo a Resolução CONTRAN nº 735/2018, a velocidade máxima de circulação das CTV e CTVP é de:",
+          "opcoes": [
+            "60 km/h.",
+            "70 km/h.",
+            "80 km/h.",
+            "90 km/h.",
+            "110 km/h."
+          ],
+          "gabarito": "C",
+          "comentario": "Art. 4º, caput: trânsito do amanhecer ao pôr do sol, com velocidade máxima de 80 km/h.",
+          "dispositivo": "Res. 735/2018, art. 4º"
+        },
+        {
+          "id": "a16-q38",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O trânsito das CTV e CTVP de que trata a resolução será do amanhecer ao pôr do sol, e sua velocidade máxima de 40 km/h.",
+          "gabarito": "E",
+          "comentario": "Errado. O item trocou “80 km/h” por “40 km/h”; o correto é “80 km/h”. (Res. 735/2018, art. 4º).",
+          "dispositivo": "Res. 735/2018, art. 4º"
+        },
+        {
+          "id": "a16-q39",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Qualquer CTV ou CTVP só pode circular no período compreendido entre o amanhecer e o pôr do sol, independentemente do comprimento.",
+          "gabarito": "E",
+          "comentario": "A restrição de horário não se aplica às combinações com comprimento de no máximo 19,80 m (art. 4º, § 1º).",
+          "dispositivo": "Res. 735/2018, art. 4º, § 1º"
+        },
+        {
+          "id": "a16-q40",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Não se aplica a restrição quanto ao horário de trânsito às combinações cujo comprimento seja de no máximo 20,30 m.",
+          "gabarito": "E",
+          "comentario": "Errado. O item trocou “19,80 m” por “20,30 m”; o correto é “19,80 m”. (Res. 735/2018, art. 4º, § 1º).",
+          "dispositivo": "Res. 735/2018, art. 4º, § 1º"
+        },
+        {
+          "id": "a16-q41",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Será admitido o trânsito noturno das combinações com comprimento superior a 20,30 m, até 23,00 m, nas vias com pista dupla e duplo sentido de circulação, dotadas de separadores físicos, que possuam duas ou mais faixas de circulação no mesmo sentido.",
+          "gabarito": "E",
+          "comentario": "Errado. O item trocou “19,80 m” por “20,30 m”; o correto é “19,80 m”. (Res. 735/2018, art. 4º, § 2º).",
+          "dispositivo": "Res. 735/2018, art. 4º, § 2º"
+        },
+        {
+          "id": "a16-q42",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O trânsito noturno das combinações com mais de 19,80 m é admitido em qualquer via de pista dupla, ainda que sem separadores físicos e com uma única faixa por sentido.",
+          "gabarito": "E",
+          "comentario": "O § 2º exige pista dupla e duplo sentido, com separadores físicos e duas ou mais faixas de circulação no mesmo sentido.",
+          "dispositivo": "Res. 735/2018, art. 4º, § 2º"
+        },
+        {
+          "id": "a16-q43",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Nos trechos rodoviários de pista simples será permitido o trânsito noturno quando a combinação estiver vazia ou com carga apenas na plataforma inferior, devidamente ancorada e ativada toda a sinalização do equipamento transportador.",
+          "gabarito": "C",
+          "comentario": "Certo. Nos trechos de pista simples, o trânsito noturno só é permitido com a combinação vazia ou com carga apenas na plataforma inferior, devidamente ancorada e com toda a sinalização do equipamento ativada (art. 4º, § 3º). A regra geral do caput é circular do amanhecer ao pôr do sol.",
+          "dispositivo": "Res. 735/2018, art. 4º, § 3º"
+        },
+        {
+          "id": "a16-q44",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Em pista simples, o trânsito noturno é permitido com a combinação carregada em qualquer plataforma, desde que a velocidade seja reduzida para 60 km/h.",
+          "gabarito": "E",
+          "comentario": "O § 3º só permite o trânsito noturno em pista simples quando a combinação está vazia ou com carga apenas na plataforma inferior, ancorada e com a sinalização ativada; a resolução não prevê redução de velocidade como condição.",
+          "dispositivo": "Res. 735/2018, art. 4º, § 3º"
+        },
+        {
+          "id": "a16-q45",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Poderão ser adotados horários distintos dos estabelecidos pela resolução em trechos específicos, mediante proposição da autoridade competente com circunscrição sobre a via.",
+          "gabarito": "C",
+          "comentario": "Certo. Podem ser adotados horários distintos dos fixados na resolução em trechos específicos, mediante proposição da autoridade competente com circunscrição sobre a via (art. 4º, § 4º). Quem propõe a exceção é a autoridade da via.",
+          "dispositivo": "Res. 735/2018, art. 4º, § 4º"
+        },
+        {
+          "id": "a16-q46",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Nos veículos articulados ou com reboque, ocorrendo pane ou outro evento que impeça a utilização do caminhão-trator, será permitida sua substituição exclusivamente para a complementação da viagem.",
+          "gabarito": "C",
+          "comentario": "Certo. Em veículos articulados ou com reboque, se uma pane ou outro evento impedir o uso do caminhão-trator, ele pode ser substituído, mas exclusivamente para completar a viagem (art. 5º). A substituição não vale para outras viagens.",
+          "dispositivo": "Res. 735/2018, art. 5º"
+        },
+        {
+          "id": "a16-q47",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Ocorrendo pane do caminhão-trator, a substituição permitida pela resolução vale para as demais viagens da AET, e não apenas para a complementação da viagem em curso.",
+          "gabarito": "E",
+          "comentario": "A substituição é permitida exclusivamente para a complementação da viagem (art. 5º).",
+          "dispositivo": "Res. 735/2018, art. 5º"
+        },
+        {
+          "id": "a16-q74",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Em conformidade com a Resolução CONTRAN nº 735/2018, o trânsito de qualquer CTV ou CTVP deverá acontecer no período compreendido entre o amanhecer e o pôr do sol, com velocidade de 80 km/h.",
+          "gabarito": "E",
+          "comentario": "Passo a passo: a regra é circular do amanhecer ao pôr do sol, a 80 km/h, mas as combinações com até 19,80 m de comprimento não têm restrição de horário. Além disso, as de 19,80 m a 23,00 m podem circular à noite em certas condições. \"Qualquer\" CTV ou CTVP é exagero. ERRADO.",
+          "dispositivo": "Res. CONTRAN 735/2018, arts. 4º e 5º"
+        },
+        {
+          "id": "a16-q75",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Uma CTV, com comprimento de 23 metros, foi flagrada transitando durante a noite em rodovia federal. Não há qualquer irregularidade, pois a Resolução CONTRAN nº 735/2018 admite o trânsito noturno das combinações em qualquer via com pista dupla e duplo sentido de circulação, desde que tais veículos apresentem comprimento superior a 19,80 m até 23,00 m.",
+          "gabarito": "E",
+          "comentario": "Passo a passo: acima de 19,80 m até 23,00 m, o trânsito noturno só é admitido em pista dupla e de duplo sentido COM separadores físicos e duas ou mais faixas no mesmo sentido. A afirmação fala só em \"pista dupla e duplo sentido\", sem os separadores físicos e as duas faixas. ERRADO.",
+          "dispositivo": "Res. CONTRAN 735/2018, art. 4º"
+        },
+        {
+          "id": "a16-q76",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "É possível o trânsito noturno de uma CTV ou CTVP nos trechos rodoviários de pista simples, desde que o veículo esteja vazio, ou com carga apenas na plataforma inferior, e devidamente ancorada e ativada toda a sinalização do equipamento transportador.",
+          "gabarito": "C",
+          "comentario": "Passo a passo: em pista simples, o trânsito noturno é admitido apenas com o equipamento vazio ou com carga somente na plataforma inferior, devidamente ancorada, e com toda a sinalização ativada. CERTO.",
+          "dispositivo": "Res. CONTRAN 735/2018, art. 4º"
+        }
+      ]
+    },
+    {
+      "id": "a16-b5",
+      "titulo": "Amarração e carga: CTV, CTVP, ganchos, cintas e sider (arts. 10 a 15)",
+      "incidencia": "alta",
+      "lei": {
+        "artigo": "Res. CONTRAN 735/2018, arts. 10 a 15",
+        "texto": "Art. 10. Todas as rodas de cada veículo transportado deverão estar firmemente ancoradas à estrutura de apoio, por meio de cintas cuja resistência total à ruptura seja, de no mínimo, o dobro do peso do veículo.\n\nArt. 11. As Combinações de Transporte de Veículos – CTV constituídas por caminhão-trator 6x2 ou 6x4 mais semirreboque novo, saído de fábrica, de dois eixos, especialmente projetadas e construídas para o transporte de automóveis, poderão transportar outras cargas paletizadas ou acondicionadas em racks.\n\n§ 1º Não será admitido o compartilhamento simultâneo de espaço entre veículos e outro tipo de carga.\n\n§ 2º Não é permitida a transformação de Combinações para Transporte de Veículos – CTV para Combinações de Transporte de Veículos e Cargas Paletizadas – CTVP.\n\nArt. 12. Nas Combinações de Transporte de Veículos e Cargas Paletizadas – CTVP, o espaço ocupado pelas peças e componentes deverá obedecer aos seguintes limites:\n\nI - comprimento máximo da carga: limitado à parte do equipamento que fica rebaixada, ou seja, àquela situada entre o \"castelo\" inferior (onde o caminhão-trator é engatado ao semirreboque) e os dois eixos do semirreboque, região tecnicamente chamada de \"plataforma inferior\" desde que não superior a 10,00 m (dez metros);\n\nII - largura máxima: 2,40 m (dois metros e quarenta centímetros);\n\nIII - altura máxima de carga: 2,25 m (dois metros e vinte e cinco centímetros).\n\nArt. 13. As Combinações de Transporte de Veículos e Cargas Paletizadas – CTVP deverão contar com dispositivos adequados de fixação e contenção das cargas unitizadas (Anexo I), por meio de:\n\nI - ganchos que se encaixem nas longarinas laterais ou nos estampos dos trilhos, completados por cintas de nylon dotadas de catracas, com resistência à ruptura de 20 tf (vinte tonelada-força) e que contornem todos os paletes ou racks;\n\nII - travessas metálicas removíveis.\n\nArt. 14. O chassi dos semirreboques das Combinações de Transporte de Veículos e Cargas Paletizadas – CTVP deverá ter estrutura dimensionada para suportar a concentração de cargas unitizadas.\n\nArt. 15 As Combinações de Transporte de Veículos e Cargas Paletizadas – CTVP deverão contar com sider protetor contra intempéries composto por lona especial, trilhos de alumínio, cintas para amarração e mecanismos de fixação em todo o perímetro lateral, teto, dianteira e traseira."
+      },
+      "explicacao": "Esse bloco trata do **“como amarrar e quanto cabe”**. **Veículos transportados (art. 10):** **TODAS as rodas de cada veículo transportado devem estar firmemente ancoradas à estrutura de apoio, por cintas cuja resistência total à ruptura seja, no mínimo, o DOBRO do peso do veículo**. **CTV que também leva paletes (art. 11):** **a CTV formada por caminhão-trator 6x2 ou 6x4 + semirreboque NOVO, saído de fábrica, de DOIS EIXOS, especialmente projetada para transporte de automóveis, PODE transportar também cargas paletizadas ou em racks**. **Limites:** **(§ 1º) NÃO se admite o compartilhamento SIMULTÂNEO de espaço entre veículos e outro tipo de carga; (§ 2º) NÃO é permitida a transformação de CTV em CTVP**. **Carga paletizada da CTVP (art. 12), limites do espaço ocupado:** **(I) comprimento máximo: a parte rebaixada do equipamento (a “plataforma inferior”, entre o “castelo” inferior e os dois eixos do semirreboque), desde que NÃO SUPERIOR A 10,00 m; (II) largura máxima: 2,40 m; (III) altura máxima da carga: 2,25 m**. **Fixação da CTVP (art. 13):** **(I) GANCHOS nas longarinas laterais ou nos estampos dos trilhos, completados por CINTAS DE NYLON com CATRACAS, resistência à ruptura de 20 tf (vinte tonelada-força), que contornem todos os paletes ou racks; (II) TRAVESSAS METÁLICAS REMOVÍVEIS**. **A banca troca “20 tf” por “30 tf”**. **Art. 14:** **o chassi dos semirreboques da CTVP deve ser dimensionado para suportar a concentração de cargas unitizadas**. **Art. 15 (sider):** **a CTVP deve ter SIDER protetor contra intempéries**, com **lona especial, trilhos de alumínio, cintas para amarração e mecanismos de fixação em todo o perímetro lateral, teto, dianteira e traseira**. **O sider é exigência da CTVP (não da CTV)**. **Lembre:** **o art. 16, III, “d”, trata a CORDA como infração (próximo bloco)**.",
+      "resumo": [
+        "Todas as rodas dos veículos transportados ancoradas à estrutura por cintas com resistência total à ruptura de no mínimo o dobro do peso do veículo.",
+        "CTV de caminhão-trator 6x2 ou 6x4 com semirreboque novo, de dois eixos, pode transportar também cargas paletizadas ou em racks.",
+        "Não se admite o compartilhamento simultâneo de espaço entre veículos e outro tipo de carga; não se transforma CTV em CTVP.",
+        "CTVP, limites da carga: comprimento até 10,00 m na plataforma inferior; largura 2,40 m; altura 2,25 m.",
+        "Fixação da CTVP: ganchos nas longarinas ou trilhos, cintas de nylon com catracas de 20 tf que contornem todos os paletes ou racks, e travessas metálicas removíveis.",
+        "Chassi do semirreboque da CTVP dimensionado para a concentração de cargas unitizadas.",
+        "CTVP com sider protetor contra intempéries em todo o perímetro lateral, teto, dianteira e traseira."
+      ],
+      "macete": "RODA presa por cinta com resistência de 2x o PESO do veículo. CTVP: carga até 10 m (plataforma inferior) × 2,40 m de largura × 2,25 m de altura. Cintas de 20 tf. SIDER só na CTVP. Nada de misturar carro com palete ao mesmo tempo.",
+      "pegadinhas": [
+        "Dizer que a resistência das cintas de nylon da CTVP é de 30 tf (é 20 tf).",
+        "Dizer que a ruptura das cintas que prendem as rodas deve ser igual ao peso do veículo (é o dobro).",
+        "Dizer que se pode compartilhar o mesmo espaço entre veículos e paletes ao mesmo tempo (o § 1º do art. 11 não admite).",
+        "Dizer que a CTV pode ser transformada em CTVP (não é permitido).",
+        "Dizer que a CTV de semirreboque usado pode carregar paletes (exige semirreboque novo, saído de fábrica, de dois eixos).",
+        "Trocar as medidas da carga da CTVP (comprimento máximo de 10,00 m, largura de 2,40 m, altura de 2,25 m).",
+        "Dizer que o sider protetor é exigência da CTV (é da CTVP)."
+      ],
+      "questoes": [
+        {
+          "id": "a16-q48",
+          "tipo": "me",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Segundo a Resolução CONTRAN nº 735/2018, as cintas de nylon dotadas de catracas, usadas na fixação das cargas unitizadas das CTVP, devem ter resistência à ruptura de:",
+          "opcoes": [
+            "5 tf.",
+            "10 tf.",
+            "20 tf.",
+            "30 tf.",
+            "50 tf."
+          ],
+          "gabarito": "C",
+          "comentario": "Art. 13, I: cintas de nylon dotadas de catracas, com resistência à ruptura de 20 tf (vinte tonelada-força).",
+          "dispositivo": "Res. 735/2018, art. 13, I"
+        },
+        {
+          "id": "a16-q49",
+          "tipo": "me",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Nas CTVP, a altura máxima da carga é de:",
+          "opcoes": [
+            "1,80 m.",
+            "2,00 m.",
+            "2,25 m.",
+            "2,40 m.",
+            "2,60 m."
+          ],
+          "gabarito": "C",
+          "comentario": "Art. 12, III: altura máxima de carga de 2,25 m. A largura máxima é de 2,40 m (inciso II).",
+          "dispositivo": "Res. 735/2018, art. 12, III"
+        },
+        {
+          "id": "a16-q50",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Todas as rodas de cada veículo transportado deverão estar firmemente ancoradas à estrutura de apoio, por meio de cintas cuja resistência total à ruptura seja, de no mínimo, o dobro do peso do veículo.",
+          "gabarito": "C",
+          "comentario": "Certo. Todas as rodas de cada veículo transportado devem estar ancoradas à estrutura de apoio por cintas cuja resistência total à ruptura seja de, no mínimo, o dobro do peso do veículo (art. 10). Duas exigências: todas as rodas e resistência de pelo menos duas vezes o peso.",
+          "dispositivo": "Res. 735/2018, art. 10"
+        },
+        {
+          "id": "a16-q51",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "As cintas que ancoram as rodas dos veículos transportados devem ter resistência total à ruptura igual ao peso do veículo.",
+          "gabarito": "E",
+          "comentario": "A resistência total à ruptura deve ser de no mínimo o dobro do peso do veículo (art. 10).",
+          "dispositivo": "Res. 735/2018, art. 10"
+        },
+        {
+          "id": "a16-q52",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "A CTV constituída por caminhão-trator 6x2 ou 6x4 mais semirreboque novo, saído de fábrica, de dois eixos, especialmente projetada para o transporte de automóveis, poderá transportar outras cargas paletizadas ou acondicionadas em racks.",
+          "gabarito": "C",
+          "comentario": "Certo. A CTV com caminhão-trator 6x2 ou 6x4 e semirreboque novo, saído de fábrica, de dois eixos, projetada e construída para transportar automóveis, pode transportar também outras cargas paletizadas ou em racks (art. 11, caput). Todos os requisitos precisam estar presentes: tipo de trator, semirreboque novo de dois eixos e projeto para automóveis.",
+          "dispositivo": "Res. 735/2018, art. 11"
+        },
+        {
+          "id": "a16-q53",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Não será admitido o compartilhamento simultâneo de espaço entre veículos e outro tipo de carga na CTV.",
+          "gabarito": "C",
+          "comentario": "Certo. Na CTV não se admite o compartilhamento simultâneo de espaço entre veículos e outro tipo de carga (art. 11, § 1º). Ou a combinação leva veículos, ou leva a outra carga paletizada. Também não é permitido transformar CTV em CTVP (§ 2º).",
+          "dispositivo": "Res. 735/2018, art. 11, § 1º"
+        },
+        {
+          "id": "a16-q54",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "É permitida a transformação de uma CTV em CTVP, desde que haja nova AET.",
+          "gabarito": "E",
+          "comentario": "O art. 11, § 2º, diz que não é permitida a transformação de CTV para CTVP.",
+          "dispositivo": "Res. 735/2018, art. 11, § 2º"
+        },
+        {
+          "id": "a16-q55",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Nas CTVP, o comprimento máximo da carga é limitado à plataforma inferior, desde que não superior a 9,00 m.",
+          "gabarito": "E",
+          "comentario": "Errado. O item trocou “10,00 m” por “9,00 m”; o correto é “10,00 m”. (Res. 735/2018, art. 12, I).",
+          "dispositivo": "Res. 735/2018, art. 12, I"
+        },
+        {
+          "id": "a16-q56",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Nas CTVP, a largura máxima do espaço ocupado pelas peças e componentes é de 1,92 m.",
+          "gabarito": "E",
+          "comentario": "Errado. O item trocou “2,40 m” por “1,92 m”; o correto é “2,40 m”. (Res. 735/2018, art. 12, II).",
+          "dispositivo": "Res. 735/2018, art. 12, II"
+        },
+        {
+          "id": "a16-q57",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "As CTVP deverão contar com ganchos que se encaixem nas longarinas laterais ou nos estampos dos trilhos, completados por cintas de nylon dotadas de catracas, e com travessas metálicas removíveis.",
+          "gabarito": "C",
+          "comentario": "Certo. A CTVP deve ter dispositivos de fixação e contenção das cargas unitizadas: ganchos que se encaixem nas longarinas laterais ou nos estampos dos trilhos, completados por cintas de nylon com catracas (inciso I), e travessas metálicas removíveis (inciso II) (art. 13). As cintas têm resistência à ruptura de 20 tf e contornam todos os paletes ou racks.",
+          "dispositivo": "Res. 735/2018, art. 13"
+        },
+        {
+          "id": "a16-q58",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O chassi dos semirreboques das CTVP deverá ter estrutura dimensionada para suportar a concentração de cargas unitizadas.",
+          "gabarito": "C",
+          "comentario": "Certo. O chassi dos semirreboques da CTVP deve ter estrutura dimensionada para suportar a concentração das cargas unitizadas (art. 14). A carga fica concentrada em paletes ou racks, e por isso a estrutura é dimensionada para isso.",
+          "dispositivo": "Res. 735/2018, art. 14"
+        },
+        {
+          "id": "a16-q59",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "As CTVP deverão contar com sider protetor contra intempéries, composto por lona especial, trilhos de alumínio, cintas para amarração e mecanismos de fixação em todo o perímetro lateral, teto, dianteira e traseira.",
+          "gabarito": "C",
+          "comentario": "Certo. A CTVP deve ter sider protetor contra intempéries, composto por lona especial, trilhos de alumínio, cintas para amarração e mecanismos de fixação em todo o perímetro lateral, teto, dianteira e traseira (art. 15). A falta do sider ou o mau estado dele leva ao art. 230, IX, do CTB (art. 16, III, e).",
+          "dispositivo": "Res. 735/2018, art. 15"
+        },
+        {
+          "id": "a16-q79",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "As Combinações de Transporte de Veículos e Cargas Paletizadas (CTVP) deverão contar com dispositivos adequados de fixação e contenção das cargas unitizadas por meio de ganchos que se encaixem nas longarinas laterais ou nos estampos dos trilhos, completados por cintas de nylon dotadas de catracas, com resistência à ruptura de trinta tonelada-força e que contornem todos os paletes ou racks, e travessas metálicas removíveis.",
+          "gabarito": "E",
+          "comentario": "Passo a passo: as cintas de nylon com catraca da CTVP devem ter resistência à ruptura de 20 tonelada-força (20 tf), e não de 30. Os ganchos nas longarinas ou nos trilhos e as travessas metálicas removíveis estão certos. ERRADO. Pegadinha: trocar o número.",
+          "dispositivo": "Res. CONTRAN 735/2018, art. 13"
+        },
+        {
+          "id": "a16-q80",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Não será admitido o compartilhamento simultâneo de espaço entre veículos e outro tipo de carga, nem permitida a transformação de Combinações para Transporte de Veículos (CTV) em Combinações de Transporte de Veículos e Cargas Paletizadas (CTVP).",
+          "gabarito": "C",
+          "comentario": "Passo a passo: a resolução não admite o compartilhamento simultâneo de espaço entre veículos e outro tipo de carga na mesma combinação e não permite transformar uma CTV em CTVP. CERTO.",
+          "dispositivo": "Res. CONTRAN 735/2018, art. 11"
+        }
+      ]
+    },
+    {
+      "id": "a16-b6",
+      "titulo": "Infrações, ilustrações e revogações (arts. 16 a 20)",
+      "incidencia": "media",
+      "lei": {
+        "artigo": "Res. CONTRAN 735/2018, arts. 16 a 20",
+        "texto": "Art. 16 O descumprimento das determinações desta Resolução implicará, conforme o caso, na aplicação das penalidades descritas nos seguintes dispositivos do Código de Trânsito Brasileiro – CTB:\n\nI - Art. 169, quando as Combinações de Transporte de Veículos – CTV e as Combinações de Transporte de Veículos e Cargas Paletizadas – CTVP transitarem com os dispositivos de fixação sem estar devidamente tensionados;\n\nII - Art. 187, inciso I, quando as Combinações de Transporte de Veículos – CTV e as Combinações de Transporte de Veículos e Cargas Paletizadas – CTVP e/ou carga estiverem com suas dimensões superiores aos limites estabelecidos legalmente e existir restrição de tráfego, referente ao local e/ou horário, imposta pelo órgão com circunscrição sobre a via e não constante na Autorização Especial de Trânsito – AET;\n\nIII - Art. 230, inciso IX:\n\na) quando for constatada a falta de qualquer um dos dispositivos obrigatórios para fixação e ancoragem de chassis, veículos e cargas unitizadas sobre paletes ou racks, ou do mecanismo de tensionamento (quando aplicável);\n\nb) quando portar os dispositivos obrigatórios para fixação e ancoragem em mau estado de conservação;\n\nc) quando uma ou mais rodas do veículo transportado não estiver ancorada à estrutura de apoio;\n\nd) quando utilizar cordas como dispositivo para amarração de chassis, veículos e cargas unitizadas sobre paletes ou racks, em substituição aos dispositivos de fixação previstos nesta Resolução;\n\ne) quando as Combinações de Transporte de Veículos e Cargas Paletizadas – CTVP não possuírem sider protetor contra intempéries, ou este estiver em mau estado de conservação, em desacordo ao disposto no artigo 15 desta Resolução;\n\nIV - Art. 230, inciso X:\n\na) quando os dispositivos de fixação e ancoragem estiverem em desacordo com os requisitos previstos nesta Resolução;\n\nb) quando as Combinações de Transporte de Veículos e Cargas Paletizadas – CTVP portar sider protetor contra intempéries e este não atender aos requisitos previstos no artigo 15 desta Resolução;\n\nV - Art. 231, inciso IV, quando as Combinações de Transporte de Veículos – CTV e as Combinações de Transporte de Veículos e Cargas Paletizadas – CTVP e/ou carga estiverem com suas dimensões superiores aos limites estabelecidos legalmente, e não houver a expedição da correspondente Autorização Especial de Trânsito – AET, exigida pelo art. 3º desta Resolução;\n\nVI - Art. 231, inciso VI:\n\na) quando as Combinações de Transporte de Veículos – CTV e as Combinações de Transporte de Veículos e Cargas Paletizadas – CTVP e/ou carga estiverem com suas dimensões superiores aos limites estabelecidos legalmente, e apresentarem informações divergentes em relação à Autorização Especial de Trânsito – AET já expedida;\n\nb) quando as Combinações de Transporte de Veículos – CTV e as Combinações de Transporte de Veículos e Cargas Paletizadas – CTVP e/ou carga estiverem com suas dimensões superiores aos limites estabelecidos legalmente, e a Autorização Especial de Trânsito – AET estiver vencida;\n\nVII - Art. 232, quando as Combinações de Transporte de Veículos – CTV e as Combinações de Transporte de Veículos e Cargas Paletizadas – CTVP e/ou carga estiverem com suas dimensões superiores aos limites estabelecidos legalmente no art. 1º desta Resolução, e não estiverem portando a Autorização Especial de Trânsito – AET regularmente expedida;\n\nVIII - Art. 235, quando a carga ultrapassar os limites laterais, posterior e/ou anterior das Combinações de Transporte de Veículos – CTV e as Combinações de Transporte de Veículos e Cargas Paletizadas – CTVP, ainda que não ultrapasse os limites estabelecidos legalmente;\n\nIX - Art. 237, quando as Combinações de Transporte de Veículos – CTV e as Combinações de Transporte de Veículos e Cargas Paletizadas – CTVP e/ou carga estiverem com suas dimensões superiores aos limites estabelecidos legalmente e a sinalização especial de advertência não tiver sido instalada ou não atender aos requisitos previstos no inciso IX do artigo 3º e no Anexo III desta Resolução.\n\nArt. 17 Os modelos das combinações, caminhões-tratores, semirreboques, bem como os tipos e modelos de automóveis e da carga transportada, constantes no Anexo I desta Resolução, são meramente ilustrativos, e visam apenas demonstrar as dimensões máximas das Combinações de Transporte de Veículos – CTV e as Combinações de Transporte de Veículos e Cargas Paletizadas – CTVP.\n\nArt. 18 Os Anexos desta Resolução encontram-se disponíveis no sítio eletrônico www.denatran.gov.br.\n\nArt. 19 Ficam revogadas:\n\nI – a Resolução CONTRAN nº 305, de 06 de março de 2009;\n\nII – a Resolução CONTRAN nº 368, de 24 de novembro de 2010;\n\nIII – a Resolução CONTRAN nº 603, de 24 de maio de 2016.\n\nArt. 20 Esta Resolução entra em vigor na data de sua publicação."
+      },
+      "explicacao": "O **art. 16 é o “mapa” que liga a resolução às infrações do CTB**. **Você já viu esses artigos na Aula 12; agora vale reconhecer os gatilhos**. **Art. 169 (I):** **dispositivos de fixação SEM estar devidamente TENSIONADOS**. **Art. 187, I (II):** **dimensões superiores aos limites legais E existir restrição de tráfego (de local ou horário) imposta pelo órgão da via e não constante na AET**. **Art. 230, IX (III):** **(a) FALTA de dispositivo obrigatório de fixação e ancoragem, ou do mecanismo de tensionamento; (b) dispositivos em MAU ESTADO; (c) uma ou mais RODAS não ancoradas; (d) uso de CORDAS no lugar dos dispositivos previstos; (e) CTVP sem SIDER ou com sider em mau estado**. **Art. 230, X (IV):** **dispositivos de fixação em DESACORDO com os requisitos da resolução; sider que não atende ao art. 15**. **Art. 231, IV (V):** **dimensões superiores aos limites e NÃO HOUVE expedição da AET**. **Art. 231, VI (VI):** **dimensões superiores com informações DIVERGENTES em relação à AET já expedida; ou AET VENCIDA**. **Art. 232 (VII):** **dimensões superiores aos limites e NÃO PORTA a AET regularmente expedida**. **Art. 235 (VIII):** **a CARGA ultrapassa os limites laterais, posterior e/ou anterior da combinação, ainda que não ultrapasse os limites legais**. **Art. 237 (IX):** **dimensões superiores e a sinalização especial de advertência não foi instalada ou não atende ao art. 3º, IX, e ao Anexo III**. **Atenção:** **pelo art. 16, III, “d”, usar CORDAS em vez dos dispositivos previstos é infração do art. 230, IX**. **O próprio texto é a fonte: o desenho dos Anexos é “meramente ilustrativo” (art. 17), e os Anexos estão no site do DENATRAN (art. 18)**. **Revogações (art. 19):** **Resoluções 305/2009, 368/2010 e 603/2016**. **Vigência (art. 20):** **na data da publicação (06/06/2018)**.",
+      "resumo": [
+        "Art. 169: dispositivos de fixação sem estar devidamente tensionados.",
+        "Art. 187, I: dimensões superiores aos limites e restrição de local/horário imposta pelo órgão da via e não constante da AET.",
+        "Art. 230, IX: falta de dispositivo de fixação ou tensionamento; mau estado; roda não ancorada; uso de cordas; CTVP sem sider ou com sider em mau estado.",
+        "Art. 230, X: dispositivos de fixação em desacordo com a resolução; sider fora dos requisitos do art. 15.",
+        "Art. 231, IV: dimensões superiores sem AET expedida. Art. 231, VI: informações divergentes da AET ou AET vencida.",
+        "Art. 232: dimensões superiores sem portar a AET regularmente expedida.",
+        "Art. 235: carga ultrapassa os limites laterais, posterior ou anterior da combinação.",
+        "Art. 237: sinalização especial de advertência não instalada ou fora dos requisitos.",
+        "Anexos ilustrativos disponíveis no sítio do DENATRAN; revogadas as Resoluções 305/2009, 368/2010 e 603/2016."
+      ],
+      "macete": "CORDA no lugar de cinta = 230, IX. Roda solta = 230, IX. Sem AET = 231, IV. AET vencida ou com dados diferentes = 231, VI. Não porta a AET = 232. Carga para fora da combinação = 235. Sem sinal traseiro = 237.",
+      "pegadinhas": [
+        "Dizer que o uso de cordas na amarração é permitido se estiverem bem apertadas (é infração do art. 230, IX).",
+        "Dizer que a AET vencida enquadra no art. 231, IV (é o inciso VI; o inciso IV é para quando não houve expedição de AET).",
+        "Confundir o art. 231, IV (não houve expedição) com o art. 232 (há AET, mas não porta).",
+        "Dizer que o art. 235 só se aplica se a carga ultrapassar os limites legais (aplica-se ainda que não ultrapasse os limites legais).",
+        "Dizer que os modelos do Anexo I são limites obrigatórios (são meramente ilustrativos).",
+        "Dizer que a resolução revogou a Resolução 210/2006 (revogou as Resoluções 305/2009, 368/2010 e 603/2016)."
+      ],
+      "questoes": [
+        {
+          "id": "a16-q60",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Pela Resolução CONTRAN nº 735/2018, o uso de cordas como dispositivo de amarração de veículos e cargas unitizadas, em substituição aos dispositivos de fixação previstos, enseja a penalidade do art. 230, inciso IX, do CTB.",
+          "gabarito": "C",
+          "comentario": "Certo. Usar cordas como dispositivo de amarração de chassis, veículos e cargas unitizadas, no lugar dos dispositivos de fixação previstos, leva às penalidades do art. 230, IX, do CTB (art. 16, III, d). A corda não substitui as cintas e os ganchos exigidos.",
+          "dispositivo": "Res. 735/2018, art. 16, III, “d”"
+        },
+        {
+          "id": "a16-q61",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "A falta de qualquer dos dispositivos obrigatórios para fixação e ancoragem de chassis, veículos e cargas unitizadas, ou do mecanismo de tensionamento, enseja a penalidade do art. 230, inciso IX, do CTB.",
+          "gabarito": "C",
+          "comentario": "Certo. Faltar qualquer dos dispositivos obrigatórios de fixação e ancoragem de chassis, veículos e cargas unitizadas, ou o mecanismo de tensionamento (quando aplicável), leva ao art. 230, IX, do CTB (art. 16, III, a). Esse inciso também cobre o dispositivo em mau estado, a roda sem ancoragem e o uso de cordas.",
+          "dispositivo": "Res. 735/2018, art. 16, III, “a”"
+        },
+        {
+          "id": "a16-q62",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "A CTVP que não possuir sider protetor contra intempéries, ou cujo sider esteja em mau estado de conservação, sujeita-se ao art. 230, inciso IX, do CTB.",
+          "gabarito": "C",
+          "comentario": "Certo. A CTVP sem sider protetor contra intempéries, ou com o sider em mau estado, enquadra-se no art. 230, IX, do CTB (art. 16, III, e). Se a CTVP porta o sider mas ele não atende aos requisitos do art. 15, a resolução manda aplicar o art. 230, X (art. 16, IV, b).",
+          "dispositivo": "Res. 735/2018, art. 16, III, “e”"
+        },
+        {
+          "id": "a16-q63",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Transitar com os dispositivos de fixação sem estar devidamente tensionados enseja a penalidade do art. 169 do CTB.",
+          "gabarito": "C",
+          "comentario": "Certo. Transitar com os dispositivos de fixação sem estar devidamente tensionados leva à penalidade do art. 169 do CTB (art. 16, I). Vale não confundir com a falta do mecanismo de tensionamento, que é caso do art. 230, IX.",
+          "dispositivo": "Res. 735/2018, art. 16, I"
+        },
+        {
+          "id": "a16-q64",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Se a combinação estiver com dimensões superiores aos limites legais e a AET estiver vencida, aplica-se o art. 231, inciso IV, do CTB.",
+          "gabarito": "E",
+          "comentario": "Com AET vencida aplica-se o art. 231, inciso VI (art. 16, VI, “b”). O inciso IV é para o caso em que não houve a expedição da AET (art. 16, V).",
+          "dispositivo": "Res. 735/2018, art. 16, V e VI"
+        },
+        {
+          "id": "a16-q65",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Se a combinação estiver com dimensões superiores aos limites legais e não houver expedição da correspondente AET, aplica-se o art. 231, inciso IV, do CTB.",
+          "gabarito": "C",
+          "comentario": "Certo. Combinação com dimensões superiores aos limites legais e sem AET expedida enquadra-se no art. 231, IV, do CTB (art. 16, V). A combinação com a AET, mas com informações divergentes dela, cai no art. 231, VI, a (art. 16, VI, a).",
+          "dispositivo": "Res. 735/2018, art. 16, V"
+        },
+        {
+          "id": "a16-q66",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Se a combinação com dimensões superiores aos limites legais apresentar informações divergentes em relação à AET já expedida, aplica-se o art. 231, inciso VI, do CTB.",
+          "gabarito": "C",
+          "comentario": "Certo. Dimensões superiores aos limites legais com informações divergentes em relação à AET já expedida levam ao art. 231, VI, do CTB (art. 16, VI, a). O mesmo inciso VI também alcança a AET vencida (alínea b).",
+          "dispositivo": "Res. 735/2018, art. 16, VI, “a”"
+        },
+        {
+          "id": "a16-q67",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Se a combinação estiver com dimensões superiores aos limites legais e não estiver portando a AET regularmente expedida, aplica-se o art. 232 do CTB.",
+          "gabarito": "C",
+          "comentario": "Certo. Dimensões superiores aos limites legais e AET regularmente expedida não portada levam ao art. 232 do CTB (art. 16, VII). Repare na diferença: sem a AET expedida é o art. 231, IV; com a AET expedida mas não portada é o art. 232.",
+          "dispositivo": "Res. 735/2018, art. 16, VII"
+        },
+        {
+          "id": "a16-q68",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Se a carga ultrapassar os limites laterais, posterior ou anterior da combinação, aplica-se o art. 235 do CTB mesmo que ela não ultrapasse os limites estabelecidos legalmente.",
+          "gabarito": "C",
+          "comentario": "Certo. Quando a carga ultrapassa os limites laterais, posterior ou anterior da combinação, aplica-se o art. 235 do CTB (art. 16, VIII). O excesso aqui é da carga em relação à combinação, e por isso vale mesmo que a combinação esteja dentro dos limites legais.",
+          "dispositivo": "Res. 735/2018, art. 16, VIII"
+        },
+        {
+          "id": "a16-q69",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Se a sinalização especial de advertência traseira não tiver sido instalada, em combinação com dimensões superiores aos limites legais, aplica-se o art. 237 do CTB.",
+          "gabarito": "C",
+          "comentario": "Certo. Se a combinação tem dimensões superiores aos limites legais e a sinalização especial de advertência traseira não foi instalada, aplica-se o art. 237 do CTB (art. 16, IX). A sinalização especial na traseira é exigida para combinações com comprimento superior a 19,80 m (art. 3º, IX).",
+          "dispositivo": "Res. 735/2018, art. 16, IX"
+        },
+        {
+          "id": "a16-q70",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Os modelos das combinações, caminhões-tratores e semirreboques constantes do Anexo I são limites obrigatórios, que não admitem variação.",
+          "gabarito": "E",
+          "comentario": "O art. 17 diz que são meramente ilustrativos e visam apenas demonstrar as dimensões máximas das combinações.",
+          "dispositivo": "Res. 735/2018, art. 17"
+        },
+        {
+          "id": "a16-q71",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "A Resolução CONTRAN nº 735/2018 revogou as Resoluções CONTRAN nº 305/2009, nº 368/2010 e nº 603/2016, entrando em vigor na data de sua publicação.",
+          "gabarito": "C",
+          "comentario": "Certo. A Resolução CONTRAN nº 735/2018 revogou as Resoluções nº 305/2009, nº 368/2010 e nº 603/2016 e entrou em vigor na data de sua publicação (arts. 19 e 20).",
+          "dispositivo": "Res. 735/2018, arts. 19 e 20"
+        }
+      ]
+    }
+  ]
+}

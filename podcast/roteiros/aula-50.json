@@ -1,0 +1,27 @@
+{
+  "titulo": "Prova X · Aula 50 · MBFT 2022 (Parte Geral): como autuar e aplicar medidas administrativas",
+  "modelo": "eleven_v4",
+  "vozes": {
+    "ana": "4NRXT5DGqWzIcL6iVqtF",
+    "pedro": "3ULAAai0IVN00DTWA6vF"
+  },
+  "falas": [
+    { "voz": "ana", "texto": "Bem-vindo ao Prova X. Hoje é a Aula 50: o Manual Brasileiro de Fiscalização de Trânsito de 2022, a Parte Geral. Como autuar e como aplicar medidas administrativas." },
+    { "voz": "pedro", "texto": "O MBFT tem uma Parte Geral e fichas de fiscalização por código de enquadramento. Sua interpretação é a posição oficial da Senatran e do Contran, com efeito vinculante para o SNT. Mas a lei prevalece sobre o manual." },
+    { "voz": "ana", "texto": "A ficha traz amparo legal, gravidade, penalidade, medida administrativa, infrator, competência, pontuação, necessidade de abordagem, crime possível, quando autuar e quando não autuar. Os crimes são só os tipos penais do Capítulo dezenove do Código. Os exemplos do campo Observações do AIT são só exemplificativos, e não obrigatórios." },
+    { "voz": "pedro", "texto": "Agente da autoridade de trânsito: agentes de trânsito, policiais rodoviários federais, policiais militares, com convênio, guardas municipais e agentes das polícias legislativas, com convênio. Mera portaria não basta. O agente deve estar uniformizado, em regular exercício, em veículo caracterizado, tratando todos com urbanidade, sem omitir providências legais." },
+    { "voz": "ana", "texto": "Os pontos: gravíssima, sete; grave, cinco; média, quatro; leve, três. Há infrações em que os pontos não são computados." },
+    { "voz": "pedro", "texto": "O proprietário responde pela regularização do veículo e pela habilitação dos condutores; o condutor, pelos atos na direção. O embarcador responde pelo excesso de peso quando é o único remetente e o peso declarado é menor. O transportador responde pelo excesso nos eixos e quando há vários embarcadores. Os dois são solidários no excesso de peso bruto total quando o peso declarado é superior ao limite legal." },
+    { "voz": "ana", "texto": "Autuação. É ato vinculado, formalizado pelo AIT. Flagrante é quem está cometendo a infração ou acaba de cometê-la, com ou sem abordagem." },
+    { "voz": "pedro", "texto": "Se a infração depende de sinalização e ela não está suficiente, correta, legível e visível, o agente não lavra o AIT e comunica a autoridade. É vedada a lavratura do AIT por solicitação de terceiros, exceto entre agentes numa operação, com registro nas observações. Em sinistro, só se autua com elementos de convicção e materialidade, e não por presunção subjetiva." },
+    { "voz": "ana", "texto": "O campo Observações é obrigatório quando a ficha exigir, como no artigo cento e sessenta e nove. O AIT em papel não pode ter rasuras. Só uma infração por AIT. Infrações simultâneas de mesma raiz contam uma. Várias condutas da mesma infração vão num AIT." },
+    { "voz": "pedro", "texto": "Infrações concorrentes têm um só AIT. Concomitantes e sucessivas, um AIT para cada. Continuadas, um só AIT, e a abordagem faz cessar a infração. Estacionamento e movimento não ocorrem juntos: não se autua o mesmo veículo por estacionamento irregular e por falta de cinto no mesmo local e horário." },
+    { "voz": "ana", "texto": "Em combinação de veículos: na circulação, autua-se a unidade tratora; nas condições da unidade, cada unidade irregular; no estacionamento, a placa da tratora. E as imagens de medidores fixos de veículos de emergência caracterizados, do artigo vinte e nove, inciso sete, não são processadas." },
+    { "voz": "pedro", "texto": "Medidas administrativas. São complementares, impedem a continuidade da infração, e não se confundem com penalidades. A falta de registro no AIT não invalida a autuação." },
+    { "voz": "ana", "texto": "Retenção: imobiliza o veículo para sanar a irregularidade. A liberação com condutor habilitado exige prazo de até trinta dias, CRLV-e recolhido e registro no Renavam. Remoção: restabelece a segurança e a fluidez ou a boa ordem administrativa. A retirada por habilitado exige prazo de até quinze dias e CRLV-e recolhido. O macete: retenção, trinta; remoção, quinze." },
+    { "voz": "pedro", "texto": "Veículo abandonado ou acidentado pode ser removido independentemente de infração, mesmo em local permitido. O acidentado é removido quando não há responsável no local. A remoção não se aplica se o condutor habilitado retirar o veículo antes do início da operação, que começa com procedimento mecânico do guincho no local. A restituição só vem depois do pagamento de multas e despesas." },
+    { "voz": "ana", "texto": "O recolhimento do documento de habilitação decorre de suspensão ou cassação. O agente só o aplica ao flagrar o artigo cento e sessenta e dois, inciso dois, ou com indício de adulteração. O recolhimento do CRLV-e é uma restrição no sistema para o proprietário regularizar a infração, ou com suspeita de adulteração." },
+    { "voz": "pedro", "texto": "No transbordo, o agente pode dispensar produtos perigosos, perecíveis, cargas vivas e passageiros. O transbordo é às expensas do proprietário. Animais soltos são recolhidos, salvo se o responsável os retirar." },
+    { "voz": "ana", "texto": "Documentos de habilitação: ACC, PPD, CNH e PID. A CNH não pode estar plastificada. O estrangeiro dirige até cento e oitenta dias, com convenção ou reciprocidade. Abandono simples de veículo em local permitido não é infração. E moto empurrada não equivale a pedestre, exceto em pane. Faça os exercícios. Bons estudos." }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "titulo": "Prova X · Aula 42, parte 2 · Sinalização temporária: orientação, horizontal, dispositivos, semáforos e operação com trabalhador",
+  "modelo": "eleven_v4",
+  "vozes": {
+    "ana": "4NRXT5DGqWzIcL6iVqtF",
+    "pedro": "3ULAAai0IVN00DTWA6vF"
+  },
+  "falas": [
+    { "voz": "ana", "texto": "Bem-vindo de volta ao Prova X. Este é o segundo episódio da Aula 42: orientação de destino temporária, sinalização horizontal temporária, dispositivos e semáforos na obra, operação com trabalhador e comunicação social." },
+    { "voz": "pedro", "texto": "A orientação de destino temporária indica novos percursos nos desvios. É retangular, laranja, com letras, setas, tarjas e orla interna pretas, e não verde. Os topônimos vão em maiúsculas e minúsculas. Já ROTA ALTERNATIVA, ALTERNATIVA, EM OBRAS, RETORNO, SAÍDA e DESVIO só em maiúsculas, e as unidades em minúsculas." },
+    { "voz": "ana", "texto": "Em via urbana: orientação de rotas, ALTERNATIVA e logradouro EM OBRAS. Em via rural: pré-sinalização a pelo menos duzentos e cinquenta metros antes da confirmação de saída, e confirmação de saída junto à saída." },
+    { "voz": "pedro", "texto": "A orientação para pedestres e ciclistas é laranja, com pictograma, seta, destino e mensagem sobre a interferência. É dirigida exclusivamente ao pedestre, com letras maiúsculas de quatro ou cinco centímetros." },
+    { "voz": "ana", "texto": "A sinalização horizontal temporária ordena o fluxo e é definida pelo risco. Pode ser dispensada em obras de curta duração ou quando os demais sinais bastam, e deve ser usada com critério. Os materiais são retrorrefletivos e podem ser removíveis. A horizontal temporária conflitante é removida, sem cobrir com tinta preta ou da cor do pavimento." },
+    { "voz": "pedro", "texto": "Dispositivos na obra. Os dispositivos auxiliares temporários seguem as cores e características do Volume seis; os permanentes que conflitem com os temporários são encobertos ou removidos. A proteção contínua em obra adjacente ao tráfego usa barreira pré-moldada, removível e interligada. Blocos de concreto soltos não são permitidos." },
+    { "voz": "ana", "texto": "O painel eletrônico móvel serve para situações temporárias localizadas e não recorrentes. O painel com seta tem fundo laranja e seta branca, a um vírgula cinquenta metro de altura mínima, e não se usa se não há obstrução de faixas. Os dispositivos de uso temporário têm cores branca retrorrefletiva e laranja." },
+    { "voz": "pedro", "texto": "O cone é usado em obra de curta duração, ou em obra maior com monitoramento. O tambor é usado em vias de trânsito rápido, rodovias de tráfego intenso ou com muitos veículos pesados." },
+    { "voz": "ana", "texto": "Semáforo. O portátil serve obras de curta ou média duração, é alternativa ao PARE e SIGA e pode operar à noite. O permanente serve obras de média ou longa duração. O semáforo temporário tem três luzes na vertical, vermelha em cima, e é sempre precedido do A-14, Semáforo à frente." },
+    { "voz": "pedro", "texto": "O uso do EPI é obrigatório. O boneco sinalizador tem no mínimo um vírgula oitenta metro, é laranja com contorno branco e a inscrição OBRAS, e não se usa à noite. O veículo de proteção, com atenuador de impacto, fica na área de proteção anterior, entre o fluxo e a intervenção, e tem luz âmbar intermitente ou painel com seta luminosa." },
+    { "voz": "ana", "texto": "O trabalhador na via deve estar uniformizado, ter capacitação específica e conhecer suas responsabilidades legais e limites. O uso é decidido por critérios de engenharia de tráfego." },
+    { "voz": "pedro", "texto": "Operação com bandeira: para serviços móveis ou de curta duração. O trabalhador fica fora da circulação, de frente para o fluxo, e eleva e abaixa a bandeira. À noite, a bandeira é substituída por bastão luminoso vermelho." },
+    { "voz": "ana", "texto": "Operação PARE e SIGA: em pista simples e duplo sentido, reduzida a uma faixa. Os sinais manuais ficam antes da área de transição, e à noite se usa semáforo portátil. O PARE é octogonal, de zero vírgula vinte e cinco metro de aresta, vermelho. O SIGA é circular, de zero vírgula sessenta e cinco metro de diâmetro, verde. Ficam justapostos no mesmo suporte portátil, retrorrefletivos, e o operador usa rádio." },
+    { "voz": "pedro", "texto": "O primeiro operador, com bandeira, fica a no mínimo duzentos metros da obra, e a cem metros antes do último veículo retido. O segundo operador, com os sinais, fica antes da área de transição." },
+    { "voz": "ana", "texto": "Após o último veículo do fluxo contrário, o segundo operador se coloca lateralmente, muda de PARE para SIGA e gesticula. As esperas são de no máximo trinta minutos, e não sessenta. Os operadores ficam antes de túneis e curvas acentuadas, e o semáforo portátil manual é alternativa aos sinais PARE e SIGA." },
+    { "voz": "pedro", "texto": "Operação Escola: proposta por estudo de engenharia, com autorização do órgão de trânsito contendo data, horário, projeto, tipo de sinalização, validade, responsável, obrigações e penalidades. Ela não independe de autorização." },
+    { "voz": "ana", "texto": "Comunicação social: informar com no mínimo quarenta e oito horas, por folheto, faixa, PMV, mala direta e assessoria de imprensa. Em emergência, PMV, mídia e redes sociais. Resumindo: PARE octógono vermelho, SIGA círculo verde; bandeira, duzentos metros da obra; espera, no máximo trinta minutos; aviso, quarenta e oito horas. Faça os exercícios. Bons estudos." }
+  ]
+}

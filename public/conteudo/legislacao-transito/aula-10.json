@@ -1,0 +1,1208 @@
+{
+  "id": "aula-10",
+  "numero": 10,
+  "titulo": "Habilitação",
+  "resumoAula": "O Capítulo XIV do CTB (arts. 140 a 160): requisitos, categorias A a E, exigências das categorias D e E, os exames (ordem e validade), a Permissão para Dirigir, o exame toxicológico, a formação do condutor e as regras sobre a CNH.",
+  "edital": "Lei nº 9.503/1997 (CTB), Capítulo XIV (arts. 140 a 160), com as alterações das Leis nº 13.103/2015, nº 13.281/2016, nº 14.071/2020 e nº 14.599/2023 (edital PRF/Cebraspe 2021).",
+  "tempoEstimadoMin": 95,
+  "radar": {
+    "baseadoEm": "Questões reais de Legislação de Trânsito do banco do Prova X (PRF 2021, Detran-DF 2022, TRT-5 2022). Amostra, não estatística oficial.",
+    "peso": "Aula de peso 2, mas com itens muito objetivos. O art. 140 (inimputável) caiu na PRF 2021; as periodicidades do exame médico (10, 5 e 3 anos) e a Permissão para Dirigir são clássicos de bancas de vários níveis. O exame toxicológico (art. 148-A) é o ponto mais mexido pelas leis recentes.",
+    "pegadinhasClassicas": [
+      "Requisitos do art. 140: penalmente imputável (emancipação e maioridade civil não bastam), ler e escrever e identidade.",
+      "Ciclomotor: autorização regulamentada pelo CONTRAN; veículos de propulsão humana e tração animal: autorização dos Municípios.",
+      "Categorias: B até 3.500 kg e 8 lugares; C acima de 3.500 kg (carga); D mais de 8 lugares; E acoplado de 6.000 kg ou mais.",
+      "Categoria C: 1 ano na B; D: 2 anos na B ou 1 na C; E: 1 ano na C; no máximo uma gravíssima em 12 meses.",
+      "Maior de 21 anos para D, E e transportes coletivos, de escolares, de emergência e de produtos perigosos.",
+      "Ambulância: reciclagem a cada 5 anos.",
+      "Ordem dos exames: aptidão física e mental, escrito, primeiros socorros, direção veicular.",
+      "Exame médico: a cada 10 anos (menos de 50), 5 anos (de 50 a 69), 3 anos (70 ou mais).",
+      "PPD de 1 ano; CNH sem infração grave ou gravíssima nem reincidência em média; se falhar, recomeça tudo.",
+      "Toxicológico: C, D e E (obter, renovar e a cada 2 anos e 6 meses, até 69 anos); A e B só na primeira habilitação; positivo periódico = 3 meses de suspensão.",
+      "Aprendizagem: aprendiz, instrutor e apenas mais um acompanhante.",
+      "CNH vale em original; porte dispensado se o agente acessa o sistema; renovação exige quitação do prontuário.",
+      "Condenado por delito de trânsito: novos exames mesmo com prescrição."
+    ]
+  },
+  "blocos": [
+    {
+      "id": "a10-b1",
+      "titulo": "Quem pode se habilitar: requisitos, processo e habilitação estrangeira (arts. 140 a 142)",
+      "incidencia": "alta",
+      "lei": {
+        "artigo": "CTB, arts. 140 a 142",
+        "texto": "Art. 140. A habilitação para conduzir veículo automotor será apurada por meio de exames que deverão ser realizados no órgão ou entidade executivos do Estado ou do Distrito Federal, do domicílio ou residência do candidato, ou na sede estadual ou distrital do próprio órgão, e o condutor deverá preencher os seguintes requisitos:\n\nI - ser penalmente imputável;\n\nII - saber ler e escrever;\n\nIII - possuir Carteira de Identidade ou equivalente.\n\nParágrafo único. As informações do candidato à habilitação serão cadastradas no RENACH.\n\nArt. 141. O processo de habilitação e as normas relativas à aprendizagem para conduzir veículos automotores e à autorização para conduzir ciclomotores serão regulamentados pelo Contran.\n\n§ 1º A autorização para conduzir veículos de propulsão humana e de tração animal ficará a cargo dos Municípios.\n\nArt. 142. O reconhecimento de habilitação obtida em outro país está subordinado às condições estabelecidas em convenções e acordos internacionais e às normas do CONTRAN."
+      },
+      "explicacao": "O art. 140 é **a porta de entrada**, e **foi cobrado na PRF 2021**. Os **três requisitos** são: **ser penalmente imputável**, **saber ler e escrever** e **ter Carteira de Identidade ou equivalente**. O **ponto mais cobrado** é o **primeiro**: **quem é penalmente inimputável não obtém habilitação**, e a **maioridade civil ou emancipação não substituem** isso. Os **exames** são realizados no **órgão executivo do Estado ou DF**, **do domicílio ou residência do candidato** (ou na sede estadual ou distrital do órgão). **As informações do candidato vão para o RENACH**, o cadastro que você viu na **Aula 5**. O **art. 141** diz **quem regulamenta**: o **CONTRAN** regulamenta o **processo de habilitação**, a **aprendizagem** e a **autorização para conduzir ciclomotores** (note que **ciclomotor tem “autorização”**, e não “habilitação”). Já a **autorização para conduzir veículos de propulsão humana e de tração animal** é dos **Municípios**. Isso fecha com o **art. 24, XVIII**, da Aula 5. O **art. 142** trata da **habilitação estrangeira**: o reconhecimento depende de **convenções e acordos internacionais** e das **normas do CONTRAN**.",
+      "resumo": [
+        "Requisitos: ser penalmente imputável; saber ler e escrever; possuir Carteira de Identidade ou equivalente.",
+        "Exames realizados no órgão executivo do Estado ou DF, do domicílio ou residência do candidato.",
+        "Informações do candidato: cadastradas no RENACH.",
+        "CONTRAN regulamenta o processo de habilitação, a aprendizagem e a autorização para conduzir ciclomotores.",
+        "Autorização para conduzir veículos de propulsão humana e de tração animal: Municípios.",
+        "Habilitação obtida em outro país: reconhecimento conforme convenções e acordos internacionais e normas do CONTRAN."
+      ],
+      "macete": "LER e escrever + IDENTIDADE + IMPUTÁVEL (penalmente). Ciclomotor: AUTORIZAÇÃO (CONTRAN). Bicicleta e carroça: AUTORIZAÇÃO (Município).",
+      "pegadinhas": [
+        "Dizer que o inimputável penal pode se habilitar se tiver emancipação ou maioridade civil.",
+        "Trocar “penalmente imputável” por “civilmente capaz”.",
+        "Atribuir ao Detran (e não ao Município) a autorização para conduzir veículos de tração animal e de propulsão humana.",
+        "Dizer que os exames são feitos no órgão federal.",
+        "Esquecer o RENACH como cadastro do candidato.",
+        "Dizer que a habilitação estrangeira é reconhecida automaticamente, sem convenção ou normas do CONTRAN."
+      ],
+      "questoes": [
+        {
+          "id": "a10-p01",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "prova",
+            "texto": "PRF 2021 · Cebraspe",
+            "conferido": true
+          },
+          "enunciado": "Cidadão que seja penalmente inimputável não pode obter habilitação para conduzir veículo automotor e elétrico.",
+          "gabarito": "C",
+          "comentario": "O art. 140, I, exige que o candidato seja penalmente imputável.",
+          "dispositivo": "CTB, art. 140, I"
+        },
+        {
+          "id": "a10-p02",
+          "tipo": "me",
+          "fonte": {
+            "origem": "prova",
+            "texto": "Detran-DF 2022 · IBFC",
+            "conferido": true
+          },
+          "enunciado": "A respeito da habilitação para conduzir veículo automotor, conforme o CTB, assinale a alternativa correta.",
+          "opcoes": [
+            "A autorização para conduzir veículos de propulsão humana e de tração animal ficará a cargo dos Municípios.",
+            "O trator de roda, o trator de esteira, o trator misto ou o equipamento automotor destinado à movimentação de cargas ou execução de trabalho agrícola, de terraplenagem, de construção ou de pavimentação só podem ser conduzidos na via pública por condutor habilitado nas categorias B, C, D ou E.",
+            "Para conduzir ambulâncias, o candidato deverá, além de outros requisitos, comprovar treinamento especializado e reciclagem em cursos específicos a cada 4 (quatro) anos, nos termos da normatização do Contran.",
+            "Os exames de habilitação e de direção veicular poderão ser aplicados por entidades públicas ou privadas credenciadas pelo órgão executivo de trânsito dos Estados e do Distrito Federal, de acordo com as normas estabelecidas pelo Contran."
+          ],
+          "gabarito": "A",
+          "comentario": "A primeira alternativa reproduz o art. 141, § 1º. As demais estão erradas: tratores só podem ser conduzidos por categorias C, D ou E (art. 144); a reciclagem do condutor de ambulância é a cada 5 anos (art. 145-A); e os exames de direção veicular não podem ser aplicados por entidades credenciadas (art. 148).",
+          "dispositivo": "CTB, arts. 141, § 1º, 144, 145-A e 148"
+        },
+        {
+          "id": "a10-q01",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "São requisitos do art. 140 para o candidato à habilitação: ser penalmente imputável, saber ler e escrever e possuir Carteira de Identidade ou equivalente.",
+          "gabarito": "C",
+          "comentario": "Certo. Os requisitos do art. 140 para o candidato à habilitação são três: ser penalmente imputável, saber ler e escrever e possuir Carteira de Identidade ou equivalente. Os exames são feitos no órgão ou entidade executivos do Estado ou do DF, do domicílio ou residência do candidato, ou na sede estadual ou distrital do próprio órgão.",
+          "dispositivo": "CTB, art. 140"
+        },
+        {
+          "id": "a10-q02",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O candidato emancipado, ainda que penalmente inimputável, pode obter a habilitação para conduzir veículo automotor.",
+          "gabarito": "E",
+          "comentario": "A emancipação não supre o requisito da imputabilidade penal (art. 140, I).",
+          "dispositivo": "CTB, art. 140, I"
+        },
+        {
+          "id": "a10-q03",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "As informações do candidato à habilitação serão cadastradas no RENACH.",
+          "gabarito": "C",
+          "comentario": "Certo. As informações do candidato à habilitação são cadastradas no RENACH (art. 140, parágrafo único). Esse registro nacional é organizado e mantido pelo órgão máximo executivo de trânsito da União (art. 19, VIII), e cada condutor tem um único registro no Renach (art. 159, § 7º).",
+          "dispositivo": "CTB, art. 140, parágrafo único"
+        },
+        {
+          "id": "a10-q04",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O processo de habilitação e as normas relativas à aprendizagem para conduzir veículos automotores e à autorização para conduzir ciclomotores serão regulamentados pelo CONTRAN.",
+          "gabarito": "C",
+          "comentario": "Certo. O processo de habilitação, as normas de aprendizagem para conduzir veículos automotores e a autorização para conduzir ciclomotores são regulamentados pelo CONTRAN (art. 141, caput). A autorização para veículos de propulsão humana e de tração animal fica a cargo dos Municípios (§ 1º).",
+          "dispositivo": "CTB, art. 141"
+        },
+        {
+          "id": "a10-q05",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "A autorização para conduzir veículos de propulsão humana e de tração animal ficará a cargo dos órgãos executivos de trânsito dos Estados.",
+          "gabarito": "E",
+          "comentario": "Errado. A autorização para conduzir veículos de propulsão humana e de tração animal fica a cargo dos Municípios, e não dos órgãos executivos de trânsito dos Estados (art. 141, § 1º). Isso combina com a competência dos Municípios de conceder autorização para conduzir esses veículos (art. 24, XVIII).",
+          "dispositivo": "CTB, art. 141, § 1º"
+        },
+        {
+          "id": "a10-q06",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O reconhecimento de habilitação obtida em outro país está subordinado às condições estabelecidas em convenções e acordos internacionais e às normas do CONTRAN.",
+          "gabarito": "C",
+          "comentario": "Certo. O reconhecimento de habilitação obtida em outro país está subordinado às condições das convenções e acordos internacionais e às normas do CONTRAN (art. 142). São duas fontes: as convenções e acordos internacionais e as normas do CONTRAN.",
+          "dispositivo": "CTB, art. 142"
+        },
+        {
+          "id": "a10-q61",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "A habilitação para conduzir veículo automotor será apurada por meio de exames que deverão ser realizados junto ao órgão ou entidade executivos do Estado ou do Distrito Federal, do domicílio ou residência do candidato, ou na sede estadual ou distrital do próprio órgão, devendo o condutor ser penalmente imputável, saber ler e escrever e possuir Carteira de Identidade ou equivalente.",
+          "gabarito": "C",
+          "comentario": "Passo a passo: o art. 140 diz que a habilitação para conduzir veículo automotor é apurada por exames realizados no órgão ou entidade executivos do Estado ou do DF, do domicílio ou residência do candidato, ou na sede estadual ou distrital do próprio órgão. Os requisitos são ser penalmente imputável, saber ler e escrever e possuir Carteira de Identidade ou equivalente. O item repete. CERTO.",
+          "dispositivo": "CTB, art. 140"
+        }
+      ]
+    },
+    {
+      "id": "a10-b2",
+      "titulo": "As categorias A, B, C, D e E (arts. 143 e 144)",
+      "incidencia": "alta",
+      "lei": {
+        "artigo": "CTB, arts. 143 e 144",
+        "texto": "Art. 143. Os candidatos poderão habilitar-se nas categorias de A a E, obedecida a seguinte gradação:\n\nI - Categoria A - condutor de veículo motorizado de duas ou três rodas, com ou sem carro lateral;\n\nII - Categoria B - condutor de veículo motorizado, não abrangido pela categoria A, cujo peso bruto total não exceda a três mil e quinhentos quilogramas e cuja lotação não exceda a oito lugares, excluído o do motorista;\n\nIII - Categoria C - condutor de veículo abrangido pela categoria B e de veículo motorizado utilizado em transporte de carga cujo peso bruto total exceda a 3.500 kg (três mil e quinhentos quilogramas);\n\nIV - Categoria D - condutor de veículo abrangido pelas categorias B e C e de veículo motorizado utilizado no transporte de passageiros cuja lotação exceda a 8 (oito) lugares, excluído o do motorista;\n\nV - Categoria E - condutor de combinação de veículos em que a unidade tratora se enquadre nas categorias B, C ou D e cuja unidade acoplada, reboque, semirreboque, trailer ou articulada tenha 6.000 kg (seis mil quilogramas) ou mais de peso bruto total, ou cuja lotação exceda a 8 (oito) lugares.\n\n§ 1º Para habilitar-se na categoria C, o condutor deverá estar habilitado no mínimo há 1 (um) ano na categoria B e não ter cometido mais de uma infração gravíssima nos últimos 12 (doze) meses.\n\n§ 2º São os condutores da categoria B autorizados a conduzir veículo automotor da espécie motor-casa, definida nos termos do Anexo I deste Código, cujo peso não exceda a 6.000 kg (seis mil quilogramas), ou cuja lotação não exceda a 8 (oito) lugares, excluído o do motorista.\n\n§ 2º-A. São os condutores da categoria B autorizados a conduzir veículo a motor de propulsão elétrica ou híbrida com tração predominantemente elétrica com peso bruto total de até 4.250 kg (quatro mil, duzentos e cinquenta quilogramas), observados eventuais critérios adicionais dispostos em regulamento do Contran.\n\n§ 3º Aplica-se o disposto no inciso V ao condutor da combinação de veículos com mais de uma unidade tracionada, independentemente da capacidade de tração ou do peso bruto total.\n\n§ 4º Respeitada a capacidade máxima de tração da unidade tratora, os condutores das categorias B, C e D podem conduzir combinação de veículos cuja unidade tratora se enquadre na respectiva categoria de habilitação e cuja unidade acoplada, reboque, semirreboque, trailer ou articulada tenha menos de 6.000 kg (seis mil quilogramas) de peso bruto total, e cuja lotação não exceda a 8 (oito) lugares.\n\nArt. 144. O trator de roda, o trator de esteira, o trator misto ou o equipamento automotor destinado à movimentação de cargas ou execução de trabalho agrícola, de terraplenagem, de construção ou de pavimentação só podem ser conduzidos na via pública por condutor habilitado nas categorias C, D ou E.\n\nParágrafo único. O trator de roda e os equipamentos automotores destinados a executar trabalhos agrícolas poderão ser conduzidos em via pública também por condutor habilitado na categoria B."
+      },
+      "explicacao": "As **categorias** são **degraus**, e **cada degrau inclui o de baixo (exceto o A)**. **A:** veículo motorizado de **duas ou três rodas**, **com ou sem carro lateral** (a **categoria A não está “abaixo” da B**: são caminhos diferentes). **B:** veículo motorizado **não abrangido pela A**, com **PBT até 3.500 kg** e **até 8 lugares, fora o motorista**. **C:** **tudo da B** mais **veículo de carga com PBT acima de 3.500 kg**. **D:** **tudo de B e C** mais **transporte de passageiros com mais de 8 lugares**. **E:** **combinação** em que a **unidade tratora é B, C ou D** e a **unidade acoplada tem 6.000 kg ou mais de PBT**, **ou lotação acima de 8 lugares**. **Regras especiais** que a banca adora: **C exige 1 ano na B** e **não ter mais de uma infração gravíssima em 12 meses** (§ 1º); a **categoria B pode conduzir motor-casa até 6.000 kg ou 8 lugares** (§ 2º) e **veículo elétrico ou híbrido com tração predominantemente elétrica de até 4.250 kg** (§ 2º-A, novidade); **mais de uma unidade tracionada** é **sempre categoria E** (§ 3º); e **B, C e D** podem puxar **reboque de menos de 6.000 kg de PBT** e **até 8 lugares** (§ 4º). **Tratores e máquinas (art. 144):** só **C, D ou E**, e **o trator de roda e os equipamentos agrícolas também podem ser conduzidos pela categoria B** (parágrafo único).",
+      "resumo": [
+        "A: veículo motorizado de duas ou três rodas, com ou sem carro lateral.",
+        "B: veículo motorizado não abrangido pela A, PBT até 3.500 kg e até 8 lugares (fora o motorista).",
+        "C: abrange B mais carga com PBT acima de 3.500 kg. Exige 1 ano na B e no máximo uma infração gravíssima nos últimos 12 meses.",
+        "D: abrange B e C mais passageiros com mais de 8 lugares.",
+        "E: combinação com unidade tratora B, C ou D e unidade acoplada com 6.000 kg ou mais de PBT (ou lotação acima de 8).",
+        "B conduz motor-casa até 6.000 kg ou 8 lugares e veículo elétrico ou híbrido (tração predominantemente elétrica) até 4.250 kg.",
+        "Mais de uma unidade tracionada: sempre categoria E.",
+        "B, C e D: combinação com unidade acoplada abaixo de 6.000 kg de PBT e até 8 lugares.",
+        "Tratores e máquinas: C, D ou E; trator de roda e equipamentos agrícolas também pela B."
+      ],
+      "macete": "B: 3.500 kg e 8 lugares. C: carga acima de 3.500. D: mais de 8 lugares. E: reboque de 6.000 kg ou mais (ou mais de uma unidade tracionada).",
+      "pegadinhas": [
+        "Trocar 3.500 kg por 4.536 kg ou 6.000 kg na categoria B.",
+        "Dizer que a categoria B pode conduzir qualquer combinação com reboque, sem o limite de 6.000 kg.",
+        "Dizer que a categoria C exige habilitação na B há 6 meses (é 1 ano).",
+        "Dizer que o limite do veículo elétrico para a categoria B é 3.500 kg (é 4.250 kg).",
+        "Dizer que a categoria A só vale para duas rodas (vale para duas ou três rodas).",
+        "Dizer que o trator de roda só pode ser conduzido por C, D ou E (a categoria B também pode, no trator de roda e nos equipamentos agrícolas)."
+      ],
+      "questoes": [
+        {
+          "id": "a10-p06",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "prova",
+            "texto": "MPU 2015 · Cebraspe",
+            "conferido": true
+          },
+          "enunciado": "O condutor portador de CNH categoria D cometerá infração de trânsito gravíssima ao conduzir um veículo motorizado utilizado no transporte de passageiros cuja lotação exceda a oito lugares, excluído o motorista, uma vez que somente o portador de CNH categoria E está habilitado para conduzir esse tipo de veículo.",
+          "gabarito": "E",
+          "comentario": "A categoria D habilita o condutor de veículo de transporte de passageiros cuja lotação exceda oito lugares, excluído o do motorista (art. 143, IV). A categoria E é para combinações com unidade acoplada de 6.000 kg ou mais (ou lotação acima de oito lugares na unidade acoplada).",
+          "dispositivo": "CTB, art. 143, IV e V"
+        },
+        {
+          "id": "a10-q07",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "A categoria A habilita o condutor de veículo motorizado de duas ou três rodas, com ou sem carro lateral.",
+          "gabarito": "C",
+          "comentario": "Certo. A categoria A é a do condutor de veículo motorizado de duas ou três rodas, com ou sem carro lateral (art. 143, I). A palavra-chave é “duas ou três rodas”, como a motocicleta e o triciclo motorizado.",
+          "dispositivo": "CTB, art. 143, I"
+        },
+        {
+          "id": "a10-q08",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "A categoria B habilita o condutor de veículo motorizado, não abrangido pela categoria A, cujo peso bruto total não exceda 1.750 quilogramas e cuja lotação não exceda oito lugares, excluído o do motorista.",
+          "gabarito": "E",
+          "comentario": "Errado. O item trocou “3.500 quilogramas” por “1.750 quilogramas”; o correto é “3.500 quilogramas”. A categoria B habilita o condutor de veículo motorizado, não abrangido pela categoria A, com peso bruto total de até 3.500 kg e lotação de até 8 lugares, excluído o do motorista (art. 143, II). Os dois limites que dividem as categorias são 3.500 kg de PBT e 8 lugares, fora o motorista.",
+          "dispositivo": "CTB, art. 143, II"
+        },
+        {
+          "id": "a10-q09",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "A categoria C habilita o condutor de veículo de transporte de carga com PBT acima de 3.500 kg, mas não abrange os veículos da categoria B.",
+          "gabarito": "E",
+          "comentario": "O art. 143, III, diz que a categoria C abrange os veículos da categoria B e os de carga acima de 3.500 kg.",
+          "dispositivo": "CTB, art. 143, III"
+        },
+        {
+          "id": "a10-q10",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "A categoria D habilita o condutor de veículo de transporte de passageiros cuja lotação exceda oito lugares, excluído o do motorista, e também os veículos abrangidos pelas categorias B e C.",
+          "gabarito": "C",
+          "comentario": "Certo. A categoria D habilita o condutor de veículo de transporte de passageiros com lotação superior a 8 lugares, excluído o do motorista, e também os veículos das categorias B e C (art. 143, IV). A gradação é cumulativa: a D abrange a B e a C, e a C abrange a B.",
+          "dispositivo": "CTB, art. 143, IV"
+        },
+        {
+          "id": "a10-q11",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "A categoria E habilita o condutor de combinação de veículos em que a unidade tratora se enquadre nas categorias B, C ou D e cuja unidade acoplada tenha 24.000 kg ou mais de peso bruto total, ou cuja lotação exceda oito lugares.",
+          "gabarito": "E",
+          "comentario": "Errado. O item trocou “6.000 kg” por “24.000 kg”; o correto é “6.000 kg”. A categoria E é a do condutor de combinação de veículos em que a unidade tratora se enquadra nas categorias B, C ou D e a unidade acoplada (reboque, semirreboque, trailer ou articulada) tem 6.000 kg ou mais de PBT, ou lotação superior a 8 lugares (art. 143, V). O ponto cobrado é o limite de 6.000 kg ou mais na unidade acoplada. Abaixo de 6.000 kg, os condutores B, C e D podem conduzir a combinação, respeitada a capacidade máxima de tração (§ 4º).",
+          "dispositivo": "CTB, art. 143, V"
+        },
+        {
+          "id": "a10-q12",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Para habilitar-se na categoria C, o condutor deverá estar habilitado no mínimo há seis meses na categoria B e não ter cometido mais de uma infração gravíssima nos últimos 12 meses.",
+          "gabarito": "E",
+          "comentario": "O § 1º do art. 143 exige no mínimo 1 (um) ano na categoria B.",
+          "dispositivo": "CTB, art. 143, § 1º"
+        },
+        {
+          "id": "a10-q13",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Os condutores da categoria B estão autorizados a conduzir veículo automotor da espécie motor-casa cujo peso não exceda 3.000 kg ou cuja lotação não exceda oito lugares, excluído o do motorista.",
+          "gabarito": "E",
+          "comentario": "Errado. O item trocou “6.000 kg” por “3.000 kg”; o correto é “6.000 kg”. Os condutores da categoria B podem conduzir motor-casa cujo peso não exceda 6.000 kg ou cuja lotação não exceda 8 lugares, excluído o do motorista (art. 143, § 2º). Atenção: o limite de 6.000 kg é do motor-casa e é maior que os 3.500 kg que valem para os demais veículos da categoria B.",
+          "dispositivo": "CTB, art. 143, § 2º"
+        },
+        {
+          "id": "a10-q14",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Os condutores da categoria B são autorizados a conduzir veículo a motor de propulsão elétrica ou híbrida com tração predominantemente elétrica com peso bruto total de até 2.125 kg, observados critérios adicionais do CONTRAN.",
+          "gabarito": "E",
+          "comentario": "Errado. O item trocou “4.250 kg” por “2.125 kg”; o correto é “4.250 kg”. Os condutores da categoria B podem conduzir veículo a motor de propulsão elétrica ou híbrida com tração predominantemente elétrica com PBT de até 4.250 kg, observados eventuais critérios adicionais do Contran (art. 143, § 2º-A). É outra exceção ao limite de 3.500 kg da categoria B.",
+          "dispositivo": "CTB, art. 143, § 2º-A"
+        },
+        {
+          "id": "a10-q15",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O condutor da combinação de veículos com mais de uma unidade tracionada precisa ser habilitado na categoria E, independentemente da capacidade de tração ou do peso bruto total.",
+          "gabarito": "C",
+          "comentario": "Certo. A combinação de veículos com mais de uma unidade tracionada exige a categoria E, independentemente da capacidade de tração ou do peso bruto total (art. 143, § 3º). Mais de uma unidade tracionada: categoria E.",
+          "dispositivo": "CTB, art. 143, § 3º"
+        },
+        {
+          "id": "a10-q16",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O trator de roda e os equipamentos automotores destinados a trabalhos agrícolas poderão ser conduzidos em via pública por condutor habilitado na categoria B.",
+          "gabarito": "C",
+          "comentario": "Certo. O trator de roda e os equipamentos automotores destinados a trabalhos agrícolas podem ser conduzidos em via pública também por condutor habilitado na categoria B (art. 144, parágrafo único). A regra geral do caput exige as categorias C, D ou E para trator de roda, de esteira, misto ou equipamento automotor de movimentação de cargas ou de trabalho agrícola, de terraplenagem, de construção ou de pavimentação. A exceção da categoria B vale só para o trator de roda e os equipamentos de trabalhos agrícolas.",
+          "dispositivo": "CTB, art. 144, parágrafo único"
+        },
+        {
+          "id": "a10-q62",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O condutor habilitado na categoria C poderá conduzir veículo motorizado utilizado em transporte de carga cujo peso bruto total seja de até três mil e quinhentos quilogramas.",
+          "gabarito": "E",
+          "comentario": "Passo a passo: a categoria C é para veículo de carga cujo peso bruto total EXCEDA 3.500 kg (art. 143, III). Veículo de até 3.500 kg e até oito lugares, fora o do motorista, é da categoria B. O item inverte a regra. ERRADO. Pegadinha da banca: trocar \"exceda\" por \"seja até\".",
+          "dispositivo": "CTB, art. 143, III"
+        },
+        {
+          "id": "a10-q63",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Para habilitar-se na categoria C, o condutor deverá estar habilitado no mínimo há um ano na categoria B e não ter cometido nenhuma infração grave ou gravíssima, ou ser reincidente em infrações médias, durante os últimos doze meses.",
+          "gabarito": "E",
+          "comentario": "Passo a passo: o texto do item é o antigo. Com a Lei 14.071/2020, o art. 143, § 1º, exige para a categoria C: estar habilitado há no mínimo um ano na categoria B e NÃO TER COMETIDO MAIS DE UMA INFRAÇÃO GRAVÍSSIMA nos últimos 12 meses. O critério de \"nenhuma infração grave ou gravíssima ou reincidência em médias\" foi abandonado. Item ERRADO. Pegadinha da banca: usar a redação antiga do artigo.",
+          "dispositivo": "CTB, art. 143, § 1º"
+        },
+        {
+          "id": "a10-q64",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O trator de roda, o trator de esteira, o trator misto ou o equipamento automotor destinado à movimentação de cargas ou execução de trabalho agrícola, de terraplenagem, de construção ou de pavimentação só podem ser conduzidos na via pública por condutor habilitado nas categorias C, D ou E.",
+          "gabarito": "C",
+          "comentario": "Passo a passo: o art. 144 diz que o trator de roda, de esteira ou misto, ou o equipamento automotor para movimentação de cargas ou trabalho agrícola, de terraplenagem, de construção ou de pavimentação só podem ser conduzidos em via pública por condutor das categorias C, D ou E. O item repete. CERTO. Exceção do parágrafo único: o trator de roda e os equipamentos agrícolas também podem ser conduzidos por condutor da categoria B.",
+          "dispositivo": "CTB, art. 144, caput"
+        }
+      ]
+    },
+    {
+      "id": "a10-b3",
+      "titulo": "Requisitos para as categorias D e E e para transportes especiais (arts. 145 a 146)",
+      "incidencia": "alta",
+      "lei": {
+        "artigo": "CTB, arts. 145, 145-A e 146",
+        "texto": "Art. 145. Para habilitar-se nas categorias D e E ou para conduzir veículo de transporte coletivo de passageiros, de escolares, de emergência ou de produto perigoso, o candidato deverá preencher os seguintes requisitos:\n\nI - ser maior de vinte e um anos;\n\nII - estar habilitado:\n\na) no mínimo há dois anos na categoria B, ou no mínimo há um ano na categoria C, quando pretender habilitar-se na categoria D; e\n\nb) no mínimo há um ano na categoria C, quando pretender habilitar-se na categoria E;\n\nIII - não ter cometido mais de uma infração gravíssima nos últimos 12 (doze) meses;\n\nIV - ser aprovado em curso especializado e em curso de treinamento de prática veicular em situação de risco, nos termos da normatização do CONTRAN.\n\nParágrafo único. A participação em curso especializado previsto no inciso IV independe da observância do disposto no inciso III.\n\nArt. 145-A. Além do disposto no art. 145, para conduzir ambulâncias, o candidato deverá comprovar treinamento especializado e reciclagem em cursos específicos a cada 5 (cinco) anos, nos termos da normatização do Contran.\n\nArt. 146. Para conduzir veículos de outra categoria o condutor deverá realizar exames complementares exigidos para habilitação na categoria pretendida."
+      },
+      "explicacao": "O art. 145 é **o “degrau profissional”**. **Quem quer a categoria D ou E**, ou **conduzir veículo de transporte coletivo de passageiros, de escolares, de emergência ou de produto perigoso**, precisa: **(I) ser maior de 21 anos**; **(II) tempo de habilitação**: para **D**, **2 anos na B ou 1 ano na C**; para **E**, **1 ano na C**; **(III) não ter cometido mais de uma infração gravíssima nos últimos 12 meses**; e **(IV) ser aprovado em curso especializado e em curso de treinamento de prática veicular em situação de risco**. **Detalhe de prova (parágrafo único):** **fazer o curso especializado independe do requisito (III)**: a pessoa pode **fazer o curso mesmo com infrações**, mas **não consegue a categoria** sem cumprir (III). O **art. 145-A** acrescenta, para **ambulância**, **treinamento especializado e reciclagem a cada 5 anos** (e **não 4**, como a banca já trocou). O **art. 146** é simples: **para conduzir veículos de outra categoria**, o condutor **faz os exames complementares** exigidos **para a categoria pretendida**.",
+      "resumo": [
+        "Categorias D e E, e condução de transporte coletivo de passageiros, escolares, emergência ou produto perigoso: maior de 21 anos.",
+        "Categoria D: 2 anos na B ou 1 ano na C. Categoria E: 1 ano na C.",
+        "Não ter cometido mais de uma infração gravíssima nos últimos 12 meses.",
+        "Curso especializado e curso de treinamento de prática veicular em situação de risco.",
+        "Fazer o curso especializado independe do requisito das infrações gravíssimas.",
+        "Ambulância: treinamento especializado e reciclagem a cada 5 anos.",
+        "Outra categoria: exames complementares da categoria pretendida."
+      ],
+      "macete": "D/E: 21 ANOS, no máximo UMA gravíssima em 12 meses. D = 2 na B ou 1 na C; E = 1 na C. Ambulância: reciclagem a cada 5 ANOS.",
+      "pegadinhas": [
+        "Trocar 21 anos por 18 ou 25 anos.",
+        "Dizer que a categoria E exige 2 anos na categoria C (é 1 ano).",
+        "Dizer que a reciclagem do condutor de ambulância é a cada 4 anos (é 5).",
+        "Dizer que o curso especializado não pode ser feito por quem cometeu infração gravíssima (a lei diz que independe).",
+        "Omitir que o rol vale também para transporte de escolares, emergência e produto perigoso.",
+        "Dizer que, para dirigir veículo de outra categoria, basta ter a CNH atual (são necessários exames complementares)."
+      ],
+      "questoes": [
+        {
+          "id": "a10-q17",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Para habilitar-se nas categorias D e E ou para conduzir veículo de transporte coletivo de passageiros, de escolares, de emergência ou de produto perigoso, o candidato deverá ser maior de vinte e um anos.",
+          "gabarito": "C",
+          "comentario": "Certo. Para habilitar-se nas categorias D e E, ou para conduzir veículo de transporte coletivo de passageiros, de escolares, de emergência ou de produto perigoso, o candidato deve ser maior de vinte e um anos (art. 145, I). O requisito vale para as categorias D e E e também para esses quatro tipos de transporte.",
+          "dispositivo": "CTB, art. 145, I"
+        },
+        {
+          "id": "a10-q18",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Para habilitar-se na categoria D, o candidato deverá estar habilitado no mínimo há quatro anos na categoria B, ou no mínimo há um ano na categoria C.",
+          "gabarito": "E",
+          "comentario": "Errado. O item trocou “dois anos” por “quatro anos”; o correto é “dois anos”. Para a categoria D, o candidato deve estar habilitado há no mínimo dois anos na categoria B ou há no mínimo um ano na categoria C (art. 145, II, a). Compare com a categoria E: no mínimo um ano na categoria C (alínea b).",
+          "dispositivo": "CTB, art. 145, II, “a”"
+        },
+        {
+          "id": "a10-q19",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Para habilitar-se na categoria E, o candidato deverá estar habilitado no mínimo há dois anos na categoria C.",
+          "gabarito": "E",
+          "comentario": "Errado. Para a categoria E, o prazo é de no mínimo um ano na categoria C, e não de dois (art. 145, II, b). O item trocou 1 ano por 2 anos. Os dois anos aparecem na categoria D, para quem vem da categoria B (alínea a).",
+          "dispositivo": "CTB, art. 145, II, “b”"
+        },
+        {
+          "id": "a10-q20",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Para obter a categoria D, o candidato não pode ter cometido mais de uma infração gravíssima nos últimos 3 meses.",
+          "gabarito": "E",
+          "comentario": "Errado. O item trocou “12 meses” por “3 meses”; o correto é “12 meses”. Para as categorias D e E (e para os transportes especiais do art. 145), o candidato não pode ter cometido mais de uma infração gravíssima nos últimos 12 meses (art. 145, III). Para a categoria C, a mesma exigência está no art. 143, § 1º, que também pede no mínimo um ano de habilitação na categoria B.",
+          "dispositivo": "CTB, art. 145, III"
+        },
+        {
+          "id": "a10-q21",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "A participação em curso especializado depende de o candidato não ter cometido mais de uma infração gravíssima nos últimos 12 meses.",
+          "gabarito": "E",
+          "comentario": "O parágrafo único do art. 145 diz que a participação no curso especializado independe do requisito do inciso III.",
+          "dispositivo": "CTB, art. 145, parágrafo único"
+        },
+        {
+          "id": "a10-q22",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Para conduzir ambulâncias, o candidato deverá comprovar treinamento especializado e reciclagem em cursos específicos a cada dez anos, além do disposto no art. 145.",
+          "gabarito": "E",
+          "comentario": "Errado. O item trocou “cinco anos” por “dez anos”; o correto é “cinco anos”. Quem quer conduzir ambulâncias precisa, além dos requisitos do art. 145, comprovar treinamento especializado e reciclagem em cursos específicos a cada 5 anos, nos termos do Contran (art. 145-A). O prazo cobrado é 5 anos.",
+          "dispositivo": "CTB, art. 145-A"
+        },
+        {
+          "id": "a10-q23",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O condutor que queira conduzir veículo de outra categoria deverá realizar os exames complementares exigidos para a habilitação na categoria pretendida.",
+          "gabarito": "C",
+          "comentario": "Certo. Quem quer conduzir veículo de outra categoria deve realizar os exames complementares exigidos para a habilitação na categoria pretendida (art. 146). O artigo fala em exames complementares da categoria pretendida.",
+          "dispositivo": "CTB, art. 146"
+        },
+        {
+          "id": "a10-q24",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "É requisito para as categorias D e E a aprovação em curso especializado e em curso de treinamento de prática veicular em situação de risco, nos termos da normatização do CONTRAN.",
+          "gabarito": "C",
+          "comentario": "Certo. Para as categorias D e E exige-se aprovação em curso especializado e em curso de treinamento de prática veicular em situação de risco, nos termos do CONTRAN (art. 145, IV). O parágrafo único completa: participar do curso especializado independe de o candidato ter cometido mais de uma infração gravíssima nos últimos 12 meses (inciso III).",
+          "dispositivo": "CTB, art. 145, IV"
+        },
+        {
+          "id": "a10-q65",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Para habilitar-se nas categorias D e E ou para conduzir veículo de transporte coletivo de passageiros, de escolares, de emergência ou de produto perigoso, o candidato deverá preencher, entre outros, o seguinte requisito: não ter cometido mais de uma infração gravíssima nos últimos 3 meses.",
+          "gabarito": "E",
+          "comentario": "Errado. O item trocou “12 meses” por “3 meses”; o correto é “12 meses”. (CTB, art. 145, III).",
+          "dispositivo": "CTB, art. 145, III"
+        }
+      ]
+    },
+    {
+      "id": "a10-b4",
+      "titulo": "Os exames: ordem, validade do exame médico e a Permissão para Dirigir (arts. 147 e 148)",
+      "incidencia": "alta",
+      "lei": {
+        "artigo": "CTB, arts. 147, 147-A e 148",
+        "texto": "Art. 147. O candidato à habilitação deverá submeter-se a exames realizados pelo órgão executivo de trânsito, na ordem descrita a seguir, e os exames de aptidão física e mental e a avaliação psicológica deverão ser realizados por médicos e psicólogos peritos examinadores, respectivamente, com titulação de especialista em medicina do tráfego e em psicologia do trânsito, conferida pelo respectivo conselho profissional, conforme regulamentação do Contran:\n\nI - de aptidão física e mental;\n\nIII - escrito, sobre legislação de trânsito;\n\nIV - de noções de primeiros socorros, conforme regulamentação do CONTRAN;\n\nV - de direção veicular, realizado na via pública, em veículo da categoria para a qual estiver habilitando-se.\n\n§ 1º Os resultados dos exames e a identificação dos respectivos examinadores serão registrados no RENACH.\n\n§ 2º O exame de aptidão física e mental, a ser realizado no local de residência ou domicílio do examinado, será preliminar e renovável com a seguinte periodicidade:\n\nI - a cada 10 (dez) anos, para condutores com idade inferior a 50 (cinquenta) anos;\n\nII - a cada 5 (cinco) anos, para condutores com idade igual ou superior a 50 (cinquenta) anos e inferior a 70 (setenta) anos;\n\nIII - a cada 3 (três) anos, para condutores com idade igual ou superior a 70 (setenta) anos.\n\n§ 3º O exame previsto no § 2º incluirá avaliação psicológica preliminar e complementar sempre que a ele se submeter o condutor que exerce atividade remunerada ao veículo, incluindo-se esta avaliação para os demais candidatos apenas no exame referente à primeira habilitação.\n\n§ 4º Quando houver indícios de deficiência física ou mental, ou de progressividade de doença que possa diminuir a capacidade para conduzir o veículo, os prazos previstos nos incisos I, II e III do § 2º deste artigo poderão ser diminuídos por proposta do perito examinador.\n\n§ 5º O condutor que exerce atividade remunerada ao veículo terá essa informação incluída na sua Carteira Nacional de Habilitação, conforme especificações do Conselho Nacional de Trânsito – Contran.\n\nArt. 147-A. Ao candidato com deficiência auditiva é assegurada acessibilidade de comunicação, mediante emprego de tecnologias assistivas ou de ajudas técnicas em todas as etapas do processo de habilitação.\n\nArt. 148. Os exames de habilitação, exceto os de direção veicular, poderão ser aplicados por entidades públicas ou privadas credenciadas pelo órgão executivo de trânsito dos Estados e do Distrito Federal, de acordo com as normas estabelecidas pelo CONTRAN.\n\n§ 1º A formação de condutores deverá incluir, obrigatoriamente, curso de direção defensiva e de conceitos básicos de proteção ao meio ambiente relacionados com o trânsito.\n\n§ 2º Ao candidato aprovado será conferida Permissão para Dirigir, com validade de um ano.\n\n§ 3º A Carteira Nacional de Habilitação será conferida ao condutor no término de um ano, desde que o mesmo não tenha cometido nenhuma infração de natureza grave ou gravíssima ou seja reincidente em infração média.\n\n§ 4º A não obtenção da Carteira Nacional de Habilitação, tendo em vista a incapacidade de atendimento do disposto no parágrafo anterior, obriga o candidato a reiniciar todo o processo de habilitação.\n\n§ 5º O Conselho Nacional de Trânsito - CONTRAN poderá dispensar os tripulantes de aeronaves que apresentarem o cartão de saúde expedido pelas Forças Armadas ou pelo Departamento de Aeronáutica Civil, respectivamente, da prestação do exame de aptidão física e mental.\n\n§ 6º Os exames de aptidão física e mental e a avaliação psicológica serão realizados, respectivamente, por médicos e psicólogos peritos examinadores, autorizados pelo órgão máximo executivo de trânsito da União, com titulação de especialista em medicina do tráfego e em psicologia do trânsito conferida pelo respectivo conselho profissional, nos termos de regulação do Contran."
+      },
+      "explicacao": "Esse é **o bloco mais cobrado da aula**. **A ordem dos exames (art. 147)**, que a banca já cobrou em ordem inversa: **1º aptidão física e mental**, **2º escrito sobre legislação de trânsito**, **3º noções de primeiros socorros**, **4º direção veicular (na via pública, no veículo da categoria pretendida)**. **O exame de aptidão física e mental é renovável** (§ 2º) **a cada 10 anos (até 49 anos)**, **a cada 5 anos (50 a 69 anos)** e **a cada 3 anos (70 anos ou mais)**; o perito pode **encurtar** esses prazos se houver **indícios de deficiência** ou de **doença progressiva** (§ 4º). **Conta de prova:** **quem tem 65 anos renova e só precisa renovar de novo aos 70** (5 anos); **quem tem 49 renova e só volta aos 59** (10 anos). A **avaliação psicológica** entra **na primeira habilitação** de todos e, **em toda renovação**, apenas para **quem exerce atividade remunerada ao veículo** (e isso consta na **CNH**). O **art. 148** traz a regra da **Permissão para Dirigir (PPD)**: **validade de 1 ano**; **a CNH só vem ao fim desse ano** se o condutor **não tiver cometido infração grave ou gravíssima** **nem for reincidente em infração média**; **se falhar, reinicia todo o processo**. A formação **inclui obrigatoriamente direção defensiva e conceitos de proteção ao meio ambiente** (§ 1º). **Os exames, exceto o de direção veicular**, podem ser feitos por **entidades públicas ou privadas credenciadas**.",
+      "resumo": [
+        "Ordem dos exames: aptidão física e mental; escrito sobre legislação; noções de primeiros socorros; direção veicular.",
+        "Exame de aptidão física e mental: a cada 10 anos (menos de 50), a cada 5 anos (de 50 a 69) e a cada 3 anos (70 ou mais).",
+        "Perito pode reduzir os prazos se houver indícios de deficiência ou de doença progressiva.",
+        "Avaliação psicológica: na primeira habilitação; e em toda renovação para quem exerce atividade remunerada ao veículo (informação consta na CNH).",
+        "Exames, exceto direção veicular, podem ser aplicados por entidades credenciadas.",
+        "Formação inclui direção defensiva e conceitos de proteção ao meio ambiente.",
+        "Permissão para Dirigir: 1 ano. CNH ao fim, se não houver infração grave ou gravíssima nem reincidência em média; senão, reinicia o processo."
+      ],
+      "macete": "ORDEM: SAÚDE, LEI, SOCORRO, DIREÇÃO. Idade: abaixo de 50 = 10 anos; 50 a 69 = 5 anos; 70 ou mais = 3 anos. PPD: 1 ANO; falhou (grave, gravíssima ou média reincidente) = RECOMEÇA.",
+      "pegadinhas": [
+        "Inverter a ordem dos exames (colocar o escrito antes do exame médico).",
+        "Trocar a periodicidade: 5 anos para menores de 50 (é 10).",
+        "Dizer que a CNH só é negada com infração gravíssima (grave também; e média, se reincidente).",
+        "Dizer que infração leve impede a conversão da PPD em CNH.",
+        "Dizer que o exame de direção veicular pode ser aplicado por entidade privada credenciada.",
+        "Dizer que a avaliação psicológica é repetida em toda renovação para todos os condutores (só para quem exerce atividade remunerada)."
+      ],
+      "questoes": [
+        {
+          "id": "a10-p03",
+          "tipo": "me",
+          "fonte": {
+            "origem": "prova",
+            "texto": "Detran-DF 2022 · IBFC",
+            "conferido": true
+          },
+          "enunciado": "O CTB delimita não só os exames necessários ao candidato à habilitação, como também em que ordem de exames deverão se submeter os candidatos. Assinale a alternativa que ordena corretamente estes exames, segundo o CTB, começando em (I) e terminando em (IV).",
+          "opcoes": [
+            "I. escrito, sobre legislação de trânsito; II. de noções de primeiros socorros; III. de direção veicular; IV. de aptidão física e mental.",
+            "I. escrito, sobre legislação de trânsito; II. de aptidão física e mental; III. de noções de primeiros socorros; IV. de direção veicular.",
+            "I. de aptidão física e mental; II. escrito, sobre legislação de trânsito; III. de noções de primeiros socorros; IV. de direção veicular.",
+            "I. escrito, sobre legislação de trânsito; II. de noções de primeiros socorros; III. de aptidão física e mental; IV. de direção veicular."
+          ],
+          "gabarito": "C",
+          "comentario": "Art. 147: aptidão física e mental (I), escrito sobre legislação (III), noções de primeiros socorros (IV) e direção veicular (V), nessa ordem.",
+          "dispositivo": "CTB, art. 147"
+        },
+        {
+          "id": "a10-p04",
+          "tipo": "me",
+          "fonte": {
+            "origem": "prova",
+            "texto": "TRT 5ª Região 2022 · FCC",
+            "conferido": true
+          },
+          "enunciado": "João e Maria possuem, respectivamente, 65 e 49 anos de idade. Suas Carteiras Nacionais de Habilitação estão vencidas. Após renovarem os exames de aptidão física e mental para a renovação da CNH, é correto afirmar que a próxima renovação exigida na forma prevista no CTB dar-se-á quando João e Maria tiverem, respectivamente, as idades de:",
+          "opcoes": [
+            "68 e 59 anos.",
+            "70 e 59 anos.",
+            "70 e 54 anos.",
+            "75 e 59 anos.",
+            "68 e 54 anos."
+          ],
+          "gabarito": "B",
+          "comentario": "Pelo art. 147, § 2º, a renovação é a cada 5 anos para quem tem de 50 a 69 anos (João: 65 + 5 = 70) e a cada 10 anos para quem tem menos de 50 (Maria: 49 + 10 = 59).",
+          "dispositivo": "CTB, art. 147, § 2º"
+        },
+        {
+          "id": "a10-p05",
+          "tipo": "me",
+          "fonte": {
+            "origem": "prova",
+            "texto": "Detran-DF 2022 · IBFC",
+            "conferido": true
+          },
+          "enunciado": "A respeito da habilitação, da permissão para dirigir e da formação de condutores, previstos no CTB, analise as afirmativas e dê valores Verdadeiro (V) ou Falso (F).\n( ) O exame de aptidão física e mental, a ser realizado no local de residência ou domicílio do examinado, será renovável a cada 5 anos, para condutores com idade inferior a 50 anos.\n( ) Conceitos básicos de proteção ao meio ambiente relacionados com o trânsito farão parte, obrigatoriamente, da formação de condutores.\n( ) Ao candidato aprovado em todos os exames de habilitação, será conferida Permissão para Dirigir, com validade de um ano, ao final do qual será a CNH conferida ao condutor, desde que o mesmo não tenha cometido nenhuma infração de natureza média, grave ou gravíssima ou seja reincidente em infração leve.\n( ) Na aprendizagem, o veículo utilizado poderá conduzir apenas 2 pessoas, sendo estes o aprendiz e o instrutor.\nAssinale a sequência correta, de cima para baixo.",
+          "opcoes": [
+            "V – V – F – F.",
+            "F – F – V – V.",
+            "F – V – F – F.",
+            "F – V – F – V."
+          ],
+          "gabarito": "C",
+          "comentario": "1º falso: abaixo de 50 anos a renovação é a cada 10 anos (art. 147, § 2º, I). 2º verdadeiro (art. 148, § 1º). 3º falso: a CNH é conferida se o condutor não cometeu infração grave ou gravíssima, nem é reincidente em infração média (art. 148, § 3º). 4º falso: além do aprendiz e do instrutor, o veículo pode levar mais um acompanhante (art. 158, § 1º).",
+          "dispositivo": "CTB, arts. 147, § 2º, 148, §§ 1º e 3º, e 158, § 1º"
+        },
+        {
+          "id": "a10-q25",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Os resultados dos exames de habilitação e a identificação dos respectivos examinadores serão registrados no RENACH.",
+          "gabarito": "C",
+          "comentario": "Certo. Os resultados dos exames e a identificação dos examinadores são registrados no RENACH (art. 147, § 1º). Os exames seguem uma ordem, que começa pelo de aptidão física e mental e termina no de direção veicular, realizado na via pública (art. 147, caput).",
+          "dispositivo": "CTB, art. 147, § 1º"
+        },
+        {
+          "id": "a10-q26",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O exame de aptidão física e mental será renovável a cada 4 anos para condutores com idade igual ou superior a 70 anos.",
+          "gabarito": "E",
+          "comentario": "Errado. O item trocou “3 anos” por “4 anos”; o correto é “3 anos”. O exame de aptidão física e mental é renovável a cada 3 anos para condutores com 70 anos ou mais (art. 147, § 2º, III). As faixas são: a cada 10 anos para quem tem menos de 50 anos, a cada 5 anos de 50 a menos de 70 anos, e a cada 3 anos a partir dos 70.",
+          "dispositivo": "CTB, art. 147, § 2º, III"
+        },
+        {
+          "id": "a10-q27",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Quando houver indícios de deficiência física ou mental, ou de progressividade de doença que possa diminuir a capacidade para conduzir o veículo, os prazos de renovação do exame poderão ser diminuídos por proposta do perito examinador.",
+          "gabarito": "C",
+          "comentario": "Certo. Quando há indícios de deficiência física ou mental, ou de progressividade de doença que possa diminuir a capacidade para conduzir o veículo, os prazos de renovação do exame podem ser diminuídos por proposta do perito examinador (art. 147, § 4º). Quem propõe é o perito examinador.",
+          "dispositivo": "CTB, art. 147, § 4º"
+        },
+        {
+          "id": "a10-q28",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "A avaliação psicológica é repetida em toda renovação do exame de aptidão física e mental para todos os condutores.",
+          "gabarito": "E",
+          "comentario": "O § 3º do art. 147 prevê avaliação psicológica, na renovação, apenas para o condutor que exerce atividade remunerada ao veículo; para os demais, só no exame da primeira habilitação.",
+          "dispositivo": "CTB, art. 147, § 3º"
+        },
+        {
+          "id": "a10-q29",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Os exames de habilitação, inclusive os de direção veicular, poderão ser aplicados por entidades públicas ou privadas credenciadas pelo órgão executivo de trânsito dos Estados e do Distrito Federal.",
+          "gabarito": "E",
+          "comentario": "O art. 148 exclui o exame de direção veicular dessa possibilidade.",
+          "dispositivo": "CTB, art. 148, caput"
+        },
+        {
+          "id": "a10-q30",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Ao candidato aprovado nos exames será conferida Permissão para Dirigir, com validade de um ano.",
+          "gabarito": "C",
+          "comentario": "Certo. Ao candidato aprovado nos exames é conferida a Permissão para Dirigir, com validade de um ano (art. 148, § 2º). A CNH propriamente dita só vem depois, no término desse ano (§ 3º).",
+          "dispositivo": "CTB, art. 148, § 2º"
+        },
+        {
+          "id": "a10-q31",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "A Carteira Nacional de Habilitação será conferida ao condutor no término de um ano, desde que ele não tenha cometido nenhuma infração de natureza grave ou gravíssima ou seja reincidente em infração média.",
+          "gabarito": "C",
+          "comentario": "Certo. A CNH é conferida ao condutor no término de um ano da Permissão para Dirigir, desde que ele não tenha cometido nenhuma infração de natureza grave ou gravíssima nem seja reincidente em infração média (art. 148, § 3º). A grave e a gravíssima impedem logo na primeira vez; a média só impede se houver reincidência.",
+          "dispositivo": "CTB, art. 148, § 3º"
+        },
+        {
+          "id": "a10-q32",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O condutor que, durante a Permissão para Dirigir, cometer infração de natureza grave, não obterá a CNH e deverá reiniciar todo o processo de habilitação.",
+          "gabarito": "C",
+          "comentario": "Certo. O condutor que, durante a Permissão para Dirigir, comete infração de natureza grave não obtém a CNH e deve reiniciar todo o processo de habilitação (art. 148, §§ 3º e 4º). A infração grave ou gravíssima, ou a média reincidente, impede a CNH, e a consequência é recomeçar o processo.",
+          "dispositivo": "CTB, art. 148, §§ 3º e 4º"
+        },
+        {
+          "id": "a10-q66",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O candidato à habilitação deverá submeter-se a exames na seguinte ordem: de aptidão física e mental; de noções de primeiros socorros; escrito, sobre legislação de trânsito; e de direção veicular, realizado na via pública, em veículo da categoria para a qual estiver habilitando-se.",
+          "gabarito": "E",
+          "comentario": "Passo a passo: a ordem dos exames do art. 147 é: aptidão física e mental (I), avaliação psicológica (II), escrito sobre legislação de trânsito (III), noções de primeiros socorros (IV) e direção veicular na via pública (V). O item coloca primeiros socorros antes do exame escrito. ERRADO. Macete: depois do médico, vem a prova escrita, depois os primeiros socorros e por último a direção.",
+          "dispositivo": "CTB, art. 147"
+        },
+        {
+          "id": "a10-q67",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O exame de aptidão física e mental, a ser realizado no local de residência ou domicílio do examinado, será preliminar e renovável a cada 15 anos para condutores com idade inferior a 50 anos.",
+          "gabarito": "E",
+          "comentario": "Errado. O item trocou “10 anos” por “15 anos”; o correto é “10 anos”. (CTB, art. 147, § 2º, I).",
+          "dispositivo": "CTB, art. 147, § 2º, I"
+        },
+        {
+          "id": "a10-p07",
+          "tipo": "me",
+          "fonte": {
+            "origem": "prova",
+            "texto": "DETRAN/DF 2022 · IBFC",
+            "conferido": true
+          },
+          "enunciado": "O Código de Trânsito Brasileiro delimita os exames necessários ao candidato à habilitação e a ordem em que devem ser feitos. Assinale a alternativa que ordena corretamente esses exames, começando em (I) e terminando em (IV).",
+          "opcoes": [
+            "I. escrito, sobre legislação de trânsito; II. de noções de primeiros socorros; III. de direção veicular; IV. de aptidão física e mental.",
+            "I. escrito, sobre legislação de trânsito; II. de aptidão física e mental; III. de noções de primeiros socorros; IV. de direção veicular.",
+            "I. de aptidão física e mental; II. escrito, sobre legislação de trânsito; III. de noções de primeiros socorros; IV. de direção veicular, realizado na via pública, em veículo da categoria para a qual estiver habilitando-se.",
+            "I. escrito, sobre legislação de trânsito; II. de noções de primeiros socorros; III. de aptidão física e mental; IV. de direção veicular."
+          ],
+          "gabarito": "C",
+          "comentario": "Passo a passo: o art. 147 manda o candidato fazer os exames na ordem: (I) aptidão física e mental; (II) escrito sobre legislação de trânsito; (III) noções de primeiros socorros, conforme o CONTRAN; (IV) direção veicular, na via pública e em veículo da categoria pretendida. Resposta C. Macete: primeiro a saúde (físico-mental), depois a teoria, depois o socorro, e só então o volante.",
+          "dispositivo": "CTB, art. 147"
+        },
+        {
+          "id": "a10-p08",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "prova",
+            "texto": "PRF 2004 · Cespe",
+            "conferido": true
+          },
+          "enunciado": "Para fins de cassação, o motorista que ainda estiver com a Permissão para Dirigir terá o número de pontos reduzido pela metade, ou seja, sua permissão será cassada quando ele atingir 10 pontos.",
+          "gabarito": "E",
+          "comentario": "Passo a passo: o item inventa uma regra: não existe \"pontos pela metade\" para quem está com a Permissão para Dirigir. O art. 148, § 3º, diz que a CNH definitiva só é conferida ao fim de um ano se o condutor não tiver cometido nenhuma infração grave ou gravíssima e não for reincidente em infração média. A Permissão é cassada pelas infrações previstas no Código, e não por 10 pontos. ERRADO.",
+          "dispositivo": "CTB, art. 148, § 3º"
+        }
+      ]
+    },
+    {
+      "id": "a10-b5",
+      "titulo": "Exame toxicológico (art. 148-A)",
+      "incidencia": "alta",
+      "lei": {
+        "artigo": "CTB, art. 148-A",
+        "texto": "Art. 148-A. Os condutores das categorias C, D e E deverão comprovar resultado negativo em exame toxicológico para a obtenção e a renovação da Carteira Nacional de Habilitação.\n\n§ 1º O exame de que trata este artigo buscará aferir o consumo de substâncias psicoativas que, comprovadamente, comprometam a capacidade de direção e deverá ter janela de detecção mínima de 90 (noventa) dias, nos termos das normas do Contran.\n\n§ 2º Além da realização do exame previsto no caput deste artigo, os condutores das categorias C, D e E com idade inferior a 70 (setenta) anos serão submetidos a novo exame a cada período de 2 (dois) anos e 6 (seis) meses, a partir da obtenção ou renovação da Carteira Nacional de Habilitação, independentemente da validade dos demais exames de que trata o inciso I do caput do art. 147 deste Código.\n\n§ 4º É garantido o direito de contraprova e de recurso administrativo, sem efeito suspensivo, no caso de resultado positivo para os exames de que trata este artigo, nos termos das normas do Contran.\n\n§ 5º O resultado positivo no exame previsto no § 2º deste artigo acarretará ao condutor:\n\nII - a suspensão do direito de dirigir pelo período de 3 (três) meses, condicionado o levantamento da suspensão à inclusão no Renach de resultado negativo em novo exame, vedada a aplicação de outras penalidades, ainda que acessórias.\n\n§ 6º O resultado do exame somente será divulgado para o interessado e não poderá ser utilizado para fins estranhos ao disposto neste artigo ou no § 6º do art. 168 da Consolidação das Leis do Trabalho - CLT, aprovada pelo Decreto-Lei nº 5.452, de 1º de maio de 1943.\n\n§ 7º O exame será realizado, em regime de livre concorrência, pelos laboratórios credenciados pelo órgão máximo executivo de trânsito da União, nos termos das normas do Contran, vedado aos entes públicos:\n\nI - fixar preços para os exames;\n\nII - limitar o número de empresas ou o número de locais em que a atividade pode ser exercida; e\n\nIII - estabelecer regras de exclusividade territorial.\n\n§ 8º A não realização do exame previsto neste artigo acarretará ao condutor:\n\nI - nos casos de que trata o caput deste artigo, o impedimento de obter ou de renovar a Carteira Nacional de Habilitação até que seja realizado o exame com resultado negativo e a aplicação das sanções previstas no art. 165-B deste Código; e\n\nII - no caso do § 2º, a aplicação das sanções previstas no § 5º deste artigo e nos arts. 165-B e 165-D deste Código, conforme a irregularidade verificada.\n\n§ 9º Compete ao órgão máximo executivo de trânsito da União comunicar aos condutores, por meio do sistema de notificação eletrônica de que trata o art. 282-A deste Código, o vencimento do prazo para a realização do exame com 30 (trinta) dias de antecedência, bem como as penalidades decorrentes da sua não realização.\n\n§ 10. A exigência de comprovação de resultado negativo em exame toxicológico, prevista no caput deste artigo, aplica-se também como condição para a obtenção da primeira habilitação - permissão para dirigir - por condutores das categorias A e B.\n\n§ 11. As clínicas médicas onde forem realizados os exames de aptidão física e mental poderão agregar às suas instalações, em ambiente físico próprio e segregado, a atividade de posto de coleta laboratorial devidamente contratada por laboratório credenciado pelo órgão máximo executivo de trânsito da União para a realização do exame toxicológico previsto no caput deste artigo."
+      },
+      "explicacao": "O **exame toxicológico** é **tema de alta incidência** e **a PRF fiscaliza condutor profissional na estrada todo dia**. **Quem faz:** **categorias C, D e E**, **para obter e para renovar a CNH** (**caput**), e **também** **A e B**, mas **só na primeira habilitação** (**§ 10**, a PPD). **O que busca:** o **consumo de substâncias psicoativas** que **comprovadamente comprometam a direção**, com **janela de detecção mínima de 90 dias** (§ 1º). **Periodicidade (§ 2º):** **a cada 2 anos e 6 meses**, **para C, D e E com menos de 70 anos**, **contados da obtenção ou renovação da CNH**, **independentemente** da validade dos outros exames (por isso o **prazo é diferente do exame médico**). **Resultado positivo no exame do § 2º:** **suspensão do direito de dirigir por 3 meses**, **levantada** quando houver **novo exame negativo** no **RENACH**, **sem outras penalidades, nem acessórias** (§ 5º, II). **Garantias:** **contraprova** e **recurso administrativo sem efeito suspensivo** (§ 4º), e **sigilo** do resultado (§ 6º). **Não fazer o exame (§ 8º):** **impede obter ou renovar a CNH** até o exame negativo e aplica o **art. 165-B**; e, no exame periódico do § 2º, **sanções do § 5º e dos arts. 165-B e 165-D**. O **órgão federal avisa por notificação eletrônica 30 dias antes do vencimento** (§ 9º). **Laboratórios credenciados** pelo órgão federal, em **livre concorrência**: **entes públicos não podem fixar preço, limitar quantidade de empresas ou dar exclusividade territorial** (§ 7º). Você vai reencontrar as **sanções do 165-B e 165-D** na aula de infrações.",
+      "resumo": [
+        "Exame toxicológico (resultado negativo): obtenção e renovação da CNH nas categorias C, D e E; primeira habilitação nas categorias A e B.",
+        "Janela de detecção mínima de 90 dias.",
+        "Periodicidade: a cada 2 anos e 6 meses, para C, D e E com menos de 70 anos.",
+        "Positivo no exame periódico (§ 2º): suspensão do direito de dirigir por 3 meses, até exame negativo; sem outras penalidades.",
+        "Direito de contraprova e recurso administrativo sem efeito suspensivo.",
+        "Resultado sigiloso: só divulgado ao interessado.",
+        "Não realização: impede obter ou renovar a CNH até o exame negativo; sanções do art. 165-B (e 165-D, no exame periódico).",
+        "Aviso de vencimento: 30 dias antes, por notificação eletrônica do órgão máximo executivo da União.",
+        "Laboratórios credenciados pela União, em livre concorrência; entes públicos não fixam preço nem limitam número de empresas."
+      ],
+      "macete": "TOXICOLÓGICO: C, D e E (obter, renovar e a cada 2 ANOS E MEIO, até 69 anos). A e B: só na PRIMEIRA habilitação. Positivo no periódico = 3 MESES de suspensão. Janela: 90 DIAS.",
+      "pegadinhas": [
+        "Dizer que o exame vale só para as categorias D e E (vale também para C).",
+        "Trocar 2 anos e 6 meses por 5 anos ou 3 anos.",
+        "Dizer que o exame periódico continua exigido para condutores de 70 anos ou mais (a periodicidade do § 2º vale para menores de 70).",
+        "Dizer que o recurso contra o resultado positivo tem efeito suspensivo.",
+        "Dizer que o resultado positivo no exame periódico gera cassação ou multa (é suspensão por 3 meses).",
+        "Dizer que as categorias A e B nunca fazem o exame (fazem na primeira habilitação)."
+      ],
+      "questoes": [
+        {
+          "id": "a10-q33",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Os condutores das categorias C, D e E deverão comprovar resultado negativo em exame toxicológico para a obtenção e a renovação da Carteira Nacional de Habilitação.",
+          "gabarito": "C",
+          "comentario": "Certo. Os condutores das categorias C, D e E devem comprovar resultado negativo em exame toxicológico para a obtenção e a renovação da CNH (art. 148-A, caput). O exame busca aferir o consumo de substâncias psicoativas que comprovadamente comprometam a capacidade de direção (§ 1º). A exigência também vale como condição para a primeira habilitação (permissão para dirigir) nas categorias A e B (§ 10).",
+          "dispositivo": "CTB, art. 148-A"
+        },
+        {
+          "id": "a10-q34",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O exame toxicológico deverá ter janela de detecção mínima de 270 dias, nos termos das normas do CONTRAN.",
+          "gabarito": "E",
+          "comentario": "Errado. O item trocou “90 dias” por “270 dias”; o correto é “90 dias”. O exame toxicológico deve ter janela de detecção mínima de 90 dias, nos termos das normas do Contran (art. 148-A, § 1º). O número cobrado é 90 dias.",
+          "dispositivo": "CTB, art. 148-A, § 1º"
+        },
+        {
+          "id": "a10-q35",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Os condutores das categorias C, D e E com idade inferior a 70 anos serão submetidos a novo exame toxicológico a cada período de 5 anos.",
+          "gabarito": "E",
+          "comentario": "O § 2º do art. 148-A prevê novo exame a cada 2 anos e 6 meses.",
+          "dispositivo": "CTB, art. 148-A, § 2º"
+        },
+        {
+          "id": "a10-q36",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "A exigência de resultado negativo em exame toxicológico aplica-se também como condição para a obtenção da primeira habilitação por condutores das categorias A e B.",
+          "gabarito": "C",
+          "comentario": "Certo. A exigência de resultado negativo no exame toxicológico vale também como condição para obter a primeira habilitação (permissão para dirigir) nas categorias A e B (art. 148-A, § 10). Para as categorias C, D e E, ela vale para obter e renovar a CNH (caput).",
+          "dispositivo": "CTB, art. 148-A, § 10"
+        },
+        {
+          "id": "a10-q37",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "É garantido o direito de contraprova e de recurso administrativo, com efeito suspensivo, no caso de resultado positivo no exame toxicológico.",
+          "gabarito": "E",
+          "comentario": "O § 4º do art. 148-A garante contraprova e recurso, sem efeito suspensivo.",
+          "dispositivo": "CTB, art. 148-A, § 4º"
+        },
+        {
+          "id": "a10-q38",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O resultado positivo no exame toxicológico periódico acarretará a suspensão do direito de dirigir pelo período de 2 meses, condicionado o levantamento da suspensão à inclusão no Renach de resultado negativo em novo exame, vedada a aplicação de outras penalidades, ainda que acessórias.",
+          "gabarito": "E",
+          "comentario": "Errado. O item trocou “3 meses” por “2 meses”; o correto é “3 meses”. O resultado positivo no exame toxicológico periódico (o do § 2º, a cada 2 anos e 6 meses) acarreta a suspensão do direito de dirigir por 3 meses; o levantamento da suspensão depende da inclusão no Renach de resultado negativo em novo exame, e ficam vedadas outras penalidades, ainda que acessórias (art. 148-A, § 5º, II). O exame periódico vale para os condutores das categorias C, D e E com menos de 70 anos (§ 2º). Há direito de contraprova e de recurso administrativo, sem efeito suspensivo (§ 4º).",
+          "dispositivo": "CTB, art. 148-A, § 5º, II"
+        },
+        {
+          "id": "a10-q39",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O resultado do exame toxicológico somente será divulgado para o interessado e não poderá ser utilizado para fins estranhos ao disposto no art. 148-A ou no § 6º do art. 168 da CLT.",
+          "gabarito": "C",
+          "comentario": "Certo. O resultado do exame toxicológico só é divulgado para o interessado e não pode ser usado para fins estranhos ao art. 148-A ou ao § 6º do art. 168 da CLT (art. 148-A, § 6º). O sigilo é a regra: o resultado é do interessado.",
+          "dispositivo": "CTB, art. 148-A, § 6º"
+        },
+        {
+          "id": "a10-q40",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "A não realização do exame toxicológico para obtenção ou renovação da CNH acarreta o impedimento de obter ou renovar o documento até que seja realizado o exame com resultado negativo, além das sanções do art. 165-B.",
+          "gabarito": "C",
+          "comentario": "Certo. A não realização do exame toxicológico para obter ou renovar a CNH impede a obtenção ou a renovação até que se faça o exame com resultado negativo, além das sanções do art. 165-B (art. 148-A, § 8º, I). Dirigir sem realizar o exame do art. 148-A é infração gravíssima, com multa de cinco vezes (art. 165-B).",
+          "dispositivo": "CTB, art. 148-A, § 8º, I"
+        },
+        {
+          "id": "a10-q41",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Compete ao órgão máximo executivo de trânsito da União comunicar aos condutores, por notificação eletrônica, o vencimento do prazo para a realização do exame com 60 dias de antecedência.",
+          "gabarito": "E",
+          "comentario": "Errado. O item trocou “30 dias” por “60 dias”; o correto é “30 dias”. Cabe ao órgão máximo executivo de trânsito da União comunicar aos condutores, pelo sistema de notificação eletrônica do art. 282-A, o vencimento do prazo do exame com 30 dias de antecedência, bem como as penalidades decorrentes da não realização (art. 148-A, § 9º). Quem avisa é o órgão da União, 30 dias antes.",
+          "dispositivo": "CTB, art. 148-A, § 9º"
+        },
+        {
+          "id": "a10-q42",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O exame toxicológico será realizado, em regime de livre concorrência, por laboratórios credenciados pelo órgão máximo executivo de trânsito dos Estados, sendo vedado aos entes públicos fixar preços para os exames.",
+          "gabarito": "E",
+          "comentario": "Errado. O item trocou “da União” por “dos Estados”; o correto é “da União”. O exame toxicológico é feito em regime de livre concorrência por laboratórios credenciados pelo órgão máximo executivo de trânsito da União, nos termos das normas do Contran, e os entes públicos não podem fixar preços, limitar o número de empresas ou de locais de atuação, nem estabelecer exclusividade territorial (art. 148-A, § 7º, I a III).",
+          "dispositivo": "CTB, art. 148-A, § 7º"
+        },
+        {
+          "id": "a10-q68",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Os condutores das categorias C, D e E deverão comprovar resultado negativo em exame toxicológico para a obtenção e a renovação da Carteira Nacional de Habilitação. O exame buscará aferir o consumo de substâncias psicoativas que, comprovadamente, comprometam a capacidade de direção e deverá ter janela de detecção mínima de 180 dias.",
+          "gabarito": "E",
+          "comentario": "Errado. O item trocou “90 dias” por “180 dias”; o correto é “90 dias”. (CTB, art. 148-A, caput e § 1º).",
+          "dispositivo": "CTB, art. 148-A, caput e § 1º"
+        }
+      ]
+    },
+    {
+      "id": "a10-b6",
+      "titulo": "Formação do condutor: comissão, instrutores, auto-escola e aprendizagem (arts. 150 a 158)",
+      "incidencia": "media",
+      "lei": {
+        "artigo": "CTB, arts. 150 a 158",
+        "texto": "Art. 150. Ao renovar os exames previstos no artigo anterior, o condutor que não tenha curso de direção defensiva e primeiros socorros deverá a eles ser submetido, conforme normatização do CONTRAN.\n\nParágrafo único. A empresa que utiliza condutores contratados para operar a sua frota de veículos é obrigada a fornecer curso de direção defensiva, primeiros socorros e outros conforme normatização do CONTRAN.\n\nArt. 152. O exame de direção veicular será realizado perante comissão integrada por 3 (três) membros designados pelo dirigente do órgão executivo local de trânsito.\n\n§ 1º Na comissão de exame de direção veicular, pelo menos um membro deverá ser habilitado na categoria igual ou superior à pretendida pelo candidato.\n\n§ 2º Os militares das Forças Armadas e os policiais e bombeiros dos órgãos de segurança pública da União, dos Estados e do Distrito Federal que possuírem curso de formação de condutor ministrado em suas corporações serão dispensados, para a concessão do documento de habilitação, dos exames aos quais se houverem submetido com aprovação naquele curso, desde que neles sejam observadas as normas estabelecidas pelo Contran.\n\nArt. 153. O candidato habilitado terá em seu prontuário a identificação de seus instrutores e examinadores, que serão passíveis de punição conforme regulamentação a ser estabelecida pelo CONTRAN.\n\nParágrafo único. As penalidades aplicadas aos instrutores e examinadores serão de advertência, suspensão e cancelamento da autorização para o exercício da atividade, conforme a falta cometida.\n\nArt. 154. Os veículos destinados à formação de condutores serão identificados por uma faixa amarela, de vinte centímetros de largura, pintada ao longo da carroçaria, à meia altura, com a inscrição AUTO-ESCOLA na cor preta.\n\n§ 1º No veículo eventualmente utilizado para aprendizagem, quando autorizado para servir a esse fim, deverá ser afixada ao longo de sua carroçaria, à meia altura, faixa branca removível, de vinte centímetros de largura, com a inscrição AUTO-ESCOLA na cor preta.\n\n§ 2º As idades máximas dos veículos destinados à formação de condutores nas categorias de habilitação de que trata o art. 143, não computado o ano de fabricação, serão de:\n\nI - 8 (oito) anos, para a categoria A;\n\nII - 12 (doze) anos, para a categoria B;\n\nIII - 20 (vinte) anos, para as categorias C, D e E.\n\nArt. 155. A formação de condutor de veículo automotor será realizada por instrutor autorizado pelo órgão executivo de trânsito dos Estados ou do Distrito Federal, pertencente ou não à entidade credenciada.\n\nParágrafo único. Ao aprendiz será expedida autorização para aprendizagem, de acordo com a regulamentação do CONTRAN, após aprovação nos exames de aptidão física, mental, de primeiros socorros e sobre legislação de trânsito.\n\nArt. 156. O CONTRAN regulamentará o credenciamento para prestação de serviço pelas auto-escolas e outras entidades destinadas à formação de condutores e às exigências necessárias para o exercício das atividades de instrutor e examinador.\n\nArt. 158. A aprendizagem só poderá realizar-se:\n\nI - nos termos, horários e locais estabelecidos pelo órgão executivo de trânsito;\n\nII - acompanhado o aprendiz por instrutor autorizado.\n\n§ 1º Além do aprendiz e do instrutor, o veículo utilizado na aprendizagem poderá conduzir apenas mais um acompanhante."
+      },
+      "explicacao": "Esse bloco é **a “escola de condutores”**, com **vários detalhes numéricos**. **Curso de direção defensiva e primeiros socorros (art. 150):** quem **renova os exames** e **não tem esses cursos** **tem que fazê-los**, e a **empresa que usa condutores contratados** é **obrigada a fornecer** direção defensiva, primeiros socorros e outros cursos (parágrafo único). **Exame de direção (art. 152):** **comissão de 3 membros**, **designados pelo dirigente do órgão executivo local**, e **pelo menos um** deve ter **habilitação na categoria igual ou superior à pretendida**. **Militares, policiais e bombeiros** que fizeram **curso de formação de condutor** na corporação são **dispensados dos exames em que foram aprovados**. **Instrutores e examinadores (art. 153):** ficam **identificados no prontuário** e podem receber **advertência, suspensão ou cancelamento** da autorização. **Veículo de auto-escola (art. 154):** **faixa amarela de 20 cm** à meia altura com **AUTO-ESCOLA** em **preto**; para o veículo **eventualmente usado** na aprendizagem, **faixa branca removível**, também **20 cm**. **Idades máximas (§ 2º):** **8 anos (A)**, **12 anos (B)**, **20 anos (C, D e E)**, **sem contar o ano de fabricação**. **Aprendizagem (arts. 155 e 158):** **instrutor autorizado** pelo órgão estadual ou do DF; o **aprendiz recebe autorização** depois de **aprovado** nos exames de **aptidão física e mental**, **primeiros socorros** e **legislação**; só ocorre **nos termos, horários e locais** do órgão de trânsito, **com instrutor**, e o veículo pode levar **apenas mais um acompanhante** além do aprendiz e do instrutor.",
+      "resumo": [
+        "Renovação: quem não tem curso de direção defensiva e primeiros socorros deve fazê-los; empresas devem fornecer cursos aos condutores contratados.",
+        "Exame de direção: comissão de 3 membros, ao menos um habilitado em categoria igual ou superior à pretendida.",
+        "Militares, policiais e bombeiros com curso de formação na corporação: dispensados dos exames em que aprovados.",
+        "Instrutores e examinadores: identificados no prontuário; penas de advertência, suspensão e cancelamento da autorização.",
+        "Veículo de auto-escola: faixa amarela de 20 cm com AUTO-ESCOLA em preto; veículo eventual: faixa branca removível.",
+        "Idade máxima do veículo de formação: 8 anos (A), 12 anos (B), 20 anos (C, D e E), sem contar o ano de fabricação.",
+        "Aprendizagem: instrutor autorizado; autorização após exames físico, mental, primeiros socorros e legislação.",
+        "Veículo na aprendizagem: aprendiz, instrutor e apenas mais um acompanhante."
+      ],
+      "macete": "Comissão de TRÊS. Auto-escola: faixa de 20 cm. Idade máxima: 8 (moto), 12 (carro), 20 (pesados). Aprendizagem: aprendiz + instrutor + UM acompanhante.",
+      "pegadinhas": [
+        "Dizer que a comissão do exame de direção tem 5 membros.",
+        "Trocar as idades máximas dos veículos de formação (8, 12 e 20 anos).",
+        "Dizer que o veículo de aprendizagem só pode levar o aprendiz e o instrutor.",
+        "Dizer que a faixa AUTO-ESCOLA tem 40 cm (é de 20 cm; a de escolares é que tem 40 cm).",
+        "Dizer que a autorização para aprendizagem é concedida antes dos exames teóricos e médicos.",
+        "Dizer que o curso de direção defensiva é facultativo para a empresa que contrata condutores."
+      ],
+      "questoes": [
+        {
+          "id": "a10-q43",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O exame de direção veicular será realizado perante comissão integrada por 3 membros designados pelo dirigente do órgão executivo local de trânsito.",
+          "gabarito": "C",
+          "comentario": "Certo. O exame de direção veicular é feito perante comissão de 3 membros designados pelo dirigente do órgão executivo local de trânsito (art. 152, caput). Pelo menos um membro deve ter habilitação em categoria igual ou superior à pretendida pelo candidato (§ 1º).",
+          "dispositivo": "CTB, art. 152"
+        },
+        {
+          "id": "a10-q44",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Na comissão de exame de direção veicular, pelo menos um membro deverá ser habilitado na categoria igual ou superior à pretendida pelo candidato.",
+          "gabarito": "C",
+          "comentario": "Certo. Na comissão do exame de direção veicular, pelo menos um membro deve ser habilitado em categoria igual ou superior à pretendida pelo candidato (art. 152, § 1º). Os 3 membros da comissão são designados pelo dirigente do órgão executivo local de trânsito (caput).",
+          "dispositivo": "CTB, art. 152, § 1º"
+        },
+        {
+          "id": "a10-q45",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Policiais e bombeiros que possuírem curso de formação de condutor ministrado em suas corporações serão dispensados dos exames aos quais se houverem submetido com aprovação naquele curso, desde que observadas as normas do CONTRAN.",
+          "gabarito": "C",
+          "comentario": "Certo. Militares das Forças Armadas e policiais e bombeiros dos órgãos de segurança pública da União, dos Estados e do DF que tenham curso de formação de condutor ministrado em suas corporações são dispensados, para a concessão do documento de habilitação, dos exames em que foram aprovados naquele curso, desde que observadas as normas do Contran (art. 152, § 2º). A dispensa é dos exames feitos no curso da corporação, e não de todos os exames.",
+          "dispositivo": "CTB, art. 152, § 2º"
+        },
+        {
+          "id": "a10-q46",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Os veículos destinados à formação de condutores serão identificados por faixa amarela, de vinte centímetros de largura, com a inscrição AUTO-ESCOLA na cor preta.",
+          "gabarito": "C",
+          "comentario": "Certo. Os veículos destinados à formação de condutores são identificados por faixa amarela de 20 cm de largura, pintada ao longo da carroçaria, à meia altura, com a inscrição AUTO-ESCOLA em preto (art. 154, caput). No veículo eventualmente utilizado para aprendizagem, quando autorizado, a faixa é branca e removível, também com 20 cm e a inscrição em preto (§ 1º).",
+          "dispositivo": "CTB, art. 154"
+        },
+        {
+          "id": "a10-q47",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "A idade máxima dos veículos destinados à formação de condutores é de 4 anos para a categoria A, 12 anos para a categoria B e 20 anos para as categorias C, D e E, não computado o ano de fabricação.",
+          "gabarito": "E",
+          "comentario": "Errado. O item trocou “8 anos” por “4 anos”; o correto é “8 anos”. As idades máximas dos veículos de formação de condutores, sem contar o ano de fabricação, são 8 anos para a categoria A, 12 anos para a B e 20 anos para as categorias C, D e E (art. 154, § 2º). Para decorar: 8, 12 e 20.",
+          "dispositivo": "CTB, art. 154, § 2º"
+        },
+        {
+          "id": "a10-q48",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Ao aprendiz será expedida autorização para aprendizagem após aprovação nos exames de aptidão física, mental, de primeiros socorros e sobre legislação de trânsito.",
+          "gabarito": "C",
+          "comentario": "Certo. Ao aprendiz é expedida a autorização para aprendizagem, nos termos do Contran, depois de aprovação nos exames de aptidão física, mental, de primeiros socorros e sobre legislação de trânsito (art. 155, parágrafo único). O exame de direção veicular é o último da lista do art. 147.",
+          "dispositivo": "CTB, art. 155, parágrafo único"
+        },
+        {
+          "id": "a10-q49",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Além do aprendiz e do instrutor, o veículo utilizado na aprendizagem poderá conduzir apenas mais um acompanhante.",
+          "gabarito": "C",
+          "comentario": "Certo. Além do aprendiz e do instrutor, o veículo usado na aprendizagem pode levar apenas mais um acompanhante (art. 158, § 1º). A aprendizagem só pode ocorrer nos termos, horários e locais estabelecidos pelo órgão executivo de trânsito e com o aprendiz acompanhado de instrutor autorizado (caput).",
+          "dispositivo": "CTB, art. 158, § 1º"
+        },
+        {
+          "id": "a10-q50",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "A empresa que utiliza condutores contratados para operar a sua frota é obrigada a fornecer curso de direção defensiva, primeiros socorros e outros conforme normatização do CONTRAN.",
+          "gabarito": "C",
+          "comentario": "Certo. A empresa que usa condutores contratados para operar a sua frota é obrigada a fornecer curso de direção defensiva, primeiros socorros e outros, conforme a normatização do Contran (art. 150, parágrafo único). O caput trata do condutor que, ao renovar os exames, não tem curso de direção defensiva e primeiros socorros: ele deve ser submetido a eles.",
+          "dispositivo": "CTB, art. 150, parágrafo único"
+        }
+      ]
+    },
+    {
+      "id": "a10-b7",
+      "titulo": "A CNH: porte, validade, renovação e novos exames (arts. 159 e 160)",
+      "incidencia": "alta",
+      "lei": {
+        "artigo": "CTB, arts. 159 e 160",
+        "texto": "Art. 159. A Carteira Nacional de Habilitação:\n\nI - poderá ser emitida em meio físico ou digital, a critério do candidato ou do condutor;\n\nII - deverá conter fotografia, nome, número de inscrição no Cadastro de Pessoas Físicas (CPF) e demais requisitos estabelecidos pelo Contran; e\n\nIII - terá fé pública e equivalerá a documento de identidade no território nacional.\n\n§ 1º É obrigatório o porte da Permissão para Dirigir ou da Carteira Nacional de Habilitação quando o condutor estiver à direção do veículo.\n\n§ 1º-A. O porte do documento de habilitação será dispensado quando, no momento da fiscalização, for possível ter acesso ao sistema informatizado para verificar se o condutor está habilitado.\n\n§ 3º A emissão de nova via da Carteira Nacional de Habilitação será regulamentada pelo CONTRAN.\n\n§ 5º A Carteira Nacional de Habilitação e a Permissão para Dirigir somente terão validade para a condução de veículo quando apresentada em original.\n\n§ 6º A identificação da Carteira Nacional de Habilitação expedida e a da autoridade expedidora serão registradas no RENACH.\n\n§ 7º A cada condutor corresponderá um único registro no RENACH, agregando-se neste todas as informações.\n\n§ 8º A renovação da validade da Carteira Nacional de Habilitação ou a emissão de uma nova via somente será realizada após quitação de débitos constantes do prontuário do condutor.\n\n§ 10. A validade da Carteira Nacional de Habilitação está condicionada ao prazo de vigência do exame de aptidão física e mental.\n\n§ 12. Os órgãos ou entidades executivos de trânsito dos Estados e do Distrito Federal enviarão por meio eletrônico, com 30 (trinta) dias de antecedência, aviso de vencimento da validade da Carteira Nacional de Habilitação a todos os condutores cadastrados no Renach com endereço na respectiva unidade da Federação.\n\nArt. 160. O condutor condenado por delito de trânsito deverá ser submetido a novos exames para que possa voltar a dirigir, de acordo com as normas estabelecidas pelo CONTRAN, independentemente do reconhecimento da prescrição, em face da pena concretizada na sentença.\n\n§ 1º Em caso de sinistro grave, o condutor nele envolvido poderá ser submetido aos exames exigidos neste artigo, a juízo da autoridade executiva estadual de trânsito, assegurada ampla defesa ao condutor.\n\n§ 2º No caso do parágrafo anterior, a autoridade executiva estadual de trânsito poderá apreender o documento de habilitação do condutor até a sua aprovação nos exames realizados."
+      },
+      "explicacao": "Esse bloco é **o que o policial rodoviário vê na mão do motorista**. **A CNH (art. 159):** pode ser **física ou digital, à escolha do condutor**; deve ter **foto, nome e CPF**; tem **fé pública** e **equivale a documento de identidade em todo o território nacional**. **Porte (§ 1º):** **é obrigatório portar a PPD ou a CNH** ao dirigir, **mas o porte é dispensado** se, **na fiscalização**, for possível **consultar o sistema informatizado** (**§ 1º-A**): é a mesma lógica do **CLA** que você viu na **Aula 9**. **Atenção:** a **CNH só vale em original** (§ 5º): **fotocópia, mesmo autenticada, não vale** (quando o porte é feito em papel). **RENACH:** o **registro da CNH e da autoridade que a expediu** vai para ele, e **cada condutor tem um único registro** (§§ 6º e 7º). **Renovação ou nova via:** **só depois de quitar os débitos do prontuário** (§ 8º). **A validade da CNH acompanha a do exame de aptidão física e mental** (§ 10), e o **órgão estadual avisa por meio eletrônico com 30 dias de antecedência** (§ 12). **Art. 160:** o condutor **condenado por delito de trânsito** **precisa de novos exames** **para voltar a dirigir**, **mesmo que a pena tenha prescrito** em razão da pena concretizada na sentença. E, em **sinistro grave**, a **autoridade executiva estadual** pode **mandar o condutor refazer os exames**, **assegurada ampla defesa**, e **apreender o documento** até a aprovação (§§ 1º e 2º).",
+      "resumo": [
+        "CNH: meio físico ou digital, à escolha do condutor; foto, nome e CPF; fé pública; equivale a documento de identidade no território nacional.",
+        "Porte obrigatório da PPD ou CNH ao dirigir; dispensado se o agente puder consultar o sistema informatizado.",
+        "A CNH e a PPD só valem em original.",
+        "RENACH: registra a CNH e a autoridade expedidora; um único registro por condutor.",
+        "Renovação ou nova via: só após quitação dos débitos do prontuário.",
+        "Validade da CNH: condicionada ao prazo do exame de aptidão física e mental.",
+        "Aviso de vencimento da CNH: meio eletrônico, com 30 dias de antecedência.",
+        "Condenado por delito de trânsito: novos exames para voltar a dirigir, ainda que reconhecida a prescrição.",
+        "Sinistro grave: o condutor pode ser submetido aos exames, com ampla defesa; o documento pode ser apreendido até a aprovação."
+      ],
+      "macete": "CNH: ORIGINAL (cópia não vale), mas o SISTEMA dispensa o porte. Renovar só QUITANDO o prontuário. Condenado por crime de trânsito: NOVOS EXAMES, mesmo com prescrição.",
+      "pegadinhas": [
+        "Dizer que a CNH em cópia autenticada tem a mesma validade do original.",
+        "Dizer que o porte da CNH é dispensado em qualquer caso (só quando o agente acessa o sistema).",
+        "Dizer que a CNH não equivale a documento de identidade.",
+        "Dizer que a renovação independe de débitos do prontuário.",
+        "Dizer que a prescrição da pena dispensa os novos exames do condenado por delito de trânsito.",
+        "Dizer que, em sinistro grave, a autoridade federal é quem determina os exames (é a autoridade executiva estadual)."
+      ],
+      "questoes": [
+        {
+          "id": "a10-q51",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "A Carteira Nacional de Habilitação poderá ser emitida em meio físico ou digital, a critério do candidato ou do condutor, e terá fé pública, equivalendo a documento de identidade no território nacional.",
+          "gabarito": "C",
+          "comentario": "Certo. A CNH pode ser emitida em meio físico ou digital, a critério do candidato ou do condutor, e tem fé pública, equivalendo a documento de identidade em todo o território nacional (art. 159, I e III). Ela também deve conter fotografia, nome, CPF e os demais requisitos do Contran (inciso II).",
+          "dispositivo": "CTB, art. 159, I e III"
+        },
+        {
+          "id": "a10-q52",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "É facultativo o porte da Permissão para Dirigir ou da CNH quando o condutor estiver à direção do veículo, sendo o porte dispensado quando, no momento da fiscalização, for possível acessar o sistema informatizado para verificar se o condutor está habilitado.",
+          "gabarito": "E",
+          "comentario": "Errado. O item trocou “obrigatório” por “facultativo”; o correto é “obrigatório”. É obrigatório portar a Permissão para Dirigir ou a CNH quando se está na direção do veículo, mas o porte é dispensado quando, no momento da fiscalização, for possível acessar o sistema informatizado para verificar se o condutor está habilitado (art. 159, § 1º e § 1º-A). A dispensa depende de o agente conseguir verificar a habilitação no sistema.",
+          "dispositivo": "CTB, art. 159, §§ 1º e 1º-A"
+        },
+        {
+          "id": "a10-q53",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "A CNH e a Permissão para Dirigir somente terão validade para a condução de veículo quando apresentadas em original.",
+          "gabarito": "C",
+          "comentario": "Certo. A CNH e a Permissão para Dirigir só valem para a condução de veículo quando apresentadas em original (art. 159, § 5º). A cópia não satisfaz a regra.",
+          "dispositivo": "CTB, art. 159, § 5º"
+        },
+        {
+          "id": "a10-q54",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "A cada condutor corresponderão tantos registros no RENACH quantas forem as categorias em que for habilitado.",
+          "gabarito": "E",
+          "comentario": "Errado. A cada condutor corresponde um único registro no RENACH, que agrega todas as informações (art. 159, § 7º), e não um registro por categoria. O item inventou um registro para cada categoria de habilitação.",
+          "dispositivo": "CTB, art. 159, § 7º"
+        },
+        {
+          "id": "a10-q55",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "A renovação da validade da CNH ou a emissão de nova via somente será realizada após quitação de débitos constantes do prontuário do condutor.",
+          "gabarito": "C",
+          "comentario": "Certo. A renovação da validade da CNH ou a emissão de nova via só é feita depois de quitados os débitos constantes do prontuário do condutor (art. 159, § 8º). Compare com o veículo: para o novo CRV exige-se a quitação de débitos vinculados ao veículo (art. 124, VIII).",
+          "dispositivo": "CTB, art. 159, § 8º"
+        },
+        {
+          "id": "a10-q56",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "A validade da CNH está condicionada ao prazo de vigência do exame de aptidão física e mental.",
+          "gabarito": "C",
+          "comentario": "Certo. A validade da CNH está condicionada ao prazo de vigência do exame de aptidão física e mental (art. 159, § 10). Por isso a CNH vence junto com o exame, e as periodicidades de 10, 5 e 3 anos do art. 147, § 2º dependem da idade do condutor.",
+          "dispositivo": "CTB, art. 159, § 10"
+        },
+        {
+          "id": "a10-q57",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Os órgãos executivos de trânsito dos Estados e do DF enviarão por meio eletrônico, com 15 dias de antecedência, aviso de vencimento da validade da CNH aos condutores cadastrados no Renach com endereço na respectiva unidade da Federação.",
+          "gabarito": "E",
+          "comentario": "Errado. O item trocou “30 dias” por “15 dias”; o correto é “30 dias”. Os órgãos executivos de trânsito dos Estados e do DF enviam por meio eletrônico, com 30 dias de antecedência, aviso de vencimento da validade da CNH a todos os condutores cadastrados no Renach com endereço na respectiva unidade da Federação (art. 159, § 12). O aviso é do órgão estadual ou distrital, 30 dias antes. Já o aviso do exame toxicológico é do órgão da União (art. 148-A, § 9º).",
+          "dispositivo": "CTB, art. 159, § 12"
+        },
+        {
+          "id": "a10-q58",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O condutor condenado por delito de trânsito deverá ser submetido a novos exames para que possa voltar a dirigir, independentemente do reconhecimento da prescrição, em face da pena concretizada na sentença.",
+          "gabarito": "C",
+          "comentario": "Certo. O condutor condenado por delito de trânsito deve fazer novos exames para voltar a dirigir, nas normas do Contran, independentemente do reconhecimento da prescrição em face da pena concretizada na sentença (art. 160, caput). A prescrição não livra o condutor dos novos exames.",
+          "dispositivo": "CTB, art. 160"
+        },
+        {
+          "id": "a10-q59",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Em caso de sinistro grave, a autoridade executiva estadual de trânsito poderá submeter o condutor aos exames de habilitação, assegurada ampla defesa, e apreender o documento de habilitação até a sua aprovação.",
+          "gabarito": "C",
+          "comentario": "Certo. Em caso de sinistro grave, o condutor envolvido pode ser submetido aos exames, a juízo da autoridade executiva estadual de trânsito, assegurada ampla defesa (art. 160, § 1º), e a autoridade pode apreender o documento de habilitação até a aprovação nos exames (§ 2º). O exame depende da decisão da autoridade, com ampla defesa, e a apreensão do documento dura até a aprovação.",
+          "dispositivo": "CTB, art. 160, §§ 1º e 2º"
+        },
+        {
+          "id": "a10-q60",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "A prescrição da pretensão punitiva do delito de trânsito dispensa o condutor condenado de se submeter a novos exames para voltar a dirigir.",
+          "gabarito": "E",
+          "comentario": "O art. 160 exige os novos exames independentemente do reconhecimento da prescrição em face da pena concretizada na sentença.",
+          "dispositivo": "CTB, art. 160, caput"
+        },
+        {
+          "id": "a10-q69",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Os órgãos ou entidades executivos de trânsito dos Estados e do Distrito Federal enviarão por meio eletrônico, em prazos mínimos, aviso de vencimento da validade da Carteira Nacional de Habilitação a todos os condutores cadastrados no Renach com endereço na respectiva unidade da Federação.",
+          "gabarito": "E",
+          "comentario": "Passo a passo: o art. 159, § 12, manda os órgãos executivos de trânsito dos Estados e do DF enviarem, por meio eletrônico, com 30 dias de antecedência, aviso de vencimento da validade da CNH a todos os condutores cadastrados no Renach com endereço na unidade da Federação. A lei fixa o prazo de 30 dias, e não \"prazos mínimos\". ERRADO. Pegadinha da banca: trocar um número por expressão genérica.",
+          "dispositivo": "CTB, art. 159, § 12"
+        }
+      ]
+    }
+  ]
+}

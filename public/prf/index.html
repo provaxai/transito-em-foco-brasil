@@ -1,0 +1,1345 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<title>Prova X · Legislação de Trânsito para concurso da PRF</title>
+<meta name="description" content="Mais de 50 aulas baseadas no texto da lei, podcast das aulas, mais de 6.000 questões, simulados, revisão espaçada, tabela de infrações e treino do TAF. Aula 1 grátis, 7 dias de garantia, funciona no celular e sem internet." />
+<!-- Enquanto a cobrança do app não for ligada, a página fica fora do Google. Quando for divulgar, apague a linha abaixo. -->
+<link rel="canonical" href="https://www.provaxai.com.br/prf/" />
+<meta name="theme-color" content="#0a1f44" />
+<meta property="og:type" content="website" />
+<meta property="og:title" content="Prova X · Legislação de Trânsito para concurso da PRF" />
+<meta property="og:description" content="Aulas, podcast das aulas, mais de 6.000 questões, simulados, revisão espaçada e treino do TAF. Experimente a Aula 1 grátis." />
+<meta property="og:image" content="https://www.provaxai.com.br/icons/og-imagem.png" />
+<link rel="icon" href="/favicon-v2.ico" />
+<link rel="apple-touch-icon" href="/icons/apple-touch-icon-v2.png" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,600;0,9..144,800;1,9..144,600&family=Hanken+Grotesk:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+<script>document.documentElement.classList.add('js')</script>
+<style>
+:root{
+  --asfalto:#071329;
+  --azul:#0a1f44;
+  --azul-2:#12306a;
+  --amarelo:#f4b70a;
+  --amarelo-2:#ffd45c;
+  --papel:#f6f2e7;
+  --tinta:#0d1a33;
+  --suave:#5a6682;
+  --branco:#ffffff;
+  --certo:#1f9d62;
+  --errado:#d1473d;
+  --raio:18px;
+  --serif:'Fraunces','Iowan Old Style','Palatino Linotype',Georgia,serif;
+  --sans:'Hanken Grotesk',system-ui,-apple-system,'Segoe UI',Roboto,sans-serif;
+  --pad:clamp(20px,5vw,56px);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{margin:0;font-family:var(--sans);color:var(--tinta);background:var(--papel);line-height:1.55;font-size:17px;overflow-x:hidden}
+img{max-width:100%;display:block}
+a{color:inherit}
+h1,h2,h3{font-family:var(--serif);margin:0;line-height:1.05;letter-spacing:-.02em;text-wrap:balance}
+p{margin:0 0 1rem}
+.wrap{width:min(1120px,100% - 2*var(--pad));margin-inline:auto}
+:focus-visible{outline:3px solid var(--amarelo);outline-offset:3px;border-radius:6px}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+
+/* botões */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:.6rem;min-height:56px;padding:.9rem 1.7rem;border-radius:999px;font-weight:800;font-size:1.05rem;text-decoration:none;border:0;cursor:pointer;transition:transform .18s ease,box-shadow .18s ease,background .18s}
+.btn-amarelo{background:var(--amarelo);color:#1a1300;box-shadow:0 10px 24px -10px rgba(0,0,0,.45),inset 0 -3px 0 rgba(0,0,0,.14)}
+.btn-amarelo:hover{transform:translateY(-2px);background:var(--amarelo-2);box-shadow:0 16px 30px -10px rgba(0,0,0,.5),inset 0 -3px 0 rgba(0,0,0,.14)}
+.btn-amarelo:active{transform:translateY(0)}
+.btn-fantasma{background:transparent;color:#fff;box-shadow:inset 0 0 0 2px rgba(255,255,255,.35)}
+.btn-fantasma:hover{box-shadow:inset 0 0 0 2px var(--amarelo);color:var(--amarelo-2)}
+.btn-escuro{background:var(--azul);color:#fff}
+.btn-escuro:hover{background:var(--azul-2)}
+.seta{transition:transform .2s}.btn:hover .seta{transform:translateX(4px)}
+
+/* topo */
+.topo{position:absolute;inset:0 0 auto 0;z-index:5;padding:calc(env(safe-area-inset-top) + 16px) 0}
+.topo .wrap{display:flex;align-items:center;justify-content:space-between;gap:1rem}
+.logo{display:flex;align-items:center;gap:.12rem;text-decoration:none;color:#fff;font-family:var(--serif);font-weight:800;font-size:1.35rem;letter-spacing:-.02em}
+.logo img{width:28px;height:28px;margin-top:.15rem}
+.topo nav{display:none;gap:1.8rem}
+.topo nav a{color:#cfd8ee;text-decoration:none;font-weight:600;font-size:.95rem}
+.topo nav a:hover{color:var(--amarelo-2)}
+.topo .btn{min-height:44px;padding:.5rem 1.2rem;font-size:.95rem}
+@media(min-width:860px){.topo nav{display:flex}}
+
+/* herói */
+.heroi{position:relative;isolation:isolate;background:radial-gradient(120% 90% at 80% 0%,#14357a 0%,var(--azul) 45%,var(--asfalto) 100%);color:#fff;padding:calc(env(safe-area-inset-top) + 120px) 0 0;overflow:hidden}
+.heroi::before{content:"";position:absolute;inset:0;z-index:-1;opacity:.5;mix-blend-mode:overlay;background-image:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='160' height='160'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2' stitchTiles='stitch'/><feColorMatrix values='0 0 0 0 1  0 0 0 0 1  0 0 0 0 1  0 0 0 .55 0'/></filter><rect width='100%' height='100%' filter='url(%23n)'/></svg>")}
+.heroi .wrap{display:grid;gap:3rem;align-items:center;position:relative;z-index:2}
+.etiqueta{display:inline-flex;align-items:center;gap:.55rem;padding:.4rem .9rem;border-radius:999px;background:rgba(255,255,255,.09);box-shadow:inset 0 0 0 1px rgba(255,255,255,.18);font-weight:700;font-size:.82rem;letter-spacing:.06em;text-transform:uppercase;color:#dbe5ff;margin-bottom:1.4rem}
+.etiqueta i{width:8px;height:8px;border-radius:50%;background:var(--amarelo);box-shadow:0 0 0 4px rgba(244,183,10,.25);animation:pulsa 2s infinite}
+@keyframes pulsa{50%{box-shadow:0 0 0 8px rgba(244,183,10,0)}}
+.tag-novo{display:inline-block;vertical-align:.12em;margin-left:.35rem;padding:.12rem .55rem;border-radius:999px;background:var(--amarelo);color:#1a1300;font-family:var(--sans);font-style:normal;font-size:.68rem;font-weight:800;letter-spacing:.08em;text-transform:uppercase}
+.heroi h1{font-size:clamp(2.5rem,7.4vw,4.9rem);font-weight:800;font-variation-settings:'opsz' 144;line-height:1;margin-bottom:1.3rem}
+.placa{display:inline-block;background:var(--amarelo);color:#1a1300;padding:.02em .22em .06em;border-radius:.16em;transform:rotate(-2deg);box-shadow:0 .08em 0 rgba(0,0,0,.3);margin-inline:.04em;font-style:normal}
+.heroi h1 em{font-style:italic;font-weight:600;color:var(--amarelo-2)}
+.sub{font-size:clamp(1.05rem,2.3vw,1.28rem);color:#cdd8f2;max-width:36rem;margin-bottom:2rem}
+.sub b{color:#fff}
+.acoes{display:flex;flex-wrap:wrap;gap:.9rem;margin-bottom:1.6rem}
+.garantias{display:flex;flex-wrap:wrap;gap:.5rem 1.4rem;list-style:none;padding:0;margin:0;color:#b9c7e6;font-size:.92rem;font-weight:600}
+.garantias li::before{content:"✓";color:var(--amarelo);font-weight:800;margin-right:.45rem}
+
+/* estrada em perspectiva */
+.estrada{position:relative;height:150px;margin-top:3rem;perspective:420px;overflow:hidden;z-index:1}
+.estrada::before{content:"";position:absolute;inset:0;background:linear-gradient(to bottom,transparent,rgba(7,19,41,.0) 20%,var(--asfalto) 100%);z-index:2}
+.pista{position:absolute;left:50%;bottom:-40px;width:170%;height:260px;margin-left:-85%;transform:rotateX(62deg);transform-origin:bottom;background:linear-gradient(#0b1a38,#050d1e)}
+.pista::before,.pista::after{content:"";position:absolute;top:0;bottom:0;width:6px;background:#e9edf7;opacity:.85}
+.pista::before{left:22%}.pista::after{right:22%}
+.faixa{position:absolute;left:50%;top:0;bottom:0;width:12px;margin-left:-6px;background:repeating-linear-gradient(to bottom,var(--amarelo) 0 46px,transparent 46px 110px);animation:corre 1.1s linear infinite}
+@keyframes corre{to{background-position:0 110px}}
+
+/* celular */
+.aparelho{position:relative;justify-self:center;width:min(100%,330px)}
+.aparelho::before{content:"";position:absolute;inset:8% -14% -6%;background:radial-gradient(closest-side,rgba(244,183,10,.35),transparent 70%);filter:blur(30px);z-index:-1}
+.cel{background:#0b1226;border-radius:42px;padding:11px;box-shadow:0 40px 80px -20px rgba(0,0,0,.7),inset 0 0 0 2px #2a365a,0 0 0 1px #000;transform:rotate(2.5deg);transition:transform .5s}
+.cel:hover{transform:rotate(0)}
+.tela{background:#f5f6f9;border-radius:32px;overflow:hidden;color:#131b2d;min-height:520px;display:flex;flex-direction:column}
+.tela-topo{background:#0e2a55;border-bottom:2px solid #e8b22a;color:#fff;padding:22px 16px 10px;display:flex;align-items:center;gap:2px;font-weight:800;font-family:var(--serif);font-size:1.05rem}
+.tela-topo img{width:22px;height:22px;margin-top:2px}
+.tela-corpo{padding:14px 14px 16px;flex:1;display:flex;flex-direction:column;gap:10px}
+.tela .chip{align-self:flex-start;font-size:.7rem;font-weight:800;letter-spacing:.06em;text-transform:uppercase;color:#284f93;background:#eef2f9;padding:.25rem .6rem;border-radius:999px}
+.tela .enun{font-weight:700;font-size:.98rem;line-height:1.35;color:#131b2d}
+.opcoes{display:grid;gap:8px;margin:0;padding:0;list-style:none}
+.op{width:100%;text-align:left;display:flex;gap:10px;align-items:center;background:#fff;border:1.5px solid #e2e6ee;border-radius:12px;padding:.7rem .8rem;font:inherit;font-weight:600;font-size:.93rem;color:#131b2d;cursor:pointer;transition:border-color .15s,background .15s,transform .1s}
+.op:hover:not(:disabled){border-color:#284f93}
+.op:active:not(:disabled){transform:scale(.985)}
+.op b{display:grid;place-items:center;width:26px;height:26px;border-radius:8px;background:#eef2f9;color:#284f93;font-size:.8rem;flex:none}
+.op.certa{background:#e9f6ef;border-color:var(--certo)}
+.op.certa b{background:var(--certo);color:#fff}
+.op.errada{background:#fbeceb;border-color:var(--errado)}
+.op.errada b{background:var(--errado);color:#fff}
+.op:disabled{cursor:default}
+.explica{font-size:.82rem;line-height:1.45;background:#fbf6e6;border-radius:12px;padding:.7rem .8rem;color:#3b3413;display:none}
+.explica.on{display:block;animation:sobe .35s ease}
+@keyframes sobe{from{opacity:0;transform:translateY(6px)}}
+.demo-dica{font-size:.74rem;text-align:center;color:#56627c;margin-top:auto}
+.opcoes.ce{grid-template-columns:1fr 1fr}
+.opcoes.ce .op{justify-content:center;text-align:center;padding:.8rem .6rem;font-size:1rem;font-weight:800}
+#demo .alvo{transition:background .35s ease}
+#demo mark.alerta-banca{background:rgba(244,183,10,.6);color:inherit;border-radius:4px;padding:0 .15em}
+#demo .explica.acerto{background:#e9f6ef;box-shadow:inset 0 0 0 1.5px #b8e0c9}
+#demo .explica.erro{background:#fbeceb;box-shadow:inset 0 0 0 1.5px #efc1bd}
+#demo .explica.acerto,#demo .explica.erro{color:#1f2a3d}
+#demo .explica .rt{display:block;margin-bottom:.3rem;font-size:.86rem}
+#demo .explica.acerto .rt{color:#167548}#demo .explica.erro .rt{color:#b0332b}
+#demo .explica .disp{color:#3a4660}
+#demo .explica .lei-toggle{display:flex;align-items:center;min-height:36px;margin-top:.4rem;padding:0;border:0;background:none;font:inherit;font-weight:800;font-size:.78rem;color:#284f93;text-decoration:underline;text-underline-offset:3px;cursor:pointer}
+#demo .explica .lei-trecho[hidden]{display:none}
+#demo .explica .lei-trecho{max-height:150px;overflow:auto;margin-top:.3rem;padding:.55rem .65rem;border-radius:9px;background:#fff;color:#131b2d;line-height:1.45}
+#demo .explica .lei-trecho p{margin:0 0 .4rem;font-size:.76rem;color:inherit}
+#demo .explica .nota{color:#56627c}
+#demo.respondida .alvo{background:rgba(244,183,10,.6);border-radius:4px;padding:0 .15em}
+.explica .disp{display:block;margin-top:.45rem;font-size:.75rem;color:#5b5326}
+.explica .disp b{display:inline-block;background:#0e2a55;color:#fff;font-size:.62rem;letter-spacing:.06em;text-transform:uppercase;padding:.1rem .4rem;border-radius:5px;margin-right:.35rem}
+.explica .nota{display:block;margin-top:.45rem;font-size:.72rem;color:#7a6f3a}
+.explica .peg{display:block;margin-top:.5rem;padding:.5rem .6rem;border-radius:9px;background:#fbeceb;color:#5a2420;font-size:.76rem;line-height:1.4}
+.explica .peg b{display:inline-block;background:var(--errado);color:#fff;font-size:.62rem;letter-spacing:.06em;text-transform:uppercase;padding:.1rem .4rem;border-radius:5px;margin-right:.35rem}
+.balao{position:absolute;right:-6px;top:-14px;background:var(--amarelo);color:#1a1300;font-weight:800;font-size:.8rem;padding:.45rem .8rem;border-radius:999px;transform:rotate(6deg);box-shadow:0 8px 20px -6px rgba(0,0,0,.5);z-index:3}
+
+@media(min-width:900px){
+  .heroi .wrap{grid-template-columns:1.15fr .85fr;gap:4rem}
+  .heroi{padding-top:150px}
+}
+
+/* faixa de números */
+.numeros{background:var(--amarelo);color:#1a1300;position:relative;z-index:3}
+.numeros .wrap{display:grid;grid-template-columns:repeat(2,1fr);gap:1.4rem 1rem;padding-block:2rem}
+.num{display:flex;flex-direction:column}
+.num strong{font-family:var(--serif);font-size:clamp(2rem,6vw,3.2rem);font-weight:800;line-height:1;letter-spacing:-.03em;font-variant-numeric:tabular-nums}
+.num span{font-weight:700;font-size:.92rem;opacity:.8}
+.numeros .num:last-child{grid-column:1/-1}
+@media(min-width:760px){.numeros .wrap{grid-template-columns:repeat(5,1fr)}.numeros .num:last-child{grid-column:auto}}
+
+/* seções */
+section{padding:clamp(64px,10vw,120px) 0}
+.rotulo{font-weight:800;font-size:.8rem;letter-spacing:.16em;text-transform:uppercase;color:#8a6400;margin-bottom:1rem;display:flex;align-items:center;gap:.7rem}
+.rotulo::before{content:"";width:34px;height:4px;border-radius:4px;background:var(--amarelo)}
+h2{font-size:clamp(2rem,5.2vw,3.5rem);font-weight:800;margin-bottom:1.1rem;font-variation-settings:'opsz' 144}
+h2 em{font-style:italic;font-weight:600;color:var(--azul-2);padding-left:.1em}
+.lead{font-size:1.15rem;color:var(--suave);max-width:40rem}
+
+/* problema */
+.problema{background:var(--papel)}
+
+/* por dentro do app (capturas reais) */
+.dentro{background:#fff;overflow:hidden}
+.dentro .lead{margin-bottom:0}
+.galeria{display:flex;gap:1.3rem;overflow-x:auto;scroll-snap-type:x mandatory;padding:2.6rem var(--pad) 1.4rem;margin-top:.6rem;-webkit-overflow-scrolling:touch;scrollbar-width:thin}
+.foto{flex:0 0 min(70vw,262px);scroll-snap-align:center;margin:0}
+.moldura{background:#0b1226;border-radius:34px;padding:8px;box-shadow:0 30px 60px -26px rgba(7,19,41,.65),inset 0 0 0 2px #2a365a,0 0 0 1px #000}
+.moldura img{width:100%;height:auto;border-radius:27px;background:#f5f6f9}
+.foto figcaption{padding:1rem .3rem 0}
+.foto figcaption strong{display:block;font-family:var(--serif);font-size:1.12rem;font-weight:800;letter-spacing:-.01em;margin-bottom:.25rem}
+.foto figcaption span{display:block;color:var(--suave);font-size:.93rem;line-height:1.45}
+@media(min-width:1100px){.galeria:not(.auto){display:flex;flex-wrap:wrap;justify-content:center;gap:2.6rem 1.2rem;overflow:visible;width:min(1120px,100% - 2*var(--pad));margin-inline:auto;padding-inline:0}.galeria:not(.auto) .foto{flex:0 0 calc(25% - 1rem)}.galeria:not(.auto) .foto:nth-child(even){transform:translateY(22px)}}
+/* a galeria passa sozinha para a esquerda (o JavaScript duplica as telas para a volta ser contínua) */
+.galeria.auto{scroll-snap-type:none;scrollbar-width:none;padding-inline:0;-webkit-mask-image:linear-gradient(90deg,transparent,#000 5%,#000 95%,transparent);mask-image:linear-gradient(90deg,transparent,#000 5%,#000 95%,transparent)}
+.galeria.auto::-webkit-scrollbar{display:none}
+.galeria.auto .foto{scroll-snap-align:none}
+@media(min-width:1100px){.galeria.auto .foto{flex-basis:270px}}
+.gal-pausa{display:block;margin:.2rem auto 0;min-height:44px;padding:.5rem 1.1rem;background:none;border:1.5px solid #c9d1e3;border-radius:999px;color:var(--suave);font:inherit;font-size:.9rem;font-weight:700;cursor:pointer}
+.gal-pausa:hover{border-color:var(--azul);color:var(--azul)}
+/* lista de aulas (gerada por scripts/gerar-lista-aulas-landing.mjs) */
+.aulas-lista{margin-top:3.4rem}
+.aulas-lista h3{font-size:clamp(1.5rem,4vw,2rem);margin-bottom:.5rem}
+.aulas-lista>p{color:var(--suave);max-width:46rem;margin:0 0 1.2rem}
+.mod{background:#fff;border-radius:var(--raio);margin-top:.7rem;box-shadow:0 1px 0 rgba(13,26,51,.06),0 14px 28px -22px rgba(13,26,51,.4)}
+.mod>summary{display:flex;justify-content:space-between;align-items:center;gap:1rem;min-height:58px;padding:.9rem 3.6rem .9rem 1.2rem;cursor:pointer;list-style:none;position:relative;font-weight:800;color:var(--tinta)}
+.mod>summary::-webkit-details-marker{display:none}
+/* seta do módulo: círculo claro com seta azul-marinho; ao abrir, vira amarelo e a seta aponta para cima (sobrepõe o "+" azul do FAQ) */
+.mod>summary::after{content:"";display:block;flex:none;position:absolute;right:1rem;top:50%;width:34px;height:34px;margin-top:-17px;border-radius:50%;background:#eef1f8 url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%230a1f44' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='m6 9 6 6 6-6'/%3E%3C/svg%3E") center/16px 16px no-repeat;box-shadow:inset 0 0 0 1.5px rgba(10,31,68,.18);transform:none;transition:transform .25s,background-color .2s}
+.mod[open]>summary::after{transform:rotate(180deg);background-color:var(--amarelo);box-shadow:none}
+.mod .qtd{font-weight:600;color:var(--suave);font-size:.88rem;text-align:right}
+.mod ol{list-style:none;margin:0;padding:0 1.2rem 1rem}
+.mod li{display:flex;align-items:baseline;gap:.7rem;padding:.6rem 0;border-top:1px solid rgba(13,26,51,.08);font-size:.97rem;line-height:1.35}
+.mod li b{flex:none;width:2.2rem;color:var(--azul-2)}
+.mod li .q{margin-left:auto;color:var(--suave);font-size:.85rem;white-space:nowrap;padding-left:.5rem}
+.mod .grupo-nome{font-weight:800;color:var(--azul-2);padding:.9rem 1.2rem .1rem;margin:0;font-size:.88rem;text-transform:uppercase;letter-spacing:.06em}
+.tag-gratis{display:inline-block;margin-left:.5rem;background:var(--amarelo);color:#1a1300;font-size:.7rem;font-weight:800;padding:.1rem .5rem;border-radius:6px;text-transform:uppercase;letter-spacing:.05em;vertical-align:middle}
+@media(max-width:560px){.mod>summary{flex-direction:column;align-items:flex-start;gap:.1rem}.mod .qtd{text-align:left}.mod li{flex-wrap:wrap}.mod li .t{flex:1 1 calc(100% - 3rem)}.mod li .q{margin-left:2.9rem;padding-left:0}}
+/* como funciona */
+
+/* método: artigo por artigo */
+.metodo{background:radial-gradient(110% 80% at 12% 0%,#14357a 0%,var(--azul) 50%,var(--asfalto) 100%);color:#fff;position:relative;overflow:hidden}
+.metodo h2{color:#fff;font-size:clamp(1.9rem,4.8vw,3.1rem);max-width:24ch}
+.metodo h2 em{color:var(--amarelo-2)}
+.metodo .rotulo{color:var(--amarelo-2)}
+.metodo .lead{color:#b9c7e6}
+.metodo-grade{display:grid;gap:1.6rem;margin-top:2.4rem;align-items:start}
+.etapas{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(4,1fr);gap:.5rem}
+.etapa{width:100%;height:100%;display:flex;flex-direction:column;align-items:center;gap:.45rem;text-align:center;background:rgba(255,255,255,.06);border:0;border-radius:16px;padding:.8rem .3rem;color:#c5d1ee;font:inherit;cursor:pointer;box-shadow:inset 0 0 0 1px rgba(255,255,255,.12);transition:background .2s,box-shadow .2s,color .2s}
+.etapa .n{flex:none;width:34px;height:34px;display:grid;place-items:center;border-radius:10px;background:rgba(255,255,255,.12);color:#fff;font-family:var(--serif);font-weight:800;font-size:1.1rem;transition:background .2s,color .2s}
+.etapa strong{font-size:.76rem;line-height:1.15;font-weight:800}
+.etapa .tx{display:block}
+.etapa .longo,.etapa .desc{display:none}
+.etapa[aria-selected="true"]{background:rgba(244,183,10,.14);color:#fff;box-shadow:inset 0 0 0 2px var(--amarelo)}
+.etapa[aria-selected="true"] .n{background:var(--amarelo);color:#1a1300}
+.etapa:hover{color:#fff}
+.metodo .aparelho{width:min(100%,340px)}
+.metodo .cel{transform:none}
+.metodo .tela{min-height:540px}
+.metodo .tela-corpo{gap:10px}
+.pn{display:none;flex-direction:column;gap:10px;flex:1}
+.pn.on{display:flex;animation:sobe .35s ease}
+.pn .chip{align-self:flex-start}
+.chip.lei{color:#7a5a00;background:#fbf0cf}
+.chip.exp{color:#284f93;background:#e8effb}
+.chip.peg{color:#a6352c;background:#fbeceb}
+.chip.prova{color:#14663f;background:#e5f5ec}
+.lei-txt{font-family:var(--serif);font-size:.86rem;line-height:1.5;color:#1f2a44;background:#fffdf5;border:1px solid rgba(232,178,42,.55);border-radius:12px;padding:.75rem .8rem}
+.lei-txt p{margin:0 0 .5rem}.lei-txt p:last-child{margin:0}
+.lei-txt mark{background:rgba(244,183,10,.55);color:inherit;border-radius:3px;padding:0 .12em}
+.exp-txt{font-size:.9rem;line-height:1.5;color:#1b243b;margin:0}
+.exp-txt b{color:#0e2a55}
+.macete{background:#0e2a55;color:#fff;border-radius:12px;padding:.7rem .85rem;font-size:.84rem;line-height:1.4}
+.macete b{display:block;color:var(--amarelo-2);text-transform:uppercase;letter-spacing:.07em;font-size:.64rem;margin-bottom:.25rem}
+.peg-lista{list-style:none;margin:0;padding:0;display:grid;gap:8px}
+.peg-lista li{display:flex;gap:.6rem;align-items:flex-start;background:#fff;border:1.5px solid #f0d4d1;border-radius:12px;padding:.6rem .7rem;font-size:.86rem;line-height:1.35;color:#3a2220;font-weight:600}
+.peg-lista li::before{content:"!";flex:none;display:grid;place-items:center;width:20px;height:20px;border-radius:50%;background:var(--errado);color:#fff;font-weight:800;font-size:.75rem;margin-top:.05rem}
+.pn .enun mark{background:rgba(244,183,10,.55);color:inherit;border-radius:3px;padding:0 .12em}
+.pn .explica{margin:0}
+.prox{align-self:flex-end;margin-top:auto;background:var(--azul);color:#fff;border:0;border-radius:999px;padding:.55rem 1rem;font:inherit;font-weight:800;font-size:.84rem;cursor:pointer}
+.prox:hover{background:var(--azul-2)}
+.nota-demo{font-size:.82rem;line-height:1.45;color:#9fb0d4;text-align:center;margin:1.1rem auto 0;max-width:26rem}
+@media(min-width:900px){
+  .metodo-grade{grid-template-columns:1fr 360px;gap:4rem;align-items:center}
+  .etapas{grid-template-columns:1fr;gap:.8rem}
+  .etapa{flex-direction:row;align-items:flex-start;text-align:left;gap:1rem;padding:1.1rem 1.2rem}
+  .etapa .n{width:44px;height:44px;font-size:1.4rem;border-radius:12px}
+  .etapa strong{font-size:1.15rem;font-family:var(--serif);letter-spacing:-.01em}
+  .etapa .curto{display:none}.etapa .longo{display:inline}
+  .etapa .desc{display:block;font-size:.95rem;line-height:1.4;font-weight:500;color:#b9c7e6;margin-top:.2rem}
+  .etapa[aria-selected="true"] .desc{color:#dbe5ff}
+}
+
+/* o que leva */
+.leva{background:var(--papel)}
+
+/* transparência */
+/* treino do TAF */
+.taf{background:radial-gradient(110% 80% at 88% 0%,#14357a 0%,var(--azul) 50%,var(--asfalto) 100%);color:#fff;position:relative;overflow:hidden}
+.taf h2{color:#fff;font-size:clamp(1.9rem,4.8vw,3.1rem);max-width:22ch}
+.taf h2 em{color:var(--amarelo-2)}
+.taf .rotulo{color:var(--amarelo-2)}
+.taf .lead{color:#b9c7e6}
+.taf .foto figcaption strong{color:#fff}
+.taf .foto figcaption span{color:#b9c7e6}
+.taf-divisao{display:grid;gap:1rem;margin-top:2.6rem}
+.taf-col{border-radius:var(--raio);padding:1.5rem 1.5rem 1.3rem}
+.taf-col h3{font-size:1.35rem;margin:0 0 .7rem}
+.taf-col ul{margin:0;padding-left:1.15rem}
+.taf-col li{margin-bottom:.4rem}
+.taf-col.gratis{background:rgba(255,255,255,.07);box-shadow:inset 0 0 0 1px rgba(255,255,255,.16)}
+.taf-col.gratis li{color:#d8e1f6}
+.taf-col.assina{background:var(--amarelo);color:#1a1300}
+.taf-col.assina h3{color:#1a1300}
+@media(min-width:760px){.taf-divisao{grid-template-columns:1fr 1fr}}
+.taf .acoes{margin-top:1.8rem}
+.taf-aviso{margin:1.6rem 0 0;max-width:64ch;color:#9fb0d4;font-size:.9rem}
+.transp{background:#fff}
+.barra{background:#eef1f7;border-radius:999px;height:20px;overflow:hidden;display:flex;margin:1.4rem 0 .7rem;box-shadow:inset 0 1px 3px rgba(0,0,0,.12)}
+.barra i{display:block;height:100%;background:linear-gradient(90deg,var(--azul-2),var(--azul));transform:scaleX(0);transform-origin:left;transition:transform 1.4s cubic-bezier(.2,.8,.2,1)}
+.barra i.on{transform:scaleX(1)}
+.barra i+i{background:var(--amarelo)}
+.legenda{display:flex;flex-wrap:wrap;gap:.4rem 1.4rem;font-size:.92rem;font-weight:600}
+.legenda span::before{content:"";display:inline-block;width:12px;height:12px;border-radius:4px;margin-right:.45rem;vertical-align:-1px;background:var(--azul-2)}
+.legenda span+span::before{background:var(--amarelo)}
+
+/* planos */
+.planos{background:radial-gradient(100% 80% at 50% 0%,#14357a,var(--azul) 55%,var(--asfalto));color:#fff;position:relative;overflow:hidden}
+.planos h2{color:#fff}.planos h2 em{color:var(--amarelo-2)}
+.planos .rotulo{color:var(--amarelo-2)}
+.planos .lead{color:#b9c7e6}
+.cards{display:grid;gap:1.4rem;margin-top:3.2rem;align-items:stretch}
+.plano{position:relative;display:flex;flex-direction:column;background:rgba(255,255,255,.07);border-radius:24px;padding:2rem 1.7rem;box-shadow:inset 0 0 0 1px rgba(255,255,255,.14);backdrop-filter:blur(4px)}
+.plano h3{font-size:1.3rem;font-family:var(--sans);font-weight:800;letter-spacing:0;color:#dbe5ff}
+.preco{display:flex;align-items:baseline;gap:.4rem;margin:.9rem 0 .2rem}
+.preco small{font-size:1.1rem;font-weight:700;color:#b9c7e6}
+.preco strong{font-family:var(--serif);font-size:3.6rem;font-weight:800;letter-spacing:-.04em;line-height:1}
+.por-mes{color:#b9c7e6;font-weight:600;margin-bottom:1.4rem;font-size:.95rem}
+.plano ul{list-style:none;padding:0;margin:0 0 1.8rem;display:grid;gap:.6rem;font-size:.97rem;color:#d7e0f6}
+.plano li::before{content:"✓";color:var(--amarelo);font-weight:800;margin-right:.6rem}
+.plano .btn{margin-top:auto;width:100%}
+.plano.top{background:linear-gradient(180deg,#fff,#fff8e0);color:var(--tinta);box-shadow:0 30px 60px -20px rgba(244,183,10,.5),0 0 0 3px var(--amarelo)}
+.plano.top h3{color:var(--azul)}
+.plano.top .preco small,.plano.top .por-mes{color:#5b5230}
+.plano.top ul{color:#2b2f40}
+.fita{position:absolute;top:-15px;left:50%;transform:translateX(-50%);background:var(--azul);color:var(--amarelo-2);font-weight:800;font-size:.78rem;letter-spacing:.1em;text-transform:uppercase;padding:.5rem 1.1rem;border-radius:999px;white-space:nowrap;box-shadow:0 8px 20px -6px rgba(0,0,0,.5)}
+.selo-garantia{display:flex;gap:1.1rem;align-items:center;max-width:46rem;margin:2.6rem auto 0;background:rgba(255,255,255,.07);box-shadow:inset 0 0 0 1px rgba(255,255,255,.14);border-radius:20px;padding:1.2rem 1.4rem}
+.selo-garantia .sel{flex:none;width:66px;height:66px;border-radius:50%;background:var(--amarelo);color:#1a1300;display:grid;place-items:center;text-align:center;font-weight:800;line-height:1;font-family:var(--serif);box-shadow:0 0 0 5px rgba(244,183,10,.25)}
+.selo-garantia .sel b{font-size:1.9rem;display:block}.selo-garantia .sel small{font-size:.62rem;font-family:var(--sans);letter-spacing:.08em}
+.selo-garantia p{margin:0;color:#d3def5}
+.selo-garantia strong{color:#fff}
+.como-pagar{max-width:46rem;margin:1.8rem auto 0;text-align:center;color:#d3def5;font-size:.98rem;line-height:1.55}
+.como-pagar strong{color:#fff}
+.pag{text-align:center;color:#9fb0d4;font-size:.88rem;margin-top:1.4rem}
+.preco-parcela strong{font-size:3.6rem}
+.preco-vista strong{font-size:4.4rem}
+.planos .preco.preco-vista strong{font-size:3.9rem}
+.ou-parcela{margin:-.8rem 0 1.2rem;font-size:.85rem;font-weight:500;color:#5b5230;opacity:.85}
+.nota-parcela{margin:.9rem 0 0;font-size:.8rem;line-height:1.4;color:#5b5230;text-align:center}
+@media(min-width:900px){.cards{grid-template-columns:repeat(2,1fr);gap:1.6rem;max-width:46rem;margin-inline:auto}.plano.top{transform:translateY(-14px);padding-block:2.4rem}}
+
+/* faq */
+.faq{background:var(--papel)}
+.faq .wrap{max-width:820px}
+.perguntas{margin-top:2.4rem;display:grid;gap:.8rem}
+details{background:#fff;border-radius:16px;box-shadow:0 1px 0 rgba(13,26,51,.06),0 14px 28px -24px rgba(13,26,51,.4);overflow:hidden}
+summary{list-style:none;cursor:pointer;padding:1.15rem 1.3rem;font-weight:700;font-size:1.05rem;display:flex;justify-content:space-between;align-items:center;gap:1rem}
+summary::-webkit-details-marker{display:none}
+/* seta dos recolhíveis (perguntas e módulos): círculo claro com seta azul-marinho; aberto = amarelo e seta para cima */
+summary::after{content:"";display:block;flex:none;width:34px;height:34px;border-radius:50%;background:#eef1f8 url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%230a1f44' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='m6 9 6 6 6-6'/%3E%3C/svg%3E") center/16px 16px no-repeat;box-shadow:inset 0 0 0 1.5px rgba(10,31,68,.18);transition:transform .25s,background-color .2s}
+details[open] summary::after{transform:rotate(180deg);background-color:var(--amarelo);box-shadow:none}
+details p{padding:0 1.3rem 1.2rem;margin:0;color:#44506b}
+details[open]{box-shadow:0 0 0 2px var(--amarelo),0 14px 28px -24px rgba(13,26,51,.4)}
+
+/* chamada final */
+.final{background:var(--amarelo);text-align:center;position:relative;overflow:hidden}
+.final :focus-visible{outline-color:#0d1a33}
+.final::before,.final::after{content:"";position:absolute;left:0;right:0;height:14px;background:repeating-linear-gradient(90deg,var(--azul) 0 38px,transparent 38px 76px);opacity:.9}
+.final::before{top:26px}.final::after{bottom:26px}
+.final h2{color:#1a1300;max-width:18ch;margin-inline:auto}
+.final h2 em{color:var(--azul)}
+.final p{color:#3b3000;font-size:1.12rem;max-width:34rem;margin:0 auto 2rem}
+.final .acoes{justify-content:center;margin:0}
+
+/* rodapé */
+footer{background:var(--asfalto);color:#9fb0d4;padding:3rem 0 7.5rem;font-size:.9rem}
+footer .wrap{display:grid;gap:1.4rem}
+footer nav{display:flex;flex-wrap:wrap;gap:.4rem 1.4rem}
+footer a{color:#cfd8ee;text-underline-offset:3px}
+footer a:hover{color:var(--amarelo-2)}
+.aviso{border-top:1px solid rgba(255,255,255,.12);padding-top:1.2rem;font-size:.82rem;line-height:1.55;max-width:60rem}
+
+/* barra fixa no celular */
+.barra-fixa{position:fixed;left:0;right:0;bottom:0;z-index:20;padding:10px 14px calc(env(safe-area-inset-bottom) + 10px);background:rgba(7,19,41,.92);backdrop-filter:blur(10px);box-shadow:0 -1px 0 rgba(255,255,255,.12);display:flex;gap:10px;transform:translateY(110%);transition:transform .35s}
+.barra-fixa.on{transform:none}
+.barra-fixa .btn{flex:1;min-height:50px;padding:.6rem 1rem;font-size:.98rem}
+@media(min-width:900px){.barra-fixa{display:none}footer{padding-bottom:3rem}}
+
+/* revelar ao rolar */
+.js .rv{opacity:0;transform:translateY(26px);transition:opacity .8s cubic-bezier(.2,.7,.2,1),transform .8s cubic-bezier(.2,.7,.2,1);transition-delay:var(--d,0s)}
+.js .rv.on{opacity:1;transform:none}
+.entra{animation:entra .9s cubic-bezier(.2,.7,.2,1) both;animation-delay:var(--d,0s)}
+@keyframes entra{from{opacity:0;transform:translateY(22px)}}
+
+@media (prefers-reduced-motion:reduce){
+  *,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+  .js .rv{opacity:1;transform:none}
+}
+
+/* player do podcast no herói */
+.pod{position:relative;display:flex;align-items:center;gap:1.05rem;max-width:34rem;margin:0 0 .8rem;padding:.95rem 1.15rem .95rem 1.05rem;border-radius:24px;background:radial-gradient(90% 140% at 0% 50%,rgba(244,183,10,.26),transparent 60%),linear-gradient(160deg,rgba(255,255,255,.11),rgba(255,255,255,.03));box-shadow:inset 0 0 0 1px rgba(255,212,92,.55),0 22px 40px -26px rgba(0,0,0,.75);overflow:hidden}
+.pod::before{content:"";position:absolute;top:0;left:14%;right:14%;height:1.5px;background:linear-gradient(90deg,transparent,rgba(255,212,92,.95),transparent)}
+.pod-play{flex:none;display:grid;place-items:center;width:62px;height:62px;padding:0;border-radius:50%;border:0;cursor:pointer;background:linear-gradient(180deg,#ffdf76 0%,#f4b70a 55%,#d99f00 100%);color:#13233f;box-shadow:0 0 0 6px rgba(244,183,10,.18),0 12px 24px -10px rgba(244,183,10,.8),inset 0 1px 0 rgba(255,255,255,.65);transition:transform .15s ease,box-shadow .15s}
+.pod-play:hover{transform:scale(1.05);box-shadow:0 0 0 8px rgba(244,183,10,.22),0 14px 26px -10px rgba(244,183,10,.85),inset 0 1px 0 rgba(255,255,255,.65)}
+.pod-play svg{display:block;width:30px;height:30px}
+.pod-play .i-pausa{display:none}.pod-play.tocando .i-play{display:none}.pod-play.tocando .i-pausa{display:block}
+.pod-txt{min-width:0;flex:1}
+.pod-rot{display:block;font-size:.72rem;font-weight:800;letter-spacing:.13em;text-transform:uppercase;color:var(--amarelo-2)}
+.pod strong{display:block;margin:.2rem 0 .5rem;font-family:var(--serif);font-weight:800;font-size:1.25rem;line-height:1.12;letter-spacing:-.01em;color:#fff}
+.pod-prog{display:flex;align-items:center;gap:.65rem}
+.pod-barra{flex:1;height:5px;border-radius:99px;background:rgba(255,255,255,.18);overflow:hidden}
+.pod-barra i{display:block;height:100%;width:0;border-radius:99px;background:linear-gradient(90deg,var(--amarelo-2),var(--amarelo))}
+.pod-tempo{font-size:.8rem;font-weight:600;color:#e3ebfb;font-variant-numeric:tabular-nums;white-space:nowrap}
+@media(min-width:560px){.pod{padding:.95rem 1.4rem .95rem .95rem}.pod strong{font-size:1.4rem}}
+
+/* computador: título um pouco menor para o player do podcast aparecer na primeira tela */
+@media(min-width:900px){.heroi{padding-top:118px}.heroi h1{font-size:clamp(3rem,5.6vw,4.2rem)}}
+
+/* teste "Você passaria?" dentro do celular do herói (visual do app) */
+.aparelho{scroll-margin-top:84px}
+.teste-cab{margin:0 0 1.1rem;text-align:center}
+.teste-cab strong{display:block;font-family:var(--serif);font-weight:800;font-size:1.45rem;line-height:1.15;letter-spacing:-.01em;color:#fff}
+.teste-cab span{display:block;margin-top:.35rem;font-size:.9rem;font-weight:600;color:var(--amarelo-2)}
+@media(min-width:900px){.teste-cab strong{font-size:1.6rem}}
+.aparelho-nota{margin:1rem 0 0;font-size:.8rem;line-height:1.45;text-align:center;color:#c5d1ee}
+.q-barra{height:6px;border-radius:6px;background:#e4e9f2;overflow:hidden}
+.q-barra i{display:block;height:100%;border-radius:6px;background:#284f93;transition:width .35s ease}
+#demo .enun{outline:0}
+#demo .q-branco{align-self:center;min-height:40px;border:0;background:none;font:inherit;font-weight:700;font-size:.8rem;color:#56627c;text-decoration:underline;text-underline-offset:3px;cursor:pointer}
+#demo .q-branco:disabled{display:none}
+#demo .op.escolhida{box-shadow:0 0 0 2px rgba(10,31,68,.25)}
+#demo .q-prox,#demo .q-btn{display:flex;align-items:center;justify-content:center;gap:.4rem;min-height:46px;padding:.6rem 1rem;border-radius:999px;border:0;font:inherit;font-weight:800;font-size:.92rem;text-decoration:none;cursor:pointer;box-shadow:inset 0 -3px 0 rgba(0,0,0,.16)}
+#demo .q-prox,#demo .q-btn.escuro{background:#0e2a55;color:#fff}
+#demo .q-btn.amarelo{background:#e8b22a;color:#1a1300}
+#demo .q-res{display:flex;flex-direction:column;gap:.55rem;text-align:center}
+#demo .q-nota{font-family:var(--serif);font-weight:800;font-size:3.4rem;line-height:1;color:#0e2a55}
+#demo .q-nota small{font-size:.38em;font-weight:700;color:#56627c}
+#demo .q-conta{margin:0;font-size:.82rem;color:#56627c}
+#demo .q-msg{margin:.2rem 0 .3rem;font-size:.9rem;line-height:1.45;color:#131b2d}
+#demo .q-nota:focus{outline:0}
+#demo .q-nota{scroll-margin-top:140px}
+#demo .q-form{display:flex;flex-direction:column;gap:.55rem;margin:0}
+#demo .q-form input[type=email],#demo .q-form input[type=tel]{box-sizing:border-box;width:100%;min-height:46px;padding:.6rem .8rem;border:1.5px solid #9fb0d0;border-radius:12px;font:inherit;font-size:1rem;background:#fff;color:#131b2d}
+#demo .q-form .q-btn{width:100%}
+#demo .q-form .q-btn:disabled{opacity:.7;cursor:default}
+#demo .q-aceite{display:flex;gap:.55rem;align-items:flex-start;text-align:left;font-size:.76rem;line-height:1.35;color:#46536d;cursor:pointer}
+#demo .q-aceite input{width:20px;height:20px;flex:none;margin:0;accent-color:#0e2a55}
+#demo .q-erro{margin:0;font-size:.82rem;font-weight:700;color:#b0332b}
+#demo .q-priv{margin:0;font-size:.72rem;color:#56627c}
+#demo .q-priv a{color:inherit}
+#demo .q-links{display:flex;flex-wrap:wrap;justify-content:center;column-gap:1rem;margin:0}
+#demo .q-links a,#demo .q-links button{display:inline-flex;align-items:center;min-height:40px;padding:0;border:0;background:none;font:inherit;font-weight:700;font-size:.8rem;color:#284f93;text-decoration:underline;text-underline-offset:3px;cursor:pointer}
+#teste.no-resultado .cel{transform:none}
+#demo.respondida .alvo{background:rgba(244,183,10,.6);border-radius:4px;padding:0 .15em}
+
+/* ---------- página enxuta ---------- */
+section:not(.taf):not(.dentro) h2{text-wrap:balance}
+.heroi .acoes{margin-bottom:.9rem}
+.heroi .garantias{margin-bottom:1.5rem}
+.taf-chip{display:flex;align-items:center;gap:.8rem;max-width:34rem;padding:.6rem .9rem .6rem .6rem;border-radius:16px;text-decoration:none;color:#fff;background:rgba(255,255,255,.08);box-shadow:inset 0 0 0 1.5px rgba(244,183,10,.55)}
+.taf-chip .ic{flex:none;width:40px;height:40px;border-radius:12px;background:var(--amarelo);color:#1a1300;display:grid;place-items:center}
+.taf-chip .ic svg{width:24px;height:24px}
+.taf-chip strong{display:block;font-weight:800;font-size:1rem}
+.taf-chip small{display:block;color:#c5d1ee;font-size:.84rem;font-weight:600}
+.taf-chip .seta{margin-left:auto;color:var(--amarelo-2);font-weight:800}
+.numeros .num:last-child{grid-column:auto}
+@media(min-width:760px){.numeros .wrap{grid-template-columns:repeat(4,1fr)}}
+.problema .lead{margin-bottom:1.4rem}
+.dores{display:grid;grid-template-columns:1fr 1fr;gap:.7rem;list-style:none;padding:0;margin:0}
+.dores li{display:flex;flex-direction:column;gap:.55rem;background:#fff;border-radius:16px;padding:.95rem;box-shadow:0 1px 0 rgba(13,26,51,.06),0 14px 30px -22px rgba(13,26,51,.35)}
+.dores .ic{width:32px;height:32px;border-radius:10px;background:#fdecea;color:var(--errado);display:grid;place-items:center;font-weight:800}
+.dores strong{font-size:.98rem;line-height:1.3}
+.saida{margin:1.3rem 0 0;font-size:1.15rem;text-align:center;color:var(--tinta)}
+@media(min-width:860px){.dores{grid-template-columns:repeat(4,1fr)}}
+.meio-cta{display:flex;justify-content:center;margin-top:2rem}
+/* ferramentas, na mesma ordem da tela inicial do app */
+.kit{background:#fff}
+.kit h2 em{display:block;padding-left:0}
+.grifo{display:inline-block;padding:0 .18em;margin-left:-.08em;background:linear-gradient(transparent 56%,var(--amarelo) 56%,var(--amarelo) 91%,transparent 91%)}
+.passos{list-style:none;padding:0;margin:2.4rem 0 0;display:grid;gap:1rem}
+.passo{background:var(--papel);border-radius:22px;padding:1.1rem}
+.passo h3{display:grid;grid-template-columns:auto 1fr;column-gap:.8rem;align-items:center;margin:0 0 .9rem;font-size:1.65rem}
+.passo h3 b{grid-row:span 2;display:grid;place-items:center;width:46px;height:46px;border-radius:50%;background:var(--azul);color:var(--amarelo);font-family:var(--sans);font-size:1.2rem;font-weight:800;letter-spacing:0}
+.passo h3 small{font-family:var(--sans);font-size:.9rem;font-weight:600;letter-spacing:0;color:var(--suave);line-height:1.35;margin-top:.15rem}
+.passo ul,.extras{list-style:none;padding:0;margin:0;display:grid;gap:.6rem}
+.passo li,.extras li{display:flex;gap:.85rem;align-items:flex-start;background:#fff;border-radius:16px;padding:.85rem 1rem;box-shadow:0 1px 0 rgba(13,26,51,.06),0 14px 28px -22px rgba(13,26,51,.4)}
+.kit .ico{flex:none;width:40px;height:40px;border-radius:12px;background:var(--azul);color:var(--amarelo-2);display:grid;place-items:center}
+.kit .ico svg{width:22px;height:22px}
+.passo h4{margin:0 0 .15rem;font-size:1.02rem;font-weight:800;line-height:1.25}
+.passo p,.extras p{margin:0;color:var(--suave);font-size:.92rem;line-height:1.4}
+.extras{margin-top:1rem}
+.extras li{background:var(--azul);color:#fff}
+.extras .ico{background:var(--amarelo);color:#1a1300}
+.extras h3{font-family:var(--sans);font-size:1.02rem;font-weight:800;letter-spacing:0;margin:0 0 .15rem;line-height:1.25}
+.extras p{color:#c5d1ee}
+.extras a{color:var(--amarelo-2);font-weight:800}
+.pc{margin:2.6rem auto 0;max-width:960px}
+.pc-janela{background:#0b1226;border-radius:16px;padding:0 6px 6px;box-shadow:0 36px 70px -34px rgba(7,19,41,.7),0 0 0 1px #000}
+.pc-barra{display:flex;align-items:center;gap:6px;padding:9px 8px}
+.pc-barra i{width:9px;height:9px;border-radius:50%;background:#44527c}
+.pc-barra span{margin-left:.8rem;font-size:.72rem;font-weight:600;color:#9fb0d8}
+.pc img{width:100%;height:auto;border-radius:0 0 11px 11px;background:#e9edf6}
+.pc figcaption{margin-top:.9rem;text-align:center;color:var(--suave);font-weight:600;font-size:.95rem}
+@media(min-width:640px){.passo ul{grid-template-columns:repeat(auto-fit,minmax(230px,1fr))}.extras{grid-template-columns:1fr 1fr}}
+@media(min-width:960px){.passo{display:grid;grid-template-columns:210px 1fr;gap:1.2rem;align-items:center;padding:1.2rem}.passo h3{margin:0}.passo ul{grid-template-columns:none;grid-auto-flow:column;grid-auto-columns:minmax(0,1fr)}.passo li{flex-direction:column;gap:.65rem}.passo:first-child li{flex-direction:row;align-items:center}}
+.leva .aulas-lista{margin-top:0}
+.leva .aulas-lista h3{font-size:clamp(2rem,5.2vw,3.5rem);font-weight:800;margin-bottom:1rem}
+.taf .galeria{margin-top:0}
+.foto-demo .td-fone{display:flex;flex-direction:column;aspect-ratio:780/1688;border-radius:27px;overflow:hidden;background:#f5f6f9;color:var(--tinta)}
+.foto-demo .tela-topo{padding:14px 14px 8px;font-size:.95rem}
+.foto-demo .tela-topo img{width:18px;height:18px;border-radius:0;background:none}
+.foto-demo .td-anim img{border-radius:0;background:transparent}
+.foto-demo .td-anim img.fim{background:#d9eefb}
+.td-corpo{flex:1;display:flex;flex-direction:column;gap:.5rem;padding:.65rem .6rem;min-height:0}
+.td-topo{display:flex;justify-content:space-between;align-items:center;gap:.5rem}
+.td-topo strong{font-family:var(--serif);font-size:1.05rem}
+.td-pausa{font:inherit;font-size:.72rem;font-weight:700;min-height:32px;padding:0 .65rem;border-radius:999px;border:1px solid rgba(13,26,51,.25);background:#fff;color:var(--tinta);cursor:pointer}
+.td-pausa[hidden]{visibility:hidden;display:block}
+.td-chips{display:flex;gap:.3rem}
+.td-chips button{flex:1 1 auto;font:inherit;font-size:.72rem;font-weight:800;min-height:36px;padding:0 .4rem;border-radius:999px;border:2px solid var(--azul);background:#fff;color:var(--azul);cursor:pointer}
+.td-chips button[aria-pressed="true"]{background:var(--amarelo);border-color:var(--amarelo);color:#1a1300}
+.td-anim{position:relative;flex:none;aspect-ratio:1;border-radius:14px;overflow:hidden;background:#d9eefb}
+.td-anim img{position:absolute;inset:0;width:100%;height:100%;object-fit:contain}
+.td-anim .fim{background:#d9eefb;animation:td-alterna 2.8s ease-in-out infinite}
+.td-fone.parado .fim{animation-play-state:paused}
+@keyframes td-alterna{0%,36%{opacity:0}50%,86%{opacity:1}100%{opacity:0}}
+.td-leg{margin:0;font-size:.8rem;font-weight:600;line-height:1.4}
+@media(prefers-reduced-motion:reduce){.td-anim .fim{display:none}.td-pausa{display:none}}
+@media(min-width:1100px){.taf .galeria:not(.auto) .foto:nth-child(n){transform:none}.taf .galeria{display:flex;flex-wrap:nowrap;justify-content:center;gap:1.1rem;overflow:visible;width:min(1180px,100% - 2*var(--pad));margin-inline:auto;padding-inline:0}.taf .galeria .foto{flex:1 1 0;min-width:0;transform:none}.foto-demo .tela-topo{padding:10px 10px 6px;font-size:.82rem}.td-corpo{gap:.35rem;padding:.45rem}.td-topo strong{font-size:.9rem}.td-chips button{font-size:.62rem;min-height:30px;padding:0 .2rem;border-width:1.5px}.td-leg{font-size:.68rem;line-height:1.3}}
+.taf-col p{margin:0}
+.taf-aviso{margin:1.2rem auto 0;text-align:center}
+.taf-col.gratis p{color:#d8e1f6}
+.taf-col h3{margin-bottom:.35rem}
+.confianca{list-style:none;padding:0;margin:2rem 0 0;display:grid;gap:.7rem}
+.confianca li{position:relative;background:var(--papel);border-radius:16px;padding:.9rem 1rem .9rem 3rem}
+.confianca li::before{content:"✓";position:absolute;left:.9rem;top:.9rem;width:24px;height:24px;border-radius:50%;background:var(--amarelo);color:#1a1300;display:grid;place-items:center;font-weight:800;font-size:.85rem}
+.confianca strong{display:block;font-size:1.02rem;line-height:1.3}
+.confianca span{display:block;color:#3a4562;font-size:.92rem;line-height:1.45}
+@media(min-width:760px){.confianca{grid-template-columns:1fr 1fr}}
+.origem{margin-top:1.6rem}
+.origem p{margin:0}
+.todos{list-style:none;padding:0;margin:1.6rem auto 0;display:grid;gap:.45rem;max-width:52rem;color:#d7e0f6;font-weight:600;font-size:.98rem}
+.todos li::before{content:"✓";color:var(--amarelo);font-weight:800;margin-right:.6rem}
+@media(min-width:700px){.todos{grid-template-columns:1fr 1fr;gap:.5rem 2rem}}
+.planos .cards{margin-top:2.2rem}
+.planos .plano{padding:1.5rem 1.4rem}
+.planos .preco{margin:.4rem 0 .1rem}
+.planos .preco strong{font-size:3.1rem}
+.planos .preco .mes{font-size:.95rem}
+.planos .por-mes{margin-bottom:1rem}
+.planos .como-pagar{margin-top:1.4rem;font-size:.92rem}
+.planos .como-pagar a,.planos .pag a{color:var(--amarelo-2)}
+.cards.cards-unico{max-width:26rem;margin-inline:auto;grid-template-columns:1fr}@media(min-width:900px){.cards.cards-unico{grid-template-columns:1fr;max-width:26rem}.cards-unico .plano.top{transform:none}}
+@media(max-width:899px){.planos .plano.top{order:-1}.planos .cards .plano:first-child{order:1}}
+@media(min-width:900px){.planos .cards{margin-top:2.6rem}.planos .plano .btn{margin-top:auto}}
+.btn-contorno{border:2px solid var(--azul);color:var(--azul);background:transparent}
+.final .acoes .btn-contorno{order:2}
+
+/* ---------- primeira tela no celular: tudo até o TAF aparece sem rolar (letras no mesmo tamanho) ---------- */
+@media(max-width:899px){
+  .topo{padding-top:calc(env(safe-area-inset-top) + 10px)}
+  .heroi{padding-top:calc(env(safe-area-inset-top) + 66px)}
+  .heroi .wrap{gap:1.8rem}
+  .heroi .etiqueta{margin-bottom:.6rem}
+  .heroi h1{margin-bottom:.6rem}
+  .heroi .sub{margin-bottom:.8rem}
+  .heroi .acoes{margin-bottom:.55rem}
+  .heroi .acoes{display:grid;gap:.5rem}
+  .heroi .acoes .btn-fantasma{display:flex;justify-content:center}
+  .heroi .garantias{gap:.2rem 1.1rem;margin-bottom:.7rem}
+  .heroi .garantias li:nth-child(3){display:none}
+  .heroi .pod{margin-bottom:.55rem;padding:.6rem .9rem .6rem .75rem;gap:.85rem;border-radius:20px}
+  .heroi .pod-play{width:54px;height:54px}
+  .heroi .pod strong{margin:.05rem 0 .2rem}
+  .heroi .taf-chip{padding:.45rem .8rem .45rem .5rem}
+}
+/* só no celular: botão principal e a linha de garantias no centro */
+@media(max-width:599px){
+  .heroi .acoes,.heroi .garantias{justify-content:center}
+}
+/* celular: a estrada começa logo depois do aviso do teste */
+@media(max-width:899px){
+  .heroi .estrada{height:104px;margin-top:.5rem}
+}
+/* celular com pouca altura visível (barras do navegador): sai a etiqueta, que repete o título */
+@media(max-width:899px) and (max-height:740px){
+  .heroi .etiqueta{display:none}
+}
+@media(max-width:899px) and (max-height:640px){
+  .heroi .garantias{display:none}
+  .heroi .sub{margin-bottom:.6rem}
+}
+
+/* ---------- herói: o teste de 2 min é a ação principal ---------- */
+.btn-teste{flex-direction:column;gap:.15rem;min-height:68px;padding:.75rem 1.9rem;font-size:1.2rem;text-align:center;animation:pulsa-btn 2.6s ease-in-out 1.2s 3}
+.btn-teste .btn-teste-tx{display:inline-flex;align-items:center;gap:.5rem}
+.btn-teste small{font-size:.82rem;font-weight:700;color:#4a3a05;letter-spacing:0}
+.btn-teste .seta{display:inline-block;animation:desce 1.6s ease-in-out infinite}
+@keyframes desce{50%{transform:translateY(3px)}}
+@keyframes pulsa-btn{50%{box-shadow:0 10px 24px -10px rgba(0,0,0,.45),inset 0 -3px 0 rgba(0,0,0,.14),0 0 0 9px rgba(244,183,10,.22)}}
+.btn:hover .seta.seta{transform:none}
+.link-aula{align-self:center;color:#dbe5ff;font-weight:700;font-size:.98rem;text-decoration:underline;text-underline-offset:4px;text-decoration-color:rgba(255,255,255,.4);padding:.55rem .4rem}
+.link-aula:hover{color:#fff;text-decoration-color:var(--amarelo)}
+@media(prefers-reduced-motion:reduce){.btn-teste,.btn-teste .seta{animation:none}}
+/* celular: primeira tela só com título, botão do teste e o teste logo abaixo; podcast e TAF descem para depois do teste */
+@media(max-width:899px){
+  .heroi .wrap>div:first-child{display:contents}
+  .heroi .wrap{gap:0;align-items:stretch}
+  .heroi .etiqueta{order:1;justify-self:start}
+  .heroi h1{order:2;font-size:clamp(2rem,9.2vw,2.5rem);margin-bottom:.55rem}
+  .heroi .sub{order:3;font-size:1rem;margin-bottom:.9rem}
+  .heroi .acoes{order:4;display:flex;flex-direction:column;align-items:stretch;gap:.1rem;margin-bottom:.5rem}
+  .heroi .acoes .link-aula{text-align:center}
+  .heroi .garantias{order:5;margin-bottom:1.1rem}
+  .heroi .aparelho{order:6;margin-bottom:1.1rem}
+  .heroi .pod{order:7}
+  .heroi .taf-chip{order:8}
+  .heroi .garantias li:nth-child(n+3){display:none}
+  .heroi .garantias{font-size:.84rem;gap:.15rem .9rem;flex-wrap:nowrap}
+  .topo .btn{padding:.5rem .95rem;font-size:.9rem}
+}
+@media(min-width:900px){.heroi .acoes{align-items:center}}
+/* celular: etiqueta, título e texto no centro, alinhados com o botão e as garantias */
+@media(max-width:899px){
+  .heroi .etiqueta{justify-self:center}
+  .heroi h1,.heroi .sub{text-align:center}
+  .heroi .sub{margin-left:auto;margin-right:auto}
+}
+</style>
+<!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "9a4b0aed359f4ae9978e3245d0729c09"}'></script><!-- End Cloudflare Web Analytics -->
+<script src="/prf/pixel.js" defer></script>
+</head>
+<body>
+
+<header class="topo">
+  <div class="wrap">
+    <a class="logo" href="#topo" aria-label="Prova X">Prova<img src="/icons/emblema.png" alt="" width="28" height="28" /></a>
+    <nav aria-label="Seções">
+      <a href="#ferramentas">Ferramentas</a>
+      <a href="#dentro">O app</a>
+      <a href="#leva">Aulas</a>
+      <a href="#taf">Treino do TAF</a>
+      <a href="#planos">Preço</a>
+      <a href="#faq">Dúvidas</a>
+    </nav>
+    <a class="btn btn-amarelo" href="https://app.provaxai.com.br/#/aula/legislacao-transito/aula-01">Aula 1 grátis</a>
+  </div>
+</header>
+
+<main id="topo">
+
+<!-- HERÓI -->
+<div class="heroi">
+  <div class="wrap">
+    <div>
+      <span class="etiqueta entra"><i></i>Concurso PRF · Legislação de Trânsito</span>
+      <h1 class="entra" style="--d:.08s">Legislação de Trânsito da <span style="white-space:nowrap"><span class="placa">PRF</span>,</span> como ela é <em>cobrada na prova.</em></h1>
+      <p class="sub entra" style="--d:.14s">Aulas <b>artigo por artigo</b> do CTB, <b>mais de 6.000 questões</b> comentadas, podcast e revisão automática. No celular, até sem internet.</p>
+      <div class="acoes entra" style="--d:.18s">
+        <a class="btn btn-amarelo btn-teste" href="#teste"><span class="btn-teste-tx">Fazer o teste de 2 min <span class="seta" aria-hidden="true">↓</span></span><small>Grátis, sem cadastro · 5 questões</small></a>
+        <a class="link-aula" href="https://app.provaxai.com.br/#/aula/legislacao-transito/aula-01">ou comece pela Aula 1 grátis <span aria-hidden="true">→</span></a>
+      </div>
+      <ul class="garantias entra" style="--d:.22s">
+        <li>Sem conta e sem cartão</li>
+        <li>7 dias de garantia</li>
+        <li>Sem mensalidade</li>
+      </ul>
+      <div class="pod entra" style="--d:.2s">
+        <button class="pod-play" type="button" aria-pressed="false" aria-label="Ouvir o episódio grátis da Aula 1">
+          <svg class="i-play" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5.5v13a1 1 0 0 0 1.5.86l10.5-6.5a1 1 0 0 0 0-1.72L9.5 4.64A1 1 0 0 0 8 5.5Z" fill="currentColor"/></svg>
+          <svg class="i-pausa" viewBox="0 0 24 24" aria-hidden="true"><rect x="6" y="5" width="4.2" height="14" rx="1.2" fill="currentColor"/><rect x="13.8" y="5" width="4.2" height="14" rx="1.2" fill="currentColor"/></svg>
+        </button>
+        <div class="pod-txt">
+          <span class="pod-rot">Podcast · 66 episódios</span>
+          <strong>Ouça a Aula 1 agora, grátis</strong>
+          <span class="pod-prog"><span class="pod-barra" aria-hidden="true"><i></i></span><span class="pod-tempo" role="status">0:00 / 6:22</span></span>
+        </div>
+        <audio id="pod-audio" preload="none" src="/podcast/legislacao-transito/aula-01.mp3"></audio>
+      </div>
+      <a class="taf-chip entra" style="--d:.3s" href="#taf"><span class="ic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 7v10M3 9v6M18 7v10M21 9v6M6 12h12"/></svg></span><span><strong>Treino do TAF incluso</strong><small>Nota, plano, cronômetros e como fazer</small></span><span class="seta" aria-hidden="true">↓</span></a>
+    </div>
+
+    <div class="aparelho entra" style="--d:.2s" id="teste">
+      <div class="teste-cab">
+        <strong>Você passaria na parte de trânsito?</strong>
+        <span>Faça o teste de 2 minutos, sem cadastro. <span aria-hidden="true">↓</span></span>
+      </div>
+      <div class="cel">
+        <div class="tela">
+          <div class="tela-topo">Prova<img src="/icons/emblema.png" alt="" /></div>
+          <div class="tela-corpo" id="demo">
+            <noscript><p class="enun">Este teste precisa de JavaScript. Você também pode <a href="https://app.provaxai.com.br/#/aula/legislacao-transito/aula-01">experimentar a Aula 1 grátis</a>.</p></noscript>
+          </div>
+        </div>
+      </div>
+      <p class="aparelho-nota">Teste de 5 itens da Aula 1, sem cadastro. Na regra da banca, um item errado anula um certo. Não prevê aprovação.</p>
+    </div>
+  </div>
+  <div class="estrada" aria-hidden="true"><div class="pista"><div class="faixa"></div></div></div>
+</div>
+
+<!-- NÚMEROS -->
+<div class="numeros">
+  <div class="wrap">
+    <div class="num"><strong data-n="50" data-suf="+">50+</strong><span>aulas em trilha de estudo</span></div>
+    <div class="num"><strong data-n="6000" data-suf="+">6.000+</strong><span>questões com gabarito</span></div>
+    <div class="num"><strong data-n="1700" data-suf="+">1.700+</strong><span>flashcards para revisar</span></div>
+    <div class="num"><strong data-n="66">66</strong><span>episódios de podcast</span></div>
+  </div>
+</div>
+
+<!-- PROBLEMA -->
+<section class="problema">
+  <div class="wrap">
+    <p class="rotulo rv">O problema</p>
+    <h2 class="rv" style="--d:.05s">Trânsito parece fácil. <em>Até a prova.</em></h2>
+    <p class="lead rv" style="--d:.1s">É muita lei, muito número e muita pegadinha. Quem só lê e relê esquece.</p>
+    <ul class="dores rv" style="--d:.12s">
+      <li><span class="ic" aria-hidden="true">✕</span><strong>Números e prazos que escapam</strong></li>
+      <li><span class="ic" aria-hidden="true">✕</span><strong>Lei espalhada em vários textos</strong></li>
+      <li><span class="ic" aria-hidden="true">✕</span><strong>Questão sem explicação na hora</strong></li>
+      <li><span class="ic" aria-hidden="true">✕</span><strong>Revisão feita na hora errada</strong></li>
+    </ul>
+    <p class="saida rv" style="--d:.16s">No Prova X, você <b>lê ou ouve a aula</b>, <b>resolve na hora</b> e <b>revisa no dia certo</b>.</p>
+  </div>
+</section>
+
+<!-- FERRAMENTAS -->
+<section class="kit" id="ferramentas">
+  <div class="wrap">
+    <p class="rotulo rv">O que vem no app</p>
+    <h2 class="rv" style="--d:.05s"><span class="grifo">Ferramentas</span> <em>para a prova de trânsito.</em></h2>
+    <p class="lead rv" style="--d:.1s">Na tela inicial do app elas ficam nesta ordem: você ouve, estuda, treina e revisa.</p>
+    <ol class="passos">
+      <li class="passo rv">
+        <h3><b aria-hidden="true">1</b><span>Ouça</span><small>visão geral da aula</small></h3>
+        <ul>
+          <li><span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 14v-2a8 8 0 0 1 16 0v2"/><rect x="3" y="14" width="4.5" height="7" rx="1.6"/><rect x="16.5" y="14" width="4.5" height="7" rx="1.6"/></svg></span><div><h4>Podcast das aulas</h4><p>66 episódios, uma conversa por aula, para o ônibus ou a academia.</p></div></li>
+        </ul>
+      </li>
+      <li class="passo rv">
+        <h3><b aria-hidden="true">2</b><span>Estude</span><small>entenda a lei, um bloco por vez</small></h3>
+        <ul>
+          <li><span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5a2 2 0 0 1 2-2h13v16H6a2 2 0 0 0-2 2z"/><path d="M4 21V5"/><path d="M9 8h6M9 12h6"/></svg></span><div><h4>Mais de 50 aulas em trilha</h4><p>Do básico do CTB às resoluções do CONTRAN.</p></div></li>
+          <li><span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/><circle cx="12" cy="12" r="1.5"/></svg></span><div><h4>Radar da prova</h4><p>O que mais cai e as pegadinhas da banca.</p></div></li>
+          <li><span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg></span><div><h4>Busca na lei</h4><p>Digite “cinto” ou “882” e ache o trecho.</p></div></li>
+        </ul>
+      </li>
+      <li class="passo rv">
+        <h3><b aria-hidden="true">3</b><span>Treine</span><small>tente lembrar, mesmo errando</small></h3>
+        <ul>
+          <li><span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="m8.5 12.5 2.5 2.5 4.5-5"/></svg></span><div><h4>Mais de 6.000 questões</h4><p>Gabarito comentado; quase todas inéditas.</p></div></li>
+          <li><span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="13" r="8"/><path d="M12 9v4l2.5 2M9 2h6"/></svg></span><div><h4>Simulados com cronômetro</h4><p>No ritmo da prova: item errado anula um certo.</p></div></li>
+          <li><span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 9h18M3 14h18M9 4v16"/></svg></span><div><h4>Tabela de infrações</h4><p>235 infrações com busca. A consulta é grátis.</p></div></li>
+        </ul>
+      </li>
+      <li class="passo rv">
+        <h3><b aria-hidden="true">4</b><span>Revise</span><small>volte no dia certo</small></h3>
+        <ul>
+          <li><span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12a9 9 0 0 1 15.5-6.2L21 8"/><path d="M21 3v5h-5"/><path d="M21 12a9 9 0 0 1-15.5 6.2L3 16"/><path d="M3 21v-5h5"/></svg></span><div><h4>Revisão de erros</h4><p>O erro volta em 1, 3, 7, 15, 30, 60 e 120 dias.</p></div></li>
+          <li><span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 10h18"/></svg></span><div><h4>Flashcards</h4><p>Mais de 1.700: números, prazos e o resumo das aulas.</p></div></li>
+          <li><span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 3h12a1 1 0 0 1 1 1v17l-7-4-7 4V4a1 1 0 0 1 1-1z"/></svg></span><div><h4>Meu caderno</h4><p>Guarde questões e escreva suas anotações.</p></div></li>
+          <li><span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4m-7 8 2 2 4-4"/></svg></span><div><h4>Questão do dia</h4><p>3 questões rápidas, uns 2 minutos.</p></div></li>
+        </ul>
+      </li>
+    </ol>
+    <ul class="extras rv">
+      <li><span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 7v10M3 9v6M18 7v10M21 9v6M6 12h12"/></svg></span><div><h3>Prova física: Treino do TAF</h3><p>Nota, plano até a prova e cronômetros. <a href="#taf">Ver o treino</a></p></div></li>
+      <li><span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="7" y="2" width="10" height="20" rx="2.5"/><path d="M11 18h2"/></svg></span><div><h3>Celular, computador e sem internet</h3><p>Instale na tela inicial; com uma conta, o progresso acompanha você.</p></div></li>
+    </ul>
+    <figure class="pc rv">
+      <div class="pc-janela"><div class="pc-barra" aria-hidden="true"><i></i><i></i><i></i><span>app.provaxai.com.br</span></div><img src="/prf/telas/computador-inicio.webp" width="1980" height="1584" loading="lazy" alt="Tela inicial do Prova X no computador: de um lado o que estudar hoje, do outro as ferramentas, na ordem Ouça, Estude, Treine e Revise" /></div>
+      <figcaption>No computador, tudo à vista: o estudo de hoje de um lado e as ferramentas do outro.</figcaption>
+    </figure>
+  </div>
+</section>
+
+<!-- POR DENTRO DE CADA BLOCO -->
+<section class="metodo" id="metodo">
+  <div class="wrap">
+    <p class="rotulo rv">Dentro de cada bloco</p>
+    <h2 class="rv" style="--d:.05s">Não basta decorar a lei. <em>Aprenda como ela cai.</em></h2>
+    <p class="lead rv" style="--d:.1s">Cada bloco da aula passa por quatro etapas. Toque para experimentar com um trecho real da Aula 1.</p>
+
+    <div class="metodo-grade">
+      <ol class="etapas rv" role="tablist" aria-label="As quatro etapas de cada bloco" style="--d:.1s">
+        <li role="presentation"><button class="etapa" type="button" role="tab" id="et1" aria-controls="pn1" aria-selected="true" data-i="0"><span class="n">1</span><span class="tx"><strong><span class="curto">Lei</span><span class="longo">Texto da lei</span></strong><span class="desc">O artigo do CTB, para você estudar direto na fonte, com os números que importam em destaque.</span></span></button></li>
+        <li role="presentation"><button class="etapa" type="button" role="tab" id="et2" aria-controls="pn2" aria-selected="false" tabindex="-1" data-i="1"><span class="n">2</span><span class="tx"><strong><span class="curto">Explicação</span><span class="longo">Explicação simplificada</span></strong><span class="desc">A linguagem jurídica vira explicação direta, com um macete para guardar.</span></span></button></li>
+        <li role="presentation"><button class="etapa" type="button" role="tab" id="et3" aria-controls="pn3" aria-selected="false" tabindex="-1" data-i="2"><span class="n">3</span><span class="tx"><strong><span class="curto">Pegadinhas</span><span class="longo">Pegadinhas da banca</span></strong><span class="desc">Exceções, trocas de palavra e números parecidos que derrubam muito candidato.</span></span></button></li>
+        <li role="presentation"><button class="etapa" type="button" role="tab" id="et4" aria-controls="pn4" aria-selected="false" tabindex="-1" data-i="3"><span class="n">4</span><span class="tx"><strong><span class="curto">Na prova</span><span class="longo">Como cai na prova</span></strong><span class="desc">Uma questão de certo ou errado no estilo Cebraspe, para testar o que você entendeu.</span></span></button></li>
+      </ol>
+
+      <div class="rv" style="--d:.16s">
+        <div class="aparelho">
+          <div class="cel">
+            <div class="tela">
+              <div class="tela-topo">Prova<img src="/icons/emblema.png" alt="" /></div>
+              <div class="tela-corpo">
+
+                <div class="pn on" id="pn1" role="tabpanel" aria-labelledby="et1">
+                  <span class="chip lei">Texto da lei · CTB, art. 61, § 1º, II</span>
+                  <div class="lei-txt">
+                    <p>II - nas vias rurais:</p>
+                    <p>a) nas rodovias de pista dupla:<br>1. <mark>110 km/h</mark> para automóveis, camionetas, caminhonetes e motocicletas;<br>2. <mark>90 km/h</mark> para os demais veículos;</p>
+                    <p>b) nas rodovias de pista simples:<br>1. <mark>100 km/h</mark> para automóveis, camionetas, caminhonetes e motocicletas;<br>2. <mark>90 km/h</mark> para os demais veículos;</p>
+                    <p>c) nas estradas: <mark>60 km/h</mark>.</p>
+                  </div>
+                  <button class="prox" type="button" data-vai="1">Próxima etapa →</button>
+                </div>
+
+                <div class="pn" id="pn2" role="tabpanel" aria-labelledby="et2" hidden>
+                  <span class="chip exp">Explicação · O que isso quer dizer</span>
+                  <p class="exp-txt">Guarde o quadro. Na <b>pista dupla</b>: 110 para automóveis, camionetas, caminhonetes e motocicletas, e 90 para os demais. Na <b>pista simples</b>: 100 para esse mesmo grupo, e 90 para os demais. Nas <b>estradas</b>: 60 para todo mundo.</p>
+                  <p class="exp-txt">Os “demais veículos” são os que não estão no primeiro grupo, como ônibus, micro-ônibus e caminhões.</p>
+                  <div class="macete"><b>Macete</b>Pista DUPLA = 110; SIMPLES = 100; DEMAIS = 90 nos dois; ESTRADA = 60 pra todos.</div>
+                  <button class="prox" type="button" data-vai="2">Próxima etapa →</button>
+                </div>
+
+                <div class="pn" id="pn3" role="tabpanel" aria-labelledby="et3" hidden>
+                  <span class="chip peg">Pegadinhas da banca</span>
+                  <ul class="peg-lista">
+                    <li>Dizer que pista simples também é 110.</li>
+                    <li>Aplicar 110 ou 100 a ônibus e caminhões (são “demais veículos”: 90).</li>
+                    <li>Dar limites diferentes por veículo nas estradas: é 60 km/h para todos.</li>
+                    <li>Esquecer que o limite só vale sem sinalização regulamentadora.</li>
+                  </ul>
+                  <button class="prox" type="button" data-vai="3">Próxima etapa →</button>
+                </div>
+
+                <div class="pn" id="pn4" role="tabpanel" aria-labelledby="et4" hidden>
+                  <span class="chip prova">Certo ou errado · MPU 2015 · Cebraspe</span>
+                  <p class="enun">Considerando a classificação dada pelo CTB às vias abertas à circulação e aos respectivos limites de velocidade, a velocidade máxima em estradas desprovidas de sinalização regulamentadora é de <mark>110 km/h</mark> para automóveis, de <mark>90 km/h</mark> para ônibus e de <mark>80 km/h</mark> para caminhões.</p>
+                  <div class="opcoes ce" role="group" aria-label="Alternativas" id="ops-metodo">
+                    <button class="op" type="button" data-ok="0">Certo</button>
+                    <button class="op" type="button" data-ok="1">Errado</button>
+                  </div>
+                  <p class="explica" id="explica-metodo" role="status" aria-live="polite"></p>
+                  <p class="demo-dica" id="dica-metodo">Toque para responder. É assim dentro do app.</p>
+                </div>
+
+              </div>
+            </div>
+          </div>
+        </div>
+        <p class="nota-demo">Conteúdo real da <b>Aula 1</b> (a que é grátis): bloco “Art. 61: a velocidade nas rodovias e estradas”. A moldura é uma recriação da tela para esta página.</p>
+      </div>
+    </div>
+
+    <div class="meio-cta rv">
+      <a class="btn btn-amarelo" href="https://app.provaxai.com.br/#/aula/legislacao-transito/aula-01">Começar a Aula 1 grátis <span class="seta" aria-hidden="true">→</span></a>
+    </div>
+  </div>
+</section>
+
+<!-- POR DENTRO DO APP -->
+<section class="dentro" id="dentro">
+  <div class="wrap">
+    <p class="rotulo rv">Por dentro do app</p>
+    <h2 class="rv" style="--d:.05s">Este é o app. <em>De verdade.</em></h2>
+    <p class="lead rv" style="--d:.1s">Capturas reais da tela, sem montagem (nas estatísticas, os números são de exemplo). É assim que você vai estudar no celular.</p>
+  </div>
+  <div class="galeria" role="list">
+    <figure class="foto rv" role="listitem"><div class="moldura"><img src="/prf/telas/tela-ferramentas.webp" width="780" height="1688" loading="lazy" alt="Ferramentas na tela inicial do Prova X, na ordem Ouça, Estude, Treine e Revise" /></div><figcaption><strong>Ferramentas à mão</strong><span>Ouça, estude, treine e revise: tudo em ordem na tela inicial, a um toque.</span></figcaption></figure>
+    <figure class="foto rv" role="listitem"><div class="moldura"><img src="/prf/telas/tela-1-aula.webp" width="780" height="1688" loading="lazy" alt="Tela de uma aula do Prova X: o artigo do CTB explicado na prática, em bloco curto" /></div><figcaption><strong>A lei em blocos curtos</strong><span>Explicação direta, o texto da lei logo abaixo e o que mais cai marcado em cada bloco.</span></figcaption></figure>
+    <figure class="foto rv" style="--d:.08s" role="listitem"><div class="moldura"><img src="/prf/telas/tela-2-resumo-pegadinhas.webp" width="780" height="1688" loading="lazy" alt="Quadro-resumo, macete e pegadinhas de um bloco do Prova X" /></div><figcaption><strong>Resumo, macete e pegadinhas</strong><span>O quadro-resumo, um macete para guardar e o que a banca costuma trocar.</span></figcaption></figure>
+    <figure class="foto rv" style="--d:.16s" role="listitem"><div class="moldura"><img src="/prf/telas/tela-podcast.webp?v=2" width="780" height="1688" loading="lazy" alt="Tela do Podcast do Prova X: player com o episódio da aula, botões de voltar 15 segundos, tocar, avançar 30 e velocidade, e a lista de episódios por módulo" /></div><figcaption><strong>Podcast das aulas</strong><span>Uma conversa curta sobre a aula, com macetes e pegadinhas, para ouvir no ônibus ou na academia. Voltar 15 s, avançar 30 s e velocidade ajustável.</span></figcaption></figure>
+    <figure class="foto rv" style="--d:.16s" role="listitem"><div class="moldura"><img src="/prf/telas/tela-3-questao.webp" width="780" height="1688" loading="lazy" alt="Questão de certo ou errado respondida: palavras como todas e independentemente marcadas em amarelo, gabarito comentado, pegadinha do bloco e o artigo da lei aberto" /></div><figcaption><strong>Gabarito, pegadinha e artigo</strong><span>Números e palavras como “todas” e “sempre” ficam marcados. Você vê o porquê, a pegadinha do bloco e abre o artigo da lei.</span></figcaption></figure>
+    <figure class="foto rv" style="--d:.2s" role="listitem"><div class="moldura"><img src="/prf/telas/tela-7-infracoes.webp" width="780" height="1688" loading="lazy" alt="Tela da Tabela de infrações: busca por palavra, filtros de gravidade e a infração do artigo 252, VI, com gravidade, pontos, penalidade e medida administrativa" /></div><figcaption><strong>Tabela de infrações</strong><span>Busque “celular” ou “bafômetro” e veja a gravidade, os pontos, a multa e a medida de cada infração do CTB. Tem treino de gravidade.</span></figcaption></figure>
+    <figure class="foto rv" style="--d:.24s" role="listitem"><div class="moldura"><img src="/prf/telas/tela-4-cartoes.webp?v=2" width="780" height="1688" loading="lazy" alt="Tela de Flashcards: filtros Tudo, Números e prazos e Resumo das aulas, e o botão Estudar tudo" /></div><figcaption><strong>Flashcards</strong><span>Números, prazos e o resumo das aulas. O que você erra volta amanhã; o que acerta, em intervalos cada vez maiores.</span></figcaption></figure>
+    <figure class="foto rv" style="--d:.32s" role="listitem"><div class="moldura"><img src="/prf/telas/tela-5-simulado.webp" width="780" height="1688" loading="lazy" alt="Simulado em andamento: cronômetro, questão de certo ou errado e botão Próxima" /></div><figcaption><strong>Simulado estilo Cebraspe</strong><span>Com relógio, itens de certo ou errado e sem ver o gabarito até o fim. Cada item errado anula um certo.</span></figcaption></figure>
+    <figure class="foto rv" style="--d:.4s" role="listitem"><div class="moldura"><img src="/prf/telas/tela-6-estatisticas.webp?v=2" width="780" height="1688" loading="lazy" alt="Tela de Estatísticas com dados de exemplo: percentual de acerto, dias seguidos, questões para revisar hoje e gráfico dos últimos 7 dias" /></div><figcaption><strong>Seu desempenho, claro</strong><span>Acerto, dias seguidos, o que vence hoje na revisão e onde você mais erra. Dados de exemplo.</span></figcaption></figure>
+  </div>
+</section>
+
+<!-- AS AULAS -->
+<section class="leva" id="leva">
+  <div class="wrap">
+    <p class="rotulo rv">As aulas</p>
+    <!-- AULAS:INICIO (gerado por scripts/gerar-lista-aulas-landing.mjs) -->
+    <div class="aulas-lista" id="aulas">
+      <h3 class="rv">O que você vai estudar</h3>
+      <p class="rv">55 aulas em 5 módulos, com 6.039 questões. A <strong>Aula 1 é grátis</strong> para você testar; as demais fazem parte do acesso de 1 ano.</p>
+      <details class="mod"><summary><span>Módulo 1 · Regras da pista</span><span class="qtd">4 aulas · 277 questões</span></summary><ol><li><b>1</b><span class="t">Disposições preliminares, vias e velocidades<span class="tag-gratis">grátis</span></span><span class="q">89 questões</span></li><li><b>2</b><span class="t">Normas gerais de circulação e conduta (parte 1)</span><span class="q">68 questões</span></li><li><b>3</b><span class="t">Normas gerais de circulação e conduta (parte 2)</span><span class="q">65 questões</span></li><li><b>4</b><span class="t">Anexo I: o glossário legal</span><span class="q">55 questões</span></li></ol></details>
+      <details class="mod"><summary><span>Módulo 2 · Quem manda e como se orienta</span><span class="qtd">3 aulas · 224 questões</span></summary><ol><li><b>5</b><span class="t">Sistema Nacional de Trânsito e a competência da PRF</span><span class="q">112 questões</span></li><li><b>6</b><span class="t">Pedestres, ciclistas e o cidadão</span><span class="q">51 questões</span></li><li><b>7</b><span class="t">Sinalização de trânsito</span><span class="q">61 questões</span></li></ol></details>
+      <details class="mod"><summary><span>Módulo 3 · O veículo e o condutor</span><span class="qtd">4 aulas · 282 questões</span></summary><ol><li><b>8</b><span class="t">Veículos: classificação e equipamentos</span><span class="q">90 questões</span></li><li><b>9</b><span class="t">Registro e licenciamento de veículos</span><span class="q">73 questões</span></li><li><b>10</b><span class="t">Habilitação</span><span class="q">77 questões</span></li><li><b>11</b><span class="t">Escolares, moto-frete e motorista profissional</span><span class="q">42 questões</span></li></ol></details>
+      <details class="mod"><summary><span>Módulo 4 · Quando dá errado</span><span class="qtd">4 aulas · 537 questões</span></summary><ol><li><b>12</b><span class="t">Infrações de trânsito</span><span class="q">255 questões</span></li><li><b>13</b><span class="t">Penalidades e medidas administrativas</span><span class="q">91 questões</span></li><li><b>14</b><span class="t">Processo administrativo e suspensão do direito de dirigir</span><span class="q">82 questões</span></li><li><b>15</b><span class="t">Crimes de trânsito</span><span class="q">109 questões</span></li></ol></details>
+      <details class="mod"><summary><span>Módulo 5 · Resoluções do CONTRAN</span><span class="qtd">40 aulas · 4.719 questões</span></summary><p class="grupo-nome">Fiscalização, multas e processo</p><ol><li><b>17</b><span class="t">Fiscalização de álcool e drogas: Resolução 1.031/2026 (antiga 432/2013)</span><span class="q">75 questões</span></li><li><b>18</b><span class="t">Resolução 810/2020: classificação de danos</span><span class="q">98 questões</span></li><li><b>20</b><span class="t">Fiscalização de velocidade e videomonitoramento: Resoluções 798/2020 e 909/2022</span><span class="q">64 questões</span></li><li><b>27</b><span class="t">Tempo de direção e descanso do motorista profissional: Resolução 525/2015</span><span class="q">61 questões</span></li><li><b>47</b><span class="t">Suspensão, cassação e curso preventivo: Resolução 723/2018 (com as alterações da 844/2021)</span><span class="q">181 questões</span></li><li><b>48</b><span class="t">Lei 5.970/1973: remoção imediata em acidente de trânsito</span><span class="q">47 questões</span></li><li><b>49</b><span class="t">Resolução CONTRAN 918/2022: aplicação de multas, arrecadação e repasse</span><span class="q">147 questões</span></li><li><b>50</b><span class="t">MBFT 2022 (Parte Geral): como autuar e aplicar medidas administrativas</span><span class="q">146 questões</span></li></ol><p class="grupo-nome">Habilitação, registro e identificação</p><ol><li><b>33</b><span class="t">Habilitação de condutores: Resolução 1.020/2025 (antiga 789/2020)</span><span class="q">104 questões</span></li><li><b>45</b><span class="t">Resolução 1.020/2025 (parte 2): cursos especializados, escolas, prontuário, instrutores, autoescolas e penalidades</span><span class="q">214 questões</span></li><li><b>34</b><span class="t">Registro, licenciamento e transferência de propriedade de veículos: Resolução 1.027/2026 (antiga 809/2020)</span><span class="q">73 questões</span></li><li><b>21</b><span class="t">Placas de identificação de veículos: Resolução 969/2022 (antiga 780/2019)</span><span class="q">81 questões</span></li><li><b>32</b><span class="t">Identificação de veículos: Resolução 968/2022 (antiga 24/1998)</span><span class="q">64 questões</span></li><li><b>39</b><span class="t">Calendário de renovação do licenciamento: Resolução 110/2000</span><span class="q">31 questões</span></li><li><b>52</b><span class="t">Resolução CONTRAN 911/2022: veículos novos antes do registro, ATV e remonta</span><span class="q">87 questões</span></li></ol><p class="grupo-nome">Cargas, pesos e dimensões</p><ol><li><b>19</b><span class="t">Pesos, dimensões e fixação de cargas: Resoluções 882/2021 (antiga 210) e 552/2015</span><span class="q">110 questões</span></li><li><b>51</b><span class="t">Resolução 882/2021 (2ª parte): CVC e AET, composições remontadas, viagem internacional, ônibus articulados e inscrições</span><span class="q">239 questões</span></li><li><b>16</b><span class="t">Resolução 735/2018: CTV e CTVP</span><span class="q">81 questões</span></li><li><b>35</b><span class="t">Cronotacógrafo: Resolução 938/2022 (antiga 92/1999)</span><span class="q">82 questões</span></li><li><b>36</b><span class="t">Transporte de cargas de sólidos a granel: Resolução 946/2022 (antiga 441/2013)</span><span class="q">44 questões</span></li><li><b>37</b><span class="t">Passageiros em veículo de carga ou misto: Resolução 508/2014</span><span class="q">60 questões</span></li></ol><p class="grupo-nome">O veículo: equipamentos e segurança</p><ol><li><b>22</b><span class="t">Equipamentos obrigatórios: Resolução 993/2023 (antigas 14/1998 e 912/2022)</span><span class="q">59 questões</span></li><li><b>28</b><span class="t">Capacete (Res. 940/2022) e carga ou bicicleta nas partes externas do veículo (Res. 955/2022)</span><span class="q">78 questões</span></li><li><b>29</b><span class="t">Vidros, películas e visibilidade: Resolução 960/2022 (antigas 216/2006, 253/2007 e 254/2007)</span><span class="q">58 questões</span></li><li><b>30</b><span class="t">Iluminação e sinalização dos veículos e lanternas especiais: Resolução 970/2022 (antigas 227/2007 e 268/2008)</span><span class="q">58 questões</span></li><li><b>31</b><span class="t">Modificação de veículos: Resolução 916/2022 (antiga 292/2008)</span><span class="q">50 questões</span></li><li><b>38</b><span class="t">Sinalização de veículo imobilizado em emergência: Resolução 36/1998</span><span class="q">21 questões</span></li><li><b>46</b><span class="t">Emissão de gases, ruído e som veicular: Resolução 958/2022</span><span class="q">139 questões</span></li></ol><p class="grupo-nome">Sinalização (Anexo II e manuais MBST)</p><ol><li><b>23</b><span class="t">Sinalização vertical de regulamentação: Resolução 973/2022 e MBST Vol. I (antiga Res. 160/2004)</span><span class="q">133 questões</span></li><li><b>24</b><span class="t">Sinalização vertical de advertência: Resolução 973/2022 e MBST Vol. II</span><span class="q">119 questões</span></li><li><b>25</b><span class="t">Sinalização horizontal: Resolução 973/2022 e MBST Vol. IV</span><span class="q">107 questões</span></li><li><b>26</b><span class="t">Sinalização semafórica: Resolução 973/2022 e MBST Vol. V</span><span class="q">67 questões</span></li><li><b>40</b><span class="t">Sinalização vertical de indicação: MBST Volume III</span><span class="q">222 questões</span></li><li><b>41</b><span class="t">Dispositivos auxiliares: MBST Volume VI</span><span class="q">259 questões</span></li><li><b>42</b><span class="t">Sinalização temporária: MBST Volume VII</span><span class="q">288 questões</span></li><li><b>43</b><span class="t">Sinalização cicloviária: MBST Volume VIII</span><span class="q">366 questões</span></li><li><b>44</b><span class="t">Cruzamentos rodoferroviários: MBST Volume IX</span><span class="q">277 questões</span></li></ol><p class="grupo-nome">Plano nacional e artigos finais do CTB</p><ol><li><b>53</b><span class="t">PNATRANS (Res. CONTRAN 1.004/2023 e art. 326-A do CTB) e disposições finais do CTB</span><span class="q">127 questões</span></li><li><b>54</b><span class="t">CTB: disposições finais e transitórias que faltavam (arts. 313 a 341)</span><span class="q">48 questões</span></li><li><b>55</b><span class="t">Campanhas educativas anuais do CONTRAN: Res. 806/2020 (edital) e as resoluções que a substituíram</span><span class="q">154 questões</span></li></ol></details>
+    </div>
+    <!-- AULAS:FIM -->
+  </div>
+</section>
+
+<!-- TREINO DO TAF -->
+<section class="taf" id="taf">
+  <div class="wrap">
+    <p class="rotulo rv">Treino do TAF incluso</p>
+    <h2 class="rv" style="--d:.05s">Estude a lei <em>e treine o TAF no mesmo app.</em></h2>
+    <p class="lead rv" style="--d:.1s">São 5 testes eliminatórios: barra fixa, shuttle run, impulsão horizontal, abdominal e corrida de 12 minutos. No edital de 2021, o mínimo era 2,0 em cada um e média 3,0. O app mostra onde você está, como fazer cada teste e monta o treino até a prova.</p>
+  </div>
+
+  <div class="galeria" role="list">
+    <figure class="foto rv foto-demo" role="listitem">
+      <div class="moldura">
+        <div class="td-fone" role="group" aria-label="Demonstração do app: como fazer cada exercício">
+          <div class="tela-topo">Prova<img src="/icons/emblema.png" alt="" /></div>
+          <div class="td-corpo">
+            <div class="td-topo"><strong>Como fazer</strong><button type="button" class="td-pausa" aria-pressed="false">Pausar</button></div>
+            <div class="td-chips">
+              <button type="button" aria-pressed="true" data-ini="pull-up-start" data-fim="pull-up-peak" data-nome="Barra fixa" data-txt="Puxe até o queixo passar da barra e desça até esticar os braços.">Barra</button>
+              <button type="button" aria-pressed="false" data-ini="flexed-arm-hang-main" data-fim="flexed-arm-hang-main" data-nome="Barra, teste feminino" data-txt="Teste feminino: ficar suspensa com o queixo acima da barra, sem tocar.">Feminino</button>
+              <button type="button" aria-pressed="false" data-ini="sit-ups-start" data-fim="sit-ups-peak" data-nome="Abdominal" data-txt="Na prova, os cotovelos tocam os joelhos (no desenho, quase) e as escápulas voltam ao chão.">Abdominal</button>
+            </div>
+            <div class="td-anim">
+              <img src="/taf/pull-up-start.webp" width="512" height="512" loading="lazy" alt="Barra fixa: começo do movimento" />
+              <img class="fim" src="/taf/pull-up-peak.webp" width="512" height="512" loading="lazy" alt="Barra fixa: fim do movimento" />
+            </div>
+            <p class="td-leg" aria-live="polite">Puxe até o queixo passar da barra e desça até esticar os braços.</p>
+          </div>
+        </div>
+      </div>
+      <figcaption><strong>Como fazer cada teste</strong><span>Demonstração: toque nos botões. No app há também o link para o vídeo oficial.</span></figcaption>
+    </figure>
+    <figure class="foto rv" role="listitem"><div class="moldura"><img src="/prf/telas/tela-taf-1-plano.webp" width="780" height="1688" loading="lazy" alt="Tela do Treino do TAF: contagem de dias até a prova, barra de treinos feitos e o treino de hoje" /></div><figcaption><strong>O treino de hoje</strong><span>Dias até a prova, a fase em que você está e o que fazer hoje, do jeito da sua rotina.</span></figcaption></figure>
+    <figure class="foto rv" style="--d:.08s" role="listitem"><div class="moldura"><img src="/prf/telas/tela-taf-2-nota.webp" width="780" height="1688" loading="lazy" alt="Tela com a nota do aluno e uma barra de pontos para cada teste do TAF, com o mínimo e a meta marcados" /></div><figcaption><strong>Nota e pontos por teste</strong><span>A média, se você passaria e quanto falta para o próximo degrau, em cada um dos 5 testes.</span></figcaption></figure>
+    <figure class="foto rv" style="--d:.16s" role="listitem"><div class="moldura"><img src="/prf/telas/tela-taf-4-cronometro.webp" width="780" height="1688" loading="lazy" alt="Cronômetro da corrida de 12 minutos em andamento, com voltas contadas e o aviso de adiantado em relação à meta" /></div><figcaption><strong>Cronômetro da corrida</strong><span>12 minutos, contagem de voltas e aviso se você está adiantado ou atrasado para a meta.</span></figcaption></figure>
+    <figure class="foto rv" style="--d:.24s" role="listitem"><div class="moldura"><img src="/prf/telas/tela-taf-3-evolucao.webp" width="780" height="1688" loading="lazy" alt="Gráfico da evolução da nota do aluno ao longo do tempo, com a linha da média mínima" /></div><figcaption><strong>Sua evolução</strong><span>O gráfico da nota e de cada teste ao longo das semanas. As telas ao lado são reais, com números de exemplo.</span></figcaption></figure>
+  </div>
+
+  <div class="wrap">
+    <div class="taf-divisao">
+      <div class="taf-col gratis rv">
+        <h3>Grátis para testar</h3>
+        <p>Sua nota nos 5 testes, como fazer cada um, os cronômetros e a 1ª semana do plano.</p>
+      </div>
+      <div class="taf-col assina rv" style="--d:.08s">
+        <h3>Com o acesso de 1 ano</h3>
+        <p>Plano completo até a prova, simulado do TAF a cada 4 semanas e gráfico da sua evolução.</p>
+      </div>
+    </div>
+    <div class="meio-cta rv">
+      <a class="btn btn-amarelo" href="https://app.provaxai.com.br/#/taf">Testar o TAF grátis <span class="seta" aria-hidden="true">→</span></a>
+    </div>
+    <p class="taf-aviso rv">Orientação geral com os índices do edital de 2021: não substitui médico nem profissional de Educação Física, e o edital exige atestado médico. Confira o edital do seu concurso. Não prometemos aprovação no TAF.</p>
+  </div>
+</section>
+
+<!-- TRANSPARÊNCIA -->
+<section class="transp">
+  <div class="wrap">
+    <p class="rotulo rv">Sem enrolação</p>
+    <h2 class="rv" style="--d:.05s">Você sabe <em>exatamente</em> o que está comprando.</h2>
+    <ul class="confianca rv" style="--d:.1s">
+      <li><strong>Feito por quem aplica o CTB na estrada</strong><span>Quem escreve sabe a diferença entre a regra da ocorrência e a que cai na prova.</span></li>
+      <li><strong>Só o texto oficial vigente</strong><span>Cada bloco traz a lei logo abaixo da explicação, e cada questão aponta o artigo.</span></li>
+      <li><strong>Produto independente</strong><span>Não é da PRF e não tem ligação com ela, com bancas ou com órgãos públicos.</span></li>
+      <li><strong>Sem promessa de aprovação</strong><span>O app organiza o seu estudo para você chegar mais preparado. A prova é sua.</span></li>
+    </ul>
+    <div class="origem rv">
+      <p><strong>De onde vêm as questões</strong></p>
+      <div class="barra" role="img" aria-label="Cerca de 95 por cento de questões inéditas e cerca de 5 por cento de provas anteriores"><i style="width:95%"></i><i style="width:5%"></i></div>
+      <div class="legenda"><span>Escritas a partir do texto da lei (cerca de 95%)</span><span>De provas anteriores, com banca e ano (cerca de 5%)</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- PLANOS -->
+<section class="planos" id="planos">
+  <div class="wrap">
+    <p class="rotulo rv">Preço</p>
+    <h2 class="rv" style="--d:.05s">Comece grátis. <em>Libere tudo por R$&nbsp;67.</em></h2>
+    <p class="lead rv" style="--d:.1s">Um preço só, pago uma vez. Sem mensalidade e sem renovação automática.</p>
+    <ul class="todos rv" style="--d:.12s" aria-label="Incluído no acesso">
+      <li>Todas as aulas, sempre crescendo</li>
+      <li>Mais de 6.000 questões comentadas e cartões</li>
+      <li>Podcast das aulas</li>
+      <li>Simulados e revisão espaçada</li>
+      <li>Tabela de infrações com treinos sem limite</li>
+      <li>Treino do TAF completo, com histórico</li>
+    </ul>
+
+    <div class="cards cards-unico">
+      <article class="plano top rv">
+        <span class="fita">Preço de lançamento</span>
+        <h3>Acesso por 1 ano</h3>
+        <div class="preco preco-vista"><small>R$</small><strong>67,00</strong><small class="mes">à vista</small></div>
+        <p class="por-mes"><b>Pagamento único, 1 ano de acesso</b><br>Sem mensalidade nem renovação automática</p>
+        <p class="ou-parcela">ou 12x de R$&nbsp;6,93*</p>
+        <a class="btn btn-amarelo" href="https://pay.hotmart.com/X108364520Q?off=3q68ttm5" rel="noopener">Liberar meu acesso <span class="seta" aria-hidden="true">→</span></a>
+        <p class="nota-parcela">*Parcelamento no cartão com acréscimo. Total parcelado: R$&nbsp;83,16.</p>
+      </article>
+    </div>
+
+    <div class="selo-garantia rv">
+      <div class="sel"><div><b>7</b><small>DIAS</small></div></div>
+      <p><strong>Garantia de 7 dias depois de comprar.</strong> Não gostou? Peça o dinheiro de volta pela Hotmart em até 7 dias.</p>
+    </div>
+    <p class="como-pagar rv">Pagamento seguro pela Hotmart: cartão, Pix, boleto ou PayPal. Pagamento único: não existe mensalidade nem renovação automática. Parcelando no cartão, as parcelas são só as dessa compra. Curso independente, sem vínculo com a PRF.</p>
+    <p class="pag rv">Ainda em dúvida? <a href="https://app.provaxai.com.br/#/aula/legislacao-transito/aula-01">Comece pela Aula 1 grátis</a>, sem cartão, e depois <a href="https://app.provaxai.com.br/#/teste">libere 7 dias de tudo, grátis</a>.</p>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section class="faq" id="faq">
+  <div class="wrap">
+    <p class="rotulo rv">Dúvidas</p>
+    <h2 class="rv" style="--d:.05s">Perguntas <em>frequentes</em></h2>
+    <div class="perguntas rv" style="--d:.1s">
+      <details><summary>Posso testar antes de pagar?</summary><p>Pode. A Aula 1 é grátis, com o podcast dela, para testar quando quiser, sem criar conta e sem pedir cartão. Se gostar, dentro do app você pode liberar <strong>7 dias de acesso completo, grátis</strong>, também sem cartão e sem cobrança automática: no oitavo dia você volta para o plano grátis, com o seu progresso guardado. Depois de comprar, ainda tem 7 dias de garantia.</p></details>
+      <details><summary>Tem mensalidade? E se eu não gostar?</summary><p>Não tem mensalidade: você paga uma vez e tem 1 ano de acesso, sem renovação automática e sem nada para cancelar. Nos primeiros 7 dias, pode pedir o reembolso total. Veja a <a href="https://app.provaxai.com.br/#/reembolso">política de reembolso</a>.</p></details>
+      <details><summary>Como posso pagar?</summary><p>O pagamento é feito pela Hotmart, e você escolhe entre cartão de crédito, Pix, boleto ou PayPal. É um pagamento único de R$&nbsp;67,00 (no cartão, pode parcelar em até 12x com acréscimo). Você não autoriza cobrança recorrente em nenhum banco.</p></details>
+      <details><summary>Como libero o acesso depois de pagar?</summary><p>Crie a sua conta grátis no app com o <strong>mesmo e-mail da compra</strong> e confirme o e-mail. O acesso às aulas é liberado automaticamente, em poucos minutos.</p></details>
+      <details><summary>É oficial da PRF?</summary><p>Não. O Prova X é um produto independente, sem ligação com a PRF, com bancas ou com qualquer órgão público. O nome do concurso aparece só para indicar o assunto.</p></details>
+      <details><summary>As questões são de prova mesmo?</summary><p>A maior parte é escrita a partir do texto da lei para treinar o raciocínio, sempre com gabarito comentado. As de provas anteriores (cerca de 5%) aparecem identificadas, com banca e ano.</p></details>
+      <details><summary>Isso garante a minha aprovação?</summary><p>Nenhum material garante. O Prova X organiza o seu estudo de trânsito e treina com método, mas o resultado depende de você. Confira sempre o texto oficial vigente da lei.</p></details>
+      <details><summary>Funciona sem internet?</summary><p>Funciona. Abra o app uma vez com internet e as aulas ficam guardadas no aparelho. Quem assina também guarda as aulas pagas. O progresso sincroniza quando a conexão voltar.</p></details>
+      <details><summary>Como instalo no celular?</summary><p>No iPhone, abra no Safari, toque em compartilhar e em "Adicionar à Tela de Início". No Android, abra no Chrome, toque nos três pontinhos e em "Instalar app". O passo a passo está na página <a href="https://app.provaxai.com.br/#/instalar">Como instalar</a>.</p></details>
+      <details><summary>O treino do TAF é grátis? Como funciona?</summary><p>Você usa uma amostra de graça: a nota nos 5 testes, os cronômetros (corrida de 12 minutos, abdominal e shuttle), as regras de cada teste e a 1ª semana do plano de treino, sem cartão. O acesso de 1 ano libera o plano completo até a data da prova, o simulado do TAF a cada 4 semanas e o histórico com gráfico de evolução. As tabelas de pontos são as do edital da PRF de 2021: confira sempre o edital do seu concurso. O plano é uma orientação geral e não substitui médico nem profissional de Educação Física.</p></details>
+      <details><summary>A tabela de infrações é grátis? De onde vêm os dados?</summary><p>A tabela é grátis para consultar: você busca por palavra ou artigo, filtra por gravidade e vê os pontos, a penalidade e a medida administrativa de cada infração. Os dados são lidos do texto do CTB (arts. 162 a 255), o mesmo das aulas. Os dois treinos (“qual é a gravidade?” e “qual é a medida?”) têm uma sessão grátis por visita; o acesso de 1 ano libera quantas você quiser. Alguns artigos têm parágrafos que mudam a gravidade em casos especiais: confira sempre o artigo na aula.</p></details>
+      <details><summary>Como funciona o podcast? Quem fala?</summary><p>Quase todas as aulas têm uma conversa gravada entre duas vozes, Ana e Pedro, que repassa os macetes, as pegadinhas e os números do conteúdo da aula. O roteiro segue só o texto das próprias aulas. O episódio da Aula 1 é grátis; os demais fazem parte do acesso de 1 ano. Ele ajuda a fixar, mas não substitui a leitura do texto da lei.</p></details>
+    </div>
+  </div>
+</section>
+
+<!-- CHAMADA FINAL -->
+<section class="final">
+  <div class="wrap">
+    <h2 class="rv">Comece pela Aula 1. <em>É grátis.</em></h2>
+    <p class="rv" style="--d:.06s">Cinco minutos para ver se o jeito de estudar combina com você. Sem cartão, sem compromisso.</p>
+    <div class="acoes rv" style="--d:.12s">
+      <a class="btn btn-contorno" href="#planos">Ver o preço</a>
+      <a class="btn btn-escuro" href="https://app.provaxai.com.br/#/aula/legislacao-transito/aula-01">Começar a Aula 1 grátis <span class="seta" aria-hidden="true">→</span></a>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <nav aria-label="Informações">
+      <a href="https://app.provaxai.com.br/#/sobre">Sobre</a>
+      <a href="https://app.provaxai.com.br/#/termos">Termos de uso</a>
+      <a href="https://app.provaxai.com.br/#/privacidade">Privacidade</a>
+      <a href="https://app.provaxai.com.br/#/reembolso">Reembolso</a>
+      <a href="https://app.provaxai.com.br/#/instalar">Como instalar</a>
+    <a href="mailto:contato@provaxai.com.br">Contato</a>
+    </nav>
+    <p class="aviso">O Prova X é um produto independente e <strong>não tem ligação com a Polícia Rodoviária Federal, com bancas organizadoras ou com órgãos públicos</strong>, nem é aprovado ou recomendado por eles. O conteúdo ajuda no estudo, não garante aprovação e deve ser conferido com o texto oficial vigente da legislação. Pagamentos e assinaturas são processados pela Hotmart.</p>
+    <p class="aviso">Ilustrações de exercícios: <a href="https://repdb.co" rel="nofollow noopener" target="_blank">Exercise data by RepDB (repdb.co)</a></p>
+  </div>
+</footer>
+
+<div class="barra-fixa" id="barra-fixa">
+  <a class="btn btn-amarelo" href="https://app.provaxai.com.br/#/aula/legislacao-transito/aula-01">Aula 1 grátis</a>
+  <a class="btn btn-fantasma" href="#planos">Ver preço</a>
+</div>
+
+<script>
+(function(){
+  // este endereço é só a página de vendas: remove qualquer service worker antigo do app
+  if('serviceWorker' in navigator){navigator.serviceWorker.getRegistrations().then(function(rs){rs.forEach(function(r){r.unregister()})}).catch(function(){})}
+  // revelar ao rolar
+  var itens=[].slice.call(document.querySelectorAll('.rv'));
+  if('IntersectionObserver' in window){
+    var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('on');io.unobserve(e.target)}})},{threshold:.15,rootMargin:'0px 0px -6% 0px'});
+    itens.forEach(function(i){io.observe(i)});
+  }else itens.forEach(function(i){i.classList.add('on')});
+
+  // contagem dos números
+  var fmt=function(n){return n.toLocaleString('pt-BR')};
+  var reduz=window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var ion=new IntersectionObserver(function(es){es.forEach(function(e){
+    if(!e.isIntersecting)return; ion.unobserve(e.target);
+    var el=e.target,alvo=+el.dataset.n; if(reduz){return}
+    var t0=performance.now(),dur=1400;
+    (function passo(t){var p=Math.max(0,Math.min(1,(t-t0)/dur)),v=p>=1?alvo:Math.round(alvo*(1-Math.pow(1-p,3)));el.textContent=fmt(v)+(el.dataset.suf||'');if(p<1)requestAnimationFrame(passo)})(t0);
+  })},{threshold:.6});
+  [].forEach.call(document.querySelectorAll('[data-n]'),function(n){ion.observe(n)});
+
+  // barra de proporção
+  var barra=document.querySelector('.barra');
+  if(barra){new IntersectionObserver(function(es,o){if(es[0].isIntersecting){[].forEach.call(barra.querySelectorAll('i'),function(i){i.classList.add('on')});o.disconnect()}},{threshold:.5}).observe(barra)}
+
+  // barra fixa no celular: aparece depois do herói e some nos planos
+  var fixa=document.getElementById('barra-fixa'),heroi=document.querySelector('.heroi'),planos=document.getElementById('planos');
+  function atualiza(){
+    var y=window.scrollY,h=heroi.offsetHeight*.7,pr=planos.getBoundingClientRect();
+    var nosPlanos=pr.top<window.innerHeight*.6&&pr.bottom>0;
+    fixa.classList.toggle('on',y>h&&!nosPlanos);
+  }
+  window.addEventListener('scroll',atualiza,{passive:true});atualiza();
+
+  // método: as quatro etapas
+  var abas=[].slice.call(document.querySelectorAll('.etapa')),paineis=[].slice.call(document.querySelectorAll('.pn'));
+  function vai(i,foco){
+    abas.forEach(function(a,k){var s=k===i;a.setAttribute('aria-selected',s?'true':'false');a.tabIndex=s?0:-1;if(s&&foco)a.focus()});
+    paineis.forEach(function(p,k){var s=k===i;p.classList.toggle('on',s);if(s)p.removeAttribute('hidden');else p.setAttribute('hidden','')});
+  }
+  abas.forEach(function(a,k){
+    a.addEventListener('click',function(){vai(k)});
+    a.addEventListener('keydown',function(e){
+      var d=(e.key==='ArrowRight'||e.key==='ArrowDown')?1:(e.key==='ArrowLeft'||e.key==='ArrowUp')?-1:0;
+      if(d){e.preventDefault();vai((k+d+abas.length)%abas.length,true)}
+    });
+  });
+  [].forEach.call(document.querySelectorAll('.prox'),function(b){b.addEventListener('click',function(){vai(+b.dataset.vai)})});
+
+  // método: questão da etapa 4 (certo ou errado, MPU 2015 · Cebraspe)
+  var opsM=[].slice.call(document.querySelectorAll('#ops-metodo .op')),exM=document.getElementById('explica-metodo'),feitoM=false;
+  opsM.forEach(function(b){b.addEventListener('click',function(){
+    if(feitoM)return;feitoM=true;
+    var ok=b.dataset.ok==='1';
+    opsM.forEach(function(o){o.disabled=true;if(o.dataset.ok==='1')o.classList.add('certa')});
+    if(!ok)b.classList.add('errada');
+    document.getElementById('dica-metodo').style.display='none';
+    exM.innerHTML='<strong>'+(ok?'Você acertou. ':'Quase. ')+'Gabarito: Errado.</strong> Nas estradas, o limite é de 60 km/h para qualquer veículo. Os valores do item não correspondem à regra do art. 61, § 1º, II, c.<span class="disp"><b>Dispositivo legal</b>CTB, art. 61, § 1º, II, c</span><span class="nota">No app, o artigo da lei abre num toque, ao lado do gabarito comentado.</span>';
+    exM.classList.add('on');
+  })});
+
+})();
+</script>
+<script>
+// Por dentro do app: as telas passam sozinhas para a esquerda; pausa ao tocar, passar o mouse, focar ou no botão; sem movimento se o aparelho pede "reduzir movimento"
+(function(){
+  var gal=document.querySelector('.galeria');
+  if(!gal||!document.documentElement.classList.contains('js'))return;
+  if(window.matchMedia('(prefers-reduced-motion: reduce)').matches)return;
+  var orig=[].slice.call(gal.children);
+  orig.forEach(function(f){
+    var c=f.cloneNode(true);
+    c.setAttribute('aria-hidden','true');c.setAttribute('inert','');c.removeAttribute('role');
+    c.classList.add('on');c.style.removeProperty('--d');
+    [].forEach.call(c.querySelectorAll('img'),function(i){i.alt=''});
+    gal.appendChild(c);
+  });
+  gal.classList.add('auto');
+  var N=orig.length;
+  var volta=function(){return gal.children[N].offsetLeft-gal.children[0].offsetLeft};
+  var V=36,pos=0,ate=0,visivel=true,pausado=false,ultimo=0;
+  var segura=function(ms){ate=ms===Infinity?Infinity:performance.now()+ms};
+  new IntersectionObserver(function(es){visivel=es[0].isIntersecting},{threshold:.1}).observe(gal);
+  // só o mouse pausa ao passar por cima (num celular, o toque deixaria a galeria parada para sempre)
+  gal.addEventListener('pointerenter',function(e){if(e.pointerType==='mouse')segura(Infinity)});
+  gal.addEventListener('pointerleave',function(e){if(e.pointerType==='mouse')segura(600)});
+  gal.addEventListener('touchstart',function(){segura(3500)},{passive:true});
+  gal.addEventListener('touchmove',function(){segura(3500)},{passive:true});
+  gal.addEventListener('wheel',function(){segura(3500)},{passive:true});
+  gal.addEventListener('focusin',function(){segura(Infinity)});
+  gal.addEventListener('focusout',function(){segura(600)});
+  gal.addEventListener('scroll',function(){
+    var L=volta();
+    if(Math.abs(gal.scrollLeft-pos)>3){segura(3500);pos=gal.scrollLeft} // o aluno mexeu: acompanha o dedo
+    if(gal.scrollLeft>=L){gal.scrollLeft-=L;pos=gal.scrollLeft}
+    else if(gal.scrollLeft<=0&&pos>0){gal.scrollLeft+=L;pos=gal.scrollLeft}
+  },{passive:true});
+  var bt=document.createElement('button');
+  bt.type='button';bt.className='gal-pausa';bt.setAttribute('aria-pressed','false');bt.textContent='Pausar movimento';
+  bt.addEventListener('click',function(){pausado=!pausado;bt.setAttribute('aria-pressed',String(pausado));bt.textContent=pausado?'Retomar movimento':'Pausar movimento'});
+  gal.parentNode.insertBefore(bt,gal.nextSibling);
+  function passo(t){
+    var dt=Math.min(.05,(t-ultimo)/1000||0);ultimo=t;
+    if(visivel&&!pausado&&!document.hidden&&performance.now()>=ate){
+      var L=volta();pos+=V*dt;if(pos>=L)pos-=L;gal.scrollLeft=pos;
+    }
+    requestAnimationFrame(passo);
+  }
+  requestAnimationFrame(passo);
+})();
+</script>
+<script>
+// Origem da visita: se veio de um link marcado (utm_source=instagram), lembra na aba e manda ao checkout da Hotmart (parâmetro sck), que mostra a origem no relatório de vendas.
+(function(){
+  var origem='';
+  try{
+    var q=new URLSearchParams(location.search).get('utm_source');
+    if(q){origem=q.replace(/[^a-z0-9_-]/gi,'').slice(0,30).toLowerCase();try{sessionStorage.setItem('px_origem',origem)}catch(e){}}
+    else{try{origem=sessionStorage.getItem('px_origem')||''}catch(e){}}
+  }catch(e){}
+  if(!origem)return;
+  var links=document.querySelectorAll('a[href*="pay.hotmart.com"]');
+  for(var i=0;i<links.length;i++){
+    try{var u=new URL(links[i].href);u.searchParams.set('sck',origem);links[i].href=u.toString()}catch(e){}
+  }
+  // Links para o app levam a origem junto (o app guarda e grava no cadastro do teste grátis).
+  var app=document.querySelectorAll('a[href^="https://app.provaxai.com.br"]');
+  for(var j=0;j<app.length;j++){
+    try{var a=new URL(app[j].href);a.searchParams.set('utm_source',origem);app[j].href=a.toString()}catch(e){}
+  }
+})();
+</script>
+<script>
+// Contador simples, sem cookies e sem identificar ninguém: quantas pessoas veem o teste, começam, terminam, clicam e tocam o podcast.
+// Cada tipo de evento conta uma vez por visita. Tabela public.eventos_landing (supabase/migracoes/0003). Respeita "Não rastrear".
+var PX_EV='https://lcojdyrlvsmyehtqrpqp.supabase.co/rest/v1/eventos_landing',PX_CH='sb_publishable_wm5Y8eFatqwfssYKtiLuBw_xzQtRCz0';
+var PX_LEAD=PX_EV.replace('/eventos_landing','/rpc/registrar_lead');
+function pxReg(ev,valor){
+  if(ev==='teste_terminou'){try{if(window.pxMeta)window.pxMeta('TesteConcluido')}catch(e){}}
+  try{
+    if(navigator.doNotTrack==='1'||window.doNotTrack==='1')return;
+    var k='px_ev_'+ev; if(sessionStorage.getItem(k))return; sessionStorage.setItem(k,'1');
+  }catch(e){}
+  var corpo={evento:ev},o='';
+  try{o=sessionStorage.getItem('px_origem')||''}catch(e){}
+  if(o)corpo.origem=o;
+  if(typeof valor==='number')corpo.valor=valor;
+  try{fetch(PX_EV,{method:'POST',keepalive:true,headers:{'apikey':PX_CH,'Content-Type':'application/json','Prefer':'return=minimal'},body:JSON.stringify(corpo)}).catch(function(){})}catch(e){}
+}
+
+// Teste "Você passaria?" dentro do celular do herói: 5 itens da Aula 1 (desde 14/12/2026; eram 10), regra Cebraspe (um item errado anula um certo; em branco vale zero).
+// Cada item traz o mesmo apoio do app depois da resposta: marcas no enunciado, comentário, dispositivo, pegadinha do bloco e o artigo da lei.
+(function(){
+  var ITENS=[{"id": "a1-q07", "e": "Para os efeitos do CTB, todas as praias são consideradas vias terrestres, independentemente de estarem ou não abertas à circulação pública.", "h": "Para os efeitos do CTB, <mark class=\"alerta-banca\">todas<\/mark> as praias são consideradas vias terrestres, <mark class=\"alerta-banca\">independentemente<\/mark> de estarem ou não abertas à circulação pública.", "n": 2, "g": "E", "c": "A lei só inclui as praias “abertas à circulação pública”. O uso de “todas” e a retirada da condição tornam o item errado.", "d": "CTB, art. 2º, parágrafo único", "p": "Só a praia “aberta à circulação pública”.", "l": "<p>Art. 2º São vias terrestres urbanas e rurais as ruas, as avenidas, os logradouros, os caminhos, as passagens, as estradas e as rodovias, que terão seu uso regulamentado pelo órgão ou entidade com circunscrição sobre elas, de acordo com as peculiaridades locais e as circunstâncias especiais.<\/p><p>Parágrafo único. Para os efeitos deste Código, são consideradas vias terrestres as praias abertas à circulação pública, as vias internas pertencentes aos condomínios constituídos por unidades autônomas e as vias e áreas de estacionamento de estabelecimentos privados de uso coletivo. (Redação dada pela Lei nº 13.146, de 2015)<\/p>", "corte": false}, {"id": "a1-q01", "e": "De acordo com o CTB, animais soltos na pista, ainda que não conduzidos por pessoa, estão abrangidos pelo conceito legal de trânsito.", "h": "De acordo com o CTB, animais soltos na pista, ainda que não conduzidos por pessoa, estão abrangidos pelo conceito legal de trânsito.", "n": 0, "g": "C", "c": "O § 1º do art. 1º inclui animais, “isolados ou em grupos, conduzidos ou não”. Portanto o animal solto é parte do conceito de trânsito.", "d": "CTB, art. 1º, § 1º", "p": "“Conduzidos ou não”: o animal solto também entra no conceito.", "l": "<p>Art. 1º O trânsito de qualquer natureza nas vias terrestres do território nacional, abertas à circulação, rege-se por este Código.<\/p><p>§ 1º Considera-se trânsito a utilização das vias por pessoas, veículos e animais, isolados ou em grupos, conduzidos ou não, para fins de circulação, parada, estacionamento e operação de carga ou descarga.<\/p>", "corte": false}, {"id": "a1-q23", "e": "Em rodovia de pista dupla sem sinalização regulamentadora de velocidade, motocicletas e caminhões podem trafegar à mesma velocidade máxima, de 110 km/h.", "h": "Em rodovia de pista dupla sem sinalização regulamentadora de velocidade, motocicletas e caminhões podem trafegar à mesma velocidade máxima, de <mark class=\"alerta-banca\">110 km/h<\/mark>.", "n": 1, "g": "E", "c": "Na pista dupla, 110 km/h vale para automóveis, camionetas, caminhonetes e motocicletas. O caminhão é um dos “demais veículos”, com limite de 90 km/h.", "d": "CTB, art. 61, § 1º, II, a, 1 e 2", "p": "Esquecer que o limite só vale sem sinalização regulamentadora.", "l": "<p>II - nas vias rurais:<\/p><p>a) nas rodovias de pista dupla: (Redação dada pela Lei nº 13.281, de 2016)<br>1. 110 km/h (cento e dez quilômetros por hora) para automóveis, camionetas, caminhonetes e motocicletas; (Redação dada pela Lei nº 14.440, de 2022)<br>2. 90 km/h (noventa quilômetros por hora) para os demais veículos; (Redação dada pela Lei nº 13.281, de 2016)<br>3. (revogado);<\/p><p>b) nas rodovias de pista simples: (Redação dada pela Lei nº 13.281, de 2016)<br>1. 100 km/h (cem quilômetros por hora) para automóveis, camionetas, caminhonetes e motocicletas; (Redação dada pela Lei nº 14.440, de 2022)<br>2. 90 km/h (noventa quilômetros por hora) para os demais veículos; (Incluído pela Lei nº 13.281, de 2016)<\/p><p>c) nas estradas: 60 km/h (sessenta quilômetros por hora). (Incluído pela Lei nº 13.281, de 2016)<\/p>", "corte": false}, {"id": "a1-q22", "e": "Em rodovia de pista simples na qual não exista sinalização regulamentadora de velocidade, a velocidade máxima é de 100 km/h para automóveis e motocicletas e de 90 km/h para os demais veículos.", "h": "Em rodovia de pista simples na qual não exista sinalização regulamentadora de velocidade, a velocidade máxima é de <mark class=\"alerta-banca\">100 km/h<\/mark> para automóveis e motocicletas e de <mark class=\"alerta-banca\">90 km/h<\/mark> para os demais veículos.", "n": 2, "g": "C", "c": "O art. 61, § 1º, II, b, fixa 100 km/h para automóveis, camionetas, caminhonetes e motocicletas, e 90 km/h para os demais veículos, nas rodovias de pista simples.", "d": "CTB, art. 61, § 1º, II, b", "p": null, "l": "<p>II - nas vias rurais:<\/p><p>a) nas rodovias de pista dupla: (Redação dada pela Lei nº 13.281, de 2016)<br>1. 110 km/h (cento e dez quilômetros por hora) para automóveis, camionetas, caminhonetes e motocicletas; (Redação dada pela Lei nº 14.440, de 2022)<br>2. 90 km/h (noventa quilômetros por hora) para os demais veículos; (Redação dada pela Lei nº 13.281, de 2016)<br>3. (revogado);<\/p><p>b) nas rodovias de pista simples: (Redação dada pela Lei nº 13.281, de 2016)<br>1. 100 km/h (cem quilômetros por hora) para automóveis, camionetas, caminhonetes e motocicletas; (Redação dada pela Lei nº 14.440, de 2022)<br>2. 90 km/h (noventa quilômetros por hora) para os demais veículos; (Incluído pela Lei nº 13.281, de 2016)<\/p><p>c) nas estradas: 60 km/h (sessenta quilômetros por hora). (Incluído pela Lei nº 13.281, de 2016)<\/p>", "corte": false}, {"id": "a1-q19", "e": "Em via arterial urbana na qual não exista sinalização regulamentadora de velocidade, a velocidade máxima permitida é de 60 km/h.", "h": "Em via arterial urbana na qual não exista sinalização regulamentadora de velocidade, a velocidade máxima permitida é de <mark class=\"alerta-banca\">60 km/h<\/mark>.", "n": 1, "g": "C", "c": "O art. 61, § 1º, I, b, fixa 60 km/h nas vias arteriais, onde não houver sinalização regulamentadora.", "d": "CTB, art. 61, § 1º, I, b", "p": null, "l": "<p>Art. 61. A velocidade máxima permitida para a via será indicada por meio de sinalização, obedecidas suas características técnicas e as condições de trânsito.<\/p><p>§ 1º Onde não existir sinalização regulamentadora, a velocidade máxima será de:<\/p><p>I - nas vias urbanas:<br>a) oitenta quilômetros por hora, nas vias de trânsito rápido:<br>b) sessenta quilômetros por hora, nas vias arteriais;<br>c) quarenta quilômetros por hora, nas vias coletoras;<br>d) trinta quilômetros por hora, nas vias locais;<\/p><p>§ 2º O órgão ou entidade de trânsito ou rodoviário com circunscrição sobre a via poderá regulamentar, por meio de sinalização, velocidades superiores ou inferiores àquelas estabelecidas no parágrafo anterior.<\/p>", "corte": false}, {"id": "a1-q02", "e": "A operação de carga e descarga em via aberta à circulação não integra o conceito de trânsito adotado pelo CTB, porque não envolve deslocamento do veículo.", "h": "A operação de carga e descarga em via aberta à circulação não integra o conceito de trânsito adotado pelo CTB, porque não envolve deslocamento do veículo.", "n": 0, "g": "E", "c": "O conceito legal abrange circulação, parada, estacionamento e operação de carga ou descarga. A imobilização para carga e descarga é trânsito, ainda que sem deslocamento.", "d": "CTB, art. 1º, § 1º", "p": "Operação de carga e descarga faz parte do conceito, mesmo sem deslocamento.", "l": "<p>Art. 1º O trânsito de qualquer natureza nas vias terrestres do território nacional, abertas à circulação, rege-se por este Código.<\/p><p>§ 1º Considera-se trânsito a utilização das vias por pessoas, veículos e animais, isolados ou em grupos, conduzidos ou não, para fins de circulação, parada, estacionamento e operação de carga ou descarga.<\/p>", "corte": false}, {"id": "a1-q18", "e": "Nas vias locais, as interseções em nível são semaforizadas e a função principal é possibilitar o trânsito entre as regiões da cidade.", "h": "Nas vias locais, as interseções em nível são semaforizadas e a função principal é possibilitar o trânsito entre as regiões da cidade.", "n": 0, "g": "E", "c": "A via local é caracterizada por interseções em nível não semaforizadas e destina-se apenas ao acesso local ou a áreas restritas. Possibilitar o trânsito entre as regiões da cidade é função da via arterial.", "d": "CTB, art. 60, I, d, e Anexo I", "p": "Local tem interseções NÃO semaforizadas.", "l": "<p>Art. 60. As vias abertas à circulação, de acordo com sua utilização, classificam-se em:<br>I - vias urbanas:<br>a) via de trânsito rápido;<br>b) via arterial;<br>c) via coletora;<br>d) via local;<\/p>", "corte": true}, {"id": "a1-q09", "e": "As disposições do CTB são aplicáveis a qualquer veículo, bem como a proprietários e condutores dos veículos nacionais ou estrangeiros e às pessoas nele expressamente mencionadas.", "h": "As disposições do CTB são aplicáveis a <mark class=\"alerta-banca\">qualquer<\/mark> veículo, bem como a proprietários e condutores dos veículos nacionais ou estrangeiros e às pessoas nele expressamente mencionadas.", "n": 1, "g": "C", "c": "É a redação do art. 3º. Não há restrição por nacionalidade do veículo ou do condutor.", "d": "CTB, art. 3º", "p": null, "l": "<p>Art. 3º As disposições deste Código são aplicáveis a qualquer veículo, bem como aos proprietários, condutores dos veículos nacionais ou estrangeiros e às pessoas nele expressamente mencionadas.<\/p>", "corte": false}, {"id": "a1-q27", "e": "Em nenhuma hipótese é permitido ao condutor trafegar com velocidade inferior à metade da velocidade máxima estabelecida para a via.", "h": "<mark class=\"alerta-banca\">Em nenhuma hipótese<\/mark> é permitido ao condutor trafegar com velocidade inferior à metade da velocidade máxima estabelecida para a via.", "n": 1, "g": "E", "c": "O art. 62 admite exceção: a regra é “respeitadas as condições operacionais de trânsito e da via”. A expressão “em nenhuma hipótese” torna o item errado.", "d": "CTB, art. 62", "p": null, "l": "<p>Art. 62. A velocidade mínima não poderá ser inferior à metade da velocidade máxima estabelecida, respeitadas as condições operacionais de trânsito e da via.<\/p>", "corte": false}, {"id": "a1-q32", "e": "O uso das vias terrestres urbanas e rurais é regulamentado pelo órgão ou entidade com circunscrição sobre elas, de acordo com as peculiaridades locais e as circunstâncias especiais.", "h": "O uso das vias terrestres urbanas e rurais é regulamentado pelo órgão ou entidade com circunscrição sobre elas, de acordo com as peculiaridades locais e as circunstâncias especiais.", "n": 0, "g": "C", "c": "É a parte final do caput do art. 2º. Quem manda na regulamentação do uso de cada via é o órgão ou entidade com circunscrição sobre ela.", "d": "CTB, art. 2º, caput", "p": "O uso é regulamentado pelo órgão com circunscrição sobre a via, e não por qualquer órgão.", "l": "<p>Art. 2º São vias terrestres urbanas e rurais as ruas, as avenidas, os logradouros, os caminhos, as passagens, as estradas e as rodovias, que terão seu uso regulamentado pelo órgão ou entidade com circunscrição sobre elas, de acordo com as peculiaridades locais e as circunstâncias especiais.<\/p><p>Parágrafo único. Para os efeitos deste Código, são consideradas vias terrestres as praias abertas à circulação pública, as vias internas pertencentes aos condomínios constituídos por unidades autônomas e as vias e áreas de estacionamento de estabelecimentos privados de uso coletivo. (Redação dada pela Lei nº 13.146, de 2015)<\/p>", "corte": false}];
+  // Os 10 itens ficam guardados; o teste usa estes 5 (para voltar aos 10, apague a linha abaixo).
+  ITENS=['a1-q07','a1-q01','a1-q23','a1-q19','a1-q27'].map(function(id){return ITENS.filter(function(x){return x.id===id})[0]});
+  var tela=document.getElementById('demo'); if(!tela)return;
+  var i=0,ac=0,er=0,br=0;
+  var APP='https://app.provaxai.com.br/#/aula/legislacao-transito/aula-01';
+  var MAPA={'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'};
+  function esc(t){return String(t).replace(/[&<>"]/g,function(c){return MAPA[c]})}
+  function item(){
+    var it=ITENS[i];
+    tela.classList.remove('respondida');
+    tela.innerHTML='<span class="chip">Certo ou errado · item '+(i+1)+' de '+ITENS.length+'</span>'+
+      '<div class="q-barra" role="img" aria-label="Progresso do teste: '+i+' de '+ITENS.length+'"><i style="width:'+(i/ITENS.length*100)+'%"></i></div>'+
+      '<p class="enun" tabindex="-1">'+esc(it.e)+'</p>'+
+      '<div class="opcoes ce" role="group" aria-label="Sua resposta"><button class="op" type="button" data-r="C">Certo</button><button class="op" type="button" data-r="E">Errado</button></div>'+
+      '<button class="q-branco" type="button" data-r="B">Deixar em branco</button>'+
+      '<div class="explica" id="explica" role="status" aria-live="polite"></div>'+
+      '<p class="demo-dica" id="demo-dica">'+(i===0?'Toque para responder. É assim dentro do app.':'')+'</p>';
+    tela.querySelector('.enun').focus({preventScroll:true});
+    tela.querySelectorAll('[data-r]').forEach(function(b){b.addEventListener('click',function(){responder(b.getAttribute('data-r'))})});
+  }
+  function responder(r){
+    pxReg('teste_comecou');
+    if(!window._pxIni){window._pxIni=1;try{if(window.pxMeta)window.pxMeta('TesteIniciado')}catch(e){}}
+    var it=ITENS[i],ok=r===it.g,titulo,cls='';
+    if(r==='B'){br++;titulo='Em branco'}
+    else if(ok){ac++;titulo='Você acertou';cls='acerto'}
+    else{er++;titulo='Você errou';cls='erro'}
+    tela.classList.add('respondida');
+    tela.querySelectorAll('[data-r]').forEach(function(b){
+      b.disabled=true; var v=b.getAttribute('data-r');
+      if(v==='C'||v==='E'){ if(v===it.g)b.classList.add('certa'); else if(v===r)b.classList.add('errada'); if(v===r)b.classList.add('escolhida') }
+    });
+    // enunciado com as marcas do app (números e palavras absolutas)
+    if(it.n) tela.querySelector('.enun').innerHTML=it.h;
+    var ultimo=i===ITENS.length-1, ex=document.getElementById('explica');
+    ex.className='explica on '+cls;
+    ex.innerHTML='<strong class="rt">'+titulo+'. Gabarito: '+(it.g==='C'?'Certo':'Errado')+'.</strong>'+esc(it.c)+
+      '<span class="disp"><b>Dispositivo legal</b>'+esc(it.d)+'</span>'+
+      (it.p?'<span class="peg"><b>Pegadinha do bloco</b>'+esc(it.p)+'</span>':'')+
+      (it.l?'<button class="lei-toggle" type="button" aria-expanded="false">Ver o artigo na lei</button><div class="lei-trecho" hidden>'+it.l+(it.corte?'<p>Trecho do artigo. No app está o texto completo.</p>':'')+'</div>':'')+
+      (it.n?'<span class="nota">Em amarelo no enunciado: números e palavras absolutas (como “sempre” e “somente”). É onde a banca costuma colocar a pegadinha.</span>':'')+
+      (cls==='erro'?'<span class="nota">Ela foi para a aba Revisão.</span>':'');
+    var tg=ex.querySelector('.lei-toggle');
+    if(tg)tg.addEventListener('click',function(){
+      var t=ex.querySelector('.lei-trecho'),aberto=tg.getAttribute('aria-expanded')==='true';
+      tg.setAttribute('aria-expanded',String(!aberto)); t.hidden=aberto; tg.textContent=aberto?'Ver o artigo na lei':'Ocultar o artigo';
+    });
+    var d=document.getElementById('demo-dica'); if(d)d.remove();
+    var p=document.createElement('button'); p.type='button'; p.className='q-prox'; p.innerHTML=(ultimo?'Ver meu resultado':'Próximo item')+' <span aria-hidden="true">→</span>';
+    p.addEventListener('click',function(){ if(ultimo){fim()} else {i++;item()} });
+    ex.insertAdjacentElement('afterend',p); p.focus({preventScroll:true});
+  }
+  // Resultado: acertos em destaque, um convite (Aula 1 grátis) e o e-mail, sem senha. O e-mail vai para public.leads
+  // pela mesma função do app (registrar_lead). "Lead" no Pixel só conta quando o e-mail é gravado.
+  function fim(){
+    var nota=Math.max(0,ac-er),total=ITENS.length,origem='',enviando=false;
+    try{origem=sessionStorage.getItem('px_origem')||''}catch(e){}
+    pxReg('teste_terminou',nota);
+    var convite=er>0?'Estude o que você errou: faça a Aula 1 grátis, sem cartão'
+      :br>0?'Estude o que ficou em branco: faça a Aula 1 grátis, sem cartão'
+      :'Continue estudando: faça a Aula 1 grátis, sem cartão';
+    var destino='https://app.provaxai.com.br/?de=teste'+(origem?'&utm_source='+encodeURIComponent(origem):'')+'#/aula/legislacao-transito/aula-01';
+    var caixa=document.getElementById('teste');
+    if(caixa)caixa.classList.add('no-resultado');
+    tela.classList.remove('respondida');
+    tela.innerHTML='<span class="chip">Resultado do teste</span><div class="q-res">'+
+      '<div class="q-nota" tabindex="-1">'+ac+'<small> '+(ac===1?'acerto':'acertos')+' de '+total+'</small></div>'+
+      '<p class="q-conta">'+er+' '+(er===1?'erro':'erros')+' · '+br+' em branco · na regra da banca, em que um erro anula um acerto: '+nota+' '+(nota===1?'ponto':'pontos')+'</p>'+
+      '<p class="q-msg"><strong>'+convite+'</strong></p>'+
+      '<form class="q-form" id="q-form" novalidate>'+
+        '<input id="q-email" type="email" inputmode="email" autocomplete="email" autocapitalize="none" spellcheck="false" placeholder="Seu e-mail" aria-label="Seu e-mail">'+
+        '<input id="q-zap" type="tel" inputmode="tel" autocomplete="tel" maxlength="20" placeholder="WhatsApp com DDD (opcional)" aria-label="WhatsApp com DDD, opcional">'+
+        '<label class="q-aceite"><input type="checkbox" id="q-aceite"><span>Quero receber avisos e novidades do Prova X por e-mail e, se informei, por WhatsApp. Posso sair quando quiser.</span></label>'+
+        '<p class="q-erro" id="q-erro" role="alert" hidden></p>'+
+        '<button class="q-btn amarelo" type="submit">Fazer a Aula 1 grátis <span aria-hidden="true">→</span></button>'+
+      '</form>'+
+      '<p class="q-priv">Ao continuar, você aceita a <a href="https://app.provaxai.com.br/#/privacidade" target="_blank" rel="noopener">Política de privacidade</a>.</p>'+
+      '<p class="q-links"><a id="q-sem" href="'+destino+'">Continuar sem e-mail</a><a id="q-planos" href="#planos">Ver planos</a><button type="button" id="q-refazer">Refazer o teste</button></p></div>';
+
+    var form=document.getElementById('q-form'),botao=form.querySelector('button'),rotulo=botao.innerHTML,erro=document.getElementById('q-erro');
+    function avisar(t){erro.textContent=t;erro.hidden=!t}
+    form.addEventListener('submit',function(ev){
+      ev.preventDefault();
+      if(enviando)return;
+      var email=document.getElementById('q-email').value.trim().toLowerCase();
+      var digitado=document.getElementById('q-zap').value.trim();
+      var zap=digitado.replace(/\D/g,'').replace(/^55(?=\d{10,11}$)/,'');
+      var aceite=document.getElementById('q-aceite').checked;
+      if(!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)||email.length>160)return avisar('Confira o e-mail digitado.');
+      if(digitado&&!/^\d{10,11}$/.test(zap))return avisar('Confira o WhatsApp, com DDD. Ou deixe o campo vazio.');
+      if(digitado&&!aceite)return avisar('Para guardar o WhatsApp, marque a caixinha. Ou deixe o campo vazio.');
+      avisar('');
+      enviando=true; botao.disabled=true; botao.textContent='Abrindo a Aula 1…';
+      pxReg('teste_clicou_aula1');
+      var envio=fetch(PX_LEAD,{method:'POST',keepalive:true,headers:{'apikey':PX_CH,'Content-Type':'application/json'},
+        body:JSON.stringify({p_email:email,p_whatsapp:digitado?'55'+zap:null,p_marketing:aceite,p_origem:(origem||'landing').replace(/_/g,'-')})})
+        .then(function(r){ if(r.ok){pxReg('lead_enviado');try{if(window.pxMeta)window.pxMeta('Lead')}catch(e){}} })
+        .catch(function(){});
+      // a Aula 1 abre mesmo se a gravação falhar ou demorar; a pequena espera deixa os contadores saírem
+      Promise.race([envio,new Promise(function(ok){setTimeout(ok,6000)})]).then(function(){setTimeout(function(){location.href=destino},300)});
+    });
+    // voltando do app pelo botão "voltar", o botão não pode ficar travado
+    window.addEventListener('pageshow',function(e){if(e.persisted){enviando=false;botao.disabled=false;botao.innerHTML=rotulo}});
+    document.getElementById('q-sem').addEventListener('click',function(){pxReg('teste_clicou_aula1')});
+    document.getElementById('q-planos').addEventListener('click',function(){pxReg('teste_clicou_planos')});
+    document.getElementById('q-refazer').addEventListener('click',function(){i=0;ac=0;er=0;br=0;if(caixa)caixa.classList.remove('no-resultado');item()});
+
+    var marca=tela.querySelector('.q-nota');
+    marca.focus({preventScroll:true});
+    // a tela encolhe ao trocar a explicação pelo resultado: depois do ajuste do navegador, garante a nota à vista
+    setTimeout(function(){var r=marca.getBoundingClientRect();if(r.top<80||r.bottom>window.innerHeight)marca.scrollIntoView({block:'start'})},80);
+    if('IntersectionObserver' in window){
+      var visto=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){pxReg('teste_resultado_visto',nota);visto.disconnect()}})},{threshold:.6});
+      visto.observe(marca);
+    }else pxReg('teste_resultado_visto',nota);
+  }
+  item();
+  if('IntersectionObserver' in window){var ob=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){pxReg('teste_visto');ob.disconnect()}})},{threshold:.5});ob.observe(tela)}
+})();
+
+// Player do podcast no herói: toca o episódio grátis da Aula 1
+(function(){
+  var a=document.getElementById('pod-audio'),btn=document.querySelector('.pod-play'); if(!a||!btn)return;
+  var barra=document.querySelector('.pod-barra i'),tempo=document.querySelector('.pod-tempo');
+  var DUR=382;
+  function fmt(s){s=Math.max(0,Math.floor(s||0));return Math.floor(s/60)+':'+('0'+(s%60)).slice(-2)}
+  function dur(){return isFinite(a.duration)&&a.duration>0?a.duration:DUR}
+  function render(){barra.style.width=Math.min(100,a.currentTime/dur()*100)+'%';tempo.textContent=fmt(a.currentTime)+' / '+fmt(dur())}
+  btn.addEventListener('click',function(){
+    if(a.paused){var r=a.play(); if(r&&r.catch)r.catch(function(){tempo.textContent='Não foi possível tocar agora'})} else a.pause();
+  });
+  a.addEventListener('play',function(){pxReg('podcast_tocou');btn.classList.add('tocando');btn.setAttribute('aria-pressed','true');btn.setAttribute('aria-label','Pausar o episódio')});
+  a.addEventListener('pause',function(){btn.classList.remove('tocando');btn.setAttribute('aria-pressed','false');btn.setAttribute('aria-label','Ouvir o episódio grátis da Aula 1')});
+  a.addEventListener('timeupdate',render);a.addEventListener('loadedmetadata',render);
+  a.addEventListener('ended',function(){a.currentTime=0;render()});
+  a.addEventListener('error',function(){tempo.textContent='Não foi possível carregar o áudio'});
+})();
+</script>
+<script>
+// TAF: demonstração "como fazer" (troca o exercício e pausa o desenho)
+(function(){
+  var f=document.querySelector('.td-fone'); if(!f)return;
+  var imgs=f.querySelectorAll('.td-anim img'),leg=f.querySelector('.td-leg'),chips=f.querySelectorAll('.td-chips button'),pausa=f.querySelector('.td-pausa');
+  [].forEach.call(chips,function(b){b.addEventListener('click',function(){
+    [].forEach.call(chips,function(o){o.setAttribute('aria-pressed',String(o===b))});
+    var parado=b.dataset.ini===b.dataset.fim;
+    imgs[0].src='/taf/'+b.dataset.ini+'.webp'; imgs[1].src='/taf/'+b.dataset.fim+'.webp';
+    imgs[0].alt=b.dataset.nome+(parado?'':': começo do movimento'); imgs[1].alt=parado?'':b.dataset.nome+': fim do movimento';
+    pausa.hidden=parado; leg.textContent=b.dataset.txt;
+  })});
+  pausa.addEventListener('click',function(){var p=f.classList.toggle('parado');pausa.setAttribute('aria-pressed',String(p));pausa.textContent=p?'Continuar':'Pausar'});
+})();
+</script>
+</body>
+</html>

@@ -1,0 +1,443 @@
+{
+  "id": "aula-39",
+  "numero": 39,
+  "titulo": "Calendário de renovação do licenciamento: Resolução 110/2000",
+  "resumoAula": "A Resolução 110/2000 (três artigos e uma tabela): o prazo final de renovação do licenciamento anual conforme o final da placa (1 e 2 setembro; 3, 4 e 5 outubro; 6, 7 e 8 novembro; 9 e 0 dezembro), quem fixa os prazos e a regra para veículos fora do Estado de registro.",
+  "edital": "O edital PRF/Cebraspe nº 1/2021 cita a Resolução CONTRAN nº 110/2000, que no índice oficial do CONTRAN consta como em vigor (revogou a Res. 95/1999). Texto lido: a resolução inteira, incluindo a tabela, no arquivo .doc oficial. Os artigos 130, 131 (caput e § 2º) e 230, V, do CTB foram conferidos no texto da lei. A Res. 1.027/2026 (Aula 34) também trata do licenciamento, inclusive do cronograma informado pelos Estados; a aula não afirma que uma norma tenha revogado a outra, apenas registra o que cada texto diz. Não conferi se os Estados adotam hoje exatamente os limites da tabela.",
+  "tempoEstimadoMin": 25,
+  "radar": {
+    "baseadoEm": "Texto integral da Resolução 110/2000 e CTB, arts. 130, 131 e 230 V. Todas as questões são inéditas.",
+    "peso": "Aula de peso 1. Cai a tabela (final da placa x mês) e a regra do art. 2º sobre veículo fora do Estado de registro.",
+    "pegadinhas": [
+      "1 e 2: setembro; 3, 4 e 5: outubro; 6, 7 e 8: novembro; 9 e 0: dezembro.",
+      "Estados e DF fixam os prazos, respeitados os limites da tabela.",
+      "Fora do Estado de registro, vale a tabela da resolução na autuação.",
+      "Licenciamento só com tributos, encargos e multas quitados (CTB, art. 131, § 2º)."
+    ]
+  },
+  "blocos": [
+    {
+      "id": "a39-b1",
+      "titulo": "Calendário de renovação do licenciamento anual pelo final da placa (Res. 110/2000, arts. 1º a 3º)",
+      "incidencia": "alta",
+      "lei": {
+        "artigo": "Res. CONTRAN 110/2000, arts. 1º a 3º; CTB, arts. 130 e 131",
+        "texto": "Considerando que a Resolução CONTRAN no 95/99, apresenta incompatibilidade com os prazos estipulados por alguns Estados para recolhimento do IPVA; Considerando que essa incompatibilidade obrigaria os órgãos executivos dos Estados e do Distrito Federal a licenciar veículos cujos proprietários ainda não tivessem recolhido o IPVA; e Considerando que a alteração nos prazos fixados na Resolução CONTRAN no 95/99 não provoca prejuízos ao Registro Nacional de Veículos Automotores - RENAVAM, nem à fiscalização da regularidade documental dos veículos, resolve:\n\nArt. 1o Os órgãos executivos de trânsito dos Estados e do Distrito Federal estabelecerão prazos para renovação do Licenciamento Anual dos Veículos registrados sob sua circunscrição, de acordo com o algarismo final da placa de identificação, respeitados os limites fixados na tabela a seguir:\n\nAlgarismo final da placa: 1 e 2 - Prazo final para renovação: Até setembro\nAlgarismo final da placa: 3, 4 e 5 - Prazo final para renovação: Até outubro\nAlgarismo final da placa: 6, 7 e 8 - Prazo final para renovação: Até novembro\nAlgarismo final da placa: 9 e 0 - Prazo final para renovação: Até dezembro\n\nArt. 2o As autoridades, órgãos, instituições e agentes de fiscalização de trânsito e rodoviário em todo o território nacional, para efeito de autuação e aplicação de penalidades, quando o veículo se encontrar fora da unidade da federação em que estiver registrado, deverão adotar os prazos estabelecidos nesta Resolução.\n\nArt. 3o Esta Resolução entra em vigor na data de sua publicação, ficando revogada a Resolução CONTRAN no 95/99.\n\nCTB, art. 130 (conferido): Todo veículo automotor, articulado, reboque ou semirreboque, para transitar na via, deverá ser licenciado anualmente pelo órgão executivo de trânsito do Estado, ou do Distrito Federal, onde estiver registrado o veículo. [...] § 2º No caso de transferência de residência ou domicílio, é válido, durante o exercício, o licenciamento de origem.\n\nCTB, art. 131, § 2º (conferido): O veículo somente será considerado licenciado estando quitados os débitos relativos a tributos, encargos e multas de trânsito e ambientais, vinculados ao veículo, independentemente da responsabilidade pelas infrações cometidas.\n\nCTB, art. 230, V (conferido): Conduzir o veículo [...] que não esteja registrado e devidamente licenciado: Infração - gravíssima; Penalidade - multa e apreensão do veículo; Medida administrativa - remoção do veículo."
+      },
+      "explicacao": "**Situação do edital:** a **Resolução CONTRAN 110/2000** consta do edital e, no índice oficial do CONTRAN que consultei, está **\"em vigor\"**. Ela **revogou a Resolução 95/1999**. A resolução tem **três artigos** e uma **tabela**; **li tudo**. O arquivo oficial é um **.doc antigo**, e a tabela foi lida no próprio arquivo. **Aviso:** a **Res. 1.027/2026** (**Aula 34**) também trata do licenciamento e diz que os **Estados informam à União o cronograma**. **A aula não afirma que uma resolução tenha revogado a outra**: apenas registra o que cada texto diz.\n\n**A IDEIA:** o **CTB (art. 130)** manda **licenciar o veículo TODO ANO**, no **Estado ou DF onde está registrado**. **A Res. 110/2000 diz ATÉ QUANDO**, de acordo com o **ÚLTIMO ALGARISMO DA PLACA**.\n\n**A TABELA (art. 1º), os LIMITES que os Estados e o DF devem respeitar:**\n\n**Final 1 e 2:** **até SETEMBRO**.\n\n**Final 3, 4 e 5:** **até OUTUBRO**.\n\n**Final 6, 7 e 8:** **até NOVEMBRO**.\n\n**Final 9 e 0:** **até DEZEMBRO**.\n\n**QUEM FIXA O PRAZO (art. 1º):** os **órgãos executivos de trânsito dos ESTADOS e do DF** **estabelecem os prazos** para os veículos **registrados sob a sua circunscrição**, **respeitados os limites da tabela**. A resolução fala em **\"limites fixados na tabela\"**: a tabela é a referência de **prazo final** para cada final de placa.\n\n**FORA DO ESTADO DE REGISTRO (art. 2º):** as **autoridades, órgãos, instituições e agentes de fiscalização de trânsito e rodoviário em TODO o território nacional**, **para efeito de AUTUAÇÃO e aplicação de penalidades**, quando o veículo está **fora da unidade da federação em que está registrado**, **adotam os prazos DESTA resolução** (**a tabela**). **Ou seja:** **o agente fora do Estado de registro adota a tabela da 110**.\n\n**POR QUE ELA EXISTE (considerandos):** a **Res. 95/1999 era incompatível com os prazos do IPVA** de alguns Estados, o que **obrigaria os Estados a licenciar veículos com IPVA não pago**. A mudança **não prejudica o Renavam** nem a **fiscalização da regularidade documental**.\n\n**CTB que se soma:** **art. 130, § 2º**: no caso de **transferência de residência ou domicílio**, **vale, durante o exercício, o licenciamento de origem**. **Art. 131, § 2º**: o veículo **só é considerado licenciado com tributos, encargos e multas quitados**. **Art. 230, V**: conduzir veículo **não registrado e devidamente licenciado** é **gravíssima, multa e apreensão, remoção**. (A Aula 34 trata do licenciamento digital e do CRLV-e.)",
+      "resumo": [
+        "A Res. 110/2000 fixa o calendário de renovação do licenciamento anual e revogou a Res. 95/1999; no índice do CONTRAN consta como em vigor.",
+        "Os Estados e o DF estabelecem os prazos conforme o final da placa, respeitados os limites da tabela.",
+        "Finais 1 e 2: até setembro; 3, 4 e 5: até outubro; 6, 7 e 8: até novembro; 9 e 0: até dezembro.",
+        "Fora do Estado de registro, os agentes de fiscalização adotam, para autuação, os prazos da resolução.",
+        "A Res. 95/1999 foi substituída por causa da incompatibilidade com os prazos do IPVA em alguns Estados.",
+        "CTB: licenciamento anual no Estado ou DF de registro (art. 130); só é licenciado com tributos, encargos e multas quitados (art. 131, § 2º).",
+        "Conduzir veículo que não esteja registrado e devidamente licenciado: art. 230, V (gravíssima, multa, apreensão e remoção)."
+      ],
+      "macete": "FINAL DA PLACA: 1-2 SETEMBRO · 3-4-5 OUTUBRO · 6-7-8 NOVEMBRO · 9-0 DEZEMBRO. Estado fixa o prazo, respeitando o LIMITE. Fora do Estado de registro: vale a TABELA da Res. 110 na autuação.",
+      "pegadinhas": [
+        "Dizer que o final 1 e 2 vai até dezembro (setembro).",
+        "Dizer que o final 9 e 0 vai até setembro (dezembro).",
+        "Trocar as faixas: 3, 4 e 5 em outubro; 6, 7 e 8 em novembro.",
+        "Dizer que a União fixa o prazo de cada veículo (os Estados e o DF estabelecem, respeitando os limites).",
+        "Dizer que o Estado pode fixar prazo depois do limite da tabela (a tabela é o limite final).",
+        "Dizer que o agente em outro Estado aplica o calendário do Estado onde está (adota os prazos da resolução, para autuação).",
+        "Dizer que o calendário depende do mês da compra (depende do final da placa)."
+      ],
+      "questoes": [
+        {
+          "id": "a39-q01",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "A Resolução CONTRAN 110/2000 fixa o calendário para renovação do licenciamento anual de veículos e revogou a Resolução CONTRAN 95/1999.",
+          "gabarito": "C",
+          "comentario": "Certo. A Resolução CONTRAN 110/2000 fixa o calendário para renovação do licenciamento anual dos veículos, de acordo com o algarismo final da placa, e revogou a Resolução CONTRAN 95/1999 (art. 3º).",
+          "dispositivo": "Res. CONTRAN 110/2000, ementa e art. 3º"
+        },
+        {
+          "id": "a39-q02",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Os órgãos executivos de trânsito dos Municípios e do DF estabelecem os prazos para renovação do licenciamento anual dos veículos registrados sob sua circunscrição, de acordo com o algarismo final da placa, respeitados os limites da tabela.",
+          "gabarito": "E",
+          "comentario": "Errado. O item trocou “dos Estados” por “dos Municípios”; o correto é “dos Estados”. (Res. CONTRAN 110/2000, art. 1º).",
+          "dispositivo": "Res. CONTRAN 110/2000, art. 1º"
+        },
+        {
+          "id": "a39-q03",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Para veículos com placa de final 1 e 2, o prazo final para renovação do licenciamento é setembro.",
+          "gabarito": "C",
+          "comentario": "Certo. Para veículos com placa de final 1 e 2, o prazo final para renovar o licenciamento é setembro (art. 1º). A tabela vai de setembro (finais 1 e 2) a dezembro (finais 9 e 0).",
+          "dispositivo": "Res. CONTRAN 110/2000, art. 1º"
+        },
+        {
+          "id": "a39-q04",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Para veículos com placa de final 3, 4 e 5, o prazo final para renovação é outubro.",
+          "gabarito": "C",
+          "comentario": "Certo. Para veículos com placa de final 3, 4 e 5, o prazo final para renovação é outubro (art. 1º).",
+          "dispositivo": "Res. CONTRAN 110/2000, art. 1º"
+        },
+        {
+          "id": "a39-q05",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Para veículos com placa de final 6, 7 e 8, o prazo final para renovação é novembro.",
+          "gabarito": "C",
+          "comentario": "Certo. Para veículos com placa de final 6, 7 e 8, o prazo final para renovação é novembro (art. 1º).",
+          "dispositivo": "Res. CONTRAN 110/2000, art. 1º"
+        },
+        {
+          "id": "a39-q06",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Para veículos com placa de final 9 e 0, o prazo final para renovação é dezembro.",
+          "gabarito": "C",
+          "comentario": "Certo. Para veículos com placa de final 9 e 0, o prazo final para renovação é dezembro (art. 1º).",
+          "dispositivo": "Res. CONTRAN 110/2000, art. 1º"
+        },
+        {
+          "id": "a39-q07",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Para veículos com placa de final 1 e 2, o prazo final para renovação do licenciamento é dezembro.",
+          "gabarito": "E",
+          "comentario": "Errado. Para veículos com placa de final 1 e 2, o prazo final é setembro, e não dezembro (art. 1º). Dezembro é dos finais 9 e 0.",
+          "dispositivo": "Res. CONTRAN 110/2000, art. 1º"
+        },
+        {
+          "id": "a39-q08",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Para veículos com placa de final 9 e 0, o prazo final para renovação é setembro.",
+          "gabarito": "E",
+          "comentario": "Errado. Para veículos com placa de final 9 e 0, o prazo final é dezembro, e não setembro (art. 1º). Setembro é dos finais 1 e 2.",
+          "dispositivo": "Res. CONTRAN 110/2000, art. 1º"
+        },
+        {
+          "id": "a39-q09",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Para veículos com placa de final 3, 4 e 5, o prazo final para renovação é novembro.",
+          "gabarito": "E",
+          "comentario": "Errado. Para placas com final 3, 4 e 5, o prazo é outubro, e não novembro (art. 1º). Novembro é para os finais 6, 7 e 8.",
+          "dispositivo": "Res. CONTRAN 110/2000, art. 1º"
+        },
+        {
+          "id": "a39-q10",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Para veículos com placa de final 6, 7 e 8, o prazo final para renovação é outubro.",
+          "gabarito": "E",
+          "comentario": "Errado. Para placas com final 6, 7 e 8, o prazo é novembro, e não outubro (art. 1º). Outubro é para os finais 3, 4 e 5.",
+          "dispositivo": "Res. CONTRAN 110/2000, art. 1º"
+        },
+        {
+          "id": "a39-q11",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O prazo de renovação do licenciamento depende do algarismo final da placa de identificação.",
+          "gabarito": "C",
+          "comentario": "Certo. O prazo de renovação do licenciamento depende do algarismo final da placa de identificação (art. 1º).",
+          "dispositivo": "Res. CONTRAN 110/2000, art. 1º"
+        },
+        {
+          "id": "a39-q12",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O prazo de renovação do licenciamento depende do mês em que o veículo foi comprado, e não do final da placa.",
+          "gabarito": "E",
+          "comentario": "Errado. O prazo de renovação depende do algarismo final da placa (art. 1º), e não do mês em que o veículo foi comprado.",
+          "dispositivo": "Res. CONTRAN 110/2000, art. 1º",
+          "soSimulado": true
+        },
+        {
+          "id": "a39-q13",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Quem estabelece os prazos de renovação, respeitando os limites da tabela, são os órgãos executivos de trânsito dos Estados e do DF.",
+          "gabarito": "C",
+          "comentario": "Certo. Os órgãos executivos de trânsito dos Estados e do DF estabelecem os prazos para renovação do licenciamento anual dos veículos registrados sob sua circunscrição, respeitados os limites fixados na tabela da resolução (art. 1º). A tabela traz o teto, e cada Estado pode antecipar.",
+          "dispositivo": "Res. CONTRAN 110/2000, art. 1º",
+          "soSimulado": true
+        },
+        {
+          "id": "a39-q14",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O prazo de renovação de cada veículo é fixado diretamente pela União, não cabendo aos Estados estabelecer prazos.",
+          "gabarito": "E",
+          "comentario": "Os Estados e o DF estabelecem os prazos, respeitados os limites da tabela.",
+          "dispositivo": "Res. CONTRAN 110/2000, art. 1º",
+          "soSimulado": true
+        },
+        {
+          "id": "a39-q15",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Os agentes de fiscalização de trânsito e rodoviário em todo o território nacional, para efeito de autuação, quando o veículo estiver fora da unidade da federação em que está registrado, devem adotar os prazos estabelecidos na Resolução 110/2000.",
+          "gabarito": "C",
+          "comentario": "Certo. As autoridades e agentes de fiscalização de trânsito e rodoviário em todo o território nacional, para autuar e aplicar penalidades, quando o veículo está fora da unidade da federação em que está registrado, devem adotar os prazos da Resolução 110/2000 (art. 2º). A regra vale para a fiscalização de veículo de outro Estado.",
+          "dispositivo": "Res. CONTRAN 110/2000, art. 2º",
+          "soSimulado": true
+        },
+        {
+          "id": "a39-q16",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O agente de fiscalização, fora do Estado de registro do veículo, está dispensado de observar os prazos da Resolução 110/2000, podendo autuar com base no calendário mais curto do Estado de origem.",
+          "gabarito": "E",
+          "comentario": "Errado. Fora do Estado de registro, o agente deve adotar os prazos da Resolução 110/2000 para autuar (art. 2º), e não o calendário do Estado de origem. O item inverteu a regra.",
+          "dispositivo": "Res. CONTRAN 110/2000, art. 2º",
+          "soSimulado": true
+        },
+        {
+          "id": "a39-q17",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "A Resolução 95/1999 foi substituída em razão de incompatibilidade com os prazos estipulados por alguns Estados para recolhimento do IPVA.",
+          "gabarito": "C",
+          "comentario": "Certo. A Resolução 95/1999 foi substituída por apresentar incompatibilidade com os prazos que alguns Estados fixaram para recolher o IPVA, o que obrigaria os órgãos de trânsito a licenciar veículos cujos donos ainda não tinham pago o imposto (considerandos da Res. 110/2000).",
+          "dispositivo": "Res. CONTRAN 110/2000, considerandos",
+          "soSimulado": true
+        },
+        {
+          "id": "a39-q18",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "A Resolução 110/2000 entrou em vigor na data de sua publicação.",
+          "gabarito": "C",
+          "comentario": "Certo. A Resolução 110/2000 entrou em vigor na data de sua publicação, revogando a Resolução 95/1999 (art. 3º).",
+          "dispositivo": "Res. CONTRAN 110/2000, art. 3º",
+          "soSimulado": true
+        },
+        {
+          "id": "a39-q19",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O CTB determina que o veículo seja licenciado anualmente pelo órgão executivo de trânsito do Estado ou do DF onde estiver registrado.",
+          "gabarito": "C",
+          "comentario": "Certo. Todo veículo automotor, articulado, reboque ou semirreboque deve ser licenciado anualmente, para transitar na via, pelo órgão executivo de trânsito do Estado ou do DF onde estiver registrado (CTB, art. 130). Em caso de transferência de residência ou domicílio, vale, durante o exercício, o licenciamento de origem (§ 2º).",
+          "dispositivo": "CTB, art. 130",
+          "soSimulado": true
+        },
+        {
+          "id": "a39-q21",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O veículo somente será considerado licenciado estando quitados os débitos relativos a tributos, encargos e multas de trânsito e ambientais, vinculados ao veículo, independentemente da responsabilidade pelas infrações cometidas.",
+          "gabarito": "C",
+          "comentario": "Certo. O veículo só é considerado licenciado se estiverem quitados os débitos relativos a tributos, encargos e multas de trânsito e ambientais vinculados a ele, independentemente da responsabilidade pelas infrações cometidas (CTB, art. 131, § 2º). Conduzir veículo não registrado e devidamente licenciado é infração do art. 230, V.",
+          "dispositivo": "CTB, art. 131, § 2º",
+          "soSimulado": true
+        },
+        {
+          "id": "a39-q22",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Conduzir o veículo que não esteja registrado e devidamente licenciado é infração grave, com multa e apreensão do veículo.",
+          "gabarito": "E",
+          "comentario": "Errado. O item trocou a gravidade: o correto é “gravíssima”, e não “grave”. (CTB, art. 230, V).",
+          "dispositivo": "CTB, art. 230, V",
+          "soSimulado": true
+        },
+        {
+          "id": "a39-q23",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "A Resolução 110/2000 foi revogada pela Resolução 1.027/2026, que extinguiu o calendário por final de placa.",
+          "gabarito": "E",
+          "comentario": "No índice do CONTRAN a 110/2000 consta como em vigor; a Res. 1.027/2026 não a menciona como revogada no texto estudado.",
+          "dispositivo": "Res. CONTRAN 110/2000, ementa",
+          "soSimulado": true
+        },
+        {
+          "id": "a39-q24",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Pelo texto da Resolução 110/2000, os prazos da tabela são os limites que os Estados e o DF devem respeitar ao estabelecer os seus calendários.",
+          "gabarito": "C",
+          "comentario": "Certo. Os prazos da tabela do art. 1º são os limites que os Estados e o DF devem respeitar ao fixar seus calendários, conforme a expressão “respeitados os limites fixados na tabela” (art. 1º). Cada Estado define o calendário, desde que não ultrapasse o teto da tabela.",
+          "dispositivo": "Res. CONTRAN 110/2000, art. 1º",
+          "soSimulado": true
+        },
+        {
+          "id": "a39-q25",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O CONTRAN afixou uma tabela de licenciamento a qual todos os DETRAN deverão observar como referência para a definição dos prazos máximos para licenciamento dos veículos neles registrados. Tais prazos de licenciamento não podem ultrapassar os estabelecidos pela referida tabela.",
+          "gabarito": "C",
+          "comentario": "Passo a passo: a Resolução CONTRAN nº 110/2000 fixa o calendário de renovação do licenciamento anual pelo final da placa, e os Estados e o DF estabelecem os prazos de seus veículos respeitando os limites da tabela. A tabela é o limite final: o Estado pode antecipar, mas não ultrapassar. CERTO.",
+          "dispositivo": "Res. CONTRAN 110/2000",
+          "soSimulado": true
+        },
+        {
+          "id": "a39-q26",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Um policial rodoviário federal, em fiscalização feita em 15/11/2018 em outro Estado, constatou que o veículo, de placa final 5, tinha o licenciamento (CRLV) relativo ao ano de 2017. Ao certificar-se de que as placas terminavam em 5, concluiu pela regularidade do veículo e autorizou o condutor a seguir viagem.",
+          "gabarito": "E",
+          "comentario": "Passo a passo: pela tabela da Res. 110/2000, o final de placa 5 (grupo 3, 4 e 5) tem como prazo final o mês de OUTUBRO. Em 15/11/2018, o licenciamento já deveria estar renovado para 2018, mas o CRLV era de 2017. O veículo estava irregular, e o agente não poderia concluir pela regularidade. ERRADO. Macete: 1-2 setembro; 3-4-5 outubro; 6-7-8 novembro; 9-0 dezembro.",
+          "dispositivo": "Res. CONTRAN 110/2000",
+          "soSimulado": true
+        },
+        {
+          "id": "a39-q27",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Na fiscalização de um veículo registrado em outro Estado, o agente de trânsito deve pesquisar a tabela de licenciamento do Estado de registro, e não os prazos fixados pela Resolução do CONTRAN.",
+          "gabarito": "E",
+          "comentario": "Passo a passo: quando o veículo está em Unidade da Federação diferente daquela do registro, o agente adota, para fins de autuação, os prazos fixados pela Resolução do CONTRAN, e não a tabela do Estado de registro. O item inverte a regra. ERRADO.",
+          "dispositivo": "Res. CONTRAN 110/2000",
+          "soSimulado": true
+        },
+        {
+          "id": "a39-q28",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "De acordo com a Resolução CONTRAN nº 110/2000, o prazo limite para licenciamento de veículo com placas finalizando no algarismo 2 é até agosto.",
+          "gabarito": "E",
+          "comentario": "Passo a passo: o final 2 pertence ao grupo 1 e 2, que vence em SETEMBRO (e não em agosto). Os grupos são: 1 e 2 setembro; 3, 4 e 5 outubro; 6, 7 e 8 novembro; 9 e 0 dezembro. ERRADO.",
+          "dispositivo": "Res. CONTRAN 110/2000",
+          "soSimulado": true
+        },
+        {
+          "id": "a39-p01",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "prova",
+            "texto": "PRF 2008 · Cespe",
+            "conferido": true
+          },
+          "enunciado": "O órgão executivo de trânsito de um município pode estabelecer um calendário diverso do definido pelo CONTRAN para a renovação do licenciamento anual, desde que não haja um calendário definido pelo órgão executivo estadual.",
+          "gabarito": "E",
+          "comentario": "Passo a passo: quem estabelece o calendário de licenciamento é o Estado ou o Distrito Federal, respeitada a tabela do CONTRAN. O Município não tem essa competência: o licenciamento é feito pelo órgão executivo de trânsito do ESTADO onde o veículo está registrado (art. 130 do CTB). ERRADO.",
+          "dispositivo": "Res. CONTRAN 110/2000"
+        },
+        {
+          "id": "a39-p02",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "prova",
+            "texto": "PRF 2008 · Cespe",
+            "conferido": true
+          },
+          "enunciado": "Para efeito de autuação e aplicação de penalidades referentes a não renovação de licenciamento anual de veículos, quando o veículo se encontrar em unidade da Federação diferente daquela em que estiver registrado, serão adotados os prazos estabelecidos pela resolução pertinente do CONTRAN.",
+          "gabarito": "C",
+          "comentario": "Passo a passo: a Res. 110/2000 determina que, fora do Estado de registro, os agentes de fiscalização adotam, para fins de autuação e aplicação de penalidades, os prazos estabelecidos na própria resolução. CERTO. Isso evita conflito entre calendários estaduais diferentes.",
+          "dispositivo": "Res. CONTRAN 110/2000"
+        },
+        {
+          "id": "a39-p03",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "prova",
+            "texto": "PRF 2008 · Cespe",
+            "conferido": true
+          },
+          "enunciado": "De acordo com o calendário do CONTRAN, o último dia de janeiro é o prazo final para a renovação do licenciamento dos veículos cujas placas de identificação terminem em 0 e 1.",
+          "gabarito": "E",
+          "comentario": "Passo a passo: os finais 0 e 1 não estão no mesmo grupo. O 1 vai até setembro (junto com o 2), e o 0 até dezembro (junto com o 9). Não existe prazo final em janeiro na tabela. ERRADO.",
+          "dispositivo": "Res. CONTRAN 110/2000"
+        },
+        {
+          "id": "a39-p04",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "prova",
+            "texto": "PRF 2008 · Cespe",
+            "conferido": true
+          },
+          "enunciado": "O órgão executivo de trânsito de um estado pode estabelecer um calendário diverso do definido pelo CONTRAN para a renovação do licenciamento dos veículos registrados sob sua circunscrição, desde que o prazo final para a renovação seja anterior a 1.º de julho.",
+          "gabarito": "E",
+          "comentario": "Passo a passo: o Estado pode fixar prazos diferentes, mas sempre dentro dos limites da tabela do CONTRAN (setembro a dezembro, por final de placa). A regra \"anterior a 1.º de julho\" não existe. ERRADO.",
+          "dispositivo": "Res. CONTRAN 110/2000"
+        }
+      ]
+    }
+  ]
+}

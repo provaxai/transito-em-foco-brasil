@@ -1,0 +1,13 @@
+{
+  "materias": [
+    {
+      "id": "legislacao-transito",
+      "nome": "Legislação de Trânsito",
+      "descricao": "CTB e resoluções do CONTRAN, a partir do texto legal.",
+      "pasta": "legislacao-transito",
+      "cor": "#1b4a96",
+      "capa": "/capas/capa-transito-v3.webp",
+      "ativa": true
+    }
+  ]
+}

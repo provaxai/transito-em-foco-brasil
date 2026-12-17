@@ -1,0 +1,30 @@
+{
+  "titulo": "Prova X · Aula 45, parte 2 · Resolução 1.020/2025 (parte 2): instrutores, examinadores, autoescolas e penalidades",
+  "modelo": "eleven_v4",
+  "vozes": {
+    "ana": "4NRXT5DGqWzIcL6iVqtF",
+    "pedro": "3ULAAai0IVN00DTWA6vF"
+  },
+  "falas": [
+    { "voz": "ana", "texto": "Bem-vindo de volta ao Prova X. Este é o segundo episódio da Aula 45: instrutores e examinadores, autoescolas, entidades de EaD, Senat, fornecedoras de soluções tecnológicas, e as penalidades." },
+    { "voz": "pedro", "texto": "O instrutor ministra aulas de formação e pode atuar de forma autônoma ou vinculada. A autorização é única, e o habilita automaticamente nas duas condições. Ele não precisa de duas autorizações." },
+    { "voz": "ana", "texto": "Os requisitos são os do artigo quarto da Lei 12.302 de 2010, mais certidão negativa de antecedentes criminais. A autorização pode ser suspensa ou cancelada em processo administrativo. Para atuar vinculado, basta indicar o vínculo institucional, e é vedado exigir requisitos distintos pela forma de atuação." },
+    { "voz": "pedro", "texto": "O curso de instrutor é registrado no Renach, e o certificado é digital. A veracidade do certificado é de quem oferta o curso, e não do candidato." },
+    { "voz": "ana", "texto": "Deveres na instrução: urbanidade, pontualidade, veículo em boas condições, manobras só em condições seguras, no máximo um acompanhante, e aula só com a Licença de Aprendizagem, pelo artigo cento e sessenta e três do Código. Os documentos podem ser portados em meio físico ou digital." },
+    { "voz": "pedro", "texto": "O instrutor não pode divulgar dados e imagens sem autorização prévia e expressa do aluno, mesmo sem identificá-lo, nem usar celular não relacionado à atividade durante a instrução." },
+    { "voz": "ana", "texto": "O examinador avalia os exames teóricos e de direção, com urbanidade, seguindo as diretrizes do órgão máximo e as instruções do órgão estadual ou do Distrito Federal, que o designa e fiscaliza. A União não o designa." },
+    { "voz": "pedro", "texto": "É vedado ao examinador atuar contra os princípios da administração pública, dar privilégio ou discriminar, intimidar, e aplicar testes não previstos no Manual Brasileiro de Exames de Direção Veicular." },
+    { "voz": "ana", "texto": "Autoescolas são pessoas jurídicas de direito privado, credenciadas pelo órgão estadual ou do Distrito Federal, para cursos de formação, especialização, reciclagem e formação de instrutor. Podem ser credenciadas para o curso teórico, para as aulas práticas, ou para ambos." },
+    { "voz": "pedro", "texto": "Exigem infraestrutura acessível, recursos didáticos e veículos próprios, locados ou compartilhados. O órgão estadual define o processo de credenciamento e acompanha, controla e avalia cada autoescola de forma sistemática e periódica." },
+    { "voz": "ana", "texto": "As entidades de EaD cumprem requisitos mínimos de homologação do órgão máximo executivo da União. As unidades do Senat são autorizadas pela União, e devem ter interoperabilidade tecnológica, plano de curso e, nas categorias C, D e E, veículos compatíveis." },
+    { "voz": "pedro", "texto": "As fornecedoras de soluções tecnológicas são homologadas pela União, que mantém a lista no sítio. As homologadas podem atuar em todo o território nacional, e não só em um Estado." },
+    { "voz": "ana", "texto": "Os veículos de formação e os eventualmente usados na aprendizagem servem às aulas e exames independentemente da propriedade, sem adaptações exigidas. O veículo de formação leva faixa amarela de vinte centímetros com AUTOESCOLA em preto. O veículo eventual leva faixa branca removível, também de vinte centímetros." },
+    { "voz": "pedro", "texto": "Penalidades. Candidato, instrutor, examinador e órgãos da formação sujeitam-se às penalidades da resolução, sem prejuízo de sanções administrativas, civis e penais. Elas exigem processo administrativo com contraditório e ampla defesa, e não decisão sumária." },
+    { "voz": "ana", "texto": "O candidato sofre eliminação imediata do exame, por fraude, desrespeito ou desobediência. Sofre suspensão de até seis meses, por fraude comprovada, álcool ou drogas, ou violência moral. E sofre cancelamento do processo, por reincidência, fraude grave ou violência física, salvo legítima defesa." },
+    { "voz": "pedro", "texto": "Instrutor e examinador: advertência, suspensão e cancelamento da autorização ou da designação. Órgãos e fornecedoras: advertência, suspensão e cancelamento do credenciamento ou da autorização. O primeiro descumprimento é de advertência." },
+    { "voz": "ana", "texto": "Ações educativas e complementares são permitidas, e a União monitora o desempenho com análise de dados e divulga os resultados. É vedada a transferência de responsabilidade ou a terceirização sem expressa autorização." },
+    { "voz": "pedro", "texto": "Os processos iniciados antes podem ser concluídos pela nova norma, e as relações contratuais seguem o Código de Defesa do Consumidor e o Código Civil. A União fiscaliza direta e permanentemente. A resolução revoga a 789 de 2020 e outras, os casos omissos são resolvidos pelo órgão máximo da União, e ela vigora na data da publicação." },
+    { "voz": "ana", "texto": "O Anexo dois define as modalidades. Presencial: mesmo lugar e mesmo tempo. EaD síncrono: lugares diversos, tempo coincidente. EaD assíncrono: lugares e tempos diversos." },
+    { "voz": "pedro", "texto": "Resumindo: instrutor, autorização única; examinador, designado pelo Estado; autoescola, credenciada pelo Estado; EaD e fornecedoras, homologadas pela União; candidato, eliminação, suspensão de até seis meses e cancelamento. Faça os exercícios. Bons estudos." }
+  ]
+}

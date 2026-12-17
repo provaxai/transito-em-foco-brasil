@@ -1,0 +1,1039 @@
+{
+  "id": "aula-20",
+  "numero": 20,
+  "titulo": "Fiscalização de velocidade e videomonitoramento: Resoluções 798/2020 e 909/2022",
+  "resumoAula": "A Resolução CONTRAN 798/2020 (fiscalização de velocidade, com as alterações da 804/2020) e a Resolução 909/2022 (videomonitoramento): tipos de medidor, exigências do Inmetro, radar fixo e portátil, velocidade considerada, auto de infração, placa R-19 e distâncias, e a fiscalização por câmera em vias sinalizadas.",
+  "edital": "O edital PRF/Cebraspe nº 1/2021 lista dezenas de resoluções do CONTRAN, e várias já foram substituídas (o índice oficial é de 28/10/2026). Esta aula cobre as que tratam de fiscalização de velocidade e de câmera: Res. 798/2020 (em vigor, alterada pela 804/2020; revogou a 396/2011) e Res. 909/2022 (que revogou a 471/2013 e a 532/2015). As demais normas da lista foram estudadas em outras aulas: Res. 969/2022 (placas, Aula 21), 973/2022 (sinalização, Aulas 23 a 26), 993/2023 (equipamentos obrigatórios, Aula 22), 960/2022 (vidros, Aula 29), 970/2022 (iluminação e sinalização veicular, Aula 30), 723/2018 (suspensão, cassação e curso preventivo, Aula 47) e 36/1998 (veículo imobilizado, Aula 38). A Res. 985/2022 (Manual Brasileiro de Fiscalização de Trânsito) não foi estudada. As tabelas do Anexo III da 798 (velocidade medida e velocidade considerada, enquadramento infracional) estão em imagem e não foram lidas.",
+  "tempoEstimadoMin": 90,
+  "radar": {
+    "baseadoEm": "Texto das Resoluções 798/2020 (arts. 1º a 15 e Anexo IV; Anexos I, II, III e V são formulários ou imagens), 804/2020 e 909/2022. Todas as questões são inéditas.",
+    "peso": "Aula de peso 2, mas o radar portátil é o dia a dia do PRF: 60 km/h e 80 km/h (rodovia), 500 m e 2.000 m do radar fixo, levantamento bienal e estudo anual, R-19 e as distâncias do Anexo IV.",
+    "pegadinhasClassicas": [
+      "A Res. 396/2011 foi revogada pela 798/2020; as Res. 471/2013 e 532/2015 foram revogadas pela 909/2022.",
+      "Excesso de velocidade só se caracteriza com medidor de velocidade que indica a velocidade e registra imagem.",
+      "Controlador: levantamento técnico bienal. Redutor: display obrigatório e estudo técnico anual em trecho crítico (raio de 2.500 m na rural, 500 m na urbana).",
+      "Portátil: 60 km/h na via urbana e na estrada; 80 km/h na rodovia; mínimo de 500 m (urbana) ou 2.000 m (rural) de um radar fixo; operado por agente uniformizado e à vista.",
+      "Multa sobre a velocidade considerada (medida menos o erro máximo do Anexo III; acima da tabela, 7%).",
+      "Após a Res. 804/2020: verificação metrológica inicial e periódica (sem os 12 meses fixos); o auto e a notificação trazem a imagem com a placa.",
+      "R-19 antes do radar fixo; placa móvel é vedada; limite por tipo de veículo só entre leve e pesado (3.500 kg).",
+      "Videomonitoramento: infração de circulação e conduta, em via sinalizada, com a forma de constatação no campo observação."
+    ]
+  },
+  "blocos": [
+    {
+      "id": "a20-b1",
+      "titulo": "Medidor de velocidade: o que é e quais os tipos (arts. 1º a 3º)",
+      "incidencia": "alta",
+      "lei": {
+        "artigo": "Res. CONTRAN 798/2020, arts. 1º a 3º",
+        "texto": "Art. 1º Esta Resolução dispõe sobre requisitos técnicos mínimos para a fiscalização da velocidade de veículos automotores, elétricos, reboques e semirreboques.\n\nArt. 2º A medição de velocidade que exceda o limite regulamentar para o local, desenvolvida pelos veículos automotores, elétricos, reboques e semirreboques nas vias terrestres abertas à circulação, deve ser efetuada por medidor de velocidade nos termos desta Resolução.\n\n§ 1º Considera-se medidor de velocidade o instrumento ou equipamento de aferição destinado a fiscalizar o limite máximo de velocidade regulamentado para o local, que indique a velocidade medida e contenha dispositivo registrador de imagem que comprove o cometimento da infração.\n\n§ 2º A medição de velocidade, por meio do medidor descrito no § 1º, é indispensável para a caracterização das infrações de trânsito de excesso de velocidade.\n\nArt. 3º Os medidores de velocidade são do tipo:\n\nI - fixo: medidor de velocidade com registro de imagem instalado em local definido e em caráter duradouro, podendo ser especificado como:\n\na) controlador: medidor de velocidade destinado a fiscalizar o limite máximo de velocidade da via ou de seu ponto específico, sinalizado por meio de placa R-19; ou\n\nb) redutor: medidor de velocidade, obrigatoriamente dotado de display, destinado a fiscalizar a redução pontual de velocidade estabelecida em relação à velocidade diretriz da via, por meio de sinalização com placa R-19, em trechos críticos e de vulnerabilidade dos usuários da via.\n\nII - portátil: medidor de velocidade com registro de imagem, podendo ser instalado em viatura caracterizada estacionada, em tripé, suporte fixo ou manual, usado ostensivamente como controlador em via ou em seu ponto específico, que apresente limite de velocidade igual ou superior a 60 km/h.\n\n§ 1º Considera-se display painel eletrônico que exibe a velocidade registrada por medidor de velocidade do tipo fixo.\n\n§ 2º Em vias com duas ou mais faixas de circulação no mesmo sentido, deve-se instalar um display para cada faixa, em ambos os lados da via ou em pórtico ou semipórtico sobre a via."
+      },
+      "explicacao": "**Situação do edital:** a **Resolução CONTRAN 396/2011**, dos radares, foi **revogada pela Resolução 798/2020** (art. 14), que vale hoje e foi **alterada pela Resolução 804/2020**. Esta aula ensina a **798 já com as mudanças da 804** e termina com a **Resolução 909/2022**, do videomonitoramento, que **substituiu as Resoluções 471/2013 e 532/2015**.\n\n**Regra de base (art. 2º):** a medição de velocidade que exceda o limite regulamentar do local deve ser feita por **medidor de velocidade**. **Medidor** é o instrumento ou equipamento que **indica a velocidade medida** e tem **dispositivo registrador de imagem** que comprova a infração. Sem esse medidor, **não se caracteriza o excesso de velocidade (§ 2º)**: o “olhômetro” não autua.\n\n**Tipos (art. 3º):** o medidor é **FIXO** ou **PORTÁTIL**.\n\n**Fixo:** instalado em local definido e em **caráter duradouro**, pode ser de dois subtipos: **controlador**, que fiscaliza o **limite máximo** da via ou de um ponto específico, sinalizado com a placa **R-19**; e **redutor**, que **obrigatoriamente tem display** e fiscaliza uma **redução pontual** de velocidade em relação à velocidade diretriz da via, também com R-19, em **trechos críticos e de vulnerabilidade** dos usuários.\n\n**Portátil:** com registro de imagem, pode ficar em **viatura caracterizada estacionada, tripé, suporte fixo ou manual**, usado **ostensivamente como controlador**, em via com limite **igual ou superior a 60 km/h**.\n\n**Display (§§ 1º e 2º do art. 3º):** painel eletrônico que **exibe a velocidade registrada** pelo medidor **fixo**; em vias com **duas ou mais faixas no mesmo sentido**, **um display por faixa**, nos dois lados da via ou em pórtico ou semipórtico.",
+      "resumo": [
+        "A Res. 798/2020 revogou a Res. 396/2011 e foi alterada pela Res. 804/2020.",
+        "A velocidade que excede o limite deve ser medida por medidor de velocidade, que indica a velocidade e registra imagem.",
+        "A medição por medidor é indispensável para caracterizar o excesso de velocidade.",
+        "Medidores: fixo (controlador ou redutor) e portátil.",
+        "Controlador fiscaliza o limite máximo da via ou de ponto específico, com placa R-19; redutor tem display obrigatório e fiscaliza redução pontual em trechos críticos.",
+        "Portátil: viatura caracterizada, tripé, suporte fixo ou manual, usado ostensivamente, em via com limite de 60 km/h ou mais.",
+        "Display: painel que exibe a velocidade do medidor fixo; um por faixa em vias com duas ou mais faixas por sentido."
+      ],
+      "macete": "SEM MEDIDOR (com imagem) NÃO HÁ EXCESSO DE VELOCIDADE. Fixo = controlador (limite) ou redutor (display, trecho crítico). Portátil: ostensivo, via de 60 km/h ou mais.",
+      "pegadinhas": [
+        "Dizer que a Res. 396/2011 continua em vigor (foi revogada pela 798/2020).",
+        "Dizer que o excesso de velocidade pode ser caracterizado só pela estimativa do agente (a medição por medidor é indispensável).",
+        "Dizer que o redutor não precisa de display (é obrigatoriamente dotado de display).",
+        "Dizer que o portátil pode ser usado de forma velada (é usado ostensivamente).",
+        "Dizer que o medidor portátil serve em qualquer via (só em via com limite de 60 km/h ou mais).",
+        "Dizer que o display é exigido no medidor portátil (é do medidor fixo)."
+      ],
+      "questoes": [
+        {
+          "id": "a20-q01",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "A Resolução CONTRAN nº 396/2011 foi revogada pela Resolução CONTRAN nº 798/2020, que dispõe sobre requisitos técnicos mínimos para a fiscalização da velocidade.",
+          "gabarito": "C",
+          "comentario": "Certo. A Resolução CONTRAN nº 798/2020, que fixa os requisitos técnicos mínimos para a fiscalização de velocidade, revogou a Resolução nº 396/2011 (art. 14) e entrou em vigor em 1º de novembro de 2020 (art. 15). Questão antiga baseada na 396 pode trazer regras que já não valem.",
+          "dispositivo": "Res. 798/2020, art. 14"
+        },
+        {
+          "id": "a20-q02",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "A medição de velocidade que exceda o limite regulamentar para o local deve ser efetuada por medidor de velocidade, e essa medição é indispensável para a caracterização das infrações de excesso de velocidade.",
+          "gabarito": "C",
+          "comentario": "Certo. A medição de velocidade que exceda o limite regulamentar deve ser feita por medidor de velocidade (art. 2º, caput), e essa medição é indispensável para caracterizar as infrações de excesso de velocidade (§ 2º). Sem medidor, não há multa por excesso de velocidade.",
+          "dispositivo": "Res. 798/2020, art. 2º"
+        },
+        {
+          "id": "a20-q03",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O medidor de velocidade é o instrumento ou equipamento de aferição que indica a velocidade medida e contém dispositivo registrador de imagem que comprova o cometimento da infração.",
+          "gabarito": "C",
+          "comentario": "Certo. Medidor de velocidade é o instrumento ou equipamento de aferição, destinado a fiscalizar o limite máximo de velocidade regulamentado, que indica a velocidade medida e contém dispositivo registrador de imagem que comprova a infração (art. 2º, § 1º). Os dois requisitos são cumulativos: indicar a velocidade e registrar imagem.",
+          "dispositivo": "Res. 798/2020, art. 2º, § 1º"
+        },
+        {
+          "id": "a20-q04",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O excesso de velocidade pode ser caracterizado apenas pela estimativa visual do agente de trânsito, dispensado o uso de medidor.",
+          "gabarito": "E",
+          "comentario": "A medição por medidor de velocidade é indispensável (art. 2º, § 2º).",
+          "dispositivo": "Res. 798/2020, art. 2º, § 2º"
+        },
+        {
+          "id": "a20-q05",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Os medidores de velocidade são do tipo fixo ou portátil.",
+          "gabarito": "C",
+          "comentario": "Certo. Os medidores de velocidade são de dois tipos: fixo (instalado em local definido e em caráter duradouro) e portátil (art. 3º, I e II). Dentro do fixo há o controlador e o redutor.",
+          "dispositivo": "Res. 798/2020, art. 3º"
+        },
+        {
+          "id": "a20-q06",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O medidor fixo do tipo controlador é destinado a fiscalizar o limite máximo de velocidade da via ou de seu ponto específico, sinalizado por meio de placa R-19.",
+          "gabarito": "C",
+          "comentario": "Certo. O medidor fixo do tipo controlador fiscaliza o limite máximo de velocidade da via ou de seu ponto específico, sinalizado por meio de placa R-19 (art. 3º, I, a). O controlador fiscaliza o limite da via; o redutor fiscaliza uma redução pontual de velocidade.",
+          "dispositivo": "Res. 798/2020, art. 3º, I, “a”"
+        },
+        {
+          "id": "a20-q07",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O medidor fixo do tipo redutor é obrigatoriamente dotado de display e destina-se a fiscalizar a redução pontual de velocidade estabelecida em relação à velocidade diretriz da via, em trechos críticos e de vulnerabilidade dos usuários.",
+          "gabarito": "C",
+          "comentario": "Certo. O medidor fixo do tipo redutor é obrigatoriamente dotado de display e fiscaliza a redução pontual de velocidade, em relação à velocidade diretriz da via, em trechos críticos e de vulnerabilidade dos usuários (art. 3º, I, b). O display obrigatório é o que o distingue do controlador.",
+          "dispositivo": "Res. 798/2020, art. 3º, I, “b”"
+        },
+        {
+          "id": "a20-q08",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O medidor do tipo redutor pode dispensar o display, desde que haja placa R-19.",
+          "gabarito": "E",
+          "comentario": "O redutor é obrigatoriamente dotado de display (art. 3º, I, “b”).",
+          "dispositivo": "Res. 798/2020, art. 3º, I, “b”"
+        },
+        {
+          "id": "a20-q09",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O medidor portátil pode ser instalado em viatura caracterizada estacionada, em tripé, suporte fixo ou manual, e usado ostensivamente como controlador em via que apresente limite de velocidade igual ou superior a 240 km/h.",
+          "gabarito": "E",
+          "comentario": "Errado. O item trocou “60 km/h” por “240 km/h”; o correto é “60 km/h”. (Res. 798/2020, art. 3º, II).",
+          "dispositivo": "Res. 798/2020, art. 3º, II"
+        },
+        {
+          "id": "a20-q10",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Considera-se display o painel eletrônico que exibe a velocidade registrada por medidor de velocidade do tipo fixo, devendo haver um display para cada faixa em vias com duas ou mais faixas no mesmo sentido.",
+          "gabarito": "C",
+          "comentario": "Certo. Display é o painel eletrônico que exibe a velocidade registrada por medidor do tipo fixo (art. 3º, § 1º). Em vias com duas ou mais faixas no mesmo sentido, instala-se um display para cada faixa, em ambos os lados da via ou em pórtico ou semipórtico (§ 2º).",
+          "dispositivo": "Res. 798/2020, art. 3º, §§ 1º e 2º"
+        }
+      ]
+    },
+    {
+      "id": "a20-b2",
+      "titulo": "Exigências do aparelho: Inmetro, verificação e registros (art. 4º, com a Res. 804/2020)",
+      "incidencia": "alta",
+      "lei": {
+        "artigo": "Res. CONTRAN 798/2020, art. 4º (redação da Res. 804/2020)",
+        "texto": "Art. 4º Os medidores de velocidade devem observar:\n\nI - requisitos metrológicos:\n\na) ter seu modelo aprovado pelo Instituto Nacional de Metrologia, Qualidade e Tecnologia (Inmetro), atendendo à legislação metrológica em vigor e aos requisitos estabelecidos nesta Resolução;\n\nb) ser aprovado em verificação metrológica inicial pelo Inmetro ou entidade por ele delegada; e\n\nc) ser aprovado pelo Inmetro ou entidade por ele delegada, em verificação metrológica periódica, de acordo com a regulamentação técnica metrológica vigente;\n\nII - requisitos técnicos:\n\na) registrar a velocidade medida do veículo em km/h;\n\nb) registrar a contagem volumétrica de tráfego;\n\nc) registrar a latitude e longitude do local de operação; e\n\nd) possuir tecnologia de Reconhecimento Óptico de Caracteres (OCR).\n\nParágrafo único. As aprovações previstas nas alíneas b e c do inciso I poderão ser substituídas por procedimento previsto em regulamentação metrológica vigente."
+      },
+      "explicacao": "**O que mudou com a 804/2020:** a 798, no texto original, exigia verificação do Inmetro “com **periodicidade mínima de doze meses**”. A **Resolução 804/2020 trocou isso**: agora é **verificação metrológica inicial** e **verificação metrológica periódica, de acordo com a regulamentação metrológica vigente**. **Não há mais o prazo fixo de 12 meses no texto da resolução**; é a regulamentação metrológica que define a periodicidade. Questão que diga “verificação a cada 12 meses, nos termos da 798” está presa ao texto antigo.\n\n**Requisitos metrológicos (inciso I):** (a) **modelo aprovado pelo Inmetro**; (b) **aprovação em verificação metrológica inicial** pelo Inmetro ou entidade por ele delegada; (c) **aprovação em verificação metrológica periódica**, conforme a regulamentação técnica.\n\n**Requisitos técnicos (inciso II):** o medidor deve (a) **registrar a velocidade medida em km/h**; (b) **registrar a contagem volumétrica de tráfego**; (c) **registrar latitude e longitude** do local de operação; (d) possuir **OCR** (Reconhecimento Óptico de Caracteres, que lê a placa na imagem).\n\n**Parágrafo único (incluído pela 804):** as aprovações das alíneas b e c **podem ser substituídas** por procedimento previsto na regulamentação metrológica vigente.\n\n**Atenção:** a exigência de **latitude e longitude** e de **OCR** **não se aplica aos medidores portáteis em uso** até 1º de novembro de 2020 (art. 13, § 1º, na redação da 804; veja o bloco final).",
+      "resumo": [
+        "Modelo do medidor aprovado pelo Inmetro.",
+        "Aprovação em verificação metrológica inicial pelo Inmetro ou entidade delegada.",
+        "Aprovação em verificação metrológica periódica, conforme a regulamentação metrológica (a Res. 804 retirou o prazo fixo de 12 meses do texto).",
+        "O medidor registra a velocidade em km/h, a contagem volumétrica de tráfego, a latitude e a longitude, e tem OCR.",
+        "As aprovações inicial e periódica podem ser substituídas por procedimento da regulamentação metrológica vigente."
+      ],
+      "macete": "INMETRO: modelo + verificação INICIAL + PERIÓDICA (sem “12 meses” fixo desde a 804). Registra: km/h, contagem de tráfego, latitude e longitude, e tem OCR.",
+      "pegadinhas": [
+        "Dizer que a verificação metrológica deve ser feita a cada doze meses, pela 798 (a 804 trocou por verificação periódica conforme a regulamentação).",
+        "Dizer que o modelo do medidor é aprovado pelo CONTRAN (é aprovado pelo Inmetro).",
+        "Esquecer a contagem volumétrica de tráfego ou a latitude e longitude entre os requisitos.",
+        "Dizer que OCR é a verificação periódica (OCR é o reconhecimento óptico de caracteres da placa).",
+        "Dizer que as exigências de latitude, longitude e OCR valem para todos os portáteis já em uso (não valem para os em uso até a entrada em vigor da resolução)."
+      ],
+      "questoes": [
+        {
+          "id": "a20-q11",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Os medidores de velocidade devem ter seu modelo aprovado pelo Inmetro, atendendo à legislação metrológica em vigor e aos requisitos da resolução.",
+          "gabarito": "C",
+          "comentario": "Certo. O modelo do medidor de velocidade deve ser aprovado pelo Inmetro, atendendo à legislação metrológica em vigor e aos requisitos da resolução (art. 4º, I, a). O CONTRAN não aprova o modelo.",
+          "dispositivo": "Res. 798/2020, art. 4º, I, “a”"
+        },
+        {
+          "id": "a20-q12",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Os medidores devem ser aprovados em verificação metrológica inicial e em verificação metrológica periódica, pelo Inmetro ou entidade por ele delegada, de acordo com a regulamentação técnica metrológica vigente.",
+          "gabarito": "C",
+          "comentario": "Certo. O medidor deve ser aprovado em verificação metrológica inicial (pelo Inmetro ou entidade por ele delegada) e em verificação metrológica periódica, de acordo com a regulamentação técnica metrológica vigente (art. 4º, I, b e c, na redação da Res. 804/2020). São duas verificações, além da aprovação do modelo.",
+          "dispositivo": "Res. 798/2020, art. 4º, I"
+        },
+        {
+          "id": "a20-q13",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Pela redação atual da Resolução 798/2020, a verificação metrológica do medidor deve ser feita com periodicidade mínima fixa de doze meses.",
+          "gabarito": "E",
+          "comentario": "A Res. 804/2020 substituiu o texto: a verificação é periódica, de acordo com a regulamentação metrológica vigente, sem o prazo fixo de doze meses na resolução.",
+          "dispositivo": "Res. 798/2020, art. 4º, I, “c”"
+        },
+        {
+          "id": "a20-q14",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O medidor de velocidade deve registrar a velocidade medida do veículo em km/h, a contagem volumétrica de tráfego e a latitude e longitude do local de operação.",
+          "gabarito": "C",
+          "comentario": "Certo. Entre os requisitos técnicos, o medidor deve registrar a velocidade medida do veículo em km/h, a contagem volumétrica de tráfego e a latitude e longitude do local de operação (art. 4º, II, a, b e c). A tecnologia de reconhecimento óptico de caracteres (OCR) é a alínea d.",
+          "dispositivo": "Res. 798/2020, art. 4º, II"
+        },
+        {
+          "id": "a20-q15",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O medidor de velocidade deve possuir tecnologia de Reconhecimento Óptico de Caracteres (OCR).",
+          "gabarito": "C",
+          "comentario": "Certo. O medidor de velocidade deve possuir tecnologia de Reconhecimento Óptico de Caracteres (OCR) (art. 4º, II, d). O OCR lê automaticamente a placa registrada na imagem.",
+          "dispositivo": "Res. 798/2020, art. 4º, II, “d”"
+        },
+        {
+          "id": "a20-q16",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "As aprovações de verificação metrológica inicial e periódica poderão ser substituídas por procedimento previsto em regulamentação metrológica vigente.",
+          "gabarito": "C",
+          "comentario": "Certo. As aprovações de verificação metrológica inicial e periódica (art. 4º, I, b e c) podem ser substituídas por procedimento previsto em regulamentação metrológica vigente (parágrafo único, incluído pela Res. 804/2020).",
+          "dispositivo": "Res. 798/2020, art. 4º, parágrafo único"
+        },
+        {
+          "id": "a20-q17",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O modelo do medidor de velocidade é aprovado pelo CONTRAN, e não pelo Inmetro.",
+          "gabarito": "E",
+          "comentario": "Errado. O modelo do medidor de velocidade é aprovado pelo Inmetro (Instituto Nacional de Metrologia, Qualidade e Tecnologia), e não pelo CONTRAN (art. 4º, I, a). Medidor é questão de metrologia, que é competência do Inmetro.",
+          "dispositivo": "Res. 798/2020, art. 4º, I, “a”"
+        }
+      ]
+    },
+    {
+      "id": "a20-b3",
+      "titulo": "Radar fixo: quem instala, levantamento, estudo e trecho crítico (arts. 5º e 6º)",
+      "incidencia": "alta",
+      "lei": {
+        "artigo": "Res. CONTRAN 798/2020, arts. 5º e 6º",
+        "texto": "Art. 5º Cabe ao órgão ou entidade com circunscrição sobre a via determinar a localização, a sinalização, a instalação e a operação dos medidores de velocidade.\n\nArt. 6º A instalação e operação de medidores de velocidade do tipo fixo deve atender aos seguintes requisitos:\n\nI - para os controladores de velocidade, realizar Levantamento Técnico, com periodicidade bienal, para verificação ou readequação da sinalização instalada ao longo da via, na forma do ANEXO I;\n\nII - para os redutores de velocidade, realizar Estudo Técnico, com periodicidade anual, em trechos críticos, com índices de acidentes, ou locais onde haja vulnerabilidade dos usuários da via, de modo a se comprovar a necessidade de redução pontual da velocidade, na forma do ANEXO II.\n\n§ 1º Os Levantamentos Técnicos e/ou Estudos Técnicos deverão ser refeitos sempre que houver:\n\nI - readequação dos limites de velocidade da via;\n\nII - alteração da estrutura viária;\n\nIII - mudança do sentido do fluxo;\n\nIV - alteração da competência sobre a circunscrição da via; e\n\nV - mudança de local do medidor de velocidade.\n\n§ 2º Considera-se trecho crítico o segmento de via inscrito em área circular que concentre número de acidentes com mortes e lesões no trânsito considerado significativo pela autoridade de trânsito com circunscrição sobre a via, cujo raio é de:\n\nI - 2.500 m (dois mil e quinhentos metros) nas vias rurais; e\n\nII - 500 m (quinhentos metros) nas vias urbanas ou rurais com características urbanas.\n\n§ 3º Os Levantamentos Técnicos e os Estudos Técnicos devem:\n\nI - estar disponíveis ao público na sede do órgão ou entidade executivo de trânsito ou rodoviário com circunscrição sobre a via e em seu site na rede mundial de computadores; e\n\nII - ser encaminhados aos órgãos recursais quando solicitados.\n\n§ 4º Os medidores de velocidade do tipo fixo não podem ser afixados em árvores, marquises, passarelas, postes de energia elétrica, ou qualquer outra obra de engenharia, de modo velado ou não ostensivo.\n\n§ 5º É dispensada a presença da autoridade de trânsito e de seus agentes no local de operação de medidores de velocidade do tipo fixo."
+      },
+      "explicacao": "**Quem decide (art. 5º):** o **órgão ou entidade com circunscrição sobre a via** determina a **localização, a sinalização, a instalação e a operação** dos medidores.\n\n**Papelada obrigatória do radar fixo (art. 6º):** para os **controladores**, **Levantamento Técnico** com periodicidade **BIENAL** (a cada **2 anos**), para verificar ou readequar a sinalização ao longo da via (modelo do **Anexo I**). Para os **redutores**, **Estudo Técnico** com periodicidade **ANUAL**, em **trechos críticos**, com índices de acidentes ou locais de vulnerabilidade, para comprovar a necessidade da redução pontual (modelo do **Anexo II**). **Mnemônico: controlador = bienal; redutor = anual.**\n\n**Quando refazer (§ 1º):** sempre que houver **readequação dos limites de velocidade**, **alteração da estrutura viária**, **mudança do sentido do fluxo**, **alteração da competência sobre a circunscrição da via** ou **mudança de local do medidor**.\n\n**Trecho crítico (§ 2º):** segmento de via **inscrito em área circular** que concentra número significativo de acidentes com mortes e lesões. O **raio** é de **2.500 m nas vias rurais** e **500 m nas vias urbanas ou rurais com características urbanas**.\n\n**Transparência (§ 3º):** levantamentos e estudos ficam **disponíveis ao público na sede do órgão e no site** e são **encaminhados aos órgãos recursais** (JARI e CETRAN, da **Aula 14**) quando solicitados.\n\n**Proibições e dispensas:** o medidor **fixo** **não pode ser afixado em árvores, marquises, passarelas, postes de energia ou outra obra de engenharia “de modo velado ou não ostensivo” (§ 4º)**; é **dispensada a presença do agente** no local de operação do medidor fixo (§ 5º).",
+      "resumo": [
+        "O órgão com circunscrição sobre a via determina localização, sinalização, instalação e operação dos medidores.",
+        "Controladores: Levantamento Técnico bienal (Anexo I). Redutores: Estudo Técnico anual em trechos críticos (Anexo II).",
+        "Refazer levantamento ou estudo quando mudarem os limites, a estrutura viária, o sentido do fluxo, a competência sobre a via ou o local do medidor.",
+        "Trecho crítico: área circular com raio de 2.500 m em vias rurais e 500 m em vias urbanas ou rurais com características urbanas.",
+        "Levantamentos e estudos ficam disponíveis ao público na sede e no site e são enviados aos órgãos recursais quando solicitados.",
+        "Medidor fixo não pode ficar velado ou não ostensivo (árvores, marquises, passarelas, postes).",
+        "É dispensada a presença do agente no local do medidor fixo."
+      ],
+      "macete": "CONTROLADOR = levantamento BIENAL (2 anos). REDUTOR = estudo ANUAL. Trecho crítico: raio 2.500 m (rural) e 500 m (urbano). Fixo: nunca escondido; agente dispensado.",
+      "pegadinhas": [
+        "Trocar bienal (controlador) por anual, ou o contrário (redutor é anual).",
+        "Dizer que o trecho crítico tem raio de 1.000 m (são 2.500 m nas vias rurais e 500 m nas urbanas).",
+        "Dizer que o levantamento técnico é refeito só a cada 2 anos, mesmo se mudar o limite de velocidade (deve ser refeito sempre que houver as mudanças do § 1º).",
+        "Dizer que o radar fixo precisa de agente no local (a presença é dispensada).",
+        "Dizer que o medidor fixo pode ser instalado de forma velada (é proibido).",
+        "Dizer que levantamentos e estudos são sigilosos (ficam disponíveis ao público e ao site)."
+      ],
+      "questoes": [
+        {
+          "id": "a20-q18",
+          "tipo": "me",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Segundo a Resolução CONTRAN nº 798/2020, o Levantamento Técnico exigido para os controladores de velocidade do tipo fixo deve ter periodicidade:",
+          "opcoes": [
+            "semestral.",
+            "anual.",
+            "bienal.",
+            "trienal.",
+            "quinquenal."
+          ],
+          "gabarito": "C",
+          "comentario": "Art. 6º, I: Levantamento Técnico com periodicidade bienal. O Estudo Técnico dos redutores é anual (inciso II).",
+          "dispositivo": "Res. 798/2020, art. 6º, I"
+        },
+        {
+          "id": "a20-q19",
+          "tipo": "me",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O raio da área circular que define o trecho crítico, nas vias rurais, é de:",
+          "opcoes": [
+            "500 m.",
+            "1.000 m.",
+            "1.500 m.",
+            "2.000 m.",
+            "2.500 m."
+          ],
+          "gabarito": "E",
+          "comentario": "Art. 6º, § 2º, I: 2.500 m nas vias rurais. Nas urbanas ou rurais com características urbanas, 500 m.",
+          "dispositivo": "Res. 798/2020, art. 6º, § 2º"
+        },
+        {
+          "id": "a20-q20",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Cabe ao órgão ou entidade com circunscrição sobre a via determinar a localização, a sinalização, a instalação e a operação dos medidores de velocidade.",
+          "gabarito": "C",
+          "comentario": "Certo. Cabe ao órgão ou entidade com circunscrição sobre a via determinar a localização, a sinalização, a instalação e a operação dos medidores de velocidade (art. 5º). A decisão é de quem tem a via, e não de órgão central.",
+          "dispositivo": "Res. 798/2020, art. 5º"
+        },
+        {
+          "id": "a20-q21",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Para os redutores de velocidade, deve ser realizado Estudo Técnico, com periodicidade anual, em trechos críticos, com índices de acidentes, ou locais onde haja vulnerabilidade dos usuários da via.",
+          "gabarito": "C",
+          "comentario": "Certo. Para os redutores de velocidade, deve ser feito Estudo Técnico, com periodicidade anual, em trechos críticos, com índices de acidentes, ou locais de vulnerabilidade dos usuários (art. 6º, II). Para os controladores, o Levantamento Técnico é bienal (inciso I).",
+          "dispositivo": "Res. 798/2020, art. 6º, II"
+        },
+        {
+          "id": "a20-q22",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Os Levantamentos Técnicos e Estudos Técnicos deverão ser refeitos sempre que houver readequação dos limites de velocidade da via, alteração da estrutura viária, mudança do sentido do fluxo, alteração da competência sobre a circunscrição da via ou mudança de local do medidor.",
+          "gabarito": "C",
+          "comentario": "Certo. Levantamentos e Estudos Técnicos são refeitos sempre que houver readequação dos limites de velocidade da via, alteração da estrutura viária, mudança do sentido do fluxo, alteração da competência sobre a circunscrição da via ou mudança de local do medidor (art. 6º, § 1º, I a V). São cinco hipóteses.",
+          "dispositivo": "Res. 798/2020, art. 6º, § 1º"
+        },
+        {
+          "id": "a20-q23",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O Levantamento Técnico do controlador só precisa ser refeito a cada dois anos, ainda que o limite de velocidade da via seja alterado nesse período.",
+          "gabarito": "E",
+          "comentario": "Deve ser refeito sempre que houver readequação dos limites de velocidade, entre outras hipóteses (art. 6º, § 1º).",
+          "dispositivo": "Res. 798/2020, art. 6º, § 1º"
+        },
+        {
+          "id": "a20-q24",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Considera-se trecho crítico o segmento de via inscrito em área circular que concentre número de acidentes com mortes e lesões considerado significativo pela autoridade de trânsito, com raio de 2.000 m nas vias urbanas ou rurais com características urbanas.",
+          "gabarito": "E",
+          "comentario": "Errado. O item trocou “500 m” por “2.000 m”; o correto é “500 m”. (Res. 798/2020, art. 6º, § 2º).",
+          "dispositivo": "Res. 798/2020, art. 6º, § 2º"
+        },
+        {
+          "id": "a20-q25",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Os Levantamentos Técnicos e os Estudos Técnicos devem estar disponíveis ao público na sede do órgão e em seu site, e ser encaminhados aos órgãos recursais quando solicitados.",
+          "gabarito": "C",
+          "comentario": "Certo. Os Levantamentos e Estudos Técnicos devem estar disponíveis ao público na sede do órgão e em seu site, e ser encaminhados aos órgãos recursais quando solicitados (art. 6º, § 3º). O condutor pode consultá-los.",
+          "dispositivo": "Res. 798/2020, art. 6º, § 3º"
+        },
+        {
+          "id": "a20-q26",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Os medidores de velocidade do tipo fixo não podem ser afixados em árvores, marquises, passarelas, postes de energia elétrica ou outra obra de engenharia, de modo velado ou não ostensivo.",
+          "gabarito": "C",
+          "comentario": "Certo. Os medidores do tipo fixo não podem ser afixados em árvores, marquises, passarelas, postes de energia elétrica ou qualquer outra obra de engenharia, de modo velado ou não ostensivo (art. 6º, § 4º). O equipamento tem de ser visível, e não escondido.",
+          "dispositivo": "Res. 798/2020, art. 6º, § 4º"
+        },
+        {
+          "id": "a20-q27",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "É dispensada a presença da autoridade de trânsito e de seus agentes no local de operação de medidores de velocidade do tipo fixo.",
+          "gabarito": "C",
+          "comentario": "Certo. É dispensada a presença da autoridade de trânsito e de seus agentes no local de operação de medidores do tipo fixo (art. 6º, § 5º). Para o portátil, ao contrário, o equipamento só é usado por autoridade ou agente uniformizado (art. 7º, § 4º).",
+          "dispositivo": "Res. 798/2020, art. 6º, § 5º"
+        }
+      ]
+    },
+    {
+      "id": "a20-b4",
+      "titulo": "Radar portátil: onde pode, planejamento e distância do radar fixo (art. 7º)",
+      "incidencia": "alta",
+      "lei": {
+        "artigo": "Res. CONTRAN 798/2020, art. 7º",
+        "texto": "Art. 7º O uso de medidores do tipo portátil para a fiscalização do excesso de velocidade é restrito às seguintes situações:\n\nI - nas vias urbanas e rurais com características urbanas, quando a velocidade máxima permitida for igual ou superior a 60 km/h (sessenta quilômetros por hora); e\n\nII - nas vias rurais, quando a velocidade máxima permitida for igual ou superior a:\n\na) 80 km/h (oitenta quilômetros por hora), em rodovia; e\n\nb) 60 km/h (sessenta quilômetros por hora), em estrada.\n\n§ 1º Para utilização do equipamento portátil, deve ser realizado planejamento operacional prévio em trechos ou locais:\n\nI - com potencial ocorrência de acidentes de trânsito;\n\nII - que tenham histórico de acidentes de trânsito que geraram mortes ou lesões; ou\n\nIII - em que haja recorrente inobservância dos limites de velocidade previstos para a referida via ou trecho.\n\n§ 2º O órgão ou entidade com circunscrição sobre a via deve mapear e publicar em seu site na rede mundial de computadores relação de trechos ou locais em que está apto a ser fiscalizado o excesso de velocidade por meio de equipamento portátil.\n\n§ 3º Nos locais em que houver instalado medidor de velocidade do tipo fixo, os medidores de velocidade portáteis somente podem ser utilizados a uma distância mínima de:\n\nI - 500 m (quinhentos metros), em vias urbanas e em trechos de vias rurais com características de via urbana; e\n\nII - 2.000 m (dois mil metros), para os demais trechos de vias rurais.\n\n§ 4º Os medidores de velocidade do tipo portátil somente devem ser utilizados por autoridade de trânsito ou seu agente, no exercício regular de suas funções, devidamente uniformizados, em ações de fiscalização, não podendo haver obstrução da visibilidade, do equipamento e de seu operador, por placas, árvores, postes, passarelas, pontes, viadutos, marquises, ou qualquer outra forma que impeça a sua ostensividade."
+      },
+      "explicacao": "**Este é o artigo que mais interessa ao PRF**, que opera o **radar portátil** na rodovia federal.\n\n**Onde pode (art. 7º):** o uso do medidor portátil é **restrito** a: **(I) vias urbanas e rurais com características urbanas, quando a velocidade máxima permitida for IGUAL OU SUPERIOR a 60 km/h**; **(II) vias rurais, quando a velocidade máxima for igual ou superior a: (a) 80 km/h em RODOVIA; (b) 60 km/h em ESTRADA**. Ou seja: **na rodovia, o portátil só vale se o limite for de 80 km/h ou mais**. **Mnemônico: “60 na cidade e na estrada; 80 na rodovia.”**\n\n**Planejamento prévio (§ 1º):** antes de usar o portátil, o órgão deve fazer **planejamento operacional** em trechos ou locais **(I) com potencial de acidentes; (II) com histórico de acidentes com mortes ou lesões; ou (III) com recorrente desrespeito aos limites de velocidade**.\n\n**Transparência (§ 2º):** o órgão deve **mapear e publicar no site** a **relação de trechos ou locais** em que está apto a fiscalizar com **equipamento portátil**.\n\n**Distância do radar fixo (§ 3º):** onde há medidor **fixo**, o **portátil só pode ser usado a uma distância mínima de 500 m** em vias urbanas e trechos rurais de características urbanas, e de **2.000 m** nos demais trechos rurais. **Mnemônico: 500 m na cidade, 2 km na estrada.**\n\n**Quem opera (§ 4º):** só **autoridade de trânsito ou seu agente**, no exercício regular das funções, **devidamente uniformizados**, em ações de fiscalização, **sem obstrução da visibilidade** do equipamento e do operador (placas, árvores, postes, passarelas, pontes, viadutos, marquises): **ostensividade**.",
+      "resumo": [
+        "Portátil: vias urbanas e rurais com características urbanas com limite de 60 km/h ou mais.",
+        "Vias rurais: portátil em rodovia com limite de 80 km/h ou mais; em estrada, com 60 km/h ou mais.",
+        "Exige planejamento operacional em trechos com potencial ou histórico de acidentes ou recorrente excesso de velocidade.",
+        "O órgão publica no site a relação dos trechos aptos à fiscalização com portátil.",
+        "Distância mínima do medidor fixo: 500 m (vias urbanas e trechos rurais de característica urbana) e 2.000 m (demais trechos rurais).",
+        "Operado por autoridade ou agente uniformizado, sem obstrução da visibilidade do equipamento e do operador."
+      ],
+      "macete": "PORTÁTIL: 60 km/h (urbana e ESTRADA) e 80 km/h (RODOVIA). Distância do fixo: 500 m (urbana) e 2.000 m (rural). Agente UNIFORMIZADO e À VISTA.",
+      "pegadinhas": [
+        "Dizer que, em rodovia, o portátil vale com limite de 60 km/h (na rodovia é 80 km/h ou mais; 60 km/h é para estrada).",
+        "Dizer que o portátil é permitido em qualquer via, sem restrição de limite de velocidade.",
+        "Trocar as distâncias do fixo (500 m urbano; 2.000 m rural).",
+        "Dizer que o portátil pode ser operado por qualquer pessoa autorizada (só autoridade de trânsito ou agente, uniformizado).",
+        "Dizer que o portátil pode ficar oculto atrás de árvore ou placa (a ostensividade é exigida).",
+        "Dizer que o órgão não precisa divulgar os locais de uso do portátil (deve mapear e publicar em seu site)."
+      ],
+      "questoes": [
+        {
+          "id": "a20-p02",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "prova",
+            "texto": "PRF 2019 · Cebraspe (gabarito conferido com a Res. 798/2020)",
+            "conferido": true
+          },
+          "enunciado": "Cada um dos itens a seguir apresenta uma situação hipotética relativa a operações de fiscalização em rodovias federais seguida de uma assertiva a ser julgada à luz do Código de Trânsito Brasileiro (CTB) e das resoluções do Conselho Nacional de Trânsito (CONTRAN). Em uma rodovia federal, em um trecho em curva localizado fora do perímetro urbano, é alto o índice de acidentes de trânsito, apesar de haver medidor de velocidade do tipo fixo instalado no local. Nesse caso, no sentido de aumentar a fiscalização do excesso de velocidade nesse trecho, será correta a utilização de equipamento do tipo portátil à distância de um quilômetro do medidor de velocidade do tipo fixo já instalado.",
+          "gabarito": "E",
+          "comentario": "Onde já há medidor fixo, o portátil só pode ser usado a pelo menos 500 m (vias urbanas e trechos rurais com características urbanas) ou 2.000 m (demais trechos rurais). Em curva fora do perímetro urbano, 1 km é pouco: o item está errado.",
+          "dispositivo": "Res. CONTRAN 798/2020, art. 7º, § 3º"
+        },
+        {
+          "id": "a20-q28",
+          "tipo": "me",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Segundo a Resolução CONTRAN nº 798/2020, o uso do medidor de velocidade portátil em rodovia (via rural) é permitido quando a velocidade máxima permitida for igual ou superior a:",
+          "opcoes": [
+            "40 km/h.",
+            "50 km/h.",
+            "60 km/h.",
+            "80 km/h.",
+            "100 km/h."
+          ],
+          "gabarito": "D",
+          "comentario": "Art. 7º, II, “a”: 80 km/h em rodovia. Em estrada, 60 km/h (alínea “b”).",
+          "dispositivo": "Res. 798/2020, art. 7º, II, “a”"
+        },
+        {
+          "id": "a20-q29",
+          "tipo": "me",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Nos locais em que houver medidor de velocidade fixo instalado, o medidor portátil somente pode ser usado, nos demais trechos de vias rurais (sem característica urbana), a uma distância mínima de:",
+          "opcoes": [
+            "100 m.",
+            "300 m.",
+            "500 m.",
+            "1.000 m.",
+            "2.000 m."
+          ],
+          "gabarito": "E",
+          "comentario": "Art. 7º, § 3º, II: 2.000 m. Em vias urbanas e trechos rurais com características urbanas, 500 m.",
+          "dispositivo": "Res. 798/2020, art. 7º, § 3º"
+        },
+        {
+          "id": "a20-q30",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O uso do medidor portátil é restrito, nas vias urbanas e rurais com características urbanas, às situações em que a velocidade máxima permitida for igual ou superior a 180 km/h.",
+          "gabarito": "E",
+          "comentario": "Errado. O item trocou “60 km/h” por “180 km/h”; o correto é “60 km/h”. (Res. 798/2020, art. 7º, I).",
+          "dispositivo": "Res. 798/2020, art. 7º, I"
+        },
+        {
+          "id": "a20-q31",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Nas vias rurais, o uso do medidor portátil em estrada exige velocidade máxima permitida igual ou superior a 15 km/h.",
+          "gabarito": "E",
+          "comentario": "Errado. O item trocou “60 km/h” por “15 km/h”; o correto é “60 km/h”. (Res. 798/2020, art. 7º, II, “b”).",
+          "dispositivo": "Res. 798/2020, art. 7º, II, “b”"
+        },
+        {
+          "id": "a20-q32",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Para utilização do equipamento portátil, deve ser realizado planejamento operacional prévio em trechos ou locais com potencial ocorrência de acidentes, com histórico de acidentes com mortes ou lesões, ou com recorrente inobservância dos limites de velocidade.",
+          "gabarito": "C",
+          "comentario": "Certo. O equipamento portátil exige planejamento operacional prévio em trechos ou locais com potencial de acidentes, com histórico de acidentes que geraram mortes ou lesões, ou com recorrente inobservância dos limites de velocidade (art. 7º, § 1º, I a III). Basta uma das três situações.",
+          "dispositivo": "Res. 798/2020, art. 7º, § 1º"
+        },
+        {
+          "id": "a20-q33",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O órgão com circunscrição sobre a via deve mapear e publicar em seu site a relação de trechos ou locais em que está apto a fiscalizar o excesso de velocidade por equipamento portátil.",
+          "gabarito": "C",
+          "comentario": "Certo. O órgão com circunscrição sobre a via deve mapear e publicar em seu site a relação de trechos ou locais em que está apto a fiscalizar o excesso de velocidade por equipamento portátil (art. 7º, § 2º).",
+          "dispositivo": "Res. 798/2020, art. 7º, § 2º"
+        },
+        {
+          "id": "a20-q34",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Nos locais em que houver medidor fixo, o medidor portátil somente pode ser utilizado a uma distância mínima de 125 m em vias urbanas e em trechos de vias rurais com características de via urbana.",
+          "gabarito": "E",
+          "comentario": "Errado. O item trocou “500 m” por “125 m”; o correto é “500 m”. (Res. 798/2020, art. 7º, § 3º, I).",
+          "dispositivo": "Res. 798/2020, art. 7º, § 3º, I"
+        },
+        {
+          "id": "a20-q35",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Os medidores portáteis somente devem ser utilizados por autoridade de trânsito ou seu agente, devidamente uniformizados, em ações de fiscalização, sem obstrução da visibilidade do equipamento e de seu operador.",
+          "gabarito": "C",
+          "comentario": "Certo. Os medidores portáteis só podem ser usados por autoridade de trânsito ou seu agente, no exercício regular das funções, devidamente uniformizados, em ações de fiscalização, sem obstrução da visibilidade do equipamento e de seu operador por placas, árvores, postes, passarelas, pontes, viadutos, marquises ou outra forma que impeça a ostensividade (art. 7º, § 4º).",
+          "dispositivo": "Res. 798/2020, art. 7º, § 4º"
+        },
+        {
+          "id": "a20-q36",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O medidor portátil pode ser posicionado atrás de árvores ou placas para não ser percebido pelos condutores, desde que o agente esteja uniformizado.",
+          "gabarito": "E",
+          "comentario": "Não pode haver obstrução da visibilidade do equipamento e do operador por placas, árvores, postes ou outra forma que impeça a ostensividade (art. 7º, § 4º).",
+          "dispositivo": "Res. 798/2020, art. 7º, § 4º"
+        },
+        {
+          "id": "a20-q37",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Em rodovia, o medidor portátil pode ser usado quando a velocidade máxima permitida for de 60 km/h.",
+          "gabarito": "E",
+          "comentario": "Em rodovia, a exigência é de velocidade máxima igual ou superior a 80 km/h; 60 km/h é o piso para estrada (art. 7º, II).",
+          "dispositivo": "Res. 798/2020, art. 7º, II"
+        }
+      ]
+    },
+    {
+      "id": "a20-b5",
+      "titulo": "A multa de velocidade: velocidade medida, velocidade considerada e o auto (arts. 8º e 9º, com a Res. 804/2020)",
+      "incidencia": "alta",
+      "lei": {
+        "artigo": "Res. CONTRAN 798/2020, arts. 8º e 9º (redação da Res. 804/2020)",
+        "texto": "Art. 8º Para caracterização de infrações de trânsito de excesso de velocidade, a velocidade considerada para aplicação da penalidade é o resultado da subtração da velocidade medida pelo instrumento ou equipamento pelo erro máximo admitido previsto na legislação metrológica em vigor, conforme tabela de valores referenciais de velocidade e tabela para enquadramento infracional constantes do ANEXO III.\n\nArt. 9º Para sua consistência e regularidade, o auto de infração de trânsito (AIT) e a notificação de autuação (NA), além do disposto no CTB e na legislação complementar, devem conter a imagem com a placa do veículo.\n\nParágrafo único. O órgão ou entidade com circunscrição sobre a via deve dar publicidade, por meio do seu site na rede mundial de computadores, antes do início de sua operação, da relação de todos os medidores de velocidade existentes em sua circunscrição, contendo o tipo, número de série e a identificação do equipamento estabelecida pelo órgão, e, no caso do tipo fixo, também o local de instalação do equipamento.\n\nANEXO III - Observações: 1. VM é a velocidade medida (km/h) e VC é a velocidade considerada (km/h). 2. Para velocidades medidas superiores aos indicados na tabela, considerar o erro máximo admissível de 7%, com arredondamento matemático para se calcular a velocidade considerada. 3. Para enquadramento infracional, deverá ser observada a tabela do Anexo III (não transcrita aqui)."
+      },
+      "explicacao": "**Velocidade considerada (art. 8º):** a multa **não se aplica sobre a velocidade que aparece no visor**. A **velocidade considerada** é a **velocidade medida MENOS o erro máximo admitido** previsto na legislação metrológica, pela **tabela de valores referenciais do Anexo III**. Depois, o **enquadramento** (média, grave ou gravíssima, do art. 218 do CTB, **Aula 12**) usa a **velocidade considerada**.\n\n**Anexo III, observação 2:** para **velocidades medidas acima das que constam na tabela**, usa-se **erro máximo de 7%**, com **arredondamento matemático** para chegar à velocidade considerada. **Atenção:** os valores da tabela do Anexo III e a tabela de enquadramento **estão em imagem no documento e não foram lidos aqui**; confira-os no texto oficial antes de fixar números de prova.\n\n**Conteúdo do auto e da notificação (art. 9º, na redação da 804/2020):** a **804 simplificou** o artigo. O texto original da 798 exigia **nove itens** (imagem com a placa, velocidade regulamentada, velocidade medida, velocidade considerada, local, data e hora, identificação do equipamento, data da última verificação metrológica, números de registro no Inmetro e de série). **Hoje, além do que dispõe o CTB e a legislação complementar, o AIT e a NA devem conter a IMAGEM COM A PLACA DO VEÍCULO.** Questão que cobre a lista dos nove itens “pela 798” cobra o texto antigo.\n\n**Publicidade (parágrafo único):** o órgão deve publicar **no site, ANTES do início da operação**, a **relação de todos os medidores** da sua circunscrição, com **tipo, número de série e identificação** do equipamento (e, nos fixos, **o local de instalação**). Pela 804, **não há mais** o número de registro no Inmetro nessa lista.",
+      "resumo": [
+        "Velocidade considerada é a velocidade medida menos o erro máximo admitido, pelo Anexo III.",
+        "Para velocidades medidas acima das da tabela, erro máximo de 7% com arredondamento matemático.",
+        "A tabela de valores do Anexo III e a de enquadramento infracional não foram lidas (estão em imagem).",
+        "Pela redação da Res. 804/2020, o AIT e a NA devem conter a imagem com a placa do veículo, além do que dispõem o CTB e a legislação complementar.",
+        "O órgão publica no site, antes de iniciar a operação, a relação de todos os medidores com tipo, número de série, identificação e, nos fixos, o local."
+      ],
+      "macete": "MULTA sobre a velocidade CONSIDERADA = MEDIDA − ERRO (Anexo III; acima da tabela, 7%). Auto e notificação: IMAGEM COM A PLACA (desde a 804). Publicar a relação dos radares NO SITE, antes de operar.",
+      "pegadinhas": [
+        "Dizer que a multa é aplicada sobre a velocidade medida, sem desconto do erro (é sobre a velocidade considerada).",
+        "Dizer que o erro máximo acima da tabela é de 5% ou 10% (é de 7%).",
+        "Dizer que o auto deve conter obrigatoriamente os nove itens do texto original da 798 (a 804 deixou só a imagem com a placa, além do CTB e da legislação complementar).",
+        "Dizer que a relação dos medidores é publicada depois de iniciada a operação (é antes).",
+        "Dizer que a relação publicada traz o número de registro do Inmetro (a 804 retirou)."
+      ],
+      "questoes": [
+        {
+          "id": "a20-q38",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Para a caracterização de infração de excesso de velocidade, a velocidade considerada para aplicação da penalidade é o resultado da subtração da velocidade medida pelo equipamento pelo erro máximo admitido previsto na legislação metrológica.",
+          "gabarito": "C",
+          "comentario": "Certo. A velocidade considerada para aplicar a penalidade é o resultado da subtração, da velocidade medida pelo equipamento, do erro máximo admitido na legislação metrológica, conforme as tabelas do Anexo III (art. 8º). Ou seja, multa-se pela velocidade considerada, e não pela medida. Acima da faixa da tabela, o erro máximo é de 7%, com arredondamento matemático (Anexo III, obs. 2).",
+          "dispositivo": "Res. 798/2020, art. 8º"
+        },
+        {
+          "id": "a20-q39",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "A penalidade por excesso de velocidade é aplicada sobre a velocidade medida pelo equipamento, sem qualquer desconto de erro.",
+          "gabarito": "E",
+          "comentario": "A penalidade usa a velocidade considerada, isto é, a medida menos o erro máximo admitido (art. 8º).",
+          "dispositivo": "Res. 798/2020, art. 8º"
+        },
+        {
+          "id": "a20-q40",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Para velocidades medidas superiores às indicadas na tabela do Anexo III, considera-se o erro máximo admissível de 6%, com arredondamento matemático, para calcular a velocidade considerada.",
+          "gabarito": "E",
+          "comentario": "Errado. O item trocou “7%” por “6%”; o correto é “7%”. (Res. 798/2020, Anexo III, obs. 2).",
+          "dispositivo": "Res. 798/2020, Anexo III, obs. 2"
+        },
+        {
+          "id": "a20-q41",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O erro máximo admissível aplicado às velocidades medidas acima das da tabela do Anexo III é de 10%.",
+          "gabarito": "E",
+          "comentario": "É de 7%, com arredondamento matemático (Anexo III, observação 2).",
+          "dispositivo": "Res. 798/2020, Anexo III, obs. 2"
+        },
+        {
+          "id": "a20-q42",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Pela redação dada pela Resolução 804/2020, o auto de infração de trânsito e a notificação de autuação devem conter, além do disposto no CTB e na legislação complementar, a imagem com a placa do veículo.",
+          "gabarito": "C",
+          "comentario": "Certo. Na redação dada pela Resolução 804/2020, o auto de infração de trânsito (AIT) e a notificação de autuação (NA) devem conter, além do que dizem o CTB e a legislação complementar, a imagem com a placa do veículo (art. 9º, caput). Sem a imagem da placa, o auto fica sem consistência.",
+          "dispositivo": "Res. 798/2020, art. 9º"
+        },
+        {
+          "id": "a20-q43",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O órgão com circunscrição sobre a via deve dar publicidade, em seu site, antes do início da operação, da relação de todos os medidores de velocidade existentes em sua circunscrição, com tipo, número de série e identificação do equipamento e, no caso do fixo, o local de instalação.",
+          "gabarito": "C",
+          "comentario": "Certo. O órgão com circunscrição sobre a via deve publicar em seu site, antes de a operação começar, a relação de todos os medidores de velocidade da circunscrição, com tipo, número de série e identificação do equipamento e, no caso do tipo fixo, também o local de instalação (art. 9º, parágrafo único, na redação da Res. 804/2020).",
+          "dispositivo": "Res. 798/2020, art. 9º, parágrafo único"
+        },
+        {
+          "id": "a20-q44",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "A relação de medidores publicada pelo órgão deve ser divulgada somente após o início da operação dos equipamentos.",
+          "gabarito": "E",
+          "comentario": "A publicidade deve ocorrer antes do início da operação (art. 9º, parágrafo único).",
+          "dispositivo": "Res. 798/2020, art. 9º, parágrafo único"
+        }
+      ]
+    },
+    {
+      "id": "a20-b6",
+      "titulo": "Placa R-19: sinalização do radar, distâncias e quando as regras passaram a valer (arts. 10 a 15)",
+      "incidencia": "alta",
+      "lei": {
+        "artigo": "Res. CONTRAN 798/2020, arts. 10 a 15 e Anexo IV (redação da Res. 804/2020)",
+        "texto": "Art. 10. Os locais em que houver fiscalização de excesso de velocidade por meio de medidores do tipo fixo devem ser precedidos de sinalização com placa R-19, na forma estabelecida nesta Resolução e no Manual Brasileiro de Sinalização de Trânsito - Volume I (MBST-I), de forma a garantir a segurança viária e informar aos condutores dos veículos a velocidade máxima permitida para o local.\n\n§ 1º Onde houver redução de velocidade, deve ser observada a existência de placas R-19, informando a redução gradual do limite de velocidade conforme MBST-I.\n\n§ 2º Deve ser instalada a placa R-19 junto a cada medidor de velocidade do tipo fixo.\n\nArt. 11. As placas de identificação R-19 devem ser posicionadas com distância máxima relativamente aos medidores, na forma estabelecida no ANEXO IV, facultada a repetição da placa em distâncias menores.\n\n§ 1º Em vias com duas ou mais faixas de trânsito por sentido, a sinalização, por meio da placa de regulamentação R-19, deve estar afixada nos dois lados da pista ou suspensa sobre a via, nos termos do MBST-I.\n\n§ 2º Em vias em que haja acesso de veículos por outra via pública, no trecho compreendido entre o acesso e o medidor de velocidade, deve ser acrescida, nesse trecho, sinalização por meio de placa R-19.\n\n§ 3º Para fins de fiscalização do excesso de velocidade, é vedada a utilização de placa R-19 que não seja fixa.\n\nArt. 12. Quando o local da via possuir velocidade máxima permitida por tipo de veículo, a placa R-19 deve estar acompanhada da informação complementar, na forma do ANEXO V.\n\n§ 1º Para fins de cumprimento do estabelecido no caput, os tipos de veículos registrados e licenciados devem estar classificados conforme as duas denominações descritas a seguir:\n\nI - VEÍCULO LEVE - ciclomotor, motoneta, motocicleta, triciclo, quadriciclo, automóvel, utilitário, caminhonete e camioneta, com peso bruto total inferior ou igual a três mil e quinhentos quilogramas; e\n\nII - VEÍCULO PESADO - ônibus, micro-ônibus, caminhão, caminhão-trator, trator de rodas, trator misto, chassi-plataforma, motor-casa, reboque ou semirreboque, combinação de veículos, veículo leve tracionando outro veículo, ou qualquer outro veículo com peso bruto total superior a três mil e quinhentos quilogramas.\n\n§ 2º Pode ser utilizada sinalização horizontal complementar reforçando a sinalização vertical.\n\nArt. 13. Os requisitos previstos nesta Resolução são exigidos:\n\nI - na data de sua entrada em vigor, para os medidores de velocidade novos ou que forem reinstalados em local diverso do que se encontram;\n\nII - após doze meses da data de sua entrada em vigor, para os medidores de velocidade em operação; e\n\nIII - após dezoito meses da data de sua entrada em vigor, com relação à imagem com a placa do veículo, no caso do Sistema de Notificação Eletrônica.\n\n§ 1º A observância dos requisitos técnicos previstos nas alíneas c e d do inciso II do art. 4º não se aplica aos medidores portáteis em uso até a data de entrada em vigor desta Resolução.\n\n§ 2º O disposto no inciso II aplica-se aos medidores de velocidade, objetos de contrato celebrado antes da vigência desta norma, ainda não instalados.\n\nArt. 14. Fica revogada a Resolução CONTRAN nº 396, de 13 de dezembro de 2011.\n\nArt. 15. Esta Resolução entra em vigor em 1º de novembro de 2020.\n\nANEXO IV - Intervalos de distância da sinalização para fiscalização de velocidade: velocidade regulamentada igual ou superior a 80 km/h: via urbana e via rural com característica urbana, 400 a 500 metros; via rural, 1.000 a 2.000 metros. Velocidade regulamentada inferior a 80 km/h: via urbana e via rural com característica urbana, 100 a 300 metros; via rural, 300 a 1.000 metros."
+      },
+      "explicacao": "**Sinalização obrigatória (art. 10):** os locais com fiscalização por medidor **FIXO** devem ser **precedidos de placa R-19** (“velocidade máxima permitida”), na forma da resolução e do **MBST-I** (Manual de Sinalização, Volume I), para **garantir a segurança viária** e **informar a velocidade máxima**. **§ 1º:** onde há **redução** de velocidade, deve haver placas R-19 mostrando a **redução gradual**. **§ 2º:** deve haver **uma R-19 junto a cada medidor fixo**.\n\n**Distâncias (art. 11 e Anexo IV):** as placas ficam a uma **distância máxima** do medidor, podendo ser **repetidas em distâncias menores**. **Para velocidade regulamentada de 80 km/h ou mais:** **via urbana (e rural com característica urbana): 400 a 500 m; via rural: 1.000 a 2.000 m.** **Para velocidade inferior a 80 km/h:** **via urbana: 100 a 300 m; via rural: 300 a 1.000 m.** **Mnemônico: “80 ou mais: 400-500 e 1.000-2.000; menos de 80: 100-300 e 300-1.000.”**\n\n**Regras adicionais:** **duas ou mais faixas por sentido:** R-19 **nos dois lados da pista ou suspensa sobre a via (§ 1º)**; **via com acesso por outra via pública:** R-19 também **no trecho entre o acesso e o medidor (§ 2º)**; **é VEDADA placa R-19 que não seja fixa** para fiscalizar excesso de velocidade (**§ 3º**: nada de placa móvel).\n\n**Velocidade por tipo de veículo (art. 12):** quando há **limite diferente por tipo de veículo**, a R-19 vem com **informação complementar** (Anexo V). Os tipos são só **dois**: **VEÍCULO LEVE** (ciclomotor, motoneta, motocicleta, triciclo, quadriciclo, automóvel, utilitário, caminhonete e camioneta, com **PBT até 3.500 kg**) e **VEÍCULO PESADO** (ônibus, micro-ônibus, caminhão, caminhão-trator, trator de rodas, trator misto, chassi-plataforma, motor-casa, reboque ou semirreboque, combinação de veículos, **veículo leve tracionando outro veículo**, ou qualquer veículo com **PBT acima de 3.500 kg**). **§ 2º:** pode haver **sinalização horizontal** reforçando.\n\n**Quando valem as exigências (art. 13):** **na data da entrada em vigor** para medidores **novos ou reinstalados em local diverso**; **12 meses depois** para os **em operação**; **18 meses depois** para a **imagem com a placa** no **Sistema de Notificação Eletrônica**. **§ 1º (804):** latitude, longitude e OCR **não se aplicam aos portáteis em uso** até a entrada em vigor. **§ 2º (804):** a regra de 12 meses vale também para medidores **contratados antes** e **ainda não instalados**. **Vigência:** **1º de novembro de 2020 (art. 15)**; revoga a 396/2011 (art. 14).",
+      "resumo": [
+        "Locais com medidor fixo são precedidos de placa R-19, conforme o MBST-I; deve haver R-19 junto a cada medidor fixo.",
+        "Distâncias do Anexo IV: limite de 80 km/h ou mais: 400 a 500 m (urbana) e 1.000 a 2.000 m (rural); menos de 80 km/h: 100 a 300 m (urbana) e 300 a 1.000 m (rural).",
+        "Duas ou mais faixas por sentido: R-19 nos dois lados ou suspensa; acesso por outra via: R-19 entre o acesso e o medidor.",
+        "É vedada placa R-19 que não seja fixa para fiscalizar excesso de velocidade.",
+        "Limite por tipo de veículo: R-19 com informação complementar; só há veículo leve (PBT até 3.500 kg) e veículo pesado (acima de 3.500 kg, entre outros).",
+        "Exigências: na entrada em vigor para novos ou reinstalados; 12 meses para os em operação; 18 meses para a imagem com a placa no Sistema de Notificação Eletrônica.",
+        "Latitude, longitude e OCR não se aplicam aos portáteis em uso até a entrada em vigor.",
+        "Vigência em 1º de novembro de 2020; revoga a Res. 396/2011."
+      ],
+      "macete": "R-19 antes do radar FIXO. 80 ou mais: 400-500 m (urbana) e 1.000-2.000 m (rural). Menos de 80: 100-300 m e 300-1.000 m. Placa MÓVEL é proibida. Só LEVE e PESADO (3.500 kg).",
+      "pegadinhas": [
+        "Dizer que a placa R-19 é dispensada nos radares fixos (é obrigatória e precede o medidor).",
+        "Trocar as distâncias do Anexo IV entre os grupos de velocidade ou entre via urbana e rural.",
+        "Dizer que a R-19 pode ser móvel (é vedada placa que não seja fixa).",
+        "Dizer que há mais de duas classes de veículos para limite diferenciado (só leve e pesado).",
+        "Dizer que o ônibus é veículo leve (é veículo pesado).",
+        "Dizer que o veículo leve tracionando outro é leve (é pesado).",
+        "Dizer que a Res. 798 passou a valer em 2021 (vigência em 1º de novembro de 2020)."
+      ],
+      "questoes": [
+        {
+          "id": "a20-q45",
+          "tipo": "me",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Segundo o Anexo IV da Resolução CONTRAN nº 798/2020, em via rural com velocidade regulamentada igual ou superior a 80 km/h, a placa R-19 deve ficar antes do medidor fixo a uma distância (intervalo) de:",
+          "opcoes": [
+            "100 a 300 metros.",
+            "300 a 1.000 metros.",
+            "400 a 500 metros.",
+            "1.000 a 2.000 metros.",
+            "2.000 a 3.000 metros."
+          ],
+          "gabarito": "D",
+          "comentario": "Anexo IV: via rural com velocidade regulamentada de 80 km/h ou mais, de 1.000 a 2.000 metros.",
+          "dispositivo": "Res. 798/2020, Anexo IV"
+        },
+        {
+          "id": "a20-q46",
+          "tipo": "me",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Para fins da sinalização de velocidade por tipo de veículo, o caminhão e o ônibus são classificados, conforme a Resolução CONTRAN nº 798/2020, como:",
+          "opcoes": [
+            "veículo leve.",
+            "veículo médio.",
+            "veículo pesado.",
+            "veículo especial.",
+            "veículo de carga ou de passageiros, sem classificação própria."
+          ],
+          "gabarito": "C",
+          "comentario": "Art. 12, § 1º, II: ônibus, micro-ônibus, caminhão e outros, veículo pesado. Só há duas denominações: leve e pesado.",
+          "dispositivo": "Res. 798/2020, art. 12, § 1º"
+        },
+        {
+          "id": "a20-q47",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Os locais em que houver fiscalização de excesso de velocidade por meio de medidores do tipo fixo devem ser precedidos de sinalização com placa R-19.",
+          "gabarito": "C",
+          "comentario": "Certo. Os locais com fiscalização de excesso de velocidade por medidores do tipo fixo devem ser precedidos de sinalização com placa R-19, na forma da resolução e do MBST, Volume I (art. 10, caput). A placa R-19 informa a velocidade máxima permitida no local.",
+          "dispositivo": "Res. 798/2020, art. 10"
+        },
+        {
+          "id": "a20-q48",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Deve ser instalada a placa R-19 junto a cada medidor de velocidade do tipo fixo.",
+          "gabarito": "C",
+          "comentario": "Certo. Deve ser instalada a placa R-19 junto a cada medidor de velocidade do tipo fixo (art. 10, § 2º). Além da placa de aproximação, há a placa no próprio local do medidor.",
+          "dispositivo": "Res. 798/2020, art. 10, § 2º"
+        },
+        {
+          "id": "a20-q49",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Em vias com duas ou mais faixas de trânsito por sentido, a placa R-19 deve estar afixada nos dois lados da pista ou suspensa sobre a via.",
+          "gabarito": "C",
+          "comentario": "Certo. Em vias com duas ou mais faixas por sentido, a placa R-19 deve estar afixada nos dois lados da pista ou suspensa sobre a via, nos termos do MBST-I (art. 11, § 1º).",
+          "dispositivo": "Res. 798/2020, art. 11, § 1º"
+        },
+        {
+          "id": "a20-q50",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Para fins de fiscalização do excesso de velocidade, é vedada a utilização de placa R-19 que não seja fixa.",
+          "gabarito": "C",
+          "comentario": "Certo. Para fiscalizar excesso de velocidade, é vedado usar placa R-19 que não seja fixa (art. 11, § 3º). Placa móvel ou provisória não vale para essa finalidade.",
+          "dispositivo": "Res. 798/2020, art. 11, § 3º"
+        },
+        {
+          "id": "a20-q51",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Quando o local da via possuir velocidade máxima permitida por tipo de veículo, a placa R-19 deve estar acompanhada da informação complementar correspondente.",
+          "gabarito": "C",
+          "comentario": "Certo. Quando o local da via tiver velocidade máxima permitida por tipo de veículo, a placa R-19 deve vir acompanhada da informação complementar prevista no Anexo V (art. 12, caput). Os veículos são classificados em leves e pesados (§ 1º).",
+          "dispositivo": "Res. 798/2020, art. 12"
+        },
+        {
+          "id": "a20-q52",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Considera-se veículo leve, para esse fim, o ciclomotor, a motoneta, a motocicleta, o triciclo, o quadriciclo, o automóvel, o utilitário, a caminhonete e a camioneta com PBT inferior ou igual a 7.000 kg.",
+          "gabarito": "E",
+          "comentario": "Errado. O item trocou “3.500 kg” por “7.000 kg”; o correto é “3.500 kg”. (Res. 798/2020, art. 12, § 1º, I).",
+          "dispositivo": "Res. 798/2020, art. 12, § 1º, I"
+        },
+        {
+          "id": "a20-q53",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O veículo leve tracionando outro veículo é classificado como veículo leve para fins de limite de velocidade por tipo de veículo.",
+          "gabarito": "E",
+          "comentario": "Errado. O veículo leve tracionando outro veículo é classificado como veículo pesado (art. 12, § 1º, II). Veículo leve é só aquele com peso bruto total igual ou inferior a 3.500 kg, sem tracionar outro.",
+          "dispositivo": "Res. 798/2020, art. 12, § 1º, II"
+        },
+        {
+          "id": "a20-q54",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "A Resolução CONTRAN nº 798/2020 entrou em vigor em 1º de novembro de 2020 e revogou a Resolução CONTRAN nº 396/2011.",
+          "gabarito": "C",
+          "comentario": "Certo. A Resolução CONTRAN nº 798/2020 entrou em vigor em 1º de novembro de 2020 (art. 15) e revogou a Resolução nº 396/2011 (art. 14). Os requisitos passaram a ser exigidos dos medidores novos na data de vigência e dos em operação após 12 meses (art. 13).",
+          "dispositivo": "Res. 798/2020, arts. 14 e 15"
+        },
+        {
+          "id": "a20-q55",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "A exigência de latitude, longitude e OCR (art. 4º, II, “c” e “d”) não se aplica aos medidores portáteis em uso até a data de entrada em vigor da resolução.",
+          "gabarito": "C",
+          "comentario": "Certo. A exigência de latitude e longitude e de OCR (art. 4º, II, c e d) não se aplica aos medidores portáteis que já estavam em uso até a data de entrada em vigor da resolução (art. 13, § 1º, na redação da Res. 804/2020). É regra de transição só para portáteis antigos.",
+          "dispositivo": "Res. 798/2020, art. 13, § 1º"
+        }
+      ]
+    },
+    {
+      "id": "a20-b7",
+      "titulo": "Videomonitoramento: multar pela câmera, com sinalização (Res. 909/2022)",
+      "incidencia": "media",
+      "lei": {
+        "artigo": "Res. CONTRAN 909/2022, arts. 1º a 5º",
+        "texto": "Art. 1º Esta Resolução consolida normas de utilização de sistemas de videomonitoramento para fiscalização de trânsito nos termos do § 2º do art. 280 do CTB.\n\nArt. 2º A autoridade ou o agente da autoridade de trânsito, exercendo a fiscalização remota por meio de sistemas de videomonitoramento, poderão autuar condutores e veículos, cujas infrações por descumprimento das normas gerais de circulação e conduta tenham sido detectadas \"online\" por esses sistemas.\n\nParágrafo único. A autoridade ou o agente da autoridade de trânsito, responsável pela lavratura do auto de infração, deverá informar no campo \"observação\" a forma com que foi constatado o cometimento da infração.\n\nArt. 3º A fiscalização de trânsito mediante sistema de videomonitoramento somente poderá ser realizada nas vias que estejam devidamente sinalizadas para esse fim.\n\nArt. 4º Ficam revogadas as Resoluções CONTRAN: I - nº 471, de 18 de dezembro de 2013; e II - nº 532, de 17 de junho de 2015.\n\nArt. 5º Esta Resolução entra em vigor em 1º de abril de 2022."
+      },
+      "explicacao": "**Situação do edital:** as Resoluções **471/2013** e **532/2015**, do edital de 2021, foram **revogadas pela Resolução 909/2022** (art. 4º), que **consolida** as regras de **videomonitoramento**, **em vigor desde 1º de abril de 2022**.\n\n**O que é permitido (art. 2º):** a **autoridade ou o agente**, exercendo **fiscalização remota** por sistemas de videomonitoramento, **pode autuar condutores e veículos** por **infrações às normas gerais de circulação e conduta** detectadas **“online”**. É a base do art. 280, § 2º, do CTB (**Aula 14**): a infração pode ser **comprovada por equipamento audiovisual**.\n\n**Registro no auto (parágrafo único):** quem lavra o auto deve informar no campo **“observação”** **a forma com que foi constatada** a infração.\n\n**Condição indispensável (art. 3º):** a fiscalização por videomonitoramento **só pode ocorrer em vias devidamente sinalizadas para esse fim**. **Sem sinalização, a autuação por câmera não vale.**\n\n**Não confunda:** o **excesso de velocidade não se prova por videomonitoramento comum**: exige **medidor de velocidade**, como vimos na Res. 798 (art. 2º, § 2º).\n\n**Para não misturar:** a **798** é a norma de **velocidade** (radar) e a **909** é a de **videomonitoramento** (câmera).",
+      "resumo": [
+        "A Res. 909/2022 consolida as normas de fiscalização por videomonitoramento (art. 280, § 2º, do CTB) e revogou as Res. 471/2013 e 532/2015.",
+        "A autoridade ou o agente pode autuar condutores e veículos por infrações às normas gerais de circulação e conduta detectadas online.",
+        "No auto, o campo observação informa a forma de constatação da infração.",
+        "O videomonitoramento só vale em vias devidamente sinalizadas para esse fim.",
+        "Excesso de velocidade exige medidor de velocidade (Res. 798).",
+        "Em vigor desde 1º de abril de 2022."
+      ],
+      "macete": "CÂMERA multa infração de CIRCULAÇÃO e CONDUTA, só em via SINALIZADA, e o auto diz COMO constatou. VELOCIDADE = radar (798). VÍDEO = 909.",
+      "pegadinhas": [
+        "Dizer que as Res. 471/2013 e 532/2015 continuam em vigor (foram revogadas pela 909/2022).",
+        "Dizer que o videomonitoramento dispensa a sinalização da via (só vale em vias sinalizadas para esse fim).",
+        "Dizer que o excesso de velocidade pode ser autuado por simples videomonitoramento (exige medidor de velocidade).",
+        "Dizer que o agente não precisa informar como a infração foi constatada (informa no campo observação).",
+        "Confundir 798 (velocidade) com 909 (videomonitoramento)."
+      ],
+      "questoes": [
+        {
+          "id": "a20-p01",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "prova",
+            "texto": "PRF 2021 · Cebraspe",
+            "conferido": true
+          },
+          "enunciado": "Considerando as resoluções do Conselho Nacional de Trânsito (CONTRAN) e suas alterações, julgue o item que se segue. A fiscalização de trânsito por videomonitoramento independe de sinalização na via e, em caso de infração, a autoridade ou o agente de trânsito responsável pela lavratura de auto de infração deve indicar, no campo observação, informações relativas ao modo de constatação da referida infração.",
+          "gabarito": "E",
+          "comentario": "A fiscalização por videomonitoramento só pode ser feita em vias devidamente sinalizadas para esse fim. A segunda parte do item está certa (o agente informa no campo \"observação\" como a infração foi constatada), mas dizer que a sinalização é dispensável torna o item errado.",
+          "dispositivo": "Res. CONTRAN 909/2022, arts. 2º, parágrafo único, e 3º"
+        },
+        {
+          "id": "a20-q56",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "A Resolução CONTRAN nº 909/2022 consolida normas de fiscalização de trânsito por videomonitoramento, nos termos do § 2º do art. 280 do CTB, e revogou as Resoluções nº 471/2013 e nº 532/2015.",
+          "gabarito": "C",
+          "comentario": "Certo. A Resolução CONTRAN nº 909/2022 consolida as normas de utilização de sistemas de videomonitoramento para fiscalização de trânsito, nos termos do § 2º do art. 280 do CTB (art. 1º), e revogou as Resoluções nº 471/2013 e nº 532/2015 (art. 4º).",
+          "dispositivo": "Res. 909/2022, arts. 1º e 4º"
+        },
+        {
+          "id": "a20-q57",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "A autoridade ou o agente da autoridade de trânsito, exercendo a fiscalização remota por sistemas de videomonitoramento, poderá autuar condutores e veículos cujas infrações por descumprimento das normas gerais de circulação e conduta tenham sido detectadas online.",
+          "gabarito": "C",
+          "comentario": "Certo. A autoridade ou o agente de trânsito, fiscalizando remotamente por videomonitoramento, pode autuar condutores e veículos cujas infrações por descumprimento das normas gerais de circulação e conduta tenham sido detectadas online (Res. 909/2022, art. 2º, caput).",
+          "dispositivo": "Res. 909/2022, art. 2º"
+        },
+        {
+          "id": "a20-q58",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O responsável pela lavratura do auto de infração por videomonitoramento deve informar no campo observação a forma com que foi constatado o cometimento da infração.",
+          "gabarito": "C",
+          "comentario": "Certo. Quem lavra o auto de infração por videomonitoramento deve informar no campo “observação” a forma como foi constatada a infração (Res. 909/2022, art. 2º, parágrafo único).",
+          "dispositivo": "Res. 909/2022, art. 2º, parágrafo único"
+        },
+        {
+          "id": "a20-q59",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "A fiscalização por videomonitoramento somente poderá ser realizada nas vias devidamente sinalizadas para esse fim.",
+          "gabarito": "C",
+          "comentario": "Certo. A fiscalização por videomonitoramento só pode ser feita em vias devidamente sinalizadas para esse fim (Res. 909/2022, art. 3º). A câmera sem sinalização na via não serve para autuar.",
+          "dispositivo": "Res. 909/2022, art. 3º"
+        },
+        {
+          "id": "a20-q60",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "A fiscalização por videomonitoramento pode ocorrer em qualquer via, dispensada a sinalização específica.",
+          "gabarito": "E",
+          "comentario": "Errado. A fiscalização por videomonitoramento só pode ocorrer em vias devidamente sinalizadas para esse fim (Res. 909/2022, art. 3º). O item inverteu a regra ao dizer que vale em qualquer via e dispensa a sinalização.",
+          "dispositivo": "Res. 909/2022, art. 3º"
+        },
+        {
+          "id": "a20-q61",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "A infração de excesso de velocidade pode ser caracterizada por simples videomonitoramento, sem medidor de velocidade.",
+          "gabarito": "E",
+          "comentario": "A medição por medidor de velocidade é indispensável para caracterizar o excesso de velocidade (Res. 798/2020, art. 2º, § 2º).",
+          "dispositivo": "Res. 798/2020, art. 2º, § 2º; Res. 909/2022"
+        },
+        {
+          "id": "a20-q62",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "A Resolução CONTRAN nº 909/2022 entrou em vigor em 1º de abril de 2022.",
+          "gabarito": "C",
+          "comentario": "Certo. A Resolução CONTRAN nº 909/2022 entrou em vigor em 1º de abril de 2022 (art. 5º).",
+          "dispositivo": "Res. 909/2022, art. 5º"
+        }
+      ]
+    }
+  ]
+}

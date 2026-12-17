@@ -1,0 +1,905 @@
+{
+  "id": "aula-22",
+  "numero": 22,
+  "titulo": "Equipamentos obrigatórios: Resolução 993/2023 (antigas 14/1998 e 912/2022)",
+  "resumoAula": "A Resolução CONTRAN 993/2023: a quem se aplica, como a fiscalização confere, como ler o Anexo I e as notas de data e isenção, e a lista de equipamentos de automóveis e utilitários, de caminhões e ônibus e de motocicletas e triciclos.",
+  "edital": "O edital PRF/Cebraspe nº 1/2021 cita a Resolução CONTRAN nº 14/1998, revogada pela 912/2022, que por sua vez foi revogada pela Resolução CONTRAN nº 993/2023, em vigor desde 3 de julho de 2023. Texto lido: DOU de 22/06/2023 (arts. 1º a 11) e Anexo I do gov.br (tabelas 1, 2 e 4 lidas como imagem; a Tabela 3, de tratores e rebocados, e o Anexo II, que é o índice de resoluções de segurança veicular, não foram estudados). Os dados das tabelas foram lidos visualmente e as isenções e datas dependem das resoluções citadas em cada linha; confira o texto oficial antes da prova.",
+  "tempoEstimadoMin": 90,
+  "radar": {
+    "baseadoEm": "Texto da Resolução 993/2023 (arts. 1º a 11) e do Anexo I (Tabelas 1, 2 e 4, com as notas). Todas as questões são inéditas. A aula não replica a lista antiga da Res. 14/1998 nem a da 912/2022.",
+    "peso": "Aula de peso 2. As bancas gostam de listas: o que é e o que não é obrigatório em cada veículo (extintor no automóvel, pisca-alerta e triângulo na moto) e as datas das notas.",
+    "pegadinhasClassicas": [
+      "A 993/2023 revogou a 912/2022; a fiscalização constata o funcionamento dos equipamentos; infração do art. 230 do CTB, no que couber.",
+      "Automóvel: triângulo, pisca-alerta e terceira luz de freio sim; extintor não (só micro-ônibus na Tabela 1).",
+      "Pesados: extintor nos quatro; micro-ônibus e ônibus com saídas de emergência e retenção da cadeira de rodas; cronotacógrafo com as notas 39, 40, 41, 42 e 43.",
+      "Motocicleta: sem triângulo, pisca-alerta, retrovisor interno e cinto; com retrovisor externo, buzina, escapamento com protetor (desde 2009) e velocímetro.",
+      "Datas: 30/1/2020 (cinto de três pontos com retrator, encosto em todos os assentos, Isofix), 2021 (terceira luz e DRL em novos projetos), 2024 (DRL em todos), 1999 (retrovisor externo).",
+      "Isofix: a ancoragem é obrigatória; a instalação da cadeirinha é opcional."
+    ]
+  },
+  "blocos": [
+    {
+      "id": "a22-b1",
+      "titulo": "Equipamentos obrigatórios: a quem a norma se aplica e como se fiscaliza (arts. 1º a 11)",
+      "incidencia": "alta",
+      "lei": {
+        "artigo": "Res. CONTRAN 993/2023, arts. 1º a 11",
+        "texto": "Art. 1º Esta Resolução estabelece os equipamentos de segurança para a frota de veículos em circulação e relaciona o índice de regulamentações sobre segurança veicular aplicáveis.\n\nArt. 2º Aplica-se essa Resolução aos veículos do tipo automóvel, camioneta, utilitário, caminhonete, caminhão, caminhão-trator, micro-ônibus, ônibus, trator de rodas, de esteiras e mistos (inclusive máquinas de elevação/guindastes), reboque e semirreboque, ciclomotor, motoneta, motocicleta, triciclo, triciclo de cabine fechada, quadriciclo e quadriciclo de cabine fechada.\n\nArt. 3º Para circular em vias públicas, os veículos de que trata do art. 2º devem estar dotados dos equipamentos obrigatórios relacionados no Anexo I, conforme o caso.\n\n§ 1º Os veículos de que trata o art. 2º devem atender aos requisitos técnicos gerais de construção relacionados no Anexo II e aos demais estabelecidos sucessivamente em regulamentação específica do CONTRAN.\n\n§ 2º Compete à fiscalização de trânsito constatar as condições de funcionamento dos equipamentos obrigatórios previstos no Anexo I.\n\nArt. 4º Regulamentação específica do CONTRAN deve indicar os equipamentos obrigatórios para circulação dos seguintes veículos:\n\nI - inacabados ou incompletos; e\n\nII - equipamento de mobilidade individual autopropelidos e bicicletas com motor elétrico auxiliar.\n\nArt. 5º O CONTRAN pode estabelecer, por meio de Resolução específica, equipamentos obrigatórios adicionais aos previstos nesta Resolução.\n\nArt. 6º Os veículos registrados em outros países e em circulação no território nacional devem atender ao disposto nesta Resolução, excetuando-se os equipamentos obrigatórios dispensados por convenções e acordos internacionais ratificados pelo Brasil.\n\nArt. 7º Esta Resolução não se aplica aos veículos destinados à exportação.\n\nArt. 8º Os proprietários ou condutores cujos veículos circularem em vias públicas desprovidos dos requisitos estabelecidos nesta Resolução ficam sujeitos às penalidades constantes no art. 230 do CTB, no que couber, respeitadas as exceções e situações particulares previstas nesta Resolução.\n\nArt. 9º Os Anexos desta Resolução encontram-se disponíveis no sítio eletrônico do órgão máximo executivo de trânsito da União.\n\nArt. 10. Fica revogada a Resolução CONTRAN nº 912, de 28 de março de 2022.\n\nArt. 11. Esta Resolução entra em vigor em 3 de julho de 2023."
+      },
+      "explicacao": "**Situação do edital:** a **Resolução CONTRAN 14/1998**, que está no edital da PRF de 2021, **foi revogada pela Resolução 912/2022**, e esta **foi revogada pela Resolução 993/2023** (art. 10), **em vigor desde 3 de julho de 2023** (art. 11). Esta aula ensina **a lista vigente**.\n\n**Objetivo (art. 1º):** estabelecer os **equipamentos de segurança** da **frota em circulação** e **relacionar o índice de regulamentações** de segurança veicular aplicáveis.\n\n**A quem se aplica (art. 2º):** **automóvel, camioneta, utilitário, caminhonete, caminhão, caminhão-trator, micro-ônibus, ônibus, tratores de rodas e de esteiras e mistos (inclusive máquinas de elevação/guindastes), reboque, semirreboque, ciclomotor, motoneta, motocicleta, triciclo, triciclo de cabine fechada, quadriciclo e quadriciclo de cabine fechada**.\n\n**Regra geral (art. 3º):** **para circular em vias públicas**, o veículo deve estar dotado dos **equipamentos obrigatórios do Anexo I, “conforme o caso”** (conforme o tipo de veículo). **§ 1º:** também deve cumprir os **requisitos técnicos gerais de construção do Anexo II** e os demais da regulamentação específica do CONTRAN. **§ 2º:** **compete à fiscalização de trânsito constatar as condições de FUNCIONAMENTO** dos equipamentos do Anexo I: **o agente confere se funciona**, e não só se existe.\n\n**Fora da lista (arts. 4º e 5º):** **regulamentação específica do CONTRAN** indica os equipamentos dos **veículos inacabados ou incompletos** e dos **equipamentos de mobilidade individual autopropelidos e bicicletas com motor elétrico auxiliar**. **O CONTRAN pode acrescentar** equipamentos por **resolução específica**.\n\n**Veículos de outros países (art. 6º):** devem atender à resolução, **exceto os equipamentos dispensados por convenções e acordos internacionais** ratificados pelo Brasil. **Exportação (art. 7º):** **a resolução não se aplica a veículos destinados à exportação**.\n\n**Penalidade (art. 8º):** quem circula sem os requisitos fica sujeito às penalidades do **art. 230 do CTB**, **no que couber**, respeitadas as exceções (você viu o art. 230 na **Aula 12**). **Os anexos ficam no site do órgão máximo executivo de trânsito da União (art. 9º).**",
+      "resumo": [
+        "A Res. 14/1998 foi sucedida pela 912/2022, revogada pela 993/2023, em vigor desde 3 de julho de 2023.",
+        "A norma estabelece os equipamentos de segurança da frota em circulação e o índice de regulamentações de segurança veicular.",
+        "Aplica-se a automóveis, utilitários, caminhões, ônibus, tratores, reboques, motos, triciclos e quadriciclos, entre outros.",
+        "Para circular, o veículo deve ter os equipamentos do Anexo I, conforme o caso, e cumprir os requisitos de construção do Anexo II.",
+        "A fiscalização constata as condições de funcionamento dos equipamentos do Anexo I.",
+        "Veículos inacabados e equipamentos de mobilidade individual autopropelidos têm regulamentação específica.",
+        "Veículos estrangeiros cumprem a norma, exceto equipamentos dispensados por convenções internacionais; veículos para exportação estão fora.",
+        "Quem circula sem os requisitos sujeita-se ao art. 230 do CTB, no que couber."
+      ],
+      "macete": "ANEXO I = a LISTA por tipo de veículo. ANEXO II = requisitos de CONSTRUÇÃO. Fiscalização confere o FUNCIONAMENTO. Estrangeiro cumpre (salvo convenção). Exportação: FORA. Penalidade: ART. 230.",
+      "pegadinhas": [
+        "Dizer que a Res. 912/2022 ou a 14/1998 continuam em vigor (a 993/2023 revogou a 912).",
+        "Dizer que a fiscalização só verifica a existência do equipamento (compete constatar as condições de funcionamento).",
+        "Dizer que veículos estrangeiros estão dispensados da resolução (devem cumprir, exceto equipamentos dispensados por convenções e acordos internacionais).",
+        "Dizer que a resolução vale para veículos destinados à exportação (não vale).",
+        "Dizer que os veículos inacabados seguem a lista do Anexo I (têm regulamentação específica).",
+        "Dizer que a penalidade é a do art. 232 ou 231 do CTB (é a do art. 230, no que couber)."
+      ],
+      "questoes": [
+        {
+          "id": "a22-q01",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "A Resolução CONTRAN nº 993/2023 revogou a Resolução CONTRAN nº 912/2022 e está em vigor desde 3 de julho de 2023.",
+          "gabarito": "C",
+          "comentario": "Certo. A Resolução CONTRAN nº 993/2023, que lista os equipamentos obrigatórios dos veículos, revogou a Resolução nº 912/2022 (art. 10) e está em vigor desde 3 de julho de 2023 (art. 11).",
+          "dispositivo": "Res. 993/2023, arts. 10 e 11"
+        },
+        {
+          "id": "a22-q02",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Para circular em vias públicas, os veículos abrangidos pela resolução devem estar dotados dos equipamentos facultativos relacionados no Anexo I, conforme o caso.",
+          "gabarito": "E",
+          "comentario": "Errado. O item trocou “obrigatórios” por “facultativos”; o correto é “obrigatórios”. (Res. 993/2023, art. 3º).",
+          "dispositivo": "Res. 993/2023, art. 3º"
+        },
+        {
+          "id": "a22-q03",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Os veículos abrangidos devem atender aos requisitos técnicos gerais de construção relacionados no Anexo II e aos demais estabelecidos em regulamentação específica do CONTRAN.",
+          "gabarito": "C",
+          "comentario": "Certo. Os veículos abrangidos devem atender aos requisitos técnicos gerais de construção do Anexo II e aos demais estabelecidos em regulamentação específica do CONTRAN (art. 3º, § 1º). Os equipamentos obrigatórios em si estão no Anexo I (art. 3º, caput).",
+          "dispositivo": "Res. 993/2023, art. 3º, § 1º"
+        },
+        {
+          "id": "a22-q04",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Compete à fiscalização de trânsito constatar as condições de funcionamento dos equipamentos facultativos previstos no Anexo I.",
+          "gabarito": "E",
+          "comentario": "Errado. O item trocou “obrigatórios” por “facultativos”; o correto é “obrigatórios”. (Res. 993/2023, art. 3º, § 2º).",
+          "dispositivo": "Res. 993/2023, art. 3º, § 2º"
+        },
+        {
+          "id": "a22-q05",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "A fiscalização de trânsito deve verificar apenas a existência física dos equipamentos obrigatórios, sendo irrelevante o seu funcionamento.",
+          "gabarito": "E",
+          "comentario": "Compete constatar as condições de funcionamento dos equipamentos (art. 3º, § 2º).",
+          "dispositivo": "Res. 993/2023, art. 3º, § 2º"
+        },
+        {
+          "id": "a22-q06",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Regulamentação específica do CONTRAN deve indicar os equipamentos facultativos dos veículos inacabados ou incompletos e dos equipamentos de mobilidade individual autopropelidos e bicicletas com motor elétrico auxiliar.",
+          "gabarito": "E",
+          "comentario": "Errado. O item trocou “obrigatórios” por “facultativos”; o correto é “obrigatórios”. (Res. 993/2023, art. 4º).",
+          "dispositivo": "Res. 993/2023, art. 4º"
+        },
+        {
+          "id": "a22-q07",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O CONTRAN pode estabelecer, por meio de resolução específica, equipamentos facultativos adicionais aos previstos na Resolução 993/2023.",
+          "gabarito": "E",
+          "comentario": "Errado. O item trocou “obrigatórios” por “facultativos”; o correto é “obrigatórios”. (Res. 993/2023, art. 5º).",
+          "dispositivo": "Res. 993/2023, art. 5º"
+        },
+        {
+          "id": "a22-q08",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Os veículos registrados em outros países e em circulação no território nacional devem atender à resolução, excetuados os equipamentos dispensados por convenções e acordos internacionais ratificados pelo Brasil.",
+          "gabarito": "C",
+          "comentario": "Certo. Os veículos registrados em outros países e em circulação no Brasil devem atender à resolução, exceto quanto aos equipamentos dispensados por convenções e acordos internacionais ratificados pelo Brasil (art. 6º). A regra vale para estrangeiros, com exceção apenas dos itens dispensados por acordos.",
+          "dispositivo": "Res. 993/2023, art. 6º"
+        },
+        {
+          "id": "a22-q09",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "A resolução aplica-se também aos veículos destinados à exportação.",
+          "gabarito": "E",
+          "comentario": "Ela não se aplica aos veículos destinados à exportação (art. 7º).",
+          "dispositivo": "Res. 993/2023, art. 7º"
+        },
+        {
+          "id": "a22-q10",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Os proprietários ou condutores cujos veículos circulem desprovidos dos requisitos da resolução ficam sujeitos às penalidades do art. 230 do CTB, no que couber.",
+          "gabarito": "C",
+          "comentario": "Certo. Proprietários ou condutores cujos veículos circulem sem os requisitos da resolução ficam sujeitos às penalidades do art. 230 do CTB, no que couber, respeitadas as exceções e situações particulares da resolução (art. 8º).",
+          "dispositivo": "Res. 993/2023, art. 8º"
+        },
+        {
+          "id": "a22-q11",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "A resolução se aplica a motocicletas, motonetas, ciclomotores, triciclos, quadriciclos, reboques, semirreboques e tratores, entre outros veículos.",
+          "gabarito": "C",
+          "comentario": "Certo. A resolução se aplica a automóvel, camioneta, utilitário, caminhonete, caminhão, caminhão-trator, micro-ônibus, ônibus, tratores de rodas, de esteiras e mistos (inclusive guindastes), reboque e semirreboque, ciclomotor, motoneta, motocicleta, triciclo e quadriciclo (inclusive os de cabine fechada) (art. 2º). Não se aplica a veículos destinados à exportação (art. 7º).",
+          "dispositivo": "Res. 993/2023, art. 2º"
+        }
+      ]
+    },
+    {
+      "id": "a22-b2",
+      "titulo": "Como ler o Anexo I e as notas que mudam a regra",
+      "incidencia": "alta",
+      "lei": {
+        "artigo": "Res. CONTRAN 993/2023, Anexo I (estrutura e notas selecionadas)",
+        "texto": "ANEXO I - LISTA DE EQUIPAMENTOS OBRIGATÓRIOS\n\nTabela 1: Equipamentos Obrigatórios (veículos leves com Peso Bruto Total - PBT até 3.500 kg): automóvel, camioneta, utilitário, caminhonete e micro-ônibus.\n\nTabela 2: Equipamentos Obrigatórios (veículos pesados com PBT acima de 3.500 kg): caminhão, caminhão-trator, micro-ônibus e ônibus.\n\nTabela 3: Equipamentos Obrigatórios (Tratores e Rebocados).\n\nTabela 4: Equipamentos Obrigatórios (Ciclomotores, Motonetas, Motocicletas, Triciclos, Quadriciclos e similares).\n\nNota:\n\n(1) Os veículos produzidos a partir de 1º de janeiro de 1999 até 30 de janeiro de 2020 devem ser equipados com cinto de segurança graduável e de três pontos em todos os assentos dos automóveis. Nos assentos centrais, o cinto poderá ser do tipo subabdominal. Nos veículos produzidos a partir de 30 de janeiro de 2020, os cintos de segurança devem ser de três pontos com retrator em todos os assentos, exceto em casos específicos previstos na Resolução CONTRAN nº 951/2022.\n\n(2) Facultativa a utilização do cinto de segurança, nos veículos de uso bélico, nas situações de preparo e emprego das Forças Armadas e no cumprimento de suas missões institucionais.\n\n(6) Obrigatório para veículos fabricados a partir de 30 de janeiro de 2020. A instalação do dispositivo de retenção infantil no Isofix ou Latch é opcional.\n\n(8) Opcional para veículos produzidos antes 1º de janeiro de 1990.\n\n(13) Obrigatório para veículos produzidos a partir de 1º de Janeiro de 2021.\n\n(22) O capuz que se abre pela frente, e que em qualquer posição aberta encobre parcial ou completamente a visão do condutor através do para-brisa, deve ser provido de sistema de travamento de dois estágios ou uma segunda trava.\n\n(26) Obrigatório a partir de 1º de janeiro de 1999.\n\n(27) Isento para veículos produzidos antes de 1º de janeiro de 1974.\n\n(29) Nos veículos onde existirem o sistema de alerta traseiro e o sistema de monitoramento traseiro simultaneamente, se apenas um estiver funcionando, considera-se que atende a norma.\n\n(31) Isento para veículos equipados com pneus capazes de trafegar sem ar, ou aqueles equipados com dispositivo automático de enchimento emergencial.\n\n(33) Isento para veículos com PBT de até 3,5 toneladas, a dispensa poderá ser reconhecida pelo órgão máximo executivo da União, por ocasião do requerimento do código específico de marca/modelo/versão, pelo fabricante ou importador, quando comprovada que tal característica é inerente ao projeto do veículo, e desde que este seja dotado de alternativas para uso do pneu e aro sobressalentes, macaco e chave de roda.\n\n(34) Isento para veículos de propulsão exclusivamente elétrico com PBT de até 3,5 toneladas, desde que seja dotado de kit de reparo ou outra tecnologia alternativa para o uso do pneu e aro sobressalentes, macaco e chave de roda.\n\n(46) O equipamento deve estar devidamente acondicionado em suporte, compartimento ou outro dispositivo que o impeça de ser projetado contra os ocupantes do veículo e demais veículos e usuários da via.\n\n(47) Os veículos produzidos a partir de 1º de janeiro de 1999 até 30 de janeiro de 2020 devem ser equipados com encosto de cabeça em todos os assentos, exceto nos assentos centrais. Os veículos produzidos a partir de 30 de janeiro de 2020 devem ser equipados com encosto de cabeça em todos os assentos, exceto em casos específicos previstos na Resolução CONTRAN nº 951/2022.\n\n(48) Obrigatório para os novos projetos de veículos a partir de 1º de janeiro de 2021 e para todos os projetos a partir de 1º de janeiro de 2024.\n\nObservação: Para verificação das isenções aplicáveis e datas de implementação dos requisitos, devem ser verificadas as respectivas Resoluções mencionadas."
+      },
+      "explicacao": "**Como o Anexo I é montado:** são **quatro tabelas**, cada uma com **linhas de equipamentos** e **colunas de tipos de veículo**; um **“X”** significa que o equipamento **é obrigatório** naquele veículo, e um **número entre parênteses** remete a uma **nota** que traz **datas, isenções ou condições**. **Tabela 1:** veículos **leves, PBT até 3.500 kg** (automóvel, camioneta, utilitário, caminhonete e micro-ônibus). **Tabela 2:** veículos **pesados, PBT acima de 3.500 kg** (caminhão, caminhão-trator, micro-ônibus e ônibus). **Tabela 3:** **tratores e rebocados**. **Tabela 4:** **ciclomotores, motonetas, motocicletas, triciclos, quadriciclos e similares**.\n\n**Cinto de segurança (notas 1 e 2):** **produzidos de 1º/1/1999 a 30/1/2020**: cinto **graduável e de três pontos** em todos os assentos dos automóveis, **no assento central pode ser subabdominal**. **Produzidos a partir de 30/1/2020**: cinto **de três pontos com retrator em todos os assentos**, exceto casos específicos da **Res. 951/2022**. **Uso facultativo** nos veículos de **uso bélico**, nas situações de preparo e emprego das Forças Armadas e no cumprimento de suas missões institucionais.\n\n**Encosto de cabeça (nota 47):** **de 1999 a 30/1/2020**, em todos os assentos **exceto os centrais**; **a partir de 30/1/2020**, em **todos os assentos**, exceto casos específicos da Res. 951/2022.\n\n**Isofix/Latch (nota 6):** **obrigatório** para veículos **fabricados a partir de 30/1/2020**; **a instalação do dispositivo de retenção infantil no Isofix ou Latch é opcional**: o que é obrigatório é a **ancoragem**, e a cadeirinha segue regra própria.\n\n**Datas que a banca troca:** **terceira luz de freio** (nota 13): **veículos produzidos a partir de 1º/1/2021**. **Luz de rodagem diurna (DRL)** (nota 48): **novos projetos a partir de 1º/1/2021 e todos os projetos a partir de 1º/1/2024**. **Retrovisor externo** (nota 26): **a partir de 1º/1/1999**. **Lavador de para-brisa** (nota 27): **isento para veículos produzidos antes de 1º/1/1974**. **Retrorrefletores traseiros e lanterna de marcha à ré** (nota 8): **opcionais para veículos produzidos antes de 1º/1/1990**.\n\n**Capuz (nota 22):** o capuz que **abre pela frente** e, aberto, **encobre a visão do condutor** deve ter **travamento de dois estágios ou segunda trava**. **Alerta e monitoramento traseiro (nota 29):** havendo os dois sistemas, **se um só funciona, atende à norma**.\n\n**Pneu, roda sobressalente, macaco e chave (notas 31, 33, 34 e 46):** **isento** quem tem **pneus que rodam sem ar** ou **dispositivo automático de enchimento emergencial** (31); **veículos de até 3,5 t** podem ter **dispensa reconhecida pelo órgão máximo da União** se a característica for inerente ao projeto e houver **alternativas** para pneu, aro, macaco e chave (33); **elétricos de até 3,5 t** ficam isentos **desde que tenham kit de reparo ou tecnologia alternativa** (34). **Nota 46:** o equipamento (triângulo, extintor, macaco, chaves, entre outros marcados com “46”) deve estar **acondicionado em suporte ou compartimento que o impeça de ser projetado** contra os ocupantes e outros usuários.\n\n**A observação final manda conferir as resoluções citadas** para ver **isenções e datas de implementação**.",
+      "resumo": [
+        "O Anexo I tem quatro tabelas: leves até 3.500 kg, pesados acima de 3.500 kg, tratores e rebocados, e motos, triciclos e quadriciclos.",
+        "Cinto: três pontos com retrator em todos os assentos nos veículos produzidos a partir de 30/1/2020; antes, graduável de três pontos (subabdominal no assento central).",
+        "Encosto de cabeça: em todos os assentos nos produzidos a partir de 30/1/2020; antes, exceto nos centrais.",
+        "Ancoragem Isofix/Latch obrigatória nos fabricados a partir de 30/1/2020; instalar o dispositivo de retenção infantil é opcional.",
+        "Terceira luz de freio: produzidos a partir de 1º/1/2021. DRL: novos projetos a partir de 2021 e todos a partir de 2024.",
+        "Retrovisor externo obrigatório a partir de 1999; lavador de para-brisa isento antes de 1974; retrorrefletores traseiros e luz de ré opcionais antes de 1990.",
+        "Roda sobressalente, macaco e chave: isenções para pneus sem ar, projetos específicos e elétricos até 3,5 t com alternativas.",
+        "Equipamentos marcados com 46 devem estar acondicionados para não serem projetados contra os ocupantes."
+      ],
+      "macete": "DATAS: 30/1/2020 = cinto 3 pontos c/ retrator, encosto em todos, Isofix. 2021 = 3ª luz de freio e DRL (novos projetos). 2024 = DRL em todos. 1999 = retrovisor externo. Isofix: ancoragem OBRIGATÓRIA, cadeirinha OPCIONAL.",
+      "pegadinhas": [
+        "Dizer que a instalação da cadeirinha no Isofix é obrigatória (é obrigatória a ancoragem; a instalação do dispositivo de retenção é opcional).",
+        "Trocar as datas: 30/1/2020 (cinto e encosto), 1º/1/2021 (3ª luz) e 2021 e 2024 (DRL).",
+        "Dizer que o cinto de três pontos exige retrator em qualquer veículo antigo (o retrator em todos os assentos vale para produzidos a partir de 30/1/2020).",
+        "Dizer que o assento central deve sempre ter cinto de três pontos (nos produzidos de 1999 a 2020 podia ser subabdominal).",
+        "Dizer que a roda sobressalente é obrigatória em qualquer veículo (há isenções das notas 31, 33 e 34).",
+        "Dizer que o triângulo e o extintor podem andar soltos no veículo (nota 46: acondicionados para não serem projetados).",
+        "Dizer que o capuz só precisa de uma trava se encobrir a visão (precisa de dois estágios ou segunda trava)."
+      ],
+      "questoes": [
+        {
+          "id": "a22-q12",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O Anexo I da Resolução 993/2023 organiza os equipamentos obrigatórios em quatro tabelas: veículos leves com PBT até 875 kg; veículos pesados com PBT acima de 3.500 kg; tratores e rebocados; e ciclomotores, motonetas, motocicletas, triciclos, quadriciclos e similares.",
+          "gabarito": "E",
+          "comentario": "Errado. O item trocou “3.500 kg” por “875 kg”; o correto é “3.500 kg”. (Res. 993/2023, Anexo I).",
+          "dispositivo": "Res. 993/2023, Anexo I"
+        },
+        {
+          "id": "a22-q13",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Nos veículos produzidos a partir de 30 de janeiro de 2020, os cintos de segurança devem ser de três pontos com retrator em todos os assentos, exceto em casos específicos previstos na Resolução CONTRAN nº 951/2022.",
+          "gabarito": "C",
+          "comentario": "Certo. Nos veículos produzidos a partir de 30 de janeiro de 2020, os cintos de segurança devem ser de três pontos com retrator em todos os assentos, exceto nos casos específicos da Resolução 951/2022 (Anexo I, nota 1). O corte é a data de produção, e é ela que define o tipo de cinto exigido.",
+          "dispositivo": "Res. 993/2023, Anexo I, nota 1"
+        },
+        {
+          "id": "a22-q14",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Nos automóveis produzidos de 1º de janeiro de 1999 a 30 de janeiro de 2020, o cinto do assento central poderia ser do tipo subabdominal.",
+          "gabarito": "C",
+          "comentario": "Certo. Nos automóveis produzidos de 1º de janeiro de 1999 a 30 de janeiro de 2020, o cinto deve ser graduável e de três pontos em todos os assentos, mas nos assentos centrais pode ser do tipo subabdominal (Anexo I, nota 1). Depois de 2020, o cinto de três pontos com retrator vale para todos os assentos.",
+          "dispositivo": "Res. 993/2023, Anexo I, nota 1"
+        },
+        {
+          "id": "a22-q15",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "É facultativa a utilização do cinto de segurança nos veículos de uso bélico, nas situações de preparo e emprego das Forças Armadas e no cumprimento de suas missões institucionais.",
+          "gabarito": "C",
+          "comentario": "Certo. É facultativa a utilização do cinto de segurança nos veículos de uso bélico, nas situações de preparo e emprego das Forças Armadas e no cumprimento de suas missões institucionais (Anexo I, nota 2). É uma exceção restrita: só para uso bélico e nessas situações.",
+          "dispositivo": "Res. 993/2023, Anexo I, nota 2"
+        },
+        {
+          "id": "a22-q16",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Os veículos produzidos a partir de 30 de janeiro de 2020 devem ter encosto de cabeça em todos os assentos, exceto em casos específicos previstos na Resolução 951/2022.",
+          "gabarito": "C",
+          "comentario": "Certo. Os veículos produzidos a partir de 30 de janeiro de 2020 devem ter encosto de cabeça em todos os assentos, exceto nos casos específicos da Resolução 951/2022 (Anexo I, nota 47). Para os produzidos de 1999 até 30/01/2020, o encosto é exigido em todos os assentos, exceto os centrais.",
+          "dispositivo": "Res. 993/2023, Anexo I, nota 47"
+        },
+        {
+          "id": "a22-q17",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "A ancoragem do sistema de retenção infantil (Isofix/Latch) é facultativa para veículos fabricados a partir de 30 de janeiro de 2020, sendo opcional a instalação do dispositivo de retenção infantil no Isofix ou Latch.",
+          "gabarito": "E",
+          "comentario": "Errado. O item trocou “obrigatória” por “facultativa”; o correto é “obrigatória”. (Res. 993/2023, Anexo I, nota 6).",
+          "dispositivo": "Res. 993/2023, Anexo I, nota 6"
+        },
+        {
+          "id": "a22-q18",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "A instalação do dispositivo de retenção infantil no Isofix ou Latch é obrigatória nos veículos fabricados a partir de 30 de janeiro de 2020.",
+          "gabarito": "E",
+          "comentario": "A instalação do dispositivo é opcional; a ancoragem é que é obrigatória (nota 6).",
+          "dispositivo": "Res. 993/2023, Anexo I, nota 6"
+        },
+        {
+          "id": "a22-q19",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "A lanterna de freio elevada (terceira luz de freio) é facultativa para veículos produzidos a partir de 1º de janeiro de 2021.",
+          "gabarito": "E",
+          "comentario": "Errado. O item trocou “obrigatória” por “facultativa”; o correto é “obrigatória”. (Res. 993/2023, Anexo I, nota 13).",
+          "dispositivo": "Res. 993/2023, Anexo I, nota 13"
+        },
+        {
+          "id": "a22-q20",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "A luz de rodagem diurna (DRL) é facultativa para os novos projetos de veículos a partir de 1º de janeiro de 2021 e para todos os projetos a partir de 1º de janeiro de 2024.",
+          "gabarito": "E",
+          "comentario": "Errado. O item trocou “obrigatória” por “facultativa”; o correto é “obrigatória”. (Res. 993/2023, Anexo I, nota 48).",
+          "dispositivo": "Res. 993/2023, Anexo I, nota 48"
+        },
+        {
+          "id": "a22-q21",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Os retrorrefletores traseiros não triangulares e a lanterna de marcha à ré são opcionais para veículos produzidos antes de 1º de janeiro de 1990.",
+          "gabarito": "C",
+          "comentario": "Certo. Os retrorrefletores traseiros não triangulares e a lanterna de marcha à ré são opcionais para veículos produzidos antes de 1º de janeiro de 1990 (Anexo I, nota 8).",
+          "dispositivo": "Res. 993/2023, Anexo I, nota 8"
+        },
+        {
+          "id": "a22-q22",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O capuz que se abre pela frente e que, aberto, encobre a visão do condutor através do para-brisa deve ter sistema de travamento de dois estágios ou uma segunda trava.",
+          "gabarito": "C",
+          "comentario": "Certo. O capuz que se abre pela frente e que, em qualquer posição aberta, encobre parcial ou totalmente a visão do condutor através do para-brisa deve ter sistema de travamento de dois estágios ou uma segunda trava (Anexo I, nota 22). O objetivo é impedir que o capuz suba e cubra o para-brisa em movimento.",
+          "dispositivo": "Res. 993/2023, Anexo I, nota 22"
+        },
+        {
+          "id": "a22-q23",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Havendo os sistemas de alerta traseiro e de monitoramento traseiro simultaneamente, se apenas um estiver funcionando, considera-se que o veículo atende à norma.",
+          "gabarito": "C",
+          "comentario": "Certo. Havendo ao mesmo tempo o sistema de alerta traseiro e o de monitoramento traseiro, se apenas um deles estiver funcionando, considera-se que o veículo atende à norma (Anexo I, nota 29). Basta um funcionando.",
+          "dispositivo": "Res. 993/2023, Anexo I, nota 29"
+        },
+        {
+          "id": "a22-q24",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "A roda sobressalente, o macaco e a chave de roda são dispensados, em veículos de propulsão exclusivamente elétrica com PBT de até 3,5 t, desde que haja kit de reparo ou outra tecnologia alternativa.",
+          "gabarito": "C",
+          "comentario": "Certo. Roda sobressalente, macaco e chave de roda são dispensados em veículos de propulsão exclusivamente elétrica com PBT de até 3,5 toneladas, desde que haja kit de reparo ou outra tecnologia alternativa para o uso do pneu e aro sobressalentes, macaco e chave de roda (Anexo I, nota 34). A dispensa depende da alternativa.",
+          "dispositivo": "Res. 993/2023, Anexo I, nota 34"
+        },
+        {
+          "id": "a22-q25",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Os equipamentos marcados com a nota 46 devem estar acondicionados em suporte, compartimento ou outro dispositivo que impeça que sejam projetados contra os ocupantes do veículo e demais usuários da via.",
+          "gabarito": "C",
+          "comentario": "Certo. Os equipamentos marcados com a nota 46 devem estar acondicionados em suporte, compartimento ou outro dispositivo que impeça que sejam projetados contra os ocupantes do veículo e demais veículos e usuários da via (Anexo I, nota 46). Entre eles estão o extintor, o triângulo, a chave de roda e o macaco.",
+          "dispositivo": "Res. 993/2023, Anexo I, nota 46"
+        }
+      ]
+    },
+    {
+      "id": "a22-b3",
+      "titulo": "O que o automóvel leva: lista e o que NÃO é obrigatório (Tabela 1)",
+      "incidencia": "alta",
+      "lei": {
+        "artigo": "Res. CONTRAN 993/2023, Anexo I, Tabela 1 (coluna do automóvel)",
+        "texto": "Tabela 1 (veículos leves, PBT até 3.500 kg). Equipamentos obrigatórios do AUTOMÓVEL (X), com as notas indicadas:\n\nSegurança passiva: cinto de segurança para todos os ocupantes (notas 1 e 2); encosto de cabeça (nota 47); ancoragem de sistema de retenção infantil Isofix/Latch (nota 6).\n\nIluminação: farol principal dianteiro; lanterna de posição dianteira; lanternas indicadoras de direção dianteiras; luz de rodagem diurna - DRL (nota 48); lanterna de posição traseira; indicador de direção lateral; lanternas indicadoras de direção traseiras; lanterna de iluminação da placa traseira; retrorrefletores traseiros não triangulares (nota 8); lanterna de marcha à ré (nota 8); lanterna de freio; lanternas intermitentes de advertência; lanterna de freio elevada - 3ª luz de freio (nota 13); dispositivo de sinalização luminosa ou refletora de emergência independente do sistema de iluminação (triângulo de segurança) (nota 46).\n\nPara-choques e diversos: para-choque dianteiro; para-choque traseiro; sistema de travamento do capuz (nota 22).\n\nFreios: freios de estacionamento e de serviço, com comandos independentes.\n\nVisibilidade: espelho retrovisor interno ou dispositivo de visão indireta; espelhos retrovisores externos ou dispositivo de visão indireta (nota 26); lavador de para-brisa (nota 27); limpador de para-brisa; pala interna de proteção contra o sol (para-sol) para o condutor; sistemas de alerta ou monitoramento traseiro (nota 29).\n\nRuído: buzina; dispositivo destinado ao controle de ruído do motor (sistema de escapamento), nos veículos com motor a combustão.\n\nPneus/rodas: pneus que ofereçam condições adequadas de segurança, conforme orientação do fabricante; roda sobressalente, compreendendo o aro e o pneu, com ou sem câmara de ar, conforme o caso (notas 31, 32, 33 e 34); chave de fenda ou outra ferramenta apropriada, caso necessário, para a remoção de calotas (nota 46); chave de roda (notas 31, 32, 33 e 46); macaco, compatível com o peso e carga do veículo (notas 31, 32, 33 e 46); protetores das rodas (nota 38).\n\nVelocidade: velocímetro.\n\nNÃO constam como obrigatórios para o automóvel nessa tabela (célula vazia): extintor de incêndio; retrorrefletor dianteiro; retrorrefletor lateral; retrorrefletores traseiros triangulares; faixa/dispositivo/película retrorrefletiva; dispositivo de proteção anti-intrusão traseira; protetor lateral; janelas e saídas de emergência; alerta sonoro de marcha à ré; dispositivo protetor de escapamento; protetores das rodas traseiras; cronotacógrafo; cinto de segurança para a árvore de transmissão."
+      },
+      "explicacao": "**Atenção:** este bloco foi montado **lendo as tabelas do Anexo I como imagem**; confira sempre as notas e as resoluções citadas para isenções e datas.\n\n**O que o AUTOMÓVEL leva (coluna do automóvel da Tabela 1).** **Segurança passiva:** **cinto de segurança** para todos os ocupantes, **encosto de cabeça** e **ancoragem Isofix/Latch**. **Iluminação:** **farol principal; lanterna de posição dianteira e traseira; indicadores de direção dianteiros, traseiros e laterais; luz de rodagem diurna (DRL); lanterna da placa traseira; retrorrefletores traseiros (não triangulares); lanterna de ré; lanterna de freio; pisca-alerta (lanternas intermitentes de advertência); terceira luz de freio; triângulo de segurança**.\n\n**Estrutura e freios:** **para-choques dianteiro e traseiro; travamento do capuz; freios de estacionamento e de serviço com comandos independentes**.\n\n**Visibilidade:** **retrovisor interno; retrovisores externos; lavador e limpador de para-brisa; para-sol do condutor; alerta ou monitoramento traseiro**. **Ruído:** **buzina; controle de ruído do motor (escapamento)**.\n\n**Pneus e rodas:** **pneus em condições adequadas; roda sobressalente; chave de fenda ou ferramenta para calotas; chave de roda; macaco; protetores das rodas**. **Velocidade:** **velocímetro**.\n\n**O que o automóvel NÃO precisa ter, segundo a tabela (as “pegadinhas” de lista):** **EXTINTOR DE INCÊNDIO** (na Tabela 1 só o **micro-ônibus** tem o X); **retrorrefletor dianteiro, retrorrefletor lateral, retrorrefletores traseiros triangulares e faixa retrorrefletiva** (o retrorrefletor lateral e a faixa são do micro-ônibus); **proteção anti-intrusão traseira e protetor lateral**; **janelas e saídas de emergência**; **alerta sonoro de marcha à ré**; **protetor de escapamento**; **cronotacógrafo**; **cinto para árvore de transmissão**.\n\n**Outras diferenças dentro da Tabela 1 (por coluna):** **lanternas delimitadoras e laterais** (**quando as dimensões exigirem**) só para **caminhonete e micro-ônibus**; **3ª luz de freio** para automóvel, camioneta, utilitário e caminhonete (**não** para micro-ônibus); **sistema de retenção de cadeira de rodas** só no micro-ônibus; **protetores das rodas (nota 38)** para automóvel, camioneta e utilitário; **sistema antispray** para a caminhonete.\n\n**Mnemônico de prova:** **“automóvel tem triângulo, pisca-alerta e 3ª luz; NÃO tem extintor.”**",
+      "resumo": [
+        "Automóvel: cinto, encosto de cabeça e ancoragem Isofix/Latch; faróis, lanternas de posição, indicadores de direção, DRL, lanterna da placa, lanterna de ré, lanterna de freio, pisca-alerta, terceira luz de freio e triângulo.",
+        "Para-choques dianteiro e traseiro, travamento do capuz e freios de estacionamento e de serviço com comandos independentes.",
+        "Retrovisor interno e externos, lavador e limpador de para-brisa, para-sol e alerta ou monitoramento traseiro.",
+        "Buzina, controle de ruído do motor, pneus, roda sobressalente, chave de fenda, chave de roda, macaco, protetores das rodas e velocímetro.",
+        "Não consta como obrigatório para o automóvel: extintor de incêndio, retrorrefletor lateral, faixa retrorrefletiva, janelas e saídas de emergência, alerta sonoro de ré e cronotacógrafo.",
+        "Na Tabela 1, o extintor aparece só para o micro-ônibus."
+      ],
+      "macete": "AUTOMÓVEL: tem TRIÂNGULO, PISCA-ALERTA, 3ª LUZ DE FREIO, ESTEPE e MACACO. NÃO tem EXTINTOR (só o micro-ônibus, nos leves), nem retrorrefletor lateral, nem alerta sonoro de ré.",
+      "pegadinhas": [
+        "Dizer que o extintor de incêndio é obrigatório no automóvel (na Tabela 1 só o micro-ônibus tem o X).",
+        "Dizer que o triângulo de segurança é opcional no automóvel (é obrigatório, acondicionado, nota 46).",
+        "Dizer que a terceira luz de freio é obrigatória no micro-ônibus da Tabela 1 (consta para automóvel, camioneta, utilitário e caminhonete).",
+        "Dizer que o automóvel precisa de retrorrefletor lateral ou de faixa retrorrefletiva (só o micro-ônibus na Tabela 1).",
+        "Dizer que o alerta sonoro de marcha à ré é obrigatório no automóvel (a célula está vazia).",
+        "Dizer que o cronotacógrafo é obrigatório no automóvel (aparece só no micro-ônibus).",
+        "Dizer que o pisca-alerta é facultativo (é obrigatório: lanternas intermitentes de advertência)."
+      ],
+      "questoes": [
+        {
+          "id": "a22-q26",
+          "tipo": "me",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Segundo a Tabela 1 do Anexo I da Resolução CONTRAN nº 993/2023, entre os equipamentos abaixo, NÃO é obrigatório para o automóvel:",
+          "opcoes": [
+            "triângulo de segurança.",
+            "lanternas intermitentes de advertência (pisca-alerta).",
+            "extintor de incêndio.",
+            "lanterna de freio elevada (terceira luz de freio).",
+            "macaco compatível com o peso e a carga do veículo."
+          ],
+          "gabarito": "C",
+          "comentario": "Na Tabela 1, o extintor de incêndio tem X apenas na coluna do micro-ônibus. As outras opções constam para o automóvel (com as notas de data e isenção).",
+          "dispositivo": "Res. 993/2023, Anexo I, Tabela 1"
+        },
+        {
+          "id": "a22-q27",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O dispositivo de sinalização luminosa ou refletora de emergência, independente do sistema de iluminação do veículo (triângulo de segurança), é equipamento facultativo do automóvel e deve estar acondicionado conforme a nota 46.",
+          "gabarito": "E",
+          "comentario": "Errado. O item trocou “obrigatório” por “facultativo”; o correto é “obrigatório”. (Res. 993/2023, Anexo I, Tabela 1).",
+          "dispositivo": "Res. 993/2023, Anexo I, Tabela 1"
+        },
+        {
+          "id": "a22-q28",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "As lanternas intermitentes de advertência (pisca-alerta) são equipamento facultativo do automóvel.",
+          "gabarito": "E",
+          "comentario": "Errado. O item trocou “obrigatório” por “facultativo”; o correto é “obrigatório”. (Res. 993/2023, Anexo I, Tabela 1).",
+          "dispositivo": "Res. 993/2023, Anexo I, Tabela 1"
+        },
+        {
+          "id": "a22-q29",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Para o automóvel, o extintor de incêndio é equipamento obrigatório, conforme a Tabela 1 do Anexo I.",
+          "gabarito": "E",
+          "comentario": "Na Tabela 1, o extintor de incêndio é obrigatório apenas para o micro-ônibus.",
+          "dispositivo": "Res. 993/2023, Anexo I, Tabela 1"
+        },
+        {
+          "id": "a22-q30",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "A lanterna de freio elevada (terceira luz de freio) consta como obrigatória para automóvel, camioneta, utilitário e caminhonete, mas não para o micro-ônibus, na Tabela 1.",
+          "gabarito": "C",
+          "comentario": "Certo. Na Tabela 1, a lanterna de freio elevada (terceira luz de freio) é obrigatória para automóvel, camioneta, utilitário e caminhonete, e a nota 13 a exige para veículos produzidos a partir de 1º de janeiro de 2021. Ela não consta como obrigatória para o micro-ônibus.",
+          "dispositivo": "Res. 993/2023, Anexo I, Tabela 1"
+        },
+        {
+          "id": "a22-q31",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O sistema de travamento do capuz é facultativo para o automóvel, e o capuz que abre pela frente e encobre a visão do condutor deve ter travamento de dois estágios ou segunda trava.",
+          "gabarito": "E",
+          "comentario": "Errado. O item trocou “obrigatório” por “facultativo”; o correto é “obrigatório”. (Res. 993/2023, Anexo I, Tabela 1 e nota 22).",
+          "dispositivo": "Res. 993/2023, Anexo I, Tabela 1 e nota 22"
+        },
+        {
+          "id": "a22-q32",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O automóvel deve ter freios de estacionamento e de serviço, com comandos independentes.",
+          "gabarito": "C",
+          "comentario": "Certo. O automóvel deve ter freios de estacionamento e de serviço, com comandos independentes (Anexo I, Tabela 1). São dois freios, cada um com seu comando.",
+          "dispositivo": "Res. 993/2023, Anexo I, Tabela 1"
+        },
+        {
+          "id": "a22-q33",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O automóvel deve ter retrovisor interno, retrovisores externos, limpador e lavador de para-brisa e pala interna de proteção contra o sol (para-sol) para o condutor, observadas as notas de data e isenção.",
+          "gabarito": "C",
+          "comentario": "Certo. O automóvel deve ter espelho retrovisor interno e retrovisores externos (ou dispositivo de visão indireta), limpador e lavador de para-brisa e pala interna de proteção contra o sol (para-sol) para o condutor (Anexo I, Tabela 1). Há notas de data, como a de que os retrovisores externos são obrigatórios a partir de 1999 (nota 26) e o lavador, isento para veículos anteriores a 1974 (nota 27).",
+          "dispositivo": "Res. 993/2023, Anexo I, Tabela 1"
+        },
+        {
+          "id": "a22-q34",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O alerta sonoro de marcha à ré é equipamento obrigatório do automóvel.",
+          "gabarito": "E",
+          "comentario": "A célula do automóvel está vazia para o alerta sonoro de marcha à ré na Tabela 1.",
+          "dispositivo": "Res. 993/2023, Anexo I, Tabela 1"
+        },
+        {
+          "id": "a22-q35",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O automóvel deve ter roda sobressalente, chave de roda e macaco compatível com o peso e a carga do veículo, ressalvadas as isenções das notas, e esses itens devem ficar acondicionados conforme a nota 46.",
+          "gabarito": "C",
+          "comentario": "Certo. O automóvel deve ter roda sobressalente (aro e pneu), chave de roda e macaco compatível com o peso e a carga do veículo, ressalvadas as isenções das notas 31 a 34, e esses itens devem estar acondicionados conforme a nota 46 (Anexo I, Tabela 1). Há isenção, por exemplo, para veículos com pneus que rodam sem ar (nota 31).",
+          "dispositivo": "Res. 993/2023, Anexo I, Tabela 1"
+        },
+        {
+          "id": "a22-q36",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O automóvel deve ter velocímetro, buzina e dispositivo de controle de ruído do motor (escapamento), quando de motor a combustão.",
+          "gabarito": "C",
+          "comentario": "Certo. O automóvel deve ter velocímetro, buzina e dispositivo de controle de ruído do motor (sistema de escapamento), este nos veículos com motor a combustão (Anexo I, Tabela 1). Quem tem motor elétrico não precisa do controle de ruído do escapamento.",
+          "dispositivo": "Res. 993/2023, Anexo I, Tabela 1"
+        },
+        {
+          "id": "a22-q37",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O cronotacógrafo é equipamento obrigatório do automóvel.",
+          "gabarito": "E",
+          "comentario": "Na Tabela 1, o cronotacógrafo consta apenas para o micro-ônibus.",
+          "dispositivo": "Res. 993/2023, Anexo I, Tabela 1"
+        },
+        {
+          "id": "a22-p01",
+          "tipo": "me",
+          "fonte": {
+            "origem": "prova",
+            "texto": "Pref. de Mombaça 2014 · Pró-Município",
+            "conferido": true
+          },
+          "enunciado": "Qual dos itens a seguir é considerado, pelo CONTRAN, equipamento obrigatório no veículo?",
+          "opcoes": [
+            "Tapete.",
+            "Farol com máscara negra.",
+            "Cinto de segurança.",
+            "Aerofólio.",
+            "Rodas de liga leve."
+          ],
+          "gabarito": "C",
+          "comentario": "Passo a passo: o cinto de segurança é equipamento obrigatório (art. 105, I, do CTB, e Anexo I da Resolução CONTRAN nº 993/2023). Tapete, farol com máscara negra, aerofólio e rodas de liga leve são acessórios, e não equipamentos obrigatórios (alguns, como a máscara negra, são até irregulares). Resposta C.",
+          "dispositivo": "Res. CONTRAN 993/2023, Anexo I"
+        }
+      ]
+    },
+    {
+      "id": "a22-b4",
+      "titulo": "Caminhão, ônibus e caminhão-trator: o que muda nos pesados (Tabela 2)",
+      "incidencia": "alta",
+      "lei": {
+        "artigo": "Res. CONTRAN 993/2023, Anexo I, Tabela 2 (destaques) e notas",
+        "texto": "Tabela 2 (veículos pesados, PBT acima de 3.500 kg): caminhão, caminhão-trator, micro-ônibus e ônibus. Destaques lidos:\n\nExtintor de incêndio: X (nota 46) nos quatro tipos.\n\nCinto de segurança: caminhão X (nota 2); caminhão-trator X (nota 2); micro-ônibus X (notas 2, 3 e 4); ônibus X (notas 2, 3 e 4).\n\nEncosto de cabeça: caminhão X (nota 47); caminhão-trator X (nota 47).\n\nSistema de retenção da cadeira de rodas e seu usuário: micro-ônibus X; ônibus X.\n\nJanelas de emergência: micro-ônibus X (notas 23 e 24); ônibus X (notas 23 e 24). Saídas de emergência: micro-ônibus X (nota 24); ônibus X (nota 24).\n\nProtetor lateral: caminhão X (nota 49).\n\nLavador de para-brisa: X (nota 28) nos quatro tipos. Limpador de para-brisa: X nos quatro tipos.\n\nRegistrador instantâneo e inalterável de velocidade e tempo (cronotacógrafo): caminhão X (notas 39, 40, 14, 41 e 42); caminhão-trator X (notas 39, 40 e 42); micro-ônibus X (notas 42 e 43); ônibus X (notas 42 e 43).\n\nCinto de segurança para a árvore de transmissão em veículos de transporte coletivo e carga: X (nota 45) nos quatro tipos.\n\nProtetores das rodas traseiras: caminhão X (nota 37); caminhão-trator X (nota 37). Sistema antispray: caminhão X (nota 38); caminhão-trator X (nota 38).\n\nNotas:\n\n(14) Isento para caminhões em que a carroceria faz parte do projeto original do veículo, com características semelhantes a uma caminhonete e comprimento inferior a 7 m.\n\n(23) Uso urbano e rodoviário (intermunicipal, interestadual e internacional).\n\n(39) Obrigatório para veículos com capacidade máxima de tração (CMT) igual ou superior a 19 (dezenove) toneladas.\n\n(40) Obrigatório para veículos com PBT superior a 4.536 kg, fabricados a partir de 1º de janeiro de 1999.\n\n(41) A isenção da nota 14 não se aplica para veículos registrados na categoria aluguel nos termos do art. 96 do CTB.\n\n(42) Isento para: I - veículos de uso bélico, conforme definido pela Resolução CONTRAN nº 570/2015 ou suas sucedâneas; II - veículos utilizando placa de fabricante conforme definido pela Resolução CONTRAN nº 969/2022 ou suas sucedâneas; e III - veículos do tipo motorcasa.\n\n(43) Não se exigirá nos veículos de transporte coletivo de passageiros ou de uso misto, registrados na categoria particular e que não realizem transporte remunerado de pessoas, fabricados antes de 1º de janeiro de 2024.\n\n(45) Obrigatório para veículos produzidos até 31 de dezembro de 2021.\n\n(49) Obrigatório para os veículos fabricados a partir de 1º de janeiro de 2011."
+      },
+      "explicacao": "**Atenção:** destaques da Tabela 2 lidos como imagem; confira as resoluções citadas.\n\n**Extintor (Tabela 2):** é **obrigatório nos quatro tipos de pesados**: **caminhão, caminhão-trator, micro-ônibus e ônibus**, **acondicionado** (nota 46). **Compare:** **automóvel não tem extintor na Tabela 1**.\n\n**Cinto de segurança:** **caminhão e caminhão-trator** (nota 2: uso facultativo em veículo bélico). **Micro-ônibus e ônibus** (notas 2, 3 e 4): **isento para passageiros, condutor e tripulante em veículos produzidos até 1º/1/1999** (nota 3) e **isento em percurso em que seja permitido viajar em pé** (nota 4).\n\n**Passageiros:** **micro-ônibus e ônibus** têm **sistema de retenção da cadeira de rodas e seu usuário**, **janelas de emergência** (nota 23: **uso urbano e rodoviário**, intermunicipal, interestadual e internacional) e **saídas de emergência**; **os itens fiscalizáveis da janela e das saídas** (nota 24) são: **existência de mecanismo de abertura em condições de uso, instrução de uso e identificação**.\n\n**Cronotacógrafo (registrador instantâneo e inalterável de velocidade e tempo):** **caminhão** X (notas 39, 40, 14, 41 e 42): **obrigatório para PBT acima de 4.536 kg fabricado a partir de 1º/1/1999** (nota 40) e **CMT igual ou superior a 19 t** (nota 39, que se aplica aos que tracionam); **isento caminhão com carroceria do projeto original, semelhante a caminhonete e comprimento inferior a 7 m** (nota 14), **mas a isenção não vale para registrados na categoria aluguel** (nota 41). **Caminhão-trator** X (39, 40 e 42). **Micro-ônibus e ônibus** X (42 e 43). **Isenções da nota 42:** **veículos de uso bélico, veículos com placa de fabricante (PIV-Fab, Aula 21) e motorcasa**. **Nota 43:** **não se exige** em veículos de **transporte coletivo ou de uso misto registrados como particular** que **não façam transporte remunerado** e **fabricados antes de 1º/1/2024**.\n\n**Outros itens dos pesados:** **protetor lateral** no **caminhão** (nota 49: veículos **fabricados a partir de 1º/1/2011**); **protetores das rodas traseiras** e **sistema antispray** em **caminhão e caminhão-trator**; **cinto de segurança para a árvore de transmissão** em veículos de transporte coletivo e carga (nota 45: **produzidos até 31/12/2021**); **lavador e limpador de para-brisa** nos quatro.\n\n**Mnemônico de prova:** **“pesado tem extintor; micro-ônibus e ônibus têm saída de emergência; caminhão tem protetor lateral”.**",
+      "resumo": [
+        "Extintor de incêndio: obrigatório em caminhão, caminhão-trator, micro-ônibus e ônibus.",
+        "Micro-ônibus e ônibus: sistema de retenção da cadeira de rodas, janelas e saídas de emergência (itens fiscalizáveis: mecanismo de abertura, instrução de uso e identificação).",
+        "Cinto: isento nas notas 3 e 4 para micro-ônibus e ônibus (produzidos até 1999; percurso em que se viaja em pé).",
+        "Cronotacógrafo: obrigatório para PBT acima de 4.536 kg fabricado a partir de 1999 e CMT de 19 t ou mais; isenções para veículos bélicos, com placa de fabricante e motorcasa.",
+        "Coletivo ou de uso misto particular sem transporte remunerado e fabricado antes de 2024 não precisa de cronotacógrafo.",
+        "Protetor lateral no caminhão (fabricados a partir de 2011); protetores das rodas traseiras e antispray em caminhão e caminhão-trator.",
+        "Cinto para a árvore de transmissão: veículos produzidos até 31/12/2021."
+      ],
+      "macete": "PESADOS: EXTINTOR nos 4. MICRO e ÔNIBUS: saída de emergência + cadeira de rodas. CRONOTACÓGRAFO: PBT > 4.536 kg (1999), CMT ≥ 19 t. Isentos: bélico, PIV-Fab, motorcasa.",
+      "pegadinhas": [
+        "Dizer que o extintor é opcional em caminhão e ônibus (é obrigatório nos pesados).",
+        "Dizer que a isenção do cronotacógrafo para caminhão tipo caminhonete vale também para os registrados na categoria aluguel (a nota 41 afasta).",
+        "Trocar 4.536 kg por 3.500 kg ou 19 t por 14 t nas notas do cronotacógrafo.",
+        "Dizer que veículo com placa de fabricante deve ter cronotacógrafo (é isento, nota 42).",
+        "Dizer que o protetor lateral é exigido de todos os caminhões fabricados antes de 2011 (nota 49: fabricados a partir de 1º/1/2011).",
+        "Dizer que os itens fiscalizáveis da janela de emergência são a cor e o tamanho (são o mecanismo de abertura em condições de uso, a instrução de uso e a identificação)."
+      ],
+      "questoes": [
+        {
+          "id": "a22-q38",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O extintor de incêndio é equipamento facultativo do caminhão, do caminhão-trator, do micro-ônibus e do ônibus, conforme a Tabela 2 do Anexo I, devendo estar acondicionado nos termos da nota 46.",
+          "gabarito": "E",
+          "comentario": "Errado. O item trocou “obrigatório” por “facultativo”; o correto é “obrigatório”. (Res. 993/2023, Anexo I, Tabela 2).",
+          "dispositivo": "Res. 993/2023, Anexo I, Tabela 2"
+        },
+        {
+          "id": "a22-q39",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Os itens fiscalizáveis da janela e das saídas de emergência são a existência de mecanismo de abertura em condições de uso, a instrução de uso e a identificação das janelas e saídas de emergência.",
+          "gabarito": "C",
+          "comentario": "Certo. Na fiscalização das janelas e saídas de emergência, os itens constatados são a existência de mecanismo de abertura em condições de uso, a instrução de uso e a identificação das janelas e saídas de emergência (Anexo I, nota 24). A janela e a saída de emergência são exigidas de micro-ônibus e ônibus (Tabela 2).",
+          "dispositivo": "Res. 993/2023, Anexo I, nota 24"
+        },
+        {
+          "id": "a22-q40",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O micro-ônibus e o ônibus devem ter sistema de retenção da cadeira de rodas e seu usuário, além de janelas e saídas de emergência.",
+          "gabarito": "C",
+          "comentario": "Certo. O micro-ônibus e o ônibus devem ter sistema de retenção da cadeira de rodas e de seu usuário, além de janelas e saídas de emergência (Anexo I, Tabela 2). Esses itens são específicos dos veículos de passageiros, e não do caminhão.",
+          "dispositivo": "Res. 993/2023, Anexo I, Tabela 2"
+        },
+        {
+          "id": "a22-q41",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O cronotacógrafo é obrigatório para veículos com PBT superior a 9.072 kg fabricados a partir de 1º de janeiro de 1999 (nota 40).",
+          "gabarito": "E",
+          "comentario": "Errado. O item trocou “4.536 kg” por “9.072 kg”; o correto é “4.536 kg”. (Res. 993/2023, Anexo I, nota 40).",
+          "dispositivo": "Res. 993/2023, Anexo I, nota 40"
+        },
+        {
+          "id": "a22-q42",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "A nota 39 torna obrigatório o cronotacógrafo para veículos com capacidade máxima de tração (CMT) igual ou superior a 29 toneladas.",
+          "gabarito": "E",
+          "comentario": "Errado. O item trocou “19 toneladas” por “29 toneladas”; o correto é “19 toneladas”. (Res. 993/2023, Anexo I, nota 39).",
+          "dispositivo": "Res. 993/2023, Anexo I, nota 39"
+        },
+        {
+          "id": "a22-q43",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Os veículos de uso bélico, os que utilizam placa de fabricante e os do tipo motorcasa são isentos do cronotacógrafo.",
+          "gabarito": "C",
+          "comentario": "Certo. Os veículos de uso bélico, os que usam placa de fabricante (PIV-Fab) e os do tipo motorcasa são isentos do cronotacógrafo (Anexo I, nota 42). O cronotacógrafo é o registrador instantâneo e inalterável de velocidade e tempo.",
+          "dispositivo": "Res. 993/2023, Anexo I, nota 42"
+        },
+        {
+          "id": "a22-q44",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "A isenção do cronotacógrafo para caminhões cuja carroceria faz parte do projeto original, com características semelhantes a uma caminhonete e comprimento inferior a 7 m, aplica-se também aos veículos registrados na categoria aluguel.",
+          "gabarito": "E",
+          "comentario": "A nota 41 afasta a isenção da nota 14 para veículos registrados na categoria aluguel.",
+          "dispositivo": "Res. 993/2023, Anexo I, notas 14 e 41"
+        },
+        {
+          "id": "a22-q45",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Não se exige cronotacógrafo nos veículos de transporte coletivo ou de uso misto registrados na categoria particular, que não realizem transporte remunerado de pessoas e tenham sido fabricados antes de 1º de janeiro de 2024.",
+          "gabarito": "C",
+          "comentario": "Certo. O cronotacógrafo não é exigido nos veículos de transporte coletivo de passageiros ou de uso misto registrados na categoria particular, que não realizem transporte remunerado de pessoas, fabricados antes de 1º de janeiro de 2024 (Anexo I, nota 43). Os três requisitos (particular, sem remuneração, fabricado antes de 2024) valem juntos.",
+          "dispositivo": "Res. 993/2023, Anexo I, nota 43"
+        },
+        {
+          "id": "a22-q46",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O protetor lateral é exigido do caminhão fabricado a partir de 1º de janeiro de 2011.",
+          "gabarito": "C",
+          "comentario": "Certo. O protetor lateral é exigido do caminhão fabricado a partir de 1º de janeiro de 2011 (Anexo I, Tabela 2 e nota 49). Quem foi fabricado antes dessa data fica fora da exigência.",
+          "dispositivo": "Res. 993/2023, Anexo I, nota 49"
+        },
+        {
+          "id": "a22-q47",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Nos veículos de transporte coletivo (micro-ônibus e ônibus), o cinto de segurança é dispensado, entre outras hipóteses, para veículos em percurso em que seja permitido viajar em pé.",
+          "gabarito": "C",
+          "comentario": "Certo. Nos veículos de transporte coletivo (micro-ônibus e ônibus), o cinto de segurança é dispensado, entre outras hipóteses, para veículos em percurso em que seja permitido viajar em pé (Anexo I, Tabela 2, notas 3 e 4). A regra geral é a exigência do cinto (nota 2 traz só a dispensa para uso bélico).",
+          "dispositivo": "Res. 993/2023, Anexo I, notas 3 e 4"
+        },
+        {
+          "id": "a22-q48",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O extintor de incêndio é opcional para ônibus e caminhões, sendo exigido apenas para o micro-ônibus.",
+          "gabarito": "E",
+          "comentario": "Na Tabela 2 o extintor é obrigatório nos quatro tipos de pesados.",
+          "dispositivo": "Res. 993/2023, Anexo I, Tabela 2"
+        }
+      ]
+    },
+    {
+      "id": "a22-b5",
+      "titulo": "Motocicleta, motoneta e triciclo: a lista enxuta (Tabela 4)",
+      "incidencia": "alta",
+      "lei": {
+        "artigo": "Res. CONTRAN 993/2023, Anexo I, Tabela 4 (colunas de motos) e notas",
+        "texto": "Tabela 4 (ciclomotores, motonetas, motocicletas, triciclos, quadriciclos e similares). Colunas: ciclomotor; motoneta, motocicleta e triciclo; triciclo de cabine fechada; quadriciclo; quadriciclo de cabine fechada.\n\nEquipamentos obrigatórios da MOTONETA, MOTOCICLETA e TRICICLO (segunda coluna):\n\nIluminação: farol principal dianteiro; lanternas indicadoras de direção dianteiras; lanterna de posição traseira; lanternas indicadoras de direção traseiras; lanterna de iluminação da placa traseira; retrorrefletores traseiros não triangulares (nota 8); lanterna de freio.\n\nVisibilidade: espelhos retrovisores externos ou dispositivo de visão indireta.\n\nRuído: buzina; dispositivo destinado ao controle de ruído do motor (sistema de escapamento).\n\nRuído/térmico: dispositivo protetor de escapamento (nota 30).\n\nPneus/rodas: pneus que ofereçam condições adequadas de segurança, conforme orientação do fabricante.\n\nVelocidade: velocímetro.\n\nNão constam para a motocicleta (célula vazia): cinto de segurança; encosto de cabeça; lanterna de posição dianteira; luz de rodagem diurna; indicador de direção lateral; lanternas intermitentes de advertência; triângulo de segurança; espelho retrovisor interno; extintor de incêndio; limpador e lavador de para-brisa; roda sobressalente, macaco e chave de roda; para-choques.\n\nTriciclo de cabine fechada: além da lista acima, cinto de segurança (nota 5); dispositivo de sinalização luminosa ou refletora de emergência (triângulo de segurança) (nota 46); para-choque traseiro; freios de estacionamento e de serviço com comandos independentes; limpador de para-brisa; roda sobressalente, chave de fenda, chave de roda e macaco (nota 46).\n\nQuadriciclo de cabine fechada: cinto de segurança (nota 5); encosto de cabeça (nota 47); lanterna de marcha à ré (nota 12); protetores das rodas traseiras.\n\nNotas:\n\n(5) Cinto de segurança de três ou quatro pontos para condutor e passageiros que estejam na posição sentada.\n\n(8) Opcional para veículos produzidos antes 1º de janeiro de 1990.\n\n(12) Quando o veículo permitir este tipo de deslocamento.\n\n(30) A partir de 1º de janeiro de 2009, além do dispositivo destinado ao controle de ruído do motor, os sistemas de exaustão das motocicletas devem ser equipados com redutores de temperatura nos pontos críticos de calor, a critério do fabricante, conforme exemplificado no Anexo III desta Resolução."
+      },
+      "explicacao": "**Atenção:** a Tabela 4 foi lida como imagem; confira as notas e as resoluções citadas.\n\n**A lista da MOTOCICLETA (e da motoneta e do triciclo comum)** é **curta**. **Iluminação:** **farol principal dianteiro; lanternas indicadoras de direção dianteiras e traseiras; lanterna de posição traseira; lanterna de iluminação da placa traseira; lanterna de freio; retrorrefletores traseiros não triangulares** (**nota 8: opcionais para veículos produzidos antes de 1º/1/1990**). **Visibilidade:** **espelhos retrovisores externos** (ou dispositivo de visão indireta). **Ruído:** **buzina** e **controle de ruído do motor (escapamento)**. **Protetor de escapamento** (**nota 30**): **a partir de 1º/1/2009**, além do controle de ruído, **o escapamento das motocicletas deve ter redutores de temperatura nos pontos críticos de calor**, conforme o **Anexo III**. **Pneus** em condições adequadas. **Velocímetro**.\n\n**O que a motocicleta NÃO precisa ter, segundo a tabela:** **cinto de segurança, encosto de cabeça, lanterna de posição dianteira, luz de rodagem diurna (DRL), indicador de direção lateral, pisca-alerta, triângulo de segurança, retrovisor interno, extintor, limpador de para-brisa, roda sobressalente, macaco, chave de roda e para-choques**. **Cuidado: o capacete não aparece aqui; ele tem regra própria** (você o encontra no **art. 244 do CTB** e na resolução específica de capacete).\n\n**Triciclo de cabine fechada:** além da lista acima, tem **cinto de segurança** (**nota 5: três ou quatro pontos** para condutor e passageiros sentados), **triângulo de segurança** (nota 46), **para-choque traseiro**, **freios de estacionamento e de serviço com comandos independentes**, **limpador de para-brisa**, **roda sobressalente, chave de fenda, chave de roda e macaco** (nota 46).\n\n**Quadriciclo de cabine fechada:** **cinto de segurança** (nota 5), **encosto de cabeça** (nota 47), **lanterna de marcha à ré** (**nota 12: quando o veículo permitir esse tipo de deslocamento**) e **protetores das rodas traseiras**.\n\n**Mnemônico de prova:** **“moto: farol, piscas, lanternas traseiras, retrovisor externo, buzina, escapamento com protetor, pneu, velocímetro; sem triângulo, sem pisca-alerta, sem retrovisor interno.”**",
+      "resumo": [
+        "Motoneta, motocicleta e triciclo: farol, indicadores de direção dianteiros e traseiros, lanterna de posição traseira, lanterna da placa, lanterna de freio, retrorrefletores traseiros, retrovisores externos, buzina, controle de ruído, protetor de escapamento, pneus e velocímetro.",
+        "Protetor de escapamento: a partir de 1º/1/2009, redutores de temperatura nos pontos críticos de calor.",
+        "Retrorrefletores traseiros opcionais para veículos produzidos antes de 1º/1/1990.",
+        "Não constam para a motocicleta: cinto, encosto de cabeça, lanterna de posição dianteira, DRL, indicador lateral, pisca-alerta, triângulo, retrovisor interno, extintor e para-choques.",
+        "Triciclo de cabine fechada: cinto de três ou quatro pontos, triângulo, para-choque traseiro, freios com comandos independentes, limpador de para-brisa, estepe, chave e macaco.",
+        "Quadriciclo de cabine fechada: cinto, encosto de cabeça, lanterna de ré (se permitir esse deslocamento) e protetores das rodas traseiras."
+      ],
+      "macete": "MOTO: sem TRIÂNGULO, sem PISCA-ALERTA, sem RETROVISOR INTERNO, sem CINTO. Tem RETROVISOR EXTERNO, BUZINA, ESCAPAMENTO + PROTETOR (desde 2009) e VELOCÍMETRO. CABINE FECHADA: cinto + triângulo.",
+      "pegadinhas": [
+        "Dizer que a motocicleta deve ter triângulo de segurança (só o triciclo de cabine fechada consta com triângulo).",
+        "Dizer que o pisca-alerta é obrigatório na motocicleta (a célula está vazia).",
+        "Dizer que a motocicleta precisa de retrovisor interno (só os externos).",
+        "Dizer que o cinto de segurança é obrigatório na motocicleta (é só para triciclo e quadriciclo de cabine fechada, nota 5).",
+        "Dizer que o capacete consta da lista de equipamentos do Anexo I para motos (ele tem regra própria).",
+        "Dizer que o protetor de escapamento da moto é exigido desde 1999 (a nota 30 fala em 1º/1/2009).",
+        "Trocar a nota 5 (cinto de três ou quatro pontos) por cinto abdominal."
+      ],
+      "questoes": [
+        {
+          "id": "a22-q49",
+          "tipo": "me",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Segundo a Tabela 4 do Anexo I da Resolução CONTRAN nº 993/2023, entre os equipamentos abaixo, é obrigatório para a motocicleta:",
+          "opcoes": [
+            "triângulo de segurança.",
+            "lanternas intermitentes de advertência (pisca-alerta).",
+            "espelho retrovisor interno.",
+            "espelhos retrovisores externos ou dispositivo de visão indireta.",
+            "extintor de incêndio."
+          ],
+          "gabarito": "D",
+          "comentario": "Tabela 4, coluna da motoneta, motocicleta e triciclo: espelhos retrovisores externos X. Triângulo, pisca-alerta, retrovisor interno e extintor não constam.",
+          "dispositivo": "Res. 993/2023, Anexo I, Tabela 4"
+        },
+        {
+          "id": "a22-q50",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "A motocicleta deve ter farol principal dianteiro, lanternas indicadoras de direção dianteiras e traseiras, lanterna de posição traseira, lanterna de iluminação da placa traseira e lanterna de freio.",
+          "gabarito": "C",
+          "comentario": "Certo. A motocicleta deve ter farol principal dianteiro, lanternas indicadoras de direção dianteiras e traseiras, lanterna de posição traseira, lanterna de iluminação da placa traseira e lanterna de freio (Anexo I, Tabela 4). A lista da moto é enxuta: não inclui, por exemplo, lanterna de posição dianteira, luz de rodagem diurna e pisca-alerta.",
+          "dispositivo": "Res. 993/2023, Anexo I, Tabela 4"
+        },
+        {
+          "id": "a22-q51",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "A motocicleta deve ter buzina, dispositivo de controle de ruído do motor, velocímetro e pneus em condições adequadas de segurança.",
+          "gabarito": "C",
+          "comentario": "Certo. A motocicleta deve ter buzina, dispositivo de controle de ruído do motor (escapamento), velocímetro e pneus que ofereçam condições adequadas de segurança conforme o fabricante (Anexo I, Tabela 4). Não são exigidos cinto, encosto de cabeça, retrovisor interno, extintor, para-choques nem roda sobressalente.",
+          "dispositivo": "Res. 993/2023, Anexo I, Tabela 4"
+        },
+        {
+          "id": "a22-q52",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "A partir de 1º de janeiro de 2009, os sistemas de exaustão das motocicletas devem ser equipados com redutores de temperatura nos pontos críticos de calor, além do dispositivo de controle de ruído do motor.",
+          "gabarito": "C",
+          "comentario": "Certo. A partir de 1º de janeiro de 2009, além do dispositivo de controle de ruído do motor, os sistemas de exaustão das motocicletas devem ter redutores de temperatura nos pontos críticos de calor, a critério do fabricante (Anexo I, nota 30). É o chamado dispositivo protetor de escapamento.",
+          "dispositivo": "Res. 993/2023, Anexo I, nota 30"
+        },
+        {
+          "id": "a22-q53",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "A motocicleta deve ter triângulo de segurança e retrovisor interno.",
+          "gabarito": "E",
+          "comentario": "A célula do triângulo e a do retrovisor interno estão vazias para motoneta, motocicleta e triciclo na Tabela 4.",
+          "dispositivo": "Res. 993/2023, Anexo I, Tabela 4"
+        },
+        {
+          "id": "a22-q54",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Os retrorrefletores traseiros não triangulares são opcionais, nas motocicletas, para veículos produzidos antes de 1º de janeiro de 1990.",
+          "gabarito": "C",
+          "comentario": "Certo. Nas motocicletas, os retrorrefletores traseiros não triangulares são opcionais para veículos produzidos antes de 1º de janeiro de 1990 (Anexo I, Tabela 4, nota 8). É a mesma nota 8 que vale para os automóveis.",
+          "dispositivo": "Res. 993/2023, Anexo I, nota 8"
+        },
+        {
+          "id": "a22-q55",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O triciclo de cabine fechada deve ter cinto de segurança de três ou seis pontos para condutor e passageiros que estejam na posição sentada.",
+          "gabarito": "E",
+          "comentario": "Errado. O item trocou “quatro pontos” por “seis pontos”; o correto é “quatro pontos”. (Res. 993/2023, Anexo I, Tabela 4 e nota 5).",
+          "dispositivo": "Res. 993/2023, Anexo I, Tabela 4 e nota 5"
+        },
+        {
+          "id": "a22-q56",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O triciclo de cabine fechada deve ter dispositivo de sinalização luminosa ou refletora de emergência (triângulo de segurança), acondicionado conforme a nota 46.",
+          "gabarito": "C",
+          "comentario": "Certo. O triciclo de cabine fechada deve ter dispositivo de sinalização luminosa ou refletora de emergência (triângulo de segurança), acondicionado conforme a nota 46 (Anexo I, Tabela 4). Ele leva, além da lista do triciclo comum, itens como cinto de segurança, para-choque traseiro, freios de estacionamento e de serviço independentes, limpador de para-brisa e roda sobressalente, com chave de roda e macaco.",
+          "dispositivo": "Res. 993/2023, Anexo I, Tabela 4"
+        },
+        {
+          "id": "a22-q57",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O quadriciclo de cabine fechada deve ter cinto de segurança, encosto de cabeça e, quando o veículo permitir esse tipo de deslocamento, lanterna de marcha à ré.",
+          "gabarito": "C",
+          "comentario": "Certo. O quadriciclo de cabine fechada deve ter cinto de segurança (nota 5), encosto de cabeça (nota 47) e, quando o veículo permitir esse tipo de deslocamento, lanterna de marcha à ré (nota 12), além dos protetores das rodas traseiras (Anexo I, Tabela 4). A nota 12 condiciona a lanterna de ré à possibilidade de o veículo andar de ré.",
+          "dispositivo": "Res. 993/2023, Anexo I, Tabela 4"
+        },
+        {
+          "id": "a22-q58",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O cinto de segurança é equipamento obrigatório da motocicleta comum.",
+          "gabarito": "E",
+          "comentario": "Na Tabela 4, o cinto consta apenas para o triciclo de cabine fechada e o quadriciclo de cabine fechada.",
+          "dispositivo": "Res. 993/2023, Anexo I, Tabela 4"
+        }
+      ]
+    }
+  ]
+}

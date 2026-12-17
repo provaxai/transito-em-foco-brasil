@@ -1,0 +1,1164 @@
+{
+  "id": "aula-17",
+  "numero": 17,
+  "titulo": "Fiscalização de álcool e drogas: Resolução 1.031/2026 (antiga 432/2013)",
+  "resumoAula": "A Resolução CONTRAN nº 1.031/2026, que revogou a Resolução 432/2013: rotina de fiscalização, meios de constatação para álcool e outras drogas, pré-teste, etilômetro, sinais de alteração da capacidade psicomotora, a infração (0,05 mg/L), a recusa (art. 165-A), o crime (0,34 mg/L medido ou 6 dg/L), o auto de infração e as medidas administrativas, além do comparativo com a regra antiga.",
+  "edital": "O edital PRF/Cebraspe nº 1/2021 cita a Resolução CONTRAN nº 432/2013. Ela foi revogada pela Resolução CONTRAN nº 1.031, de 17 de agosto de 2026 (art. 15), publicada no DOU de 18/08/2026. Esta aula ensina a norma vigente e traz, no último bloco, o comparativo com a 432 para reconhecer questões antigas. O Anexo III da 1.031 (alterações do Anexo da Res. 985/2022) não consta do texto lido e não foi estudado.",
+  "tempoEstimadoMin": 90,
+  "radar": {
+    "baseadoEm": "Texto integral da Resolução 1.031/2026 (DOU de 18/08/2026) e da Resolução 432/2013 (revogada), enviados em PDF. O banco do Prova X tem poucas questões sobre o tema: foi usada a questão real PRF 2019 (etilômetro com pane), cujo gabarito segue válido; outra questão real da PRF 2019 (suspensão aplicada pela própria PRF) foi deixada de fora por estar desatualizada em relação ao art. 20, XII.",
+    "peso": "Aula de peso 3. As provas antigas cobram a Res. 432/2013; as novas passarão a cobrar a 1.031/2026. Os números que mais caem: 0,05 mg/L, 0,34 mg/L (medido), 6 dg/L, erro máximo (0,032 mg/L, 8%, 30%), pelo menos dois sinais, recusa (165-A ou 165 + crime).",
+    "pegadinhasClassicas": [
+      "A 432/2013 foi revogada pela 1.031/2026; não responder pela regra antiga quando a questão pede a vigente.",
+      "Álcool: etilômetro ou sinais. Outras drogas: aparelho certificado ou sinais. Etilômetro só detecta álcool.",
+      "Pré-teste: triagem, só indicativo, não autua.",
+      "Sinais: pelo menos dois, em conjunto; etilômetro com pane não impede a autuação quando há sinais.",
+      "Infração: 0,05 mg/L. Crime: 0,34 mg/L medido (0,30 considerado) ou 6 dg/L de sangue. O crime não elide a infração.",
+      "Recusa: menos de dois sinais, art. 165-A; dois sinais ou mais, art. 165 + crime. O condutor não escolhe a modalidade do teste.",
+      "Valor considerado = medição – erro máximo (0,032 mg/L abaixo de 0,40; 8% de 0,40 a 2,00; 30% acima de 2,00); duas casas, sem arredondamento.",
+      "Veículo: retido até condutor habilitado (também fiscalizado), senão depósito com recibo; devolver a quem não podia dirigir = art. 166 + art. 310.",
+      "Óbitos em sinistro: exame de sangue ou laboratorial obrigatório para a perícia."
+    ]
+  },
+  "blocos": [
+    {
+      "id": "a17-b1",
+      "titulo": "Fiscalizar álcool e drogas: quem, quando e como se constata (arts. 1º a 3º)",
+      "incidencia": "alta",
+      "lei": {
+        "artigo": "Res. CONTRAN 1.031/2026, arts. 1º a 3º",
+        "texto": "Art. 1º Esta Resolução dispõe sobre os procedimentos a serem adotados pelas autoridades de trânsito e seus agentes na fiscalização do consumo de álcool ou de outra substância psicoativa que determine dependência para aplicação do disposto nos arts. 165, 165-A, 269, inciso IX, 276, 277, 302, §3º, 303, §2º e 306 da Lei nº 9.503, de 23 de setembro de 1997, que institui o Código de Trânsito Brasileiro (CTB).\n\nArt. 2º A fiscalização do consumo, pelos condutores de veículos automotores, de bebidas alcoólicas e de outras substâncias psicoativas que determinem dependência deve ser procedimento operacional rotineiro dos órgãos e entidades de trânsito.\n\n§ 1º Todo condutor de veículo automotor que for alvo de fiscalização de trânsito, a critério do agente da autoridade de trânsito, poderá ser submetido aos procedimentos definidos nesta Resolução, ainda que não apresente nenhum sinal de alteração da capacidade psicomotora.\n\n§ 2º Quando da ocorrência de sinistros de trânsito, com ou sem vítimas, os condutores deverão ser submetidos aos procedimentos definidos nesta Resolução, sempre que possível.\n\nArt. 3º A constatação da influência de álcool ou de qualquer outra substância psicoativa que determine dependência, pelo agente da autoridade de trânsito, será realizada mediante pelo menos um dos procedimentos previstos neste artigo, observada a natureza da substância a ser verificada.\n\n§ 1º Para a constatação da influência de álcool, poderão ser utilizados os seguintes procedimentos:\n\nI - teste em aparelho destinado à medição do teor alcoólico no ar alveolar (etilômetro); ou\n\nII - verificação dos sinais que indiquem alteração da capacidade psicomotora do condutor, na forma estabelecida em regulamentação específica.\n\n§ 2º Para a constatação da influência de qualquer outra substância psicoativa que determine dependência, diversa do álcool, poderão ser utilizados os seguintes procedimentos:\n\nI - teste em aparelho destinado à verificação da presença da substância psicoativa; ou\n\nII - verificação dos sinais que indiquem alteração da capacidade psicomotora do condutor, na forma estabelecida em regulamentação específica.\n\n§ 3º A utilização do etilômetro prevista no § 1º, inciso I, destina-se exclusivamente à verificação da influência de álcool, não se aplicando à constatação da presença ou da influência de outras substâncias psicoativas.\n\n§ 4º Além do disposto nos incisos deste artigo, também poderão ser utilizados, de forma suplementar, a critério do agente da autoridade de trânsito, imagem, vídeo ou qualquer outro meio de prova em direito admitido.\n\n§ 5º Nos procedimentos de fiscalização deve-se priorizar a utilização dos testes de que tratam o § 1º, inciso I, e o § 2º, inciso I, deste artigo."
+      },
+      "explicacao": "**Aviso importante:** a **Resolução 432/2013**, que está no edital da PRF de 2021, **foi REVOGADA em 17/08/2026 pela Resolução CONTRAN 1.031/2026** (art. 15). Esta aula ensina **a norma que vale hoje** e, nos blocos, mostra **onde a regra antiga caía em prova**. **A resolução regula como o agente fiscaliza álcool e outras drogas** para aplicar **os arts. 165, 165-A, 269, IX, 276, 277, 302 § 3º, 303 § 2º e 306 do CTB** (**o art. 165-A é a recusa**; **você viu na Aula 12**). **Rotina (art. 2º):** **a fiscalização do consumo de álcool e outras substâncias deve ser procedimento operacional ROTINEIRO** dos órgãos de trânsito. **§ 1º (novidade):** **todo condutor alvo de fiscalização, a critério do agente, pode ser submetido aos procedimentos, MESMO QUE NÃO apresente nenhum sinal** de alteração. **§ 2º:** **em sinistros, COM OU SEM VÍTIMAS, os condutores devem ser submetidos aos procedimentos, “sempre que possível”**. **Como se constata (art. 3º), conforme a substância:** **(§ 1º) ÁLCOOL: (I) etilômetro ou (II) verificação de SINAIS** de alteração da capacidade psicomotora; **(§ 2º) OUTRAS SUBSTÂNCIAS: (I) teste em aparelho que verifique a presença da substância ou (II) sinais**. **§ 3º:** **o etilômetro serve EXCLUSIVAMENTE para álcool** (**não detecta outras drogas**). **§ 4º:** **imagem, vídeo e outros meios de prova são SUPLEMENTARES, a critério do agente**. **§ 5º:** **deve-se PRIORIZAR os testes** (etilômetro e aparelho de outras substâncias). **Compare com a regra antiga (432, art. 3º):** **ela dizia “pelo menos um” de: exame de sangue, exame de laboratório, etilômetro ou sinais**. **Hoje, exame de sangue e exame clínico saíram da lista do agente e viraram meios SUPLEMENTARES (art. 9º, § 3º)**.",
+      "resumo": [
+        "A Res. 1.031/2026 revogou a Res. 432/2013 (art. 15).",
+        "Fiscalizar o consumo de álcool e outras substâncias é procedimento operacional rotineiro.",
+        "Todo condutor fiscalizado pode ser submetido aos procedimentos, a critério do agente, ainda que sem sinais de alteração.",
+        "Nos sinistros, com ou sem vítimas, os condutores devem ser submetidos aos procedimentos, sempre que possível.",
+        "Álcool: etilômetro ou sinais. Outras substâncias: teste em aparelho específico ou sinais.",
+        "O etilômetro serve exclusivamente para álcool.",
+        "Imagem, vídeo e outras provas são suplementares; os testes devem ser priorizados."
+      ],
+      "macete": "ÁLCOOL = etilômetro OU sinais. OUTRAS DROGAS = teste do aparelho certo OU sinais. Etilômetro NÃO detecta droga. Sangue, exame clínico e vídeo = suplementares.",
+      "pegadinhas": [
+        "Dizer que a Res. 432/2013 continua em vigor (foi revogada pela 1.031/2026).",
+        "Dizer que só se pode testar o condutor que apresente sinais de alteração (o § 1º do art. 2º permite sem sinais).",
+        "Dizer que o teste só vale em sinistros com vítima (vale com ou sem vítimas, sempre que possível).",
+        "Dizer que o etilômetro detecta maconha, cocaína ou outras drogas (é exclusivo do álcool).",
+        "Dizer que o exame de sangue é o procedimento principal do agente na estrada (hoje é suplementar).",
+        "Dizer que vídeo e testemunha são o meio principal de constatação (são suplementares)."
+      ],
+      "questoes": [
+        {
+          "id": "a17-q01",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "A fiscalização do consumo, pelos condutores de veículos automotores, de bebidas alcoólicas e de outras substâncias psicoativas que determinem dependência deve ser procedimento operacional rotineiro dos órgãos e entidades de trânsito.",
+          "gabarito": "C",
+          "comentario": "Certo. A fiscalização do consumo de bebidas alcoólicas e de outras substâncias psicoativas que determinem dependência deve ser procedimento operacional rotineiro dos órgãos e entidades de trânsito (art. 2º, caput). O texto diz “deve ser”, e não “pode ser”: é rotina, e não ação eventual.",
+          "dispositivo": "Res. 1.031/2026, art. 2º"
+        },
+        {
+          "id": "a17-q02",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Todo condutor que for alvo de fiscalização de trânsito pode, a critério do agente, ser submetido aos procedimentos da resolução, ainda que não apresente nenhum sinal de alteração da capacidade psicomotora.",
+          "gabarito": "C",
+          "comentario": "Certo. Qualquer condutor que seja alvo de fiscalização de trânsito pode, a critério do agente, ser submetido aos procedimentos da resolução, mesmo sem apresentar nenhum sinal de alteração da capacidade psicomotora (art. 2º, § 1º). Não é preciso suspeita prévia: basta a decisão do agente.",
+          "dispositivo": "Res. 1.031/2026, art. 2º, § 1º"
+        },
+        {
+          "id": "a17-q03",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O condutor só pode ser submetido ao teste de álcool se apresentar sinais de alteração da capacidade psicomotora.",
+          "gabarito": "E",
+          "comentario": "O art. 2º, § 1º, admite a submissão ainda que o condutor não apresente nenhum sinal.",
+          "dispositivo": "Res. 1.031/2026, art. 2º, § 1º"
+        },
+        {
+          "id": "a17-q04",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Quando da ocorrência de sinistros de trânsito, com ou sem vítimas, os condutores deverão ser submetidos aos procedimentos da resolução, sempre que possível.",
+          "gabarito": "C",
+          "comentario": "Certo. Nos sinistros de trânsito, com ou sem vítimas, os condutores devem ser submetidos aos procedimentos da resolução, sempre que possível (art. 2º, § 2º). A expressão “com ou sem vítimas” amplia a regra para qualquer sinistro, e “sempre que possível” reconhece que nem sempre dá para fazer o teste.",
+          "dispositivo": "Res. 1.031/2026, art. 2º, § 2º"
+        },
+        {
+          "id": "a17-q05",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "A submissão do condutor aos procedimentos de fiscalização de álcool e drogas, após um sinistro, só é prevista quando houver vítima.",
+          "gabarito": "E",
+          "comentario": "Errado. O § 2º do art. 2º manda submeter os condutores aos procedimentos nos sinistros “com ou sem vítimas”, sempre que possível. O item restringiu a regra aos sinistros com vítima.",
+          "dispositivo": "Res. 1.031/2026, art. 2º, § 2º"
+        },
+        {
+          "id": "a17-q06",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Para a constatação da influência de álcool, o agente da autoridade de trânsito poderá utilizar o etilômetro ou a verificação dos sinais que indiquem alteração da capacidade psicomotora.",
+          "gabarito": "C",
+          "comentario": "Certo. Para constatar a influência de álcool, o agente pode usar o teste no etilômetro (aparelho que mede o teor alcoólico no ar alveolar) ou verificar os sinais de alteração da capacidade psicomotora, na forma da regulamentação específica (art. 3º, § 1º). Basta pelo menos um dos procedimentos (art. 3º, caput).",
+          "dispositivo": "Res. 1.031/2026, art. 3º, § 1º"
+        },
+        {
+          "id": "a17-q07",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Para a constatação da influência de outra substância psicoativa diversa do álcool, poderão ser utilizados teste em aparelho destinado à verificação da presença da substância ou a verificação de sinais de alteração da capacidade psicomotora.",
+          "gabarito": "C",
+          "comentario": "Certo. Para outra substância psicoativa que não seja álcool, o agente pode usar teste em aparelho destinado a verificar a presença da substância ou a verificação dos sinais de alteração da capacidade psicomotora (art. 3º, § 2º). O etilômetro não serve para isso: ele é exclusivo para álcool (§ 3º).",
+          "dispositivo": "Res. 1.031/2026, art. 3º, § 2º"
+        },
+        {
+          "id": "a17-q08",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O etilômetro pode ser usado para constatar tanto a influência de álcool quanto a de outras substâncias psicoativas.",
+          "gabarito": "E",
+          "comentario": "O § 3º do art. 3º estabelece que o etilômetro se destina exclusivamente à verificação da influência de álcool.",
+          "dispositivo": "Res. 1.031/2026, art. 3º, § 3º"
+        },
+        {
+          "id": "a17-q09",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Imagem, vídeo ou qualquer outro meio de prova em direito admitido podem ser utilizados, de forma suplementar, a critério do agente da autoridade de trânsito.",
+          "gabarito": "C",
+          "comentario": "Certo. Imagem, vídeo ou qualquer outro meio de prova em direito admitido podem ser usados de forma suplementar, a critério do agente da autoridade de trânsito (art. 3º, § 4º). Eles complementam os procedimentos dos incisos e não os substituem.",
+          "dispositivo": "Res. 1.031/2026, art. 3º, § 4º"
+        },
+        {
+          "id": "a17-q10",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Nos procedimentos de fiscalização, deve-se priorizar a utilização do teste com etilômetro e do teste com aparelho para detecção de outras substâncias.",
+          "gabarito": "C",
+          "comentario": "Certo. Nos procedimentos de fiscalização deve-se priorizar os testes com aparelho: o etilômetro, para o álcool (§ 1º, I), e o aparelho para detectar outras substâncias (§ 2º, I) (art. 3º, § 5º). A verificação dos sinais fica como alternativa.",
+          "dispositivo": "Res. 1.031/2026, art. 3º, § 5º"
+        },
+        {
+          "id": "a17-q11",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Pela Resolução CONTRAN nº 1.031/2026, a constatação da influência de álcool pelo agente da autoridade de trânsito se faz por exame de sangue ou por etilômetro.",
+          "gabarito": "E",
+          "comentario": "Para o álcool, os procedimentos do agente são o etilômetro ou a verificação de sinais (art. 3º, § 1º). O exame de sangue é suplementar (art. 9º, § 3º).",
+          "dispositivo": "Res. 1.031/2026, arts. 3º, § 1º, e 9º, § 3º"
+        },
+        {
+          "id": "a17-q12",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "A Resolução CONTRAN nº 432/2013, que regulava a fiscalização do consumo de álcool, foi revogada pela Resolução CONTRAN nº 1.031/2026.",
+          "gabarito": "C",
+          "comentario": "Certo. A Resolução CONTRAN nº 1.031/2026 revogou expressamente a Resolução nº 432/2013, que antes regulava a fiscalização do consumo de álcool (art. 15). Questões antigas baseadas na 432 podem trazer regras que não valem mais, como o recolhimento do documento de habilitação.",
+          "dispositivo": "Res. 1.031/2026, art. 15"
+        }
+      ]
+    },
+    {
+      "id": "a17-b2",
+      "titulo": "Pré-teste e etilômetro: requisitos, margem de erro e reteste (arts. 4º e 5º)",
+      "incidencia": "alta",
+      "lei": {
+        "artigo": "Res. CONTRAN 1.031/2026, arts. 4º e 5º",
+        "texto": "Art. 4º Na fiscalização do consumo de álcool, poderá ser realizado o pré-teste ou teste passivo, com o objetivo de realizar triagens, sem caráter obrigatório, podendo ser efetuado diretamente o teste de ar alveolar.\n\n§ 1º O aparelho ou a função utilizados para o pré-teste não precisam observar as disposições constantes no art. 5º desta Resolução.\n\n§ 2º O resultado obtido no pré-teste ou teste passivo possui caráter exclusivamente indicativo e não poderá ser utilizado para caracterizar a infração de trânsito, fundamentar a autuação ou imputar ao condutor a prática de infração decorrente da influência de álcool, devendo, para esse fim, ser realizado procedimento de constatação que atenda aos requisitos estabelecidos nesta Resolução.\n\nArt. 5º O etilômetro deve atender aos seguintes requisitos:\n\nI - ter seu modelo aprovado pelo Instituto Nacional de Metrologia, Qualidade e Tecnologia - Inmetro; e\n\nII - ser aprovado na verificação metrológica inicial, eventual, em serviço e periódica realizadas pelo Inmetro ou por órgão da Rede Brasileira de Metrologia Legal e Qualidade - RBMLQ, conforme regulamentação metrológica.\n\n§ 1º Do resultado do etilômetro (medição realizada) deverá ser descontada margem de tolerância, que será o erro máximo admissível, conforme regulamentação metrológica, de acordo com a \"Tabela de Valores Referenciais para Etilômetro\" constante no Anexo I.\n\n§ 2º O reteste será necessário somente quando a obtenção de resultado válido restar prejudicada por motivo técnico ou operacional, inclusive para afastar eventual influência de álcool presente no trato respiratório superior, observado, quando aplicável, o período de jejum previsto na regulamentação metrológica."
+      },
+      "explicacao": "**Pré-teste (art. 4º, novidade):** **na fiscalização de álcool, o agente PODE fazer o PRÉ-TESTE ou TESTE PASSIVO, só para TRIAGEM, “sem caráter obrigatório”**; **pode, até, ir direto ao teste de ar alveolar**. **O aparelho ou a função do pré-teste NÃO precisam seguir as regras do art. 5º (§ 1º)**. **Mas o resultado do pré-teste tem caráter “exclusivamente INDICATIVO” e NÃO pode caracterizar a infração, fundamentar a autuação nem imputar ao condutor infração por álcool (§ 2º)**: **depois dele, tem que haver o procedimento de constatação** (etilômetro com os requisitos, ou sinais). **Pegadinha típica: “o pré-teste positivo permite lavrar o auto do art. 165”: ERRADO**. **Etilômetro (art. 5º):** **(I) modelo aprovado pelo INMETRO; (II) aprovado nas verificações metrológicas INICIAL, EVENTUAL, EM SERVIÇO e PERIÓDICA**, feitas **pelo INMETRO ou por órgão da Rede Brasileira de Metrologia Legal e Qualidade (RBMLQ)**. **A 432 dizia “anual”; agora é “periódica”**. **Margem de tolerância (§ 1º):** **do resultado (medição realizada) desconta-se o ERRO MÁXIMO ADMISSÍVEL, conforme a Tabela do Anexo I** (veja o cálculo no bloco 4). **Reteste (§ 2º):** **só é necessário quando a obtenção de resultado válido ficou PREJUDICADA por motivo técnico ou operacional, inclusive para afastar eventual influência de ÁLCOOL no TRATO RESPIRATÓRIO SUPERIOR (boca), observado o período de jejum da regulamentação metrológica**. **Ou seja: não há mais “dois testes obrigatórios com intervalo”; o reteste é exceção**.",
+      "resumo": [
+        "Pré-teste ou teste passivo: triagem sem caráter obrigatório; pode-se ir direto ao teste de ar alveolar.",
+        "O aparelho do pré-teste não precisa seguir os requisitos do art. 5º.",
+        "Resultado do pré-teste é só indicativo: não caracteriza infração, não fundamenta autuação.",
+        "Etilômetro: modelo aprovado pelo INMETRO; verificações metrológicas inicial, eventual, em serviço e periódica.",
+        "Do resultado medido desconta-se o erro máximo admissível, pela tabela do Anexo I.",
+        "Reteste só quando o resultado válido ficar prejudicado por motivo técnico ou operacional."
+      ],
+      "macete": "PRÉ-TESTE = só triagem, NUNCA autua. ETILÔMETRO = INMETRO + verificação inicial/eventual/em serviço/PERIÓDICA. Resultado - erro máximo = valor considerado. Reteste = exceção.",
+      "pegadinhas": [
+        "Dizer que o resultado do pré-teste pode fundamentar o auto de infração (só indicativo).",
+        "Dizer que o pré-teste é obrigatório (é sem caráter obrigatório).",
+        "Dizer que o aparelho do pré-teste deve ter as mesmas verificações do etilômetro (§ 1º dispensa).",
+        "Dizer que a verificação metrológica é só inicial (inclui eventual, em serviço e periódica).",
+        "Dizer que o resultado do etilômetro é usado sem desconto (desconta-se o erro máximo admissível).",
+        "Dizer que o reteste é sempre obrigatório, com intervalo de 15 minutos (a regra atual só o exige quando o resultado válido for prejudicado)."
+      ],
+      "questoes": [
+        {
+          "id": "a17-q13",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Na fiscalização do consumo de álcool poderá ser realizado o pré-teste ou teste passivo, com o objetivo de realizar triagens, sem caráter obrigatório, podendo ser efetuado diretamente o teste de ar alveolar.",
+          "gabarito": "C",
+          "comentario": "Certo. O pré-teste ou teste passivo é uma triagem, sem caráter obrigatório, e o agente pode ir direto ao teste de ar alveolar (art. 4º, caput). O resultado do pré-teste é só indicativo e não pode caracterizar a infração nem fundamentar a autuação (§ 2º).",
+          "dispositivo": "Res. 1.031/2026, art. 4º"
+        },
+        {
+          "id": "a17-q14",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O aparelho ou a função utilizados para o pré-teste não precisam observar os requisitos do art. 5º da resolução, aplicáveis ao etilômetro.",
+          "gabarito": "C",
+          "comentario": "Certo. O aparelho ou a função usados no pré-teste não precisam atender aos requisitos do art. 5º, que valem para o etilômetro (art. 4º, § 1º). Como o pré-teste não pode fundamentar a autuação, a lei não exige o mesmo rigor do aparelho.",
+          "dispositivo": "Res. 1.031/2026, art. 4º, § 1º"
+        },
+        {
+          "id": "a17-q15",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O resultado positivo do pré-teste é suficiente para caracterizar a infração do art. 165 e fundamentar a autuação.",
+          "gabarito": "E",
+          "comentario": "O pré-teste tem caráter exclusivamente indicativo e não pode caracterizar a infração nem fundamentar a autuação (art. 4º, § 2º).",
+          "dispositivo": "Res. 1.031/2026, art. 4º, § 2º"
+        },
+        {
+          "id": "a17-q16",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O pré-teste é obrigatório antes de qualquer teste de ar alveolar.",
+          "gabarito": "E",
+          "comentario": "O pré-teste é sem caráter obrigatório e o teste de ar alveolar pode ser efetuado diretamente (art. 4º, caput).",
+          "dispositivo": "Res. 1.031/2026, art. 4º"
+        },
+        {
+          "id": "a17-q17",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O etilômetro deve ter seu modelo aprovado pelo INMETRO e ser aprovado nas verificações metrológicas inicial, eventual, em serviço e periódica.",
+          "gabarito": "C",
+          "comentario": "Certo. O etilômetro precisa ter o modelo aprovado pelo Inmetro (inciso I) e ser aprovado nas verificações metrológicas inicial, eventual, em serviço e periódica (inciso II) (art. 5º). São quatro verificações listadas, e os dois requisitos valem juntos.",
+          "dispositivo": "Res. 1.031/2026, art. 5º"
+        },
+        {
+          "id": "a17-q18",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "As verificações metrológicas do etilômetro podem ser realizadas pelo INMETRO ou por órgão da Rede Brasileira de Metrologia Legal e Qualidade (RBMLQ).",
+          "gabarito": "C",
+          "comentario": "Certo. As verificações metrológicas do etilômetro são feitas pelo Inmetro ou por órgão da Rede Brasileira de Metrologia Legal e Qualidade (RBMLQ), conforme a regulamentação metrológica (art. 5º, II). Não é só o Inmetro que pode fazer.",
+          "dispositivo": "Res. 1.031/2026, art. 5º, II"
+        },
+        {
+          "id": "a17-q19",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Do resultado do etilômetro (medição realizada) deverá ser descontada margem de tolerância, que será o erro máximo admissível, conforme a Tabela de Valores Referenciais para Etilômetro do Anexo I.",
+          "gabarito": "C",
+          "comentario": "Certo. Do resultado do etilômetro (medição realizada) desconta-se a margem de tolerância, que é o erro máximo admissível, conforme a Tabela de Valores Referenciais para Etilômetro do Anexo I (art. 5º, § 1º). A autuação usa o valor depois do desconto, e não a medição bruta.",
+          "dispositivo": "Res. 1.031/2026, art. 5º, § 1º"
+        },
+        {
+          "id": "a17-q20",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O reteste do etilômetro será necessário somente quando a obtenção de resultado válido restar prejudicada por motivo técnico ou operacional, inclusive para afastar eventual influência de álcool presente no trato respiratório superior.",
+          "gabarito": "C",
+          "comentario": "Certo. O reteste só é necessário quando um resultado válido ficar prejudicado por motivo técnico ou operacional, inclusive para afastar eventual influência de álcool presente no trato respiratório superior (art. 5º, § 2º). Não é exigido em toda fiscalização, e sim em situação específica.",
+          "dispositivo": "Res. 1.031/2026, art. 5º, § 2º"
+        },
+        {
+          "id": "a17-q21",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Todo teste de etilômetro deve ser repetido após o intervalo previsto na regulamentação metrológica, sendo o reteste obrigatório em qualquer hipótese.",
+          "gabarito": "E",
+          "comentario": "O reteste é necessário somente quando a obtenção de resultado válido restar prejudicada (art. 5º, § 2º).",
+          "dispositivo": "Res. 1.031/2026, art. 5º, § 2º"
+        },
+        {
+          "id": "a17-q22",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O resultado do etilômetro é considerado, para fins de autuação, exatamente pelo valor indicado no visor do aparelho, sem qualquer desconto.",
+          "gabarito": "E",
+          "comentario": "Deve ser descontada a margem de tolerância (erro máximo admissível), conforme o Anexo I (art. 5º, § 1º).",
+          "dispositivo": "Res. 1.031/2026, art. 5º, § 1º"
+        }
+      ]
+    },
+    {
+      "id": "a17-b3",
+      "titulo": "Outras drogas e os sinais de alteração da capacidade psicomotora (arts. 6º, 7º e Anexo II)",
+      "incidencia": "alta",
+      "lei": {
+        "artigo": "Res. CONTRAN 1.031/2026, arts. 6º e 7º e Anexo II",
+        "texto": "Art. 6º O teste com aparelho para detecção de outras substâncias psicoativas deverá ser certificado no âmbito do Sistema Brasileiro de Avaliação da Conformidade - SBAC, por organismo acreditado pelo Inmetro.\n\nParágrafo único. O órgão máximo executivo de trânsito da União poderá editar normas complementares para o fiel cumprimento deste artigo.\n\nArt. 7º Os sinais de alteração da capacidade psicomotora poderão ser verificados por constatação, pelo agente da autoridade de trânsito, nos termos do Anexo II.\n\n§ 1º Para a constatação da alteração da capacidade psicomotora deverá ser considerada a existência de pelo menos dois sinais que, em conjunto, comprovem a situação do condutor.\n\n§ 2º Os sinais de alteração da capacidade psicomotora deverão ser descritos no auto de infração ou em termo específico que contenha as informações mínimas indicadas no Anexo II, o qual deverá acompanhar o auto de infração.\n\nANEXO II (trecho) - VI - sinais observados pelo agente fiscalizador:\n\na) quanto à aparência, se o condutor apresenta: i. sonolência; ii. olhos vermelhos; iii. vômito; iv. soluços; v. desordem nas vestes; e vi. odor de álcool no hálito.\n\nb) quanto à atitude, se o condutor apresenta: i. agressividade; ii. arrogância; iii. exaltação; iv. ironia; v. falante; e vi. dispersão.\n\nc) quanto à orientação, se o condutor: i. sabe onde está; e ii. sabe a data e a hora.\n\nd) quanto à memória, se o condutor: i. sabe seu endereço; e ii. lembra dos atos cometidos.\n\ne) quanto à capacidade motora e verbal, se o condutor apresenta: i. dificuldade no equilíbrio; e ii. fala alterada.\n\nVII - afirmação expressa, pelo agente fiscalizador: a) de acordo com as características acima descritas, constatei que o condutor acima qualificado está ( ) sob influência de álcool ( ) sob influência de substância psicoativa; e b) o condutor ( ) se recusou ( ) não se recusou a realizar os testes, exames ou perícia que permitiriam certificar o seu estado quanto à alteração da capacidade psicomotora."
+      },
+      "explicacao": "**Aparelho para outras drogas (art. 6º, novidade):** **o teste com aparelho para detectar outras substâncias psicoativas deve ser CERTIFICADO no âmbito do SBAC (Sistema Brasileiro de Avaliação da Conformidade) por ORGANISMO ACREDITADO PELO INMETRO**; **o órgão máximo executivo de trânsito da União pode editar normas complementares**. **Sinais (art. 7º):** **os sinais de alteração da capacidade psicomotora são verificados por CONSTATAÇÃO do AGENTE, nos termos do Anexo II**. **§ 1º (ponto de prova):** **é preciso “PELO MENOS DOIS SINAIS que, em conjunto, comprovem a situação do condutor”** (**um sinal isolado, como só o bafo de álcool, não basta**; **a 432 dizia só “um conjunto de sinais”, sem número**). **§ 2º:** **os sinais são descritos no auto de infração ou em TERMO ESPECÍFICO com as informações mínimas do Anexo II, que acompanha o auto**. **O Anexo II traz o “roteiro” do agente:** **identificação do órgão; dados do condutor (nome, prontuário da CNH ou documento, endereço sempre que possível); dados do veículo (placa/UF e marca); dados da abordagem (data, hora, local, nº do auto); relato do condutor (se se envolveu em sinistro, se bebeu e quando, se usou substância psicoativa e quando)**. **Sinais (item VI):** **APARÊNCIA: sonolência, olhos vermelhos, vômito, soluços, desordem nas vestes, odor de álcool no hálito; ATITUDE: agressividade, arrogância, exaltação, ironia, falante, dispersão; ORIENTAÇÃO: sabe onde está, sabe a data e a hora; MEMÓRIA: sabe seu endereço, lembra dos atos cometidos; CAPACIDADE MOTORA E VERBAL: dificuldade no equilíbrio, fala alterada**. **Afirmação expressa do agente (item VII):** **“constatei que o condutor está sob influência de álcool / de substância psicoativa” e se ele SE RECUSOU ou NÃO se recusou a realizar os testes**. **Testemunhas (item VIII)** e **dados do agente (item IX): nome, matrícula e assinatura**. **PRF 2019:** **o etilômetro quebrou, mas o condutor tinha olhos vermelhos, odor de álcool, desordem nas vestes e fala alterada: o policial NÃO fica impedido de autuar**, porque os **sinais** constatam a influência.",
+      "resumo": [
+        "Teste de outras substâncias: aparelho certificado no SBAC por organismo acreditado pelo INMETRO.",
+        "Sinais de alteração da capacidade psicomotora: constatação pelo agente, nos termos do Anexo II.",
+        "É preciso pelo menos dois sinais que, em conjunto, comprovem a situação do condutor.",
+        "Os sinais são descritos no auto de infração ou em termo específico, com as informações mínimas do Anexo II.",
+        "Anexo II: aparência, atitude, orientação, memória, capacidade motora e verbal.",
+        "O termo traz a afirmação expressa do agente e se houve recusa; identifica testemunhas e o agente."
+      ],
+      "macete": "SINAIS = pelo menos DOIS, em conjunto. Cinco grupos: APARÊNCIA, ATITUDE, ORIENTAÇÃO, MEMÓRIA, MOTOR/VERBAL. Etilômetro quebrado? Os sinais autuam.",
+      "pegadinhas": [
+        "Dizer que um único sinal, como o odor de álcool, basta para caracterizar a alteração (exige pelo menos dois sinais em conjunto).",
+        "Dizer que, com o etilômetro com defeito, o agente fica impedido de autuar (os sinais bastam).",
+        "Dizer que o teste para outras drogas dispensa certificação (exige SBAC, por organismo acreditado pelo INMETRO).",
+        "Dizer que os sinais só podem ser constatados por médico perito (o art. 7º fala em constatação pelo agente; o exame clínico é meio suplementar do crime).",
+        "Esquecer a afirmação expressa do agente e a menção à recusa no termo.",
+        "Trocar os grupos de sinais, por exemplo colocar “odor de álcool” na atitude (é aparência) ou “dispersão” na orientação (é atitude)."
+      ],
+      "questoes": [
+        {
+          "id": "a17-q23",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O teste com aparelho para detecção de outras substâncias psicoativas deverá ser certificado no âmbito do Sistema Brasileiro de Avaliação da Conformidade (SBAC), por organismo acreditado pelo INMETRO.",
+          "gabarito": "C",
+          "comentario": "Certo. O teste com aparelho para detectar outras substâncias psicoativas deve ser certificado no âmbito do Sistema Brasileiro de Avaliação da Conformidade (SBAC), por organismo acreditado pelo Inmetro (art. 6º). O órgão máximo executivo de trânsito da União pode editar normas complementares (parágrafo único).",
+          "dispositivo": "Res. 1.031/2026, art. 6º"
+        },
+        {
+          "id": "a17-q24",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Os sinais de alteração da capacidade psicomotora poderão ser verificados por constatação, pelo agente da autoridade de trânsito, nos termos do Anexo II.",
+          "gabarito": "C",
+          "comentario": "Certo. Os sinais de alteração da capacidade psicomotora podem ser verificados por constatação do agente da autoridade de trânsito, nos termos do Anexo II (art. 7º, caput). O Anexo II traz a lista dos sinais e o modelo das informações mínimas.",
+          "dispositivo": "Res. 1.031/2026, art. 7º"
+        },
+        {
+          "id": "a17-q25",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Para a constatação da alteração da capacidade psicomotora pelo agente deverá ser considerada a existência de pelo menos dois sinais que, em conjunto, comprovem a situação do condutor.",
+          "gabarito": "C",
+          "comentario": "Certo. Para constatar a alteração da capacidade psicomotora, deve-se considerar a existência de pelo menos dois sinais que, em conjunto, comprovem a situação do condutor (art. 7º, § 1º). Um sinal isolado não basta.",
+          "dispositivo": "Res. 1.031/2026, art. 7º, § 1º"
+        },
+        {
+          "id": "a17-q26",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "A constatação da alteração da capacidade psicomotora pelo agente exige apenas um sinal, desde que seja o odor de álcool no hálito.",
+          "gabarito": "E",
+          "comentario": "A resolução exige pelo menos dois sinais que, em conjunto, comprovem a situação (art. 7º, § 1º).",
+          "dispositivo": "Res. 1.031/2026, art. 7º, § 1º"
+        },
+        {
+          "id": "a17-q27",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Os sinais de alteração da capacidade psicomotora deverão ser descritos no auto de infração ou em termo específico que contenha as informações mínimas do Anexo II, o qual deverá acompanhar o auto de infração.",
+          "gabarito": "C",
+          "comentario": "Certo. Os sinais devem ser descritos no auto de infração ou em termo específico, com as informações mínimas do Anexo II, e o termo acompanha o auto de infração (art. 7º, § 2º). A constatação por sinais fica documentada por escrito.",
+          "dispositivo": "Res. 1.031/2026, art. 7º, § 2º"
+        },
+        {
+          "id": "a17-q28",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Segundo o Anexo II, quanto à aparência, o agente observa se o condutor apresenta sonolência, olhos vermelhos, vômito, soluços, desordem nas vestes e odor de álcool no hálito.",
+          "gabarito": "C",
+          "comentario": "Certo. Pelo Anexo II, quanto à aparência o agente observa sonolência, olhos vermelhos, vômito, soluços, desordem nas vestes e odor de álcool no hálito (VI, a). São seis sinais de aparência; os de atitude, orientação, memória e capacidade motora e verbal são outros grupos.",
+          "dispositivo": "Res. 1.031/2026, Anexo II, VI, “a”"
+        },
+        {
+          "id": "a17-q29",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Segundo o Anexo II, agressividade, arrogância, exaltação, ironia, estar falante e dispersão são sinais observados quanto à atitude do condutor.",
+          "gabarito": "C",
+          "comentario": "Certo. Pelo Anexo II, são sinais de atitude: agressividade, arrogância, exaltação, ironia, estar falante e dispersão (VI, b). Não confunda com os sinais de aparência (como olhos vermelhos e odor de álcool).",
+          "dispositivo": "Res. 1.031/2026, Anexo II, VI, “b”"
+        },
+        {
+          "id": "a17-q30",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Segundo o Anexo II, quanto à capacidade motora e verbal o agente observa apenas se o condutor apresenta fala alterada.",
+          "gabarito": "E",
+          "comentario": "O Anexo II inclui também a dificuldade no equilíbrio (VI, “e”).",
+          "dispositivo": "Res. 1.031/2026, Anexo II, VI, “e”"
+        },
+        {
+          "id": "a17-q31",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O termo do Anexo II deve conter a afirmação expressa do agente de que constatou que o condutor está sob influência de álcool ou de substância psicoativa e a informação de que o condutor se recusou ou não se recusou a realizar os testes, exames ou perícia.",
+          "gabarito": "C",
+          "comentario": "Certo. O termo do Anexo II traz a afirmação expressa do agente de que, pelas características descritas, o condutor está sob influência de álcool ou de substância psicoativa, e a informação de que o condutor se recusou ou não se recusou a fazer os testes, exames ou perícia (VII, a e b).",
+          "dispositivo": "Res. 1.031/2026, Anexo II, VII"
+        },
+        {
+          "id": "a17-q32",
+          "tipo": "me",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Para a constatação da alteração da capacidade psicomotora pelo agente da autoridade de trânsito, a Resolução CONTRAN nº 1.031/2026 exige a existência de, pelo menos:",
+          "opcoes": [
+            "um sinal.",
+            "dois sinais que, em conjunto, comprovem a situação do condutor.",
+            "três sinais, sendo um deles o odor de álcool.",
+            "um sinal e laudo de médico perito.",
+            "o resultado do pré-teste."
+          ],
+          "gabarito": "B",
+          "comentario": "Alternativa B. Para constatar a alteração da capacidade psicomotora, deve-se considerar pelo menos dois sinais que, em conjunto, comprovem a situação do condutor (art. 7º, § 1º). A resolução não exige três sinais, laudo médico ou pré-teste.",
+          "dispositivo": "Res. 1.031/2026, art. 7º, § 1º"
+        }
+      ]
+    },
+    {
+      "id": "a17-b4",
+      "titulo": "A infração administrativa: 0,05 mg/L, recusa e a tabela do erro máximo (art. 8º e Anexo I)",
+      "incidencia": "alta",
+      "lei": {
+        "artigo": "Res. CONTRAN 1.031/2026, art. 8º e Anexo I",
+        "texto": "Art. 8º A infração prevista no art. 165 do CTB será caracterizada por:\n\nI - teste de etilômetro com medição realizada igual ou superior a 0,05 miligrama de álcool por litro de ar alveolar expirado (0,05 mg/L), da qual deve ser descontado o erro máximo admissível nos termos da \"Tabela de Valores Referenciais para Etilômetro\" constante no Anexo I;\n\nII - teste em aparelho destinado à verificação da presença de outras substâncias psicoativas que apresente resultado qualitativo positivo; e\n\nIII - sinais de alteração da capacidade psicomotora obtidos na forma do art. 7º.\n\n§ 1º Serão aplicadas as penalidades e medidas administrativas previstas no art. 165-A do CTB ao condutor que recusar a se submeter a qualquer um dos procedimentos previstos nos incisos do caput deste artigo, desde que não estejam presentes pelo menos dois sinais de alteração da capacidade psicomotora.\n\n§ 2º Estando presentes pelo menos dois sinais de alteração da capacidade psicomotora, serão aplicadas as penalidades e medidas administrativas previstas no art. 165, sem prejuízo da incidência do crime previsto no art. 306, ambos do CTB.\n\n§ 3º A recusa caracteriza-se pela negativa do condutor em se submeter ao procedimento de verificação adequado à fiscalização, quando regularmente ofertado pelo agente da autoridade de trânsito, não cabendo ao condutor escolher a modalidade de verificação a ser empregada.\n\nANEXO I - Tabela de valores referenciais para etilômetro (nota): MR = medição realizada pelo etilômetro; VC = valor considerado para autuação; EM = erro máximo admissível. Para definição do VC, foi deduzido da MR o EM (VC = MR - EM). No resultado do VC foram consideradas apenas duas casas decimais, desprezando-se as demais, sem arredondamento.\n\nErro máximo admissível (EM):\n\n1. MR inferior a 0,40 mg/L: 0,032 mg/L\n\n2. MR acima de 0,40 mg/L até 2,00 mg/L: 8%\n\n3. MR acima de 2,00 mg/L: 30%"
+      },
+      "explicacao": "Aqui está **a diferença entre a INFRAÇÃO (art. 165) e o CRIME (art. 306)**. **Infração (art. 8º):** **é caracterizada por: (I) etilômetro com medição realizada igual ou superior a 0,05 mg/L de ar alveolar, DESCONTADO o erro máximo admissível; (II) teste de aparelho de outras substâncias com resultado qualitativo POSITIVO; (III) SINAIS (art. 7º)**. **A 432 trazia também “exame de sangue com qualquer concentração”; esse item saiu do art. 8º da nova resolução.** **Recusa (§§ 1º a 3º), a parte mais cobrada:** **(§ 1º) se o condutor RECUSA qualquer procedimento e NÃO estão presentes pelo menos DOIS sinais, aplicam-se as penalidades e medidas do ART. 165-A (recusa)**; **(§ 2º) se estão presentes PELO MENOS DOIS sinais, aplicam-se as do ART. 165 (álcool), sem prejuízo do CRIME do art. 306**; **(§ 3º) a RECUSA é a negativa em se submeter ao procedimento adequado, quando regularmente ofertado pelo agente, e o CONDUTOR NÃO ESCOLHE a modalidade** (**não pode exigir exame de sangue em vez do bafômetro**). **Em resumo: recusou e “estava bêbado” (2+ sinais) = art. 165 + crime; recusou e “parecia normal” = art. 165-A**. **Tabela do Anexo I (como se calcula):** **VC (valor considerado) = MR (medição realizada) – EM (erro máximo)**; **só duas casas decimais, desprezando as demais, SEM arredondamento**. **EM: (1) MR inferior a 0,40 mg/L: 0,032 mg/L; (2) MR de 0,40 até 2,00 mg/L: 8%; (3) MR acima de 2,00 mg/L: 30%**. **Exemplos:** **MR 0,34 – 0,032 = 0,308, fica 0,30**; **MR 0,50 – 8% (0,04) = 0,46**; **MR 0,05 – 0,032 = 0,018, fica 0,01**.",
+      "resumo": [
+        "Infração do art. 165: etilômetro igual ou superior a 0,05 mg/L (descontado o erro máximo), teste positivo de outras substâncias ou sinais.",
+        "Recusa sem pelo menos dois sinais: art. 165-A.",
+        "Recusa com pelo menos dois sinais: art. 165, sem prejuízo do crime do art. 306.",
+        "Recusa: negativa em se submeter ao procedimento adequado regularmente ofertado; o condutor não escolhe a modalidade.",
+        "Valor considerado = medição realizada menos erro máximo; duas casas, sem arredondamento.",
+        "Erro máximo: 0,032 mg/L (MR abaixo de 0,40), 8% (de 0,40 a 2,00), 30% (acima de 2,00)."
+      ],
+      "macete": "INFRAÇÃO: 0,05 mg/L (já descontado o erro). RECUSA + menos de 2 sinais = 165-A. RECUSA + 2 sinais = 165 + CRIME. Erro: 0,032 / 8% / 30%. 0,34 medido = 0,30 considerado.",
+      "pegadinhas": [
+        "Dizer que a recusa sempre leva ao art. 165-A (com dois sinais ou mais aplica-se o art. 165 e há o crime).",
+        "Dizer que a recusa sempre configura o crime do art. 306 (só com pelo menos dois sinais).",
+        "Dizer que o condutor pode escolher o exame de sangue em vez do etilômetro (não cabe a ele escolher a modalidade).",
+        "Dizer que a infração começa em 0,3 mg/L (é 0,05 mg/L; 0,3 é o crime).",
+        "Dizer que o valor considerado é arredondado para cima (duas casas decimais, sem arredondamento).",
+        "Trocar os percentuais do erro máximo (8% de 0,40 a 2,00; 30% acima de 2,00).",
+        "Dizer que o exame de sangue com qualquer concentração integra o rol do art. 8º (saiu da nova resolução)."
+      ],
+      "questoes": [
+        {
+          "id": "a17-q33",
+          "tipo": "me",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Um etilômetro registra, em uma fiscalização, medição de 0,34 mg/L de álcool por litro de ar alveolar. Segundo a Tabela do Anexo I da Resolução CONTRAN nº 1.031/2026 (erro máximo de 0,032 mg/L para medições abaixo de 0,40 mg/L, duas casas decimais, sem arredondamento), o valor considerado para autuação é de:",
+          "opcoes": [
+            "0,26 mg/L.",
+            "0,28 mg/L.",
+            "0,30 mg/L.",
+            "0,32 mg/L.",
+            "0,34 mg/L."
+          ],
+          "gabarito": "C",
+          "comentario": "VC = MR – EM = 0,34 – 0,032 = 0,308; com apenas duas casas decimais, sem arredondamento, 0,30 mg/L.",
+          "dispositivo": "Res. 1.031/2026, Anexo I"
+        },
+        {
+          "id": "a17-q34",
+          "tipo": "me",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Um etilômetro registra medição de 0,50 mg/L. Aplicando-se o erro máximo de 8% para medições de 0,40 a 2,00 mg/L, o valor considerado para autuação é de:",
+          "opcoes": [
+            "0,42 mg/L.",
+            "0,44 mg/L.",
+            "0,46 mg/L.",
+            "0,48 mg/L.",
+            "0,50 mg/L."
+          ],
+          "gabarito": "C",
+          "comentario": "Alternativa C. Com medição de 0,50 mg/L, o erro máximo é 8% (faixa de 0,40 a 2,00 mg/L). 8% de 0,50 = 0,04, e 0,50 − 0,04 = 0,46 mg/L, o valor considerado para autuação (Anexo I). A fórmula é VC = MR − EM, mantendo só duas casas decimais, sem arredondar.",
+          "dispositivo": "Res. 1.031/2026, Anexo I"
+        },
+        {
+          "id": "a17-q35",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "A infração do art. 165 do CTB é caracterizada por teste de etilômetro com medição realizada igual ou inferior a 0,05 mg/L, da qual deve ser descontado o erro máximo admissível.",
+          "gabarito": "E",
+          "comentario": "Errado. O item trocou “superior a” por “inferior a”; o correto é “superior a”. (Res. 1.031/2026, art. 8º, I).",
+          "dispositivo": "Res. 1.031/2026, art. 8º, I"
+        },
+        {
+          "id": "a17-q36",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "A infração do art. 165 também é caracterizada por teste em aparelho de verificação de outras substâncias psicoativas que apresente resultado qualitativo positivo, ou por sinais de alteração da capacidade psicomotora obtidos na forma do art. 7º.",
+          "gabarito": "C",
+          "comentario": "Certo. A infração do art. 165 do CTB também se caracteriza por teste em aparelho de verificação de outras substâncias psicoativas com resultado qualitativo positivo (inciso II) ou por sinais de alteração da capacidade psicomotora obtidos na forma do art. 7º (inciso III) (art. 8º). O inciso I é o etilômetro com 0,05 mg/L ou mais, depois de descontado o erro.",
+          "dispositivo": "Res. 1.031/2026, art. 8º, II e III"
+        },
+        {
+          "id": "a17-q37",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O rol do art. 8º da Resolução 1.031/2026 inclui o exame de sangue com qualquer concentração de álcool como meio de caracterizar a infração do art. 165.",
+          "gabarito": "E",
+          "comentario": "O art. 8º lista etilômetro, teste de outras substâncias e sinais. O exame de sangue com qualquer concentração constava da Res. 432/2013, revogada.",
+          "dispositivo": "Res. 1.031/2026, art. 8º"
+        },
+        {
+          "id": "a17-q38",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O condutor que recusa qualquer dos procedimentos de verificação, sem que estejam presentes pelo menos dois sinais de alteração da capacidade psicomotora, sujeita-se às penalidades e medidas administrativas do art. 165-A do CTB.",
+          "gabarito": "C",
+          "comentario": "Certo. Quem recusa qualquer dos procedimentos, sem que estejam presentes pelo menos dois sinais de alteração da capacidade psicomotora, sofre as penalidades e medidas administrativas do art. 165-A do CTB (art. 8º, § 1º). Com dois ou mais sinais, a consequência muda para o art. 165 (§ 2º).",
+          "dispositivo": "Res. 1.031/2026, art. 8º, § 1º"
+        },
+        {
+          "id": "a17-q39",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Estando presentes pelo menos dois sinais de alteração da capacidade psicomotora, o condutor que recusa o teste sujeita-se às penalidades do art. 165, sem prejuízo do crime do art. 306 do CTB.",
+          "gabarito": "C",
+          "comentario": "Certo. Estando presentes pelo menos dois sinais de alteração da capacidade psicomotora, aplicam-se as penalidades e medidas do art. 165, sem prejuízo do crime do art. 306 do CTB (art. 8º, § 2º). Sem os dois sinais, a recusa leva ao art. 165-A (§ 1º).",
+          "dispositivo": "Res. 1.031/2026, art. 8º, § 2º"
+        },
+        {
+          "id": "a17-q40",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "A recusa do condutor a se submeter ao teste configura, em qualquer hipótese, o crime do art. 306 do CTB.",
+          "gabarito": "E",
+          "comentario": "A recusa pode levar apenas ao art. 165-A (menos de dois sinais). O crime incide quando estão presentes pelo menos dois sinais (art. 8º, §§ 1º e 2º).",
+          "dispositivo": "Res. 1.031/2026, art. 8º, §§ 1º e 2º"
+        },
+        {
+          "id": "a17-q41",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "A recusa caracteriza-se pela negativa do condutor em se submeter ao procedimento de verificação adequado, quando regularmente ofertado pelo agente, não cabendo ao condutor escolher a modalidade de verificação.",
+          "gabarito": "C",
+          "comentario": "Certo. A recusa é a negativa do condutor em se submeter ao procedimento de verificação adequado, quando regularmente oferecido pelo agente, e o condutor não escolhe a modalidade de verificação (art. 8º, § 3º). Não adianta aceitar só o procedimento que ele preferir.",
+          "dispositivo": "Res. 1.031/2026, art. 8º, § 3º"
+        },
+        {
+          "id": "a17-q42",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O condutor que se nega a soprar o etilômetro, mas oferece fazer exame de sangue, não pode ser considerado em recusa, pois escolheu outra modalidade de verificação.",
+          "gabarito": "E",
+          "comentario": "Não cabe ao condutor escolher a modalidade de verificação (art. 8º, § 3º).",
+          "dispositivo": "Res. 1.031/2026, art. 8º, § 3º"
+        },
+        {
+          "id": "a17-q43",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Segundo o Anexo I, o erro máximo admissível é de 0,032 mg/L para medições inferiores a 0,40 mg/L, de 16% para medições de 0,40 mg/L até 2,00 mg/L e de 30% para medições acima de 2,00 mg/L.",
+          "gabarito": "E",
+          "comentario": "Errado. O item trocou “8%” por “16%”; o correto é “8%”. (Res. 1.031/2026, Anexo I).",
+          "dispositivo": "Res. 1.031/2026, Anexo I"
+        },
+        {
+          "id": "a17-q44",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "No cálculo do valor considerado, as casas decimais excedentes a duas são arredondadas para cima.",
+          "gabarito": "E",
+          "comentario": "Consideram-se apenas duas casas decimais, desprezando-se as demais, sem arredondamento (Anexo I).",
+          "dispositivo": "Res. 1.031/2026, Anexo I"
+        }
+      ]
+    },
+    {
+      "id": "a17-b5",
+      "titulo": "O crime do art. 306: 0,34 mg/L, sangue, sinais e exames suplementares (art. 9º)",
+      "incidencia": "alta",
+      "lei": {
+        "artigo": "Res. CONTRAN 1.031/2026, art. 9º",
+        "texto": "Art. 9º O crime previsto no art. 306 do CTB será caracterizado por qualquer um dos procedimentos abaixo:\n\nI - teste de etilômetro com medição realizada igual ou superior a 0,34 miligrama de álcool por litro de ar alveolar expirado (0,34 mg/L), da qual deve ser descontado o erro máximo admissível nos termos da \"Tabela de Valores Referenciais para Etilômetro\" constante no Anexo I;\n\nII - teste em aparelho destinado à verificação da presença de outras substâncias psicoativas que apresente resultado qualitativo positivo;\n\nIII - sinais de alteração da capacidade psicomotora obtidos na forma do art. 7º;\n\nIV - exame de sangue que apresente resultado igual ou superior a 6 decigramas de álcool por litro de sangue (6 dg/L);\n\nV - exame clínico com laudo conclusivo e firmado por médico perito; ou\n\nVI - exames realizados por laboratórios especializados, indicados pelo órgão ou entidade de trânsito competente ou pela Polícia Judiciária, em caso de consumo de outras substâncias psicoativas que determinem dependência.\n\n§ 1º A ocorrência do crime de que trata o caput não elide a aplicação do disposto no art. 165 do CTB.\n\n§ 2º Configurado o crime de que trata este artigo, o condutor e testemunhas, se houver, serão encaminhados à Polícia Judiciária, devendo ser acompanhados dos elementos probatórios.\n\n§ 3º Os exames previstos nos incisos IV, V e VI do caput são suplementares, a serem realizados a critério da autoridade policial, podendo servir como contraprova, no âmbito do inquérito, permanecendo válidos os resultados obtidos na forma dos incisos I, II ou III, para fins da comprovação da infração administrativa e adoção de providências de polícia judiciária."
+      },
+      "explicacao": "Esse é **o bloco do crime (art. 306 do CTB, Aula 15)**. **Qualquer um** dos procedimentos abaixo **caracteriza o crime (art. 9º):** **(I) ETILÔMETRO com medição realizada igual ou superior a 0,34 mg/L, descontado o erro máximo; (II) teste de aparelho de OUTRAS SUBSTÂNCIAS positivo; (III) SINAIS (pelo menos dois, art. 7º); (IV) EXAME DE SANGUE com resultado igual ou superior a 6 dg/L; (V) EXAME CLÍNICO com laudo conclusivo, firmado por MÉDICO PERITO; (VI) exames de LABORATÓRIOS especializados (outras substâncias)**. **Por que 0,34 e não 0,3?** **O art. 306 do CTB fixa 0,3 mg/L (valor considerado)**, e **a resolução trabalha com a MEDIÇÃO: 0,34 mg/L medido – 0,032 de erro = 0,308, ou seja, 0,30 considerado** (**o bloco anterior mostra o cálculo; é o mesmo limite do CTB**). **A banca costuma trocar “0,34” por “0,05”, “0,30” ou “0,6”**: **0,05 mg/L é a INFRAÇÃO; 0,34 mg/L (medido) é o CRIME; 6 dg/L é o limite no SANGUE**. **§ 1º:** **o crime NÃO elide a infração do art. 165** (**a pessoa responde pelas duas coisas: processo administrativo e processo penal**). **§ 2º:** **configurado o crime, o condutor e as testemunhas são encaminhados à POLÍCIA JUDICIÁRIA, com os elementos probatórios**. **§ 3º (novidade):** **os exames dos incisos IV, V e VI (sangue, clínico, laboratório) são SUPLEMENTARES, feitos a critério da autoridade POLICIAL, e podem servir de CONTRAPROVA no inquérito**; **os resultados do etilômetro, do aparelho de drogas ou dos sinais continuam válidos para comprovar a infração e permitir providências de polícia judiciária**. **Ou seja: a confirmação de um crime não depende do exame de sangue**.",
+      "resumo": [
+        "Crime do art. 306 caracterizado por qualquer um dos procedimentos do art. 9º.",
+        "Etilômetro: medição igual ou superior a 0,34 mg/L, descontado o erro máximo (valor considerado 0,30 mg/L).",
+        "Teste positivo de aparelho para outras substâncias; sinais de alteração da capacidade psicomotora.",
+        "Exame de sangue com 6 dg/L ou mais; exame clínico com laudo de médico perito; exames de laboratórios especializados (outras substâncias).",
+        "O crime não elide a infração do art. 165.",
+        "Configurado o crime, condutor e testemunhas vão à Polícia Judiciária com os elementos probatórios.",
+        "Exames de sangue, clínico e laboratorial são suplementares e podem servir de contraprova no inquérito."
+      ],
+      "macete": "INFRAÇÃO = 0,05 mg/L. CRIME = 0,34 mg/L medido (0,30 considerado) ou 6 dg/L de sangue. Crime NÃO apaga a infração. Sangue/clínico/laboratório = SUPLEMENTARES.",
+      "pegadinhas": [
+        "Dizer que o crime começa em 0,05 mg/L (esse é o limite da infração).",
+        "Dizer que o crime depende de exame de sangue (o etilômetro e os sinais bastam).",
+        "Dizer que a configuração do crime afasta a infração administrativa (não elide).",
+        "Dizer que o resultado do exame de sangue é o meio principal, e o etilômetro o suplementar (é o contrário).",
+        "Dizer que o condutor preso por crime é liberado no local sem encaminhamento à Polícia Judiciária (é encaminhado com testemunhas e elementos de prova).",
+        "Trocar 6 dg/L de sangue por 0,6 mg/L de ar."
+      ],
+      "questoes": [
+        {
+          "id": "a17-q45",
+          "tipo": "me",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Segundo a Resolução CONTRAN nº 1.031/2026, o crime previsto no art. 306 do CTB é caracterizado, pelo etilômetro, por medição realizada igual ou superior a (descontado o erro máximo admissível):",
+          "opcoes": [
+            "0,05 mg/L.",
+            "0,10 mg/L.",
+            "0,20 mg/L.",
+            "0,34 mg/L.",
+            "0,60 mg/L."
+          ],
+          "gabarito": "D",
+          "comentario": "Art. 9º, I: 0,34 mg/L de ar alveolar expirado, da qual deve ser descontado o erro máximo admissível (resultando em 0,30 mg/L, o limite do art. 306, § 1º, I, do CTB).",
+          "dispositivo": "Res. 1.031/2026, art. 9º, I"
+        },
+        {
+          "id": "a17-q46",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O crime do art. 306 é caracterizado por exame de sangue que apresente resultado igual ou inferior a 6 decigramas de álcool por litro de sangue.",
+          "gabarito": "E",
+          "comentario": "Errado. O item trocou “superior a” por “inferior a”; o correto é “superior a”. (Res. 1.031/2026, art. 9º, IV).",
+          "dispositivo": "Res. 1.031/2026, art. 9º, IV"
+        },
+        {
+          "id": "a17-q47",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O crime do art. 306 é caracterizado por teste em aparelho de verificação de outras substâncias psicoativas que apresente resultado qualitativo positivo ou por sinais de alteração da capacidade psicomotora obtidos na forma do art. 7º.",
+          "gabarito": "C",
+          "comentario": "Certo. O crime do art. 306 se caracteriza por teste em aparelho de verificação de outras substâncias psicoativas com resultado qualitativo positivo (inciso II) ou por sinais de alteração da capacidade psicomotora obtidos na forma do art. 7º (inciso III) (art. 9º). Qualquer um dos procedimentos do art. 9º basta.",
+          "dispositivo": "Res. 1.031/2026, art. 9º, II e III"
+        },
+        {
+          "id": "a17-q48",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O crime do art. 306 é caracterizado por exame clínico com laudo conclusivo e firmado por médico perito.",
+          "gabarito": "C",
+          "comentario": "Certo. O exame clínico com laudo conclusivo, firmado por médico perito, caracteriza o crime do art. 306 (art. 9º, V). Esse exame é suplementar, a critério da autoridade policial (§ 3º).",
+          "dispositivo": "Res. 1.031/2026, art. 9º, V"
+        },
+        {
+          "id": "a17-q49",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O crime do art. 306 só pode ser caracterizado depois da realização de exame de sangue.",
+          "gabarito": "E",
+          "comentario": "O crime é caracterizado por qualquer um dos procedimentos do art. 9º, e o exame de sangue é suplementar (§ 3º).",
+          "dispositivo": "Res. 1.031/2026, art. 9º"
+        },
+        {
+          "id": "a17-q50",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O condutor flagrado com medição de 0,20 mg/L no etilômetro comete o crime do art. 306 pelo critério do etilômetro.",
+          "gabarito": "E",
+          "comentario": "O crime exige medição igual ou superior a 0,34 mg/L (art. 9º, I). Com 0,20 mg/L pode haver a infração do art. 165, que começa em 0,05 mg/L.",
+          "dispositivo": "Res. 1.031/2026, arts. 8º, I, e 9º, I"
+        },
+        {
+          "id": "a17-q51",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "A ocorrência do crime do art. 306 não elide a aplicação do art. 165 do CTB.",
+          "gabarito": "C",
+          "comentario": "Certo. A ocorrência do crime do art. 306 não afasta a aplicação do art. 165 do CTB (art. 9º, § 1º). Um mesmo fato gera consequência administrativa (art. 165) e penal (art. 306), e uma não exclui a outra.",
+          "dispositivo": "Res. 1.031/2026, art. 9º, § 1º"
+        },
+        {
+          "id": "a17-q52",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Configurado o crime, o condutor e as testemunhas, se houver, serão encaminhados à Polícia Judiciária, devendo ser acompanhados dos elementos probatórios.",
+          "gabarito": "C",
+          "comentario": "Certo. Configurado o crime, o condutor e as testemunhas, se houver, são encaminhados à Polícia Judiciária, acompanhados dos elementos probatórios (art. 9º, § 2º). O encaminhamento leva também as provas colhidas.",
+          "dispositivo": "Res. 1.031/2026, art. 9º, § 2º"
+        },
+        {
+          "id": "a17-q53",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Os exames de sangue, clínico e de laboratórios especializados são suplementares, a serem realizados a critério da autoridade policial, podendo servir como contraprova no âmbito do inquérito.",
+          "gabarito": "C",
+          "comentario": "Certo. Os exames de sangue (IV), clínico (V) e de laboratórios especializados (VI) são suplementares, feitos a critério da autoridade policial, e podem servir como contraprova no inquérito. Os resultados do etilômetro, do aparelho de outras substâncias ou dos sinais continuam válidos para comprovar a infração administrativa e para providências de polícia judiciária (art. 9º, § 3º).",
+          "dispositivo": "Res. 1.031/2026, art. 9º, § 3º"
+        },
+        {
+          "id": "a17-q54",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Se o exame de sangue posterior não confirmar o resultado do etilômetro, o resultado do etilômetro perde a validade para a comprovação da infração administrativa.",
+          "gabarito": "E",
+          "comentario": "O § 3º do art. 9º diz que permanecem válidos os resultados obtidos pelo etilômetro, pelo aparelho de outras substâncias ou pelos sinais, para comprovar a infração administrativa e adotar providências de polícia judiciária.",
+          "dispositivo": "Res. 1.031/2026, art. 9º, § 3º"
+        },
+        {
+          "id": "a17-q74",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "A infração de trânsito relativa à embriaguez ao volante será caracterizada por exame de sangue que apresente concentração de álcool por litro de sangue acima de 6 dg/L.",
+          "gabarito": "E",
+          "comentario": "Passo a passo: a INFRAÇÃO do art. 165 se caracteriza por medição no etilômetro igual ou superior a 0,05 mg/L de ar alveolar (descontado o erro máximo), ou por sinais, ou por recusa nas condições da resolução. Os 6 decigramas de álcool por litro de SANGUE (ou 0,34 mg/L no ar) são o limite do CRIME do art. 306. O item mistura infração com crime. ERRADO. Macete: 0,05 mg/L = multa e suspensão; 0,34 mg/L ou 6 dg/L = crime.",
+          "dispositivo": "CTB, arts. 165 e 306; Res. CONTRAN 1.031/2026"
+        },
+        {
+          "id": "a17-q75",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Em uma fiscalização rotineira em rodovia federal, o PRF Tício constatou, por meio do teste de bafômetro, que Joana apresentava, respeitada a margem de erro do aparelho, a quantidade de 0,32 miligrama de álcool por litro de ar alveolar expirado. Tício autuou Joana com base na infração de trânsito do art. 165 e deu voz de prisão a ela, alegando também o cometimento do crime de embriaguez ao volante (art. 306). É correto afirmar que Tício errou ao autuar Joana pela infração de trânsito, mas acertou ao dar voz de prisão a ela.",
+          "gabarito": "E",
+          "comentario": "Passo a passo: o enunciado diz que o valor de 0,32 mg/L já vem com a margem de erro respeitada, ou seja, é o valor CONSIDERADO. 0,32 mg/L ultrapassa o limite da INFRAÇÃO (0,05 mg/L), então Tício acertou ao autuar com base no art. 165. E também ultrapassa 0,30 mg/L considerado (que equivale a 0,34 mg/L medido), o limite do CRIME do art. 306, então ele também acertou ao dar voz de prisão. A afirmação diz que ele errou ao autuar, e isso é falso. ERRADO.",
+          "dispositivo": "CTB, arts. 165 e 306; Res. CONTRAN 1.031/2026"
+        }
+      ]
+    },
+    {
+      "id": "a17-b6",
+      "titulo": "Auto de infração, retenção do veículo, documento e óbitos (arts. 10 a 16)",
+      "incidencia": "media",
+      "revisarLei": true,
+      "lei": {
+        "artigo": "Res. CONTRAN 1.031/2026, arts. 10 a 16",
+        "texto": "Art. 10. Além das exigências estabelecidas em regulamentação específica, o auto de infração lavrado em decorrência da infração prevista no art. 165 do CTB deverá conter:\n\nI - no caso de teste de etilômetro, a marca, modelo e número de série do aparelho, ou o número patrimonial, número do teste, a medição realizada, o valor considerado, sendo dispensável informar o limite regulamentado, que sempre será 0,00;\n\nII - no caso de teste em aparelho destinado à verificação da presença de outras substâncias psicoativas que apresente resultado qualitativo positivo: a marca, modelo, número de identificação, mesmo que seja descartável e o tipo de substância detectada;\n\nIII - no caso do art. 7º, os sinais de alteração da capacidade psicomotora ou o número do termo preenchido; e\n\nIV - conforme o caso, a identificação da(s) testemunha(s), se houve fotos, vídeos ou outro meio de prova suplementar, se houve recusa do condutor, entre outras informações disponíveis.\n\n§ 1º Os documentos gerados e o resultado dos exames de que trata o inciso I deverão ser anexados ao auto de infração.\n\n§ 2º No caso do teste de etilômetro, para preenchimento do campo \"Valor Considerado\" do auto de infração, deve-se observar as margens de erro admissíveis, nos termos da \"Tabela de Valores Referenciais para Etilômetro\" constante no Anexo I.\n\nArt. 11. O veículo será retido até a apresentação de condutor habilitado, que também será submetido à fiscalização.\n\n§ 1º Caso não se apresente condutor habilitado ou o agente verifique que ele não está em condições de dirigir, o veículo será recolhido ao depósito do órgão ou entidade responsável pela fiscalização, mediante recibo.\n\n§ 2º É dispensável, para regularidade do auto de infração de trânsito, que sejam informados os procedimentos de fiscalização previstos nesta Resolução para o condutor para quem foi entregue o veículo.\n\n§ 3º O condutor para quem for entregue o veículo deve ser orientado sobre a responsabilidade em relação ao veículo a partir do momento da entrega, sob pena de, se for verificado, na sequência, que houve a devolução do veículo ao condutor que não poderia dirigi-lo, incorrer tanto na infração de trânsito do art. 166 quanto no crime do art. 310, ambos do CTB.\n\n§ 4º Na constatação da devolução do veículo ao condutor já autuado pelo art. 165 ou 165-A do CTB, de forma subsequente à abordagem, caberão novamente os procedimentos de fiscalização previstos nesta Resolução, e se configurada mais uma vez qualquer uma das duas infrações mencionadas, o veículo deve ser recolhido ao depósito, sem a possibilidade de apresentação de outro condutor habilitado, com o fim específico de garantir a boa ordem administrativa.\n\nArt. 12. O agente da autoridade de trânsito não promoverá o recolhimento do documento de habilitação em decorrência das infrações previstas nesta Resolução, aplicando-se, quanto à penalidade de suspensão do direito de dirigir, o procedimento estabelecido em regulamentação específica.\n\nArt. 13. Nos casos de óbitos decorrentes de sinistro de trânsito, é obrigatória, para fins da perícia oficial, a realização de exame de sangue ou de outro exame laboratorial destinado à detecção da presença de álcool ou de outra substância psicoativa que determine dependência.\n\nParágrafo único. As informações produzidas pelos exames de que trata o caput deverão subsidiar as atividades de planejamento, gestão e avaliação das políticas públicas de segurança viária desenvolvidas pelos órgãos e entidades integrantes do Sistema Nacional de Trânsito, observado o disposto na Lei nº 13.709, de 14 de agosto de 2018 - Lei Geral de Proteção de Dados.\n\nArt. 14. O Anexo da Resolução Contran nº 985, de 15 de dezembro de 2022, passa a vigorar com as alterações constantes no Anexo III desta Resolução.\n\nArt. 15. Fica revogada a Resolução Contran nº 432, de 23 de janeiro de 2013.\n\nArt. 16. Esta Resolução entra em vigor: I - em 60 dias após a data de sua publicação para a alteração do Anexo da Resolução Contran nº 985, de 15 de dezembro de 2022, nos termos do art. 14 desta Resolução; e II - na data de sua publicação, quanto aos demais artigos."
+      },
+      "explicacao": "**Auto de infração (art. 10):** **além das exigências gerais, o auto do art. 165 deve conter:** **(I) ETILÔMETRO: marca, modelo e nº de série (ou nº patrimonial), nº do teste, a MEDIÇÃO REALIZADA e o VALOR CONSIDERADO; é DISPENSÁVEL informar o limite regulamentado, “que sempre será 0,00”; (II) aparelho de OUTRAS SUBSTÂNCIAS: marca, modelo, nº de identificação (mesmo que descartável) e o TIPO de substância detectada; (III) SINAIS: os sinais ou o nº do termo; (IV) testemunhas, fotos, vídeos, recusa etc.**; **os documentos e resultados são ANEXADOS ao auto (§ 1º)**, e **no campo “Valor Considerado” se observam as margens de erro (§ 2º)**. **Medidas administrativas (art. 11):** **o veículo é RETIDO até a apresentação de condutor habilitado, que TAMBÉM será fiscalizado**; **se não aparece condutor habilitado ou o agente vê que ele não está em condições, o veículo vai ao DEPÓSITO, mediante recibo (§ 1º)**; **é DISPENSÁVEL informar no auto os procedimentos aplicados ao condutor que recebeu o veículo (§ 2º)**; **esse condutor deve ser ORIENTADO sobre a responsabilidade pelo veículo; se o devolver a quem não podia dirigir, incorre na INFRAÇÃO do art. 166 e no CRIME do art. 310 (§ 3º, ambos do CTB)**; **(§ 4º) se o veículo é devolvido ao condutor já autuado pelo art. 165 ou 165-A, repetem-se os procedimentos, e, configurada de novo a infração, o veículo vai ao DEPÓSITO “sem a possibilidade de apresentação de outro condutor habilitado”**. **Documento de habilitação (art. 12):** **o agente “NÃO PROMOVERÁ o recolhimento do documento de habilitação” em razão dessas infrações; a suspensão segue o procedimento da regulamentação específica**. **ATENÇÃO — o entendimento atual (pesquisado em 01/11/2026):** **o texto do art. 12 é claro: o agente NÃO recolhe a CNH na abordagem, e a suspensão só vem depois, por PROCESSO ADMINISTRATIVO próprio (com notificação, defesa e recurso)**; **a Res. 723/2018, art. 16, diz que a suspensão só é cumprida após decisão definitiva e notificação do condutor.** **Os comentários de advogados de trânsito e um artigo na ConJur (26/08/2026) leem assim: acabou a retirada da CNH na blitz; o que fica retido é o VEÍCULO.** **Mas o art. 165 do CTB (texto compilado do Planalto de 28/10/2026) ainda lista “recolhimento do documento de habilitação” como medida administrativa**, e **não encontrei fonte oficial (Senatran, Contran ou PRF) que explique como as duas normas se conciliam, nem comentário que aponte esse conflito.** **Em termos de hierarquia, a lei (CTB) prevalece sobre a resolução, mas a prática da fiscalização segue o art. 12.** **Para a prova:** **se a questão pedir a RESOLUÇÃO 1.031, responda que o agente não recolhe o documento; se pedir o CTB, art. 165, responda com o texto da lei, que traz o recolhimento.** **Debate à parte:** **há crítica de que o art. 8º, ao tornar o art. 165 e o art. 165-A alternativos (recusa com menos de dois sinais = 165-A; com dois ou mais = 165), extrapola o poder regulamentar; a imprensa especializada resume a regra como “não pode haver dois autos na mesma abordagem”.** **Óbitos (art. 13):** **é OBRIGATÓRIO, para a perícia oficial, exame de SANGUE ou outro exame laboratorial de álcool/substância psicoativa nos casos de ÓBITOS em sinistro** (**a 432 falava em “vítimas fatais”**); **as informações subsidiam políticas públicas de segurança viária, com respeito à LGPD (Lei 13.709/2018)**. **Final (arts. 14 a 16):** **altera o Anexo da Resolução 985/2022 (Manual Brasileiro de Fiscalização de Trânsito) em 60 DIAS**; **revoga a 432/2013**; **vigência imediata (data da publicação, 18/08/2026) para o restante**.",
+      "resumo": [
+        "Auto do art. 165 com etilômetro: marca, modelo, nº de série ou patrimonial, nº do teste, medição realizada, valor considerado; limite regulamentado sempre 0,00 e dispensável.",
+        "Aparelho de outras substâncias: marca, modelo, nº de identificação (mesmo descartável) e tipo de substância detectada.",
+        "Veículo retido até a apresentação de condutor habilitado, também fiscalizado; sem condutor habilitado, vai ao depósito com recibo.",
+        "Devolução do veículo a quem não poderia dirigir: infração do art. 166 e crime do art. 310.",
+        "Veículo devolvido a condutor já autuado e novamente autuado: depósito, sem outro condutor.",
+        "Art. 12: o agente não recolhe o documento de habilitação por essas infrações (conferir com o art. 165 do CTB).",
+        "Óbitos em sinistro: exame de sangue ou outro exame laboratorial é obrigatório para a perícia oficial.",
+        "A resolução revoga a Res. 432/2013 e altera, em 60 dias, o Anexo da Res. 985/2022."
+      ],
+      "macete": "LIMITE no auto = sempre 0,00 (dispensável). Veículo: retido → outro condutor habilitado (também testado) → senão depósito. Devolveu a quem não podia = art. 166 + art. 310. ÓBITO = exame laboratorial obrigatório.",
+      "pegadinhas": [
+        "Dizer que o auto deve informar o limite regulamentado de 0,34 mg/L (o limite que sempre será 0,00 é dispensável).",
+        "Dizer que o outro condutor habilitado dispensa a fiscalização (ele também é submetido).",
+        "Dizer que o veículo é liberado sem recibo ao depósito (é recolhido mediante recibo).",
+        "Dizer que quem devolve o veículo ao condutor sem condições só responde administrativamente (também incorre no crime do art. 310).",
+        "Dizer que o agente recolhe e guarda o documento de habilitação até o condutor provar que não está alterado, como na Res. 432 (a nova resolução diz que o agente não promoverá o recolhimento; conferir com o texto do CTB).",
+        "Dizer que o exame laboratorial em caso de óbito é facultativo (é obrigatório para a perícia oficial).",
+        "Dizer que a Res. 432 continua valendo após a 1.031 (foi revogada)."
+      ],
+      "questoes": [
+        {
+          "id": "a17-q55",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O auto de infração lavrado em decorrência do art. 165 com teste de etilômetro deve conter a marca, modelo e número de série do aparelho (ou o número patrimonial), o número do teste, a medição realizada e o valor considerado, sendo dispensável informar o limite regulamentado, que sempre será 0,00.",
+          "gabarito": "C",
+          "comentario": "Certo. O auto de infração do art. 165 com teste de etilômetro traz marca, modelo e número de série do aparelho (ou número patrimonial), número do teste, medição realizada e valor considerado, e é dispensável informar o limite regulamentado, que sempre será 0,00 (art. 10, I). Os documentos gerados e o resultado do exame são anexados ao auto (§ 1º).",
+          "dispositivo": "Res. 1.031/2026, art. 10, I"
+        },
+        {
+          "id": "a17-q56",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "No auto de infração, quando houver teste com aparelho de outras substâncias psicoativas com resultado positivo, devem constar a marca, modelo, número de identificação, ainda que descartável, e o tipo de substância detectada.",
+          "gabarito": "C",
+          "comentario": "Certo. Quando houver teste com aparelho de outras substâncias psicoativas com resultado positivo, o auto de infração traz marca, modelo, número de identificação (mesmo que seja descartável) e o tipo de substância detectada (art. 10, II).",
+          "dispositivo": "Res. 1.031/2026, art. 10, II"
+        },
+        {
+          "id": "a17-q57",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "No caso de sinais de alteração da capacidade psicomotora, o auto de infração deve conter os sinais ou o número do termo preenchido.",
+          "gabarito": "C",
+          "comentario": "Certo. Se a constatação foi por sinais de alteração da capacidade psicomotora, o auto de infração traz os sinais ou o número do termo preenchido (art. 10, III, com remissão ao art. 7º). É uma ou outra forma de registrar.",
+          "dispositivo": "Res. 1.031/2026, art. 10, III"
+        },
+        {
+          "id": "a17-q58",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "No campo Valor Considerado do auto de infração, deve-se observar as margens de erro admissíveis da Tabela de Valores Referenciais para Etilômetro do Anexo I.",
+          "gabarito": "C",
+          "comentario": "Certo. No campo “Valor Considerado” do auto de infração, devem-se observar as margens de erro admissíveis da Tabela de Valores Referenciais para Etilômetro, do Anexo I (art. 10, § 2º). Por isso o auto traz a medição realizada e o valor considerado, que são diferentes.",
+          "dispositivo": "Res. 1.031/2026, art. 10, § 2º"
+        },
+        {
+          "id": "a17-q59",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O veículo será retido até a apresentação de condutor habilitado, que também será submetido à fiscalização.",
+          "gabarito": "C",
+          "comentario": "Certo. O veículo é retido até a apresentação de condutor habilitado, que também será submetido à fiscalização (art. 11, caput). O novo condutor passa pelos mesmos procedimentos.",
+          "dispositivo": "Res. 1.031/2026, art. 11"
+        },
+        {
+          "id": "a17-q60",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O condutor habilitado que se apresenta para conduzir o veículo retido está dispensado de qualquer fiscalização de álcool.",
+          "gabarito": "E",
+          "comentario": "O condutor habilitado que se apresentar também será submetido à fiscalização (art. 11, caput).",
+          "dispositivo": "Res. 1.031/2026, art. 11"
+        },
+        {
+          "id": "a17-q61",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Caso não se apresente condutor habilitado ou o agente verifique que ele não está em condições de dirigir, o veículo será recolhido ao depósito do órgão ou entidade responsável pela fiscalização, mediante recibo.",
+          "gabarito": "C",
+          "comentario": "Certo. Se não aparecer condutor habilitado, ou se o agente verificar que o condutor apresentado não está em condições de dirigir, o veículo é recolhido ao depósito do órgão ou entidade responsável pela fiscalização, mediante recibo (art. 11, § 1º).",
+          "dispositivo": "Res. 1.031/2026, art. 11, § 1º"
+        },
+        {
+          "id": "a17-q62",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O condutor para quem o veículo for entregue que o devolver ao condutor que não poderia dirigi-lo incorre na infração do art. 166 e no crime do art. 310 do CTB.",
+          "gabarito": "C",
+          "comentario": "Certo. O condutor a quem o veículo foi entregue deve ser orientado sobre a responsabilidade a partir da entrega. Se devolver o veículo ao condutor que não podia dirigi-lo, incorre na infração do art. 166 e no crime do art. 310, ambos do CTB (art. 11, § 3º). São duas consequências ao mesmo tempo.",
+          "dispositivo": "Res. 1.031/2026, art. 11, § 3º"
+        },
+        {
+          "id": "a17-q63",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Se o veículo for devolvido ao condutor já autuado pelo art. 165 ou 165-A e este for novamente autuado, o veículo deve ser recolhido ao depósito, sem a possibilidade de apresentação de outro condutor habilitado.",
+          "gabarito": "C",
+          "comentario": "Certo. Se o veículo for devolvido ao condutor já autuado pelo art. 165 ou 165-A, repetem-se os procedimentos de fiscalização e, se configurada de novo qualquer das duas infrações, o veículo é recolhido ao depósito, sem possibilidade de apresentação de outro condutor habilitado (art. 11, § 4º). A finalidade é garantir a boa ordem administrativa.",
+          "dispositivo": "Res. 1.031/2026, art. 11, § 4º"
+        },
+        {
+          "id": "a17-q64",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Nos casos de óbitos decorrentes de sinistro de trânsito, é facultativa, para fins da perícia oficial, a realização de exame de sangue ou de outro exame laboratorial destinado à detecção de álcool ou de outra substância psicoativa.",
+          "gabarito": "E",
+          "comentario": "Errado. O item trocou “obrigatória” por “facultativa”; o correto é “obrigatória”. (Res. 1.031/2026, art. 13).",
+          "dispositivo": "Res. 1.031/2026, art. 13"
+        },
+        {
+          "id": "a17-q65",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "A Resolução CONTRAN nº 1.031/2026 revogou a Resolução CONTRAN nº 432/2013 e entrou em vigor, quanto à maior parte de seus artigos, na data de sua publicação.",
+          "gabarito": "C",
+          "comentario": "Certo. A Resolução CONTRAN nº 1.031/2026 revogou a Resolução nº 432/2013 (art. 15) e, quanto à maior parte de seus artigos, entrou em vigor na data da publicação (art. 16). O item é cobrado por sua parte final: ele afirma o que a própria norma diz sobre a entrada em vigor.",
+          "dispositivo": "Res. 1.031/2026, arts. 15 e 16"
+        },
+        {
+          "id": "a17-q72",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Na fiscalização de álcool e drogas, é facultada a realização do exame de alcoolemia para as vítimas fatais de acidentes de trânsito.",
+          "gabarito": "E",
+          "comentario": "Passo a passo: nos sinistros com óbito, o exame de sangue ou outro exame laboratorial é OBRIGATÓRIO para a perícia oficial. Não é facultativo. ERRADO. Atenção: a Resolução CONTRAN nº 432/2013 foi revogada pela nº 1.031/2026, mas essa regra sobre as vítimas fatais continuou, em forma de exame para a perícia.",
+          "dispositivo": "Res. CONTRAN 1.031/2026, arts. 10 a 16"
+        },
+        {
+          "id": "a17-q73",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O veículo do condutor em que foi constatada a embriaguez será retido até a apresentação de condutor habilitado, e este deverá necessariamente também ser submetido à fiscalização.",
+          "gabarito": "C",
+          "comentario": "Passo a passo: constatada a embriaguez, o veículo fica retido até a apresentação de condutor habilitado, e esse condutor também é submetido à fiscalização. Se não houver condutor habilitado, o veículo é recolhido ao depósito, mediante recibo. CERTO. Pegadinha: achar que o segundo condutor está dispensado do teste.",
+          "dispositivo": "Res. CONTRAN 1.031/2026, arts. 10 a 16"
+        }
+      ]
+    },
+    {
+      "id": "a17-b7",
+      "titulo": "Da Res. 432/2013 para a 1.031/2026: o que mudou (para não errar questão antiga)",
+      "incidencia": "media",
+      "lei": {
+        "artigo": "Comparação: Res. CONTRAN 432/2013 (revogada) x Res. CONTRAN 1.031/2026",
+        "texto": "Resolução 432/2013, art. 3º: A confirmação da alteração da capacidade psicomotora em razão da influência de álcool ou de outra substância psicoativa que determine dependência dar-se-á por meio de, pelo menos, um dos seguintes procedimentos a serem realizados no condutor de veículo automotor: I - exame de sangue; II - exames realizados por laboratórios especializados, (...) em caso de consumo de outras substâncias psicoativas que determinem dependência; III - teste em aparelho destinado à medição do teor alcoólico no ar alveolar (etilômetro); IV - verificação dos sinais que indiquem a alteração da capacidade psicomotora do condutor.\n\nResolução 432/2013, art. 5º, § 1º: Para confirmação da alteração da capacidade psicomotora pelo agente da Autoridade de Trânsito, deverá ser considerado não somente um sinal, mas um conjunto de sinais que comprovem a situação do condutor.\n\nResolução 432/2013, art. 6º, parágrafo único: Serão aplicadas as penalidades e medidas administrativas previstas no art. 165 do CTB ao condutor que recusar a se submeter a qualquer um dos procedimentos previstos no art. 3º, sem prejuízo da incidência do crime previsto no art. 306 do CTB caso o condutor apresente os sinais de alteração da capacidade psicomotora.\n\nResolução 432/2013, art. 10: O documento de habilitação será recolhido pelo agente, mediante recibo, e ficará sob custódia do órgão ou entidade de trânsito responsável pela autuação até que o condutor comprove que não está com a capacidade psicomotora alterada, nos termos desta Resolução.\n\nResolução 432/2013, art. 11: É obrigatória a realização do exame de alcoolemia para as vítimas fatais de acidentes de trânsito.\n\nResolução 1.031/2026, art. 15: Fica revogada a Resolução Contran nº 432, de 23 de janeiro de 2013."
+      },
+      "explicacao": "**Por que este bloco existe:** **muitas questões de prova ainda usam a regra da Resolução 432/2013, que foi revogada**. Aqui está **a tabela de “o que mudou”**, só para você **reconhecer o enunciado antigo e responder pela regra atual**. **(1) Meios de constatação.** **Antes (432, art. 3º): “pelo menos um” entre exame de sangue, exame de laboratório, etilômetro ou sinais.** **Agora (1.031, art. 3º): álcool = etilômetro ou sinais; outras substâncias = aparelho de verificação da substância ou sinais; sangue, exame clínico e laboratório = SUPLEMENTARES (art. 9º, § 3º).** **(2) Quantidade de sinais.** **Antes: “não somente um sinal, mas um conjunto”.** **Agora: PELO MENOS DOIS sinais, em conjunto (art. 7º, § 1º).** **(3) Recusa.** **Antes: a recusa levava ao art. 165, e ao crime se o condutor apresentasse sinais.** **Agora: recusa com MENOS de dois sinais = art. 165-A; com PELO MENOS dois sinais = art. 165 + crime (art. 8º, §§ 1º e 2º).** **(4) Pré-teste.** **Antes: não existia na resolução.** **Agora: pré-teste ou teste passivo para TRIAGEM, sem valor para autuar (art. 4º).** **(5) Outras drogas.** **Antes: só “exames de laboratório”.** **Agora: teste em aparelho certificado no SBAC (art. 6º).** **(6) Exame de sangue na infração.** **Antes (art. 6º, I): qualquer concentração de álcool no sangue caracterizava a infração.** **Agora: o art. 8º não lista o exame de sangue.** **(7) Documento de habilitação.** **Antes (art. 10): o agente RECOLHIA o documento, que ficava sob custódia do órgão autuador até o condutor comprovar que não estava alterado; se ele não comparecesse em 5 dias, o documento ia ao órgão executivo de trânsito do registro.** **Agora (art. 12): o agente NÃO promove o recolhimento** (**conferir com o art. 165 do CTB**). **(8) Óbitos.** **Antes (art. 11): exame de alcoolemia obrigatório para as VÍTIMAS FATAIS.** **Agora (art. 13): exame de sangue ou laboratorial obrigatório nos casos de ÓBITOS, para a perícia oficial.** **(9) Reteste.** **Antes: nada específico sobre quando repetir.** **Agora: só quando o resultado válido ficar prejudicado (art. 5º, § 2º).** **(10) O que NÃO mudou:** **0,05 mg/L para a infração; 0,34 mg/L (medido) para o crime; 6 dg/L de sangue; mesma tabela de erro máximo (0,032 mg/L, 8%, 30%); o crime não elide a infração; veículo retido até a apresentação de condutor habilitado, com recolhimento ao depósito mediante recibo.**",
+      "resumo": [
+        "432: pelo menos um entre sangue, laboratório, etilômetro ou sinais. 1.031: álcool = etilômetro ou sinais; sangue/clínico/laboratório são suplementares.",
+        "432: conjunto de sinais. 1.031: pelo menos dois sinais.",
+        "432: recusa = art. 165 (e crime com sinais). 1.031: recusa sem dois sinais = art. 165-A; com dois sinais = art. 165 + crime.",
+        "Novidades da 1.031: pré-teste (triagem), teste de outras substâncias certificado no SBAC, reteste como exceção, art. 11, §§ 3º e 4º.",
+        "432: agente recolhia o documento. 1.031: o agente não promove o recolhimento (conferir com o CTB).",
+        "432: alcoolemia para vítimas fatais. 1.031: exame de sangue ou laboratorial em óbitos, para a perícia oficial.",
+        "Não mudaram: 0,05 mg/L (infração), 0,34 mg/L medido e 6 dg/L (crime), tabela de erro máximo."
+      ],
+      "macete": "ANTES: um sinal \"conjunto\"; recusa = 165; documento recolhido; sangue em destaque. AGORA: DOIS sinais; recusa = 165-A (ou 165 + crime com 2 sinais); documento NÃO recolhido; sangue SUPLEMENTAR.",
+      "pegadinhas": [
+        "Responder pela Res. 432 uma questão que pergunta pela regra atual.",
+        "Dizer que a recusa leva sempre ao art. 165, como na 432.",
+        "Dizer que basta um conjunto de sinais, sem número mínimo.",
+        "Dizer que o exame de sangue é o meio principal de constatação.",
+        "Dizer que o agente recolhe e guarda o documento de habilitação (regra da 432).",
+        "Dizer que o limite de 0,05 mg/L foi alterado (não mudou)."
+      ],
+      "questoes": [
+        {
+          "id": "a17-q66",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Segundo a regra atual, a recusa do condutor aos procedimentos de verificação, sem que estejam presentes ao menos dois sinais de alteração da capacidade psicomotora, enseja as penalidades do art. 165-A; segundo a regra da Resolução 432/2013, revogada, a recusa ensejava as penalidades do art. 165.",
+          "gabarito": "C",
+          "comentario": "Arts. 8º, § 1º, da Res. 1.031/2026 e 6º, parágrafo único, da Res. 432/2013 (revogada).",
+          "dispositivo": "Res. 1.031/2026, art. 8º, § 1º"
+        },
+        {
+          "id": "a17-q67",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "A Resolução 1.031/2026 manteve a regra da Resolução 432/2013 de que basta um conjunto de sinais, sem número mínimo, para a constatação da alteração da capacidade psicomotora pelo agente.",
+          "gabarito": "E",
+          "comentario": "A regra atual exige pelo menos dois sinais que, em conjunto, comprovem a situação (art. 7º, § 1º).",
+          "dispositivo": "Res. 1.031/2026, art. 7º, § 1º"
+        },
+        {
+          "id": "a17-q68",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Pela regra atual, o exame de sangue é o meio principal de constatação do álcool pelo agente de trânsito na estrada, sendo o etilômetro suplementar.",
+          "gabarito": "E",
+          "comentario": "O etilômetro e os sinais são os procedimentos de constatação (art. 3º, § 1º); os exames de sangue, clínico e laboratorial são suplementares (art. 9º, § 3º).",
+          "dispositivo": "Res. 1.031/2026, arts. 3º e 9º, § 3º"
+        },
+        {
+          "id": "a17-q69",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Pela regra atual, o agente da autoridade de trânsito não promoverá o recolhimento do documento de habilitação em decorrência das infrações previstas na resolução, aplicando-se, quanto à suspensão, o procedimento da regulamentação específica.",
+          "gabarito": "C",
+          "comentario": "Art. 12. O art. 165 do CTB ainda lista o recolhimento do documento como medida administrativa; por isso a regra deve ser conferida na norma vigente.",
+          "dispositivo": "Res. 1.031/2026, art. 12"
+        },
+        {
+          "id": "a17-q70",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Os limites numéricos da infração (0,05 mg/L) e do crime (0,34 mg/L medido e 6 dg/L de sangue) foram alterados pela Resolução 1.031/2026 em relação à Resolução 432/2013.",
+          "gabarito": "E",
+          "comentario": "Os limites permaneceram: 0,05 mg/L para a infração (art. 8º, I) e 0,34 mg/L medido ou 6 dg/L de sangue para o crime (art. 9º, I e IV).",
+          "dispositivo": "Res. 1.031/2026, arts. 8º e 9º"
+        },
+        {
+          "id": "a17-q71",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "A Resolução 1.031/2026 criou o pré-teste ou teste passivo de álcool, de caráter indicativo, que não pode caracterizar a infração nem fundamentar a autuação.",
+          "gabarito": "C",
+          "comentario": "Certo. A Resolução 1.031/2026 criou o pré-teste ou teste passivo, de caráter exclusivamente indicativo, que não pode ser usado para caracterizar a infração, fundamentar a autuação ou imputar ao condutor infração decorrente da influência de álcool (art. 4º, § 2º). Para isso é preciso o procedimento de constatação previsto na resolução.",
+          "dispositivo": "Res. 1.031/2026, art. 4º"
+        }
+      ]
+    }
+  ]
+}

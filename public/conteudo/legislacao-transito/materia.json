@@ -1,0 +1,839 @@
+{
+  "id": "legislacao-transito",
+  "nome": "Legislação de Trânsito",
+  "edital": {
+    "origem": "Edital PRF/Cebraspe nº 1, de 18/01/2021 (último edital publicado; prazo do concurso prorrogado pelo Edital nº 85).",
+    "itens": [
+      "Lei nº 9.503/1997 (Código de Trânsito Brasileiro) e suas alterações, inclusive as da Lei nº 14.071/2020.",
+      "Lei nº 5.970/1973.",
+      "Resoluções do CONTRAN e suas alterações: 04/1998; 14/1998; 24/1998; 36/1998; 92/1998 (exceto os anexos); 110/2000; 160/2004; 210/2011; 211/2006; 216/2006; 227/2007 (exceto os anexos); 253/2007; 254/2007; 268/2008; 290/2008; 292/2008; 349/2010; 360/2010; 432/2013; 441/2013; 453/2013; 471/2013; 508/2014; 520/2015; 525/2015; 552/2015 (exceto os anexos); 561/2015 (exceto as fichas); 619/2016; 667/2017 (exceto os anexos); 723/2018; 735/2018 (exceto os anexos); 740/2018; 780/2019; 789/2020 (Anexo I); 798/2020; 803/2020; 806/2020; 809/2020; 810/2020."
+    ]
+  },
+  "trilhaNota": "Por que nesta ordem: primeiro as bases do CTB e as regras de circulação, depois o veículo e o condutor, em seguida o que acontece quando algo dá errado (infrações, penalidades e crimes) e, por fim, as resoluções do CONTRAN.",
+  "modulos": [
+    {
+      "id": "m1",
+      "titulo": "Módulo 1 · Regras da pista",
+      "objetivo": "Entender onde o CTB vale, como as vias são classificadas e como se circula nelas. É a base de todo o resto.",
+      "aulas": [
+        {
+          "id": "aula-01",
+          "numero": 1,
+          "titulo": "Disposições preliminares, vias e velocidades",
+          "peso": 4,
+          "status": "pronta"
+        },
+        {
+          "id": "aula-02",
+          "numero": 2,
+          "titulo": "Normas gerais de circulação e conduta (parte 1)",
+          "peso": 5,
+          "status": "pronta"
+        },
+        {
+          "id": "aula-03",
+          "numero": 3,
+          "titulo": "Normas gerais de circulação e conduta (parte 2)",
+          "peso": 5,
+          "status": "pronta"
+        },
+        {
+          "id": "aula-04",
+          "numero": 4,
+          "titulo": "Anexo I: o glossário legal",
+          "peso": 3,
+          "status": "pronta"
+        }
+      ]
+    },
+    {
+      "id": "m2",
+      "titulo": "Módulo 2 · Quem manda e como se orienta",
+      "objetivo": "Os órgãos do Sistema Nacional de Trânsito (inclusive a competência da PRF) e a sinalização.",
+      "aulas": [
+        {
+          "id": "aula-05",
+          "numero": 5,
+          "titulo": "Sistema Nacional de Trânsito e a competência da PRF",
+          "peso": 5,
+          "status": "pronta"
+        },
+        {
+          "id": "aula-06",
+          "numero": 6,
+          "titulo": "Pedestres, ciclistas e o cidadão",
+          "peso": 2,
+          "status": "pronta"
+        },
+        {
+          "id": "aula-07",
+          "numero": 7,
+          "titulo": "Sinalização de trânsito",
+          "peso": 3,
+          "status": "pronta"
+        }
+      ]
+    },
+    {
+      "id": "m3",
+      "titulo": "Módulo 3 · O veículo e o condutor",
+      "objetivo": "Classificação, registro, licenciamento e habilitação, mais as regras de escolares, moto-frete e motorista profissional.",
+      "aulas": [
+        {
+          "id": "aula-08",
+          "numero": 8,
+          "titulo": "Veículos: classificação e equipamentos",
+          "peso": 3,
+          "status": "pronta"
+        },
+        {
+          "id": "aula-09",
+          "numero": 9,
+          "titulo": "Registro e licenciamento de veículos",
+          "peso": 2,
+          "status": "pronta"
+        },
+        {
+          "id": "aula-10",
+          "numero": 10,
+          "titulo": "Habilitação",
+          "peso": 2,
+          "status": "pronta"
+        },
+        {
+          "id": "aula-11",
+          "numero": 11,
+          "titulo": "Escolares, moto-frete e motorista profissional",
+          "peso": 2,
+          "status": "pronta"
+        }
+      ]
+    },
+    {
+      "id": "m4",
+      "titulo": "Módulo 4 · Quando dá errado",
+      "objetivo": "Infrações, penalidades, medidas administrativas, processo e crimes de trânsito. É onde estão as pegadinhas de valores, prazos e pontos.",
+      "aulas": [
+        {
+          "id": "aula-12",
+          "numero": 12,
+          "titulo": "Infrações de trânsito",
+          "peso": 5,
+          "status": "pronta"
+        },
+        {
+          "id": "aula-13",
+          "numero": 13,
+          "titulo": "Penalidades e medidas administrativas",
+          "peso": 4,
+          "status": "pronta"
+        },
+        {
+          "id": "aula-14",
+          "numero": 14,
+          "titulo": "Processo administrativo e suspensão do direito de dirigir",
+          "peso": 2,
+          "status": "pronta"
+        },
+        {
+          "id": "aula-15",
+          "numero": 15,
+          "titulo": "Crimes de trânsito",
+          "peso": 5,
+          "status": "pronta"
+        }
+      ]
+    },
+    {
+      "id": "m5",
+      "titulo": "Módulo 5 · Resoluções do CONTRAN",
+      "objetivo": "As resoluções do edital que mais caem, na ordem do peso em prova.",
+      "aulas": [
+        {
+          "id": "aula-16",
+          "numero": 16,
+          "titulo": "Resolução 735/2018: CTV e CTVP",
+          "peso": 4,
+          "status": "pronta"
+        },
+        {
+          "id": "aula-17",
+          "numero": 17,
+          "titulo": "Fiscalização de álcool e drogas: Resolução 1.031/2026 (antiga 432/2013)",
+          "peso": 3,
+          "status": "pronta"
+        },
+        {
+          "id": "aula-18",
+          "numero": 18,
+          "titulo": "Resolução 810/2020: classificação de danos",
+          "peso": 3,
+          "status": "pronta"
+        },
+        {
+          "id": "aula-19",
+          "numero": 19,
+          "titulo": "Pesos, dimensões e fixação de cargas: Resoluções 882/2021 (antiga 210) e 552/2015",
+          "peso": 3,
+          "status": "pronta"
+        },
+        {
+          "id": "aula-20",
+          "numero": 20,
+          "titulo": "Fiscalização de velocidade e videomonitoramento: Resoluções 798/2020 e 909/2022",
+          "peso": 2,
+          "status": "pronta"
+        },
+        {
+          "id": "aula-21",
+          "numero": 21,
+          "titulo": "Placas de identificação de veículos: Resolução 969/2022 (antiga 780/2019)",
+          "peso": 3,
+          "status": "pronta"
+        },
+        {
+          "id": "aula-22",
+          "numero": 22,
+          "titulo": "Equipamentos obrigatórios: Resolução 993/2023 (antigas 14/1998 e 912/2022)",
+          "peso": 2,
+          "status": "pronta"
+        },
+        {
+          "id": "aula-23",
+          "numero": 23,
+          "titulo": "Sinalização vertical de regulamentação: Resolução 973/2022 e MBST Vol. I (antiga Res. 160/2004)",
+          "peso": 3,
+          "status": "pronta"
+        },
+        {
+          "id": "aula-24",
+          "numero": 24,
+          "titulo": "Sinalização vertical de advertência: Resolução 973/2022 e MBST Vol. II",
+          "peso": 3,
+          "status": "pronta"
+        },
+        {
+          "id": "aula-25",
+          "numero": 25,
+          "titulo": "Sinalização horizontal: Resolução 973/2022 e MBST Vol. IV",
+          "peso": 3,
+          "status": "pronta"
+        },
+        {
+          "id": "aula-26",
+          "numero": 26,
+          "titulo": "Sinalização semafórica: Resolução 973/2022 e MBST Vol. V",
+          "peso": 2,
+          "status": "pronta"
+        },
+        {
+          "id": "aula-27",
+          "numero": 27,
+          "titulo": "Tempo de direção e descanso do motorista profissional: Resolução 525/2015",
+          "peso": 3,
+          "status": "pronta"
+        },
+        {
+          "id": "aula-28",
+          "numero": 28,
+          "titulo": "Capacete (Res. 940/2022) e carga ou bicicleta nas partes externas do veículo (Res. 955/2022)",
+          "peso": 3,
+          "status": "pronta"
+        },
+        {
+          "id": "aula-29",
+          "numero": 29,
+          "titulo": "Vidros, películas e visibilidade: Resolução 960/2022 (antigas 216/2006, 253/2007 e 254/2007)",
+          "peso": 3,
+          "status": "pronta"
+        },
+        {
+          "id": "aula-30",
+          "numero": 30,
+          "titulo": "Iluminação e sinalização dos veículos e lanternas especiais: Resolução 970/2022 (antigas 227/2007 e 268/2008)",
+          "peso": 3,
+          "status": "pronta"
+        },
+        {
+          "id": "aula-31",
+          "numero": 31,
+          "titulo": "Modificação de veículos: Resolução 916/2022 (antiga 292/2008)",
+          "peso": 3,
+          "status": "pronta"
+        },
+        {
+          "id": "aula-32",
+          "numero": 32,
+          "titulo": "Identificação de veículos: Resolução 968/2022 (antiga 24/1998)",
+          "peso": 3,
+          "status": "pronta"
+        },
+        {
+          "id": "aula-33",
+          "numero": 33,
+          "titulo": "Habilitação de condutores: Resolução 1.020/2025 (antiga 789/2020)",
+          "peso": 3,
+          "status": "pronta"
+        },
+        {
+          "id": "aula-34",
+          "numero": 34,
+          "titulo": "Registro, licenciamento e transferência de propriedade de veículos: Resolução 1.027/2026 (antiga 809/2020)",
+          "peso": 3,
+          "status": "pronta"
+        },
+        {
+          "id": "aula-35",
+          "numero": 35,
+          "titulo": "Cronotacógrafo: Resolução 938/2022 (antiga 92/1999)",
+          "peso": 2,
+          "status": "pronta"
+        },
+        {
+          "id": "aula-36",
+          "numero": 36,
+          "titulo": "Transporte de cargas de sólidos a granel: Resolução 946/2022 (antiga 441/2013)",
+          "peso": 2,
+          "status": "pronta"
+        },
+        {
+          "id": "aula-37",
+          "numero": 37,
+          "titulo": "Passageiros em veículo de carga ou misto: Resolução 508/2014",
+          "peso": 2,
+          "status": "pronta"
+        },
+        {
+          "id": "aula-38",
+          "numero": 38,
+          "titulo": "Sinalização de veículo imobilizado em emergência: Resolução 36/1998",
+          "peso": 1,
+          "status": "pronta"
+        },
+        {
+          "id": "aula-39",
+          "numero": 39,
+          "titulo": "Calendário de renovação do licenciamento: Resolução 110/2000",
+          "peso": 1,
+          "status": "pronta"
+        },
+        {
+          "id": "aula-40",
+          "numero": 40,
+          "titulo": "Sinalização vertical de indicação: MBST Volume III",
+          "peso": 3,
+          "status": "pronta"
+        },
+        {
+          "id": "aula-41",
+          "numero": 41,
+          "titulo": "Dispositivos auxiliares: MBST Volume VI",
+          "peso": 2,
+          "status": "pronta"
+        },
+        {
+          "id": "aula-42",
+          "numero": 42,
+          "titulo": "Sinalização temporária: MBST Volume VII",
+          "peso": 3,
+          "status": "pronta"
+        },
+        {
+          "id": "aula-43",
+          "numero": 43,
+          "titulo": "Sinalização cicloviária: MBST Volume VIII",
+          "peso": 3,
+          "status": "pronta"
+        },
+        {
+          "id": "aula-44",
+          "numero": 44,
+          "titulo": "Cruzamentos rodoferroviários: MBST Volume IX",
+          "peso": 3,
+          "status": "pronta"
+        },
+        {
+          "id": "aula-45",
+          "numero": 45,
+          "titulo": "Resolução 1.020/2025 (parte 2): cursos especializados, escolas, prontuário, instrutores, autoescolas e penalidades",
+          "peso": 2,
+          "status": "pronta"
+        },
+        {
+          "id": "aula-46",
+          "numero": 46,
+          "titulo": "Emissão de gases, ruído e som veicular: Resolução 958/2022",
+          "peso": 2,
+          "status": "pronta"
+        },
+        {
+          "id": "aula-47",
+          "numero": 47,
+          "titulo": "Suspensão, cassação e curso preventivo: Resolução 723/2018 (com as alterações da 844/2021)",
+          "peso": 3,
+          "status": "pronta"
+        },
+        {
+          "id": "aula-48",
+          "numero": 48,
+          "titulo": "Lei 5.970/1973: remoção imediata em acidente de trânsito",
+          "peso": 2,
+          "status": "pronta"
+        },
+        {
+          "id": "aula-49",
+          "numero": 49,
+          "titulo": "Resolução CONTRAN 918/2022: aplicação de multas, arrecadação e repasse",
+          "peso": 3,
+          "status": "pronta"
+        },
+        {
+          "id": "aula-50",
+          "numero": 50,
+          "titulo": "MBFT 2022 (Parte Geral): como autuar e aplicar medidas administrativas",
+          "peso": 3,
+          "status": "pronta"
+        },
+        {
+          "id": "aula-53",
+          "numero": 51,
+          "titulo": "Resolução 882/2021 (2ª parte): CVC e AET, composições remontadas, viagem internacional, ônibus articulados e inscrições",
+          "peso": 3,
+          "status": "pronta"
+        },
+        {
+          "id": "aula-54",
+          "numero": 52,
+          "titulo": "Resolução CONTRAN 911/2022: veículos novos antes do registro, ATV e remonta",
+          "peso": 2,
+          "status": "pronta"
+        },
+        {
+          "id": "aula-55",
+          "numero": 53,
+          "titulo": "PNATRANS (Res. CONTRAN 1.004/2023 e art. 326-A do CTB) e disposições finais do CTB",
+          "peso": 2,
+          "status": "pronta"
+        },
+        {
+          "id": "aula-56",
+          "numero": 54,
+          "titulo": "CTB: disposições finais e transitórias que faltavam (arts. 313 a 341)",
+          "peso": 1,
+          "status": "pronta"
+        },
+        {
+          "id": "aula-57",
+          "numero": 55,
+          "titulo": "Campanhas educativas anuais do CONTRAN: Res. 806/2020 (edital) e as resoluções que a substituíram",
+          "peso": 1,
+          "status": "pronta"
+        }
+      ],
+      "grupos": [
+        {
+          "titulo": "Fiscalização, multas e processo",
+          "aulas": [
+            "aula-17",
+            "aula-18",
+            "aula-20",
+            "aula-27",
+            "aula-47",
+            "aula-48",
+            "aula-49",
+            "aula-50"
+          ]
+        },
+        {
+          "titulo": "Habilitação, registro e identificação",
+          "aulas": [
+            "aula-33",
+            "aula-45",
+            "aula-34",
+            "aula-21",
+            "aula-32",
+            "aula-39",
+            "aula-54"
+          ]
+        },
+        {
+          "titulo": "Cargas, pesos e dimensões",
+          "aulas": [
+            "aula-19",
+            "aula-53",
+            "aula-16",
+            "aula-35",
+            "aula-36",
+            "aula-37"
+          ]
+        },
+        {
+          "titulo": "O veículo: equipamentos e segurança",
+          "aulas": [
+            "aula-22",
+            "aula-28",
+            "aula-29",
+            "aula-30",
+            "aula-31",
+            "aula-38",
+            "aula-46"
+          ]
+        },
+        {
+          "titulo": "Sinalização (Anexo II e manuais MBST)",
+          "aulas": [
+            "aula-23",
+            "aula-24",
+            "aula-25",
+            "aula-26",
+            "aula-40",
+            "aula-41",
+            "aula-42",
+            "aula-43",
+            "aula-44"
+          ]
+        },
+        {
+          "titulo": "Plano nacional e artigos finais do CTB",
+          "aulas": [
+            "aula-55",
+            "aula-56",
+            "aula-57"
+          ]
+        }
+      ]
+    }
+  ],
+  "aulas": [
+    {
+      "id": "aula-01",
+      "arquivo": "aula-01.json",
+      "numero": 1,
+      "titulo": "CTB: disposições preliminares, vias e velocidades"
+    },
+    {
+      "id": "aula-02",
+      "arquivo": "aula-02.json",
+      "numero": 2,
+      "titulo": "Normas gerais de circulação e conduta (parte 1)"
+    },
+    {
+      "id": "aula-03",
+      "arquivo": "aula-03.json",
+      "numero": 3,
+      "titulo": "Normas gerais de circulação e conduta (parte 2)"
+    },
+    {
+      "id": "aula-04",
+      "arquivo": "aula-04.json",
+      "numero": 4,
+      "titulo": "Anexo I: o glossário legal"
+    },
+    {
+      "id": "aula-05",
+      "arquivo": "aula-05.json",
+      "numero": 5,
+      "titulo": "Sistema Nacional de Trânsito e a competência da PRF"
+    },
+    {
+      "id": "aula-06",
+      "arquivo": "aula-06.json",
+      "numero": 6,
+      "titulo": "Pedestres, ciclistas e o cidadão"
+    },
+    {
+      "id": "aula-07",
+      "arquivo": "aula-07.json",
+      "numero": 7,
+      "titulo": "Sinalização de trânsito"
+    },
+    {
+      "id": "aula-08",
+      "arquivo": "aula-08.json",
+      "numero": 8,
+      "titulo": "Veículos: classificação e equipamentos"
+    },
+    {
+      "id": "aula-09",
+      "arquivo": "aula-09.json",
+      "numero": 9,
+      "titulo": "Registro e licenciamento de veículos"
+    },
+    {
+      "id": "aula-10",
+      "arquivo": "aula-10.json",
+      "numero": 10,
+      "titulo": "Habilitação"
+    },
+    {
+      "id": "aula-11",
+      "arquivo": "aula-11.json",
+      "numero": 11,
+      "titulo": "Escolares, moto-frete e motorista profissional"
+    },
+    {
+      "id": "aula-12",
+      "arquivo": "aula-12.json",
+      "numero": 12,
+      "titulo": "Infrações de trânsito"
+    },
+    {
+      "id": "aula-13",
+      "arquivo": "aula-13.json",
+      "numero": 13,
+      "titulo": "Penalidades e medidas administrativas"
+    },
+    {
+      "id": "aula-14",
+      "arquivo": "aula-14.json",
+      "numero": 14,
+      "titulo": "Processo administrativo e suspensão do direito de dirigir"
+    },
+    {
+      "id": "aula-15",
+      "arquivo": "aula-15.json",
+      "numero": 15,
+      "titulo": "Crimes de trânsito"
+    },
+    {
+      "id": "aula-16",
+      "arquivo": "aula-16.json",
+      "numero": 16,
+      "titulo": "Resolução 735/2018: CTV e CTVP"
+    },
+    {
+      "id": "aula-17",
+      "arquivo": "aula-17.json",
+      "numero": 17,
+      "titulo": "Fiscalização de álcool e drogas: Resolução 1.031/2026 (antiga 432/2013)"
+    },
+    {
+      "id": "aula-18",
+      "arquivo": "aula-18.json",
+      "numero": 18,
+      "titulo": "Resolução 810/2020: classificação de danos"
+    },
+    {
+      "id": "aula-19",
+      "arquivo": "aula-19.json",
+      "numero": 19,
+      "titulo": "Pesos, dimensões e fixação de cargas: Resoluções 882/2021 (antiga 210) e 552/2015"
+    },
+    {
+      "id": "aula-20",
+      "arquivo": "aula-20.json",
+      "numero": 20,
+      "titulo": "Fiscalização de velocidade e videomonitoramento: Resoluções 798/2020 e 909/2022"
+    },
+    {
+      "id": "aula-21",
+      "arquivo": "aula-21.json",
+      "numero": 21,
+      "titulo": "Placas de identificação de veículos: Resolução 969/2022 (antiga 780/2019)"
+    },
+    {
+      "id": "aula-22",
+      "arquivo": "aula-22.json",
+      "numero": 22,
+      "titulo": "Equipamentos obrigatórios: Resolução 993/2023 (antigas 14/1998 e 912/2022)"
+    },
+    {
+      "id": "aula-23",
+      "arquivo": "aula-23.json",
+      "numero": 23,
+      "titulo": "Sinalização vertical de regulamentação: Resolução 973/2022 e MBST Vol. I (antiga Res. 160/2004)"
+    },
+    {
+      "id": "aula-24",
+      "arquivo": "aula-24.json",
+      "numero": 24,
+      "titulo": "Sinalização vertical de advertência: Resolução 973/2022 e MBST Vol. II"
+    },
+    {
+      "id": "aula-25",
+      "arquivo": "aula-25.json",
+      "numero": 25,
+      "titulo": "Sinalização horizontal: Resolução 973/2022 e MBST Vol. IV"
+    },
+    {
+      "id": "aula-26",
+      "arquivo": "aula-26.json",
+      "numero": 26,
+      "titulo": "Sinalização semafórica: Resolução 973/2022 e MBST Vol. V"
+    },
+    {
+      "id": "aula-27",
+      "arquivo": "aula-27.json",
+      "numero": 27,
+      "titulo": "Tempo de direção e descanso do motorista profissional: Resolução 525/2015"
+    },
+    {
+      "id": "aula-28",
+      "arquivo": "aula-28.json",
+      "numero": 28,
+      "titulo": "Capacete (Res. 940/2022) e carga ou bicicleta nas partes externas do veículo (Res. 955/2022)"
+    },
+    {
+      "id": "aula-29",
+      "arquivo": "aula-29.json",
+      "numero": 29,
+      "titulo": "Vidros, películas e visibilidade: Resolução 960/2022 (antigas 216/2006, 253/2007 e 254/2007)"
+    },
+    {
+      "id": "aula-30",
+      "arquivo": "aula-30.json",
+      "numero": 30,
+      "titulo": "Iluminação e sinalização dos veículos e lanternas especiais: Resolução 970/2022 (antigas 227/2007 e 268/2008)"
+    },
+    {
+      "id": "aula-31",
+      "arquivo": "aula-31.json",
+      "numero": 31,
+      "titulo": "Modificação de veículos: Resolução 916/2022 (antiga 292/2008)"
+    },
+    {
+      "id": "aula-32",
+      "arquivo": "aula-32.json",
+      "numero": 32,
+      "titulo": "Identificação de veículos: Resolução 968/2022 (antiga 24/1998)"
+    },
+    {
+      "id": "aula-33",
+      "arquivo": "aula-33.json",
+      "numero": 33,
+      "titulo": "Habilitação de condutores: Resolução 1.020/2025 (antiga 789/2020)"
+    },
+    {
+      "id": "aula-34",
+      "arquivo": "aula-34.json",
+      "numero": 34,
+      "titulo": "Registro, licenciamento e transferência de propriedade de veículos: Resolução 1.027/2026 (antiga 809/2020)"
+    },
+    {
+      "id": "aula-35",
+      "arquivo": "aula-35.json",
+      "numero": 35,
+      "titulo": "Cronotacógrafo: Resolução 938/2022 (antiga 92/1999)"
+    },
+    {
+      "id": "aula-36",
+      "arquivo": "aula-36.json",
+      "numero": 36,
+      "titulo": "Transporte de cargas de sólidos a granel: Resolução 946/2022 (antiga 441/2013)"
+    },
+    {
+      "id": "aula-37",
+      "arquivo": "aula-37.json",
+      "numero": 37,
+      "titulo": "Passageiros em veículo de carga ou misto: Resolução 508/2014"
+    },
+    {
+      "id": "aula-38",
+      "arquivo": "aula-38.json",
+      "numero": 38,
+      "titulo": "Sinalização de veículo imobilizado em emergência: Resolução 36/1998"
+    },
+    {
+      "id": "aula-39",
+      "arquivo": "aula-39.json",
+      "numero": 39,
+      "titulo": "Calendário de renovação do licenciamento: Resolução 110/2000"
+    },
+    {
+      "id": "aula-40",
+      "arquivo": "aula-40.json",
+      "numero": 40,
+      "titulo": "Sinalização vertical de indicação: MBST Volume III"
+    },
+    {
+      "id": "aula-41",
+      "arquivo": "aula-41.json",
+      "numero": 41,
+      "titulo": "Dispositivos auxiliares: MBST Volume VI"
+    },
+    {
+      "id": "aula-42",
+      "arquivo": "aula-42.json",
+      "numero": 42,
+      "titulo": "Sinalização temporária: MBST Volume VII"
+    },
+    {
+      "id": "aula-43",
+      "arquivo": "aula-43.json",
+      "numero": 43,
+      "titulo": "Sinalização cicloviária: MBST Volume VIII"
+    },
+    {
+      "id": "aula-44",
+      "arquivo": "aula-44.json",
+      "numero": 44,
+      "titulo": "Cruzamentos rodoferroviários: MBST Volume IX"
+    },
+    {
+      "id": "aula-45",
+      "arquivo": "aula-45.json",
+      "numero": 45,
+      "titulo": "Resolução 1.020/2025 (parte 2): cursos especializados, escolas, prontuário, instrutores, autoescolas e penalidades"
+    },
+    {
+      "id": "aula-46",
+      "arquivo": "aula-46.json",
+      "numero": 46,
+      "titulo": "Emissão de gases, ruído e som veicular: Resolução 958/2022"
+    },
+    {
+      "id": "aula-47",
+      "arquivo": "aula-47.json",
+      "numero": 47,
+      "titulo": "Suspensão, cassação e curso preventivo: Resolução 723/2018 (com as alterações da 844/2021)"
+    },
+    {
+      "id": "aula-48",
+      "arquivo": "aula-48.json",
+      "numero": 48,
+      "titulo": "Lei 5.970/1973: remoção imediata em acidente de trânsito"
+    },
+    {
+      "id": "aula-49",
+      "arquivo": "aula-49.json",
+      "numero": 49,
+      "titulo": "Resolução CONTRAN 918/2022: aplicação de multas, arrecadação e repasse"
+    },
+    {
+      "id": "aula-50",
+      "arquivo": "aula-50.json",
+      "numero": 50,
+      "titulo": "MBFT 2022 (Parte Geral): como autuar e aplicar medidas administrativas"
+    },
+    {
+      "id": "aula-53",
+      "arquivo": "aula-53.json",
+      "numero": 51,
+      "titulo": "Resolução 882/2021 (2ª parte): CVC e AET, composições remontadas, viagem internacional, ônibus articulados e inscrições"
+    },
+    {
+      "id": "aula-54",
+      "arquivo": "aula-54.json",
+      "numero": 52,
+      "titulo": "Resolução CONTRAN 911/2022: veículos novos antes do registro, ATV e remonta"
+    },
+    {
+      "id": "aula-55",
+      "arquivo": "aula-55.json",
+      "numero": 53,
+      "titulo": "PNATRANS (Res. CONTRAN 1.004/2023 e art. 326-A do CTB) e disposições finais do CTB"
+    },
+    {
+      "id": "aula-56",
+      "arquivo": "aula-56.json",
+      "numero": 54,
+      "titulo": "CTB: disposições finais e transitórias que faltavam (arts. 313 a 341)"
+    },
+    {
+      "id": "aula-57",
+      "arquivo": "aula-57.json",
+      "numero": 57,
+      "titulo": "Campanhas educativas anuais do CONTRAN: Res. 806/2020 (edital) e as resoluções que a substituíram"
+    }
+  ]
+}

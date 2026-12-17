@@ -1,0 +1,666 @@
+{
+  "id": "aula-48",
+  "numero": 48,
+  "titulo": "Lei 5.970/1973: remoção imediata em acidente de trânsito",
+  "resumoAula": "A Lei nº 5.970/1973, que exclui, nos acidentes de trânsito, a aplicação dos arts. 6º, I, 64 e 169 do Código de Processo Penal: quem pode autorizar a remoção imediata de feridos e de veículos, sem esperar o exame do local, e o boletim de ocorrência; e, como complemento, os dispositivos do CTB sobre socorro, preservação do local, remoção do veículo, omissão de socorro, fuga do local e fraude processual.",
+  "edital": "A Lei nº 5.970, de 11 de dezembro de 1973, consta do edital PRF/Cebraspe nº 1/2021. O texto lido vem do site LegisWeb (com a nota de que o art. 1º tem redação dada pela Lei nº 8.862/1994), cotejado com o trecho transcrito em documento do Senado Federal (Projeto de Lei da Câmara nº 128/2011); o site do Planalto bloqueou o acesso automático e o texto não foi lido de lá. Esse projeto propunha revogar a Lei 5.970 e criar um art. 301-A no CTB; o CTB compilado que li não tem esse artigo, e a fonte consultada não indica revogação, por isso a aula trata a lei como em vigor, mas a vigência não foi confirmada no Planalto. Os dispositivos do CPP (arts. 6º, I, 64 e 169) vêm da transcrição do mesmo documento do Senado; os arts. 176, 177, 178, 301, 304, 305 e 312 do CTB foram conferidos no texto da lei. A lei usa o termo \"acidente\"; o CTB atual usa \"sinistro\". O bloco 2 não é matéria da lei: reúne dispositivos do CTB que costumam ser cobrados junto com ela, e podem aparecer também nas Aulas 12 e 15. Em caso de conflito, prevalece a lei.",
+  "tempoEstimadoMin": 45,
+  "radar": {
+    "baseadoEm": "Texto da Lei nº 5.970/1973 (LegisWeb e transcrição do Senado), arts. 6º, I, 64 e 169 do CPP e arts. 176, 177, 178, 301, 304, 305 e 312 do CTB. Todas as questões são inéditas.",
+    "peso": "Aula de peso 2. Pegam: quem pode autorizar (autoridade ou agente policial que primeiro tomar conhecimento), a remoção sem exame do local, a condição de estar no leito da via e prejudicar o tráfego, o boletim de ocorrência como requisito, e os dispositivos do CPP afastados.",
+    "pegadinhas": [
+      "A lei autoriza remover feridos e veículos que prejudicam o tráfego, independentemente de exame do local, com boletim da ocorrência.",
+      "Exclui só os arts. 6º, I, 64 e 169 do CPP, e vale para acidente de trânsito.",
+      "Autoriza a autoridade ou agente policial que primeiro tomar conhecimento do fato.",
+      "Art. 176 do CTB: gravíssima, multa cinco vezes, suspensão e recolhimento do documento; cinco condutas, entre elas preservar o local e identificar-se.",
+      "Art. 304: incide mesmo com terceiros socorrendo, morte instantânea ou ferimentos leves; art. 312: vale mesmo antes do inquérito."
+    ]
+  },
+  "blocos": [
+    {
+      "id": "a48-b1",
+      "titulo": "Lei 5.970/1973: remoção de feridos e veículos sem esperar o exame do local, boletim de ocorrência e a exceção ao Código de Processo Penal",
+      "incidencia": "alta",
+      "lei": {
+        "artigo": "Lei nº 5.970/1973, arts. 1º e 2º; CPP, arts. 6º, I, 64 e 169",
+        "texto": "LEI Nº 5.970, DE 11 DE DEZEMBRO DE 1973. Exclui da aplicação do disposto nos artigos 6º, I, 64 e 169, do Código de Processo Penal, os casos de acidente de trânsito, e dá outras providências. O Presidente da República: Faço saber que o Congresso Nacional decreta e eu sanciono a seguinte Lei:\n\nArt. 1º Em caso de acidente de trânsito, a autoridade ou agente policial que primeiro tomar conhecimento do fato poderá autorizar, independentemente de exame do local, a imediata remoção das pessoas que tenham sofrido lesão, bem como dos veículos nele envolvidos, se estiverem no leito da via pública e prejudicarem o tráfego. (Redação dada pela Lei nº 8.862, de 28.03.1994.) Parágrafo único. Para autorizar a remoção, a autoridade ou agente policial lavrará boletim da ocorrência, nele consignado o fato, as testemunhas que o presenciaram e todas as demais circunstâncias necessárias ao esclarecimento da verdade.\n\nArt. 2º Esta Lei entra em vigor na data de sua publicação, revogadas as disposições em contrário. Brasília, 11 de dezembro de 1973; 152º da Independência e 85º da República. EMÍLIO G. MÉDICI.\n\nDispositivos do Código de Processo Penal que a ementa afasta nos casos de acidente de trânsito: Art. 6º Logo que tiver conhecimento da prática da infração penal, a autoridade policial deverá: I - dirigir-se ao local, providenciando para que não se alterem o estado e conservação das coisas, até a chegada dos peritos criminais. Art. 64. Sem prejuízo do disposto no artigo anterior, a ação para ressarcimento do dano poderá ser proposta no juízo civil, contra o autor do crime e, se for caso, contra o responsável civil. Parágrafo único. Intentada a ação penal, o juiz da ação civil poderá suspender o curso desta, até o julgamento definitivo daquela. Art. 169. Para o efeito de exame do local onde houver sido praticada a infração, a autoridade providenciará imediatamente para que não se altere o estado das coisas até a chegada dos peritos, que poderão instruir seus laudos com fotografias, desenhos ou esquemas elucidativos. Parágrafo único. Os peritos registrarão, no laudo, as alterações do estado das coisas e discutirão, no relatório, as conseqüências dessas alterações na dinâmica dos fatos."
+      },
+      "explicacao": "**Situação do edital:** a **Lei nº 5.970/1973** consta do edital PRF/Cebraspe nº 1/2021. É **curtíssima: dois artigos.** **A lei ainda usa a palavra \"acidente\"; o CTB atual usa \"sinistro\".**\n\n**O QUE ELA DIZ (ementa):** **EXCLUI, nos casos de acidente de trânsito, a aplicação do art. 6º, I, do art. 64 e do art. 169 do CÓDIGO DE PROCESSO PENAL.**\n\n**O QUE É EXCLUÍDO (CPP):** **art. 6º, I: a autoridade policial vai ao local e providencia para NÃO ALTERAR o estado e a conservação das coisas ATÉ A CHEGADA DOS PERITOS.** **art. 169: a autoridade providencia imediatamente para NÃO ALTERAR o estado das coisas até os peritos chegarem (que podem usar fotos, desenhos e esquemas).** **art. 64: ação de RESSARCIMENTO do dano no juízo CIVIL, contra o autor do crime e o responsável civil; o juiz civil PODE SUSPENDER a ação até o julgamento definitivo da penal.** **Na prática: no acidente de trânsito NÃO precisa preservar o local intocado até a perícia.**\n\n**ART. 1º, CINCO ELEMENTOS:**\n\n**1) QUEM: a AUTORIDADE ou AGENTE POLICIAL que PRIMEIRO tomar conhecimento do fato** (**o policial rodoviário federal está incluído**).\n\n**2) O QUE PODE: AUTORIZAR a IMEDIATA REMOÇÃO.**\n\n**3) DE QUEM E DO QUÊ: das PESSOAS que sofreram LESÃO e dos VEÍCULOS ENVOLVIDOS.**\n\n**4) QUANDO: INDEPENDENTEMENTE DE EXAME DO LOCAL.**\n\n**5) CONDIÇÃO, no fim da frase: \"se estiverem no LEITO DA VIA PÚBLICA e PREJUDICAREM O TRÁFEGO\" (o caso típico dos VEÍCULOS).** **A redação atual vem da LEI 8.862/1994.**\n\n**PARÁGRAFO ÚNICO:** **para AUTORIZAR a remoção, lavra-se BOLETIM DE OCORRÊNCIA, com o FATO, as TESTEMUNHAS que o presenciaram e TODAS as demais CIRCUNSTÂNCIAS necessárias ao esclarecimento da verdade.** **O boletim vem ANTES da remoção, para registrar o que se vai mexer.**\n\n**ART. 2º:** **vigência na DATA DA PUBLICAÇÃO (DOU de 13/12/1973); revoga as disposições em contrário.**\n\n**ATENÇÃO:** **a lei fala de remover PESSOAS FERIDAS e VEÍCULOS que atrapalham o tráfego; ela NÃO autoriza apagar vestígios nem mexer em tudo o que está no local.**",
+      "resumo": [
+        "A Lei 5.970/1973 exclui, nos acidentes de trânsito, a aplicação dos arts. 6º, I, 64 e 169 do Código de Processo Penal.",
+        "A autoridade ou agente policial que primeiro tomar conhecimento do fato pode autorizar a imediata remoção, independentemente de exame do local.",
+        "Podem ser removidas as pessoas que sofreram lesão e os veículos envolvidos, se estiverem no leito da via pública e prejudicarem o tráfego.",
+        "A redação atual do art. 1º é da Lei 8.862/1994.",
+        "Para autorizar a remoção, lavra-se boletim da ocorrência com o fato, as testemunhas e as demais circunstâncias necessárias ao esclarecimento da verdade.",
+        "O art. 6º, I, e o art. 169 do CPP mandam preservar o local até a chegada dos peritos; o art. 64 trata da ação civil de ressarcimento e da possibilidade de suspendê-la.",
+        "A lei vigora desde a publicação, em dezembro de 1973."
+      ],
+      "macete": "LEI 5.970/73 = 2 artigos. QUEM: autoridade OU agente policial que PRIMEIRO souber. O QUÊ: autoriza a REMOÇÃO IMEDIATA. DE: feridos + veículos (se no LEITO da via e ATRAPALHAM o tráfego). SEM esperar o EXAME DO LOCAL. ANTES: BOLETIM (fato · testemunhas · circunstâncias). Afasta do CPP: art. 6º I · art. 64 · art. 169.",
+      "pegadinhas": [
+        "Dizer que a lei só vale para a autoridade policial civil (vale para autoridade ou agente policial que primeiro tomar conhecimento do fato).",
+        "Dizer que só se pode remover os veículos depois da chegada dos peritos (independentemente de exame do local).",
+        "Dizer que a lei autoriza remover qualquer veículo envolvido (só se estiver no leito da via pública e prejudicar o tráfego).",
+        "Dizer que o boletim de ocorrência é lavrado depois da remoção (é lavrado para autorizar a remoção).",
+        "Dizer que o boletim registra apenas o fato (fato, testemunhas e demais circunstâncias necessárias ao esclarecimento da verdade).",
+        "Dizer que a lei dispensa o CPP por inteiro (exclui apenas os arts. 6º, I, 64 e 169).",
+        "Dizer que a Lei 8.862/1994 revogou a Lei 5.970 (apenas deu nova redação ao art. 1º)."
+      ],
+      "questoes": [
+        {
+          "id": "a48-q001",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "A Lei 5.970/1973 exclui da aplicação do disposto nos arts. 6º, I, 64 e 169 do Código de Processo Penal os casos de acidente de trânsito.",
+          "gabarito": "C",
+          "comentario": "Certo. A ementa da Lei 5.970/1973 diz que ela exclui, nos acidentes de trânsito, a aplicação dos arts. 6º, I, 64 e 169 do Código de Processo Penal. É uma exceção a regras gerais do CPP, e não a revogação delas.",
+          "dispositivo": "Lei nº 5.970/1973, ementa"
+        },
+        {
+          "id": "a48-q002",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "A Lei 5.970/1973 revogou integralmente o Código de Processo Penal nos casos de acidente de trânsito.",
+          "gabarito": "E",
+          "comentario": "Errado. A lei não revoga o CPP: ela afasta, nos casos de acidente de trânsito, apenas os arts. 6º, I, 64 e 169. O resto do CPP continua valendo.",
+          "dispositivo": "Lei nº 5.970/1973, ementa"
+        },
+        {
+          "id": "a48-q003",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Em caso de acidente de trânsito, a autoridade ou agente policial que primeiro tomar conhecimento do fato pode autorizar a imediata remoção das pessoas que sofreram lesão e dos veículos envolvidos.",
+          "gabarito": "C",
+          "comentario": "Certo. Art. 1º: a autoridade ou agente policial que primeiro souber do acidente pode autorizar a remoção imediata dos feridos e dos veículos envolvidos. A ideia é socorrer e liberar a via sem esperar a perícia.",
+          "dispositivo": "Lei nº 5.970/1973, art. 1º"
+        },
+        {
+          "id": "a48-q004",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "A autorização de remoção pode ser dada independentemente de exame do local.",
+          "gabarito": "C",
+          "comentario": "Certo. A autorização de remoção pode ser dada independentemente de exame do local (art. 1º). Esse é o ponto central da lei: a remoção não fica presa à chegada dos peritos.",
+          "dispositivo": "Lei nº 5.970/1973, art. 1º"
+        },
+        {
+          "id": "a48-q005",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "A remoção de pessoas e veículos só pode ser autorizada depois da chegada dos peritos e do exame do local.",
+          "gabarito": "E",
+          "comentario": "Errado. A remoção não precisa esperar os peritos nem o exame do local (art. 1º). A autorização pode ser dada de imediato, exatamente para socorrer feridos e desobstruir a via.",
+          "dispositivo": "Lei nº 5.970/1973, art. 1º"
+        },
+        {
+          "id": "a48-q006",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Os veículos envolvidos podem ser removidos se estiverem no leito da via pública e prejudicarem o tráfego.",
+          "gabarito": "C",
+          "comentario": "Certo. O art. 1º só permite remover os veículos se estiverem no leito da via pública e prejudicarem o tráfego. Veículo fora da pista e sem atrapalhar o trânsito não entra nessa autorização.",
+          "dispositivo": "Lei nº 5.970/1973, art. 1º"
+        },
+        {
+          "id": "a48-q007",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Qualquer veículo envolvido no acidente pode ser removido, esteja ou não prejudicando o tráfego.",
+          "gabarito": "E",
+          "comentario": "A lei exige que estejam no leito da via pública e prejudiquem o tráfego.",
+          "dispositivo": "Lei nº 5.970/1973, art. 1º"
+        },
+        {
+          "id": "a48-q008",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "A autorização da remoção cabe à autoridade ou agente policial que primeiro tomar conhecimento do fato.",
+          "gabarito": "C",
+          "comentario": "Certo. Quem autoriza é a autoridade ou agente policial que primeiro tomar conhecimento do fato (art. 1º). Não é preciso esperar um superior ou outro órgão.",
+          "dispositivo": "Lei nº 5.970/1973, art. 1º"
+        },
+        {
+          "id": "a48-q009",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "A autorização cabe exclusivamente ao delegado de polícia civil, vedada ao agente policial.",
+          "gabarito": "E",
+          "comentario": "Cabe à autoridade ou agente policial que primeiro tomar conhecimento do fato.",
+          "dispositivo": "Lei nº 5.970/1973, art. 1º"
+        },
+        {
+          "id": "a48-q010",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "A redação atual do art. 1º da Lei 5.970/1973 foi dada pela Lei 8.862/1994.",
+          "gabarito": "C",
+          "comentario": "Certo. A nota do art. 1º indica que sua redação atual foi dada pela Lei 8.862, de 28/03/1994. A lei continua em vigor, com o art. 1º atualizado.",
+          "dispositivo": "Lei nº 5.970/1973, art. 1º"
+        },
+        {
+          "id": "a48-q011",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Para autorizar a remoção, a autoridade ou agente policial lavrará boletim da ocorrência.",
+          "gabarito": "C",
+          "comentario": "Certo. O parágrafo único do art. 1º diz que, para autorizar a remoção, a autoridade ou agente policial lavra o boletim da ocorrência. O boletim é o registro que justifica a remoção.",
+          "dispositivo": "Lei nº 5.970/1973, art. 1º, p. único"
+        },
+        {
+          "id": "a48-q012",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O boletim da ocorrência consigna o fato, as testemunhas que o presenciaram e as demais circunstâncias necessárias ao esclarecimento da verdade.",
+          "gabarito": "C",
+          "comentario": "Certo. Art. 1º, parágrafo único: o boletim consigna o fato, as testemunhas que o presenciaram e todas as demais circunstâncias necessárias ao esclarecimento da verdade. Substitui, em parte, o que o exame do local mostraria.",
+          "dispositivo": "Lei nº 5.970/1973, art. 1º, p. único"
+        },
+        {
+          "id": "a48-q013",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O boletim da ocorrência é lavrado depois de concluída a remoção, para registrar o que foi feito.",
+          "gabarito": "E",
+          "comentario": "Errado. O boletim é lavrado para autorizar a remoção, e não depois dela (art. 1º, parágrafo único). Ele é condição para remover, e registra o que se viu antes de mexer em pessoas e veículos.",
+          "dispositivo": "Lei nº 5.970/1973, art. 1º, p. único"
+        },
+        {
+          "id": "a48-q014",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O boletim da ocorrência registra apenas o fato, sendo dispensável indicar as testemunhas.",
+          "gabarito": "E",
+          "comentario": "Consigna o fato, as testemunhas que o presenciaram e todas as demais circunstâncias necessárias ao esclarecimento da verdade.",
+          "dispositivo": "Lei nº 5.970/1973, art. 1º, p. único"
+        },
+        {
+          "id": "a48-q015",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O art. 6º, I, do CPP determina que a autoridade policial se dirija ao local e providencie para que não se alterem o estado e a conservação das coisas até a chegada dos peritos criminais.",
+          "gabarito": "C",
+          "comentario": "Certo. O art. 6º, I, do CPP manda a autoridade policial ir ao local e cuidar para que o estado e a conservação das coisas não mudem até a chegada dos peritos. É uma das regras que a Lei 5.970 afasta nos acidentes de trânsito.",
+          "dispositivo": "CPP, art. 6º, I"
+        },
+        {
+          "id": "a48-q016",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O art. 169 do CPP manda a autoridade providenciar imediatamente para que não se altere o estado das coisas até a chegada dos peritos.",
+          "gabarito": "C",
+          "comentario": "Certo. O art. 169 do CPP exige que a autoridade providencie imediatamente para que o estado das coisas não se altere até a chegada dos peritos. É a regra geral de preservação do local, afastada nos acidentes de trânsito.",
+          "dispositivo": "CPP, art. 169",
+          "soSimulado": true
+        },
+        {
+          "id": "a48-q017",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O art. 64 do CPP trata da ação para ressarcimento do dano no juízo civil, contra o autor do crime e, se for caso, o responsável civil.",
+          "gabarito": "C",
+          "comentario": "Certo. O art. 64 do CPP permite propor a ação de ressarcimento do dano no juízo civil, contra o autor do crime e, se for o caso, contra o responsável civil.",
+          "dispositivo": "CPP, art. 64",
+          "soSimulado": true
+        },
+        {
+          "id": "a48-q018",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Intentada a ação penal, o juiz da ação civil de ressarcimento poderá suspender o curso desta até o julgamento definitivo da ação penal.",
+          "gabarito": "C",
+          "comentario": "Certo. Art. 64, parágrafo único, do CPP: se a ação penal for proposta, o juiz da ação civil pode suspender o andamento desta até o julgamento definitivo da ação penal. A decisão penal pode influir no valor civil.",
+          "dispositivo": "CPP, art. 64, p. único",
+          "soSimulado": true
+        },
+        {
+          "id": "a48-q019",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O art. 64 do CPP proíbe a ação de ressarcimento no juízo civil enquanto não houver sentença penal.",
+          "gabarito": "E",
+          "comentario": "O dispositivo permite propor a ação no juízo civil, podendo o juiz suspendê-la.",
+          "dispositivo": "CPP, art. 64",
+          "soSimulado": true
+        },
+        {
+          "id": "a48-q020",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Nos acidentes de trânsito, a Lei 5.970/1973 afasta a regra do CPP que manda preservar o local intocado até a chegada dos peritos.",
+          "gabarito": "C",
+          "comentario": "Certo. Nos acidentes de trânsito, a Lei 5.970 afasta o dever do CPP (arts. 6º, I, e 169) de preservar o local intocado até a chegada dos peritos, para permitir socorrer feridos e liberar a via logo.",
+          "dispositivo": "Lei nº 5.970/1973, ementa",
+          "soSimulado": true
+        },
+        {
+          "id": "a48-q021",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "A Lei 5.970/1973 autoriza remover pessoas lesionadas e veículos, mas não autoriza apagar vestígios do acidente.",
+          "gabarito": "C",
+          "comentario": "A lei trata de remoção de pessoas feridas e veículos que prejudicam o tráfego.",
+          "dispositivo": "Lei nº 5.970/1973, art. 1º",
+          "soSimulado": true
+        },
+        {
+          "id": "a48-q022",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "A Lei 8.862/1994 revogou a Lei 5.970/1973.",
+          "gabarito": "E",
+          "comentario": "Errado. A Lei 8.862/1994 não revogou a Lei 5.970/1973. Ela apenas deu nova redação ao art. 1º, e a Lei 5.970 segue em vigor.",
+          "dispositivo": "Lei nº 5.970/1973, art. 1º",
+          "soSimulado": true
+        },
+        {
+          "id": "a48-q023",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "A Lei 5.970/1973 entrou em vigor na data de sua publicação.",
+          "gabarito": "C",
+          "comentario": "Certo. Pelo art. 2º, a Lei 5.970 entra em vigor na data de sua publicação (11/12/1973), sem prazo de espera.",
+          "dispositivo": "Lei nº 5.970/1973, art. 2º",
+          "soSimulado": true
+        },
+        {
+          "id": "a48-q024",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "A Lei 5.970/1973 é composta por dois artigos.",
+          "gabarito": "C",
+          "comentario": "Certo. A lei tem só dois artigos: o art. 1º, que trata da remoção e do boletim, e o art. 2º, de vigência e revogação.",
+          "dispositivo": "Lei nº 5.970/1973",
+          "soSimulado": true
+        },
+        {
+          "id": "a48-q025",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "A autoridade de trânsito que primeiro tomar conhecimento do acidente é a única que pode determinar a remoção, e deve aguardar a perícia.",
+          "gabarito": "E",
+          "comentario": "A autoridade ou agente policial pode autorizar a remoção independentemente de exame do local.",
+          "dispositivo": "Lei nº 5.970/1973, art. 1º",
+          "soSimulado": true
+        }
+      ]
+    },
+    {
+      "id": "a48-b2",
+      "titulo": "Sinistro com vítima no CTB: socorro, preservação do local, remoção do veículo e fraude do local (arts. 176 a 178, 301, 304, 305 e 312)",
+      "incidencia": "alta",
+      "lei": {
+        "artigo": "CTB, arts. 176, 177, 178, 301, 304, 305 e 312 (texto conferido)",
+        "texto": "Art. 176. Deixar o condutor envolvido em sinistro com vítima: I - de prestar ou providenciar socorro à vítima, podendo fazê-lo; II - de adotar providências, podendo fazê-lo, no sentido de evitar perigo para o trânsito no local; III - de preservar o local, de forma a facilitar os trabalhos da polícia e da perícia; IV - de adotar providências para remover o veículo do local, quando determinadas por policial ou agente da autoridade de trânsito; V - de identificar-se ao policial e de lhe prestar informações necessárias à confecção do boletim de ocorrência: Infração - gravíssima; Penalidade - multa (cinco vezes) e suspensão do direito de dirigir; Medida administrativa - recolhimento do documento de habilitação.\n\nArt. 177. Deixar o condutor de prestar socorro à vítima de sinistro de trânsito quando solicitado pela autoridade e seus agentes: Infração - grave; Penalidade - multa. Art. 178. Deixar o condutor envolvido em sinistro sem vítima de adotar providências para remover o veículo do local, quando necessária tal medida para assegurar a segurança e a fluidez do trânsito: Infração - média; Penalidade - multa.\n\nArt. 301. Ao condutor de veículo, nos casos de sinistros de trânsito que resultem em vítima, não se imporá a prisão em flagrante nem se exigirá fiança, se prestar pronto e integral socorro àquela. Art. 304. Deixar o condutor do veículo, na ocasião do sinistro, de prestar imediato socorro à vítima, ou, não podendo fazê-lo diretamente, por justa causa, deixar de solicitar auxílio da autoridade pública: Penas - detenção, de seis meses a um ano, ou multa, se o fato não constituir elemento de crime mais grave. Parágrafo único. Incide nas penas previstas neste artigo o condutor do veículo, ainda que a sua omissão seja suprida por terceiros ou que se trate de vítima com morte instantânea ou com ferimentos leves. Art. 305. Afastar-se o condutor do veículo do local do sinistro, para fugir à responsabilidade penal ou civil que lhe possa ser atribuída: Penas - detenção, de seis meses a um ano, ou multa.\n\nArt. 312. Inovar artificiosamente, em caso de sinistro automobilístico com vítima, na pendência do respectivo procedimento policial preparatório, inquérito policial ou processo penal, o estado de lugar, de coisa ou de pessoa, a fim de induzir a erro o agente policial, o perito ou o juiz: Penas - detenção, de seis meses a um ano, ou multa. Parágrafo único. Aplica-se o disposto neste artigo, ainda que não iniciados, quando da inovação, o procedimento preparatório, o inquérito ou o processo aos quais se refere."
+      },
+      "explicacao": "**COMO A LEI 5.970 SE ENCAIXA NO CTB:** **a lei permite REMOVER feridos e veículos sem esperar a perícia; o CTB cobra do CONDUTOR o socorro, a preservação do local e a identificação, e pune quem ALTERA o local para enganar.**\n\n**ART. 176 (INFRAÇÃO ADMINISTRATIVA), CONDUTOR ENVOLVIDO EM SINISTRO COM VÍTIMA, CINCO CONDUTAS:** **I não prestar ou providenciar SOCORRO, podendo; II não adotar providências para evitar PERIGO PARA O TRÂNSITO no local, podendo; III não PRESERVAR O LOCAL, de forma a facilitar os trabalhos da POLÍCIA e da PERÍCIA; IV não adotar providências para REMOVER O VEÍCULO quando DETERMINADAS por policial ou agente da autoridade de trânsito; V não se IDENTIFICAR ao policial e não prestar as informações necessárias ao BOLETIM DE OCORRÊNCIA.** **GRAVÍSSIMA, multa de CINCO VEZES e SUSPENSÃO do direito de dirigir, com RECOLHIMENTO do documento de habilitação.**\n\n**ATENÇÃO À APARENTE CONTRADIÇÃO:** **o art. 176, III, manda PRESERVAR o local; a Lei 5.970 permite REMOVER feridos e veículos que atrapalham o tráfego SEM esperar a perícia.** **As duas regras se conciliam: preserva-se o local no que for possível, mas a remoção dos feridos e dos veículos que prejudicam o tráfego é permitida (art. 176, IV: o condutor deve remover o veículo quando o policial determinar).**\n\n**ART. 177:** **deixar o condutor de prestar socorro à vítima QUANDO SOLICITADO pela autoridade e seus agentes: GRAVE, multa.** **ART. 178 (SINISTRO SEM VÍTIMA): deixar de adotar providências para REMOVER o veículo do local, quando necessário para a SEGURANÇA e a FLUIDEZ do trânsito: MÉDIA, multa.**\n\n**CRIMES:** **ART. 304 (OMISSÃO DE SOCORRO): deixar de prestar IMEDIATO socorro, ou, não podendo diretamente por JUSTA CAUSA, deixar de SOLICITAR AUXÍLIO da autoridade pública; DETENÇÃO de 6 meses a 1 ano, ou MULTA, se não for crime mais grave.** **Incide no crime MESMO QUE terceiros supram a omissão ou a vítima tenha MORTE INSTANTÂNEA ou FERIMENTOS LEVES (parágrafo único).** **ART. 305 (FUGA DO LOCAL): AFASTAR-SE do local do sinistro para fugir à responsabilidade penal ou civil; DETENÇÃO de 6 meses a 1 ano, ou MULTA.** **ART. 312 (FRAUDE PROCESSUAL): INOVAR ARTIFICIOSAMENTE, em sinistro com VÍTIMA, o estado de LUGAR, COISA ou PESSOA, na pendência de procedimento policial, inquérito ou processo, para induzir a ERRO o policial, o perito ou o juiz; DETENÇÃO de 6 meses a 1 ano, ou MULTA; vale mesmo que o procedimento AINDA NÃO tenha começado (parágrafo único).**\n\n**ART. 301:** **ao condutor, nos sinistros com vítima, NÃO se impõe PRISÃO EM FLAGRANTE nem se exige FIANÇA, se prestar PRONTO e INTEGRAL SOCORRO à vítima.**",
+      "resumo": [
+        "A Lei 5.970 permite remover feridos e veículos que atrapalham o tráfego sem esperar a perícia; o CTB cobra do condutor socorro, preservação do local, remoção quando determinada e identificação (art. 176).",
+        "Art. 176: infração gravíssima, multa de cinco vezes, suspensão do direito de dirigir e recolhimento do documento de habilitação.",
+        "Art. 177: não prestar socorro quando solicitado pela autoridade e seus agentes é infração grave com multa.",
+        "Art. 178: sinistro sem vítima, não remover o veículo quando necessário à segurança e fluidez do trânsito: infração média, com multa.",
+        "Art. 304 (omissão de socorro): detenção de seis meses a um ano ou multa; incide mesmo se terceiros socorrerem ou a vítima tiver morte instantânea ou ferimentos leves.",
+        "Art. 305 (afastar-se do local para fugir da responsabilidade): detenção de seis meses a um ano ou multa.",
+        "Art. 312 (fraude processual): inovar artificiosamente o local, a coisa ou a pessoa em sinistro com vítima para induzir a erro; vale mesmo antes de iniciado o procedimento.",
+        "Art. 301: não há prisão em flagrante nem fiança para o condutor que prestar pronto e integral socorro à vítima."
+      ],
+      "macete": "ART. 176 (5 condutas): SOCORRO · PERIGO · PRESERVAR · REMOVER (se mandar) · IDENTIFICAR → gravíssima ×5 + suspensão + recolhe CNH. 177: socorro solicitado = grave. 178: sem vítima, remover = média. CRIMES: 304 omissão (vale mesmo com terceiros/morte instantânea/leve) · 305 fuga · 312 fraude (vale antes do inquérito). 301: socorro pronto e integral = sem flagrante e sem fiança.",
+      "pegadinhas": [
+        "Dizer que o art. 176 é infração grave (é gravíssima, multa cinco vezes e suspensão).",
+        "Dizer que a medida administrativa do art. 176 é a remoção do veículo (é o recolhimento do documento de habilitação).",
+        "Dizer que o art. 304 deixa de incidir se terceiros prestarem socorro (incide ainda que a omissão seja suprida por terceiros).",
+        "Dizer que o art. 304 não se aplica quando a vítima morre na hora ou tem ferimentos leves (incide).",
+        "Dizer que o art. 305 exige condenação anterior (basta afastar-se para fugir à responsabilidade penal ou civil).",
+        "Dizer que o art. 312 exige inquérito já instaurado (aplica-se ainda que não iniciados procedimento, inquérito ou processo).",
+        "Dizer que o condutor que socorre a vítima nunca pode ser preso (não se impõe flagrante se prestar pronto e integral socorro, mas o benefício é para quem presta socorro).",
+        "Dizer que a Lei 5.970 obriga a esperar a perícia antes de remover (autoriza remover independentemente de exame do local)."
+      ],
+      "questoes": [
+        {
+          "id": "a48-q026",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Deixar o condutor envolvido em sinistro com vítima de preservar o local, de forma a facilitar os trabalhos da polícia e da perícia, é infração do art. 176 do CTB.",
+          "gabarito": "C",
+          "comentario": "Certo. Preservar o local, de modo a facilitar o trabalho da polícia e da perícia, é dever do condutor envolvido em sinistro com vítima. Deixar de fazê-lo é infração do art. 176, III, do CTB, gravíssima, com multa cinco vezes e suspensão do direito de dirigir.",
+          "dispositivo": "CTB, art. 176, III"
+        },
+        {
+          "id": "a48-q027",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O art. 176 também alcança o condutor que deixa de adotar providências para remover o veículo do local, quando determinadas por policial ou agente da autoridade de trânsito.",
+          "gabarito": "C",
+          "comentario": "Certo. O art. 176, IV alcança o condutor envolvido em sinistro com vítima que deixa de adotar providências para remover o veículo do local quando policial ou agente da autoridade de trânsito as determina.",
+          "dispositivo": "CTB, art. 176, IV"
+        },
+        {
+          "id": "a48-q028",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Deixar de identificar-se ao policial e de prestar as informações necessárias ao boletim de ocorrência é infração do art. 176, V.",
+          "gabarito": "C",
+          "comentario": "Certo. O art. 176, V pune o condutor que, em sinistro com vítima, não se identifica ao policial nem presta as informações necessárias ao boletim de ocorrência.",
+          "dispositivo": "CTB, art. 176, V"
+        },
+        {
+          "id": "a48-q029",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "A infração do art. 176 é gravíssima, com multa (vinte vezes) e suspensão do direito de dirigir, e medida administrativa de recolhimento do documento de habilitação.",
+          "gabarito": "E",
+          "comentario": "Errado. O item trocou “cinco vezes” por “vinte vezes”; o correto é “cinco vezes”. (CTB, art. 176).",
+          "dispositivo": "CTB, art. 176"
+        },
+        {
+          "id": "a48-q030",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "A infração do art. 176 é grave, com multa e remoção do veículo.",
+          "gabarito": "E",
+          "comentario": "É gravíssima, multa (cinco vezes), suspensão do direito de dirigir e recolhimento do documento de habilitação.",
+          "dispositivo": "CTB, art. 176"
+        },
+        {
+          "id": "a48-q031",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "A Lei 5.970/1973 e o art. 176, III, do CTB se conciliam: a lei permite remover feridos e veículos que prejudicam o tráfego, e o CTB cobra do condutor a preservação do local.",
+          "gabarito": "C",
+          "comentario": "Certo. As regras convivem: a Lei 5.970 autoriza a polícia a remover feridos e veículos que atrapalham o tráfego sem esperar a perícia, e o art. 176, III, do CTB cobra do condutor que preserve o local. Dá para socorrer e liberar a via sem deixar de preservar o que for possível.",
+          "dispositivo": "Lei nº 5.970/1973; CTB, art. 176"
+        },
+        {
+          "id": "a48-q032",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Como a Lei 5.970 permite a remoção sem exame do local, o condutor fica dispensado de preservar o local, e o art. 176, III, é inaplicável.",
+          "gabarito": "E",
+          "comentario": "O art. 176, III, permanece; a lei apenas autoriza a remoção de feridos e de veículos que prejudiquem o tráfego.",
+          "dispositivo": "CTB, art. 176, III"
+        },
+        {
+          "id": "a48-q034",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O art. 178 trata do condutor envolvido em sinistro sem vítima que deixa de adotar providências para remover o veículo quando necessário para assegurar a segurança e a fluidez do trânsito.",
+          "gabarito": "C",
+          "comentario": "Certo. O art. 178 trata do sinistro sem vítima: o condutor que não adota providências para remover o veículo, quando isso é necessário à segurança e à fluidez do trânsito, comete infração média, com multa. Sem vítima, a infração é bem mais leve que a do art. 176.",
+          "dispositivo": "CTB, art. 178"
+        },
+        {
+          "id": "a48-q035",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Ao condutor, nos sinistros que resultem em vítima, não se imporá a prisão em flagrante nem se exigirá fiança, se prestar pronto e integral socorro à vítima.",
+          "gabarito": "C",
+          "comentario": "Certo. O art. 301 do CTB protege o condutor que presta pronto e integral socorro à vítima: não se impõe prisão em flagrante nem se exige fiança. O estímulo é socorrer, e não fugir.",
+          "dispositivo": "CTB, art. 301"
+        },
+        {
+          "id": "a48-q036",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O condutor que presta pronto e integral socorro à vítima fica isento de qualquer responsabilidade penal pelo sinistro.",
+          "gabarito": "E",
+          "comentario": "O art. 301 afasta apenas a prisão em flagrante e a fiança, e não a responsabilidade penal.",
+          "dispositivo": "CTB, art. 301"
+        },
+        {
+          "id": "a48-q037",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O art. 304 pune o condutor que deixa de prestar imediato socorro ou, não podendo, deixa de solicitar auxílio da autoridade pública.",
+          "gabarito": "C",
+          "comentario": "Certo. O art. 304 pune a omissão de socorro: deixar de prestar imediato socorro à vítima ou, não podendo fazê-lo, deixar de pedir auxílio da autoridade pública. Se houver justa causa para não socorrer diretamente, ainda assim é preciso pedir ajuda.",
+          "dispositivo": "CTB, art. 304"
+        },
+        {
+          "id": "a48-q038",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "A omissão de socorro do art. 304 tem pena de detenção de seis meses a um ano, ou multa, se o fato não constituir elemento de crime mais grave.",
+          "gabarito": "C",
+          "comentario": "Certo. A pena do art. 304 é de detenção de seis meses a um ano, ou multa, se o fato não constituir elemento de crime mais grave. Se houver crime mais grave, ele prevalece.",
+          "dispositivo": "CTB, art. 304"
+        },
+        {
+          "id": "a48-q039",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O condutor incide no art. 304 ainda que a omissão seja suprida por terceiros ou que a vítima tenha morte instantânea ou ferimentos leves.",
+          "gabarito": "C",
+          "comentario": "Certo. Art. 304, parágrafo único: a omissão de socorro se configura ainda que terceiros socorram a vítima, que a morte seja instantânea ou que os ferimentos sejam leves. O dever do condutor não desaparece por esses motivos.",
+          "dispositivo": "CTB, art. 304, p. único"
+        },
+        {
+          "id": "a48-q040",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Se terceiros prestarem socorro à vítima, o condutor que se omitiu não incide no art. 304.",
+          "gabarito": "E",
+          "comentario": "Errado. O condutor que se omitiu incide no art. 304 mesmo que terceiros prestem o socorro (art. 304, parágrafo único). O crime é a omissão dele, e não depende de a vítima ficar sem ajuda.",
+          "dispositivo": "CTB, art. 304, p. único"
+        },
+        {
+          "id": "a48-q041",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Se a vítima tiver morte instantânea, não há omissão de socorro punível, pois não há o que socorrer.",
+          "gabarito": "E",
+          "comentario": "O parágrafo único do art. 304 prevê a incidência ainda que a vítima tenha morte instantânea.",
+          "dispositivo": "CTB, art. 304, p. único"
+        },
+        {
+          "id": "a48-q042",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Afastar-se o condutor do local do sinistro, para fugir à responsabilidade penal ou civil que lhe possa ser atribuída, é crime previsto no art. 305, com detenção de seis meses a um ano, ou multa.",
+          "gabarito": "C",
+          "comentario": "Certo. O art. 305 tipifica o crime de afastar-se do local do sinistro para fugir à responsabilidade penal ou civil, com detenção de seis meses a um ano, ou multa. Sem essa finalidade de fugir, o crime não se configura.",
+          "dispositivo": "CTB, art. 305",
+          "soSimulado": true
+        },
+        {
+          "id": "a48-q043",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O crime do art. 305 só se configura se o condutor for condenado por sinistro com morte.",
+          "gabarito": "E",
+          "comentario": "Configura-se pelo afastamento do local para fugir à responsabilidade penal ou civil.",
+          "dispositivo": "CTB, art. 305",
+          "soSimulado": true
+        },
+        {
+          "id": "a48-q044",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Inovar artificiosamente, em sinistro com vítima, o estado de lugar, de coisa ou de pessoa, para induzir a erro o policial, o perito ou o juiz, é o crime do art. 312.",
+          "gabarito": "C",
+          "comentario": "Certo. O art. 312 é o crime de fraude processual no sinistro: inovar artificiosamente, em acidente com vítima, o estado de lugar, de coisa ou de pessoa, para induzir a erro o policial, o perito ou o juiz.",
+          "dispositivo": "CTB, art. 312",
+          "soSimulado": true
+        },
+        {
+          "id": "a48-q045",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O crime do art. 312 aplica-se ainda que não iniciados, quando da inovação, o procedimento preparatório, o inquérito ou o processo.",
+          "gabarito": "C",
+          "comentario": "Certo. Art. 312, parágrafo único: o crime existe mesmo que, no momento da mudança, ainda não houvesse procedimento preparatório, inquérito ou processo. Alterar a cena logo depois do sinistro já pode ser crime.",
+          "dispositivo": "CTB, art. 312, p. único",
+          "soSimulado": true
+        },
+        {
+          "id": "a48-q046",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O crime do art. 312 só se configura se já houver inquérito policial instaurado.",
+          "gabarito": "E",
+          "comentario": "Aplica-se ainda que o procedimento, o inquérito ou o processo não tenham sido iniciados.",
+          "dispositivo": "CTB, art. 312, p. único",
+          "soSimulado": true
+        },
+        {
+          "id": "a48-q047",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "A pena do art. 312 do CTB é de detenção de seis meses a um ano, ou multa.",
+          "gabarito": "C",
+          "comentario": "Certo. A pena do art. 312 é detenção de seis meses a um ano, ou multa, a mesma dos arts. 304 e 305.",
+          "dispositivo": "CTB, art. 312",
+          "soSimulado": true
+        },
+        {
+          "id": "a48-q048",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "A remoção de um veículo envolvido em acidente, autorizada nos termos da Lei 5.970, configura por si só o crime de fraude processual do art. 312.",
+          "gabarito": "E",
+          "comentario": "A remoção autorizada com boletim não é inovação artificiosa; o crime exige inovar artificiosamente para induzir a erro.",
+          "dispositivo": "CTB, art. 312; Lei nº 5.970/1973",
+          "soSimulado": true
+        }
+      ]
+    }
+  ]
+}

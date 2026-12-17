@@ -1,0 +1,32 @@
+{
+  "titulo": "Prova X · Aula 34 · Registro, licenciamento e transferência de propriedade: Resolução 1.027/2026",
+  "modelo": "eleven_v4",
+  "vozes": {
+    "ana": "4NRXT5DGqWzIcL6iVqtF",
+    "pedro": "3ULAAai0IVN00DTWA6vF"
+  },
+  "falas": [
+    { "voz": "ana", "texto": "Bem-vindo ao Prova X. Hoje é a Aula 34: registro, licenciamento e transferência de propriedade de veículos, a Resolução 1.027 de 2026, que substituiu a antiga 809 de 2020." },
+    { "voz": "pedro", "texto": "A Resolução 1.027 revogou as Resoluções 809 de 2020, 817 de 2021 e 999 de 2023. A 809 não continua em vigor. A nova norma regulamenta o registro, o licenciamento e a transferência de propriedade." },
+    { "voz": "ana", "texto": "O CRLV-e reúne o CRV e o CLA, e é expedido exclusivamente em meio digital, com validação por QRCode dinâmico. O macete: CRLV-e é CRV mais CLA, só digital." },
+    { "voz": "pedro", "texto": "Na fiscalização, o CRLV-e só é exigido quando não é possível acessar as informações do veículo pelos sistemas dos agentes. Pode ser apresentado digital ou impresso, desde que legível e validável. O agente não exige sempre." },
+    { "voz": "ana", "texto": "Todo veículo automotor, articulado, reboque e semirreboque é registrado no Renavam, no órgão do Estado ou do Distrito Federal do domicílio ou residência do proprietário, e não onde foi comprado. Antes disso, há o pré-cadastro na BIN." },
+    { "voz": "pedro", "texto": "O primeiro registro de veículo novo segue esta ordem: pré-cadastro na BIN, Renave, validação do pré-cadastro, Renavam, emplacamento e CRLV-e." },
+    { "voz": "ana", "texto": "O novo CRV é obrigatório na transferência, na mudança de Município, na alteração de característica, na remarcação de chassi ou motor e na mudança de categoria. Mudar de bairro não exige novo CRV." },
+    { "voz": "pedro", "texto": "Os requisitos: CLA, ausência de restrições, e quitação de tributos, encargos e multas. Na transferência, há ainda a vistoria de identificação e o comprovante assinado." },
+    { "voz": "ana", "texto": "A desmaterialização inutiliza o CRV físico, mas não altera direitos, gravames ou restrições. E a mudança de UF acontece por integração entre os Estados." },
+    { "voz": "pedro", "texto": "Licenciamento. É o procedimento que autoriza a circulação em vias terrestres. É obrigatório e renovado anualmente, com ressalvas do Código. Não é facultativo." },
+    { "voz": "ana", "texto": "O licenciamento é feito pelo órgão do Estado ou do Distrito Federal em que o veículo está registrado, integrado ao Renavam, e não onde ele circula. Os Estados informam à União a metodologia, o cronograma, as taxas e as formas de pagamento. E é exclusivamente digital, com expedição do CRLV-e, e nunca em papel." },
+    { "voz": "pedro", "texto": "O licenciamento depende de registro regular, ausência de restrições, quitação de tributos, encargos e multas de trânsito, e atendimento às campanhas de recall incluídas no CLA. A quitação é exigida independentemente de quem tenha cometido a infração." },
+    { "voz": "ana", "texto": "Sobre o recall: o posterior a primeiro de outubro de dois mil e dezenove, e não atendido em um ano, passa a constar do CLA e impede o licenciamento sem comprovação." },
+    { "voz": "pedro", "texto": "O CRLV-e é expedido no registro, no licenciamento anual, na transferência, na mudança de Município, na alteração de característica, na mudança de categoria e na remarcação de chassi ou motor. O primeiro licenciamento é simultâneo ao registro. E conduzir veículo não registrado e licenciado é o artigo duzentos e trinta, inciso cinco, do Código." },
+    { "voz": "ana", "texto": "Agora a transferência de propriedade. Há três modalidades. A convencional, com alguma etapa física. A eletrônica, toda digital, com assinatura avançada ou qualificada. E a eletrônica custodiada, com custódia e liquidação financeira simultâneas." },
+    { "voz": "pedro", "texto": "A União executa só a eletrônica e a custodiada. Estados e Distrito Federal executam só a convencional e a eletrônica. A custodiada é exclusiva da União, diretamente ou por plataformas homologadas, e não dos Detrans." },
+    { "voz": "ana", "texto": "São três etapas: registro da intenção de venda, comunicação de venda e transferência com novo CRLV-e, além da vistoria de identificação. A intenção de venda inicia o processo, é requisito prévio, não transfere a propriedade, e pode ser cancelada até a comunicação de venda, e não depois." },
+    { "voz": "pedro", "texto": "Com CRV físico, o proprietário assina a ATPV no verso, com reconhecimento de firma por autenticidade, e dispensa-se o registro prévio da intenção." },
+    { "voz": "ana", "texto": "A comunicação de venda registra o comprovante de transferência, do artigo cento e vinte e quatro, inciso três, do Código, e produz os efeitos do artigo cento e trinta e quatro. Mas ela não altera, por si, a responsabilidade por multas e tributos." },
+    { "voz": "pedro", "texto": "Os prazos. O novo proprietário tem trinta dias para apresentar a ATPV. O antigo proprietário tem sessenta dias para enviar cópia autenticada, sob responsabilidade solidária. O registro eletrônico desobriga ambos. O macete: novo, trinta; antigo, sessenta, senão responde solidário." },
+    { "voz": "ana", "texto": "A ATPV-e: só uma ativa por veículo, só com assinatura eletrônica, avançada ou qualificada, nunca manuscrita digitalizada. A comunicação de venda é automática após as duas assinaturas. O cancelamento depois da comunicação só ocorre por decisão judicial, fraude ou erro, ou distrato." },
+    { "voz": "pedro", "texto": "Na efetivação, sai o novo CRLV-e, e as taxas estaduais continuam devidas. Resumindo: CRLV-e só digital; o agente só pede se o sistema não acessar; licenciamento anual e digital; três modalidades; três etapas; novo dono, trinta dias; antigo, sessenta. Faça os exercícios. Bons estudos." }
+  ]
+}

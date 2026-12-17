@@ -1,0 +1,845 @@
+{
+  "id": "aula-30",
+  "numero": 30,
+  "titulo": "Iluminação e sinalização dos veículos e lanternas especiais: Resolução 970/2022 (antigas 227/2007 e 268/2008)",
+  "resumoAula": "A Resolução 970/2022: conceitos de farol, lanternas, pisca-alerta e retrorrefletor, quem pode usar lanterna especial azul, vermelha ou amarelo-âmbar, livre parada dos veículos de utilidade pública, vedações (mais de oito faróis, adesivos, estroboscópicas) e as infrações dos arts. 169, 189, 190, 222 e 230.",
+  "edital": "O edital PRF/Cebraspe nº 1/2021 cita as Resoluções CONTRAN nº 227/2007 e 268/2008 (e a 667/2017), todas revogadas pela Resolução CONTRAN nº 970/2022, em vigor desde 1º de julho de 2022 (a 227/2007 e outras, só a partir de 1º/1/2024). A 970/2022 foi alterada pela Resolução nº 1.024/2026, que incluiu os veículos da Rede Hidrometeorológica Nacional entre os de utilidade pública. Texto lido: DOU de 24/06/2022 e DOU de 01/07/2026. Os Anexos I a XXI (especificações técnicas) não foram estudados.",
+  "tempoEstimadoMin": 80,
+  "radar": {
+    "baseadoEm": "Texto integral da Resolução 970/2022 e da 1.024/2026, conferido com o CTB (arts. 29, VII e VIII, 169, 189, 190, 222 e 230, XII, XIII e XXII). Todas as questões são inéditas.",
+    "peso": "Aula de peso 3. Caem os conceitos (farol de neblina x lanterna de neblina traseira), quem usa luz azul, vermelha ou âmbar, o limite de oito faróis e os artigos 189, 190, 222 e 230.",
+    "pegadinhas": [
+      "Lanterna especial de emergência (azul/vermelha) só para bombeiros, salvamento, polícia, fiscalização de trânsito e ambulâncias; utilidade pública usa amarelo-âmbar, não removível, com autorização do órgão do Estado ou do DF.",
+      "Livre estacionamento exige iluminação rotativa ou intermitente; livre circulação e parada exigem o alarme sonoro junto.",
+      "No máximo oito faróis funcionando juntos, sem contar os de rodagem diurna.",
+      "Material não original nos dispositivos de iluminação e troca de lâmpada sem previsão do fabricante são vedados.",
+      "Art. 189: não dar passagem (gravíssima); art. 190: seguir veículo em urgência (grave); art. 222: não manter acionada a luz intermitente (média).",
+      "Art. 230, XII (lanternas especiais indevidas), XIII (sistema alterado) e XXII (defeito ou lâmpadas queimadas)."
+    ]
+  },
+  "blocos": [
+    {
+      "id": "a30-b1",
+      "titulo": "Iluminação e sinalização dos veículos: conceitos, anexos e vigência (Res. 970/2022, arts. 1º a 4º e 16 a 21)",
+      "incidencia": "alta",
+      "lei": {
+        "artigo": "Res. CONTRAN 970/2022, arts. 1º a 4º e 16 a 21",
+        "texto": "Art. 1º Esta Resolução dispõe sobre as características e especificações técnicas dos sistemas de sinalização, de iluminação e seus dispositivos, bem como sobre o uso de lanternas especiais em veículos.\n\nArt. 2º Para efeitos desta Resolução, são adotados os seguintes conceitos e definições:\n\nI - dispositivo de iluminação: dispositivo veicular projetado para iluminar a via;\n\nII - dispositivo de sinalização: dispositivo projetado para emitir sinal luminoso para os outros usuários da via;\n\nIII - retrorrefletor: dispositivo de sinalização utilizado para indicar a presença de um veículo pela retrorreflexão da luz procedente de fonte luminosa não originada no próprio veículo;\n\nIV - farol: dispositivo de iluminação utilizado para iluminar a via à frente do veículo;\n\nV - lanterna de posição traseira: dispositivo de sinalização utilizado para indicar a presença do veículo, quando visto pela traseira;\n\nVI - lanterna de freio: dispositivo de sinalização utilizado para indicar a quem estiver transitando atrás do veículo que o mesmo está sendo freado ou está parado;\n\nVII - lanternas indicadoras de direção: dispositivos de sinalização utilizados para indicar aos outros usuários da via que o condutor tem a intenção de mudar a direção do veículo para a direita ou para a esquerda;\n\nVIII - lanterna de iluminação de placa de identificação do veículo: dispositivo de iluminação utilizado para iluminar a placa de identificação do veículo;\n\nX - farol de neblina: dispositivo de iluminação utilizado para melhorar a iluminação e visibilidade da via para o condutor em caso de neblina, nevoeiro, fumaça, chuva forte ou nuvem de poeira;\n\nXI - lanterna de neblina traseira: dispositivo de sinalização utilizado para melhorar a visibilidade do veículo para os demais condutores, quando visto pela traseira, em caso de neblina, nevoeiro, fumaça, chuva forte ou nuvem de poeira;\n\nXII - lanterna de posição dianteira: dispositivo de sinalização utilizado para indicar a presença do veículo, quando visto pela dianteira;\n\nXIII - lanterna de advertência (pisca-alerta): operação simultânea de todas as lanternas indicadoras de direção para mostrar que o veículo encontra-se imobilizado ou, temporariamente está em situação de emergência ou representa perigo especial aos demais usuários da via;\n\nXIV - farol de rodagem diurna: facho de luz voltado para a frente do veículo, utilizado para torná-lo mais facilmente visível, quando em rodagem diurna;\n\nXV - lanternas especiais de emergência: dispositivos luminosos, removíveis ou não, compostos por luzes rotativas ou intermitentes de cor vermelha, azul, ou combinação de ambas, utilizados por veículos de emergência;\n\nXVI - lanternas especiais para prestação de serviços: dispositivos luminosos não removíveis, compostos por luzes rotativas ou intermitentes de cor amarelo-âmbar, utilizados em veículos prestadores de serviços de utilidade pública; e\n\nXVII - luzes estroboscópicas: dispositivos de sinalização complementares às lanternas especiais de emergência e prestação de serviços, compostos por fontes luminosas que emitem pulsos em intervalos regulares, na forma de flashes de alta intensidade, destinados a melhorar a visibilidade dos respectivos veículos em situações em que isso seja necessário.\n\nArt. 3º Os dispositivos componentes dos sistemas de sinalização, iluminação e seus dispositivos aplicáveis a automóveis, camionetas, utilitários, caminhonetes, caminhões, caminhões tratores, ônibus, micro-ônibus, reboques e semirreboques devem atender aos seguintes anexos desta Resolução, quando pertinente: I - Anexo I - Instalação de dispositivos de iluminação e sinalização luminosa; II - Anexo II - Faróis principais emitindo fachos assimétricos; III - Anexo III - Faróis de neblina dianteiros; IV - Anexo IV - Lanternas de marcha-a-ré; V - Anexo V - Lanternas indicadoras de direção; VI - Anexo VI - Lanternas de posição dianteiras e traseiras, lanternas de freio e lanternas delimitadoras traseiras; VII - Anexo VII - Lanterna de iluminação da placa traseira; VIII - Anexo VIII - Lanternas de neblina traseiras; IX - Anexo IX - Lanternas de estacionamento; X - Anexo X - Faróis principais equipados com fonte de luz de descarga de gás; XI - Anexo XI - Fonte de luz para uso em farol de descarga de gás; XII - Anexo XII - Retrorrefletores; XIII - Anexo XIII - Lanterna de posição lateral; XIV - Anexo XIV - Farol de rodagem diurna; XV - Anexo XV - Lanternas de sinalização para veículos transporte escolar; e XVI - Anexo XVI - Especificação de lanternas especiais de emergência de luz azul.\n\nArt. 4º Os dispositivos componentes dos sistemas de sinalização, iluminação e seus dispositivos aplicáveis a motocicletas, motonetas, ciclomotores, triciclos e quadriciclos devem atender aos seguintes anexos desta Resolução: I - Anexo XVII - Instalação dos dispositivos de iluminação e de sinalização luminosa; II - Anexo XVIII - Requisitos do farol com facho de luz assimétrico; III - Anexo XIX - Requisitos do farol com facho de luz simétrico; IV - Anexo XX - Requisitos do retrorrefletor; e V - Anexo XXI - Requisitos da lanterna de posição traseira, da lanterna de freio, das lanternas indicadoras de direção e da lanterna de iluminação da placa de identificação do veículo.\n\nArt. 16. As disposições dos Anexos I ao XVI aplicam-se aos veículos produzidos ou importados a partir de 1º de janeiro de 2021.\n\nParágrafo único. A obrigatoriedade dos itens 4.2.6.1 e 4.2.6.2, das categorias 5 ou 6 do item 4.5, do item 4.19 e do item 4.21 do Anexo I desta Resolução, relativos à orientação vertical do farol de luz baixa, dispositivo de regulagem dos faróis baixos, indicador de direção lateral, farol de rodagem diurna e dispositivo de sinalização de frenagem de emergência, aplica-se a partir de 1º de janeiro de 2024 a todos os veículos, nacionais ou importados, cujos projetos tenham recebido o código de marca/modelo/versão junto ao órgão máximo executivo de trânsito da União antes de 1º de janeiro de 2021, facultada sua antecipação total ou parcial.\n\nArt. 17. As disposições dos Anexos XVII ao XXI aplicam-se aos veículos produzidos ou importados a partir de 1º de janeiro de 2019, nacionais ou importados, cujos projetos tenham recebido o código de marca/modelo/versão junto ao órgão máximo executivo de trânsito da União a partir de 1º de janeiro de 2019.\n\nArt. 18. Os Anexos desta Resolução serão disponibilizados no sítio eletrônico do órgão máximo executivo de trânsito da União.\n\nArt. 19. Ficam revogadas, em 1º de janeiro de 2024, as Resoluções CONTRAN: I - nº 227, de 9 de fevereiro de 2007; II - nº 294, de 17 de outubro de 2008; III - nº 383, de 2 de junho de 2011; e IV - nº 436, de 20 de fevereiro de 2013.\n\nArt. 20. Ficam revogadas as Resoluções CONTRAN: I - nº 268, de 15 de fevereiro de 2008; II - nº 614, de 06 de setembro de 2016; III - nº 667, de 18 de maio de 2017; IV - nº 681, de 25 de julho de 2017; V - nº 761, de 20 de dezembro de 2018; e VI - nº 799, de 22 de outubro de 2020.\n\nArt. 21. Esta Resolução entra em vigor em 1º de julho de 2022."
+      },
+      "explicacao": "**Situação do edital:** as **Resoluções 227/2007 e 268/2008** (e a **667/2017**), do edital, foram **revogadas** pela **Resolução CONTRAN 970/2022**, **em vigor desde 1º de julho de 2022**. A **227/2007 e outras (294/2008, 383/2011 e 436/2013) foram revogadas só a partir de 1º de janeiro de 2024** (art. 19); a **268/2008, 614/2016, 667/2017, 681/2017, 761/2018 e 799/2020** foram revogadas **de imediato** (art. 20).\n\n**Tema:** **características e especificações técnicas dos sistemas de sinalização e iluminação** dos veículos e **uso de lanternas especiais**. O **uso** de faróis e luzes em circulação está no **CTB** (**art. 40**, **Aula 2**), e os **equipamentos obrigatórios**, na **Resolução 993/2023** (**Aula 22**).\n\n**Conceitos (art. 2º), para saber diferenciar:**\n\n**ILUMINAÇÃO** = **ilumina a via** (**farol**, **farol de neblina**, lanterna de iluminação da placa). **SINALIZAÇÃO** = **emite sinal para os outros usuários** (lanternas de posição, de freio, indicadoras de direção, **pisca-alerta**, **retrorrefletor**, lanterna de neblina traseira).\n\n**Retrorrefletor:** indica a presença do veículo **pela retrorreflexão de luz que NÃO vem do próprio veículo**. **Lanterna de posição traseira:** indica a presença **visto pela traseira**; **dianteira:** visto pela dianteira. **Lanterna de freio:** avisa quem vem atrás que o veículo **está sendo freado OU está parado**.\n\n**Farol de neblina** (dianteiro): melhora a iluminação e visibilidade **para o condutor** na **neblina, nevoeiro, fumaça, chuva forte ou nuvem de poeira**. **Lanterna de neblina traseira:** melhora a visibilidade **do veículo para os demais condutores**, nas mesmas situações.\n\n**Lanterna de advertência (pisca-alerta):** **operação simultânea de todas as lanternas indicadoras de direção**, para mostrar que o veículo está **imobilizado**, **temporariamente em situação de emergência** ou **representa perigo especial**. **Farol de rodagem diurna:** facho voltado para a frente para tornar o veículo **mais visível de dia**.\n\n**Lanternas especiais:** **de EMERGÊNCIA** = luzes rotativas ou intermitentes **VERMELHAS, AZUIS ou combinação**, **removíveis ou não**; **de PRESTAÇÃO DE SERVIÇOS** = **AMARELO-ÂMBAR**, **NÃO removíveis**, de veículos **prestadores de serviço de utilidade pública**; **luzes estroboscópicas** = **flashes de alta intensidade**, **complementares** às duas anteriores.\n\n**Anexos (arts. 3º e 4º):** **Anexos I a XVI** para **automóveis, camionetas, utilitários, caminhonetes, caminhões, caminhões-tratores, ônibus, micro-ônibus, reboques e semirreboques** (por exemplo: **I** instalação; **II** faróis; **III** faróis de neblina; **IV** ré; **V** indicadoras de direção; **VI** posição, freio e delimitadoras; **VII** placa; **VIII** neblina traseira; **IX** estacionamento; **XII** retrorrefletores; **XIII** posição lateral; **XIV** rodagem diurna; **XV** **transporte escolar**; **XVI** **lanternas especiais de emergência de luz AZUL**). **Anexos XVII a XXI** para **motocicletas, motonetas, ciclomotores, triciclos e quadriciclos**.\n\n**A partir de quando (arts. 16 e 17):** **Anexos I a XVI** valem para veículos **produzidos ou importados a partir de 1º/1/2021**; alguns itens (**farol baixo, regulagem, indicador lateral, rodagem diurna e frenagem de emergência**) valem **a todos os veículos a partir de 1º/1/2024**, se o projeto foi codificado antes de 2021. **Anexos XVII a XXI:** veículos **a partir de 1º/1/2019** (projetos codificados a partir dessa data).",
+      "resumo": [
+        "A Res. 970/2022 revogou a 268/2008, 667/2017 e outras de imediato, e a 227/2007, 294/2008, 383/2011 e 436/2013 a partir de 1º/1/2024; vigora desde 1º/7/2022.",
+        "Dispositivo de iluminação ilumina a via; dispositivo de sinalização emite sinal luminoso para os outros usuários.",
+        "Retrorrefletor indica a presença do veículo pela retrorreflexão de luz que não vem do próprio veículo; lanterna de freio indica que o veículo está sendo freado ou está parado.",
+        "Farol de neblina melhora a visibilidade da via para o condutor; lanterna de neblina traseira melhora a visibilidade do veículo para os outros.",
+        "Pisca-alerta: operação simultânea de todas as lanternas indicadoras de direção.",
+        "Lanterna especial de emergência: vermelha, azul ou ambas; de prestação de serviços: amarelo-âmbar, não removível; estroboscópicas: complementares.",
+        "Anexos I a XVI (veículos de quatro rodas ou mais, de 1º/1/2021) e Anexos XVII a XXI (motocicletas e assemelhados, de 1º/1/2019).",
+        "Anexo XV: lanternas de sinalização do transporte escolar; Anexo XVI: lanternas especiais de emergência de luz azul."
+      ],
+      "macete": "ILUMINA a via = farol, neblina dianteiro, placa. SINALIZA = posição, freio, direção, pisca, retrorrefletor, neblina TRASEIRA. Especial: EMERGÊNCIA = vermelha/azul; SERVIÇO = AMARELO-ÂMBAR (não removível). Anexos: I–XVI (carros etc.) e XVII–XXI (motos).",
+      "pegadinhas": [
+        "Dizer que a lanterna de neblina traseira melhora a visão da via para o condutor (é a de neblina dianteira, o farol; a traseira melhora a visibilidade do veículo para os outros).",
+        "Dizer que o retrorrefletor emite luz própria (reflete luz que não vem do próprio veículo).",
+        "Dizer que a lanterna de freio só indica frenagem (indica que está sendo freado ou está parado).",
+        "Dizer que a lanterna de prestação de serviços é removível e de cor azul (é não removível, amarelo-âmbar).",
+        "Dizer que as Res. 227/2007 e 268/2008 continuam em vigor (revogadas pela 970/2022).",
+        "Dizer que os Anexos XVII a XXI valem para caminhões (são das motocicletas, motonetas, ciclomotores, triciclos e quadriciclos)."
+      ],
+      "questoes": [
+        {
+          "id": "a30-q01",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "A Resolução CONTRAN nº 970/2022 dispõe sobre as características e especificações técnicas dos sistemas de sinalização, de iluminação e seus dispositivos, bem como sobre o uso de lanternas especiais em veículos.",
+          "gabarito": "C",
+          "comentario": "Certo. A Resolução CONTRAN nº 970/2022 dispõe sobre as características e especificações técnicas dos sistemas de sinalização e iluminação e seus dispositivos, e sobre o uso de lanternas especiais em veículos (art. 1º).",
+          "dispositivo": "Res. CONTRAN 970/2022, art. 1º"
+        },
+        {
+          "id": "a30-q02",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Dispositivo de iluminação é o dispositivo veicular projetado para iluminar a via, e dispositivo de sinalização é o projetado para emitir sinal luminoso para os outros usuários da via.",
+          "gabarito": "C",
+          "comentario": "Certo. Dispositivo de iluminação é o dispositivo veicular projetado para iluminar a via (ex.: o farol), e dispositivo de sinalização é o projetado para emitir sinal luminoso para os outros usuários da via (ex.: a lanterna de freio) (art. 2º, I e II).",
+          "dispositivo": "Res. CONTRAN 970/2022, art. 2º, I e II"
+        },
+        {
+          "id": "a30-q03",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O retrorrefletor indica a presença de um veículo pela retrorreflexão da luz procedente de fonte luminosa não originada no próprio veículo.",
+          "gabarito": "C",
+          "comentario": "Certo. O retrorrefletor é o dispositivo de sinalização que indica a presença do veículo pela retrorreflexão da luz que vem de fonte luminosa não originada no próprio veículo (art. 2º, III). Ele não produz luz: devolve a luz de outros veículos.",
+          "dispositivo": "Res. CONTRAN 970/2022, art. 2º, III"
+        },
+        {
+          "id": "a30-q04",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "A lanterna de freio indica a quem transita atrás do veículo que ele está sendo freado ou está parado.",
+          "gabarito": "C",
+          "comentario": "Certo. A lanterna de freio é o dispositivo de sinalização que indica a quem transita atrás do veículo que ele está sendo freado ou está parado (art. 2º, VI).",
+          "dispositivo": "Res. CONTRAN 970/2022, art. 2º, VI"
+        },
+        {
+          "id": "a30-q05",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "A lanterna de neblina traseira é o dispositivo de iluminação utilizado para melhorar a iluminação da via para o condutor em caso de neblina.",
+          "gabarito": "E",
+          "comentario": "Essa é a função do farol de neblina dianteiro. A lanterna de neblina traseira é dispositivo de sinalização, que melhora a visibilidade do veículo para os demais condutores.",
+          "dispositivo": "Res. CONTRAN 970/2022, art. 2º, X e XI"
+        },
+        {
+          "id": "a30-q06",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "A lanterna de advertência (pisca-alerta) consiste na operação simultânea de todas as lanternas indicadoras de direção, para mostrar que o veículo está imobilizado ou em situação de emergência ou representa perigo especial aos demais usuários da via.",
+          "gabarito": "C",
+          "comentario": "Certo. A lanterna de advertência (pisca-alerta) é a operação simultânea de todas as lanternas indicadoras de direção, para mostrar que o veículo está imobilizado, temporariamente em situação de emergência ou representa perigo especial aos demais usuários da via (art. 2º, XIII).",
+          "dispositivo": "Res. CONTRAN 970/2022, art. 2º, XIII"
+        },
+        {
+          "id": "a30-q07",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O farol de rodagem diurna é o facho de luz voltado para a frente do veículo, utilizado para torná-lo mais facilmente visível quando em rodagem diurna.",
+          "gabarito": "C",
+          "comentario": "Certo. O farol de rodagem diurna é o facho de luz voltado para a frente do veículo, usado para torná-lo mais facilmente visível em rodagem diurna (art. 2º, XIV). É a luz de rodagem diurna (DRL).",
+          "dispositivo": "Res. CONTRAN 970/2022, art. 2º, XIV"
+        },
+        {
+          "id": "a30-q08",
+          "tipo": "me",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "As lanternas especiais para prestação de serviços são dispositivos luminosos:",
+          "opcoes": [
+            "removíveis, de cor azul.",
+            "removíveis, de cor vermelha.",
+            "não removíveis, de cor amarelo-âmbar.",
+            "não removíveis, de cor branca.",
+            "removíveis, de qualquer cor."
+          ],
+          "gabarito": "C",
+          "comentario": "Art. 2º, XVI: não removíveis, de luzes rotativas ou intermitentes de cor amarelo-âmbar, usados por veículos prestadores de serviços de utilidade pública.",
+          "dispositivo": "Res. CONTRAN 970/2022, art. 2º, XVI"
+        },
+        {
+          "id": "a30-q09",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "As lanternas especiais de emergência são compostas por luzes rotativas ou intermitentes de cor vermelha, azul ou combinação de ambas, removíveis ou não.",
+          "gabarito": "C",
+          "comentario": "Certo. As lanternas especiais de emergência são dispositivos luminosos, removíveis ou não, com luzes rotativas ou intermitentes de cor vermelha, azul ou combinação de ambas, usados por veículos de emergência (art. 2º, XV). As de prestação de serviços são de cor amarelo-âmbar e não removíveis (inciso XVI).",
+          "dispositivo": "Res. CONTRAN 970/2022, art. 2º, XV"
+        },
+        {
+          "id": "a30-q10",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "As luzes estroboscópicas são dispositivos complementares às lanternas especiais de emergência e de prestação de serviços, que emitem flashes de alta intensidade.",
+          "gabarito": "C",
+          "comentario": "Certo. As luzes estroboscópicas são dispositivos de sinalização complementares às lanternas especiais de emergência e de prestação de serviços, que emitem pulsos em intervalos regulares, na forma de flashes de alta intensidade, para melhorar a visibilidade dos veículos (art. 2º, XVII).",
+          "dispositivo": "Res. CONTRAN 970/2022, art. 2º, XVII"
+        },
+        {
+          "id": "a30-q11",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Os Anexos I a XVI da resolução aplicam-se a automóveis, caminhões, ônibus, reboques e semirreboques, entre outros; os Anexos XVII a XXI aplicam-se às motocicletas, motonetas, ciclomotores, triciclos e quadriciclos.",
+          "gabarito": "C",
+          "comentario": "Certo. Os Anexos I a XVI aplicam-se a automóveis, camionetas, utilitários, caminhonetes, caminhões, caminhões-tratores, ônibus, micro-ônibus, reboques e semirreboques (art. 3º), e os Anexos XVII a XXI, às motocicletas, motonetas, ciclomotores, triciclos e quadriciclos (art. 4º). A divisão é entre veículos de quatro rodas ou mais e os de duas ou três rodas.",
+          "dispositivo": "Res. CONTRAN 970/2022, arts. 3º e 4º"
+        },
+        {
+          "id": "a30-q12",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O Anexo XVI trata das lanternas de sinalização para veículos de transporte escolar.",
+          "gabarito": "E",
+          "comentario": "O Anexo XV trata do transporte escolar; o XVI especifica as lanternas especiais de emergência de luz azul.",
+          "dispositivo": "Res. CONTRAN 970/2022, art. 3º, XV e XVI"
+        },
+        {
+          "id": "a30-q13",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "As Resoluções CONTRAN nº 268/2008 e nº 667/2017 foram revogadas pela Resolução nº 970/2022.",
+          "gabarito": "C",
+          "comentario": "Certo. As Resoluções CONTRAN nº 268/2008 e nº 667/2017 foram revogadas pela Resolução nº 970/2022 (art. 20).",
+          "dispositivo": "Res. CONTRAN 970/2022, art. 20"
+        },
+        {
+          "id": "a30-q14",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "A Resolução CONTRAN nº 227/2007 continua em vigor, pois a Resolução nº 970/2022 apenas a complementa.",
+          "gabarito": "E",
+          "comentario": "Foi revogada pela 970/2022 (art. 19), a partir de 1º de janeiro de 2024.",
+          "dispositivo": "Res. CONTRAN 970/2022, art. 19"
+        },
+        {
+          "id": "a30-q15",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O retrorrefletor é um dispositivo de iluminação que emite luz própria para indicar a presença do veículo à noite.",
+          "gabarito": "E",
+          "comentario": "É dispositivo de sinalização que indica a presença do veículo pela retrorreflexão de luz que não vem do próprio veículo.",
+          "dispositivo": "Res. CONTRAN 970/2022, art. 2º, III"
+        },
+        {
+          "id": "a30-q16",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "A lanterna de freio indica apenas que o veículo está sendo freado, não alcançando os veículos parados.",
+          "gabarito": "E",
+          "comentario": "Indica a quem está atrás que o veículo está sendo freado ou está parado.",
+          "dispositivo": "Res. CONTRAN 970/2022, art. 2º, VI",
+          "soSimulado": true
+        },
+        {
+          "id": "a30-q17",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Os Anexos XVII a XXI da resolução aplicam-se a caminhões e ônibus.",
+          "gabarito": "E",
+          "comentario": "Aplicam-se a motocicletas, motonetas, ciclomotores, triciclos e quadriciclos. Para caminhões e ônibus valem os Anexos I a XVI.",
+          "dispositivo": "Res. CONTRAN 970/2022, arts. 3º e 4º",
+          "soSimulado": true
+        }
+      ]
+    },
+    {
+      "id": "a30-b2",
+      "titulo": "Lanternas especiais: veículos de emergência (azul e vermelha) e de utilidade pública (amarelo-âmbar) (arts. 5º a 7º)",
+      "incidencia": "alta",
+      "lei": {
+        "artigo": "Res. CONTRAN 970/2022, arts. 5º a 7º, e Res. CONTRAN 1.024/2026",
+        "texto": "Art. 5º As lanternas especiais de emergência que emitem luz de cor azul, conforme Anexo XVI, cor vermelha ou combinação de ambas, poderão ser utilizadas exclusivamente em veículos destinados a socorro de incêndio e salvamento, de salvamento difuso, de polícia, de fiscalização e operação de trânsito e em ambulâncias.\n\n§ 1º O acionamento das lanternas especiais deverá ocorrer somente em circunstâncias que permitam o uso das prerrogativas de prioridade de trânsito e de livre circulação, estacionamento e parada, quando efetivamente esteja sendo prestado serviço de urgência, de policiamento ostensivo ou de preservação da ordem pública, observadas as disposições previstas no inciso VII do art. 29 do CTB.\n\n§ 2º Quando do uso da prerrogativa de livre circulação e de parada, os dispositivos sonoros devem ser acionados de forma conjunta com as lanternas especiais.\n\n§ 3º A prerrogativa de livre estacionamento será aplicada somente quando os veículos estiverem identificados por dispositivos regulamentares de iluminação rotativa ou intermitente.\n\n§ 4º Entende-se por prestação de serviço de urgência os deslocamentos realizados pelos veículos de emergência, em circunstâncias que necessitem de brevidade para o atendimento, sem a qual haverá risco concreto à vida de terceiros ou grande prejuízo à incolumidade pública.\n\n§ 5º A lanterna especial de emergência deve ser instalada de forma que seja possível visualizá-la por qualquer ângulo de aproximação do veículo, em qualquer condição, sem obstrução de qualquer natureza, podendo ser complementada com outras lanternas, luzes estroboscópicas ou combinação delas nas cores azul, vermelha ou branca, de modo a garantir sua visibilidade.\n\nArt. 6º Os veículos prestadores de serviços de utilidade pública, referidos no inciso VIII do art. 29 do CTB, identificam-se pela instalação de lanterna especial para prestação de serviços, não removível, composta por luzes rotativas ou intermitentes de cor amarelo-âmbar.\n\n§ 1º Para os efeitos deste artigo, são considerados veículos prestadores de serviço de utilidade pública:\n\nI - os destinados à manutenção e reparo de redes de energia elétrica, de água e esgotos, de gás combustível canalizado e de comunicações;\n\nII - os destinados à conservação, manutenção e sinalização viária, quando a serviço da Administração Pública;\n\nIII - os guindastes, guinchos ou plataformas de socorro veicular, destinados a remoção de veículos com pane mecânica, elétrica, acidentados ou recolhidos por órgãos de trânsito;\n\nIV - os veículos especiais destinados ao transporte de valores;\n\nV - os veículos destinados ao serviço de escolta de cargas superdimensionadas, quando devidamente caracterizados e autorizados para tal finalidade;\n\nVI - os veículos especiais destinados ao recolhimento de lixo a serviço da Administração Pública;\n\nVII - os veículos destinados à manutenção e restabelecimento dos sistemas das linhas e estações metroferroviárias; e\n\nVIII - os veículos utilizados na operação e manutenção da Rede Hidrometeorológica Nacional. (inciso VIII incluído pela Resolução CONTRAN nº 1.024/2026)\n\n§ 2º A instalação da lanterna especial de cor amarelo-âmbar referida no caput dependerá de prévia autorização do órgão executivo de trânsito do Estado ou do Distrito Federal onde o veículo estiver registrado, nos termos do art. 98 do CTB e da regulamentação do CONTRAN que dispuser sobre modificações em veículos.\n\n§ 3º A lanterna especial de cor amarelo-âmbar deve ser instalada de forma que seja possível visualizá-la por qualquer ângulo de aproximação do veículo, em qualquer condição, sem obstrução de qualquer natureza, podendo ser complementada com outras lanternas, luzes estroboscópicas ou combinações delas de mesma cor, de modo a garantir sua visibilidade.\n\nArt. 7º Os veículos de que trata o art. 6º gozarão de livre parada e estacionamento, independentemente de proibições ou restrições estabelecidas na legislação de trânsito ou por meio de sinalização regulamentar, quando se encontrarem:\n\nI - em efetiva operação no local de prestação dos serviços a que se destinarem; e\n\nII - devidamente identificados pelo acionamento das lanternas especiais de cor amarelo-âmbar e por dispositivos de sinalização auxiliar instalados sobre a via, quando estes forem necessários, assegurando a perfeita visibilidade do veículo prestador de serviço de utilidade pública, da equipe em serviço e dos limites da área de isolamento para o tráfego pelos demais usuários.\n\nParágrafo único. Fica proibido o acionamento ou energização do dispositivo luminoso durante o deslocamento do veículo, exceto nos casos previstos nos incisos III, V e VI do § 1º do art. 6º."
+      },
+      "explicacao": "**Quem pode usar lanterna especial de EMERGÊNCIA (art. 5º):** **EXCLUSIVAMENTE** os veículos de **socorro de incêndio e salvamento**, **salvamento difuso**, **polícia**, **fiscalização e operação de trânsito** e **ambulâncias**. **Cores:** **azul** (Anexo XVI), **vermelha** ou **combinação**.\n\n**Quando acionar (§ 1º):** **só** quando houver **efetivo serviço de urgência, policiamento ostensivo ou preservação da ordem pública**, ou seja, quando se pode usar **a prioridade de trânsito e a livre circulação, estacionamento e parada**, nos termos do **art. 29, VII, do CTB** (**Aula 2**).\n\n**Som junto com a luz (§ 2º):** **para a livre circulação e parada, o dispositivo SONORO é acionado JUNTO com as lanternas especiais.** **Livre estacionamento (§ 3º):** só se o veículo estiver **identificado por iluminação rotativa ou intermitente** (**o alarme sonoro não é exigido para o estacionamento**).\n\n**Serviço de urgência (§ 4º):** deslocamentos que **precisam de brevidade**, sem a qual haveria **risco concreto à vida de terceiros** ou **grande prejuízo à incolumidade pública**.\n\n**Instalação (§ 5º):** **visível de qualquer ângulo de aproximação, sem obstrução**; pode ser **complementada** com **outras lanternas e luzes estroboscópicas** em **azul, vermelho ou BRANCO**.\n\n**VEÍCULOS DE UTILIDADE PÚBLICA (art. 6º):** identificam-se por **lanterna especial NÃO REMOVÍVEL AMARELO-ÂMBAR** (**art. 29, VIII, do CTB**). **Lista (§ 1º):** **I** redes de **energia, água e esgotos, gás canalizado e comunicações**; **II** **conservação, manutenção e sinalização viária**, a serviço da **Administração Pública**; **III** **guindastes, guinchos ou plataformas de socorro veicular**; **IV** **transporte de valores** (veículos especiais); **V** **escolta de cargas superdimensionadas**, caracterizados e autorizados; **VI** **recolhimento de lixo** a serviço da Administração Pública; **VII** **linhas e estações metroferroviárias**; **VIII** **Rede Hidrometeorológica Nacional** (**incluído pela Res. 1.024/2026**).\n\n**Autorização (§ 2º):** a lanterna amarelo-âmbar depende de **prévia autorização do órgão executivo de trânsito do ESTADO ou do DF onde o veículo está registrado** (**art. 98 do CTB**: modificações). **Instalação (§ 3º):** visível de qualquer ângulo, complementada por outras lanternas e estroboscópicas **da mesma cor**.\n\n**LIVRE PARADA E ESTACIONAMENTO (art. 7º):** os veículos de utilidade pública **gozam** disso, **independentemente de proibições ou da sinalização regulamentar**, **quando**: **(I)** **em efetiva operação no local do serviço**; e **(II)** **identificados pelo acionamento da lanterna amarelo-âmbar e por sinalização auxiliar sobre a via**, se necessária, garantindo a **visibilidade do veículo, da equipe e dos limites da área de isolamento**.\n\n**Parágrafo único:** **proibido acionar a luz durante o DESLOCAMENTO**, **exceto** **guindastes, guinchos e plataformas de socorro (III)**, **escolta de carga superdimensionada (V)** e **recolhimento de lixo (VI)**.",
+      "resumo": [
+        "Lanternas especiais de emergência (azul, vermelha ou combinação) só em veículos de socorro de incêndio e salvamento, salvamento difuso, polícia, fiscalização e operação de trânsito e ambulâncias.",
+        "Só se aciona em serviço de urgência, policiamento ostensivo ou preservação da ordem pública (art. 29, VII, do CTB).",
+        "Na livre circulação e parada, o alarme sonoro é acionado junto com as lanternas; o livre estacionamento exige iluminação rotativa ou intermitente.",
+        "Estroboscópicas e outras lanternas complementares podem ser azuis, vermelhas ou brancas.",
+        "Utilidade pública: lanterna amarelo-âmbar não removível, com autorização prévia do órgão executivo de trânsito do Estado ou do DF de registro.",
+        "Lista do § 1º: energia, água, gás e comunicações; conservação viária pública; guinchos; transporte de valores; escolta de carga superdimensionada; lixo público; metroferroviário; Rede Hidrometeorológica Nacional (Res. 1.024/2026).",
+        "Livre parada e estacionamento: em efetiva operação no local e identificados pela lanterna âmbar e sinalização auxiliar.",
+        "Proibido acionar a luz amarelo-âmbar em deslocamento, exceto guinchos e plataformas de socorro, escolta de carga superdimensionada e coleta de lixo."
+      ],
+      "macete": "EMERGÊNCIA (azul/vermelha): bombeiro, salvamento, POLÍCIA, FISCALIZAÇÃO DE TRÂNSITO, AMBULÂNCIA. UTILIDADE PÚBLICA: ÂMBAR, NÃO removível, autorização do DETRAN. Livre parada/estacionamento: em OPERAÇÃO + identificado. Andando com luz: só GUINCHO, ESCOLTA e LIXO.",
+      "pegadinhas": [
+        "Dizer que a lanterna azul pode ser usada por qualquer veículo oficial (só os previstos no art. 5º).",
+        "Dizer que os veículos de emergência podem acionar as lanternas sempre, mesmo sem atendimento (apenas em serviço de urgência, policiamento ostensivo ou preservação da ordem).",
+        "Dizer que a lanterna âmbar é autorizada pela PRF ou pelo Município (é o órgão executivo de trânsito do Estado ou do DF de registro).",
+        "Dizer que os veículos de utilidade pública podem manter a luz âmbar ligada em qualquer deslocamento (proibido, exceto guinchos, escolta de carga superdimensionada e recolhimento de lixo).",
+        "Dizer que o livre estacionamento do veículo de emergência exige também o alarme sonoro (exige identificação por iluminação rotativa ou intermitente).",
+        "Dizer que a lanterna especial de utilidade pública é removível (é não removível)."
+      ],
+      "questoes": [
+        {
+          "id": "a30-p01",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "prova",
+            "texto": "PRF 2021 · Cebraspe",
+            "conferido": true
+          },
+          "enunciado": "Ainda com relação às resoluções do CONTRAN e suas alterações, julgue o item subsequente. Lanternas especiais de emergência que emitem luz de cor azul são de uso exclusivo de veículos que estejam devidamente identificados e destinados a socorro de incêndio e salvamento, a exemplo dos veículos de polícia, de fiscalização e de operações de trânsito e de ambulâncias, quando da efetiva prestação do serviço de urgência.",
+          "gabarito": "C",
+          "comentario": "As lanternas especiais de emergência (azul, vermelha ou as duas) são de uso exclusivo de veículos de socorro de incêndio e salvamento, de polícia, de fiscalização e operação de trânsito e de ambulâncias, e só podem ser acionadas na efetiva prestação de serviço de urgência. O item resume essa regra de exclusividade; a lista completa do art. 5º inclui também o salvamento difuso.",
+          "dispositivo": "Res. CONTRAN 970/2022, art. 5º"
+        },
+        {
+          "id": "a30-q18",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "As lanternas especiais de emergência de luz azul, vermelha ou combinação de ambas poderão ser utilizadas exclusivamente em veículos de socorro de incêndio e salvamento, salvamento difuso, polícia, fiscalização e operação de trânsito e em ambulâncias.",
+          "gabarito": "C",
+          "comentario": "Certo. As lanternas especiais de emergência de luz azul, vermelha ou combinação de ambas só podem ser usadas em veículos de socorro de incêndio e salvamento, de salvamento difuso, de polícia, de fiscalização e operação de trânsito e em ambulâncias (art. 5º). A palavra “exclusivamente” é importante.",
+          "dispositivo": "Res. CONTRAN 970/2022, art. 5º"
+        },
+        {
+          "id": "a30-q19",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O acionamento das lanternas especiais de emergência deve ocorrer somente quando efetivamente esteja sendo prestado serviço de urgência, de policiamento ostensivo ou de preservação da ordem pública.",
+          "gabarito": "C",
+          "comentario": "Certo. As lanternas especiais de emergência só podem ser acionadas quando efetivamente se presta serviço de urgência, de policiamento ostensivo ou de preservação da ordem pública, em circunstâncias que permitam usar as prerrogativas de prioridade de trânsito e de livre circulação, estacionamento e parada (art. 5º, § 1º).",
+          "dispositivo": "Res. CONTRAN 970/2022, art. 5º, § 1º"
+        },
+        {
+          "id": "a30-q20",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Os veículos oficiais em geral podem utilizar lanternas especiais azuis nos deslocamentos de rotina.",
+          "gabarito": "E",
+          "comentario": "Só os veículos listados no art. 5º, e apenas em serviço de urgência, policiamento ostensivo ou preservação da ordem pública.",
+          "dispositivo": "Res. CONTRAN 970/2022, art. 5º"
+        },
+        {
+          "id": "a30-q21",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Quando do uso da prerrogativa de livre circulação e de parada, os dispositivos sonoros devem ser acionados de forma conjunta com as lanternas especiais.",
+          "gabarito": "C",
+          "comentario": "Certo. Quando usa a prerrogativa de livre circulação e de parada, o veículo de emergência deve acionar os dispositivos sonoros em conjunto com as lanternas especiais (art. 5º, § 2º). Por isso, a obrigação de dar passagem vale para veículos com sirene e luz acionadas juntas.",
+          "dispositivo": "Res. CONTRAN 970/2022, art. 5º, § 2º"
+        },
+        {
+          "id": "a30-q22",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "A prerrogativa de livre estacionamento só se aplica quando os veículos estiverem identificados por dispositivos regulamentares de iluminação rotativa ou intermitente.",
+          "gabarito": "C",
+          "comentario": "Certo. A prerrogativa de livre estacionamento só se aplica quando os veículos estiverem identificados por dispositivos regulamentares de iluminação rotativa ou intermitente (art. 5º, § 3º).",
+          "dispositivo": "Res. CONTRAN 970/2022, art. 5º, § 3º"
+        },
+        {
+          "id": "a30-q23",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Entende-se por prestação de serviço de urgência os deslocamentos dos veículos de emergência em circunstâncias que necessitem de brevidade, sem a qual haverá risco concreto à vida de terceiros ou grande prejuízo à incolumidade pública.",
+          "gabarito": "C",
+          "comentario": "Certo. Serviço de urgência são os deslocamentos dos veículos de emergência em circunstâncias que exijam brevidade, sem a qual haverá risco concreto à vida de terceiros ou grande prejuízo à incolumidade pública (art. 5º, § 4º).",
+          "dispositivo": "Res. CONTRAN 970/2022, art. 5º, § 4º"
+        },
+        {
+          "id": "a30-q24",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "A lanterna especial de emergência pode ser complementada com outras lanternas ou luzes estroboscópicas nas cores azul, vermelha ou branca.",
+          "gabarito": "C",
+          "comentario": "Certo. A lanterna especial de emergência deve ser instalada de forma que seja visível por qualquer ângulo de aproximação, sem obstrução, e pode ser complementada com outras lanternas, luzes estroboscópicas ou combinação delas nas cores azul, vermelha ou branca (art. 5º, § 5º).",
+          "dispositivo": "Res. CONTRAN 970/2022, art. 5º, § 5º"
+        },
+        {
+          "id": "a30-q25",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Os veículos prestadores de serviços de utilidade pública identificam-se pela instalação de lanterna especial não removível de cor amarelo-âmbar.",
+          "gabarito": "C",
+          "comentario": "Certo. Os veículos prestadores de serviços de utilidade pública, de que trata o art. 29, VIII, do CTB, identificam-se pela instalação de lanterna especial para prestação de serviços, não removível, de luzes rotativas ou intermitentes de cor amarelo-âmbar (art. 6º).",
+          "dispositivo": "Res. CONTRAN 970/2022, art. 6º"
+        },
+        {
+          "id": "a30-q26",
+          "tipo": "me",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Entre os veículos abaixo, NÃO é considerado prestador de serviço de utilidade pública para os efeitos do art. 6º:",
+          "opcoes": [
+            "os destinados à manutenção e reparo de redes de energia elétrica.",
+            "os guindastes, guinchos ou plataformas de socorro veicular.",
+            "os veículos especiais destinados ao transporte de valores.",
+            "os veículos de empresas de entrega de encomendas e de aplicativos.",
+            "os veículos especiais de recolhimento de lixo a serviço da Administração Pública."
+          ],
+          "gabarito": "D",
+          "comentario": "Entregas e aplicativos não constam do rol do § 1º do art. 6º.",
+          "dispositivo": "Res. CONTRAN 970/2022, art. 6º, § 1º"
+        },
+        {
+          "id": "a30-q27",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Os veículos utilizados na operação e manutenção da Rede Hidrometeorológica Nacional foram incluídos entre os veículos prestadores de serviço de utilidade pública pela Resolução CONTRAN nº 1.024/2026.",
+          "gabarito": "C",
+          "comentario": "Certo. Os veículos utilizados na operação e manutenção da Rede Hidrometeorológica Nacional foram incluídos entre os de utilidade pública pela Resolução CONTRAN nº 1.024/2026, que acrescentou o inciso VIII ao § 1º do art. 6º. É uma alteração recente, que vale decorar como novidade.",
+          "dispositivo": "Res. 1.024/2026, art. 2º"
+        },
+        {
+          "id": "a30-q28",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "A instalação da lanterna especial amarelo-âmbar dependerá de prévia autorização do órgão executivo de trânsito do Estado ou do Distrito Federal onde o veículo estiver registrado.",
+          "gabarito": "C",
+          "comentario": "Certo. A instalação da lanterna especial amarelo-âmbar depende de prévia autorização do órgão executivo de trânsito do Estado ou do DF onde o veículo esteja registrado, nos termos do art. 98 do CTB e da regulamentação do CONTRAN sobre modificações de veículos (art. 6º, § 2º).",
+          "dispositivo": "Res. CONTRAN 970/2022, art. 6º, § 2º"
+        },
+        {
+          "id": "a30-q29",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "A lanterna amarelo-âmbar de utilidade pública é autorizada pela Polícia Rodoviária Federal, independentemente do local de registro do veículo.",
+          "gabarito": "E",
+          "comentario": "A autorização é do órgão executivo de trânsito do Estado ou do DF onde o veículo estiver registrado.",
+          "dispositivo": "Res. CONTRAN 970/2022, art. 6º, § 2º"
+        },
+        {
+          "id": "a30-q30",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Os veículos de utilidade pública gozam de livre parada e estacionamento, independentemente de proibições ou sinalização regulamentar, quando em efetiva operação no local do serviço e devidamente identificados pelas lanternas amarelo-âmbar e por sinalização auxiliar, quando necessária.",
+          "gabarito": "C",
+          "comentario": "Certo. Os veículos de utilidade pública têm livre parada e estacionamento, independentemente de proibições ou sinalização regulamentar, quando em efetiva operação no local do serviço e identificados pelas lanternas amarelo-âmbar e por sinalização auxiliar, quando necessária (art. 7º). Fora do efetivo serviço, o uso indevido da lanterna é infração do art. 169 (art. 15, I, b).",
+          "dispositivo": "Res. CONTRAN 970/2022, art. 7º"
+        },
+        {
+          "id": "a30-q31",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "É permitido o acionamento da lanterna amarelo-âmbar durante o deslocamento de qualquer veículo de utilidade pública.",
+          "gabarito": "E",
+          "comentario": "É proibido durante o deslocamento, exceto guindastes, guinchos e plataformas de socorro, escolta de cargas superdimensionadas e recolhimento de lixo.",
+          "dispositivo": "Res. CONTRAN 970/2022, art. 7º, p. único"
+        },
+        {
+          "id": "a30-q32",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Os veículos de recolhimento de lixo a serviço da Administração Pública podem acionar a lanterna amarelo-âmbar durante o deslocamento.",
+          "gabarito": "C",
+          "comentario": "Art. 7º, parágrafo único, ressalva do inciso VI do § 1º do art. 6º.",
+          "dispositivo": "Res. CONTRAN 970/2022, art. 7º, p. único",
+          "soSimulado": true
+        },
+        {
+          "id": "a30-q33",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Para o livre estacionamento do veículo de emergência, exige-se que o alarme sonoro esteja acionado junto com a luz.",
+          "gabarito": "E",
+          "comentario": "A prerrogativa de livre estacionamento exige identificação por dispositivos regulamentares de iluminação rotativa ou intermitente.",
+          "dispositivo": "Res. CONTRAN 970/2022, art. 5º, § 3º",
+          "soSimulado": true
+        },
+        {
+          "id": "a30-q34",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "A lanterna especial amarelo-âmbar pode ser removível, para uso eventual do veículo de utilidade pública.",
+          "gabarito": "E",
+          "comentario": "A lanterna especial para prestação de serviços é não removível.",
+          "dispositivo": "Res. CONTRAN 970/2022, arts. 2º, XVI, e 6º",
+          "soSimulado": true
+        },
+        {
+          "id": "a30-q35",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Os veículos de transporte de valores e de escolta de cargas superdimensionadas, quando devidamente caracterizados e autorizados, estão entre os considerados de utilidade pública.",
+          "gabarito": "C",
+          "comentario": "Certo. Entre os veículos prestadores de serviço de utilidade pública estão os veículos especiais de transporte de valores (inciso IV) e os de escolta de cargas superdimensionadas, quando devidamente caracterizados e autorizados (inciso V) (art. 6º, § 1º). Também estão os de manutenção de redes (energia, água, gás, comunicações), de conservação viária, os guinchos e os de coleta de lixo a serviço da Administração.",
+          "dispositivo": "Res. CONTRAN 970/2022, art. 6º, § 1º",
+          "soSimulado": true
+        },
+        {
+          "id": "a30-q36",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "A lanterna especial de emergência pode ser complementada apenas com luzes da mesma cor, sendo vedada a luz branca.",
+          "gabarito": "E",
+          "comentario": "Pode ser complementada com outras lanternas ou luzes estroboscópicas nas cores azul, vermelha ou branca.",
+          "dispositivo": "Res. CONTRAN 970/2022, art. 5º, § 5º",
+          "soSimulado": true
+        }
+      ]
+    },
+    {
+      "id": "a30-b3",
+      "titulo": "Vedações, lâmpadas, táxi, inovações e infrações de iluminação e sinalização (arts. 8º a 15)",
+      "incidencia": "alta",
+      "lei": {
+        "artigo": "Res. CONTRAN 970/2022, arts. 8º a 15",
+        "texto": "Art. 8º A identificação, localização e forma correta de utilização dos dispositivos de iluminação e sinalização deverão constar no manual do veículo ou do equipamento.\n\nArt. 9º Os veículos inacabados ou incompletos, quando em trânsito, devem ter instalados e em condições plenas de funcionamento os dispositivos de iluminação e sinalização estabelecidos em regulamentação do CONTRAN que disponha sobre o trânsito de veículos novos antes do registro e do licenciamento e sobre o trânsito de veículos usados incompletos.\n\nArt. 10. São vedados:\n\nI - o uso de luzes estroboscópicas, exceto para os veículos de emergência, nos termos do art. 5º, e para os veículos prestadores de serviço de utilidade pública, nos termos do art. 6º;\n\nII - a colocação de adesivos, pinturas, películas ou qualquer outro material que não seja original do fabricante nos dispositivos dos sistemas de iluminação ou sinalização de veículos;\n\nIII - a instalação de dispositivo ou equipamento adicional luminoso não elencado nesta Resolução, exceto no caso das inovações mencionadas no art. 13; e\n\nIV - a instalação e o funcionamento simultâneo de mais de oito faróis, independentemente de suas finalidades, excetuando-se da contagem os faróis de rodagem diurna, quando presentes.\n\nArt. 11. A substituição de lâmpadas originais dos sistemas de iluminação ou sinalização de veículos por outras de potência ou tecnologia diferentes, assim como a instalação de novos dispositivos, somente pode ocorrer se o uso dessas lâmpadas estiver previsto em manual ou literatura oficial do fabricante do veículo.\n\nArt. 12. A exigência e demais requisitos do dispositivo luminoso de identificação dos veículos tipo táxi serão regulamentados pelo poder concedente do serviço.\n\nParágrafo único. O dispositivo luminoso de que trata o caput terá dimensões máximas de 25 cm de comprimento por 10 cm de altura e não poderá ser na cor vermelha.\n\nArt. 13. Serão aceitas inovações tecnológicas, ainda que não contempladas nos requisitos estabelecidos nesta Resolução, desde que sua eficácia seja comprovada mediante certificação ou legislação internacional reconhecidas pelo órgão máximo executivo de trânsito da União.\n\nArt. 14. Alternativamente, para comprovação do desempenho dos sistemas obrigatórios de que trata esta Resolução, os resultados de ensaios devem cumprir com os Regulamentos Técnicos das Nações Unidas (ONU/UNECE), com as Normas Federais de Segurança dos Veículos Motorizados (FMVSS) dos Estados Unidos ou procedimentos similares de mesma eficácia, realizados no exterior, conforme aplicável.\n\nArt. 15. O descumprimento do disposto nesta Resolução implicará, conforme o caso, na aplicação ao infrator das penalidades e medidas administrativas previstas no CTB:\n\nI - art. 169: a) quando o veículo de emergência não estiver em efetivo serviço e o condutor acionar a lanterna especial de emergência ou dispositivo sonoro indevidamente, em desacordo com o art. 5º; b) quando o veículo prestador de serviço de utilidade pública não estiver em efetivo serviço e o condutor acionar a lanterna especial de prestação de serviço indevidamente, em desacordo com o art. 7º; ou c) quando o veículo for dotado de lanterna traseira de neblina e o condutor utilizá-la quando não houver neblina ou outras restrições de visibilidade que justifiquem o uso;\n\nII - art. 181: quando o veículo prestador de serviço de utilidade pública estiver em efetivo serviço no local da prestação, estacionado em local irregular, sem obedecer os requisitos previstos no art. 7º;\n\nIII - art. 189: quando qualquer veículo deixar de dar passagem a veículo de emergência devidamente identificado por dispositivo de alarme sonoro e lanterna especial de emergência acionados simultaneamente;\n\nIV - art. 190: quando qualquer veículo seguir outro que esteja em serviço de urgência, devidamente identificado por dispositivo de alarme sonoro e lanterna especial de emergência acionados simultaneamente;\n\nV - art. 222: quando o veículo de emergência não manter acionada a lanterna especial de emergência durante o respectivo atendimento;\n\nVI - art. 230, inciso XII: quando qualquer veículo que não seja de emergência ou de prestação de serviço de utilidade pública estiver equipado com lanternas especiais, luzes estroboscópicas ou dispositivos de alarme sonoro mencionados nesta Resolução;\n\nVII - art. 230, inciso XIII: a) quando o veículo estiver equipado com dispositivo de iluminação não previsto nesta Resolução, exceto se estiver totalmente desconectado do sistema elétrico, não sendo possível acioná-lo por qualquer meio; b) quando o veículo incluir ou substituir componente do sistema de sinalização ou iluminação original por outro que não seja previamente previsto pelo fabricante, sem autorização prévia, em desacordo com o art. 11; c) quando o veículo estiver equipado com dispositivo elencado nesta Resolução, porém emitindo cor diversa da regulamentada para aquele dispositivo; d) quando o veículo possuir adesivos, pinturas, películas ou qualquer outro material que não seja original do fabricante, nos dispositivos dos sistemas de iluminação ou sinalização; e) quando o veículo prestador de serviço de utilidade pública possuir lanterna especial de cor amarelo-âmbar sem autorização prévia, em desacordo com o art. 6º; ou f) quando o veículo possuir instalados e funcionando simultaneamente mais de oito faróis, independentemente de suas finalidades, excetuando-se da contagem os faróis de rodagem diurna, quando presentes.\n\nVIII - art. 230, inciso XXII: a) quando o veículo estiver com defeito no sistema de iluminação ou sinalização; ou b) quando o veículo estiver com lâmpadas queimadas.\n\nParágrafo único. Os tipos infracionais e as situações descritas neste artigo não afastam a possibilidade de aplicação de outras infrações, penalidades e medidas administrativas previstas no CTB."
+      },
+      "explicacao": "**Manual do veículo (art. 8º):** a **identificação, localização e forma correta de uso** dos dispositivos de iluminação e sinalização **constam do manual do veículo ou do equipamento**.\n\n**Veículos inacabados ou incompletos em trânsito (art. 9º):** devem ter os dispositivos **instalados e em plenas condições**, conforme a regulamentação do **trânsito de veículos novos antes do registro** e de **usados incompletos**.\n\n**SÃO VEDADOS (art. 10):**\n\n**I.** **luzes estroboscópicas**, **exceto** veículos de **emergência** (art. 5º) e de **utilidade pública** (art. 6º);\n\n**II.** **adesivos, pinturas, películas ou qualquer material que NÃO seja original do fabricante** nos dispositivos de iluminação ou sinalização;\n\n**III.** **dispositivo luminoso adicional não elencado** na resolução (exceto as **inovações do art. 13**);\n\n**IV.** **mais de OITO faróis instalados e funcionando ao mesmo tempo**, **independentemente da finalidade**; **os faróis de rodagem diurna NÃO entram na contagem**.\n\n**Lâmpadas (art. 11):** trocar a lâmpada original por outra de **potência ou tecnologia diferentes** (e instalar novos dispositivos) **só é possível se o uso estiver previsto em manual ou literatura oficial do fabricante**.\n\n**Táxi (art. 12):** exigência e requisitos do dispositivo luminoso de identificação são do **poder concedente**; **no máximo 25 cm × 10 cm** e **não pode ser vermelho**.\n\n**Inovações (art. 13):** aceitas **mesmo sem previsão**, se a **eficácia for comprovada por certificação ou legislação internacional reconhecidas pelo órgão máximo executivo de trânsito da União**. **Ensaios (art. 14):** podem seguir **regulamentos da ONU/UNECE**, **normas FMVSS dos EUA** ou procedimentos similares, realizados no exterior.\n\n**INFRAÇÕES (art. 15):**\n\n**Art. 169:** **emergência fora de serviço** acionando lanterna ou **sirene**; **veículo de utilidade pública fora de serviço** acionando a lanterna âmbar; **lanterna traseira de neblina usada SEM neblina** ou restrição de visibilidade.\n\n**Art. 181:** veículo de utilidade pública, em serviço no local, **estacionado irregularmente** sem cumprir o art. 7º.\n\n**Art. 189 (gravíssima):** **deixar de dar passagem** a veículo de emergência identificado por **alarme sonoro E lanterna especial acionados simultaneamente**. **Art. 190 (grave):** **seguir** veículo em serviço de urgência nessas condições.\n\n**Art. 222 (média):** veículo de emergência **que não mantém acionada a lanterna** durante o atendimento (**ainda que parado**).\n\n**Art. 230, XII:** veículo **que não é de emergência nem de utilidade pública** com **lanternas especiais, estroboscópicas ou alarme sonoro**.\n\n**Art. 230, XIII (sistema de iluminação e sinalização alterado):** dispositivo **não previsto** (salvo **totalmente desconectado**); **troca de componente sem previsão do fabricante**; **cor diversa** da regulamentada; **adesivo, pintura ou película** nos dispositivos; **lanterna âmbar sem autorização**; **mais de oito faróis** funcionando.\n\n**Art. 230, XXII:** **defeito no sistema de iluminação ou sinalização** ou **lâmpadas queimadas**.",
+      "resumo": [
+        "A identificação e o uso correto dos dispositivos devem constar do manual do veículo.",
+        "Vedados: estroboscópicas (exceto emergência e utilidade pública); material não original nos dispositivos; dispositivo luminoso adicional não elencado; mais de oito faróis funcionando ao mesmo tempo (rodagem diurna não conta).",
+        "Troca de lâmpada por potência ou tecnologia diferente só se prevista em manual ou literatura oficial do fabricante.",
+        "Dispositivo luminoso do táxi: regras do poder concedente; no máximo 25 × 10 cm e não pode ser vermelho.",
+        "Inovações tecnológicas aceitas com eficácia comprovada por certificação ou legislação internacional reconhecidas pelo órgão máximo executivo de trânsito da União.",
+        "Art. 169: uso indevido de lanterna especial ou sirene e lanterna de neblina traseira sem neblina; art. 189: não dar passagem; art. 190: seguir veículo em urgência; art. 222: não manter acionada a luz no atendimento.",
+        "Art. 230, XII (lanternas especiais sem ser de emergência ou utilidade pública), XIII (sistema alterado) e XXII (defeito ou lâmpadas queimadas)."
+      ],
+      "macete": "Máximo 8 FARÓIS (rodagem diurna NÃO conta). Estroboscópica: só emergência e utilidade pública. Lâmpada: só a que o fabricante previu. Táxi: ≤ 25×10 cm, NÃO vermelho. Art. 189 = não dar passagem (gravíssima); 190 = seguir (grave); 222 = não manter luz ligada (média); 230 XXII = lâmpada queimada.",
+      "pegadinhas": [
+        "Dizer que o limite é de oito faróis contando os de rodagem diurna (os faróis de rodagem diurna ficam de fora da contagem).",
+        "Dizer que adesivo ou película colorida nas lanternas é permitido desde que não reduza a luz (vedado qualquer material que não seja original do fabricante).",
+        "Dizer que a troca por lâmpada de LED é livre (só se prevista em manual ou literatura oficial do fabricante).",
+        "Dizer que a luz de neblina traseira pode ficar ligada o tempo todo (uso sem neblina é art. 169).",
+        "Trocar os artigos: 189 é não dar passagem; 190 é seguir veículo em urgência; 222 é não manter ligada a luz intermitente.",
+        "Dizer que lâmpada queimada é art. 230, XIII (é o inciso XXII; o XIII é sistema de iluminação ou sinalização alterado)."
+      ],
+      "questoes": [
+        {
+          "id": "a30-q37",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "A identificação, localização e forma correta de utilização dos dispositivos de iluminação e sinalização devem constar do manual do veículo ou do equipamento.",
+          "gabarito": "C",
+          "comentario": "Certo. A identificação, a localização e a forma correta de uso dos dispositivos de iluminação e sinalização devem constar no manual do veículo ou do equipamento (art. 8º).",
+          "dispositivo": "Res. CONTRAN 970/2022, art. 8º"
+        },
+        {
+          "id": "a30-q38",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "É vedado o uso de luzes estroboscópicas, exceto para os veículos de emergência e para os prestadores de serviço de utilidade pública.",
+          "gabarito": "C",
+          "comentario": "Certo. É vedado o uso de luzes estroboscópicas, exceto para os veículos de emergência (art. 5º) e para os prestadores de serviço de utilidade pública (art. 6º) (art. 10, I).",
+          "dispositivo": "Res. CONTRAN 970/2022, art. 10, I"
+        },
+        {
+          "id": "a30-q39",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "É vedada a colocação de adesivos, pinturas, películas ou qualquer outro material que não seja original do fabricante nos dispositivos dos sistemas de iluminação ou sinalização.",
+          "gabarito": "C",
+          "comentario": "Certo. É vedada a colocação de adesivos, pinturas, películas ou qualquer outro material que não seja original do fabricante nos dispositivos dos sistemas de iluminação ou sinalização dos veículos (art. 10, II). Isso inclui películas coloridas em lanternas.",
+          "dispositivo": "Res. CONTRAN 970/2022, art. 10, II"
+        },
+        {
+          "id": "a30-q40",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "É vedada a instalação de dispositivo ou equipamento adicional luminoso não elencado na resolução, exceto no caso das inovações tecnológicas do art. 13.",
+          "gabarito": "C",
+          "comentario": "Certo. É vedada a instalação de dispositivo ou equipamento adicional luminoso não relacionado na resolução, exceto no caso das inovações tecnológicas previstas no art. 13 (art. 10, III).",
+          "dispositivo": "Res. CONTRAN 970/2022, art. 10, III"
+        },
+        {
+          "id": "a30-q41",
+          "tipo": "me",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "É vedada a instalação e o funcionamento simultâneo de mais de:",
+          "opcoes": [
+            "dois faróis, em qualquer caso.",
+            "quatro faróis, incluindo os de rodagem diurna.",
+            "seis faróis, excetuando os de neblina.",
+            "oito faróis, independentemente de suas finalidades, excetuando-se da contagem os faróis de rodagem diurna.",
+            "dez faróis, incluindo os de rodagem diurna."
+          ],
+          "gabarito": "D",
+          "comentario": "Art. 10, IV: mais de oito faróis; os faróis de rodagem diurna ficam fora da contagem.",
+          "dispositivo": "Res. CONTRAN 970/2022, art. 10, IV"
+        },
+        {
+          "id": "a30-q42",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "A substituição de lâmpadas originais por outras de potência ou tecnologia diferentes somente pode ocorrer se o uso dessas lâmpadas estiver previsto em manual ou literatura oficial do fabricante do veículo.",
+          "gabarito": "C",
+          "comentario": "Certo. A substituição de lâmpadas originais por outras de potência ou tecnologia diferentes, bem como a instalação de novos dispositivos, só pode ocorrer se o uso dessas lâmpadas estiver previsto em manual ou literatura oficial do fabricante do veículo (art. 11).",
+          "dispositivo": "Res. CONTRAN 970/2022, art. 11"
+        },
+        {
+          "id": "a30-q43",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O proprietário pode substituir livremente as lâmpadas originais por outras de tecnologia diferente, desde que mais eficientes.",
+          "gabarito": "E",
+          "comentario": "Somente se o uso estiver previsto em manual ou literatura oficial do fabricante do veículo.",
+          "dispositivo": "Res. CONTRAN 970/2022, art. 11"
+        },
+        {
+          "id": "a30-q44",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O dispositivo luminoso de identificação dos veículos tipo táxi terá dimensões máximas de 50 cm de comprimento por 10 cm de altura e não poderá ser na cor vermelha.",
+          "gabarito": "E",
+          "comentario": "Errado. O item trocou “25 cm” por “50 cm”; o correto é “25 cm”. (Res. CONTRAN 970/2022, art. 12, p. único).",
+          "dispositivo": "Res. CONTRAN 970/2022, art. 12, p. único"
+        },
+        {
+          "id": "a30-q45",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Serão aceitas inovações tecnológicas não contempladas na resolução, desde que a eficácia seja comprovada mediante certificação ou legislação internacional reconhecidas pelo órgão máximo executivo de trânsito dos Estados.",
+          "gabarito": "E",
+          "comentario": "Errado. O item trocou “da União” por “dos Estados”; o correto é “da União”. (Res. CONTRAN 970/2022, art. 13).",
+          "dispositivo": "Res. CONTRAN 970/2022, art. 13"
+        },
+        {
+          "id": "a30-q46",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Utilizar a lanterna traseira de neblina quando não houver neblina ou outras restrições de visibilidade que justifiquem o uso caracteriza infração do art. 169 do CTB.",
+          "gabarito": "C",
+          "comentario": "Certo. Usar a lanterna traseira de neblina quando não há neblina ou outra restrição de visibilidade que justifique o uso é infração do art. 169 do CTB (art. 15, I, c). A lanterna de neblina serve para melhorar a visibilidade do veículo em neblina, fumaça, chuva forte ou nuvem de poeira.",
+          "dispositivo": "Res. CONTRAN 970/2022, art. 15, I"
+        },
+        {
+          "id": "a30-q47",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Deixar de dar passagem a veículo de emergência identificado por dispositivo de alarme sonoro e lanterna especial acionados simultaneamente caracteriza infração do art. 189 do CTB.",
+          "gabarito": "C",
+          "comentario": "Certo. Deixar de dar passagem a veículo de emergência identificado por alarme sonoro e lanterna especial acionados simultaneamente caracteriza infração do art. 189 do CTB (art. 15, III).",
+          "dispositivo": "Res. CONTRAN 970/2022, art. 15, III"
+        },
+        {
+          "id": "a30-q48",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Seguir veículo em serviço de urgência, identificado por alarme sonoro e lanterna especial acionados simultaneamente, caracteriza infração do art. 190 do CTB.",
+          "gabarito": "C",
+          "comentario": "Certo. Seguir veículo em serviço de urgência, identificado por alarme sonoro e lanterna especial acionados simultaneamente, caracteriza infração do art. 190 do CTB (art. 15, IV). Não dar passagem é o art. 189; seguir é o art. 190.",
+          "dispositivo": "Res. CONTRAN 970/2022, art. 15, IV"
+        },
+        {
+          "id": "a30-q49",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O veículo de emergência que não mantiver acionada a lanterna especial durante o atendimento comete infração do art. 189 do CTB.",
+          "gabarito": "E",
+          "comentario": "É infração do art. 222 do CTB. O art. 189 é de quem deixa de dar passagem.",
+          "dispositivo": "Res. CONTRAN 970/2022, art. 15, V"
+        },
+        {
+          "id": "a30-q50",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Conduzir veículo que não seja de emergência nem de utilidade pública equipado com lanternas especiais, luzes estroboscópicas ou alarme sonoro caracteriza infração do art. 230, inciso XII, do CTB.",
+          "gabarito": "C",
+          "comentario": "Certo. Conduzir veículo que não seja de emergência nem de utilidade pública equipado com lanternas especiais, luzes estroboscópicas ou alarme sonoro caracteriza infração do art. 230, XII, do CTB (art. 15, VI).",
+          "dispositivo": "Res. CONTRAN 970/2022, art. 15, VI"
+        },
+        {
+          "id": "a30-q51",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Possuir mais de oito faróis instalados e funcionando simultaneamente, excetuados os de rodagem diurna, caracteriza infração do art. 230, inciso XIII, do CTB.",
+          "gabarito": "C",
+          "comentario": "Certo. Ter mais de oito faróis instalados e funcionando simultaneamente, excetuados os de rodagem diurna, caracteriza infração do art. 230, XIII, do CTB (art. 15, VII, f). A regra da vedação está no art. 10, IV.",
+          "dispositivo": "Res. CONTRAN 970/2022, art. 15, VII"
+        },
+        {
+          "id": "a30-q52",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Conduzir veículo com lâmpadas queimadas caracteriza infração do art. 230, inciso XIII, do CTB.",
+          "gabarito": "E",
+          "comentario": "É o art. 230, inciso XXII (defeito no sistema de iluminação ou sinalização, ou lâmpadas queimadas).",
+          "dispositivo": "Res. CONTRAN 970/2022, art. 15, VIII",
+          "soSimulado": true
+        },
+        {
+          "id": "a30-q53",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Os faróis de rodagem diurna são computados no limite de oito faróis funcionando simultaneamente.",
+          "gabarito": "E",
+          "comentario": "Ficam excetuados da contagem os faróis de rodagem diurna, quando presentes.",
+          "dispositivo": "Res. CONTRAN 970/2022, art. 10, IV",
+          "soSimulado": true
+        },
+        {
+          "id": "a30-q54",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "É permitida a colocação de película escurecida nas lanternas traseiras, desde que a luz continue visível.",
+          "gabarito": "E",
+          "comentario": "É vedada a colocação de adesivos, pinturas, películas ou qualquer material que não seja original do fabricante nos dispositivos.",
+          "dispositivo": "Res. CONTRAN 970/2022, art. 10, II",
+          "soSimulado": true
+        },
+        {
+          "id": "a30-q55",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O dispositivo luminoso de identificação do táxi pode ser vermelho, desde que respeitadas as dimensões máximas.",
+          "gabarito": "E",
+          "comentario": "Errado. O dispositivo luminoso de identificação do táxi tem dimensões máximas de 25 cm de comprimento por 10 cm de altura e não pode ser na cor vermelha (art. 12, parágrafo único). O item permitiu a cor vermelha, o que a resolução proíbe.",
+          "dispositivo": "Res. CONTRAN 970/2022, art. 12, p. único",
+          "soSimulado": true
+        },
+        {
+          "id": "a30-q56",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Seguir veículo em serviço de urgência identificado por alarme sonoro e lanterna especial é infração do art. 189 do CTB.",
+          "gabarito": "E",
+          "comentario": "É infração do art. 190. O art. 189 é de quem deixa de dar passagem.",
+          "dispositivo": "Res. CONTRAN 970/2022, art. 15, III e IV",
+          "soSimulado": true
+        },
+        {
+          "id": "a30-q57",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O veículo de emergência que aciona a lanterna especial e a sirene sem estar em efetivo serviço comete infração do art. 222 do CTB.",
+          "gabarito": "E",
+          "comentario": "O acionamento indevido é infração do art. 169 do CTB. O art. 222 é de não manter acionada a luz no atendimento.",
+          "dispositivo": "Res. CONTRAN 970/2022, art. 15, I e V",
+          "soSimulado": true
+        }
+      ]
+    }
+  ]
+}

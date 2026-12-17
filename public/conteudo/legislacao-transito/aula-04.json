@@ -1,0 +1,1039 @@
+{
+  "id": "aula-04",
+  "numero": 4,
+  "titulo": "Anexo I: o glossário legal",
+  "resumoAula": "Definições do Anexo I do CTB que mais caem: autoridades e funções (inclusive o patrulhamento ostensivo da PRF), partes da via, manobras, veículos, composições e pesos, sinalização, luzes e freios.",
+  "edital": "Lei nº 9.503/1997 (Código de Trânsito Brasileiro) e suas alterações, inclusive as da Lei nº 14.071/2020 (edital PRF/Cebraspe 2021).",
+  "tempoEstimadoMin": 75,
+  "radar": {
+    "baseadoEm": "Questões reais de Legislação de Trânsito do banco do Prova X (provas PRF e demais provas Cebraspe e de outras bancas). Amostra, não estatística oficial.",
+    "peso": "O Anexo I cai quase sempre como definição literal: a banca dá o conceito e pede o nome (ou o contrário). Provas recentes de várias bancas trazem interseção, conversão, tara e marcas viárias. Os conceitos das Leis 14.229/2021, 14.599/2023 e 14.440/2022 são os mais sujeitos a questões atualizadas.",
+    "pegadinhasClassicas": [
+      "Patrulhamento ostensivo (PRF) x policiamento ostensivo de trânsito (Polícias Militares) x patrulhamento viário (agentes de trânsito).",
+      "Acidente x sinistro: hoje o CTB usa “sinistro”, com pelo menos uma das partes em movimento.",
+      "Ciclovia (pista própria, separada fisicamente) x ciclofaixa (parte da pista, delimitada por sinalização).",
+      "Calçada x passeio x logradouro público.",
+      "Ultrapassagem (mesma faixa) x passagem por outro veículo (faixas distintas).",
+      "Interseção (gênero: cruzamento, entroncamento ou bifurcação) x cruzamento (duas vias em nível).",
+      "Conversão (em ângulo) x retorno (inversão total de sentido).",
+      "Noite: do pôr do sol ao nascer do sol, sem horário fixo.",
+      "Ciclomotor: 50 cm³, 4 kW e 50 km/h; bicicleta não é similar a motocicleta, motoneta ou ciclomotor.",
+      "PBT = tara + lotação (a lotação inclui o condutor); PBTC é da combinação; capacidade máxima de tração é indicada pelo fabricante.",
+      "Gestos de agentes e apito: só agentes. Gestos de condutores: só condutores.",
+      "RENAVAM (veículos) x RENACH (carteiras de habilitação)."
+    ]
+  },
+  "blocos": [
+    {
+      "id": "a4-b1",
+      "titulo": "Autoridades, agentes e as funções de fiscalização (inclusive a da PRF)",
+      "incidencia": "alta",
+      "lei": {
+        "artigo": "CTB, Anexo I",
+        "texto": "AGENTE DA AUTORIDADE DE TRÂNSITO - agente de trânsito e policial rodoviário federal que atuam na fiscalização, no controle e na operação de trânsito e no patrulhamento, competentes para a lavratura do auto de infração e para os procedimentos dele decorrentes, incluídos o policial militar ou os agentes referidos no art. 25-A deste Código, quando designados pela autoridade de trânsito com circunscrição sobre a via, mediante convênio, na forma prevista neste Código. (Redação dada pela Lei nº 14.229, de 2021)\n\nAGENTE DE TRÂNSITO - servidor civil efetivo de carreira do órgão ou entidade executivos de trânsito ou rodoviário, com as atribuições de educação, operação e fiscalização de trânsito e de transporte no exercício regular do poder de polícia de trânsito para promover a segurança viária nos termos da Constituição Federal. (Incluído pela Lei nº 14.229, de 2021)\n\nAUTORIDADE DE TRÂNSITO - dirigente máximo de órgão ou entidade executivo integrante do Sistema Nacional de Trânsito ou pessoa por ele expressamente credenciada.\n\nINFRAÇÃO - inobservância a qualquer preceito da legislação de trânsito, às normas emanadas do Código de Trânsito, do Conselho Nacional de Trânsito e a regulamentação estabelecida pelo órgão ou entidade executiva do trânsito.\n\nSINISTRO DE TRÂNSITO - evento que resulta em dano ao veículo ou à sua carga e/ou em lesões a pessoas ou animais e que pode trazer dano material ou prejuízo ao trânsito, à via ou ao meio ambiente, em que pelo menos uma das partes está em movimento nas vias terrestres ou em áreas abertas ao público. (Incluído pela Lei nº 14.599, de 2023)\n\nFISCALIZAÇÃO - ato de controlar o cumprimento das normas estabelecidas na legislação de trânsito, por meio do poder de polícia administrativa de trânsito, no âmbito de circunscrição dos órgãos e entidades executivos de trânsito e de acordo com as competências definidas neste Código.\n\nPOLICIAMENTO OSTENSIVO DE TRÂNSITO - função exercida pelas Polícias Militares com o objetivo de prevenir e reprimir atos relacionados com a segurança pública e de garantir obediência às normas relativas à segurança de trânsito, assegurando a livre circulação e evitando sinistros. (Redação dada pela Lei nº 14.599, de 2023)\n\nPATRULHAMENTO OSTENSIVO - função exercida pela Polícia Rodoviária Federal com o objetivo de prevenir e reprimir infrações penais no âmbito de sua competência e de garantir obediência às normas relativas à segurança de trânsito, de forma a assegurar a livre circulação e a prevenir sinistros. (Redação dada pela Lei nº 14.599, de 2023)\n\nPATRULHAMENTO VIÁRIO - função exercida pelos agentes de trânsito dos órgãos e entidades executivos de trânsito e rodoviário, no âmbito de suas competências, com o objetivo de garantir a segurança viária nos termos do § 10 do art. 144 da Constituição Federal. (Incluído pela Lei nº 14.229, de 2021)\n\nOPERAÇÃO DE TRÂNSITO - monitoramento técnico, baseado nos conceitos de engenharia de tráfego, das condições de fluidez, de estacionamento e de parada na via, de forma a reduzir as interferências, tais como veículos quebrados, sinistrados, estacionados irregularmente atrapalhando o trânsito, prestando socorros imediatos e informações aos pedestres e condutores. (Redação dada pela Lei nº 14.599, de 2023)"
+      },
+      "explicacao": "Esse é o bloco “da casa” do policial rodoviário. Comece pelo **agente da autoridade de trânsito**: a definição cita **expressamente o policial rodoviário federal** junto com o agente de trânsito, como quem atua na **fiscalização, controle, operação e patrulhamento** e tem competência para **lavrar o auto de infração** e os procedimentos decorrentes. O **agente de trânsito** é outra coisa: **servidor civil efetivo de carreira** de órgão de trânsito ou rodoviário, com atribuições de **educação, operação e fiscalização**. A **autoridade de trânsito** é o **dirigente máximo** do órgão (ou pessoa por ele expressamente credenciada). Atenção às **três funções com nomes parecidos**: **patrulhamento ostensivo** é da **Polícia Rodoviária Federal**; **policiamento ostensivo de trânsito** é das **Polícias Militares**; **patrulhamento viário** é dos **agentes de trânsito**. E repare nas atualizações: o CTB hoje fala em **sinistro de trânsito** (Lei 14.599/2023), que exige que **pelo menos uma das partes esteja em movimento**.",
+      "resumo": [
+        "Agente da autoridade de trânsito: agente de trânsito e policial rodoviário federal (e, por convênio, policial militar ou agentes do art. 25-A); lavram o auto de infração.",
+        "Agente de trânsito: servidor civil efetivo de carreira de órgão de trânsito ou rodoviário (educação, operação e fiscalização).",
+        "Autoridade de trânsito: dirigente máximo do órgão do SNT, ou pessoa expressamente credenciada.",
+        "Infração: inobservância da legislação de trânsito, das normas do CONTRAN e da regulamentação do órgão executivo.",
+        "Sinistro de trânsito: evento com dano ou lesão em que pelo menos uma das partes está em movimento.",
+        "Patrulhamento ostensivo: PRF. Policiamento ostensivo de trânsito: Polícias Militares. Patrulhamento viário: agentes de trânsito."
+      ],
+      "macete": "PRF = PATRULHAMENTO ostensivo. PM = POLICIAMENTO ostensivo. Agente de trânsito = PATRULHAMENTO VIÁRIO. (Patrulha com “a” para a PRF; policiamento com “i” para a PM.)",
+      "pegadinhas": [
+        "Trocar quem faz o patrulhamento ostensivo (é a PRF) pelo policiamento ostensivo (é a PM).",
+        "Dizer que o agente da autoridade de trânsito não inclui o policial rodoviário federal.",
+        "Dizer que o agente de trânsito é qualquer servidor do órgão: a lei fala em servidor civil efetivo de carreira.",
+        "Usar “acidente” em vez de “sinistro”, e esquecer que pelo menos uma das partes está em movimento.",
+        "Limitar a infração ao descumprimento do próprio CTB: também vale a violação das normas do CONTRAN e da regulamentação do órgão.",
+        "Chamar de “autoridade de trânsito” qualquer agente: é o dirigente máximo ou quem ele credenciou."
+      ],
+      "questoes": [
+        {
+          "id": "a4-q01",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O policial rodoviário federal que atua na fiscalização, no controle e na operação de trânsito e no patrulhamento é agente da autoridade de trânsito, competente para a lavratura do auto de infração e para os procedimentos dele decorrentes.",
+          "gabarito": "C",
+          "comentario": "Certo. O Anexo I define agente da autoridade de trânsito como o agente de trânsito e o policial rodoviário federal que atuam na fiscalização, no controle e na operação de trânsito e no patrulhamento, competentes para lavrar o auto de infração e para os procedimentos dele decorrentes (redação da Lei 14.229/2021). Não confunda com a autoridade de trânsito, que é o dirigente máximo do órgão ou quem ele credencia.",
+          "dispositivo": "CTB, Anexo I (agente da autoridade de trânsito)"
+        },
+        {
+          "id": "a4-q02",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Patrulhamento ostensivo é a função exercida pelas Polícias Militares com o objetivo de prevenir e reprimir atos relacionados com a segurança pública e de garantir obediência às normas relativas à segurança de trânsito.",
+          "gabarito": "E",
+          "comentario": "O que a definição atribui às Polícias Militares é o policiamento ostensivo de trânsito. O patrulhamento ostensivo é função da Polícia Rodoviária Federal.",
+          "dispositivo": "CTB, Anexo I (patrulhamento ostensivo e policiamento ostensivo de trânsito)"
+        },
+        {
+          "id": "a4-q03",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Agente de trânsito é o servidor civil efetivo de carreira do órgão ou entidade executivos de trânsito ou rodoviário, com as atribuições de educação, operação e fiscalização de trânsito e de transporte.",
+          "gabarito": "C",
+          "comentario": "Certo. Agente de trânsito é o servidor civil efetivo de carreira do órgão ou entidade executivos de trânsito ou rodoviário, com atribuições de educação, operação e fiscalização de trânsito e de transporte (Anexo I, incluído pela Lei 14.229/2021). O traço marcante é ser servidor civil de carreira. A definição de agente da autoridade de trânsito lista separadamente o agente de trânsito e o policial rodoviário federal.",
+          "dispositivo": "CTB, Anexo I (agente de trânsito)"
+        },
+        {
+          "id": "a4-q04",
+          "tipo": "me",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Segundo o Anexo I do CTB, sinistro de trânsito é o evento que resulta em dano ao veículo ou à sua carga e/ou em lesões a pessoas ou animais, em que pelo menos uma das partes:",
+          "opcoes": [
+            "está em movimento nas vias terrestres ou em áreas abertas ao público.",
+            "é veículo automotor de transporte de passageiros ou de cargas.",
+            "está embriagada ou sob efeito de substância psicoativa.",
+            "está parada em local proibido pela sinalização.",
+            "é pedestre em travessia fora da faixa."
+          ],
+          "gabarito": "A",
+          "comentario": "A definição exige que pelo menos uma das partes esteja em movimento nas vias terrestres ou em áreas abertas ao público (redação da Lei nº 14.599/2023).",
+          "dispositivo": "CTB, Anexo I (sinistro de trânsito)"
+        },
+        {
+          "id": "a4-q05",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Autoridade de trânsito é o dirigente máximo de órgão ou entidade executivo integrante do Sistema Nacional de Trânsito ou pessoa por ele expressamente credenciada.",
+          "gabarito": "C",
+          "comentario": "Certo. Autoridade de trânsito é o dirigente máximo de órgão ou entidade executivo integrante do Sistema Nacional de Trânsito, ou a pessoa que ele credenciou expressamente (Anexo I). Não confunda com o agente da autoridade de trânsito, que é quem fiscaliza e lavra o auto de infração: o agente de trânsito e o policial rodoviário federal, entre outros.",
+          "dispositivo": "CTB, Anexo I (autoridade de trânsito)"
+        },
+        {
+          "id": "a4-q06",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Constitui infração de trânsito apenas a inobservância de preceito do próprio Código de Trânsito Brasileiro.",
+          "gabarito": "E",
+          "comentario": "A definição de infração abrange também as normas emanadas do CONTRAN e a regulamentação estabelecida pelo órgão ou entidade executiva do trânsito.",
+          "dispositivo": "CTB, Anexo I (infração)"
+        }
+      ]
+    },
+    {
+      "id": "a4-b2",
+      "titulo": "Partes da via: calçada, passeio, bordo, faixas, ilha, refúgio, ciclovia e ciclofaixa",
+      "incidencia": "media",
+      "lei": {
+        "artigo": "CTB, Anexo I",
+        "texto": "CALÇADA - parte da via, normalmente segregada e em nível diferente, não destinada à circulação de veículos, reservada ao trânsito de pedestres e, quando possível, à implantação de mobiliário urbano, sinalização, vegetação e outros fins.\n\nPASSEIO - parte da calçada ou da pista de rolamento, neste último caso, separada por pintura ou elemento físico separador, livre de interferências, destinada à circulação exclusiva de pedestres e, excepcionalmente, de ciclistas.\n\nBORDO DA PISTA - margem da pista, podendo ser demarcada por linhas longitudinais de bordo que delineiam a parte da via destinada à circulação de veículos.\n\nFAIXAS DE DOMÍNIO - superfície lindeira às vias rurais, delimitada por lei específica e sob responsabilidade do órgão ou entidade de trânsito competente com circunscrição sobre a via.\n\nFAIXAS DE TRÂNSITO - qualquer uma das áreas longitudinais em que a pista pode ser subdividida, sinalizada ou não por marcas viárias longitudinais, que tenham uma largura suficiente para permitir a circulação de veículos automotores.\n\nILHA - obstáculo físico, colocado na pista de rolamento, destinado à ordenação dos fluxos de trânsito em uma interseção.\n\nREFÚGIO - parte da via, devidamente sinalizada e protegida, destinada ao uso de pedestres durante a travessia da mesma.\n\nCICLOVIA - pista própria destinada à circulação de ciclos, separada fisicamente do tráfego comum.\n\nCICLOFAIXA - parte da pista de rolamento destinada à circulação exclusiva de ciclos, delimitada por sinalização específica.\n\nLOGRADOURO PÚBLICO - espaço livre destinado pela municipalidade à circulação, parada ou estacionamento de veículos, ou à circulação de pedestres, tais como calçada, parques, áreas de lazer, calçadões.\n\nLOTE LINDEIRO - aquele situado ao longo das vias urbanas ou rurais e que com elas se limita.\n\nPERÍMETRO URBANO - limite entre área urbana e área rural.\n\nÁREA DE ESPERA - área delimitada por 2 (duas) linhas de retenção, destinada exclusivamente à espera de motocicletas, motonetas e ciclomotores, junto à aproximação semafórica, imediatamente à frente da linha de retenção dos demais veículos. (Incluído pela Lei nº 14.071, de 2020)\n\nBICICLETÁRIO - local, na via ou fora dela, destinado ao estacionamento de bicicletas."
+      },
+      "explicacao": "Aqui é a “anatomia da via”, que complementa o que você viu na Aula 1 (via, pista, acostamento, canteiro central). Os pares que mais confundem: **calçada x passeio** (a **calçada** é a parte da via, normalmente em outro nível, reservada aos pedestres; o **passeio** é a parte **livre de interferências** da calçada ou da pista, de uso **exclusivo de pedestres** e, **excepcionalmente, de ciclistas**) e **ciclovia x ciclofaixa** (a **ciclovia** é **pista própria**, **separada fisicamente** do tráfego comum; a **ciclofaixa** é **parte da pista de rolamento**, delimitada por **sinalização**). A **faixa de domínio** é a superfície **lindeira às vias rurais**, delimitada **por lei específica**; o **bordo da pista** é a **margem** dela; a **ilha** é obstáculo físico na pista, na **interseção**; o **refúgio** protege o **pedestre na travessia**. E a novidade da Lei 14.071/2020, a **área de espera**: área entre **duas linhas de retenção**, **exclusiva de motos, motonetas e ciclomotores**, à frente dos demais veículos no semáforo.",
+      "resumo": [
+        "Calçada: parte da via, normalmente segregada e em nível diferente, reservada a pedestres.",
+        "Passeio: parte da calçada ou da pista, livre de interferências, exclusivo de pedestres e, excepcionalmente, ciclistas.",
+        "Ciclovia: pista própria, separada fisicamente. Ciclofaixa: parte da pista de rolamento, delimitada por sinalização.",
+        "Faixas de domínio: lindeiras às vias rurais, delimitadas por lei específica.",
+        "Ilha: obstáculo físico na pista, em interseção. Refúgio: parte da via protegida para a travessia do pedestre.",
+        "Área de espera: entre duas linhas de retenção, exclusiva de motos, motonetas e ciclomotores.",
+        "Perímetro urbano: limite entre área urbana e área rural."
+      ],
+      "macete": "CicloVIA tem “via” = pista própria separada. CicloFAIXA tem “faixa” = pedaço da pista com pintura. Passeio é o trecho LIVRE da calçada.",
+      "pegadinhas": [
+        "Trocar ciclovia por ciclofaixa (separação física x sinalização).",
+        "Dizer que o passeio é exclusivo de pedestres, sem “excepcionalmente, de ciclistas”.",
+        "Confundir calçada com passeio ou com logradouro público.",
+        "Atribuir a faixa de domínio às vias urbanas: ela é das vias rurais.",
+        "Dizer que a área de espera é para todos os veículos: é só para motos, motonetas e ciclomotores.",
+        "Dizer que a ilha fica fora da pista: é obstáculo físico colocado na pista de rolamento."
+      ],
+      "questoes": [
+        {
+          "id": "a4-p01",
+          "tipo": "me",
+          "fonte": {
+            "origem": "prova",
+            "texto": "Pref. de Jericoacoara 2011 · Sociesc",
+            "conferido": true
+          },
+          "enunciado": "O espaço livre destinado pela municipalidade à circulação, parada ou estacionamento de veículos, ou à circulação de pedestres, tais como calçada, parques, áreas de lazer, calçadões, é denominado, segundo o Código de Trânsito Brasileiro, de:",
+          "opcoes": [
+            "Passeio público.",
+            "Refúgio.",
+            "Via local.",
+            "Faixa de domínio.",
+            "Logradouro público."
+          ],
+          "gabarito": "E",
+          "comentario": "Alternativa E. Logradouro público é o espaço livre destinado pela municipalidade à circulação, parada ou estacionamento de veículos, ou à circulação de pedestres, como calçada, parques, áreas de lazer e calçadões (Anexo I). O passeio (A) é só a parte da calçada ou da pista reservada a pedestres; o refúgio (B) é a parte da via protegida para a travessia de pedestres; e a faixa de domínio (D) é a superfície lindeira às vias rurais.",
+          "dispositivo": "CTB, Anexo I (logradouro público)"
+        },
+        {
+          "id": "a4-q07",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Ciclofaixa é a pista própria destinada à circulação de ciclos, separada fisicamente do tráfego comum.",
+          "gabarito": "E",
+          "comentario": "A definição descrita é a de ciclovia. A ciclofaixa é parte da pista de rolamento, delimitada por sinalização específica.",
+          "dispositivo": "CTB, Anexo I (ciclovia e ciclofaixa)"
+        },
+        {
+          "id": "a4-q08",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Passeio é a parte da calçada ou da pista de rolamento, neste último caso separada por pintura ou elemento físico separador, livre de interferências, destinada à circulação exclusiva de pedestres e, excepcionalmente, de ciclistas.",
+          "gabarito": "C",
+          "comentario": "Certo. Passeio é a parte da calçada ou da pista de rolamento (neste caso, separada por pintura ou elemento físico), livre de interferências, destinada à circulação exclusiva de pedestres e, excepcionalmente, de ciclistas (Anexo I). Calçada é a parte da via normalmente segregada e em nível diferente, reservada ao trânsito de pedestres. O passeio pode ser parte da calçada ou da pista.",
+          "dispositivo": "CTB, Anexo I (passeio)"
+        },
+        {
+          "id": "a4-q09",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Faixas de domínio são as superfícies lindeiras às vias urbanas, delimitadas por lei específica.",
+          "gabarito": "E",
+          "comentario": "Errado. Faixas de domínio são as superfícies lindeiras às vias rurais, e não às urbanas, delimitadas por lei específica e sob responsabilidade do órgão ou entidade de trânsito com circunscrição sobre a via (Anexo I). O item trocou “rurais” por “urbanas”. Guarde: faixa de domínio combina com via rural.",
+          "dispositivo": "CTB, Anexo I (faixas de domínio)"
+        },
+        {
+          "id": "a4-q10",
+          "tipo": "me",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "A área delimitada por duas linhas de retenção, junto à aproximação semafórica, imediatamente à frente da linha de retenção dos demais veículos, é destinada exclusivamente à espera de:",
+          "opcoes": [
+            "motocicletas, motonetas e ciclomotores.",
+            "bicicletas e demais ciclos.",
+            "veículos de transporte coletivo.",
+            "veículos de emergência.",
+            "pedestres e cadeirantes."
+          ],
+          "gabarito": "A",
+          "comentario": "Definição de área de espera, incluída pela Lei nº 14.071/2020: exclusiva de motocicletas, motonetas e ciclomotores.",
+          "dispositivo": "CTB, Anexo I (área de espera)"
+        },
+        {
+          "id": "a4-q11",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Refúgio é a parte da via, devidamente sinalizada e protegida, destinada ao uso de pedestres durante a travessia da mesma.",
+          "gabarito": "C",
+          "comentario": "Certo. Refúgio é a parte da via, devidamente sinalizada e protegida, destinada ao uso de pedestres durante a travessia (Anexo I). Não confunda com ilha, que é um obstáculo físico colocado na pista de rolamento para ordenar os fluxos de trânsito em uma interseção. O refúgio é para o pedestre; a ilha ordena o tráfego.",
+          "dispositivo": "CTB, Anexo I (refúgio)"
+        },
+        {
+          "id": "a4-q50",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Ilha é o obstáculo físico, colocado na pista de rolamento, destinado à ordenação dos fluxos de trânsito em uma interseção.",
+          "gabarito": "C",
+          "comentario": "Passo a passo: o Anexo I define ilha como o obstáculo físico, colocado na pista de rolamento, destinado à ordenação dos fluxos de trânsito em uma interseção. O item repete a definição. CERTO. Não confunda com o refúgio, que é a parte da via protegida destinada ao uso dos pedestres durante a travessia.",
+          "dispositivo": "CTB, Anexo I (ilha)"
+        }
+      ]
+    },
+    {
+      "id": "a4-b3",
+      "titulo": "Passagem de nível, passarela, passagem subterrânea, ponte e viaduto",
+      "incidencia": "media",
+      "lei": {
+        "artigo": "CTB, Anexo I",
+        "texto": "PASSAGEM DE NÍVEL - todo cruzamento de nível entre uma via e uma linha férrea ou trilho de bonde com pista própria.\n\nPASSAGEM SUBTERRÂNEA - obra de arte destinada à transposição de vias, em desnível subterrâneo, e ao uso de pedestres ou veículos.\n\nPASSARELA - obra de arte destinada à transposição de vias, em desnível aéreo, e ao uso de pedestres.\n\nPONTE - obra de construção civil destinada a ligar margens opostas de uma superfície líquida qualquer.\n\nVIADUTO - obra de construção civil destinada a transpor uma depressão de terreno ou servir de passagem superior."
+      },
+      "explicacao": "Cinco definições curtas e **diretas**. A **passagem de nível** é o cruzamento **de nível** entre **via e linha férrea** (ou trilho de bonde com pista própria). A **passagem subterrânea** transpõe vias **por baixo**, para **pedestres ou veículos**. A **passarela** transpõe por **cima**, e **só para pedestres**. A **ponte** liga **margens opostas de uma superfície líquida**. O **viaduto** transpõe uma **depressão de terreno** ou serve de **passagem superior**. Esses termos reaparecem lá no **art. 32** (Aula 2): em via de duplo sentido e pista única, **passagens de nível, pontes e viadutos** são lugares em que **não se ultrapassa**, salvo sinalização que permita.",
+      "resumo": [
+        "Passagem de nível: cruzamento de nível entre via e linha férrea ou trilho de bonde com pista própria.",
+        "Passagem subterrânea: transposição por baixo, para pedestres ou veículos.",
+        "Passarela: transposição por cima, só para pedestres.",
+        "Ponte: liga margens opostas de uma superfície líquida.",
+        "Viaduto: transpõe uma depressão de terreno ou serve de passagem superior."
+      ],
+      "macete": "Passarela = PASSA a pé, por CIMA. Subterrânea = por BAIXO. Ponte = ÁGUA. Viaduto = DEPRESSÃO de terreno.",
+      "pegadinhas": [
+        "Trocar passarela por passagem subterrânea (aérea x subterrânea).",
+        "Dizer que a passarela serve a pedestres e veículos: é só pedestres.",
+        "Dizer que a ponte transpõe qualquer obstáculo: só superfície líquida.",
+        "Confundir passagem de nível (com ferrovia/trilho) com cruzamento comum entre vias."
+      ],
+      "questoes": [
+        {
+          "id": "a4-q12",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Passagem de nível é todo cruzamento de nível entre uma via e uma linha férrea ou trilho de bonde com pista própria.",
+          "gabarito": "C",
+          "comentario": "Certo. Passagem de nível é todo cruzamento em nível entre uma via e uma linha férrea ou trilho de bonde com pista própria (Anexo I). Dois pontos para não errar: é cruzamento em nível (no mesmo plano) e vale para linha férrea e para bonde com pista própria. A transposição em desnível é outra coisa: passagem subterrânea (por baixo) ou passarela (aérea, para pedestres).",
+          "dispositivo": "CTB, Anexo I (passagem de nível)"
+        },
+        {
+          "id": "a4-q13",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Passarela é a obra de arte destinada à transposição de vias, em desnível subterrâneo, e ao uso de pedestres ou veículos.",
+          "gabarito": "E",
+          "comentario": "A passarela é em desnível aéreo e de uso de pedestres. A descrição do item é a da passagem subterrânea.",
+          "dispositivo": "CTB, Anexo I (passarela e passagem subterrânea)"
+        },
+        {
+          "id": "a4-q14",
+          "tipo": "me",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Segundo o Anexo I do CTB, ponte é a obra de construção civil destinada a:",
+          "opcoes": [
+            "transpor uma depressão de terreno ou servir de passagem superior.",
+            "ligar margens opostas de uma superfície líquida qualquer.",
+            "transpor vias em desnível aéreo, para uso de pedestres.",
+            "permitir o cruzamento de via com linha férrea.",
+            "ordenar os fluxos de trânsito em uma interseção."
+          ],
+          "gabarito": "B",
+          "comentario": "Ponte liga margens opostas de uma superfície líquida. A primeira opção descreve o viaduto.",
+          "dispositivo": "CTB, Anexo I (ponte e viaduto)"
+        },
+        {
+          "id": "a4-q15",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Em vias com duplo sentido de direção e pista única, o condutor não poderá ultrapassar nas passagens de nível, nas pontes e viadutos, exceto quando houver sinalização permitindo a ultrapassagem.",
+          "gabarito": "C",
+          "comentario": "Certo. Em via de duplo sentido e pista única, o art. 32 proíbe ultrapassar, entre outros lugares, nas passagens de nível e nas pontes e viadutos, exceto onde houver sinalização que permita. O item cita só parte da lista (o art. 32 inclui também curvas e aclives sem visibilidade suficiente e travessias de pedestres), mas o que cita está correto. Passagem de nível, ponte e viaduto são termos definidos no Anexo I.",
+          "dispositivo": "CTB, art. 32; CTB, Anexo I"
+        }
+      ]
+    },
+    {
+      "id": "a4-b4",
+      "titulo": "Movimentos e manobras: conversão, retorno, ultrapassagem, interseção e noite",
+      "incidencia": "alta",
+      "lei": {
+        "artigo": "CTB, Anexo I",
+        "texto": "CIRCULAÇÃO - movimentação de pessoas, animais e veículos em deslocamento, conduzidos ou não, em vias públicas ou privadas abertas ao público e de uso coletivo. (Incluído pela Lei nº 14.229, de 2021)\n\nCONVERSÃO - movimento em ângulo, à esquerda ou à direita, de mudança da direção original do veículo.\n\nCRUZAMENTO - interseção de duas vias em nível.\n\nINTERSEÇÃO - todo cruzamento em nível, entroncamento ou bifurcação, incluindo as áreas formadas por tais cruzamentos, entroncamentos ou bifurcações.\n\nMANOBRA - movimento executado pelo condutor para alterar a posição em que o veículo está no momento em relação à via.\n\nRETORNO - movimento de inversão total de sentido da direção original de veículos.\n\nULTRAPASSAGEM - movimento de passar à frente de outro veículo que se desloca no mesmo sentido, em menor velocidade e na mesma faixa de tráfego, necessitando sair e retornar à faixa de origem.\n\nTRANSPOSIÇÃO DE FAIXAS - passagem de um veículo de uma faixa demarcada para outra.\n\nPASSAGEM POR OUTRO VEÍCULO - movimento de passagem à frente de outro veículo que se desloca no mesmo sentido, em menor velocidade, mas em faixas distintas da via.\n\nINTERRUPÇÃO DE MARCHA - imobilização do veículo para atender circunstância momentânea do trânsito.\n\nCARREATA - deslocamento em fila na via de veículos automotores em sinal de regozijo, de reivindicação, de protesto cívico ou de uma classe.\n\nNOITE - período do dia compreendido entre o pôr-do-sol e o nascer do sol."
+      },
+      "explicacao": "Esse bloco é **muito cobrado** e liga com as regras da Aula 2. Os pares de confusão: **ultrapassagem x passagem por outro veículo** (na **ultrapassagem** o veículo está **na mesma faixa**, e **precisa sair e retornar** à faixa de origem; na **passagem por outro veículo**, os veículos estão em **faixas distintas**); **cruzamento x interseção** (o **cruzamento** é só o **cruzamento de duas vias em nível**; **interseção** é o **gênero**: cruzamento em nível, **entroncamento** ou **bifurcação**, com as áreas que formam); **conversão x retorno** (a **conversão** muda a direção **em ângulo**, à esquerda ou à direita; o **retorno** **inverte totalmente o sentido**). A **manobra** é o gênero de movimento que **altera a posição do veículo em relação à via**. A **interrupção de marcha** é a imobilização **momentânea** por circunstância do trânsito. E a **noite** é o período **entre o pôr do sol e o nascer do sol**, sem horário fixo, que fecha de vez a pegadinha “18h às 6h” do art. 40.",
+      "resumo": [
+        "Conversão: movimento em ângulo, à esquerda ou à direita, de mudança da direção original.",
+        "Retorno: inversão total de sentido da direção original.",
+        "Ultrapassagem: mesma faixa de tráfego; sai e retorna à faixa de origem.",
+        "Passagem por outro veículo: faixas distintas.",
+        "Cruzamento: interseção de duas vias em nível. Interseção: cruzamento em nível, entroncamento ou bifurcação (e suas áreas).",
+        "Transposição de faixas: passagem de uma faixa demarcada para outra.",
+        "Interrupção de marcha: imobilização para atender circunstância momentânea do trânsito.",
+        "Noite: entre o pôr do sol e o nascer do sol."
+      ],
+      "macete": "ULTRApassagem = MESMA faixa (sai e volta). PASSAGEM por outro veículo = faixas DISTINTAS. INTERSEÇÃO é o gênero; CRUZAMENTO é espécie.",
+      "pegadinhas": [
+        "Dizer que quem passa por um veículo em outra faixa faz ultrapassagem.",
+        "Chamar de cruzamento qualquer interseção (entroncamento e bifurcação também são interseção).",
+        "Confundir conversão (em ângulo) com retorno (inversão total).",
+        "Fixar horário para a noite: o Anexo I só fala em pôr do sol e nascer do sol.",
+        "Esquecer que a ultrapassagem exige que o outro veículo esteja em menor velocidade.",
+        "Dizer que interrupção de marcha é estacionamento: é imobilização para circunstância momentânea do trânsito."
+      ],
+      "questoes": [
+        {
+          "id": "a4-p02",
+          "tipo": "me",
+          "fonte": {
+            "origem": "prova",
+            "texto": "EPC 2023 · Vunesp",
+            "conferido": true
+          },
+          "enunciado": "Todo cruzamento em nível, entroncamento ou bifurcação, incluindo as áreas formadas por tais cruzamentos, de acordo com o Anexo I do CTB, denomina-se:",
+          "opcoes": [
+            "viela.",
+            "passagem.",
+            "interseção.",
+            "via lateral.",
+            "faixa adicional."
+          ],
+          "gabarito": "C",
+          "comentario": "É a definição literal de interseção. O cruzamento é só a interseção de duas vias em nível.",
+          "dispositivo": "CTB, Anexo I (interseção)"
+        },
+        {
+          "id": "a4-p03",
+          "tipo": "me",
+          "fonte": {
+            "origem": "prova",
+            "texto": "Pref. de Sertãozinho 2023 · Vunesp",
+            "conferido": true
+          },
+          "enunciado": "O movimento em ângulo, à esquerda ou à direita, de mudança da direção original do veículo, de acordo com o Anexo I do CTB, é denominado:",
+          "opcoes": [
+            "ultrapassagem.",
+            "passagem.",
+            "redução.",
+            "circulação.",
+            "conversão."
+          ],
+          "gabarito": "E",
+          "comentario": "Alternativa E. Conversão é o movimento em ângulo, à esquerda ou à direita, de mudança da direção original do veículo (Anexo I). Compare: retorno é a inversão total de sentido; ultrapassagem é passar à frente de outro veículo no mesmo sentido, saindo e voltando à faixa de origem; circulação é a movimentação de pessoas, animais e veículos em deslocamento. A palavra-chave da conversão é “ângulo”.",
+          "dispositivo": "CTB, Anexo I (conversão)"
+        },
+        {
+          "id": "a4-q16",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Ultrapassagem é o movimento de passar à frente de outro veículo que se desloca no mesmo sentido, em menor velocidade e na mesma faixa de tráfego, necessitando sair e retornar à faixa de origem.",
+          "gabarito": "C",
+          "comentario": "Certo. Na definição do Anexo I, ultrapassagem é passar à frente de outro veículo que se desloca no mesmo sentido, em menor velocidade e na mesma faixa de tráfego, necessitando sair e retornar à faixa de origem. Se a passagem à frente ocorre em faixa distinta, o Anexo I chama de passagem por outro veículo; passar de uma faixa demarcada para outra é transposição de faixas.",
+          "dispositivo": "CTB, Anexo I (ultrapassagem)"
+        },
+        {
+          "id": "a4-q17",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Quando um veículo passa à frente de outro que se desloca no mesmo sentido e em menor velocidade, mas em faixas distintas da via, ocorre ultrapassagem.",
+          "gabarito": "E",
+          "comentario": "Nessa situação, o Anexo I fala em “passagem por outro veículo”. A ultrapassagem ocorre na mesma faixa de tráfego.",
+          "dispositivo": "CTB, Anexo I (passagem por outro veículo e ultrapassagem)"
+        },
+        {
+          "id": "a4-q18",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Cruzamento é todo cruzamento em nível, entroncamento ou bifurcação, incluindo as áreas formadas por tais cruzamentos.",
+          "gabarito": "E",
+          "comentario": "A descrição é a de interseção. O cruzamento é a interseção de duas vias em nível.",
+          "dispositivo": "CTB, Anexo I (cruzamento e interseção)"
+        },
+        {
+          "id": "a4-q19",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Retorno é o movimento de inversão total de sentido da direção original de veículos.",
+          "gabarito": "C",
+          "comentario": "Certo. Retorno é a inversão total de sentido da direção original (Anexo I): o veículo passa a seguir no sentido contrário. É diferente da conversão, que só muda a direção em ângulo, à esquerda ou à direita. A palavra-chave do retorno é “total”.",
+          "dispositivo": "CTB, Anexo I (retorno)"
+        },
+        {
+          "id": "a4-q20",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Noite é o período do dia compreendido entre as 18 horas e as 6 horas.",
+          "gabarito": "E",
+          "comentario": "O Anexo I define noite como o período compreendido entre o pôr do sol e o nascer do sol, sem fixar horário.",
+          "dispositivo": "CTB, Anexo I (noite)"
+        }
+      ]
+    },
+    {
+      "id": "a4-b5",
+      "titulo": "Veículos: automotor, carga, passageiros, misto, grande porte, coleção e outros",
+      "incidencia": "media",
+      "lei": {
+        "artigo": "CTB, Anexo I",
+        "texto": "VEÍCULO AUTOMOTOR - veículo a motor de propulsão a combustão, elétrica ou híbrida que circula por seus próprios meios e que serve normalmente para o transporte viário de pessoas e coisas ou para a tração viária de veículos utilizados para o transporte de pessoas e coisas, compreendidos na definição os veículos conectados a uma linha elétrica e que não circulam sobre trilhos (ônibus elétrico). (Redação dada pela Lei nº 14.599, de 2023)\n\nVEÍCULO DE CARGA - veículo destinado ao transporte de carga, podendo transportar dois passageiros, exclusive o condutor.\n\nVEÍCULO DE PASSAGEIROS - veículo destinado ao transporte de pessoas e suas bagagens.\n\nVEÍCULO MISTO - veículo automotor destinado ao transporte simultâneo de carga e passageiro.\n\nUTILITÁRIO - veículo misto caracterizado pela versatilidade do seu uso, inclusive fora de estrada.\n\nMOTOR-CASA (MOTOR-HOME) - veículo automotor cuja carroçaria seja fechada e destinada a alojamento, escritório, comércio ou finalidades análogas.\n\nVEÍCULO DE GRANDE PORTE - veículo automotor destinado ao transporte de carga com peso bruto total máximo superior a dez mil quilogramas e de passageiros, superior a vinte passageiros.\n\nVEÍCULO ESPECIAL - veículo de passageiro, de carga, de tração, de coleção ou misto que possui características diferenciadas para realização de função especial para a qual são necessários arranjos específicos da carroceria e/ou equipamento. (Incluído pela Lei nº 14.599, de 2023)\n\nVEÍCULO DE COLEÇÃO - veículo fabricado há mais de 30 (trinta) anos, original ou modificado, que possui valor histórico próprio. (Redação dada pela Lei nº 14.071, de 2020)\n\nVEÍCULO EM ESTADO DE ABANDONO - veículo estacionado na via ou em estacionamento público, sem capacidade de locomoção por meios próprios e que, devido a seu estado de conservação e processo de deterioração, ofereça risco à saúde pública, à segurança pública ou ao meio ambiente, independentemente de encontrar-se estacionado em local permitido. (Incluído pela Lei nº 14.440, de 2022)"
+      },
+      "explicacao": "Complementa a Aula 1 (onde estão automóvel, camioneta, caminhonete, caminhão, ônibus, microônibus e motocicleta). O **veículo automotor** hoje é o de **propulsão a combustão, elétrica ou híbrida**, que circula **por seus próprios meios**, e inclui o **ônibus elétrico** ligado a linha elétrica que **não circula sobre trilhos** (redação da Lei 14.599/2023). O **veículo de carga** pode levar **dois passageiros, exclusive o condutor**; o de **passageiros** leva **pessoas e suas bagagens**; o **misto** é **automotor** e leva **carga e passageiro ao mesmo tempo**; o **utilitário** é um misto **versátil, inclusive fora de estrada**. **Veículo de grande porte**: carga com PBT máximo **acima de 10 mil kg** ou passageiros **acima de 20**. **Veículo de coleção**: **mais de 30 anos**, original ou modificado, com valor histórico próprio. **Veículo em estado de abandono** (Lei 14.440/2022): sem capacidade de locomoção, que ofereça **risco** à saúde, à segurança ou ao meio ambiente, **mesmo em local permitido**.",
+      "resumo": [
+        "Veículo automotor: propulsão a combustão, elétrica ou híbrida, por meios próprios; inclui ônibus elétrico ligado a linha elétrica (sem trilhos).",
+        "Veículo de carga: pode levar dois passageiros, exclusive o condutor.",
+        "Veículo de passageiros: pessoas e suas bagagens. Veículo misto: automotor, carga e passageiro simultaneamente.",
+        "Veículo de grande porte: carga com PBT máximo acima de 10.000 kg; passageiros, acima de 20.",
+        "Veículo de coleção: fabricado há mais de 30 anos, com valor histórico próprio.",
+        "Veículo em estado de abandono: sem locomoção própria, com risco, mesmo em local permitido."
+      ],
+      "macete": "Grande porte = acima de 10 MIL kg ou acima de 20 PASSAGEIROS. Coleção = mais de 30 ANOS. Carga leva até DOIS passageiros.",
+      "pegadinhas": [
+        "Trocar 10.000 kg por 3.500 kg ou 4.536 kg no veículo de grande porte.",
+        "Dizer que o veículo de carga não pode levar nenhum passageiro, ou que pode levar mais de dois.",
+        "Trocar 30 anos por 20 ou 25 anos no veículo de coleção.",
+        "Dizer que o veículo em estado de abandono só existe em local proibido.",
+        "Dizer que o ônibus elétrico não é veículo automotor.",
+        "Confundir veículo misto (carga e passageiro ao mesmo tempo) com veículo de passageiros."
+      ],
+      "questoes": [
+        {
+          "id": "a4-q21",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O veículo de carga pode transportar dois passageiros, exclusive o condutor.",
+          "gabarito": "C",
+          "comentario": "Certo. Veículo de carga é o destinado ao transporte de carga e pode levar dois passageiros, exclusive o condutor (Anexo I). O ponto de atenção é “exclusive o condutor”: o condutor não entra na conta dos dois. Já o veículo misto é aquele destinado ao transporte simultâneo de carga e passageiro.",
+          "dispositivo": "CTB, Anexo I (veículo de carga)"
+        },
+        {
+          "id": "a4-q22",
+          "tipo": "me",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Segundo o Anexo I do CTB, é veículo de grande porte o veículo automotor destinado ao transporte de carga com peso bruto total máximo superior a:",
+          "opcoes": [
+            "3.500 quilogramas.",
+            "4.536 quilogramas.",
+            "10.000 quilogramas.",
+            "12.000 quilogramas.",
+            "15.000 quilogramas."
+          ],
+          "gabarito": "C",
+          "comentario": "O veículo de grande porte é o de carga com PBT máximo superior a dez mil quilogramas e o de passageiros com mais de vinte passageiros.",
+          "dispositivo": "CTB, Anexo I (veículo de grande porte)"
+        },
+        {
+          "id": "a4-q23",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Veículo de coleção é o veículo fabricado há mais de 90 anos, original ou modificado, que possui valor histórico próprio.",
+          "gabarito": "E",
+          "comentario": "Errado. O item trocou “30 anos” por “90 anos”; o correto é “30 anos”. Veículo de coleção é o fabricado há mais de 30 anos, original ou modificado, que possui valor histórico próprio (redação da Lei 14.071/2020). Os detalhes cobrados são o prazo de mais de 30 anos, a expressão “original ou modificado” e o valor histórico próprio.",
+          "dispositivo": "CTB, Anexo I (veículo de coleção)"
+        },
+        {
+          "id": "a4-q24",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Veículo misto é o veículo automotor destinado ao transporte simultâneo de carga e passageiro.",
+          "gabarito": "C",
+          "comentario": "Certo. Veículo misto é o veículo automotor destinado ao transporte simultâneo de carga e passageiro (Anexo I). Compare com o veículo de carga (carga, com até dois passageiros, exclusive o condutor) e com o de passageiros (pessoas e suas bagagens). Utilitário é um tipo de veículo misto.",
+          "dispositivo": "CTB, Anexo I (veículo misto)"
+        },
+        {
+          "id": "a4-q25",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Considera-se veículo em estado de abandono apenas aquele que esteja estacionado em local onde o estacionamento seja proibido.",
+          "gabarito": "E",
+          "comentario": "A definição diz “independentemente de encontrar-se estacionado em local permitido”.",
+          "dispositivo": "CTB, Anexo I (veículo em estado de abandono)"
+        },
+        {
+          "id": "a4-q26",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Utilitário é o veículo misto caracterizado pela versatilidade do seu uso, inclusive fora de estrada.",
+          "gabarito": "C",
+          "comentario": "Certo. Utilitário é um veículo misto caracterizado pela versatilidade de uso, inclusive fora de estrada (Anexo I). Todo utilitário é veículo misto, mas nem todo misto é utilitário. Um item que o chamasse de veículo de carga ou de passageiros estaria errado.",
+          "dispositivo": "CTB, Anexo I (utilitário)"
+        },
+        {
+          "id": "a4-q49",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Caminhonete é o veículo misto destinado ao transporte de passageiros e carga no mesmo compartimento.",
+          "gabarito": "E",
+          "comentario": "Passo a passo: o item descreve a CAMIONETA (veículo misto destinado ao transporte de passageiros e carga no mesmo compartimento). A caminhonete é o veículo destinado ao transporte de carga com peso bruto total de até 3.500 kg. Item ERRADO. Pegadinha da banca: trocar dois nomes parecidos. Macete: caminhoNETE tem carga; camioNETA é mista (gente e carga juntas).",
+          "dispositivo": "CTB, Anexo I (caminhonete e camioneta)"
+        }
+      ]
+    },
+    {
+      "id": "a4-b6",
+      "titulo": "Duas rodas, ciclos, triciclos, quadriciclos e tração animal",
+      "incidencia": "media",
+      "lei": {
+        "artigo": "CTB, Anexo I",
+        "texto": "CICLOMOTOR - veículo de 2 (duas) ou 3 (três) rodas, provido de motor de combustão interna, cuja cilindrada não exceda a 50 cm³ (cinquenta centímetros cúbicos), equivalente a 3,05 pol³ (três polegadas cúbicas e cinco centésimos), ou de motor de propulsão elétrica com potência máxima de 4 kW (quatro quilowatts), e cuja velocidade máxima de fabricação não exceda a 50 Km/h (cinquenta quilômetros por hora). (Redação dada pela Lei nº 14.071, de 2020)\n\nMOTONETA - veículo automotor de duas rodas, dirigido por condutor em posição sentada.\n\nTRICICLO - veículo automotor de 3 (três) rodas, com ou sem cabine, dirigido por condutor em posição sentada ou montada, que não possui as características de ciclomotor. (Incluído pela Lei nº 14.599, de 2023)\n\nQUADRICICLO - veículo automotor de 4 (quatro) rodas, com ou sem cabine, com massa em ordem de marcha não superior a 450 kg (quatrocentos e cinquenta quilogramas) para o transporte de passageiros, ou não superior a 600 kg (seiscentos quilogramas) para o transporte de cargas. (Incluído pela Lei nº 14.599, de 2023)\n\nBICICLETA - veículo de propulsão humana, dotado de duas rodas, não sendo, para efeito deste Código, similar à motocicleta, motoneta e ciclomotor.\n\nCICLO - veículo de pelo menos duas rodas a propulsão humana.\n\nBONDE - veículo de propulsão elétrica que se move sobre trilhos.\n\nCARRO DE MÃO - veículo de propulsão humana utilizado no transporte de pequenas cargas.\n\nCARROÇA - veículo de tração animal destinado ao transporte de carga.\n\nCHARRETE - veículo de tração animal destinado ao transporte de pessoas."
+      },
+      "explicacao": "Aqui o jogo é de **números e posição do condutor**. O **ciclomotor** (2 ou 3 rodas) tem **três limites**: **até 50 cm³** de cilindrada (se de combustão) **ou** motor elétrico de **até 4 kW**, e **velocidade máxima de fabricação até 50 km/h**. A **motoneta** é automotor de duas rodas com condutor **sentado** (a **motocicleta**, da Aula 1, é **montada**). **Triciclo**: automotor de **3 rodas** que **não é ciclomotor**. **Quadriciclo**: automotor de **4 rodas** com massa em ordem de marcha de **até 450 kg** (passageiros) ou **até 600 kg** (cargas). A **bicicleta** é de **propulsão humana, duas rodas**, e o CTB deixa claro: **não é similar** à motocicleta, motoneta e ciclomotor. **Ciclo**: pelo menos duas rodas, propulsão humana. E os de tração: **carroça** (animal, **carga**), **charrete** (animal, **pessoas**), **carro de mão** (humana, **pequenas cargas**) e **bonde** (elétrico, **sobre trilhos**).",
+      "resumo": [
+        "Ciclomotor: 2 ou 3 rodas; até 50 cm³ (combustão) ou até 4 kW (elétrico); velocidade máxima de fabricação até 50 km/h.",
+        "Motoneta: automotor de duas rodas, condutor sentado. (Motocicleta: condutor montado.)",
+        "Triciclo: automotor de 3 rodas que não é ciclomotor.",
+        "Quadriciclo: automotor de 4 rodas; massa em ordem de marcha até 450 kg (passageiros) ou 600 kg (cargas).",
+        "Bicicleta: propulsão humana, duas rodas, não similar à motocicleta, motoneta e ciclomotor. Ciclo: pelo menos duas rodas, propulsão humana.",
+        "Carroça: tração animal, carga. Charrete: tração animal, pessoas. Carro de mão: propulsão humana, pequenas cargas. Bonde: elétrico, sobre trilhos."
+      ],
+      "macete": "Ciclomotor: 50 – 4 – 50 (50 cm³, 4 kW, 50 km/h). Motoneta SENTA, motocicleta MONTA. Quadriciclo: 450 (gente) e 600 (carga).",
+      "pegadinhas": [
+        "Trocar os números do ciclomotor (50 cm³, 4 kW, 50 km/h).",
+        "Dizer que a bicicleta é similar à motocicleta, motoneta e ciclomotor.",
+        "Inverter motoneta (sentado) e motocicleta (montado).",
+        "Trocar os 450 kg e 600 kg do quadriciclo (passageiros x cargas).",
+        "Inverter carroça (carga) e charrete (pessoas).",
+        "Dizer que o ciclomotor tem sempre 2 rodas: pode ter 2 ou 3."
+      ],
+      "questoes": [
+        {
+          "id": "a4-q27",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Ciclomotor é o veículo de 2 ou 3 rodas, provido de motor de combustão interna cuja cilindrada não exceda a 50 cm³, ou de motor de propulsão elétrica com potência máxima de 4 kW, e cuja velocidade máxima de fabricação não exceda a 200 km/h.",
+          "gabarito": "E",
+          "comentario": "Errado. O item trocou “50 km/h” por “200 km/h”; o correto é “50 km/h”. Ciclomotor é o veículo de 2 ou 3 rodas com motor de combustão de até 50 cm³ ou motor elétrico de até 4 kW, e velocidade máxima de fabricação de até 50 km/h (Anexo I, redação da Lei 14.071/2020). Os três números são o ponto cobrado: 50 cm³, 4 kW e 50 km/h. A velocidade é a de fabricação do veículo, e não a da via.",
+          "dispositivo": "CTB, Anexo I (ciclomotor)"
+        },
+        {
+          "id": "a4-q28",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Para efeito do CTB, a bicicleta é similar à motocicleta, à motoneta e ao ciclomotor.",
+          "gabarito": "E",
+          "comentario": "A definição afirma o contrário: a bicicleta não é similar à motocicleta, motoneta e ciclomotor.",
+          "dispositivo": "CTB, Anexo I (bicicleta)"
+        },
+        {
+          "id": "a4-q29",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Motoneta é o veículo automotor de duas rodas, dirigido por condutor em posição sentada.",
+          "gabarito": "C",
+          "comentario": "Certo. Motoneta é o veículo automotor de duas rodas dirigido pelo condutor em posição sentada (Anexo I). Na motocicleta, o condutor vai em posição montada. A posição do condutor é o que diferencia as duas.",
+          "dispositivo": "CTB, Anexo I (motoneta)"
+        },
+        {
+          "id": "a4-q30",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Quadriciclo é o veículo automotor de quatro rodas, com ou sem cabine, com massa em ordem de marcha não superior a 1.800 kg para o transporte de passageiros, ou não superior a 600 kg para o transporte de cargas.",
+          "gabarito": "E",
+          "comentario": "Errado. O item trocou “450 kg” por “1.800 kg”; o correto é “450 kg”. Quadriciclo é veículo automotor de quatro rodas, com ou sem cabine, com massa em ordem de marcha de até 450 kg para o transporte de passageiros ou de até 600 kg para o transporte de cargas (Anexo I, incluído pela Lei 14.599/2023). Os números são o ponto cobrado: 450 kg para passageiros e 600 kg para cargas. Trocar os valores torna o item errado.",
+          "dispositivo": "CTB, Anexo I (quadriciclo)"
+        },
+        {
+          "id": "a4-q31",
+          "tipo": "me",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Segundo o Anexo I do CTB, a charrete é o veículo de tração animal destinado ao transporte de:",
+          "opcoes": [
+            "pequenas cargas.",
+            "pessoas.",
+            "carga.",
+            "passageiros e carga simultaneamente.",
+            "animais."
+          ],
+          "gabarito": "B",
+          "comentario": "Charrete é de tração animal para o transporte de pessoas. A carroça é a de tração animal para o transporte de carga.",
+          "dispositivo": "CTB, Anexo I (charrete e carroça)"
+        }
+      ]
+    },
+    {
+      "id": "a4-b7",
+      "titulo": "Composição de veículos e pesos: PBT, PBTC, tara, lotação e tração",
+      "incidencia": "alta",
+      "lei": {
+        "artigo": "CTB, Anexo I",
+        "texto": "CAMINHÃO-TRATOR - veículo automotor destinado a tracionar ou arrastar outro.\n\nTRATOR - veículo automotor construído para realizar trabalho agrícola, de construção e pavimentação e tracionar outros veículos e equipamentos.\n\nREBOQUE - veículo destinado a ser engatado atrás de um veículo automotor.\n\nSEMI-REBOQUE - veículo de um ou mais eixos que se apóia na sua unidade tratora ou é a ela ligado por meio de articulação.\n\nTRAILER - reboque ou semi-reboque tipo casa, com duas, quatro, ou seis rodas, acoplado ou adaptado à traseira de automóvel ou camionete, utilizado em geral em atividades turísticas como alojamento, ou para atividades comerciais.\n\nVEÍCULO ARTICULADO - combinação de veículos acoplados, sendo um deles automotor.\n\nVEÍCULO CONJUGADO - combinação de veículos, sendo o primeiro um veículo automotor e os demais reboques ou equipamentos de trabalho agrícola, construção, terraplenagem ou pavimentação.\n\nPESO BRUTO TOTAL - peso máximo que o veículo transmite ao pavimento, constituído da soma da tara mais a lotação.\n\nPESO BRUTO TOTAL COMBINADO - peso máximo transmitido ao pavimento pela combinação de um caminhão-trator mais seu semi-reboque ou do caminhão mais o seu reboque ou reboques.\n\nCAPACIDADE MÁXIMA DE TRAÇÃO - máximo peso que a unidade de tração é capaz de tracionar, indicado pelo fabricante, baseado em condições sobre suas limitações de geração e multiplicação de momento de força e resistência dos elementos que compõem a transmissão.\n\nTARA - peso próprio do veículo, acrescido dos pesos da carroçaria e equipamento, do combustível, das ferramentas e acessórios, da roda sobressalente, do extintor de incêndio e do fluido de arrefecimento, expresso em quilogramas.\n\nLOTAÇÃO - carga útil máxima, incluindo condutor e passageiros, que o veículo transporta, expressa em quilogramas para os veículos de carga, ou número de pessoas, para os veículos de passageiros.\n\nBALANÇO TRASEIRO - distância entre o plano vertical passando pelos centros das rodas traseiras extremas e o ponto mais recuado do veículo, considerando-se todos os elementos rigidamente fixados ao mesmo."
+      },
+      "explicacao": "Esse bloco é a **base de toda fiscalização de peso e dimensão** na rodovia, que a PRF faz no dia a dia. A conta do **PBT** é simples: **peso bruto total = tara + lotação**. A **tara** é o **peso próprio** do veículo **vazio**, com carroçaria, equipamento, combustível, ferramentas, estepe, extintor e fluido de arrefecimento. A **lotação** é a **carga útil máxima**, **incluindo o condutor e os passageiros** (em **kg** para veículos de carga; em **número de pessoas** para os de passageiros). O **PBTC** é o peso máximo transmitido ao pavimento pela **combinação**: caminhão-trator + semirreboque, ou caminhão + reboque(s). Já a **capacidade máxima de tração (CMT)** é o **máximo peso que a unidade de tração consegue tracionar**, **indicado pelo fabricante**. Nas composições: **reboque** é engatado **atrás** do automotor; **semirreboque** **se apoia na unidade tratora** (ou se liga por articulação); **veículo articulado** é a combinação de veículos **acoplados, um deles automotor**; **veículo conjugado** é o automotor seguido de **reboques ou equipamentos** de trabalho agrícola, construção, terraplenagem ou pavimentação. O **balanço traseiro** é a distância entre o **centro das rodas traseiras extremas** e o **ponto mais recuado** do veículo.",
+      "resumo": [
+        "PBT = tara + lotação (peso máximo que o veículo transmite ao pavimento).",
+        "Tara: peso próprio, com carroçaria, equipamento, combustível, ferramentas, estepe, extintor e fluido de arrefecimento.",
+        "Lotação: carga útil máxima, incluindo condutor e passageiros (kg para carga; pessoas para passageiros).",
+        "PBTC: peso máximo transmitido ao pavimento pela combinação (caminhão-trator + semirreboque, ou caminhão + reboque(s)).",
+        "CMT: máximo peso que a unidade de tração tracionar, indicado pelo fabricante.",
+        "Reboque: engatado atrás do automotor. Semirreboque: apoia-se na unidade tratora ou liga-se por articulação.",
+        "Veículo articulado: combinação de veículos acoplados, um deles automotor. Veículo conjugado: automotor + reboques ou equipamentos de trabalho.",
+        "Balanço traseiro: do centro das rodas traseiras extremas ao ponto mais recuado."
+      ],
+      "macete": "PBT = TARA + LOTAÇÃO. A lotação INCLUI o condutor. PBTC é o peso da COMBINAÇÃO. CMT é quanto a unidade de tração PUXA (o fabricante diz).",
+      "pegadinhas": [
+        "Dizer que o PBT é a soma da tara com a carga, esquecendo condutor e passageiros na lotação.",
+        "Dizer que a lotação exclui o condutor.",
+        "Confundir PBT (um veículo) com PBTC (combinação).",
+        "Dizer que a capacidade máxima de tração é definida pelo CONTRAN: é indicada pelo fabricante.",
+        "Trocar reboque (engatado atrás) por semirreboque (apoiado na unidade tratora).",
+        "Confundir veículo articulado com veículo conjugado."
+      ],
+      "questoes": [
+        {
+          "id": "a4-p04",
+          "tipo": "me",
+          "fonte": {
+            "origem": "prova",
+            "texto": "Pref. de Pindamonhangaba 2023 · Vunesp",
+            "conferido": true
+          },
+          "enunciado": "Peso próprio do veículo, acrescido dos pesos da carroçaria e equipamento, do combustível, das ferramentas e acessórios, da roda sobressalente, do extintor de incêndio e do fluido de arrefecimento, expresso em quilogramas, de acordo com o Anexo I do CTB, é denominado:",
+          "opcoes": [
+            "CMT.",
+            "Carga líquida.",
+            "PBT.",
+            "Carga combinada.",
+            "TARA."
+          ],
+          "gabarito": "E",
+          "comentario": "É a definição literal de tara. O PBT é a soma da tara com a lotação.",
+          "dispositivo": "CTB, Anexo I (tara)"
+        },
+        {
+          "id": "a4-q32",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Peso bruto total é o peso máximo que o veículo transmite ao pavimento, constituído da soma da tara mais a lotação.",
+          "gabarito": "C",
+          "comentario": "Certo. Peso bruto total (PBT) é o peso máximo que o veículo transmite ao pavimento, formado pela soma da tara com a lotação (Anexo I). Fórmula: PBT = tara + lotação. A tara é o peso próprio do veículo, com carroçaria, equipamentos, combustível, ferramentas, estepe, extintor e fluido de arrefecimento; a lotação é a carga útil máxima, incluindo condutor e passageiros.",
+          "dispositivo": "CTB, Anexo I (peso bruto total)"
+        },
+        {
+          "id": "a4-q33",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Lotação é a carga útil máxima, incluindo condutor e passageiros, que o veículo transporta, expressa em quilogramas para os veículos de carga, ou número de pessoas, para os veículos de passageiros.",
+          "gabarito": "C",
+          "comentario": "Certo. Lotação é a carga útil máxima, incluindo condutor e passageiros, que o veículo transporta (Anexo I). Vem em quilogramas para os veículos de carga e em número de pessoas para os veículos de passageiros. Atenção: na lotação, o condutor entra na conta.",
+          "dispositivo": "CTB, Anexo I (lotação)"
+        },
+        {
+          "id": "a4-q34",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Peso bruto total combinado é o peso máximo transmitido ao pavimento pela combinação de um caminhão-trator mais seu semirreboque ou do caminhão mais o seu reboque ou reboques.",
+          "gabarito": "C",
+          "comentario": "Certo. Peso bruto total combinado (PBTC) é o peso máximo transmitido ao pavimento pela combinação de um caminhão-trator com seu semirreboque, ou do caminhão com seu reboque ou reboques (Anexo I). A diferença para o PBT: o PBT é de um veículo só (tara mais lotação); o PBTC é do conjunto combinado.",
+          "dispositivo": "CTB, Anexo I (peso bruto total combinado)"
+        },
+        {
+          "id": "a4-q35",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "A capacidade máxima de tração é o máximo peso que a unidade de tração é capaz de tracionar, definido pelo CONTRAN para cada categoria de veículo.",
+          "gabarito": "E",
+          "comentario": "A definição diz que é indicada pelo fabricante, com base nas limitações de geração e multiplicação de momento de força e resistência dos elementos da transmissão.",
+          "dispositivo": "CTB, Anexo I (capacidade máxima de tração)"
+        },
+        {
+          "id": "a4-q36",
+          "tipo": "me",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "A combinação de veículos, sendo o primeiro um veículo automotor e os demais reboques ou equipamentos de trabalho agrícola, de construção, terraplenagem ou pavimentação, é denominada:",
+          "opcoes": [
+            "veículo articulado.",
+            "veículo conjugado.",
+            "semirreboque.",
+            "veículo especial.",
+            "trailer."
+          ],
+          "gabarito": "B",
+          "comentario": "É a definição de veículo conjugado. O veículo articulado é a combinação de veículos acoplados, sendo um deles automotor.",
+          "dispositivo": "CTB, Anexo I (veículo conjugado e veículo articulado)"
+        },
+        {
+          "id": "a4-q37",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Semirreboque é o veículo de um ou mais eixos que se apoia na sua unidade tratora ou é a ela ligado por meio de articulação.",
+          "gabarito": "C",
+          "comentario": "Certo. Semirreboque é o veículo de um ou mais eixos que se apoia na sua unidade tratora ou é ligado a ela por articulação (Anexo I). Já o reboque é o veículo destinado a ser engatado atrás de um veículo automotor. A diferença está no apoio na unidade tratora (semirreboque) e no engate atrás do veículo automotor (reboque).",
+          "dispositivo": "CTB, Anexo I (semirreboque)"
+        }
+      ]
+    },
+    {
+      "id": "a4-b8",
+      "titulo": "Sinalização, gestos, apito, luzes e freios",
+      "incidencia": "media",
+      "lei": {
+        "artigo": "CTB, Anexo I",
+        "texto": "SINAIS DE TRÂNSITO - elementos de sinalização viária que se utilizam de placas, marcas viárias, equipamentos de controle luminosos, dispositivos auxiliares, apitos e gestos, destinados exclusivamente a ordenar ou dirigir o trânsito dos veículos e pedestres.\n\nSINALIZAÇÃO - conjunto de sinais de trânsito e dispositivos de segurança colocados na via pública com o objetivo de garantir sua utilização adequada, possibilitando melhor fluidez no trânsito e maior segurança dos veículos e pedestres que nela circulam.\n\nMARCAS VIÁRIAS - conjunto de sinais constituídos de linhas, marcações, símbolos ou legendas, em tipos e cores diversas, apostos ao pavimento da via.\n\nPLACAS - elementos colocados na posição vertical, fixados ao lado ou suspensos sobre a pista, transmitindo mensagens de caráter permanente e, eventualmente, variáveis, mediante símbolo ou legendas pré-reconhecidas e legalmente instituídas como sinais de trânsito.\n\nGESTOS DE AGENTES - movimentos convencionais de braço, adotados exclusivamente pelos agentes de autoridades de trânsito nas vias, para orientar, indicar o direito de passagem dos veículos ou pedestres ou emitir ordens, sobrepondo-se ou completando outra sinalização ou norma constante deste Código.\n\nGESTOS DE CONDUTORES - movimentos convencionais de braço, adotados exclusivamente pelos condutores, para orientar ou indicar que vão efetuar uma manobra de mudança de direção, redução brusca de velocidade ou parada.\n\nSONS POR APITO - sinais sonoros, emitidos exclusivamente pelos agentes da autoridade de trânsito nas vias, para orientar ou indicar o direito de passagem dos veículos ou pedestres, sobrepondo-se ou completando sinalização existente no local ou norma estabelecida neste Código.\n\nFOCO DE PEDESTRES - indicação luminosa de permissão ou impedimento de locomoção na faixa apropriada.\n\nDISPOSITIVO DE SEGURANÇA - qualquer elemento que tenha a função específica de proporcionar maior segurança ao usuário da via, alertando-o sobre situações de perigo que possam colocar em risco sua integridade física e dos demais usuários da via, ou danificar seriamente o veículo.\n\nCATADIÓPTRICO - dispositivo de reflexão e refração da luz utilizado na sinalização de vias e veículos (olho-de-gato).\n\nLUZ ALTA - facho de luz do veículo destinado a iluminar a via até uma grande distância do veículo.\n\nLUZ BAIXA - facho de luz do veículo destinada a iluminar a via diante do veículo, sem ocasionar ofuscamento ou incômodo injustificáveis aos condutores e outros usuários da via que venham em sentido contrário.\n\nLUZ DE FREIO - luz do veículo destinada a indicar aos demais usuários da via, que se encontram atrás do veículo, que o condutor está aplicando o freio de serviço.\n\nLUZ DE MARCHA À RÉ - luz do veículo destinada a iluminar atrás do veículo e advertir aos demais usuários da via que o veículo está efetuando ou a ponto de efetuar uma manobra de marcha à ré.\n\nLUZ DE NEBLINA - luz do veículo destinada a aumentar a iluminação da via em caso de neblina, chuva forte ou nuvens de pó.\n\nPISCA-ALERTA - luz intermitente do veículo, utilizada em caráter de advertência, destinada a indicar aos demais usuários da via que o veículo está imobilizado ou em situação de emergência.\n\nFREIO DE ESTACIONAMENTO - dispositivo destinado a manter o veículo imóvel na ausência do condutor ou, no caso de um reboque, se este se encontra desengatado.\n\nFREIO DE SEGURANÇA OU MOTOR - dispositivo destinado a diminuir a marcha do veículo no caso de falha do freio de serviço.\n\nFREIO DE SERVIÇO - dispositivo destinado a provocar a diminuição da marcha do veículo ou pará-lo."
+      },
+      "explicacao": "Esse bloco é o **vocabulário da sinalização**, que será usado na aula de sinalização. Os **sinais de trânsito** são **placas, marcas viárias, equipamentos luminosos, dispositivos auxiliares, apitos e gestos**, **exclusivamente** para ordenar ou dirigir o trânsito. A **sinalização** é o **conjunto** de sinais **mais dispositivos de segurança** na via. **Marcas viárias** são as **linhas, marcações, símbolos e legendas no pavimento**; **placas** são elementos **verticais**. **Quem usa o quê (pegadinha clássica):** os **gestos de agentes** e os **sons por apito** são **exclusivos dos agentes da autoridade de trânsito** (e **se sobrepõem** à sinalização e às normas); os **gestos de condutores** são **exclusivos dos condutores** (mudança de direção, redução brusca de velocidade ou parada). **Luzes:** **alta** (grande distância), **baixa** (sem ofuscar quem vem em sentido contrário), **de freio** (indica a quem está atrás que o condutor aplica o **freio de serviço**), **de ré**, **de neblina** (neblina, **chuva forte ou nuvens de pó**), **pisca-alerta** (luz **intermitente**, veículo **imobilizado ou em emergência**). **Freios:** **de serviço** (diminui a marcha ou para), **de segurança ou motor** (**falha do freio de serviço**) e **de estacionamento** (**manter imóvel** na ausência do condutor, ou o reboque desengatado).",
+      "resumo": [
+        "Sinais de trânsito: placas, marcas viárias, equipamentos luminosos, dispositivos auxiliares, apitos e gestos.",
+        "Marcas viárias: linhas, marcações, símbolos ou legendas no pavimento. Placas: elementos verticais.",
+        "Gestos de agentes e sons por apito: exclusivos dos agentes da autoridade de trânsito; sobrepõem-se à sinalização.",
+        "Gestos de condutores: exclusivos dos condutores (mudança de direção, redução brusca de velocidade ou parada).",
+        "Luz alta: grande distância. Luz baixa: sem ofuscar. Luz de neblina: neblina, chuva forte ou nuvens de pó.",
+        "Pisca-alerta: luz intermitente para veículo imobilizado ou em emergência.",
+        "Freio de serviço: diminui ou para. Freio de segurança ou motor: falha do de serviço. Freio de estacionamento: mantém imóvel na ausência do condutor.",
+        "Catadióptrico: dispositivo de reflexão e refração da luz (olho-de-gato)."
+      ],
+      "macete": "APITO e gesto de AGENTE: só o agente. Gesto de CONDUTOR: só o condutor. Freio: SERVIÇO usa, SEGURANÇA salva (se o de serviço falha), ESTACIONAMENTO segura parado.",
+      "pegadinhas": [
+        "Dizer que os condutores podem usar apito, ou que o agente usa os gestos dos condutores.",
+        "Dizer que os gestos de agentes não se sobrepõem à sinalização existente.",
+        "Trocar freio de segurança por freio de estacionamento.",
+        "Dizer que a luz de neblina serve para qualquer condição de chuva (a lei diz neblina, chuva forte ou nuvens de pó).",
+        "Confundir marcas viárias (no pavimento) com placas (verticais).",
+        "Dizer que o pisca-alerta indica mudança de direção: indica imobilização ou emergência."
+      ],
+      "questoes": [
+        {
+          "id": "a4-p05",
+          "tipo": "me",
+          "fonte": {
+            "origem": "prova",
+            "texto": "SAME FM 2023 · Vunesp",
+            "conferido": true
+          },
+          "enunciado": "O conjunto de sinais constituídos de linhas, marcações, símbolos ou legendas, em tipos e cores diversas, apostos ao pavimento da via, de acordo com o Anexo I do CTB, é denominado:",
+          "opcoes": [
+            "placas de advertência.",
+            "marcas viárias.",
+            "placas de regulamentação.",
+            "placas de orientação de destino.",
+            "placas de serviços auxiliares."
+          ],
+          "gabarito": "B",
+          "comentario": "Alternativa B. Marcas viárias são o conjunto de sinais formados por linhas, marcações, símbolos ou legendas, em tipos e cores diversas, apostos ao pavimento da via (Anexo I). A pista é “apostos ao pavimento”: estão no chão. As placas (A, C, D, E) são elementos colocados na posição vertical, fixados ao lado ou suspensos sobre a pista.",
+          "dispositivo": "CTB, Anexo I (marcas viárias)"
+        },
+        {
+          "id": "a4-q38",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Gestos de agentes são movimentos convencionais de braço adotados exclusivamente pelos agentes de autoridades de trânsito nas vias, sobrepondo-se ou completando outra sinalização ou norma constante do Código.",
+          "gabarito": "C",
+          "comentario": "Certo. Gestos de agentes são movimentos convencionais de braço, adotados exclusivamente pelos agentes da autoridade de trânsito, para orientar, indicar o direito de passagem ou emitir ordens, e se sobrepõem ou completam outra sinalização ou norma do Código (Anexo I). Não confunda com gestos de condutores, que também são movimentos de braço, mas usados exclusivamente pelo condutor para indicar mudança de direção, redução brusca de velocidade ou parada.",
+          "dispositivo": "CTB, Anexo I (gestos de agentes)"
+        },
+        {
+          "id": "a4-q39",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Os sons por apito são sinais sonoros emitidos exclusivamente pelos agentes da autoridade de trânsito nas vias, para orientar ou indicar o direito de passagem dos veículos ou pedestres.",
+          "gabarito": "C",
+          "comentario": "Certo. Sons por apito são sinais sonoros emitidos exclusivamente pelos agentes da autoridade de trânsito nas vias, para orientar ou indicar o direito de passagem de veículos ou pedestres, e se sobrepõem ou completam a sinalização do local ou norma do Código (Anexo I). A palavra “exclusivamente” é a pista: o apito, como sinal de trânsito, é privativo dos agentes.",
+          "dispositivo": "CTB, Anexo I (sons por apito)"
+        },
+        {
+          "id": "a4-q40",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Os gestos de condutores são movimentos convencionais de braço adotados pelos condutores e também pelos agentes de trânsito para ordenar o fluxo de veículos.",
+          "gabarito": "E",
+          "comentario": "Os gestos de condutores são adotados exclusivamente pelos condutores, para indicar manobra de mudança de direção, redução brusca de velocidade ou parada. Ordenar o fluxo é função dos gestos de agentes.",
+          "dispositivo": "CTB, Anexo I (gestos de condutores)"
+        },
+        {
+          "id": "a4-q41",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Pisca-alerta é a luz intermitente do veículo, utilizada em caráter de advertência, destinada a indicar aos demais usuários da via que o veículo está imobilizado ou em situação de emergência.",
+          "gabarito": "C",
+          "comentario": "Certo. Pisca-alerta é a luz intermitente do veículo, usada em caráter de advertência, para indicar aos demais usuários da via que o veículo está imobilizado ou em situação de emergência (Anexo I). Isso combina com o art. 40, V: imobilização, emergência ou quando a regulamentação da via determinar. A indicação de mudança de direção é função da luz indicadora de direção, e não do pisca-alerta.",
+          "dispositivo": "CTB, Anexo I (pisca-alerta)"
+        },
+        {
+          "id": "a4-q42",
+          "tipo": "me",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Segundo o Anexo I do CTB, a luz de neblina é a luz do veículo destinada a aumentar a iluminação da via em caso de:",
+          "opcoes": [
+            "neblina, chuva forte ou nuvens de pó.",
+            "qualquer chuva, ainda que fraca.",
+            "trânsito em túneis sem iluminação.",
+            "imobilização do veículo em emergência.",
+            "estacionamento durante a noite."
+          ],
+          "gabarito": "A",
+          "comentario": "Alternativa A. A luz de neblina serve para aumentar a iluminação da via em caso de neblina, chuva forte ou nuvens de pó (Anexo I). Não confunda com a luz alta, que ilumina a via até uma grande distância do veículo, nem com a luz baixa, que ilumina a via diante do veículo sem ofuscar quem vem em sentido contrário.",
+          "dispositivo": "CTB, Anexo I (luz de neblina)"
+        },
+        {
+          "id": "a4-q43",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Freio de segurança ou motor é o dispositivo destinado a manter o veículo imóvel na ausência do condutor.",
+          "gabarito": "E",
+          "comentario": "Esse é o freio de estacionamento. O freio de segurança ou motor diminui a marcha do veículo no caso de falha do freio de serviço.",
+          "dispositivo": "CTB, Anexo I (freio de segurança ou motor e freio de estacionamento)"
+        }
+      ]
+    },
+    {
+      "id": "a4-b9",
+      "titulo": "Etilômetro, licenciamento, Renavam, Renach e regulamentação da via",
+      "incidencia": "media",
+      "lei": {
+        "artigo": "CTB, Anexo I",
+        "texto": "ETILÔMETRO - aparelho destinado à medição do teor alcoólico no ar alveolar. (Incluído pela Lei nº 12.760, de 2012)\n\nAR ALVEOLAR - ar expirado pela boca de um indivíduo, originário dos alvéolos pulmonares. (Incluído pela Lei nº 12.760, de 2012)\n\nLICENCIAMENTO - procedimento anual, relativo a obrigações do proprietário de veículo, comprovado por meio de documento específico (Certificado de Licenciamento Anual).\n\nRENAVAM - Registro Nacional de Veículos Automotores.\n\nRENACH - Registro Nacional de Carteiras de Habilitação. (Redação dada pela Lei nº 14.440, de 2022)\n\nREGULAMENTAÇÃO DA VIA - implantação de sinalização de regulamentação pelo órgão ou entidade competente com circunscrição sobre a via, definindo, entre outros, sentido de direção, tipo de estacionamento, horários e dias."
+      },
+      "explicacao": "Um bloco curto e “de siglas”. O **etilômetro** mede o **teor alcoólico no ar alveolar**, que é o **ar expirado pela boca**, vindo dos **alvéolos pulmonares**. Esses termos reaparecem nas aulas de **embriaguez ao volante** (Res. 432/13), na abordagem de rodovia. O **licenciamento** é **procedimento anual**, ligado às obrigações do **proprietário do veículo**, comprovado pelo **Certificado de Licenciamento Anual**. As siglas: **RENAVAM** = Registro Nacional de **Veículos Automotores**; **RENACH** = Registro Nacional de **Carteiras de Habilitação** (a pegadinha é trocar um pelo outro). E a **regulamentação da via** é a **implantação de sinalização de regulamentação** pelo órgão com circunscrição, definindo **sentido de direção, tipo de estacionamento, horários e dias**.",
+      "resumo": [
+        "Etilômetro: aparelho que mede o teor alcoólico no ar alveolar.",
+        "Ar alveolar: ar expirado pela boca, originário dos alvéolos pulmonares.",
+        "Licenciamento: procedimento anual do proprietário, comprovado pelo Certificado de Licenciamento Anual.",
+        "RENAVAM: Registro Nacional de Veículos Automotores. RENACH: Registro Nacional de Carteiras de Habilitação.",
+        "Regulamentação da via: sinalização de regulamentação pelo órgão com circunscrição (sentido, estacionamento, horários e dias)."
+      ],
+      "macete": "RenaVAM = VeículosAutomotores. RenaCH = CarteiraHabilitação. Etilômetro mede o AR que SAI dos pulmões (alveolar).",
+      "pegadinhas": [
+        "Trocar RENAVAM por RENACH.",
+        "Dizer que o etilômetro mede o álcool no sangue: ele mede no ar alveolar.",
+        "Dizer que o licenciamento é um procedimento feito uma única vez, no registro do veículo.",
+        "Atribuir a regulamentação da via a qualquer órgão: é o competente com circunscrição sobre a via."
+      ],
+      "questoes": [
+        {
+          "id": "a4-q44",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Etilômetro é o aparelho destinado à medição do teor alcoólico no ar alveolar.",
+          "gabarito": "C",
+          "comentario": "Certo. Etilômetro é o aparelho destinado à medição do teor alcoólico no ar alveolar (Anexo I, incluído pela Lei 12.760/2012). Ar alveolar é o ar expirado pela boca, originário dos alvéolos pulmonares. O aparelho mede o ar expirado, e não o sangue.",
+          "dispositivo": "CTB, Anexo I (etilômetro)"
+        },
+        {
+          "id": "a4-q45",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Ar alveolar é o ar expirado pela boca de um indivíduo, originário dos alvéolos pulmonares.",
+          "gabarito": "C",
+          "comentario": "Certo. Ar alveolar é o ar expirado pela boca de um indivíduo, originário dos alvéolos pulmonares (Anexo I). É esse ar que o etilômetro analisa para medir o teor alcoólico. Um item que o definisse como o ar do ambiente ao redor do condutor estaria errado.",
+          "dispositivo": "CTB, Anexo I (ar alveolar)"
+        },
+        {
+          "id": "a4-q46",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Licenciamento é o procedimento anual, relativo a obrigações do proprietário de veículo, comprovado por meio de documento específico (Certificado de Licenciamento Anual).",
+          "gabarito": "C",
+          "comentario": "Certo. Licenciamento é o procedimento anual, relativo às obrigações do proprietário do veículo, comprovado pelo Certificado de Licenciamento Anual (Anexo I). A palavra-chave é “anual”. Na mesma lista de definições: Renavam é o Registro Nacional de Veículos Automotores e Renach é o Registro Nacional de Carteiras de Habilitação.",
+          "dispositivo": "CTB, Anexo I (licenciamento)"
+        },
+        {
+          "id": "a4-q47",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "RENACH é o Registro Nacional de Veículos Automotores.",
+          "gabarito": "E",
+          "comentario": "Essa é a sigla do RENAVAM. O RENACH é o Registro Nacional de Carteiras de Habilitação.",
+          "dispositivo": "CTB, Anexo I (RENAVAM e RENACH)"
+        },
+        {
+          "id": "a4-q48",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Regulamentação da via é a implantação de sinalização de regulamentação pelo órgão ou entidade competente com circunscrição sobre a via, definindo, entre outros, sentido de direção, tipo de estacionamento, horários e dias.",
+          "gabarito": "C",
+          "comentario": "Certo. Regulamentação da via é a implantação de sinalização de regulamentação pelo órgão ou entidade competente com circunscrição sobre a via, definindo, entre outros, sentido de direção, tipo de estacionamento, horários e dias (Anexo I). Quem regulamenta é o órgão com circunscrição sobre a via, e o instrumento é a sinalização de regulamentação.",
+          "dispositivo": "CTB, Anexo I (regulamentação da via)"
+        }
+      ]
+    }
+  ]
+}

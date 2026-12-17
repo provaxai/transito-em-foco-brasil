@@ -1,0 +1,1269 @@
+{
+  "id": "aula-02",
+  "numero": 2,
+  "titulo": "Normas gerais de circulação e conduta (parte 1)",
+  "resumoAula": "CTB, Capítulo III, arts. 26 a 41: deveres do usuário, regras do art. 29 (direita, preferência, faixas, veículos de emergência, ultrapassagem), manobras, luzes e buzina.",
+  "edital": "Lei nº 9.503/1997 (Código de Trânsito Brasileiro) e suas alterações, inclusive as da Lei nº 14.071/2020 (edital PRF/Cebraspe 2021).",
+  "tempoEstimadoMin": 70,
+  "radar": {
+    "baseadoEm": "Questões reais de Legislação de Trânsito do banco do Prova X (provas PRF e demais provas Cebraspe e de outras bancas). Amostra, não estatística oficial.",
+    "peso": "Normas gerais de circulação é o assunto de trânsito mais cobrado nas questões Cebraspe do banco (27 itens), e o art. 29 (preferência, veículos de emergência e ultrapassagem) concentra boa parte deles.",
+    "pegadinhasClassicas": [
+      "Trocar o lado da circulação (direita x esquerda) ou tirar a exigência de sinalização da exceção.",
+      "Dizer que a prioridade de veículos de emergência ou de batedores dispensa as demais normas de circulação.",
+      "Passagem no cruzamento “na velocidade em que estava”: o art. 29, VII, d, exige velocidade reduzida.",
+      "Fazer o pedestre “atravessar rapidamente” na passagem da viatura: ele deve aguardar no passeio.",
+      "“Sempre” ou “nunca” nas regras de ultrapassagem (há exceção do veículo que sinaliza entrar à esquerda e a da sinalização no art. 32).",
+      "Quem é ultrapassado e acelera: o art. 30 proíbe acelerar a marcha.",
+      "Conversão à esquerda direta em via com acostamento: o art. 37 manda aguardar no acostamento, à direita, se não houver local apropriado.",
+      "Luzes: fixar horário para “noite”; recomendar luz alta em via iluminada; dizer que a luz alta em via escura é infração.",
+      "Buzina para avisar ultrapassagem dentro da cidade: só é permitida fora das áreas urbanas.",
+      "Redação antiga (Leis 14.071/2020, 14.440/2022 e 14.599/2023): confira sempre o texto atual."
+    ]
+  },
+  "blocos": [
+    {
+      "id": "a2-b1",
+      "titulo": "Arts. 26 a 28: deveres do usuário e do condutor",
+      "incidencia": "baixa",
+      "lei": {
+        "artigo": "CTB, arts. 26, 27 e 28",
+        "texto": "Art. 26. Os usuários das vias terrestres devem:\n\nI - abster-se de todo ato que possa constituir perigo ou obstáculo para o trânsito de veículos, de pessoas ou de animais, ou ainda causar danos a propriedades públicas ou privadas;\n\nII - abster-se de obstruir o trânsito ou torná-lo perigoso, atirando, depositando ou abandonando na via objetos ou substâncias, ou nela criando qualquer outro obstáculo.\n\nArt. 27. Antes de colocar o veículo em circulação nas vias públicas, o condutor deverá verificar a existência e as boas condições de funcionamento dos equipamentos de uso obrigatório, bem como assegurar-se da existência de combustível suficiente para chegar ao local de destino.\n\nArt. 28. O condutor deverá, a todo momento, ter domínio de seu veículo, dirigindo-o com atenção e cuidados indispensáveis à segurança do trânsito."
+      },
+      "explicacao": "São os três artigos “de conduta geral”. O art. 26 vale para **todos os usuários da via**, e não só para quem dirige: pedestre, ciclista e passageiro também não podem criar perigo ou obstáculo, nem jogar ou abandonar objeto na pista. Na rodovia, é o pneu estourado largado no meio da faixa ou a carga que cai e fica ali. O art. 27 é a conferência **antes de sair**: equipamentos obrigatórios funcionando e combustível suficiente **até o destino**. O art. 28 pede **domínio do veículo, a todo momento**, com atenção e cuidados indispensáveis. A banca costuma trocar “usuários” por “condutores” ou colocar uma condição que o artigo não traz.",
+      "resumo": [
+        "Art. 26: dever de todos os usuários da via (não só condutores).",
+        "Não criar perigo, obstáculo ou dano; não atirar, depositar ou abandonar objetos na via.",
+        "Art. 27: verificar equipamentos obrigatórios e combustível suficiente até o destino.",
+        "Art. 28: domínio do veículo a todo momento, com atenção e cuidados."
+      ],
+      "macete": "26 = todos os usuários; 27 = antes de sair (equipamentos e combustível); 28 = domínio e atenção o tempo todo.",
+      "pegadinhas": [
+        "Restringir o art. 26 apenas aos condutores.",
+        "Combustível “para o trajeto do dia” ou “para o primeiro posto”: a lei diz “para chegar ao local de destino”.",
+        "Dizer que o domínio do veículo só é exigido em situação de risco: é “a todo momento”."
+      ],
+      "questoes": [
+        {
+          "id": "a2-q01",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Antes de colocar o veículo em circulação nas vias públicas, o condutor deverá verificar a existência e as boas condições de funcionamento dos equipamentos de uso facultativo, bem como assegurar-se da existência de combustível suficiente para chegar ao local de destino.",
+          "gabarito": "E",
+          "comentario": "Errado. O item trocou “obrigatório” por “facultativo”; o correto é “obrigatório”. Antes de pôr o veículo em circulação, o condutor deve conferir duas coisas: se os equipamentos de uso obrigatório existem e funcionam bem, e se há combustível suficiente para chegar ao destino (art. 27). Um item que trocasse “combustível suficiente para chegar ao destino” por “tanque cheio”, ou que tirasse a conferência dos equipamentos, estaria errado.",
+          "dispositivo": "CTB, art. 27"
+        },
+        {
+          "id": "a2-q02",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O dever de abster-se de obstruir o trânsito, atirando, depositando ou abandonando objetos ou substâncias na via, aplica-se apenas aos condutores de veículos automotores.",
+          "gabarito": "E",
+          "comentario": "O art. 26 se dirige aos “usuários das vias terrestres”, o que inclui pedestres, ciclistas e passageiros, e não apenas os condutores de automotores.",
+          "dispositivo": "CTB, art. 26, II"
+        },
+        {
+          "id": "a2-q03",
+          "tipo": "me",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Segundo o art. 28 do CTB, o condutor deverá:",
+          "opcoes": [
+            "ter domínio de seu veículo apenas quando houver sinalização de advertência na via.",
+            "ter domínio de seu veículo a todo momento, dirigindo-o com atenção e cuidados indispensáveis à segurança do trânsito.",
+            "dirigir com atenção redobrada somente nas rodovias de pista simples.",
+            "manter o domínio do veículo apenas em vias urbanas.",
+            "dispensar cuidados especiais quando as condições da via forem boas."
+          ],
+          "gabarito": "B",
+          "comentario": "O art. 28 exige domínio do veículo a todo momento, com atenção e cuidados indispensáveis à segurança do trânsito, sem condicionar a tipo de via ou de situação.",
+          "dispositivo": "CTB, art. 28"
+        },
+        {
+          "id": "a2-q27",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Os usuários das vias terrestres devem abster-se de obstruir o trânsito ou torná-lo perigoso, atirando, depositando ou abandonando na via objetos ou substâncias, ou nela criando qualquer outro obstáculo.",
+          "gabarito": "C",
+          "comentario": "Passo a passo: o item repete o art. 26, II. Os usuários das vias devem abster-se de obstruir o trânsito ou torná-lo perigoso atirando, depositando ou abandonando objetos ou substâncias, ou criando qualquer outro obstáculo. Item CERTO. Macete: o inciso I trata do perigo e dos danos a propriedades; o inciso II, do que se joga ou deixa na via.",
+          "dispositivo": "CTB, art. 26, II"
+        },
+        {
+          "id": "a2-p28",
+          "tipo": "me",
+          "fonte": {
+            "origem": "prova",
+            "texto": "Pref. de Alto Paraíso de Goiás 2023 · Quadrix",
+            "conferido": true
+          },
+          "enunciado": "Com relação às normas gerais de circulação e conduta no trânsito, assinale a alternativa correta.",
+          "opcoes": [
+            "Antes de colocar o veículo em circulação nas vias públicas, o condutor deverá verificar a existência e as boas condições de funcionamento dos equipamentos de uso obrigatório e facultativo, bem como assegurar-se de que as condições climáticas são favoráveis ao trânsito.",
+            "A circulação de veículos em vias terrestres far-se-á pelo lado esquerdo da via, admitindo-se as exceções devidamente sinalizadas.",
+            "Quando uma pista de rolamento comportar várias faixas de circulação no mesmo sentido, são as da esquerda destinadas ao deslocamento dos veículos mais lentos e de maior porte, quando não houver faixa especial a eles destinada, e as da direita destinadas à ultrapassagem e ao deslocamento dos veículos de maior velocidade.",
+            "O trânsito de veículos sobre passeios e calçadas é terminantemente vedado.",
+            "A ultrapassagem de outro veículo em movimento deverá ser feita pela esquerda, obedecida a sinalização regulamentar e as demais normas legais, exceto quando o veículo a ser ultrapassado estiver sinalizando o propósito de entrar à esquerda."
+          ],
+          "gabarito": "E",
+          "comentario": "Passo a passo: a E reproduz a regra geral de ultrapassagem do art. 29, IX: pela esquerda, obedecida a sinalização e as demais normas, exceto quando o veículo à frente sinalizar o propósito de entrar à esquerda. A A erra: o art. 27 fala dos equipamentos de uso OBRIGATÓRIO e do combustível, não de equipamentos facultativos nem de condições climáticas. A B erra: a circulação é pelo lado DIREITO (art. 29, I). A C inverte as faixas: as da direita são dos veículos mais lentos e de maior porte, e as da esquerda, da ultrapassagem. A D erra: o trânsito sobre passeios e calçadas é permitido para entrar ou sair de imóveis ou áreas especiais de estacionamento (art. 29, V).",
+          "dispositivo": "CTB, arts. 27, 29 e 30"
+        },
+        {
+          "id": "a2-p32",
+          "tipo": "me",
+          "fonte": {
+            "origem": "prova",
+            "texto": "PRF 2008 · Cespe",
+            "conferido": true
+          },
+          "enunciado": "Assinale a opção que está em harmonia com as normas gerais de circulação previstas no CTB.",
+          "opcoes": [
+            "Embora seja recomendável que, antes de colocar o veículo em circulação nas vias públicas, o condutor verifique a existência de combustível suficiente para chegar ao local de destino, não há no CTB previsão expressa a esse respeito.",
+            "O trânsito de veículos nas vias terrestres abertas à circulação deve ocorrer pelo lado direito da via, não se admitindo exceções quanto a isso.",
+            "Quando uma pista de rolamento comportar várias faixas de circulação no mesmo sentido, são as da esquerda as destinadas ao deslocamento dos veículos mais lentos e de maior porte, quando não houver faixa especial a eles destinada, e as da direita, destinadas à ultrapassagem e ao deslocamento dos veículos de maior velocidade.",
+            "O trânsito de veículos sobre passeios e calçadas só poderá ocorrer para que se adentre ou se saia dos imóveis ou áreas especiais de estacionamento e tal restrição não se aplica aos acostamentos.",
+            "Quando veículos, transitando por fluxos que se cruzem, se aproximarem de local não sinalizado, terá preferência de passagem, no caso de rotatória, aquele que estiver circulando por ela."
+          ],
+          "gabarito": "E",
+          "comentario": "Passo a passo: a E reproduz o art. 29, III, b: na rotatória, tem preferência quem já está circulando por ela. A A erra: o art. 27 manda o condutor verificar combustível suficiente. A B erra: o art. 29, I, admite exceções devidamente sinalizadas. A C inverte as faixas: as da DIREITA são dos mais lentos e de maior porte. A D erra: o trânsito sobre passeios e calçadas só pode ocorrer para entrar ou sair de imóveis ou áreas especiais de estacionamento, e a mesma regra vale para os acostamentos (art. 29, V).",
+          "dispositivo": "CTB, arts. 27 e 29"
+        }
+      ]
+    },
+    {
+      "id": "a2-b2",
+      "titulo": "Art. 29, I e II e § 2º: lado direito, distância e quem protege quem",
+      "incidencia": "alta",
+      "lei": {
+        "artigo": "CTB, art. 29, I, II e § 2º",
+        "texto": "Art. 29. O trânsito de veículos nas vias terrestres abertas à circulação obedecerá às seguintes normas:\n\nI - a circulação far-se-á pelo lado direito da via, admitindo-se as exceções devidamente sinalizadas;\n\nII - o condutor deverá guardar distância de segurança lateral e frontal entre o seu e os demais veículos, bem como em relação ao bordo da pista, considerando-se, no momento, a velocidade e as condições do local, da circulação, do veículo e as condições climáticas;\n\n(...)\n\n§ 2º Respeitadas as normas de circulação e conduta estabelecidas neste artigo, em ordem decrescente, os veículos de maior porte serão sempre responsáveis pela segurança dos menores, os motorizados pelos não motorizados e, juntos, pela incolumidade dos pedestres."
+      },
+      "explicacao": "O art. 29 é o “coração” das normas de circulação, e cai em prova do começo ao fim. Comece por aqui: a regra é **circular pela direita**, e só vale exceção se estiver **devidamente sinalizada**. A distância de segurança é **lateral e frontal**, e também em relação ao **bordo da pista**; o condutor mede no momento, pela velocidade e pelas condições do local, da circulação, do veículo e do clima. E o § 2º é a regra da **responsabilidade em cascata**: o maior protege o menor, o motorizado protege o não motorizado, e todos juntos protegem o pedestre. Na rodovia, o caminhão é responsável pela segurança do carro, o carro pela moto e a moto pela bicicleta.",
+      "resumo": [
+        "Circulação pelo lado direito; exceção só se sinalizada.",
+        "Distância de segurança lateral e frontal, e em relação ao bordo da pista.",
+        "A distância considera velocidade e condições do local, da circulação, do veículo e do clima.",
+        "§ 2º: maior porte protege o menor; motorizado protege o não motorizado; juntos, protegem o pedestre."
+      ],
+      "macete": "Cascata da proteção: GRANDE → pequeno → MOTORIZADO → não motorizado → todos → PEDESTRE.",
+      "pegadinhas": [
+        "“Lado esquerdo” no lugar de “lado direito”.",
+        "Exceção à circulação pela direita “a critério do condutor”: só vale se sinalizada.",
+        "Inverter a cascata: dizer que o menor é responsável pela segurança do maior.",
+        "Esquecer o “bordo da pista” na distância de segurança."
+      ],
+      "questoes": [
+        {
+          "id": "a2-p01",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "prova",
+            "texto": "CRECI 6 (PR) 2023 · Quadrix",
+            "conferido": true
+          },
+          "enunciado": "A circulação do trânsito de veículos nas vias terrestres far-se-á, em regra, pelo lado esquerdo da via, admitindo-se as exceções devidamente sinalizadas.",
+          "gabarito": "E",
+          "comentario": "A regra é a circulação pelo lado direito da via (art. 29, I). O item troca o lado.",
+          "dispositivo": "CTB, art. 29, I"
+        },
+        {
+          "id": "a2-p02",
+          "tipo": "me",
+          "fonte": {
+            "origem": "prova",
+            "texto": "Pref. de Itapevi 2023 · Vunesp",
+            "conferido": true
+          },
+          "enunciado": "De acordo com o Código de Trânsito Brasileiro, a circulação deve ser feita pela direita da via, exceto:",
+          "opcoes": [
+            "em dias de muita chuva e pista escorregadia.",
+            "quando existir algumas irregularidades na pista.",
+            "se houver placa de regulamentação indicando o contrário.",
+            "em situações de visibilidade muito ruim.",
+            "quando a via apresentar curvas muito abertas."
+          ],
+          "gabarito": "C",
+          "comentario": "A exceção à circulação pela direita só existe quando devidamente sinalizada (art. 29, I). Chuva, irregularidades, má visibilidade ou curvas não autorizam circular pela esquerda.",
+          "dispositivo": "CTB, art. 29, I"
+        },
+        {
+          "id": "a2-q04",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Respeitadas as normas de circulação e conduta do art. 29, os veículos de maior porte são sempre responsáveis pela segurança dos menores, os motorizados pelos não motorizados e, juntos, pela incolumidade dos pedestres.",
+          "gabarito": "C",
+          "comentario": "É a redação do § 2º do art. 29: responsabilidade em ordem decrescente de porte e, em conjunto, pela incolumidade dos pedestres.",
+          "dispositivo": "CTB, art. 29, § 2º"
+        },
+        {
+          "id": "a2-q05",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "A distância de segurança que o condutor deve guardar é apenas a frontal, em relação ao veículo que segue à sua frente.",
+          "gabarito": "E",
+          "comentario": "O art. 29, II, exige distância de segurança lateral e frontal entre o seu e os demais veículos, bem como em relação ao bordo da pista.",
+          "dispositivo": "CTB, art. 29, II"
+        },
+        {
+          "id": "a2-p26",
+          "tipo": "me",
+          "fonte": {
+            "origem": "prova",
+            "texto": "TRT 18ª Região 2023 · FCC",
+            "conferido": true
+          },
+          "enunciado": "De acordo com o Código de Trânsito Brasileiro (CTB), Lei nº 9.503/1997, considere: I. Carroça. II. Automóvel. III. Charrete. IV. Ciclomotor. V. Ciclista desmontado empurrando a bicicleta. Respeitadas as normas de circulação e conduta estabelecidas pelo CTB, é correto afirmar:",
+          "opcoes": [
+            "I é responsável pela segurança de V.",
+            "I é responsável pela segurança de IV.",
+            "V é responsável pela segurança de III.",
+            "IV é responsável pela segurança de II.",
+            "III é responsável pela segurança de II."
+          ],
+          "gabarito": "A",
+          "comentario": "Passo a passo: o art. 29, § 2º, estabelece a ordem de responsabilidade: os veículos de maior porte são sempre responsáveis pela segurança dos menores, os motorizados pelos não motorizados e, juntos, pela incolumidade dos pedestres. Carroça é veículo de tração animal (não motorizado) e o ciclista desmontado empurrando a bicicleta equipara-se ao pedestre (art. 68, § 1º): por isso \"I é responsável pela segurança de V\" está certo (A). Nas demais, a responsabilidade está invertida: B (carroça sobre ciclomotor, que é motorizado), C (pedestre sobre veículo), D (ciclomotor sobre automóvel, de maior porte) e E (charrete sobre automóvel).",
+          "dispositivo": "CTB, art. 29, § 2º"
+        }
+      ]
+    },
+    {
+      "id": "a2-b3",
+      "titulo": "Art. 29, III a V: quem passa primeiro, faixas e acostamento",
+      "incidencia": "alta",
+      "lei": {
+        "artigo": "CTB, art. 29, III, IV e V",
+        "texto": "III - quando veículos, transitando por fluxos que se cruzem, se aproximarem de local não sinalizado, terá preferência de passagem:\n\na) no caso de apenas um fluxo ser proveniente de rodovia, aquele que estiver circulando por ela;\n\nb) no caso de rotatória, aquele que estiver circulando por ela;\n\nc) nos demais casos, o que vier pela direita do condutor;\n\nIV - quando uma pista de rolamento comportar várias faixas de circulação no mesmo sentido, são as da direita destinadas ao deslocamento dos veículos mais lentos e de maior porte, quando não houver faixa especial a eles destinada, e as da esquerda, destinadas à ultrapassagem e ao deslocamento dos veículos de maior velocidade;\n\nV - o trânsito de veículos sobre passeios, calçadas e nos acostamentos, só poderá ocorrer para que se adentre ou se saia dos imóveis ou áreas especiais de estacionamento;"
+      },
+      "explicacao": "Esse bloco cai muito em prova, em geral com casos práticos. **Sem sinalização**, a preferência segue uma escada: (a) se **um só** fluxo vem de **rodovia**, quem está **na rodovia** passa primeiro (na saída de uma estrada vicinal para a BR, quem está na BR tem preferência); (b) na **rotatória**, passa quem **já está circulando nela**; (c) nos **demais casos**, passa quem vem **pela direita**. Nas pistas de várias faixas no mesmo sentido, as da **direita** são dos veículos **mais lentos e de maior porte** (caminhões, ônibus), e as da **esquerda** servem à **ultrapassagem** e aos mais rápidos. Se houver faixa especial para os lentos, o raciocínio muda: o caminhão pode usar a faixa do meio quando a da direita for exclusiva de outro veículo. E o **inciso V** é bem literal: passeio, calçada e acostamento só podem ser usados para **entrar ou sair de imóveis ou áreas especiais de estacionamento**.",
+      "resumo": [
+        "Local não sinalizado: rodovia > rotatória (quem circula nela) > pela direita do condutor.",
+        "Faixas da direita: veículos mais lentos e de maior porte (se não houver faixa especial).",
+        "Faixas da esquerda: ultrapassagem e veículos de maior velocidade.",
+        "Passeios, calçadas e acostamentos: só para entrar ou sair de imóveis ou áreas especiais de estacionamento."
+      ],
+      "macete": "Sem placa: ROdovia, ROtatória, Direita (RO-RO-D). A faixa da direita é a dos pesados e lentos; a da esquerda é para passar.",
+      "pegadinhas": [
+        "Dar preferência a quem “entra” na rotatória em vez de a quem já circula nela.",
+        "Dar preferência ao veículo “de maior porte” ou “mais veloz” no cruzamento não sinalizado.",
+        "Esquecer a exceção do art. 29, IV: “quando não houver faixa especial”.",
+        "Ampliar o inciso V: “carregar ou descarregar” ou “fazer manutenção” não autorizam usar o acostamento."
+      ],
+      "questoes": [
+        {
+          "id": "a2-p03",
+          "tipo": "me",
+          "fonte": {
+            "origem": "prova",
+            "texto": "Pref. de Peruíbe 2023 · Vunesp",
+            "conferido": true
+          },
+          "enunciado": "De acordo com o artigo 29 do Código de Trânsito Brasileiro (CTB), quando veículos, transitando por fluxos que se cruzem, aproximarem-se de local não sinalizado, no caso de apenas um fluxo ser proveniente de rodovia, terá preferência de passagem aquele que estiver:",
+          "opcoes": [
+            "entrando na via secundária.",
+            "circulando por ela.",
+            "transportando produtos perigosos.",
+            "com maior velocidade.",
+            "saindo de uma bifurcação."
+          ],
+          "gabarito": "B",
+          "comentario": "Quando só um dos fluxos vem de rodovia, tem preferência quem está circulando por ela (art. 29, III, a).",
+          "dispositivo": "CTB, art. 29, III, a"
+        },
+        {
+          "id": "a2-p04",
+          "tipo": "me",
+          "fonte": {
+            "origem": "prova",
+            "texto": "Pref. de Itapevi 2023 · Vunesp",
+            "conferido": true
+          },
+          "enunciado": "O artigo 29, inciso V, do Código de Trânsito Brasileiro autoriza que se transite sobre passeios, calçadas e acostamentos (não incorrendo, neste caso, na infração do artigo 193), quando o condutor tiver:",
+          "opcoes": [
+            "intenção de carregar ou descarregar o veículo.",
+            "intenção de entrar ou sair de imóveis.",
+            "que executar um serviço de manutenção.",
+            "que executar uma manobra com o veículo.",
+            "que fazer uma lavagem no veículo."
+          ],
+          "gabarito": "B",
+          "comentario": "O inciso V só autoriza o trânsito sobre passeios, calçadas e acostamentos para que se adentre ou se saia dos imóveis ou áreas especiais de estacionamento.",
+          "dispositivo": "CTB, art. 29, V"
+        },
+        {
+          "id": "a2-p05",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "prova",
+            "texto": "MPU 2015 · Cebraspe",
+            "conferido": true
+          },
+          "enunciado": "Em uma pista de rolamento com três faixas de circulação no mesmo sentido, na qual a faixa da direita é destinada exclusivamente a ônibus, é permitido o tráfego de caminhões pela faixa central, apesar de serem considerados veículos mais lentos e de maior porte.",
+          "gabarito": "C",
+          "comentario": "As faixas da direita são destinadas aos veículos mais lentos e de maior porte “quando não houver faixa especial a eles destinada” (art. 29, IV). Havendo faixa exclusiva para ônibus, os caminhões podem usar a faixa central.",
+          "dispositivo": "CTB, art. 29, IV"
+        },
+        {
+          "id": "a2-q06",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "No caso de rotatória, em local não sinalizado, terá preferência de passagem aquele que estiver circulando por ela.",
+          "gabarito": "C",
+          "comentario": "Certo. Em local não sinalizado, quem já está circulando na rotatória tem a preferência; quem vai entrar espera (art. 29, III, b). Não confunda com a regra do inciso III, c, que dá a preferência a quem vem pela direita nos demais cruzamentos não sinalizados. Na rotatória, vale quem está dentro dela, e não quem vem pela direita.",
+          "dispositivo": "CTB, art. 29, III, b"
+        },
+        {
+          "id": "a2-q07",
+          "tipo": "me",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Em um cruzamento não sinalizado, sem rodovia e sem rotatória, terá preferência de passagem:",
+          "opcoes": [
+            "o veículo de maior porte.",
+            "o veículo que estiver em maior velocidade.",
+            "o que vier pela direita do condutor.",
+            "o que vier pela esquerda do condutor.",
+            "o veículo que chegar primeiro, independentemente do lado."
+          ],
+          "gabarito": "C",
+          "comentario": "Alternativa C. Num cruzamento não sinalizado, sem rodovia e sem rotatória, vale a regra geral do art. 29, III, c: a preferência é de quem vem pela direita do condutor. As exceções estão nas alíneas anteriores: se só um dos fluxos vem de rodovia, tem preferência quem circula por ela (a); na rotatória, quem circula por ela (b).",
+          "dispositivo": "CTB, art. 29, III, c"
+        },
+        {
+          "id": "a2-q08",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Quando uma pista comportar várias faixas no mesmo sentido, as faixas da esquerda são destinadas à ultrapassagem e ao deslocamento dos veículos de maior velocidade.",
+          "gabarito": "C",
+          "comentario": "Art. 29, IV: as da direita para os mais lentos e de maior porte (quando não houver faixa especial); as da esquerda, para a ultrapassagem e os veículos de maior velocidade.",
+          "dispositivo": "CTB, art. 29, IV"
+        },
+        {
+          "id": "a2-q28",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Quando veículos, transitando por fluxos que se cruzem, se aproximarem de local não sinalizado, terá preferência de passagem, no caso de apenas um fluxo ser proveniente de rodovia, aquele que estiver circulando por ela; no caso de rotatória, aquele que estiver circulando por ela; e, nos demais casos, o que vier pela direita do condutor.",
+          "gabarito": "C",
+          "comentario": "Passo a passo: o art. 29, III, define quem tem a preferência em fluxos que se cruzam em local não sinalizado: (a) se só um fluxo vem de rodovia, quem circula por ela; (b) na rotatória, quem circula por ela; (c) nos demais casos, quem vem pela direita do condutor. O item reproduz as três regras. CERTO. Pegadinha da banca: trocar a direita pela esquerda ou inverter a regra da rotatória.",
+          "dispositivo": "CTB, art. 29, III"
+        }
+      ]
+    },
+    {
+      "id": "a2-b4",
+      "titulo": "Art. 29, VI a VIII e §§ 3º e 4º: batedores, veículos de emergência e serviços de utilidade pública",
+      "incidencia": "alta",
+      "lei": {
+        "artigo": "CTB, art. 29, VI, VII, VIII, §§ 3º e 4º",
+        "texto": "VI - os veículos precedidos de batedores terão prioridade de passagem, respeitadas as demais normas de circulação;\n\nVII - os veículos destinados a socorro de incêndio e salvamento, os de polícia, os de fiscalização e operação de trânsito e as ambulâncias, além de prioridade no trânsito, gozam de livre circulação, estacionamento e parada, quando em serviço de urgência, de policiamento ostensivo ou de preservação da ordem pública, observadas as seguintes disposições: (Redação dada pela Lei nº 14.071, de 2020)\n\na) quando os dispositivos regulamentares de alarme sonoro e iluminação intermitente estiverem acionados, indicando a proximidade dos veículos, todos os condutores deverão deixar livre a passagem pela faixa da esquerda, indo para a direita da via e parando, se necessário; (Redação dada pela Lei nº 14.071, de 2020)\n\nb) os pedestres, ao ouvirem o alarme sonoro ou avistarem a luz intermitente, deverão aguardar no passeio e somente atravessar a via quando o veículo já tiver passado pelo local; (Redação dada pela Lei nº 14.071, de 2020)\n\nc) o uso de dispositivos de alarme sonoro e de iluminação intermitente somente poderá ocorrer por ocasião da efetiva prestação de serviço de urgência; (Redação dada pela Lei nº 14.440, de 2022)\n\nd) a prioridade de passagem na via e no cruzamento deverá se dar com velocidade reduzida e com os devidos cuidados de segurança, obedecidas as demais normas deste Código;\n\ne) as prerrogativas de livre circulação e de parada serão aplicadas somente quando os veículos estiverem identificados por dispositivos regulamentares de alarme sonoro e iluminação intermitente; (Incluído pela Lei nº 14.071, de 2020)\n\nf) a prerrogativa de livre estacionamento será aplicada somente quando os veículos estiverem identificados por dispositivos regulamentares de iluminação intermitente; (Incluído pela Lei nº 14.071, de 2020)\n\nVIII - os veículos prestadores de serviços de utilidade pública, quando em atendimento na via, gozam de livre parada e estacionamento no local da prestação de serviço, desde que devidamente sinalizados, devendo estar identificados na forma estabelecida pelo CONTRAN;\n\n§ 3º Compete ao Contran regulamentar os dispositivos de alarme sonoro e iluminação intermitente previstos no inciso VII do caput deste artigo. (Incluído pela Lei nº 14.071, de 2020)\n\n§ 4º Em situações especiais, ato da autoridade máxima federal de segurança pública poderá dispor sobre a aplicação das exceções tratadas no inciso VII do caput deste artigo aos veículos oficiais descaracterizados. (Incluído pela Lei nº 14.071, de 2020)"
+      },
+      "explicacao": "Esse é o bloco que mais “dá pano pra manga” em prova de PRF, porque a viatura da PRF está no inciso VII. Guarde a estrutura. **Quem tem a prerrogativa:** socorro de incêndio e salvamento, polícia, fiscalização e operação de trânsito e ambulâncias, **quando em serviço de urgência, de policiamento ostensivo ou de preservação da ordem pública**. **O que ganham:** prioridade no trânsito e **livre circulação, estacionamento e parada**, mas com **condições**. Os **condutores** à frente deixam a passagem pela **faixa da esquerda**, vão para a direita e param, se necessário. Os **pedestres** aguardam no passeio. O alarme e a luz **só podem ser usados na efetiva prestação do serviço de urgência**. A prioridade de passagem se dá com **velocidade reduzida** e cuidados. E, desde a Lei 14.071/2020, as prerrogativas de **livre circulação e parada** exigem alarme sonoro **e** iluminação intermitente, e a de **livre estacionamento** exige iluminação intermitente. Os **batedores** dão prioridade de passagem, **respeitadas as demais normas**.",
+      "resumo": [
+        "Beneficiados: socorro de incêndio e salvamento, polícia, fiscalização e operação de trânsito, ambulâncias, em serviço de urgência, policiamento ostensivo ou preservação da ordem pública.",
+        "Ganham prioridade e livre circulação, estacionamento e parada, com condições.",
+        "Condutores: deixam a faixa da esquerda livre, vão para a direita e param, se necessário. Pedestres: aguardam no passeio.",
+        "Alarme e luz intermitente só na efetiva prestação do serviço de urgência.",
+        "Prioridade com velocidade reduzida e cuidados de segurança.",
+        "Livre circulação e parada: alarme sonoro e iluminação intermitente. Livre estacionamento: iluminação intermitente.",
+        "Batedores: prioridade, respeitadas as demais normas. Utilidade pública: livre parada e estacionamento no local do serviço, sinalizados."
+      ],
+      "macete": "Sirene e giroflex ligados → esquerda livre, todo mundo pra direita; pedestre espera no passeio; viatura passa DEVAGAR no cruzamento.",
+      "pegadinhas": [
+        "Dizer que a prioridade dispensa respeitar as demais normas (nem para os batedores, nem para as viaturas).",
+        "Passar no cruzamento “na velocidade em que estava”: o inciso VII, d, exige velocidade reduzida.",
+        "Mandar o pedestre atravessar “rapidamente”: ele deve aguardar no passeio.",
+        "Usar sirene ou luz fora da efetiva prestação de serviço de urgência.",
+        "Confundir as exigências: livre estacionamento só pede iluminação intermitente.",
+        "Esquecer a lista: veículos de fiscalização e operação de trânsito e ambulâncias também têm a prerrogativa."
+      ],
+      "questoes": [
+        {
+          "id": "a2-p25",
+          "tipo": "me",
+          "fonte": {
+            "origem": "prova",
+            "texto": "PRF 2009 · Funrio",
+            "conferido": true
+          },
+          "enunciado": "Ao retornar à base, após conduzir uma vítima de acidente a um serviço de Pronto-Socorro, uma ambulância trafega pelo acostamento da rodovia em velocidade reduzida, sem utilizar o alarme sonoro e a iluminação vermelha intermitente. É correto afirmar que seu motorista",
+          "opcoes": [
+            "valeu-se da sua prioridade de trânsito.",
+            "errou ao não acionar o alarme sonoro.",
+            "exerceu o direito à livre circulação.",
+            "infringiu uma norma de circulação.",
+            "praticou crime de trânsito."
+          ],
+          "gabarito": "D",
+          "comentario": "A livre circulação do veículo de emergência só vale quando ele está em serviço de urgência, com o alarme sonoro e a luz vermelha intermitente acionados. Na volta à base, sem urgência e sem os dispositivos, a ambulância é veículo comum: trafegar pelo acostamento infringe as normas de circulação (art. 193).",
+          "dispositivo": "CTB, arts. 29, VII, e 193"
+        },
+        {
+          "id": "a2-p06",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "prova",
+            "texto": "Pref. de Vila Velha 2008 · Cespe/Cebraspe",
+            "conferido": true
+          },
+          "enunciado": "Acerca dos veículos destinados a prestação de socorro em incêndio e salvamento, julgue o item a seguir. Os veículos mencionados, quando precedidos de batedores, têm prioridade de passagem, mesmo que as demais normas de circulação sejam desrespeitadas.",
+          "gabarito": "E",
+          "comentario": "Os veículos precedidos de batedores têm prioridade de passagem, mas “respeitadas as demais normas de circulação” (art. 29, VI).",
+          "dispositivo": "CTB, art. 29, VI"
+        },
+        {
+          "id": "a2-p07",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "prova",
+            "texto": "Pref. de Vila Velha 2008 · Cespe/Cebraspe",
+            "conferido": true
+          },
+          "enunciado": "Acerca dos veículos destinados a prestação de socorro em incêndio e salvamento, julgue o item a seguir. Em situação de incêndio e salvamento, o agente de trânsito deve orientar os pedestres a atravessarem rapidamente a via em que se deu a ocorrência, para deixá-la livre para a passagem do veículo de socorro.",
+          "gabarito": "E",
+          "comentario": "Os pedestres, ao ouvirem o alarme sonoro ou avistarem a luz intermitente, deverão aguardar no passeio e só atravessar quando o veículo já tiver passado (art. 29, VII, b).",
+          "dispositivo": "CTB, art. 29, VII, b"
+        },
+        {
+          "id": "a2-p08",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "prova",
+            "texto": "Pref. de Vila Velha 2008 · Cespe/Cebraspe",
+            "conferido": true
+          },
+          "enunciado": "Acerca dos veículos destinados a prestação de socorro em incêndio e salvamento, julgue o item a seguir. O condutor dos veículos em questão, quando tiver de passar por cruzamentos, deve fazê-lo na velocidade em que estava, por ter prioridade de passagem e para não retardar a prestação do serviço de emergência.",
+          "gabarito": "E",
+          "comentario": "A prioridade de passagem na via e no cruzamento deve se dar com velocidade reduzida e com os devidos cuidados de segurança (art. 29, VII, d).",
+          "dispositivo": "CTB, art. 29, VII, d"
+        },
+        {
+          "id": "a2-p09",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "prova",
+            "texto": "CBMDF 2011 · Cebraspe",
+            "conferido": true
+          },
+          "enunciado": "Considerando que um caminhão do CBMDF, em serviço de urgência e devidamente identificado por alarme sonoro e iluminação vermelha intermitente, esteja transitando por uma pista de quatro faixas bastante congestionada, julgue o item seguinte. Os condutores dos veículos que estiverem trafegando à frente do referido caminhão deverão deixar livre a passagem pela faixa à esquerda, indo para as faixas à direita e parando, se necessário.",
+          "gabarito": "C",
+          "comentario": "É a regra do art. 29, VII, a: com alarme e luz acionados, todos os condutores deixam livre a passagem pela faixa da esquerda, indo para a direita e parando, se necessário.",
+          "dispositivo": "CTB, art. 29, VII, a"
+        },
+        {
+          "id": "a2-p10",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "prova",
+            "texto": "CBMDF 2011 · Cebraspe",
+            "conferido": true
+          },
+          "enunciado": "Considerando que um caminhão do CBMDF, em serviço de urgência e devidamente identificado por alarme sonoro e iluminação vermelha intermitente, esteja transitando por uma pista de quatro faixas bastante congestionada, julgue o item seguinte. Ao chegar ao local da prestação do serviço de urgência, o caminhão poderá ser estacionado em locais nos quais haja sinalização proibindo estacionar, no entanto será vedado que o condutor do referido caminhão o estacione em locais em que a sinalização determine que seja proibido parar.",
+          "gabarito": "E",
+          "comentario": "Os veículos de socorro, quando em serviço de urgência e devidamente identificados, gozam de livre circulação, estacionamento e parada. Portanto não há a vedação de parar que o item afirma.",
+          "dispositivo": "CTB, art. 29, VII, e, f"
+        },
+        {
+          "id": "a2-q09",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Os veículos de polícia, quando em serviço de urgência, de policiamento ostensivo ou de preservação da ordem pública, gozam de livre circulação, estacionamento e parada sem qualquer condição.",
+          "gabarito": "E",
+          "comentario": "O inciso VII traz condições: as prerrogativas de livre circulação e de parada só se aplicam quando os veículos estiverem identificados por alarme sonoro e iluminação intermitente, e a de livre estacionamento, por iluminação intermitente.",
+          "dispositivo": "CTB, art. 29, VII, e, f"
+        },
+        {
+          "id": "a2-q10",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O uso de dispositivos de alarme sonoro e de iluminação intermitente somente poderá ocorrer por ocasião da efetiva prestação de serviço de urgência.",
+          "gabarito": "C",
+          "comentario": "Certo. Sirene e luz intermitente só podem ser usadas na efetiva prestação de serviço de urgência (art. 29, VII, c, redação da Lei 14.440/2022). Ser veículo de polícia, de socorro ou ambulância não autoriza ligar os dispositivos por rotina. As prerrogativas de livre circulação e parada só valem quando o veículo está identificado por dispositivos regulamentares de alarme sonoro e iluminação intermitente (VII, e).",
+          "dispositivo": "CTB, art. 29, VII, c"
+        },
+        {
+          "id": "a2-q11",
+          "tipo": "me",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "A prerrogativa de livre estacionamento dos veículos de emergência será aplicada somente quando os veículos estiverem identificados por:",
+          "opcoes": [
+            "dispositivos regulamentares de alarme sonoro, apenas.",
+            "dispositivos regulamentares de iluminação intermitente.",
+            "alarme sonoro e iluminação intermitente, necessariamente em conjunto.",
+            "placa especial de identificação oficial.",
+            "autorização expressa do órgão de trânsito local, em cada ocorrência."
+          ],
+          "gabarito": "B",
+          "comentario": "O art. 29, VII, f, condiciona o livre estacionamento à identificação por dispositivos regulamentares de iluminação intermitente. Para livre circulação e parada exige-se alarme sonoro e iluminação intermitente (alínea e).",
+          "dispositivo": "CTB, art. 29, VII, f",
+          "soSimulado": true
+        },
+        {
+          "id": "a2-q29",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Os veículos destinados a socorro de incêndio e salvamento, os de polícia, os de fiscalização e operação de trânsito e as ambulâncias, além de prioridade no trânsito, gozam de livre circulação, estacionamento e parada, quando em serviço de urgência, de policiamento ostensivo ou de preservação da ordem pública.",
+          "gabarito": "C",
+          "comentario": "Passo a passo: o art. 29, VII, dá aos veículos de socorro de incêndio e salvamento, de polícia, de fiscalização e operação de trânsito e às ambulâncias prioridade no trânsito e livre circulação, estacionamento e parada, quando em serviço de urgência, de policiamento ostensivo ou de preservação da ordem pública. Item CERTO. Detalhe: as prerrogativas de circulação e parada só valem com alarme sonoro e iluminação intermitente acionados; a de estacionamento, com a iluminação intermitente (alíneas e e f).",
+          "dispositivo": "CTB, art. 29, VII",
+          "soSimulado": true
+        },
+        {
+          "id": "a2-p30",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "prova",
+            "texto": "CBMDF 2011 · Cespe",
+            "conferido": true
+          },
+          "enunciado": "Considere que um caminhão do corpo de bombeiros, em serviço de urgência e devidamente identificado por alarme sonoro e iluminação intermitente, esteja transitando por uma pista de quatro faixas bastante congestionada. O referido caminhão poderá ultrapassar sinais vermelhos, desde que tome os devidos cuidados de segurança.",
+          "gabarito": "C",
+          "comentario": "Passo a passo: o art. 29, VII, dá aos veículos de socorro, polícia e ambulâncias, em serviço de urgência e identificados com alarme sonoro e iluminação intermitente, prioridade de trânsito e livre circulação, mas a alínea d exige que a passagem na via e no cruzamento ocorra com velocidade reduzida e com os devidos cuidados de segurança, obedecidas as demais normas do Código. A banca considera o item CERTO porque o item fala em ultrapassar o sinal vermelho \"com os devidos cuidados de segurança\". Pegadinha: o veículo de emergência não tem passe livre; precisa reduzir a velocidade.",
+          "dispositivo": "CTB, art. 29, VII, d"
+        },
+        {
+          "id": "a2-p31",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "prova",
+            "texto": "CBMDF 2011 · Cespe",
+            "conferido": true
+          },
+          "enunciado": "Considere que um caminhão do corpo de bombeiros, em serviço de urgência e devidamente identificado por alarme sonoro e iluminação intermitente, chegue ao local da prestação do serviço. Ele poderá ser estacionado em locais nos quais haja sinalização proibindo estacionar, mas será vedado que o condutor o estacione em locais em que a sinalização determine que seja proibido parar.",
+          "gabarito": "E",
+          "comentario": "Passo a passo: o art. 29, VII, dá livre circulação, estacionamento e parada ao veículo de emergência em serviço de urgência. Ou seja, ele pode ficar em local de \"proibido estacionar\" E em local de \"proibido parar\". O item diz que seria vedado em proibido parar, o que é falso. ERRADO. Atenção: a prerrogativa de parada exige alarme sonoro e iluminação intermitente acionados (alínea e); a de estacionamento exige a iluminação intermitente (alínea f).",
+          "dispositivo": "CTB, art. 29, VII"
+        },
+        {
+          "id": "a2-p33",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "prova",
+            "texto": "Pref. de Vila Velha 2008 · Cespe",
+            "conferido": true
+          },
+          "enunciado": "Se os dispositivos de alerta (luzes e sirene) do veículo de socorro estiverem acionados, o agente de trânsito presente no local deve colaborar para que os demais condutores deixem faixas de rolamento livres para a passagem desse veículo.",
+          "gabarito": "C",
+          "comentario": "Passo a passo: o art. 29, VII, a, manda todos os condutores deixarem livre a passagem do veículo de socorro com alarme sonoro e iluminação intermitente acionados, pela faixa da esquerda, indo para a direita e parando, se necessário. Cabe ao agente de trânsito presente colaborar para que as faixas fiquem livres. Item CERTO.",
+          "dispositivo": "CTB, art. 29, VII, a"
+        },
+        {
+          "id": "a2-p34",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "prova",
+            "texto": "Pref. de Vila Velha 2008 · Cespe",
+            "conferido": true
+          },
+          "enunciado": "Em situação de incêndio e salvamento, o agente de trânsito deve orientar os pedestres a atravessarem rapidamente a via em que se deu a ocorrência, para deixá-la livre para a passagem do veículo de socorro.",
+          "gabarito": "E",
+          "comentario": "Passo a passo: o art. 29, VII, b, manda os pedestres, ao ouvirem o alarme sonoro ou avistarem a luz intermitente, aguardarem no passeio e só atravessarem a via quando o veículo já tiver passado. O agente de trânsito não deve orientar ninguém a atravessar rapidamente. Item ERRADO.",
+          "dispositivo": "CTB, art. 29, VII, b"
+        },
+        {
+          "id": "a2-p35",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "prova",
+            "texto": "Pref. de Vila Velha 2008 · Cespe",
+            "conferido": true
+          },
+          "enunciado": "Em qualquer situação, os veículos de socorro devem manter acionados, quando em curso pelas vias, os dispositivos de iluminação intermitente, podendo o alarme sonoro ficar desligado.",
+          "gabarito": "E",
+          "comentario": "Passo a passo: o art. 29, VII, c, só permite o uso do alarme sonoro e da iluminação intermitente na efetiva prestação de serviço de urgência. Não é \"em qualquer situação\". Além disso, as prerrogativas de circulação e parada dependem de alarme sonoro E iluminação intermitente acionados (alínea e); não se pode deixar o alarme desligado e manter só as luzes. Item ERRADO. Atenção: desde a Lei 14.071/2020 a lei fala em iluminação \"intermitente\", e não mais em \"vermelha intermitente\".",
+          "dispositivo": "CTB, art. 29, VII, c"
+        },
+        {
+          "id": "a2-p36",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "prova",
+            "texto": "Pref. de Vila Velha 2008 · Cespe",
+            "conferido": true
+          },
+          "enunciado": "O condutor dos veículos de socorro, quando tiver de passar por cruzamentos, deve fazê-lo na velocidade em que estava, por ter prioridade de passagem e para não retardar a prestação do serviço de emergência.",
+          "gabarito": "E",
+          "comentario": "Passo a passo: o art. 29, VII, d, diz que a prioridade de passagem na via e no cruzamento deverá se dar com VELOCIDADE REDUZIDA e com os devidos cuidados de segurança, obedecidas as demais normas do Código. O item manda manter a velocidade, o contrário da lei. ERRADO.",
+          "dispositivo": "CTB, art. 29, VII, d"
+        },
+        {
+          "id": "a2-p38",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "prova",
+            "texto": "MPU 2015 · Cespe",
+            "conferido": true
+          },
+          "enunciado": "Em efetiva prestação de serviço de urgência e devidamente identificados por dispositivos regulamentares de alarme sonoro e iluminação intermitente, os veículos de polícia gozam de livre circulação, estacionamento e parada e têm prioridade de trânsito; contudo, mesmo em uma perseguição, a preferência de passagem na via e no cruzamento deverá ocorrer com velocidade reduzida e com os devidos cuidados de segurança.",
+          "gabarito": "C",
+          "comentario": "Passo a passo: o art. 29, VII, dá aos veículos de polícia, em serviço de urgência, de policiamento ostensivo ou de preservação da ordem pública, identificados por alarme sonoro e iluminação intermitente, prioridade no trânsito e livre circulação, estacionamento e parada. A alínea d acrescenta que a prioridade de passagem na via e no cruzamento será com velocidade reduzida e cuidados de segurança, mesmo em perseguição. O item reúne tudo isso. CERTO.",
+          "dispositivo": "CTB, art. 29, VII"
+        }
+      ]
+    },
+    {
+      "id": "a2-b5",
+      "titulo": "Art. 29, IX a XIII e § 1º: ultrapassagem",
+      "incidencia": "alta",
+      "lei": {
+        "artigo": "CTB, art. 29, IX a XIII e § 1º",
+        "texto": "IX - a ultrapassagem de outro veículo em movimento deverá ser feita pela esquerda, obedecida a sinalização regulamentar e as demais normas estabelecidas neste Código, exceto quando o veículo a ser ultrapassado estiver sinalizando o propósito de entrar à esquerda;\n\nX - todo condutor deverá, antes de efetuar uma ultrapassagem, certificar-se de que:\n\na) nenhum condutor que venha atrás haja começado uma manobra para ultrapassá-lo;\n\nb) quem o precede na mesma faixa de trânsito não haja indicado o propósito de ultrapassar um terceiro;\n\nc) a faixa de trânsito que vai tomar esteja livre numa extensão suficiente para que sua manobra não ponha em perigo ou obstrua o trânsito que venha em sentido contrário;\n\nXI - todo condutor ao efetuar a ultrapassagem deverá:\n\na) indicar com antecedência a manobra pretendida, acionando a luz indicadora de direção do veículo ou por meio de gesto convencional de braço;\n\nb) afastar-se do usuário ou usuários aos quais ultrapassa, de tal forma que deixe livre uma distância lateral de segurança;\n\nc) retomar, após a efetivação da manobra, a faixa de trânsito de origem, acionando a luz indicadora de direção do veículo ou fazendo gesto convencional de braço, adotando os cuidados necessários para não pôr em perigo ou obstruir o trânsito dos veículos que ultrapassou;\n\nXII - os veículos que se deslocam sobre trilhos terão preferência de passagem sobre os demais, respeitadas as normas de circulação.\n\nXIII - (VETADO). (Incluído pela Lei nº 13.281, de 2016)\n\n§ 1º As normas de ultrapassagem previstas nas alíneas a e b do inciso X e a e b do inciso XI aplicam-se à transposição de faixas, que pode ser realizada tanto pela faixa da esquerda como pela da direita."
+      },
+      "explicacao": "A ultrapassagem tem **três momentos**, e a prova cobra cada um. **Regra:** pela **esquerda**, com a sinalização respeitada. **Exceção:** quando o veículo da frente **sinaliza que vai entrar à esquerda**. **Antes** de ultrapassar, confira três coisas: ninguém **atrás de você** já começou a ultrapassá-lo; o da **frente** não indicou que vai ultrapassar um terceiro; a faixa que vai tomar está **livre em extensão suficiente** para não prejudicar quem vem em sentido contrário. **Durante**: indique **com antecedência** (luz de direção ou gesto), mantenha **distância lateral de segurança** e, depois, **retome a faixa de origem** sinalizando e sem atrapalhar quem foi ultrapassado. O **§ 1º** estende as regras das alíneas a e b do inciso X e a e b do inciso XI à **transposição de faixas**, que pode ser feita **pela esquerda ou pela direita**. O inciso XII dá **preferência aos veículos sobre trilhos**, respeitadas as normas de circulação.",
+      "resumo": [
+        "Ultrapassagem pela esquerda; exceção se o da frente sinaliza que vai entrar à esquerda.",
+        "Antes: ninguém atrás começou; o da frente não indicou ultrapassar um terceiro; faixa livre em extensão suficiente.",
+        "Durante: indicar com antecedência; afastar-se com distância lateral de segurança.",
+        "Depois: retomar a faixa de origem, sinalizando, sem prejudicar quem foi ultrapassado.",
+        "§ 1º: regras das alíneas a e b do X e do XI valem para transposição de faixas (esquerda ou direita).",
+        "Veículos sobre trilhos têm preferência, respeitadas as normas de circulação."
+      ],
+      "macete": "ANTES: olha atrás, olha à frente, olha a pista livre. DURANTE: pisca e afasta. DEPOIS: volta piscando.",
+      "pegadinhas": [
+        "“Ultrapassagem sempre pela esquerda, sem exceção”: há a exceção do veículo que sinaliza entrar à esquerda.",
+        "Dizer que a transposição de faixas só pode ser feita pela esquerda.",
+        "Omitir a verificação do condutor “que venha atrás” ou a do que “precede na mesma faixa”.",
+        "Trocar “distância lateral de segurança” por distância “mínima de um metro” ou número fixo: a lei não traz número."
+      ],
+      "questoes": [
+        {
+          "id": "a2-q12",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "A ultrapassagem de outro veículo em movimento deverá ser feita pela esquerda, obedecida a sinalização regulamentar, exceto quando o veículo a ser ultrapassado estiver sinalizando o propósito de entrar à esquerda.",
+          "gabarito": "C",
+          "comentario": "Certo. A regra é ultrapassar pela esquerda, obedecida a sinalização, e a única exceção do inciso IX é quando o veículo da frente está sinalizando que vai entrar à esquerda (art. 29, IX). Um item que dissesse “sempre pela esquerda, sem exceção” estaria errado. Atenção: isso vale para ultrapassagem; a transposição de faixas, pelo § 1º, pode ser feita tanto pela esquerda quanto pela direita.",
+          "dispositivo": "CTB, art. 29, IX"
+        },
+        {
+          "id": "a2-q13",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "As normas de ultrapassagem previstas nas alíneas a e b do inciso X e a e b do inciso XI do art. 29 aplicam-se à transposição de faixas, que só pode ser realizada pela faixa da esquerda.",
+          "gabarito": "E",
+          "comentario": "O § 1º diz que a transposição de faixas pode ser realizada tanto pela faixa da esquerda como pela da direita.",
+          "dispositivo": "CTB, art. 29, § 1º"
+        },
+        {
+          "id": "a2-q14",
+          "tipo": "me",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Antes de efetuar uma ultrapassagem, o condutor deverá certificar-se de que:",
+          "opcoes": [
+            "o veículo à frente está em velocidade inferior a 60 km/h.",
+            "nenhum condutor que venha atrás haja começado uma manobra para ultrapassá-lo.",
+            "a faixa da direita está livre numa extensão de pelo menos 100 metros.",
+            "o veículo a ser ultrapassado acionou o pisca-alerta.",
+            "está em via de pista dupla."
+          ],
+          "gabarito": "B",
+          "comentario": "O art. 29, X, a, manda o condutor certificar-se de que ninguém atrás já iniciou a ultrapassagem. As demais opções trazem exigências que a lei não faz.",
+          "dispositivo": "CTB, art. 29, X, a"
+        },
+        {
+          "id": "a2-q15",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Ao efetuar a ultrapassagem, o condutor deverá indicar com antecedência a manobra pretendida, acionando a luz indicadora de direção do veículo ou por meio de gesto convencional de braço.",
+          "gabarito": "C",
+          "comentario": "Certo. Ao ultrapassar, o condutor deve avisar a manobra com antecedência, acionando a luz indicadora de direção (pisca) ou fazendo o gesto convencional de braço (art. 29, XI, a). A mesma regra exige ainda deixar uma distância lateral de segurança ao ultrapassar (XI, b) e, ao terminar, retomar a faixa de origem sinalizando de novo (XI, c).",
+          "dispositivo": "CTB, art. 29, XI, a"
+        }
+      ]
+    },
+    {
+      "id": "a2-b6",
+      "titulo": "Arts. 30 e 31: quando alguém vai ultrapassar você e o ônibus parado",
+      "incidencia": "alta",
+      "lei": {
+        "artigo": "CTB, arts. 30 e 31",
+        "texto": "Art. 30. Todo condutor, ao perceber que outro que o segue tem o propósito de ultrapassá-lo, deverá:\n\nI - se estiver circulando pela faixa da esquerda, deslocar-se para a faixa da direita, sem acelerar a marcha;\n\nII - se estiver circulando pelas demais faixas, manter-se naquela na qual está circulando, sem acelerar a marcha.\n\nParágrafo único. Os veículos mais lentos, quando em fila, deverão manter distância suficiente entre si para permitir que veículos que os ultrapassem possam se intercalar na fila com segurança.\n\nArt. 31. O condutor que tenha o propósito de ultrapassar um veículo de transporte coletivo que esteja parado, efetuando embarque ou desembarque de passageiros, deverá reduzir a velocidade, dirigindo com atenção redobrada ou parar o veículo com vistas à segurança dos pedestres."
+      },
+      "explicacao": "O art. 30 é o “lado de quem é ultrapassado”. Quem percebe que o de trás quer passar tem duas situações: se está na **faixa da esquerda**, **sai para a direita**; se está em **qualquer outra faixa**, **mantém a faixa**. Nos dois casos, **sem acelerar**. Na estrada, o que irrita e coloca em risco é o motorista que acelera para não ser ultrapassado, e a lei é clara em proibir isso. O parágrafo único cuida das **filas de veículos lentos**: manter distância para permitir que quem ultrapassa se **intercale com segurança**. Já o art. 31 trata do **ônibus parado** embarcando ou desembarcando gente: quem vai ultrapassar **reduz a velocidade, com atenção redobrada, ou para**, pensando nos pedestres.",
+      "resumo": [
+        "Quem é ultrapassado nunca acelera a marcha.",
+        "Na faixa da esquerda: deslocar-se para a direita. Nas demais: manter a faixa.",
+        "Veículos lentos em fila: manter distância suficiente para a intercalação segura.",
+        "Ônibus parado em embarque ou desembarque: reduzir a velocidade com atenção redobrada ou parar."
+      ],
+      "macete": "Ultrapassado? ESQUERDA sai pra direita, outras faixas ficam. E NUNCA acelera.",
+      "pegadinhas": [
+        "“Sempre deslocar-se para a direita”: só quem está na faixa da esquerda.",
+        "“Manter-se na faixa e acelerar”: o art. 30 proíbe acelerar.",
+        "No art. 31, trocar “reduzir a velocidade ou parar” por “buzinar para alertar os pedestres”.",
+        "Esquecer que o art. 31 vale para transporte coletivo parado embarcando ou desembarcando."
+      ],
+      "questoes": [
+        {
+          "id": "a2-p11",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "prova",
+            "texto": "Detran/PA 2006 · Cespe/Cebraspe",
+            "conferido": true
+          },
+          "enunciado": "Sempre que o condutor perceber que outro veículo que o segue tem o propósito de ultrapassá-lo, deverá deslocar-se para a faixa da direita, sem acelerar a marcha.",
+          "gabarito": "E",
+          "comentario": "Só quem está na faixa da esquerda se desloca para a direita; quem está nas demais faixas se mantém nela, sem acelerar (art. 30, I e II). O “sempre” torna o item errado.",
+          "dispositivo": "CTB, art. 30, I e II"
+        },
+        {
+          "id": "a2-p12",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "prova",
+            "texto": "MPU 2010 · Cebraspe",
+            "conferido": true
+          },
+          "enunciado": "Um condutor de veículo que estiver circulando pela faixa da esquerda sem o propósito de efetuar curva para a esquerda deve, ao perceber que outro que o segue quer ultrapassá-lo, deslocar-se para a faixa da direita sem acelerar a marcha.",
+          "gabarito": "C",
+          "comentario": "Art. 30, I: quem circula pela faixa da esquerda desloca-se para a da direita, sem acelerar.",
+          "dispositivo": "CTB, art. 30, I"
+        },
+        {
+          "id": "a2-p13",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "prova",
+            "texto": "CRECI 6 (PR) 2023 · Quadrix",
+            "conferido": true
+          },
+          "enunciado": "Todo condutor, ao perceber que outro veículo tem o propósito de ultrapassá-lo, deverá, se estiver circulando pela faixa da direita, manter-se nela e acelerar a marcha.",
+          "gabarito": "E",
+          "comentario": "Quem é ultrapassado nunca acelera a marcha (art. 30, I e II).",
+          "dispositivo": "CTB, art. 30, II"
+        },
+        {
+          "id": "a2-q16",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O condutor que tenha o propósito de ultrapassar um veículo de transporte coletivo que esteja parado, efetuando embarque ou desembarque de passageiros, deverá reduzir a velocidade, dirigindo com atenção redobrada, ou parar o veículo com vistas à segurança dos pedestres.",
+          "gabarito": "C",
+          "comentario": "Certo. Diante de um veículo de transporte coletivo parado para embarque ou desembarque, quem vai ultrapassar tem duas opções: reduzir a velocidade, dirigindo com atenção redobrada, ou parar o veículo, sempre com vistas à segurança dos pedestres (art. 31). Seguir na mesma velocidade não é uma das opções da lei.",
+          "dispositivo": "CTB, art. 31"
+        },
+        {
+          "id": "a2-q17",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Os veículos mais lentos, quando em fila, deverão manter distância suficiente entre si para permitir que veículos que os ultrapassem possam se intercalar na fila com segurança.",
+          "gabarito": "C",
+          "comentario": "Certo. Os veículos mais lentos, quando em fila, devem manter entre si distância suficiente para que quem os ultrapassa consiga se intercalar na fila com segurança (art. 30, parágrafo único). Não confunda com o caput do art. 30: quem percebe que será ultrapassado, na faixa da esquerda, vai para a direita sem acelerar; nas demais faixas, mantém-se onde está, também sem acelerar.",
+          "dispositivo": "CTB, art. 30, parágrafo único"
+        }
+      ]
+    },
+    {
+      "id": "a2-b7",
+      "titulo": "Arts. 32 e 33: onde é proibido ultrapassar",
+      "incidencia": "alta",
+      "lei": {
+        "artigo": "CTB, arts. 32 e 33",
+        "texto": "Art. 32. O condutor não poderá ultrapassar veículos em vias com duplo sentido de direção e pista única, nos trechos em curvas e em aclives sem visibilidade suficiente, nas passagens de nível, nas pontes e viadutos e nas travessias de pedestres, exceto quando houver sinalização permitindo a ultrapassagem.\n\nArt. 33. Nas interseções e suas proximidades, o condutor não poderá efetuar ultrapassagem."
+      },
+      "explicacao": "O art. 32 é uma lista de lugares onde não se ultrapassa em **via de duplo sentido e pista única** (a clássica BR de pista simples): **curvas e aclives sem visibilidade suficiente**, **passagens de nível**, **pontes e viadutos** e **travessias de pedestres**. A exceção é uma só: **sinalização permitindo a ultrapassagem**. Repare nas palavras: o artigo não proíbe “toda e qualquer ultrapassagem”, e sim nesses trechos, nessas vias, **exceto com sinalização**. Já o art. 33 é seco e **sem exceção**: **nas interseções e suas proximidades**, não se ultrapassa. A pergunta que mais cai: “é proibido ultrapassar em tal lugar?”. Compare o lugar com a lista.",
+      "resumo": [
+        "Art. 32 vale em vias de duplo sentido e pista única.",
+        "Proibido: curvas e aclives sem visibilidade suficiente, passagens de nível, pontes e viadutos, travessias de pedestres.",
+        "Exceção: sinalização que permita a ultrapassagem.",
+        "Art. 33: proibido ultrapassar nas interseções e suas proximidades (sem exceção no texto)."
+      ],
+      "macete": "Art. 32 = “CAPPT”: Curvas e aclives sem visibilidade, Passagens de nível, Pontes e viadutos, Travessias de pedestres. Art. 33 = cruzamento, nem pensar.",
+      "pegadinhas": [
+        "“É proibida toda e qualquer ultrapassagem”: o art. 32 tem lugares definidos e a exceção da sinalização.",
+        "Esquecer que o art. 32 se refere a vias de duplo sentido e pista única.",
+        "Aplicar a exceção da sinalização ao art. 33: o art. 33 não traz exceção.",
+        "Trocar “aclives sem visibilidade suficiente” por “todos os aclives”."
+      ],
+      "questoes": [
+        {
+          "id": "a2-p14",
+          "tipo": "me",
+          "fonte": {
+            "origem": "prova",
+            "texto": "Pref. de Peruíbe 2023 · Vunesp",
+            "conferido": true
+          },
+          "enunciado": "De acordo com o artigo 33 do CTB, um condutor não poderá efetuar ultrapassagem:",
+          "opcoes": [
+            "nas rodovias de pista única.",
+            "nas rodovias com aclives acentuados.",
+            "nas rodovias vicinais.",
+            "nas vias caracterizadas como arteriais.",
+            "nas interseções e suas proximidades."
+          ],
+          "gabarito": "E",
+          "comentario": "O art. 33 proíbe a ultrapassagem nas interseções e suas proximidades.",
+          "dispositivo": "CTB, art. 33"
+        },
+        {
+          "id": "a2-p15",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "prova",
+            "texto": "Detran/PA 2006 · Cespe/Cebraspe",
+            "conferido": true
+          },
+          "enunciado": "Por medida de segurança, o CTB proíbe toda e qualquer ultrapassagem de veículos em vias com duplo sentido de direção e pista única, em trechos em curvas, em aclives sem visibilidade suficiente, em passagens de nível, em pontes e viadutos e em travessias de pedestres.",
+          "gabarito": "E",
+          "comentario": "O art. 32 admite exceção: a ultrapassagem é permitida quando houver sinalização permitindo. Por isso a proibição não é “toda e qualquer”.",
+          "dispositivo": "CTB, art. 32"
+        },
+        {
+          "id": "a2-q18",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Em vias com duplo sentido de direção e pista única, o condutor não poderá ultrapassar veículos nos trechos em curvas e em aclives sem visibilidade suficiente, nas passagens de nível, nas pontes e viadutos e nas travessias de pedestres, exceto quando houver sinalização permitindo a ultrapassagem.",
+          "gabarito": "C",
+          "comentario": "Certo. O art. 32 lista onde não se pode ultrapassar em via de duplo sentido e pista única: curvas e aclives sem visibilidade suficiente, passagens de nível, pontes e viadutos e travessias de pedestres. A exceção é haver sinalização que permita a ultrapassagem. Não confunda com o art. 33, que proíbe ultrapassar nas interseções e suas proximidades.",
+          "dispositivo": "CTB, art. 32"
+        },
+        {
+          "id": "a2-q19",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Nas interseções e suas proximidades, a ultrapassagem é permitida quando não houver veículo trafegando em sentido contrário.",
+          "gabarito": "E",
+          "comentario": "O art. 33 proíbe a ultrapassagem nas interseções e suas proximidades, sem condicionar à ausência de veículos em sentido contrário.",
+          "dispositivo": "CTB, art. 33"
+        }
+      ]
+    },
+    {
+      "id": "a2-b8",
+      "titulo": "Arts. 34 a 39: manobras, deslocamento lateral, conversões e retorno",
+      "incidencia": "media",
+      "lei": {
+        "artigo": "CTB, arts. 34 a 39",
+        "texto": "Art. 34. O condutor que queira executar uma manobra deverá certificar-se de que pode executá-la sem perigo para os demais usuários da via que o seguem, precedem ou vão cruzar com ele, considerando sua posição, sua direção e sua velocidade.\n\nArt. 35. Antes de iniciar qualquer manobra que implique um deslocamento lateral, o condutor deverá indicar seu propósito de forma clara e com a devida antecedência, por meio da luz indicadora de direção de seu veículo, ou fazendo gesto convencional de braço.\n\nParágrafo único. Entende-se por deslocamento lateral a transposição de faixas, movimentos de conversão à direita, à esquerda e retornos.\n\nArt. 36. O condutor que for ingressar numa via, procedente de um lote lindeiro a essa via, deverá dar preferência aos veículos e pedestres que por ela estejam transitando.\n\nArt. 37. Nas vias providas de acostamento, a conversão à esquerda e a operação de retorno deverão ser feitas nos locais apropriados e, onde estes não existirem, o condutor deverá aguardar no acostamento, à direita, para cruzar a pista com segurança.\n\nArt. 38. Antes de entrar à direita ou à esquerda, em outra via ou em lotes lindeiros, o condutor deverá:\n\nI - ao sair da via pelo lado direito, aproximar-se o máximo possível do bordo direito da pista e executar sua manobra no menor espaço possível;\n\nII - ao sair da via pelo lado esquerdo, aproximar-se o máximo possível de seu eixo ou da linha divisória da pista, quando houver, caso se trate de uma pista com circulação nos dois sentidos, ou do bordo esquerdo, tratando-se de uma pista de um só sentido.\n\nParágrafo único. Durante a manobra de mudança de direção, o condutor deverá ceder passagem aos pedestres e ciclistas, aos veículos que transitem em sentido contrário pela pista da via da qual vai sair, respeitadas as normas de preferência de passagem.\n\nArt. 39. Nas vias urbanas, a operação de retorno deverá ser feita nos locais para isto determinados, quer por meio de sinalização, quer pela existência de locais apropriados, ou, ainda, em outros locais que ofereçam condições de segurança e fluidez, observadas as características da via, do veículo, das condições meteorológicas e da movimentação de pedestres e ciclistas."
+      },
+      "explicacao": "Esses artigos tratam de **manobra**. Antes de qualquer uma, o condutor confere se pode fazê-la **sem perigo** para quem segue, precede ou vai cruzar (art. 34). Se a manobra implica **deslocamento lateral** (transpor faixa, converter à direita ou à esquerda, retornar), sinaliza **com clareza e antecedência**, por luz de direção ou gesto (art. 35). Quem sai de **lote lindeiro** para a via dá preferência a quem já está nela (art. 36). **Na rodovia com acostamento**, a conversão à esquerda e o retorno são feitos em **locais apropriados**; se não houver, o condutor **aguarda no acostamento, à direita**, para cruzar a pista com segurança (art. 37). Na entrada, vá para o **bordo direito** (saída pela direita) ou para o **eixo/bordo esquerdo** (saída pela esquerda), e **ceda passagem** a pedestres, ciclistas e veículos em sentido contrário (art. 38). O retorno em via urbana só em **locais determinados**, ou em outros que ofereçam **segurança e fluidez** (art. 39).",
+      "resumo": [
+        "Art. 34: certificar-se de que a manobra é segura para quem segue, precede ou vai cruzar.",
+        "Art. 35: sinalizar com clareza e antecedência (luz de direção ou gesto); deslocamento lateral = transposição de faixas, conversões e retornos.",
+        "Art. 36: quem sai de lote lindeiro dá preferência a veículos e pedestres da via.",
+        "Art. 37: com acostamento, conversão à esquerda e retorno em locais apropriados; senão, aguardar no acostamento, à direita.",
+        "Art. 38: entrada à direita pelo bordo direito; à esquerda pelo eixo ou bordo esquerdo; ceder passagem a pedestres, ciclistas e veículos em sentido contrário.",
+        "Art. 39: retorno urbano em locais determinados ou que ofereçam segurança e fluidez."
+      ],
+      "macete": "Antes de virar: OLHA, PISCA e ESPERA. Na estrada com acostamento: converteu à esquerda sem retorno? Aguarda no acostamento, à DIREITA.",
+      "pegadinhas": [
+        "“Conversão à esquerda direta, sem parar, se a visibilidade for boa”: o art. 37 manda aguardar no acostamento, à direita, onde não houver local apropriado.",
+        "Esquecer que retorno e transposição de faixas também são “deslocamento lateral”.",
+        "No art. 38, inverter o bordo (direita ↔ esquerda).",
+        "No art. 36, dar preferência ao veículo que sai do lote em vez de a quem já circula."
+      ],
+      "questoes": [
+        {
+          "id": "a2-p16",
+          "tipo": "me",
+          "fonte": {
+            "origem": "prova",
+            "texto": "EPC 2023 · Vunesp",
+            "conferido": true
+          },
+          "enunciado": "De acordo com o artigo 38 do CTB, durante a manobra de mudança de direção, o condutor deverá ceder passagem aos pedestres, ciclistas e aos veículos que transitem em:",
+          "opcoes": [
+            "fila dupla.",
+            "sentido contrário.",
+            "comboio militar.",
+            "cortejo fúnebre.",
+            "corredor exclusivo."
+          ],
+          "gabarito": "B",
+          "comentario": "O parágrafo único do art. 38 manda ceder passagem aos pedestres e ciclistas e aos veículos que transitem em sentido contrário pela pista da via da qual vai sair.",
+          "dispositivo": "CTB, art. 38, parágrafo único"
+        },
+        {
+          "id": "a2-p17",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "prova",
+            "texto": "TJ-AC 2012 · Cespe/Cebraspe",
+            "conferido": true
+          },
+          "enunciado": "A conversão à esquerda em uma via com acostamento pode ocorrer de forma direta, sem necessidade de parada, desde que as condições de visibilidade permitam a manobra com segurança e não existam outros veículos trafegando em sentido contrário.",
+          "gabarito": "E",
+          "comentario": "Nas vias providas de acostamento, a conversão à esquerda deve ser feita nos locais apropriados e, onde não existirem, o condutor deve aguardar no acostamento, à direita, para cruzar a pista com segurança (art. 37).",
+          "dispositivo": "CTB, art. 37"
+        },
+        {
+          "id": "a2-q20",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Entende-se por deslocamento lateral a transposição de faixas, os movimentos de conversão à direita, à esquerda e os retornos.",
+          "gabarito": "C",
+          "comentario": "Certo. Deslocamento lateral é a transposição de faixas, as conversões à direita e à esquerda e os retornos (art. 35, parágrafo único). Por isso, antes de qualquer um desses movimentos o condutor precisa indicar o propósito de forma clara e com a devida antecedência, pela luz indicadora de direção ou por gesto convencional de braço (art. 35, caput).",
+          "dispositivo": "CTB, art. 35, parágrafo único"
+        },
+        {
+          "id": "a2-q21",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O condutor que for ingressar numa via, procedente de um lote lindeiro a essa via, deverá dar preferência aos veículos e pedestres que por ela estejam transitando.",
+          "gabarito": "C",
+          "comentario": "Certo. Quem sai de um lote lindeiro (garagem, posto, estacionamento) para entrar na via deve dar preferência aos veículos e pedestres que já transitam por ela (art. 36). Quem está na via tem a preferência sobre quem entra vindo do lote.",
+          "dispositivo": "CTB, art. 36"
+        },
+        {
+          "id": "a2-q22",
+          "tipo": "me",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Nas vias urbanas, a operação de retorno deverá ser feita:",
+          "opcoes": [
+            "em qualquer local, desde que o condutor sinalize com antecedência.",
+            "somente nos locais determinados por sinalização.",
+            "nos locais determinados por sinalização ou pela existência de locais apropriados, ou em outros que ofereçam condições de segurança e fluidez.",
+            "apenas em interseções semaforizadas.",
+            "somente quando não houver pedestres ou ciclistas na via."
+          ],
+          "gabarito": "C",
+          "comentario": "O art. 39 admite o retorno nos locais determinados por sinalização, nos locais apropriados e em outros que ofereçam segurança e fluidez, observadas as características da via, do veículo, do clima e da movimentação de pedestres e ciclistas.",
+          "dispositivo": "CTB, art. 39"
+        },
+        {
+          "id": "a2-q30",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Nas vias providas de acostamento, a conversão à esquerda e a operação de retorno deverão ser feitas sempre nos locais apropriados.",
+          "gabarito": "E",
+          "comentario": "Passo a passo: o art. 37 manda fazer a conversão à esquerda e o retorno nos locais apropriados e, onde eles NÃO existirem, o condutor deve aguardar no acostamento, à direita, para cruzar a pista com segurança. A palavra \"sempre\" do item torna a frase errada. ERRADO. Pegadinha da banca: transformar uma regra com exceção em regra absoluta.",
+          "dispositivo": "CTB, art. 37"
+        }
+      ]
+    },
+    {
+      "id": "a2-b9",
+      "titulo": "Art. 40: o uso das luzes",
+      "incidencia": "alta",
+      "lei": {
+        "artigo": "CTB, art. 40",
+        "texto": "Art. 40. O uso de luzes em veículo obedecerá às seguintes determinações:\n\nI - o condutor manterá acesos os faróis do veículo, por meio da utilização da luz baixa: (Redação dada pela Lei nº 14.071, de 2020)\n\na) à noite; (Incluído pela Lei nº 14.071, de 2020)\n\nb) mesmo durante o dia, em túneis e sob chuva, neblina ou cerração; (Incluído pela Lei nº 14.071, de 2020)\n\nII - nas vias não iluminadas o condutor deve usar luz alta, exceto ao cruzar com outro veículo ou ao segui-lo;\n\nIII - a troca de luz baixa e alta, de forma intermitente e por curto período de tempo, com o objetivo de advertir outros motoristas, só poderá ser utilizada para indicar a intenção de ultrapassar o veículo que segue à frente ou para indicar a existência de risco à segurança para os veículos que circulam no sentido contrário;\n\nIV - (revogado); (Redação dada pela Lei nº 14.071, de 2020)\n\nV - O condutor utilizará o pisca-alerta nas seguintes situações:\n\na) em imobilizações ou situações de emergência;\n\nb) quando a regulamentação da via assim o determinar;\n\nVI - durante a noite, em circulação, o condutor manterá acesa a luz de placa;\n\nVII - o condutor manterá acesas, à noite, as luzes de posição quando o veículo estiver parado para fins de embarque ou desembarque de passageiros e carga ou descarga de mercadorias.\n\n§ 1º Os veículos de transporte coletivo de passageiros, quando circularem em faixas ou pistas a eles destinadas, e as motocicletas, motonetas e ciclomotores deverão utilizar-se de farol de luz baixa durante o dia e à noite. (Redação dada pela Lei nº 14.071, de 2020)\n\n§ 2º Os veículos que não dispuserem de luzes de rodagem diurna deverão manter acesos os faróis nas rodovias de pista simples situadas fora dos perímetros urbanos, mesmo durante o dia. (Incluído pela Lei nº 14.071, de 2020)"
+      },
+      "explicacao": "O art. 40 foi **bastante alterado pela Lei 14.071/2020**, então cuidado com questões antigas. Guarde: **luz baixa** acesa **à noite** e, **mesmo de dia, em túneis e sob chuva, neblina ou cerração**. Em **vias não iluminadas**, usa-se **luz alta**, **exceto** ao cruzar com outro veículo ou ao segui-lo. A **troca intermitente** de luz baixa e alta só pode servir para **indicar intenção de ultrapassar** ou **advertir risco** a quem vem em sentido contrário. O **pisca-alerta** é para **imobilizações ou emergências** e quando a **regulamentação da via** mandar. **Luz de placa** à noite em circulação. **Luzes de posição** acesas à noite quando parado para embarque, desembarque, carga ou descarga. No **§ 1º**, o transporte coletivo em **faixas próprias**, e **motos, motonetas e ciclomotores**, usam **farol de luz baixa dia e noite**. E no **§ 2º**, veículos **sem luzes de rodagem diurna** mantêm os faróis acesos em **rodovias de pista simples fora dos perímetros urbanos**, mesmo de dia. O CTB não define “noite” por horário.",
+      "resumo": [
+        "Luz baixa: à noite; de dia, em túneis e sob chuva, neblina ou cerração.",
+        "Vias não iluminadas: luz alta, exceto ao cruzar com outro veículo ou ao segui-lo.",
+        "Troca intermitente de luz alta e baixa: só para indicar intenção de ultrapassar ou risco a quem vem em sentido contrário.",
+        "Pisca-alerta: imobilizações, emergências ou quando a via o determinar.",
+        "Luz de placa à noite em circulação; luzes de posição à noite quando parado para embarque, desembarque, carga ou descarga.",
+        "§ 1º: transporte coletivo em faixas próprias e motos, motonetas e ciclomotores: luz baixa de dia e de noite.",
+        "§ 2º: sem luz de rodagem diurna: faróis acesos nas rodovias de pista simples fora de perímetro urbano, mesmo de dia."
+      ],
+      "macete": "Luz BAIXA: noite, túnel, chuva, neblina, cerração. Luz ALTA: via escura, menos ao cruzar ou seguir. Moto e coletivo em faixa própria: baixa o dia todo.",
+      "pegadinhas": [
+        "Fixar horário (“das 18h às 6h”): a lei diz “à noite”.",
+        "Dizer que usar luz alta em via não iluminada é infração em qualquer circunstância: o inciso II manda usar.",
+        "Recomendar luz alta em via iluminada: não há essa previsão.",
+        "Esquecer o § 2º (pista simples fora do perímetro urbano, sem luz de rodagem diurna).",
+        "Trocar a troca de luz como “aviso de fiscalização”: a lei só autoriza para ultrapassar ou para risco.",
+        "Confundir pisca-alerta com luz de posição."
+      ],
+      "questoes": [
+        {
+          "id": "a2-p18",
+          "tipo": "me",
+          "fonte": {
+            "origem": "prova",
+            "texto": "Pref. de Pindamonhangaba 2023 · Vunesp",
+            "conferido": true
+          },
+          "enunciado": "De acordo com o artigo 40 do Código de Trânsito Brasileiro (CTB), os veículos que não dispuserem de luzes de rodagem diurna, mesmo durante o dia, e em vias situadas fora dos perímetros urbanos, deverão manter acesos os faróis nas:",
+          "opcoes": [
+            "rodovias de pista dupla.",
+            "rodovias de pista simples.",
+            "vias de trânsito rápido.",
+            "vias arteriais.",
+            "vias secundárias."
+          ],
+          "gabarito": "B",
+          "comentario": "O § 2º do art. 40 manda manter os faróis acesos, mesmo de dia, nas rodovias de pista simples situadas fora dos perímetros urbanos.",
+          "dispositivo": "CTB, art. 40, § 2º"
+        },
+        {
+          "id": "a2-p19",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "prova",
+            "texto": "CBMDF 2011 · Cebraspe",
+            "conferido": true
+          },
+          "enunciado": "O CTB determina que o condutor mantenha acesos os faróis do veículo, utilizando luz baixa, durante a noite, o que significa que os faróis deverão ser mantidos acesos no período entre 18 h e 6 h, independentemente das condições de luminosidade.",
+          "gabarito": "E",
+          "comentario": "O CTB fala em “à noite”, sem fixar horário (art. 40, I, a). O item atribui à lei uma regra que ela não contém.",
+          "dispositivo": "CTB, art. 40, I, a"
+        },
+        {
+          "id": "a2-p20",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "prova",
+            "texto": "MPU 2010 · Cebraspe",
+            "conferido": true
+          },
+          "enunciado": "A troca de luz baixa e alta, de forma intermitente e por curto período de tempo, pode ser usada pelo condutor de veículo, com o objetivo de advertir outros condutores que circulam no sentido contrário da presença de animais na pista.",
+          "gabarito": "C",
+          "comentario": "A troca intermitente é permitida para indicar a existência de risco à segurança dos veículos que circulam em sentido contrário, o que abrange animais na pista (art. 40, III).",
+          "dispositivo": "CTB, art. 40, III"
+        },
+        {
+          "id": "a2-p21",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "prova",
+            "texto": "Ceturb/ES 2010 · Cespe/Cebraspe",
+            "conferido": true
+          },
+          "enunciado": "Quando os veículos de transporte coletivo regular de passageiros circularem em faixas próprias, ou seja, a eles destinadas, é obrigatório o uso de farol de luz baixa, tanto de dia quanto à noite.",
+          "gabarito": "C",
+          "comentario": "Art. 40, § 1º: transporte coletivo em faixas ou pistas a eles destinadas (e motocicletas, motonetas e ciclomotores) utilizam farol de luz baixa durante o dia e à noite.",
+          "dispositivo": "CTB, art. 40, § 1º"
+        },
+        {
+          "id": "a2-p22",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "prova",
+            "texto": "Ceturb/ES 2010 · Cespe/Cebraspe",
+            "conferido": true
+          },
+          "enunciado": "Nas vias que não estiverem iluminadas, em qualquer circunstância, o condutor de veículo que acenda a luz alta comete infração de trânsito.",
+          "gabarito": "E",
+          "comentario": "Nas vias não iluminadas o condutor deve usar luz alta, exceto ao cruzar com outro veículo ou ao segui-lo (art. 40, II). Não é infração em qualquer circunstância.",
+          "dispositivo": "CTB, art. 40, II"
+        },
+        {
+          "id": "a2-p23",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "prova",
+            "texto": "TJ-AC 2012 · Cespe/Cebraspe",
+            "conferido": true
+          },
+          "enunciado": "A utilização da luz alta em uma via iluminada é recomendada para assegurar que os pedestres percebam a existência do veículo a uma distância segura.",
+          "gabarito": "E",
+          "comentario": "A luz alta é para vias não iluminadas, com as exceções de cruzar com outro veículo ou segui-lo (art. 40, II). Não há essa recomendação em via iluminada.",
+          "dispositivo": "CTB, art. 40, II"
+        },
+        {
+          "id": "a2-q23",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O condutor manterá acesos os faróis do veículo, por meio da utilização da luz baixa, mesmo durante o dia, em túneis e sob chuva, neblina ou cerração.",
+          "gabarito": "C",
+          "comentario": "Certo. Pela redação da Lei 14.071/2020, a luz baixa deve ficar acesa à noite e, mesmo de dia, em túneis e sob chuva, neblina ou cerração (art. 40, I). Na rodovia de pista simples fora do perímetro urbano, o § 2º exige, mesmo de dia, os faróis acesos dos veículos que não têm luzes de rodagem diurna.",
+          "dispositivo": "CTB, art. 40, I, b"
+        },
+        {
+          "id": "a2-q24",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O condutor utilizará o pisca-alerta em imobilizações ou situações de emergência e quando a regulamentação da via assim o determinar.",
+          "gabarito": "C",
+          "comentario": "Certo. O pisca-alerta tem dois usos previstos: em imobilizações ou situações de emergência e quando a regulamentação da via assim determinar (art. 40, V, a e b). Usá-lo fora desses casos é infração média (art. 251, I).",
+          "dispositivo": "CTB, art. 40, V"
+        },
+        {
+          "id": "a2-p27",
+          "tipo": "me",
+          "fonte": {
+            "origem": "prova",
+            "texto": "TRT 18ª Região 2023 · FCC",
+            "conferido": true
+          },
+          "enunciado": "De acordo com o Código de Trânsito Brasileiro (CTB), Lei nº 9.503/1997, com relação ao uso de luzes em veículos, é correto afirmar:",
+          "opcoes": [
+            "Nas vias não iluminadas, o condutor deve usar a luz alta ao seguir outro veículo.",
+            "O condutor manterá apagadas, à noite, as luzes de posição quando o veículo estiver parado para fins de carga ou descarga de mercadorias.",
+            "O condutor manterá acesos os faróis do veículo, por meio da utilização da luz baixa, mesmo durante o dia, em túneis e sob chuva, neblina ou cerração.",
+            "O condutor utilizará o pisca-alerta ligado enquanto estiver transitando em rodovias de pista simples situadas fora dos perímetros urbanos, durante a noite, mesmo não havendo regulamentação.",
+            "A troca de luz baixa e alta, de forma intermitente e por curto período de tempo, com o objetivo de advertir outros motoristas, é vedada para indicar a intenção de ultrapassar o veículo que segue à frente."
+          ],
+          "gabarito": "C",
+          "comentario": "Passo a passo: a C reproduz o art. 40, I, b: faróis acesos com luz baixa mesmo durante o dia, em túneis e sob chuva, neblina ou cerração. A A erra: em via não iluminada usa-se luz alta, exceto ao cruzar com outro veículo ou ao segui-lo. A B erra: à noite, com o veículo parado para embarque/desembarque ou carga/descarga, o condutor mantém ACESAS as luzes de posição. A D inventa o pisca-alerta como regra em rodovia de pista simples; o pisca-alerta é para imobilização, emergência ou quando a regulamentação da via determinar. A E erra: a troca de luz baixa e alta só é permitida justamente para indicar a intenção de ultrapassar ou o risco à segurança de quem vem em sentido contrário.",
+          "dispositivo": "CTB, art. 40"
+        },
+        {
+          "id": "a2-p29",
+          "tipo": "me",
+          "fonte": {
+            "origem": "prova",
+            "texto": "GM de São Cristóvão 2023 · Cebraspe",
+            "conferido": true
+          },
+          "enunciado": "A troca de luz baixa e alta, de forma intermitente e por curto período de tempo, com o objetivo de advertir outros motoristas, só poderá ser utilizada para indicar a: I intenção de ultrapassar o veículo que segue à frente; II existência de risco à segurança para os veículos que circulam no sentido contrário; III existência de fiscalização de trânsito ou de dispositivo eletrônico de detecção de velocidade. Assinale a opção correta.",
+          "opcoes": [
+            "Apenas o item I está certo.",
+            "Apenas os itens I e II estão certos.",
+            "Apenas os itens I e III estão certos.",
+            "Apenas os itens II e III estão certos."
+          ],
+          "gabarito": "B",
+          "comentario": "Passo a passo: o art. 40, III, só permite a troca de luz baixa e alta, de forma intermitente e por curto período, para indicar a intenção de ultrapassar o veículo à frente ou a existência de risco à segurança para os veículos que circulam no sentido contrário. Itens I e II certos; o III (avisar sobre fiscalização ou radar) não está na lei e pode até configurar infração (art. 251, II). Resposta B.",
+          "dispositivo": "CTB, art. 40, III"
+        },
+        {
+          "id": "a2-p37",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "prova",
+            "texto": "STJ 2015 · Cespe",
+            "conferido": true
+          },
+          "enunciado": "Ao transitar por um túnel, ainda que a viagem seja realizada durante o dia e que o túnel seja provido de iluminação, o condutor do veículo deverá manter os faróis acesos, utilizando luz baixa.",
+          "gabarito": "C",
+          "comentario": "Passo a passo: o art. 40, I, b, manda manter os faróis acesos, com luz baixa, mesmo durante o dia, em túneis e sob chuva, neblina ou cerração. A lei não exceta o túnel iluminado. Item CERTO. A infração por deixar de manter a luz baixa acesa é do art. 250, I.",
+          "dispositivo": "CTB, art. 40, I, b"
+        }
+      ]
+    },
+    {
+      "id": "a2-b10",
+      "titulo": "Art. 41: a buzina",
+      "incidencia": "media",
+      "lei": {
+        "artigo": "CTB, art. 41",
+        "texto": "Art. 41. O condutor de veículo só poderá fazer uso de buzina, desde que em toque breve, nas seguintes situações:\n\nI - para fazer as advertências necessárias a fim de evitar sinistros; (Redação dada pela Lei nº 14.599, de 2023)\n\nII - fora das áreas urbanas, quando for conveniente advertir a um condutor que se tem o propósito de ultrapassá-lo."
+      },
+      "explicacao": "A buzina é **exceção, e não hábito**. O artigo diz que o condutor **só poderá** usá-la, em **toque breve**, em **duas situações**: (I) advertências necessárias **para evitar sinistros** (a redação atual vem da Lei 14.599/2023, que trocou “acidentes” por “sinistros”); e (II) **fora das áreas urbanas**, para **avisar que pretende ultrapassar**. Na prática: dentro da cidade, não se buzina para avisar ultrapassagem. Na rodovia, o toque breve ao se aproximar de um veículo lento é permitido. A banca costuma inverter esse “fora das áreas urbanas”.",
+      "resumo": [
+        "Buzina só em toque breve.",
+        "Situação I: advertências necessárias para evitar sinistros.",
+        "Situação II: fora das áreas urbanas, para advertir que se tem o propósito de ultrapassar."
+      ],
+      "macete": "Buzina = só para EVITAR sinistro, ou FORA da cidade para avisar ultrapassagem. E sempre curta.",
+      "pegadinhas": [
+        "Permitir a buzina para avisar ultrapassagem dentro das áreas urbanas.",
+        "Esquecer o “toque breve”.",
+        "Ampliar as hipóteses (“para cumprimentar”, “para chamar atenção de pedestre” fora do risco).",
+        "Usar a redação antiga (“acidentes”) como se fosse a atual."
+      ],
+      "questoes": [
+        {
+          "id": "a2-p24",
+          "tipo": "me",
+          "fonte": {
+            "origem": "prova",
+            "texto": "EPC 2023 · Vunesp",
+            "conferido": true
+          },
+          "enunciado": "O condutor de veículo só poderá fazer uso de buzina, desde que em toque breve, para fazer as advertências necessárias a fim de evitar acidentes e fora das áreas urbanas e quando for conveniente advertir a um condutor que se tem o propósito de:",
+          "opcoes": [
+            "diminuir a velocidade.",
+            "aumentar a velocidade.",
+            "ultrapassá-lo.",
+            "virar à direita.",
+            "parar o veículo."
+          ],
+          "gabarito": "C",
+          "comentario": "O art. 41, II, autoriza o toque breve fora das áreas urbanas para advertir o condutor de que se tem o propósito de ultrapassá-lo. (A redação atual do inciso I fala em “sinistros”, em vez de “acidentes”.)",
+          "dispositivo": "CTB, art. 41, II"
+        },
+        {
+          "id": "a2-q25",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Nas áreas urbanas, o condutor pode fazer uso de buzina, em toque breve, para advertir a um condutor que se tem o propósito de ultrapassá-lo.",
+          "gabarito": "E",
+          "comentario": "O art. 41, II, só autoriza essa buzina fora das áreas urbanas.",
+          "dispositivo": "CTB, art. 41, II"
+        },
+        {
+          "id": "a2-q26",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O condutor de veículo só poderá fazer uso de buzina, desde que em toque breve, para fazer as advertências necessárias a fim de evitar sinistros.",
+          "gabarito": "C",
+          "comentario": "Certo. O art. 41 só admite a buzina em toque breve e em duas situações: para as advertências necessárias a fim de evitar sinistros (inciso I, redação da Lei 14.599/2023) e, fora das áreas urbanas, para avisar a um condutor que se pretende ultrapassá-lo (inciso II). O item reproduz o inciso I, uma das duas hipóteses. Usar a buzina fora dessas situações é infração (art. 227).",
+          "dispositivo": "CTB, art. 41, I"
+        }
+      ]
+    }
+  ]
+}

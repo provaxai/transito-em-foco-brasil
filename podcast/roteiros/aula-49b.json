@@ -1,0 +1,26 @@
+{
+  "titulo": "Prova X · Aula 49, parte 2 · Aplicação de multas (Res. 918/2022): advertência, edital, recursos, valor da multa e arrecadação",
+  "modelo": "eleven_v4",
+  "vozes": {
+    "ana": "4NRXT5DGqWzIcL6iVqtF",
+    "pedro": "3ULAAai0IVN00DTWA6vF"
+  },
+  "falas": [
+    { "voz": "ana", "texto": "Bem-vindo de volta ao Prova X. Este é o segundo episódio da Aula 49: advertência por escrito, notificação da penalidade, edital, recursos, valor da multa e arrecadação." },
+    { "voz": "pedro", "texto": "Hoje, infração leve ou média leva advertência por escrito, nos termos do artigo duzentos e sessenta e sete do Código. Ela é registrada após encerrada a instância, não gera pontos, e a multa aplicada em desacordo é nula." },
+    { "voz": "ana", "texto": "Antes de doze de abril de dois mil e vinte e um, a advertência dependia de não reincidência em doze meses e do juízo de ser mais educativa, e podia ser requerida até o fim do prazo de defesa. Esse juízo era da regra anterior." },
+    { "voz": "pedro", "texto": "Na notificação eletrônica, considera-se notificado trinta dias após a inclusão no sistema, e não no mesmo dia. Notificação devolvida por endereço desatualizado no Renach é válida." },
+    { "voz": "ana", "texto": "A NP de multa traz dados do artigo duzentos e oitenta, o não acolhimento da defesa, o valor e o desconto, a data do recurso igual à do pagamento, autenticação eletrônica e instruções de recurso. A data do recurso e a do pagamento são a mesma." },
+    { "voz": "pedro", "texto": "Até o vencimento da NP, ou enquanto houver efeito suspensivo, não há restrição, nem para licenciamento ou transferência." },
+    { "voz": "ana", "texto": "O edital só é usado depois de esgotadas as tentativas postal e pessoal. É publicado em diário oficial e, na íntegra, no sítio eletrônico do órgão. A notificação enviada eletronicamente dispensa edital." },
+    { "voz": "pedro", "texto": "O edital da NA traz o prazo de defesa; o da NP de advertência, o recurso e o registro da habilitação; o da NP de multa, o recurso, o pagamento e o valor." },
+    { "voz": "ana", "texto": "Recursos. O de primeira instância é julgado pela JARI junto ao órgão autuador, pelos artigos duzentos e oitenta e cinco a duzentos e oitenta e sete do Código. A segunda instância segue os artigos duzentos e oitenta e oito e duzentos e oitenta e nove. A penalidade só é cadastrada no Renach depois de esgotados os recursos." },
+    { "voz": "pedro", "texto": "O valor. Até o vencimento da NP, a multa sai por oitenta por cento, com vinte por cento de desconto, para autos lavrados a partir de primeiro de novembro de dois mil e dezesseis. Com notificação eletrônica, sem defesa prévia nem recurso, e reconhecendo a infração, sessenta por cento, com quarenta por cento de desconto, em qualquer fase até o vencimento." },
+    { "voz": "ana", "texto": "Depois do vencimento, até o último dia do mês seguinte, o valor é multiplicado por um vírgula zero um. Depois disso, o valor é multiplicado por um vírgula zero um mais a soma da Selic mensal do período. No primeiro mês, são só um por cento de juros." },
+    { "voz": "pedro", "texto": "Recurso improcedente no prazo: juros desde o encerramento da instância. Recurso fora do prazo: juros desde o vencimento da NP." },
+    { "voz": "ana", "texto": "O órgão arrecadador repassa cinco por cento ao Funset, usando o documento próprio de arrecadação. O pagamento à vista e integral é na rede bancária. O parcelamento é só por cartão, por conta e risco das instituições do Sistema de Pagamentos Brasileiro." },
+    { "voz": "pedro", "texto": "Cartão: autorização do órgão máximo da União por ofício, empresas credenciadas por ele, encargos por conta do titular, e relatórios mensais. Ficam excluídas as multas em dívida ativa e de veículos licenciados em outra UF. O parcelamento aprovado libera o licenciamento e o CRLV-e." },
+    { "voz": "ana", "texto": "Os prazos contam em dias consecutivos, excluindo o dia da notificação e incluindo o do vencimento. Vencendo em dia sem expediente, prorroga até o primeiro dia útil, e não termina no sábado." },
+    { "voz": "pedro", "texto": "NA e NP vão ao proprietário da data da infração, e não ao atual. É facultado antecipar o pagamento em qualquer fase. A resolução revoga a 619 de 2016 e vigora desde primeiro de abril de dois mil e vinte e dois. Resumindo: oitenta por cento até vencer; sessenta por cento na eletrônica sem defesa; Funset, cinco por cento. Faça os exercícios. Bons estudos." }
+  ]
+}

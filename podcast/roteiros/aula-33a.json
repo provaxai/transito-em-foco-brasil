@@ -1,0 +1,24 @@
+{
+  "titulo": "Prova X · Aula 33, parte 1 · Habilitação: documentos, cancelamento, primeira habilitação e exame teórico",
+  "modelo": "eleven_v4",
+  "vozes": {
+    "ana": "4NRXT5DGqWzIcL6iVqtF",
+    "pedro": "3ULAAai0IVN00DTWA6vF"
+  },
+  "falas": [
+    { "voz": "ana", "texto": "Bem-vindo ao Prova X. Hoje é a Aula 33, parte um: habilitação de condutores, a Resolução 1.020 de 2025, que substituiu a antiga 789 de 2020. Nesta parte, os documentos, o cancelamento e a primeira habilitação." },
+    { "voz": "pedro", "texto": "A Resolução 1.020 revogou a 789 de 2020 e outras, e reformulou o processo de habilitação. Os documentos são três: a Permissão para Dirigir, a PPD, que é provisória e vale um ano; a Autorização para Conduzir Ciclomotor, a ACC; e a CNH. A ACC e a CNH são definitivas." },
+    { "voz": "ana", "texto": "A validade da CNH e da ACC depende da vigência do exame de aptidão física e mental, e não do pagamento de taxas. Ciclomotor tem duas ou três rodas, até cinquenta centímetros cúbicos, ou quatro quilowatts se for elétrico, e cinquenta quilômetros por hora. Além da ACC, só conduzem ciclomotor os habilitados na categoria A." },
+    { "voz": "pedro", "texto": "O prontuário do condutor é o Renach, ativo até o óbito. A baixa definitiva só ocorre com o óbito. Os processos são: obtenção, mudança, adição, renovação, atualização, transferência, reabilitação, segunda via e reconhecimento de habilitação estrangeira." },
+    { "voz": "ana", "texto": "Cancelamento. Ocorre a pedido, independentemente de motivação; por irregularidade na expedição, com contraditório e ampla defesa; ou por infração impeditiva na PPD. Em todos os casos, o condutor fica inabilitado." },
+    { "voz": "pedro", "texto": "Os documentos têm fé pública e valem como identidade. A PPD leva a letra P. O número do registro nacional é único e não se reutiliza. Mesmo com a CNH vencida, o documento vale como identidade; só a baixa definitiva tira isso." },
+    { "voz": "ana", "texto": "Primeira habilitação. As etapas: requerimento, curso teórico, Renach e biometria, avaliação psicológica, exames médicos, exame teórico, aulas práticas, exame de direção, Permissão para Dirigir e, por fim, CNH ou ACC. Os requisitos: ser penalmente imputável, saber ler e escrever, ter documento de identificação e CPF." },
+    { "voz": "pedro", "texto": "O curso teórico é de livre escolha: pode ser o da União em EaD assíncrono, o de autoescola, o de entidades de EaD, o de Escolas Públicas de Trânsito ou o de órgãos do SNT. Não tem carga horária mínima, e o certificado só comprova participação. A autoescola não é obrigatória." },
+    { "voz": "ana", "texto": "O Renach e a biometria, com face, assinatura e digitais, são presenciais e vêm antes da avaliação psicológica e dos exames médicos." },
+    { "voz": "pedro", "texto": "O exame teórico tem trinta questões, de quatro alternativas, com uma correta. O mínimo é de vinte acertos. O tempo é de uma hora, dobrado para dislexia, TDAH e TEA. Não há limite de tentativas, e a segunda vem sem taxa." },
+    { "voz": "ana", "texto": "Cuidado com a conta: o mínimo é vinte acertos em trinta questões. Quarenta questões com cinco alternativas está errado. E limitar a três tentativas também está errado." },
+    { "voz": "pedro", "texto": "Depois do exame teórico vem a Licença de Aprendizagem: digital, expedida pela União, e válida até o fim do processo. Ela permite as aulas práticas com instrutor, e o candidato a apresenta à fiscalização. Não é impressa, nem expedida pelo Detran." },
+    { "voz": "ana", "texto": "As aulas práticas são obrigatórias para a CNH e dispensadas para a ACC. O mínimo é de duas horas, e quando a pessoa faz A e B juntas, são duas horas por categoria." },
+    { "voz": "pedro", "texto": "Resumindo a parte um: PPD, um ano, com a letra P; teórico, trinta questões, quatro alternativas, vinte acertos; curso livre, sem carga mínima; Licença de Aprendizagem digital, da União. No próximo episódio, o exame de direção, a Permissão para Dirigir, as mudanças de categoria, a reciclagem e a renovação. Bons estudos." }
+  ]
+}

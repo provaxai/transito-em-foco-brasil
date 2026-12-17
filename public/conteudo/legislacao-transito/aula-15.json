@@ -1,0 +1,1736 @@
+{
+  "id": "aula-15",
+  "numero": 15,
+  "titulo": "Crimes de trânsito",
+  "resumoAula": "O Capítulo XIX do CTB (arts. 291 a 312-B): disposições gerais e Lei 9.099, suspensão e cautelar, multa reparatória e agravantes, homicídio e lesão culposos, omissão de socorro e fuga, embriaguez ao volante, violação da suspensão e racha, dirigir sem habilitação, entrega da direção, velocidade incompatível, fraude processual e penas restritivas.",
+  "edital": "Lei nº 9.503/1997 (CTB), Capítulo XIX (arts. 291 a 312-B), na redação vigente em 28/10/2026 (inclui as alterações das Leis nº 12.760/2012, nº 13.546/2017, nº 14.071/2020 e nº 14.599/2023).",
+  "tempoEstimadoMin": 110,
+  "radar": {
+    "baseadoEm": "Questões reais de crimes de trânsito do banco do Prova X (PRF 2019 e 2013, Detran-CE 2018, DPE-AP 2018, PC-MA 2018, PC-SP 2018). Os gabaritos foram conferidos com o texto atual; um item antigo sobre omissão de socorro e morte instantânea foi descartado porque o parágrafo único do art. 304 hoje diz o contrário.",
+    "peso": "Aula de peso 5: a PRF 2019 trouxe uma questão inteira sobre crimes (racha, violação da suspensão, homicídio culposo, agravantes, inquérito). Os valores de pena e os prazos são o que mais cai.",
+    "pegadinhasClassicas": [
+      "Suspensão penal (juiz, art. 293): 2 meses a 5 anos. CNH entregue em 48 horas depois do trânsito em julgado; não começa a correr enquanto o condenado está preso.",
+      "Lesão corporal culposa: benefícios da Lei 9.099, exceto sob álcool, em racha ou 50 km/h acima do limite; nesses casos, inquérito policial.",
+      "Cautelar do art. 294: de ofício, a pedido do MP ou por representação da polícia; recurso em sentido estrito, sem efeito suspensivo.",
+      "Multa reparatória: prejuízo material, depósito à vítima, limitada ao prejuízo e descontada da indenização civil.",
+      "Agravantes do art. 298: dano potencial, placas, sem CNH, categoria diferente, profissão, adulteração, faixa de pedestres. Agravante não é causa de aumento.",
+      "Homicídio culposo: 2 a 4 anos de detenção; aumento de 1/3 à metade (sem CNH, faixa/calçada, sem socorro, passageiros); sob álcool, reclusão de 5 a 8 anos. Lesão culposa: 6 meses a 2 anos.",
+      "Omissão de socorro: há crime ainda que terceiro socorra, que a morte seja instantânea ou os ferimentos sejam leves. Fuga: exige o fim de escapar da responsabilidade.",
+      "Embriaguez: 6 dg/L de sangue ou 0,3 mg/L de ar, ou sinais; bafômetro não é imprescindível; detenção de 6 meses a 3 anos.",
+      "Violar a suspensão: nova suspensão de idêntico prazo (não o dobro). Racha: detenção de 6 meses a 3 anos; lesão grave, reclusão de 3 a 6; morte, reclusão de 5 a 10.",
+      "Perigo de dano: exigem os arts. 309 (sem habilitação) e 311 (velocidade incompatível); não exigem os arts. 306, 307 e 310."
+    ]
+  },
+  "blocos": [
+    {
+      "id": "a15-b1",
+      "titulo": "Disposições gerais: Lei 9.099, suspensão judicial e medida cautelar (arts. 291 a 296)",
+      "incidencia": "media",
+      "lei": {
+        "artigo": "CTB, arts. 291 a 296",
+        "texto": "Art. 291. Aos crimes cometidos na direção de veículos automotores, previstos neste Código, aplicam-se as normas gerais do Código Penal e do Código de Processo Penal, se este Capítulo não dispuser de modo diverso, bem como a Lei nº 9.099, de 26 de setembro de 1995, no que couber.\n\n§ 1º Aplica-se aos crimes de trânsito de lesão corporal culposa o disposto nos arts. 74, 76 e 88 da Lei nº 9.099, de 26 de setembro de 1995, exceto se o agente estiver:\n\nI - sob a influência de álcool ou qualquer outra substância psicoativa que determine dependência;\n\nII - participando, em via pública, de corrida, disputa ou competição automobilística, de exibição ou demonstração de perícia em manobra de veículo automotor, não autorizada pela autoridade competente;\n\nIII - transitando em velocidade superior à máxima permitida para a via em 50 km/h (cinqüenta quilômetros por hora).\n\n§ 2º Nas hipóteses previstas no § 1º deste artigo, deverá ser instaurado inquérito policial para a investigação da infração penal.\n\n§ 4º O juiz fixará a pena-base segundo as diretrizes previstas no art. 59 do Decreto-Lei nº 2.848, de 7 de dezembro de 1940 (Código Penal), dando especial atenção à culpabilidade do agente e às circunstâncias e consequências do crime.\n\nArt. 292. A suspensão ou a proibição de se obter a permissão ou a habilitação para dirigir veículo automotor pode ser imposta isolada ou cumulativamente com outras penalidades.\n\nArt. 293. A penalidade de suspensão ou de proibição de se obter a permissão ou a habilitação, para dirigir veículo automotor, tem a duração de dois meses a cinco anos.\n\n§ 1º Transitada em julgado a sentença condenatória, o réu será intimado a entregar à autoridade judiciária, em quarenta e oito horas, a Permissão para Dirigir ou a Carteira de Habilitação.\n\n§ 2º A penalidade de suspensão ou de proibição de se obter a permissão ou a habilitação para dirigir veículo automotor não se inicia enquanto o sentenciado, por efeito de condenação penal, estiver recolhido a estabelecimento prisional.\n\nArt. 294. Em qualquer fase da investigação ou da ação penal, havendo necessidade para a garantia da ordem pública, poderá o juiz, como medida cautelar, de ofício, ou a requerimento do Ministério Público ou ainda mediante representação da autoridade policial, decretar, em decisão motivada, a suspensão da permissão ou da habilitação para dirigir veículo automotor, ou a proibição de sua obtenção.\n\nParágrafo único. Da decisão que decretar a suspensão ou a medida cautelar, ou da que indeferir o requerimento do Ministério Público, caberá recurso em sentido estrito, sem efeito suspensivo.\n\nArt. 295. A suspensão para dirigir veículo automotor ou a proibição de se obter a permissão ou a habilitação será sempre comunicada pela autoridade judiciária ao Conselho Nacional de Trânsito - CONTRAN, e ao órgão de trânsito do Estado em que o indiciado ou réu for domiciliado ou residente.\n\nArt. 296. Se o réu for reincidente na prática de crime previsto neste Código, o juiz aplicará a penalidade de suspensão da permissão ou habilitação para dirigir veículo automotor, sem prejuízo das demais sanções penais cabíveis."
+      },
+      "explicacao": "Esse é **o capítulo do crime de trânsito**: aqui **o juiz** decide, e não a autoridade de trânsito (**Aula 14**). **Atenção para não confundir:** **a suspensão do art. 261 é PENALIDADE ADMINISTRATIVA** (processo no órgão de trânsito); **a suspensão do art. 293 é PENA do crime** (sentença judicial, **de 2 meses a 5 anos**). **Art. 291:** **aplicam-se o Código Penal, o Código de Processo Penal e a Lei 9.099/1995 (Juizados) “no que couber”**, **se este capítulo não dispuser de modo diverso**. **§ 1º (o “benefício” da lesão culposa):** **na lesão corporal culposa, valem os arts. 74 (composição civil), 76 (transação penal) e 88 (representação da vítima) da Lei 9.099**, **EXCETO** se o agente estava: **(I) sob influência de álcool ou outra substância psicoativa; (II) em racha ou exibição não autorizados; (III) 50 km/h acima da velocidade máxima da via**. **Nesses casos, a ação é pública incondicionada** (não depende de representação) **e se instaura inquérito policial (§ 2º)**: **a PRF 2019 cobrou esse ponto** (“é vedada a instauração de inquérito na lesão culposa”: **ERRADO**). **§ 4º:** **o juiz fixa a pena-base pelo art. 59 do Código Penal, com especial atenção à culpabilidade, às circunstâncias e às consequências do crime**. **Art. 292:** **a suspensão/proibição pode ser imposta isolada ou junto com outras penalidades**. **Art. 293:** **duração de 2 meses a 5 anos** (**a banca troca por “seis meses”**); **§ 1º:** **depois do TRÂNSITO EM JULGADO**, **o réu é intimado a entregar a CNH em 48 horas**; **§ 2º:** **a suspensão só começa a contar depois que o condenado sair da prisão**. **Art. 294 (cautelar):** **em qualquer fase da investigação ou da ação, para garantia da ordem pública, o juiz pode, em decisão motivada, DE OFÍCIO, a pedido do MP ou por representação da autoridade policial** (o delegado), **suspender a habilitação ou proibir sua obtenção**; **cabe RECURSO EM SENTIDO ESTRITO, SEM efeito suspensivo**. **Art. 295:** **a suspensão é sempre comunicada ao CONTRAN e ao órgão de trânsito do Estado do domicílio ou residência**. **Art. 296:** **réu reincidente em crime do CTB: o juiz APLICARÁ a suspensão** (não é faculdade).",
+      "resumo": [
+        "Crimes do CTB: aplicam-se o Código Penal, o CPP e a Lei 9.099, no que couber, se o capítulo não dispuser diverso.",
+        "Lesão culposa: arts. 74, 76 e 88 da Lei 9.099, exceto sob álcool/psicoativa, em racha/exibição ou 50 km/h acima da máxima; nesses casos, inquérito policial.",
+        "Pena-base pelo art. 59 do CP, com atenção à culpabilidade, circunstâncias e consequências.",
+        "Suspensão ou proibição de obter habilitação (pena do crime): 2 meses a 5 anos, isolada ou cumulada.",
+        "Trânsito em julgado: entrega da CNH em 48 horas; a suspensão não começa enquanto o condenado estiver preso.",
+        "Cautelar (art. 294): juiz, de ofício, a requerimento do MP ou por representação da polícia; recurso em sentido estrito, sem efeito suspensivo.",
+        "Suspensão sempre comunicada ao CONTRAN e ao órgão de trânsito do Estado do domicílio.",
+        "Réu reincidente em crime do CTB: o juiz aplicará a suspensão."
+      ],
+      "macete": "CRIME = JUIZ: suspensão de 2 MESES a 5 ANOS. Lesão culposa com ÁLCOOL, RACHA ou +50 km/h: sem benefício da Lei 9.099 e COM inquérito. Cautelar: recurso em sentido estrito, SEM efeito suspensivo.",
+      "pegadinhas": [
+        "Dizer que a suspensão do crime dura de seis meses a cinco anos (são dois meses a cinco anos).",
+        "Dizer que a CNH deve ser entregue antes do trânsito em julgado (é depois, em 48 horas).",
+        "Dizer que a suspensão começa a contar enquanto o condenado está preso (só depois de sair).",
+        "Dizer que, na lesão culposa sob influência de álcool, vale a representação da vítima e basta o termo circunstanciado (instaura-se inquérito).",
+        "Dizer que a medida cautelar só pode ser decretada a requerimento do Ministério Público (também de ofício ou por representação da polícia).",
+        "Dizer que o recurso contra a cautelar tem efeito suspensivo (é recurso em sentido estrito, sem efeito suspensivo).",
+        "Confundir a suspensão penal (juiz, art. 293) com a suspensão administrativa (autoridade de trânsito, art. 261)."
+      ],
+      "questoes": [
+        {
+          "id": "a15-p12",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "prova",
+            "texto": "PRF 2019 · Cebraspe",
+            "conferido": true
+          },
+          "enunciado": "Ao final de uma festa, Godofredo e Antônio realizaram uma disputa automobilística com seus veículos, fazendo manobras arriscadas, em via pública, sem que tivessem autorização para tanto. Nessa contenda, houve colisão dos veículos, o que causou lesão corporal culposa de natureza grave em um transeunte. Considerando a situação hipotética apresentada e o disposto no Código de Trânsito Brasileiro, julgue o item a seguir. Por se tratar de lesão corporal de natureza culposa, é vedada a instauração de inquérito policial para apurar as condutas de Godofredo e Antônio, bastando a realização dos exames médicos da vítima e o compromisso dos autores em comparecer a todos os atos necessários junto às autoridades policial e judiciária.",
+          "gabarito": "E",
+          "comentario": "Na lesão corporal culposa, a regra é a Lei 9.099 (sem inquérito, com composição e transação). Mas ela não vale quando o agente participava de racha: nesse caso deve ser instaurado inquérito policial.",
+          "dispositivo": "CTB, art. 291, § 1º, II, e § 2º"
+        },
+        {
+          "id": "a15-p01",
+          "tipo": "me",
+          "fonte": {
+            "origem": "prova",
+            "texto": "Detran-CE 2018 · UECE-CEV",
+            "conferido": true
+          },
+          "enunciado": "Considerando as disposições gerais relativas aos crimes de trânsito previstos no CTB, assinale a afirmação verdadeira.",
+          "opcoes": [
+            "Aos crimes cometidos na direção de veículos automotores aplicam-se as normas gerais do Código Penal e do Código de Processo Penal, ainda que o CTB preveja de modo diverso.",
+            "A penalidade de suspensão ou de proibição de obter-se a permissão ou a habilitação, para dirigir veículo automotor tem a duração de seis meses a cinco anos.",
+            "Proferido o julgamento em primeira instância, ainda que a sentença condenatória não tenha transitado em julgado, o réu será intimado a entregar à autoridade judiciária, em quarenta e oito horas, a Permissão para Dirigir ou a Carteira de Habilitação.",
+            "A penalidade de suspensão ou de proibição de obter-se a permissão ou a habilitação para dirigir veículo automotor não se inicia enquanto o sentenciado, por efeito de condenação penal, estiver recolhido a estabelecimento prisional."
+          ],
+          "gabarito": "D",
+          "comentario": "Art. 293, § 2º. As outras estão erradas: o CP e o CPP valem “se este Capítulo não dispuser de modo diverso” (art. 291); a duração é de dois meses a cinco anos; e a entrega da CNH em 48 horas só ocorre após o trânsito em julgado (art. 293, § 1º).",
+          "dispositivo": "CTB, arts. 291 e 293"
+        },
+        {
+          "id": "a15-p02",
+          "tipo": "me",
+          "fonte": {
+            "origem": "prova",
+            "texto": "DPE-AP 2018 · FCC",
+            "conferido": true
+          },
+          "enunciado": "Nos crimes de trânsito previstos na Lei nº 9.503/1997,",
+          "opcoes": [
+            "se o réu for reincidente na prática de crime previsto neste Código, o juiz não poderá aplicar a penalidade de suspensão da permissão ou habilitação para dirigir veículo automotor.",
+            "em qualquer fase da investigação ou da ação penal, havendo necessidade para a garantia da ordem pública, poderá o juiz, como medida cautelar, ainda que de ofício, decretar, em decisão motivada, a suspensão da permissão ou da habilitação para dirigir veículo automotor, ou a proibição de sua obtenção.",
+            "a penalidade de multa reparatória consiste no pagamento, mediante depósito judicial em favor da vítima, ou seus sucessores, sempre que houver qualquer tipo de prejuízo resultante do crime.",
+            "a prática do delito em faixa de pedestres é causa de aumento dos delitos de homicídio culposo e lesão corporal culposa, e não pode ser aplicada como agravante dos demais delitos.",
+            "a penalidade de suspensão ou de proibição de se obter a permissão ou a habilitação para dirigir veículo automotor tem a mesma duração da pena de prisão prevista para o delito."
+          ],
+          "gabarito": "B",
+          "comentario": "Art. 294, caput. As outras estão erradas: o reincidente sofre a suspensão (art. 296); a multa reparatória exige prejuízo material (art. 297); a faixa de pedestres é também agravante geral (art. 298, VII); e a suspensão tem duração própria, de dois meses a cinco anos (art. 293).",
+          "dispositivo": "CTB, arts. 293, 294, 296, 297 e 298"
+        },
+        {
+          "id": "a15-q01",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Aos crimes cometidos na direção de veículos automotores, previstos no CTB, aplicam-se as normas gerais do Código Penal e do Código de Processo Penal, se o capítulo dos crimes não dispuser de modo diverso, bem como a Lei nº 9.099/1995, no que couber.",
+          "gabarito": "C",
+          "comentario": "Certo. Aos crimes cometidos na direção de veículos automotores previstos no CTB aplicam-se as normas gerais do Código Penal e do Código de Processo Penal, se o capítulo dos crimes não dispuser de modo diverso, e também a Lei 9.099/1995, no que couber (art. 291, caput). O CTB tem prioridade nas regras próprias; o CP e o CPP completam o que ele não regula.",
+          "dispositivo": "CTB, art. 291"
+        },
+        {
+          "id": "a15-q02",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Aos crimes de trânsito de lesão corporal culposa aplicam-se os arts. 74, 76 e 88 da Lei nº 9.099/1995, exceto se o agente estiver sob a influência de álcool ou de qualquer outra substância psicoativa que determine dependência.",
+          "gabarito": "C",
+          "comentario": "Certo. Aos crimes de trânsito de lesão corporal culposa aplicam-se os arts. 74, 76 e 88 da Lei 9.099/1995, exceto se o agente estiver sob a influência de álcool ou de outra substância psicoativa que determine dependência (art. 291, § 1º, I). As outras exceções: participar de corrida, disputa ou exibição não autorizada em via pública (II) e transitar a mais de 50 km/h acima da velocidade máxima da via (III).",
+          "dispositivo": "CTB, art. 291, § 1º, I"
+        },
+        {
+          "id": "a15-q03",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O condutor que, em lesão corporal culposa, transitava 30 km/h acima da velocidade máxima permitida para a via está excluído dos benefícios dos arts. 74, 76 e 88 da Lei nº 9.099/1995.",
+          "gabarito": "E",
+          "comentario": "A exceção do art. 291, § 1º, III, exige velocidade superior à máxima da via em 50 km/h.",
+          "dispositivo": "CTB, art. 291, § 1º, III"
+        },
+        {
+          "id": "a15-q04",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Nas hipóteses em que não se aplicam à lesão corporal culposa os arts. 74, 76 e 88 da Lei nº 9.099/1995, deverá ser instaurado inquérito policial para a investigação da infração penal.",
+          "gabarito": "C",
+          "comentario": "Certo. Nas hipóteses em que não se aplicam à lesão corporal culposa os arts. 74, 76 e 88 da Lei 9.099/1995 (álcool, racha e excesso de 50 km/h), deve ser instaurado inquérito policial para investigar a infração penal (art. 291, § 2º). Nessas hipóteses, a regra é o inquérito.",
+          "dispositivo": "CTB, art. 291, § 2º"
+        },
+        {
+          "id": "a15-q05",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O juiz fixará a pena-base nos crimes de trânsito segundo as diretrizes do art. 59 do Código Penal, dando especial atenção à culpabilidade do agente e às circunstâncias e consequências do crime.",
+          "gabarito": "C",
+          "comentario": "Certo. O juiz fixa a pena-base nos crimes de trânsito segundo as diretrizes do art. 59 do Código Penal, dando especial atenção à culpabilidade do agente e às circunstâncias e consequências do crime (art. 291, § 4º). Os dois elementos que o CTB destaca são a culpabilidade e as circunstâncias e consequências do crime.",
+          "dispositivo": "CTB, art. 291, § 4º"
+        },
+        {
+          "id": "a15-q06",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "A penalidade de suspensão ou de proibição de se obter a permissão ou a habilitação para dirigir veículo automotor, imposta como pena nos crimes de trânsito, tem a duração de seis meses a cinco anos.",
+          "gabarito": "E",
+          "comentario": "Errado. A suspensão ou proibição de se obter a permissão ou a habilitação, como pena nos crimes de trânsito, dura de dois meses a cinco anos, e não de seis meses a cinco anos (art. 293, caput). O item trocou o piso. Não confunda com a suspensão administrativa por pontos, de 6 meses a 1 ano (art. 261).",
+          "dispositivo": "CTB, art. 293"
+        },
+        {
+          "id": "a15-q07",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Transitada em julgado a sentença condenatória, o réu será intimado a entregar à autoridade judiciária, em quarenta e oito horas, a Permissão para Dirigir ou a Carteira de Habilitação.",
+          "gabarito": "C",
+          "comentario": "Certo. Transitada em julgado a sentença condenatória, o réu é intimado a entregar à autoridade judiciária, em 48 horas, a Permissão para Dirigir ou a CNH (art. 293, § 1º). O prazo é de 48 horas. Deixar de entregar no prazo é o crime do art. 307, parágrafo único. A suspensão não começa a contar enquanto o sentenciado estiver recolhido a estabelecimento prisional (§ 2º).",
+          "dispositivo": "CTB, art. 293, § 1º"
+        },
+        {
+          "id": "a15-q08",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "A suspensão da habilitação imposta como pena começa a ser cumprida enquanto o sentenciado ainda está recolhido a estabelecimento prisional por efeito da condenação penal.",
+          "gabarito": "E",
+          "comentario": "Ela não se inicia enquanto o sentenciado estiver recolhido a estabelecimento prisional (art. 293, § 2º).",
+          "dispositivo": "CTB, art. 293, § 2º"
+        },
+        {
+          "id": "a15-q09",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Havendo necessidade para a garantia da ordem pública, o juiz pode, em qualquer fase da investigação ou da ação penal, decretar como medida cautelar a suspensão da habilitação para dirigir, de ofício, a requerimento do Ministério Público ou mediante representação da autoridade policial.",
+          "gabarito": "C",
+          "comentario": "Certo. Havendo necessidade para a garantia da ordem pública, o juiz pode, em qualquer fase da investigação ou da ação penal, decretar como medida cautelar a suspensão da permissão ou da habilitação, ou a proibição de obtê-la, de ofício, a requerimento do Ministério Público ou mediante representação da autoridade policial, em decisão motivada (art. 294, caput). Da decisão cabe recurso em sentido estrito, sem efeito suspensivo (parágrafo único).",
+          "dispositivo": "CTB, art. 294"
+        },
+        {
+          "id": "a15-q10",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Da decisão que decretar a suspensão da habilitação como medida cautelar cabe recurso em sentido estrito, com efeito suspensivo.",
+          "gabarito": "E",
+          "comentario": "O recurso em sentido estrito é sem efeito suspensivo (art. 294, parágrafo único).",
+          "dispositivo": "CTB, art. 294, parágrafo único"
+        },
+        {
+          "id": "a15-q11",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "A suspensão para dirigir veículo automotor ou a proibição de se obter a permissão ou a habilitação será sempre comunicada pela autoridade judiciária ao CONTRAN e ao órgão de trânsito do Estado em que o indiciado ou réu for domiciliado ou residente.",
+          "gabarito": "C",
+          "comentario": "Certo. A suspensão para dirigir ou a proibição de obter a permissão ou a habilitação é sempre comunicada pela autoridade judiciária ao CONTRAN e ao órgão de trânsito do Estado em que o indiciado ou réu for domiciliado ou residente (art. 295). Quem comunica é o juiz, e os destinatários são o CONTRAN e o órgão de trânsito estadual.",
+          "dispositivo": "CTB, art. 295"
+        },
+        {
+          "id": "a15-q12",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Se o réu for reincidente na prática de crime previsto no CTB, o juiz aplicará a penalidade de suspensão ou proibição de obter a habilitação, sem prejuízo das demais sanções penais cabíveis.",
+          "gabarito": "C",
+          "comentario": "Certo. Se o réu é reincidente na prática de crime previsto no CTB, o juiz aplica a penalidade de suspensão da permissão ou habilitação, sem prejuízo das demais sanções penais (art. 296). Na reincidência, a lei diz que o juiz aplicará a suspensão.",
+          "dispositivo": "CTB, art. 296"
+        }
+      ]
+    },
+    {
+      "id": "a15-b2",
+      "titulo": "Multa reparatória, agravantes e a regra do socorro (arts. 297, 298 e 301)",
+      "incidencia": "media",
+      "lei": {
+        "artigo": "CTB, arts. 297, 298 e 301",
+        "texto": "Art. 297. A penalidade de multa reparatória consiste no pagamento, mediante depósito judicial em favor da vítima, ou seus sucessores, de quantia calculada com base no disposto no § 1º do art. 49 do Código Penal, sempre que houver prejuízo material resultante do crime.\n\n§ 1º A multa reparatória não poderá ser superior ao valor do prejuízo demonstrado no processo.\n\n§ 2º Aplica-se à multa reparatória o disposto nos arts. 50 a 52 do Código Penal.\n\n§ 3º Na indenização civil do dano, o valor da multa reparatória será descontado.\n\nArt. 298. São circunstâncias que sempre agravam as penalidades dos crimes de trânsito ter o condutor do veículo cometido a infração:\n\nI - com dano potencial para duas ou mais pessoas ou com grande risco de grave dano patrimonial a terceiros;\n\nII - utilizando o veículo sem placas, com placas falsas ou adulteradas;\n\nIII - sem possuir Permissão para Dirigir ou Carteira de Habilitação;\n\nIV - com Permissão para Dirigir ou Carteira de Habilitação de categoria diferente da do veículo;\n\nV - quando a sua profissão ou atividade exigir cuidados especiais com o transporte de passageiros ou de carga;\n\nVI - utilizando veículo em que tenham sido adulterados equipamentos ou características que afetem a sua segurança ou o seu funcionamento de acordo com os limites de velocidade prescritos nas especificações do fabricante;\n\nVII - sobre faixa de trânsito temporária ou permanentemente destinada a pedestres.\n\nArt. 301. Ao condutor de veículo, nos casos de sinistros de trânsito que resultem em vítima, não se imporá a prisão em flagrante nem se exigirá fiança, se prestar pronto e integral socorro àquela."
+      },
+      "explicacao": "Três artigos curtos e que **caem em item de “decoreba”**. **Multa reparatória (art. 297):** **é um pagamento em dinheiro, por depósito judicial, em favor da VÍTIMA ou de seus sucessores**, **calculado pelo art. 49, § 1º, do Código Penal**, **só quando houver PREJUÍZO MATERIAL** (**a FCC trocou por “qualquer tipo de prejuízo”: ERRADO**). **Teto:** **não pode passar do prejuízo demonstrado no processo (§ 1º)**; **aplicam-se os arts. 50 a 52 do CP (§ 2º)**; **na indenização civil, o valor da multa reparatória é DESCONTADO (§ 3º)**. **Agravantes (art. 298):** **“sempre agravam” as penas**; **são sete**: **(I) dano potencial para duas ou mais pessoas, ou grande risco de dano patrimonial; (II) veículo sem placas, com placas falsas ou adulteradas; (III) sem PPD/CNH; (IV) PPD/CNH de categoria diferente; (V) profissão ou atividade que exige cuidados especiais com passageiros ou carga; (VI) veículo com equipamentos ou características adulterados que afetem a segurança ou o funcionamento “de acordo com os limites de velocidade” do fabricante; (VII) sobre faixa de pedestres**. **Em ordem: dano, placa, sem CNH, categoria, profissão, adulteração, faixa**. **Diferença que cai:** **agravante (art. 298) não é a mesma coisa que causa de aumento (arts. 302 e 303, § 1º)**: **na agravante, o juiz aumenta a pena na segunda fase; na causa de aumento, é uma fração (1/3 à metade) prevista em lei** — **por isso a PC-MA 2018 trocou “agravante” por “causa de aumento” no item sobre a adulteração do veículo**. **Atenção:** **“sem CNH” e “faixa de pedestres” são agravantes gerais (art. 298) E causas de aumento no homicídio e na lesão culposos (art. 302, § 1º, I e II)**: **no homicídio e na lesão culposos vale a causa de aumento; nos demais crimes, a agravante**. **Art. 301:** **quem presta pronto e INTEGRAL socorro à vítima não sofre prisão em flagrante nem lhe é exigida fiança** — **mas continua respondendo pelo crime** (só vale para **sinistros com vítima**).",
+      "resumo": [
+        "Multa reparatória: depósito judicial em favor da vítima ou sucessores, calculada pelo art. 49, § 1º, do CP, quando houver prejuízo material.",
+        "A multa reparatória não pode exceder o prejuízo demonstrado no processo; é descontada da indenização civil.",
+        "Agravantes sempre: dano potencial a 2 ou mais pessoas; placas ausentes/falsas/adulteradas; sem habilitação; categoria diferente; profissão com cuidados especiais; veículo adulterado; faixa de pedestres.",
+        "Agravante (art. 298) é diferente de causa de aumento (arts. 302 e 303, § 1º).",
+        "Pronto e integral socorro à vítima: sem prisão em flagrante e sem fiança."
+      ],
+      "macete": "AGRAVANTES (art. 298): DANO, PLACA, SEM CNH, CATEGORIA, PROFISSÃO, ADULTERAÇÃO, FAIXA. Socorro integral: SEM FLAGRANTE e SEM FIANÇA (mas responde pelo crime).",
+      "pegadinhas": [
+        "Dizer que a multa reparatória é devida por “qualquer tipo de prejuízo” (é só prejuízo material).",
+        "Dizer que a multa reparatória pode superar o prejuízo demonstrado no processo (não pode).",
+        "Dizer que a multa reparatória é paga ao Estado ou ao fundo penitenciário (é à vítima ou sucessores).",
+        "Dizer que a adulteração do veículo é causa de aumento de pena (é agravante do art. 298, VI).",
+        "Dizer que o socorro prestado isenta o condutor de responsabilidade penal (só afasta a prisão em flagrante e a fiança).",
+        "Dizer que a regra do art. 301 vale para sinistros sem vítima (o texto fala em sinistros que resultem em vítima)."
+      ],
+      "questoes": [
+        {
+          "id": "a15-p04",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "prova",
+            "texto": "PRF 2019 · Cebraspe",
+            "conferido": true
+          },
+          "enunciado": "Alfredo, conduzindo seu veículo automotor sem placas, atropelou um pedestre. Alessandro, dirigindo um veículo de categoria diversa das que sua carteira de habilitação permitia, causou lesão corporal culposa em um transeunte, ao atingi-lo. Nessas situações, as penas impostas a Alfredo e a Alessandro serão agravadas, devendo o juiz aplicar as penas-base com especial atenção à culpabilidade e às circunstâncias e consequências do crime.",
+          "gabarito": "C",
+          "comentario": "São agravantes sempre: veículo sem placas (art. 298, II) e habilitação de categoria diferente da do veículo (art. 298, IV). O juiz fixa a pena-base pelo art. 59 do CP, com especial atenção à culpabilidade, às circunstâncias e às consequências do crime (art. 291, § 4º).",
+          "dispositivo": "CTB, arts. 291, § 4º, e 298, II e IV"
+        },
+        {
+          "id": "a15-q13",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "A multa reparatória consiste no pagamento, mediante depósito judicial em favor da vítima ou de seus sucessores, de quantia calculada com base no § 1º do art. 49 do Código Penal, sempre que houver prejuízo material resultante do crime.",
+          "gabarito": "C",
+          "comentario": "Certo. A multa reparatória é o pagamento, mediante depósito judicial em favor da vítima ou de seus sucessores, de quantia calculada com base no § 1º do art. 49 do Código Penal, sempre que houver prejuízo material resultante do crime (art. 297, caput). Ela não pode ser superior ao valor do prejuízo demonstrado no processo (§ 1º).",
+          "dispositivo": "CTB, art. 297"
+        },
+        {
+          "id": "a15-q14",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "A multa reparatória pode ser fixada em valor superior ao do prejuízo demonstrado no processo, desde que o juiz fundamente a decisão.",
+          "gabarito": "E",
+          "comentario": "A multa reparatória não poderá ser superior ao valor do prejuízo demonstrado no processo (art. 297, § 1º).",
+          "dispositivo": "CTB, art. 297, § 1º"
+        },
+        {
+          "id": "a15-q15",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Na indenização civil do dano, o valor da multa reparatória será descontado.",
+          "gabarito": "C",
+          "comentario": "Certo. Na indenização civil do dano, o valor da multa reparatória é descontado (art. 297, § 3º). O que a vítima recebe a título de multa reparatória abate a indenização civil.",
+          "dispositivo": "CTB, art. 297, § 3º"
+        },
+        {
+          "id": "a15-q16",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "A multa reparatória do CTB é recolhida em favor do Estado, como a multa penal comum.",
+          "gabarito": "E",
+          "comentario": "Ela é paga mediante depósito judicial em favor da vítima ou de seus sucessores (art. 297, caput).",
+          "dispositivo": "CTB, art. 297"
+        },
+        {
+          "id": "a15-q17",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "É circunstância que sempre agrava as penalidades dos crimes de trânsito ter o condutor cometido a infração com dano potencial para duas ou mais pessoas ou com grande risco de grave dano patrimonial a terceiros.",
+          "gabarito": "C",
+          "comentario": "Certo. Ter o condutor cometido a infração com dano potencial para duas ou mais pessoas ou com grande risco de grave dano patrimonial a terceiros sempre agrava as penalidades dos crimes de trânsito (art. 298, I). A palavra-chave é “sempre”: o art. 298 lista sete circunstâncias que agravam obrigatoriamente.",
+          "dispositivo": "CTB, art. 298, I"
+        },
+        {
+          "id": "a15-q18",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Utilizar o veículo sem placas, com placas falsas ou adulteradas é circunstância que sempre agrava as penalidades dos crimes de trânsito.",
+          "gabarito": "C",
+          "comentario": "Certo. Utilizar o veículo sem placas, com placas falsas ou adulteradas é circunstância que sempre agrava as penalidades dos crimes de trânsito (art. 298, II). Junto com dirigir sem CNH (III) e com CNH de categoria diferente da do veículo (IV), forma o grupo ligado à identificação do veículo e à habilitação.",
+          "dispositivo": "CTB, art. 298, II"
+        },
+        {
+          "id": "a15-q19",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Cometer o crime de trânsito sem possuir Permissão para Dirigir ou Carteira de Habilitação sempre agrava a penalidade.",
+          "gabarito": "C",
+          "comentario": "Certo. Cometer o crime de trânsito sem possuir Permissão para Dirigir ou CNH sempre agrava a penalidade (art. 298, III). Com CNH de categoria diferente da do veículo também agrava (IV). No homicídio culposo, não ter habilitação aumenta a pena de 1/3 à metade (art. 302, § 1º, I).",
+          "dispositivo": "CTB, art. 298, III"
+        },
+        {
+          "id": "a15-q20",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "É circunstância que sempre agrava as penalidades dos crimes de trânsito cometê-los quando a profissão ou atividade do condutor exigir cuidados especiais com o transporte de passageiros ou de carga.",
+          "gabarito": "C",
+          "comentario": "Certo. Sempre agrava as penalidades dos crimes de trânsito cometê-los quando a profissão ou atividade do condutor exigir cuidados especiais com o transporte de passageiros ou de carga (art. 298, V). A lei exige mais de quem transporta passageiros ou carga por profissão.",
+          "dispositivo": "CTB, art. 298, V"
+        },
+        {
+          "id": "a15-q21",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Utilizar veículo em que tenham sido adulterados equipamentos ou características que afetem a sua segurança ou o seu funcionamento, de acordo com os limites de velocidade prescritos nas especificações do fabricante, é circunstância que sempre agrava as penalidades dos crimes de trânsito.",
+          "gabarito": "C",
+          "comentario": "Certo. Utilizar veículo em que tenham sido adulterados equipamentos ou características que afetem a sua segurança ou o seu funcionamento, de acordo com os limites de velocidade prescritos nas especificações do fabricante, sempre agrava as penalidades dos crimes de trânsito (art. 298, VI). Está na lista de sete circunstâncias do art. 298.",
+          "dispositivo": "CTB, art. 298, VI"
+        },
+        {
+          "id": "a15-q22",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Cometer o crime de trânsito sobre faixa de trânsito temporária ou permanentemente destinada a pedestres é circunstância que sempre agrava a pena.",
+          "gabarito": "C",
+          "comentario": "Certo. Cometer o crime de trânsito sobre faixa de trânsito temporária ou permanentemente destinada a pedestres sempre agrava a pena (art. 298, VII). É a última das sete circunstâncias do art. 298. No homicídio culposo, praticá-lo na faixa de pedestres ou na calçada também aumenta a pena (art. 302, § 1º, II).",
+          "dispositivo": "CTB, art. 298, VII"
+        },
+        {
+          "id": "a15-q23",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Ao condutor de veículo, nos sinistros de trânsito que resultem em vítima, não se imporá a prisão em flagrante nem se exigirá fiança, se prestar pronto e integral socorro àquela.",
+          "gabarito": "C",
+          "comentario": "Certo. Ao condutor de veículo, nos sinistros de trânsito que resultem em vítima, não se impõe a prisão em flagrante nem se exige fiança, se prestar pronto e integral socorro à vítima (art. 301). O benefício depende de socorro pronto e integral. Quem não socorre responde pela omissão de socorro (art. 304) e tem a pena do homicídio culposo aumentada (art. 302, § 1º, III).",
+          "dispositivo": "CTB, art. 301"
+        },
+        {
+          "id": "a15-q24",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O condutor que presta pronto e integral socorro à vítima de sinistro de trânsito fica isento de responsabilidade penal pelo crime que cometeu.",
+          "gabarito": "E",
+          "comentario": "O art. 301 afasta apenas a prisão em flagrante e a exigência de fiança; o condutor continua respondendo pelo crime.",
+          "dispositivo": "CTB, art. 301"
+        },
+        {
+          "id": "a15-p26",
+          "tipo": "me",
+          "fonte": {
+            "origem": "prova",
+            "texto": "Pref. do Rio de Janeiro 2016",
+            "conferido": true
+          },
+          "enunciado": "Após um acidente de trânsito, o condutor do veículo prestou pronto e integral socorro à vítima. Neste caso, NÃO pode ser aplicada a este condutor a:",
+          "opcoes": [
+            "imposição de prisão em flagrante, mas é permitida a exigência de fiança e a apreensão do veículo.",
+            "imposição de prisão em flagrante e apreensão do veículo, mas é permitida a exigência de fiança.",
+            "imposição de prisão em flagrante, bem como a exigência de fiança.",
+            "exigência de fiança, bem como a apreensão de veículo."
+          ],
+          "gabarito": "C",
+          "comentario": "Passo a passo: o art. 301 diz que, nos acidentes de trânsito com vítima, não se imporá a prisão em flagrante nem se exigirá fiança ao condutor que prestar pronto e integral socorro à vítima. Por isso NÃO pode ser aplicada nem a prisão em flagrante nem a exigência de fiança: alternativa C. Isso não impede o processo, só protege a liberdade do condutor que socorreu.",
+          "dispositivo": "CTB, art. 301"
+        }
+      ]
+    },
+    {
+      "id": "a15-b3",
+      "titulo": "Homicídio culposo e lesão corporal culposa na direção de veículo (arts. 302, 303 e 312-B)",
+      "incidencia": "alta",
+      "lei": {
+        "artigo": "CTB, arts. 302, 303 e 312-B",
+        "texto": "Art. 302. Praticar homicídio culposo na direção de veículo automotor:\n\nPenas - detenção, de dois a quatro anos, e suspensão ou proibição de se obter a permissão ou a habilitação para dirigir veículo automotor.\n\n§ 1º No homicídio culposo cometido na direção de veículo automotor, a pena é aumentada de 1/3 (um terço) à metade, se o agente:\n\nI - não possuir Permissão para Dirigir ou Carteira de Habilitação;\n\nII - praticá-lo em faixa de pedestres ou na calçada;\n\nIII - deixar de prestar socorro, quando possível fazê-lo sem risco pessoal, à vítima do sinistro;\n\nIV - no exercício de sua profissão ou atividade, estiver conduzindo veículo de transporte de passageiros.\n\n§ 3º Se o agente conduz veículo automotor sob a influência de álcool ou de qualquer outra substância psicoativa que determine dependência:\n\nPenas - reclusão, de cinco a oito anos, e suspensão ou proibição do direito de se obter a permissão ou a habilitação para dirigir veículo automotor.\n\nArt. 303. Praticar lesão corporal culposa na direção de veículo automotor:\n\nPenas - detenção, de seis meses a dois anos e suspensão ou proibição de se obter a permissão ou a habilitação para dirigir veículo automotor.\n\n§ 1º Aumenta-se a pena de 1/3 (um terço) à metade, se ocorrer qualquer das hipóteses do § 1º do art. 302.\n\n§ 2º A pena privativa de liberdade é de reclusão de dois a cinco anos, sem prejuízo das outras penas previstas neste artigo, se o agente conduz o veículo com capacidade psicomotora alterada em razão da influência de álcool ou de outra substância psicoativa que determine dependência, e se do crime resultar lesão corporal de natureza grave ou gravíssima.\n\nArt. 312-B. Aos crimes previstos no § 3º do art. 302 e no § 2º do art. 303 deste Código não se aplica o disposto no inciso I do caput do art. 44 do Decreto-Lei nº 2.848, de 7 de dezembro de 1940 (Código Penal)."
+      },
+      "explicacao": "Esses dois artigos são **o “coração” do capítulo**: **homicídio e lesão corporal culposos**, ou seja, **sem querer o resultado, por imprudência, negligência ou imperícia**. **Homicídio culposo (art. 302):** **detenção de 2 a 4 anos + suspensão ou proibição de obter habilitação**. **Aumento de 1/3 até a metade (§ 1º)** se o agente: **(I) não tinha PPD/CNH; (II) praticou na faixa de pedestres ou na calçada; (III) deixou de prestar socorro, quando possível sem risco pessoal; (IV) conduzia veículo de transporte de passageiros no exercício da profissão**. **Mnemônico: “SEM, FAIXA, SOCORRO, PASSAGEIROS”**. **Foi o que a PRF 2019 cobrou:** **o ônibus (passageiros), a faixa de pedestres e a calçada** → **pena aumentada até a metade e suspensão da habilitação**. **§ 3º (embriaguez):** **sob a influência de álcool ou outra substância psicoativa: RECLUSÃO de 5 a 8 anos + suspensão** (**não é mais “detenção de 2 a 4 anos aumentada”**: é um tipo mais grave). **Mesmo assim, o homicídio culposo com embriaguez NÃO é crime hediondo** (**PRF 2013: ERRADO**). **Lesão corporal culposa (art. 303):** **detenção de 6 meses a 2 anos + suspensão**; **o § 1º aplica o mesmo aumento de 1/3 à metade do art. 302, § 1º**. **§ 2º:** **reclusão de 2 a 5 anos** se o agente conduz **com capacidade psicomotora alterada por álcool ou outra substância psicoativa E a lesão é GRAVE ou GRAVÍSSIMA** (**lesão leve com álcool não entra no § 2º**). **Art. 312-B:** **aos crimes do art. 302, § 3º, e do art. 303, § 2º, não se aplica o art. 44, I, do Código Penal** (**a substituição da pena de prisão por restritiva de direitos**). **Observação:** **o texto compilado não traz mais o § 1º, V, nem o § 2º do art. 302**; **hoje a embriaguez está no § 3º**.",
+      "resumo": [
+        "Homicídio culposo: detenção de 2 a 4 anos e suspensão ou proibição de obter habilitação.",
+        "Aumento de 1/3 à metade: sem habilitação; faixa de pedestres ou calçada; deixar de prestar socorro possível; transporte de passageiros em atividade profissional.",
+        "Homicídio culposo sob influência de álcool ou psicoativa: reclusão de 5 a 8 anos e suspensão.",
+        "Lesão corporal culposa: detenção de 6 meses a 2 anos e suspensão; mesmo aumento do art. 302, § 1º.",
+        "Lesão culposa com capacidade psicomotora alterada e lesão grave ou gravíssima: reclusão de 2 a 5 anos.",
+        "Art. 312-B: não se aplica o art. 44, I, do CP aos crimes do art. 302, § 3º, e do art. 303, § 2º.",
+        "Homicídio culposo com embriaguez não é crime hediondo."
+      ],
+      "macete": "HOMICÍDIO culposo: 2 a 4 (detenção). Com ÁLCOOL: 5 a 8 (RECLUSÃO). LESÃO culposa: 6 meses a 2 anos; com álcool E lesão GRAVE: 2 a 5 (reclusão). Aumenta 1/3 à metade: SEM CNH, FAIXA/CALÇADA, NÃO SOCORRE, PASSAGEIROS.",
+      "pegadinhas": [
+        "Dizer que o aumento de pena é de 1/2 a 2/3 (é de 1/3 à metade).",
+        "Dizer que o homicídio culposo sob álcool é punido com detenção de 2 a 4 anos aumentada (é reclusão de 5 a 8 anos, no § 3º).",
+        "Dizer que o homicídio culposo com embriaguez é crime hediondo (não é).",
+        "Dizer que o § 2º do art. 303 se aplica à lesão leve com embriaguez (exige lesão grave ou gravíssima).",
+        "Dizer que o aumento por falta de socorro vale mesmo se houver risco pessoal para o condutor (só quando possível fazê-lo sem risco pessoal).",
+        "Dizer que o aumento do inciso IV vale para qualquer motorista profissional (é o que conduz veículo de transporte de passageiros).",
+        "Dizer que a lesão culposa tem os mesmos aumentos do art. 298 (tem os do art. 302, § 1º, por força do art. 303, § 1º)."
+      ],
+      "questoes": [
+        {
+          "id": "a15-p16",
+          "tipo": "me",
+          "fonte": {
+            "origem": "prova",
+            "texto": "PRF 2009 · Funrio",
+            "conferido": true
+          },
+          "enunciado": "Constitui infração de trânsito a inobservância de qualquer preceito do Código de Trânsito Brasileiro, da legislação complementar ou das resoluções do CONTRAN, sendo o infrator sujeito às penalidades e medidas administrativas. Com relação aos crimes relacionados no Código de Trânsito Brasileiro, é correto afirmar que",
+          "opcoes": [
+            "ao condutor de veículo, nos casos de acidentes de trânsito de que resulte vítima, se imporá a prisão em flagrante e se exigirá fiança, independente dele prestar pronto e integral socorro àquela.",
+            "é crime conduzir veículo automotor, na via pública, estando com concentração de álcool por litro de sangue igual ou superior a 6 (seis) decigramas, ou sob a influência de qualquer outra substância psicoativa que determine dependência, contudo, com relação aos testes de alcoolemia, para efeito de caracterização do crime tipificado, o Poder Executivo Federal não poderá estipular a equivalência entre distintos testes de alcoolemia, devendo estes ser regulados pelo CONTRAN.",
+            "no homicídio culposo cometido na direção de veículo automotor, a pena é aumentada de um terço à metade, se o agente não possuir Permissão para Dirigir ou Carteira de Habilitação; praticá-lo em faixa de pedestres ou na calçada; se deixar de prestar socorro, quando possível fazê-lo sem risco pessoal, à vítima do acidente; se o praticar no exercício de sua profissão ou atividade, estiver conduzindo veículo de transporte de passageiros.",
+            "é considerado crime participar, na direção de veículo automotor, em via pública, de corrida, disputa ou competição automobilística, mesmo que autorizada pela autoridade competente, já que sempre pode resultar dano potencial à incolumidade pública ou privada.",
+            "a multa reparatória poderá ser superior ao valor do prejuízo demonstrado no processo."
+          ],
+          "gabarito": "C",
+          "comentario": "No homicídio culposo na direção de veículo, a pena aumenta de 1/3 à metade se o agente não tem PPD ou CNH, pratica o crime em faixa de pedestres ou na calçada, deixa de prestar socorro ou, no exercício da profissão, conduz veículo de transporte de passageiros (art. 302, § 1º). As outras erram: quem presta pronto e integral socorro não é preso em flagrante nem paga fiança (art. 301); racha só é crime quando NÃO autorizado (art. 308); e a multa reparatória não pode passar do prejuízo demonstrado (art. 297, § 1º).",
+          "dispositivo": "CTB, arts. 297, 301, 302, § 1º, e 308"
+        },
+        {
+          "id": "a15-p17",
+          "tipo": "me",
+          "fonte": {
+            "origem": "prova",
+            "texto": "PRF 2009 · Funrio",
+            "conferido": true
+          },
+          "enunciado": "No dia 15 de junho de 2007, por volta das 09h, pela Avenida Canal, proximidades do \"Atacadão Rio do Peixe”, José Antônio, guiando o veículo ônibus, ano 1998, de cor branca, provocou atropelamento contra Marinalva, que pedalava uma bicicleta próximo à guia da calçada, sofrendo traumatismos generalizados. O socorro foi prestado por solicitação de populares do SAMU ao Hospital Regional de Urgência e Emergência de Campina Grande, e o infrator se evadiu. No que se refere à conduta praticada, uma vez que o infrator se evadiu sem prestar socorro à vítima, é correto afirmar que o condutor",
+          "opcoes": [
+            "não merece aplicação, em tese, do aumento de pena daí decorrente, conforme estipulado pela Lei nº 9503/97.",
+            "merece aplicação, em tese, do aumento de pena daí decorrente, conforme estipulado pela Lei nº 9503/97.",
+            "não merece aplicação do aumento de pena daí decorrente, uma vez que a vítima não era pedestre, conforme estipulado pela Lei nº 9503/97.",
+            "merece aplicação, em tese, do aumento de pena daí decorrente, se testemunhas confirmarem que ele conduzia o veículo em alta velocidade, sendo irrelevante a não prestação de socorro, conforme estipulado pela Lei nº 9503/97.",
+            "merece aplicação, em tese, do aumento de pena daí decorrente, se testemunhas confirmarem que ele conduzia em aparente estado de embriaguez, conforme estipulado pela Lei nº 9503/97."
+          ],
+          "gabarito": "B",
+          "comentario": "Deixar de prestar socorro, quando possível sem risco pessoal, é causa de aumento de 1/3 à metade da pena do homicídio culposo na direção de veículo. A vítima ser ciclista, e não pedestre, é irrelevante para essa causa de aumento.",
+          "dispositivo": "CTB, art. 302, § 1º, III"
+        },
+        {
+          "id": "a15-p05",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "prova",
+            "texto": "PRF 2019 · Cebraspe",
+            "conferido": true
+          },
+          "enunciado": "Lucas, motorista de ônibus, quando dirigia seu coletivo, atropelou e matou, culposamente, uma pedestre. Sávio, ao conduzir seu veículo em um passeio com a família, atropelou culposamente, na faixa de pedestre, uma pessoa, que faleceu no mesmo instante. Severino, ao dirigir seu veículo, atropelou culposamente uma transeunte que estava na calçada; ela morreu em seguida. Nessas situações, Lucas, Sávio e Severino responderão por crime de trânsito, cujas penas poderão, pelas circunstâncias fáticas, ser aumentadas até a metade, e suas habilitações para dirigir deverão ser suspensas.",
+          "gabarito": "C",
+          "comentario": "Homicídio culposo na direção de veículo (art. 302) tem aumento de 1/3 à metade se o agente pratica em faixa de pedestres ou na calçada (§ 1º, II) ou, no exercício da profissão, conduz veículo de transporte de passageiros (§ 1º, IV); e a pena inclui suspensão ou proibição de obter habilitação.",
+          "dispositivo": "CTB, art. 302, caput e § 1º, II e IV"
+        },
+        {
+          "id": "a15-p06",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "prova",
+            "texto": "PRF 2013 · Cespe",
+            "conferido": true
+          },
+          "enunciado": "Considera-se crime hediondo o homicídio culposo na condução de veículo automotor, quando comprovada a embriaguez do condutor.",
+          "gabarito": "E",
+          "comentario": "O homicídio culposo na direção de veículo sob influência de álcool é o crime do art. 302, § 3º (reclusão de 5 a 8 anos), mas não consta do rol de crimes hediondos da Lei 8.072/1990, que não inclui homicídio culposo.",
+          "dispositivo": "CTB, art. 302, § 3º; Lei 8.072/1990, art. 1º"
+        },
+        {
+          "id": "a15-q25",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Praticar homicídio culposo na direção de veículo automotor é crime punido com detenção, de dois a quatro anos, e suspensão ou proibição de se obter a permissão ou a habilitação para dirigir.",
+          "gabarito": "C",
+          "comentario": "Certo. Praticar homicídio culposo na direção de veículo automotor é crime punido com detenção, de dois a quatro anos, e suspensão ou proibição de se obter a permissão ou a habilitação (art. 302, caput). Os números a guardar: detenção de 2 a 4 anos, mais a suspensão ou proibição de obter a habilitação.",
+          "dispositivo": "CTB, art. 302"
+        },
+        {
+          "id": "a15-q26",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "No homicídio culposo cometido na direção de veículo automotor, a pena é aumentada de 1/3 à metade se o agente não possuir Permissão para Dirigir ou Carteira de Habilitação.",
+          "gabarito": "C",
+          "comentario": "Certo. No homicídio culposo na direção de veículo automotor, a pena é aumentada de 1/3 à metade se o agente não possuir Permissão para Dirigir ou CNH (art. 302, § 1º, I). As quatro causas de aumento do § 1º são: sem habilitação (I), na faixa de pedestres ou na calçada (II), deixar de prestar socorro quando possível fazê-lo sem risco pessoal (III) e, no exercício da profissão, conduzir veículo de transporte de passageiros (IV).",
+          "dispositivo": "CTB, art. 302, § 1º, I"
+        },
+        {
+          "id": "a15-q27",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "No homicídio culposo na direção de veículo automotor, a pena é aumentada de 1/3 à metade se o agente deixar de prestar socorro, quando possível fazê-lo sem risco pessoal, à vítima do sinistro.",
+          "gabarito": "C",
+          "comentario": "Certo. A pena do homicídio culposo é aumentada de 1/3 à metade se o agente deixar de prestar socorro, quando possível fazê-lo sem risco pessoal, à vítima do sinistro (art. 302, § 1º, III). A condição é “quando possível fazê-lo sem risco pessoal”.",
+          "dispositivo": "CTB, art. 302, § 1º, III"
+        },
+        {
+          "id": "a15-q28",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "No homicídio culposo na direção de veículo automotor, a pena é aumentada de 1/2 a 2/3 se o agente praticar o crime em faixa de pedestres ou na calçada.",
+          "gabarito": "E",
+          "comentario": "Errado. O aumento do homicídio culposo na faixa de pedestres ou na calçada é de 1/3 à metade, e não de 1/2 a 2/3 (art. 302, § 1º, II). O item trocou a fração. As quatro causas de aumento do § 1º usam a mesma fração: 1/3 à metade.",
+          "dispositivo": "CTB, art. 302, § 1º"
+        },
+        {
+          "id": "a15-q29",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O condutor de veículo de transporte de passageiros que, no exercício de sua profissão ou atividade, comete homicídio culposo tem a pena aumentada de 1/3 à metade.",
+          "gabarito": "C",
+          "comentario": "Certo. O condutor que, no exercício de sua profissão ou atividade, conduz veículo de transporte de passageiros e comete homicídio culposo tem a pena aumentada de 1/3 à metade (art. 302, § 1º, IV). O inciso fala em veículo de transporte de passageiros.",
+          "dispositivo": "CTB, art. 302, § 1º, IV"
+        },
+        {
+          "id": "a15-q30",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Se o agente conduz veículo automotor sob a influência de álcool ou de qualquer outra substância psicoativa que determine dependência e comete homicídio culposo, a pena é de reclusão, de cinco a oito anos, e suspensão ou proibição do direito de se obter a permissão ou a habilitação.",
+          "gabarito": "C",
+          "comentario": "Certo. Se o agente conduz veículo automotor sob a influência de álcool ou de qualquer outra substância psicoativa que determine dependência e comete homicídio culposo, a pena é de reclusão, de cinco a oito anos, e suspensão ou proibição do direito de se obter a permissão ou a habilitação (art. 302, § 3º). Em comparação com o caput, a detenção de 2 a 4 anos vira reclusão de 5 a 8 anos.",
+          "dispositivo": "CTB, art. 302, § 3º"
+        },
+        {
+          "id": "a15-q31",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O homicídio culposo cometido por condutor sob a influência de álcool é punido com detenção, de dois a quatro anos, com aumento de pena de 1/3 à metade.",
+          "gabarito": "E",
+          "comentario": "Sob influência de álcool ou substância psicoativa, aplica-se o tipo mais grave do § 3º do art. 302: reclusão, de cinco a oito anos.",
+          "dispositivo": "CTB, art. 302, § 3º",
+          "soSimulado": true
+        },
+        {
+          "id": "a15-q32",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Praticar lesão corporal culposa na direção de veículo automotor é crime punido com detenção, de seis meses a dois anos, e suspensão ou proibição de se obter a permissão ou a habilitação para dirigir.",
+          "gabarito": "C",
+          "comentario": "Certo. Praticar lesão corporal culposa na direção de veículo automotor é crime punido com detenção, de seis meses a dois anos, e suspensão ou proibição de se obter a permissão ou a habilitação (art. 303, caput). Os números a guardar: detenção de 6 meses a 2 anos.",
+          "dispositivo": "CTB, art. 303",
+          "soSimulado": true
+        },
+        {
+          "id": "a15-q33",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Na lesão corporal culposa na direção de veículo automotor, aumenta-se a pena de 1/3 à metade se ocorrer qualquer das hipóteses do § 1º do art. 302.",
+          "gabarito": "C",
+          "comentario": "Certo. Na lesão corporal culposa na direção de veículo automotor, a pena é aumentada de 1/3 à metade se ocorrer qualquer das hipóteses do § 1º do art. 302 (art. 303, § 1º). O CTB reaproveita as causas de aumento do homicídio culposo: sem habilitação, faixa de pedestres ou calçada, omissão de socorro e transporte de passageiros.",
+          "dispositivo": "CTB, art. 303, § 1º",
+          "soSimulado": true
+        },
+        {
+          "id": "a15-q34",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "A pena da lesão corporal culposa na direção de veículo automotor é de reclusão de dois a cinco anos se o agente conduz o veículo com capacidade psicomotora alterada por álcool e se do crime resultar lesão corporal de natureza grave ou gravíssima.",
+          "gabarito": "C",
+          "comentario": "Certo. A pena da lesão corporal culposa na direção de veículo automotor passa a ser de reclusão de dois a cinco anos, sem prejuízo das outras penas, se o agente conduz o veículo com capacidade psicomotora alterada em razão da influência de álcool ou de outra substância psicoativa que determine dependência e do crime resultar lesão corporal de natureza grave ou gravíssima (art. 303, § 2º). As duas condições valem juntas: capacidade psicomotora alterada e lesão grave ou gravíssima.",
+          "dispositivo": "CTB, art. 303, § 2º",
+          "soSimulado": true
+        },
+        {
+          "id": "a15-q35",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "A lesão corporal leve culposa praticada por condutor com capacidade psicomotora alterada por álcool é punida com reclusão de dois a cinco anos, nos termos do § 2º do art. 303.",
+          "gabarito": "E",
+          "comentario": "O § 2º exige que do crime resulte lesão corporal de natureza grave ou gravíssima.",
+          "dispositivo": "CTB, art. 303, § 2º",
+          "soSimulado": true
+        },
+        {
+          "id": "a15-q36",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Aos crimes previstos no § 3º do art. 302 e no § 2º do art. 303 do CTB não se aplica o disposto no inciso I do caput do art. 44 do Código Penal.",
+          "gabarito": "C",
+          "comentario": "Certo. Aos crimes do § 3º do art. 302 (homicídio culposo com influência de álcool ou outra substância psicoativa) e do § 2º do art. 303 (lesão culposa com capacidade psicomotora alterada e lesão grave ou gravíssima) não se aplica o inciso I do caput do art. 44 do Código Penal (art. 312-B). Isso afasta, nesses crimes, a substituição da pena privativa de liberdade por pena restritiva de direitos prevista nesse inciso.",
+          "dispositivo": "CTB, art. 312-B",
+          "soSimulado": true
+        },
+        {
+          "id": "a15-p23",
+          "tipo": "me",
+          "fonte": {
+            "origem": "prova",
+            "texto": "Detran-AM 2022 · IBFC",
+            "conferido": true
+          },
+          "enunciado": "No que diz respeito ao crime de \"praticar lesão corporal culposa na direção de veículo automotor\", pode ser afirmado que:",
+          "opcoes": [
+            "se do crime resultar lesão corporal de natureza grave, a pena privativa de liberdade será de detenção de um a quatro anos.",
+            "a pena aplicável ao delito é de detenção, de seis meses a dois anos, e suspensão ou proibição de se obter a permissão ou a habilitação para dirigir veículo automotor.",
+            "a pena privativa de liberdade é de detenção de um a quatro anos, se o agente conduz o veículo com capacidade psicomotora alterada em razão da influência de álcool e se do crime resultar lesão corporal de natureza leve.",
+            "se do crime resultar lesão corporal de natureza gravíssima, a pena privativa de liberdade será de detenção de um a quatro anos."
+          ],
+          "gabarito": "B",
+          "comentario": "Passo a passo: a B reproduz o art. 303, caput: lesão corporal culposa na direção de veículo automotor tem pena de detenção de seis meses a dois anos, mais suspensão ou proibição de obter a permissão ou a habilitação. As outras três erram pelo § 2º: a pena sobe para reclusão de dois a cinco anos quando o agente dirige com capacidade psicomotora alterada por álcool ou outra substância e do crime resulta lesão corporal de natureza GRAVE ou GRAVÍSSIMA. Não existe \"detenção de um a quatro anos\" no artigo, e lesão leve não ativa essa regra.",
+          "dispositivo": "CTB, art. 303"
+        },
+        {
+          "id": "a15-p25",
+          "tipo": "me",
+          "fonte": {
+            "origem": "prova",
+            "texto": "TRT 9 2015 · FCC",
+            "conferido": true
+          },
+          "enunciado": "São crimes previstos no Código de Trânsito Brasileiro (Lei nº 9.503/1997), dentre outros:",
+          "opcoes": [
+            "praticar lesão corporal culposa na direção de veículo automotor; afastar-se o condutor do veículo do local do acidente, para fugir à responsabilidade penal ou civil que lhe possa ser atribuída; deixar o condutor do veículo, na ocasião do acidente, de prestar imediato socorro à vítima, ou, não podendo fazê-lo diretamente, por justa causa, deixar de solicitar auxílio da autoridade pública.",
+            "avançar o sinal vermelho do semáforo ou o de parada obrigatória; deixar de sinalizar qualquer obstáculo à livre circulação, à segurança de veículo e pedestres, tanto no leito da via terrestre como na calçada, ou obstaculizar a via indevidamente; trafegar em velocidade incompatível com a segurança nas proximidades de escolas, hospitais, estações de embarque e desembarque de passageiros, logradouros estreitos, ou onde haja grande movimentação ou concentração de pessoas, gerando perigo de dano.",
+            "praticar homicídio doloso na direção de veículo automotor; afastar-se o condutor do veículo do local do acidente, para fugir à responsabilidade penal ou civil que lhe possa ser atribuída; conduzir o veículo com dispositivo antirradar.",
+            "participar, na direção de veículo automotor, em via pública, de corrida, disputa ou competição automobilística não autorizada pela autoridade competente, gerando situação de risco à incolumidade pública ou privada; avançar o sinal vermelho do semáforo ou o de parada obrigatória; praticar homicídio culposo na direção de veículo automotor.",
+            "praticar homicídio culposo na direção de veículo automotor; usar no veículo equipamento com som em volume ou frequência que não sejam autorizados pelo CONTRAN; participar, na direção de veículo automotor, em via pública, de corrida, disputa ou competição automobilística não autorizada pela autoridade competente, gerando situação de risco à incolumidade pública ou privada."
+          ],
+          "gabarito": "A",
+          "comentario": "Passo a passo: a A reúne três CRIMES do CTB: lesão corporal culposa na direção de veículo (art. 303), omissão de socorro (art. 304) e fuga do local do acidente (art. 305). Nas demais há condutas que são só INFRAÇÕES administrativas (avançar o sinal vermelho, deixar de sinalizar obstáculo, usar som em volume irregular) ou que nem constam do Código (homicídio doloso e dispositivo antirradar). Já a velocidade incompatível perto de escolas (art. 311) é crime, mas só se gerar perigo de dano. Resposta A. Macete: crime de trânsito exige a conduta do capítulo penal; avançar sinal é multa, e não cadeia.",
+          "dispositivo": "CTB, arts. 303, 304 e 305"
+        },
+        {
+          "id": "a15-p27",
+          "tipo": "me",
+          "fonte": {
+            "origem": "prova",
+            "texto": "MPE/PR 2019",
+            "conferido": true
+          },
+          "enunciado": "Assinale a única alternativa que NÃO é considerada causa de aumento de pena para o autor do crime de homicídio culposo na direção de veículo automotor:",
+          "opcoes": [
+            "Não possuir Carteira de Habilitação.",
+            "Praticar o crime em faixa de pedestres.",
+            "Deixar de prestar socorro, quando possível fazê-lo sem risco pessoal, à vítima do acidente.",
+            "Estar com sua Carteira de Habilitação suspensa.",
+            "No exercício de sua profissão ou atividade, estiver conduzindo veículo de transporte de passageiros."
+          ],
+          "gabarito": "D",
+          "comentario": "Passo a passo: o art. 302, § 1º, aumenta a pena do homicídio culposo na direção de veículo, de um terço à metade, se o agente: I) não possuir Permissão para Dirigir ou CNH; II) praticar o crime em faixa de pedestres ou na calçada; III) deixar de prestar socorro, quando possível fazê-lo sem risco pessoal, à vítima do acidente; IV) no exercício da profissão ou atividade, estiver conduzindo veículo de transporte de passageiros. Estar com a habilitação SUSPENSA não está na lista (a condução nessas condições é o crime autônomo do art. 307). Resposta D.",
+          "dispositivo": "CTB, art. 302, § 1º"
+        },
+        {
+          "id": "a15-q78",
+          "tipo": "me",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Joana estava indo ao supermercado dirigindo seu automóvel, quando atropelou Ivanilda, que atravessava a rua na faixa de trânsito destinada a pedestres. Devido à gravidade dos ferimentos, Ivanilda morreu na hora. Diante desse quadro, é correto afirmar:",
+          "opcoes": [
+            "Joana praticou o crime de lesão corporal gravíssima na direção de veículo automotor.",
+            "Joana praticou o crime de homicídio doloso, uma vez que o atropelamento ocorreu na faixa de pedestre.",
+            "Tendo em vista que Joana não tinha intenção de matar Ivanilda, não houve crime, mas a autoridade de trânsito poderá aplicar, cumulativamente, todas as medidas administrativas previstas no CTB.",
+            "Joana praticou o crime de homicídio culposo na direção de veículo automotor e sua pena poderá ser aumentada de um terço à metade."
+          ],
+          "gabarito": "D",
+          "comentario": "Passo a passo: Joana não quis matar Ivanilda: houve culpa, e não dolo. O fato é o homicídio culposo na direção de veículo automotor (art. 302). Como o atropelamento ocorreu na FAIXA DE PEDESTRES, a pena é aumentada de um terço à metade (art. 302, § 1º, II). Resposta D. A morte culposa é crime, e as medidas administrativas não substituem a ação penal.",
+          "dispositivo": "CTB, art. 302, § 1º, II",
+          "soSimulado": true
+        },
+        {
+          "id": "a15-p28",
+          "tipo": "me",
+          "fonte": {
+            "origem": "prova",
+            "texto": "TRF 5 2017 · FCC",
+            "conferido": true
+          },
+          "enunciado": "Manoel, dirigindo seu veículo, por distração, atropela a estudante universitária Cristine, de 18 anos. Percebendo que não havia testemunhas, evade-se do local, sem prestar socorro, para fugir da prisão em flagrante delito. Cristine morre. Manoel estará sujeito às penas do crime de homicídio:",
+          "opcoes": [
+            "doloso, com o aumento da pena em 1/3.",
+            "culposo, com o aumento da pena em 2/3.",
+            "culposo, com o aumento da pena em 1/3.",
+            "doloso, com o aumento da pena em 2/3.",
+            "culposo, com o aumento da pena em dobro em face da fuga do local."
+          ],
+          "gabarito": "C",
+          "comentario": "Passo a passo: Manoel agiu sem querer atropelar (por distração), então o crime é homicídio CULPOSO na direção de veículo automotor (art. 302). Como fugiu sem prestar socorro, quando possível fazê-lo sem risco pessoal, incide a causa de aumento do § 1º, III: aumento de um terço à metade. Das opções, a que cabe é a C (culposo, aumento de 1/3). A fuga também pode configurar o crime do art. 305, em concurso. Não existe \"aumento em dobro\" nem \"2/3\" nessa regra.",
+          "dispositivo": "CTB, art. 302, § 1º, III"
+        },
+        {
+          "id": "a15-p29",
+          "tipo": "me",
+          "fonte": {
+            "origem": "prova",
+            "texto": "Pref. do Rio de Janeiro 2016",
+            "conferido": true
+          },
+          "enunciado": "As penas para aquele que praticar lesão corporal culposa na direção de veículo automotor são detenção de seis meses a dois anos e suspensão ou proibição de se obter a permissão ou a habilitação para dirigir veículo automotor. Contudo, caso o infrator, no exercício de sua profissão ou atividade, esteja conduzindo veículo de transporte de passageiros, a pena tem aumento:",
+          "opcoes": [
+            "de 1/4 (um quarto) à 1/2 (metade).",
+            "de 1/3 (um terço) à 1/2 (metade).",
+            "de 1/4 (um quarto) ao dobro.",
+            "de 1/3 (um terço) ao dobro."
+          ],
+          "gabarito": "B",
+          "comentario": "Passo a passo: o art. 303, § 1º, manda aumentar a pena da lesão corporal culposa na direção de veículo automotor, de um terço à metade, se ocorrer qualquer das hipóteses do § 1º do art. 302, entre elas estar o agente, no exercício da profissão ou atividade, conduzindo veículo de transporte de passageiros. Resposta B. O intervalo é o mesmo do homicídio culposo: 1/3 à 1/2.",
+          "dispositivo": "CTB, art. 303, § 1º"
+        }
+      ]
+    },
+    {
+      "id": "a15-b4",
+      "titulo": "Omissão de socorro e fuga do local do sinistro (arts. 304 e 305)",
+      "incidencia": "alta",
+      "lei": {
+        "artigo": "CTB, arts. 304 e 305",
+        "texto": "Art. 304. Deixar o condutor do veículo, na ocasião do sinistro, de prestar imediato socorro à vítima, ou, não podendo fazê-lo diretamente, por justa causa, deixar de solicitar auxílio da autoridade pública:\n\nPenas - detenção, de seis meses a um ano, ou multa, se o fato não constituir elemento de crime mais grave.\n\nParágrafo único. Incide nas penas previstas neste artigo o condutor do veículo, ainda que a sua omissão seja suprida por terceiros ou que se trate de vítima com morte instantânea ou com ferimentos leves.\n\nArt. 305. Afastar-se o condutor do veículo do local do sinistro, para fugir à responsabilidade penal ou civil que lhe possa ser atribuída:\n\nPenas - detenção, de seis meses a um ano, ou multa."
+      },
+      "explicacao": "Dois crimes **parecidos, mas que não se confundem**. **Omissão de socorro (art. 304):** **o condutor, “na ocasião do sinistro”, deixa de prestar IMEDIATO socorro à vítima**, **ou, se não pode fazê-lo diretamente, por JUSTA CAUSA, deixa de solicitar auxílio da autoridade pública**. **Pena: detenção de 6 meses a 1 ano, ou multa, “se o fato não constituir elemento de crime mais grave”** (**é um crime “subsidiário”**: **se o fato já faz parte de crime mais grave, como o aumento do art. 302, § 1º, III, ele é absorvido**). **O parágrafo único é o campeão de prova:** **o crime existe “ainda que a omissão seja suprida por terceiros” ou que a vítima tenha “morte instantânea” ou “ferimentos leves”**. **Item clássico:** “se terceiro socorreu a vítima, o condutor não responde” é **ERRADO**. **Cuidado:** **o gabarito de provas antigas, que dizia que a morte instantânea afastava o crime, está desatualizado:** **o parágrafo único atual afirma o contrário**. **Fuga do local (art. 305):** **afastar-se do local do sinistro PARA FUGIR à responsabilidade penal ou civil**; **mesma pena: detenção de 6 meses a 1 ano, ou multa**. **O que muda é o DOLO ESPECÍFICO:** **quem se afasta para buscar ajuda, levar a vítima ao hospital ou fugir de linchamento não age “para fugir à responsabilidade”**. **Diferença final:** **art. 304 é omissão** (não socorrer); **art. 305 é ação de fugir** (sair do local). **Lembre-se do art. 301:** **prestar pronto e integral socorro afasta a prisão em flagrante e a fiança**.",
+      "resumo": [
+        "Omissão de socorro: deixar de prestar imediato socorro, ou, por justa causa, de solicitar auxílio da autoridade pública.",
+        "Pena: detenção de 6 meses a 1 ano, ou multa, se não for elemento de crime mais grave.",
+        "Há crime ainda que o socorro seja prestado por terceiros, que a vítima morra instantaneamente ou tenha ferimentos leves.",
+        "Fuga do local: afastar-se para fugir à responsabilidade penal ou civil; detenção de 6 meses a 1 ano, ou multa.",
+        "Art. 304 é omissão; art. 305 exige finalidade de fugir à responsabilidade."
+      ],
+      "macete": "304 = NÃO SOCORRE (mesmo que outro socorra, mesmo se morreu na hora). 305 = FOGE PARA ESCAPAR da responsabilidade. Pena dos dois: 6 meses a 1 ano, ou multa.",
+      "pegadinhas": [
+        "Dizer que o condutor não responde pela omissão de socorro se terceiros socorreram a vítima (responde).",
+        "Dizer que a morte instantânea da vítima afasta o crime do art. 304 (o parágrafo único diz o contrário).",
+        "Dizer que a vítima com ferimentos leves não gera o crime do art. 304 (gera).",
+        "Dizer que o afastamento do local para buscar socorro configura o art. 305 (falta o fim de fugir à responsabilidade).",
+        "Dizer que o art. 304 exige que o condutor tenha dado causa culposa ao sinistro (basta ser condutor do veículo na ocasião do sinistro).",
+        "Dizer que o condutor que não pode socorrer, por justa causa, está obrigado a nada (precisa solicitar auxílio da autoridade pública)."
+      ],
+      "questoes": [
+        {
+          "id": "a15-p13",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "prova",
+            "texto": "PRF 2019 · Cebraspe",
+            "conferido": true
+          },
+          "enunciado": "Em cada um dos itens que se seguem, é apresentada uma situação hipotética de crime de trânsito, seguida de uma assertiva a ser julgada, com base no disposto no Código de Trânsito Brasileiro. Dirigindo seu veículo automotor, Luciano atropelou um transeunte, causando-lhe ferimentos leves. Luciano não prestou socorro à vítima nem solicitou auxílio da autoridade pública. Nessa situação, a conduta de Luciano será considerada atípica caso um terceiro tenha prestado apoio à vítima em seu lugar.",
+          "gabarito": "E",
+          "comentario": "A omissão de socorro continua sendo crime mesmo que o socorro seja prestado por terceiros e mesmo que a vítima tenha só ferimentos leves. A conduta de Luciano é típica.",
+          "dispositivo": "CTB, art. 304, parágrafo único"
+        },
+        {
+          "id": "a15-q37",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Deixar o condutor do veículo, na ocasião do sinistro, de prestar imediato socorro à vítima configura o crime de omissão de socorro, punido com detenção, de seis meses a um ano, ou multa, se o fato não constituir elemento de crime mais grave.",
+          "gabarito": "C",
+          "comentario": "Certo. Deixar o condutor, na ocasião do sinistro, de prestar imediato socorro à vítima é omissão de socorro, punida com detenção de seis meses a um ano, ou multa, se o fato não constituir elemento de crime mais grave (art. 304, caput). A pena só vale se o fato não for elemento de crime mais grave: é uma regra de subsidiariedade.",
+          "dispositivo": "CTB, art. 304"
+        },
+        {
+          "id": "a15-q38",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O condutor que, não podendo prestar socorro diretamente, por justa causa, deixa de solicitar auxílio da autoridade pública pratica o crime do art. 304.",
+          "gabarito": "C",
+          "comentario": "Certo. Quem não pode prestar socorro diretamente, por justa causa, mas deixa de solicitar auxílio da autoridade pública, também pratica o crime do art. 304 (parte final do caput). O dever tem duas formas: socorrer imediatamente ou, se não for possível, pedir auxílio à autoridade pública.",
+          "dispositivo": "CTB, art. 304"
+        },
+        {
+          "id": "a15-q39",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O condutor do veículo envolvido em sinistro que deixa de prestar socorro porque um terceiro já socorreu a vítima não responde pelo crime de omissão de socorro.",
+          "gabarito": "E",
+          "comentario": "O parágrafo único do art. 304 afirma que o condutor incide nas penas “ainda que a sua omissão seja suprida por terceiros”.",
+          "dispositivo": "CTB, art. 304, parágrafo único"
+        },
+        {
+          "id": "a15-q40",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Incide nas penas do art. 304 o condutor do veículo ainda que se trate de vítima com morte instantânea ou com ferimentos leves.",
+          "gabarito": "C",
+          "comentario": "Certo. Incide nas penas do art. 304 o condutor ainda que a omissão seja suprida por terceiros ou que se trate de vítima com morte instantânea ou com ferimentos leves (art. 304, parágrafo único). O crime se configura mesmo com socorro de terceiros, vítima morta na hora ou ferimentos leves.",
+          "dispositivo": "CTB, art. 304, parágrafo único"
+        },
+        {
+          "id": "a15-q41",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "A morte instantânea da vítima afasta o crime de omissão de socorro do art. 304, porque não há mais o que socorrer.",
+          "gabarito": "E",
+          "comentario": "O parágrafo único do art. 304 diz que incide nas penas o condutor ainda que se trate de vítima com morte instantânea.",
+          "dispositivo": "CTB, art. 304, parágrafo único"
+        },
+        {
+          "id": "a15-q42",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "A pena do art. 304 só é aplicada se o fato não constituir elemento de crime mais grave.",
+          "gabarito": "C",
+          "comentario": "A parte final do preceito secundário do art. 304 traz essa ressalva, que torna a omissão de socorro um crime subsidiário.",
+          "dispositivo": "CTB, art. 304"
+        },
+        {
+          "id": "a15-q43",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Afastar-se o condutor do veículo do local do sinistro, para fugir à responsabilidade penal ou civil que lhe possa ser atribuída, é crime punido com detenção, de seis meses a um ano, ou multa.",
+          "gabarito": "C",
+          "comentario": "Certo. Afastar-se o condutor do local do sinistro, para fugir à responsabilidade penal ou civil que lhe possa ser atribuída, é crime punido com detenção, de seis meses a um ano, ou multa (art. 305). É a fuga do local, diferente da omissão de socorro do art. 304. O tipo exige a finalidade de fugir à responsabilidade penal ou civil.",
+          "dispositivo": "CTB, art. 305"
+        },
+        {
+          "id": "a15-q44",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O condutor que se afasta do local do sinistro para levar a vítima ao hospital pratica o crime de fuga do local do art. 305.",
+          "gabarito": "E",
+          "comentario": "O crime do art. 305 exige o fim de fugir à responsabilidade penal ou civil que lhe possa ser atribuída.",
+          "dispositivo": "CTB, art. 305"
+        },
+        {
+          "id": "a15-q45",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "As penas previstas para a omissão de socorro (art. 304) e para a fuga do local do sinistro (art. 305) são idênticas: detenção, de seis meses a um ano, ou multa.",
+          "gabarito": "C",
+          "comentario": "Os arts. 304 e 305 cominam a mesma pena. Ressalva: a pena do art. 304 só se aplica se o fato não constituir elemento de crime mais grave.",
+          "dispositivo": "CTB, arts. 304 e 305"
+        },
+        {
+          "id": "a15-p20",
+          "tipo": "me",
+          "fonte": {
+            "origem": "prova",
+            "texto": "PM-RO 2022 · Cebraspe",
+            "conferido": true
+          },
+          "enunciado": "No tocante aos crimes de trânsito, assinale a opção correta segundo o Código de Trânsito Brasileiro (CTB) e o entendimento dos tribunais superiores.",
+          "opcoes": [
+            "A influência de álcool ou de qualquer outra substância psicoativa que determine dependência é circunstância que sempre agrava as penalidades aplicadas aos agentes de crimes de trânsito.",
+            "É inconstitucional a imposição da pena de suspensão de habilitação para dirigir veículo automotor ao motorista profissional condenado por homicídio culposo no trânsito.",
+            "O fato de o autor de homicídio culposo na direção de veículo automotor estar com a carteira nacional de habilitação vencida é causa especial de aumento de pena prevista no CTB.",
+            "É constitucional o tipo penal que prevê o crime de fuga do local do acidente.",
+            "Aplica-se o instituto do arrependimento posterior para o homicídio culposo na direção de veículo, desde que tenha sido realizada composição civil entre o autor do crime e a família da vítima."
+          ],
+          "gabarito": "D",
+          "comentario": "Passo a passo: a D está certa. O STF (ADC 35 e RE 971.959, repercussão geral) entendeu que o art. 305 do CTB, que pune a fuga do local do sinistro, é constitucional e não viola a garantia contra a autoincriminação. A A erra: o art. 298 lista as circunstâncias que sempre agravam as penas e a influência de álcool não está na lista (ela aparece como qualificadora nos arts. 302, § 3º, e 303, § 2º). A B erra: a suspensão da habilitação é pena prevista no art. 302 e vale também para o motorista profissional. A C erra: o aumento do art. 302, § 1º, I, é para quem \"não possuir\" Permissão para Dirigir ou CNH; a lei não fala em CNH vencida. A E erra: o arrependimento posterior (CP, art. 16) exige crime sem violência ou grave ameaça e a banca não o admite no homicídio culposo de trânsito. Pegadinha da banca: trazer um \"princípio\" para derrubar uma regra que o STF já validou.",
+          "dispositivo": "CTB, art. 305; ADC 35 e RE 971.959 (STF)"
+        },
+        {
+          "id": "a15-p22",
+          "tipo": "me",
+          "fonte": {
+            "origem": "prova",
+            "texto": "Detran-AM 2022 · IBFC",
+            "conferido": true
+          },
+          "enunciado": "Configura crime de trânsito o ato de:",
+          "opcoes": [
+            "dirigir sem habilitação na via pública.",
+            "desobedecer à ordem de parada da autoridade policial.",
+            "afastar-se o condutor do veículo do local do acidente, para fugir à responsabilidade penal ou civil que lhe possa ser atribuída.",
+            "cruzar o sinal vermelho em alta velocidade."
+          ],
+          "gabarito": "C",
+          "comentario": "Passo a passo: a C reproduz o art. 305: afastar-se do local do sinistro para fugir à responsabilidade penal ou civil é crime (o STF considera o tipo constitucional). A A é pegadinha: dirigir sem habilitação é, por si só, infração administrativa (art. 162, I); só vira crime (art. 309) se a conduta gerar perigo de dano. A B erra: desobedecer à ordem de parada tem tipo administrativo próprio (art. 195). A D erra: avançar o sinal vermelho é infração do art. 208, não crime.",
+          "dispositivo": "CTB, art. 305"
+        },
+        {
+          "id": "a15-p24",
+          "tipo": "me",
+          "fonte": {
+            "origem": "prova",
+            "texto": "PC-AM 2021 · FGV",
+            "conferido": true
+          },
+          "enunciado": "Na madrugada de 01/01/2022, José estava dirigindo seu veículo regularmente, dentro do limite de velocidade da via, portando sua carteira nacional de habilitação, quando foi surpreendido por Manoel, 71 anos, que conduzia sua bicicleta e atravessava a estrada. José não conseguiu frear para evitar a colisão; tomado de violenta emoção, José fugiu do local. Ao prosseguir pela estrada, José avistou um posto da Polícia Rodoviária a 20 minutos do local, porém prosseguiu a viagem. Manoel morreu de hemorragia ao chegar no hospital. Posteriormente, exame constatou a presença de 8 dg/L de álcool no sangue de Manoel. Em relação ao caso, é correto afirmar que",
+          "opcoes": [
+            "José praticou o crime de omissão de socorro, previsto no art. 135 do Código Penal.",
+            "José praticou o crime de omissão de socorro, previsto no art. 304 do CTB.",
+            "José praticou o crime de homicídio culposo na condução de veículo, previsto no art. 302 do CTB, com a incidência da causa de aumento pela omissão de socorro.",
+            "José praticou os crimes de homicídio culposo na condução de veículo (art. 302 do CTB) e omissão de socorro (art. 304 do CTB).",
+            "José não praticou crime algum."
+          ],
+          "gabarito": "B",
+          "comentario": "Passo a passo: José dirigia regularmente, dentro da velocidade e habilitado, e Manoel atravessou a estrada de bicicleta. Sem culpa de José, não há homicídio culposo (art. 302), o que derruba C e D. Ele, porém, fugiu do local e, mesmo vendo um posto da PRF a 20 minutos, não buscou auxílio: isso é a omissão de socorro do art. 304 do CTB, aplicável ao condutor \"na ocasião do sinistro\". Por ser lei especial, o art. 304 do CTB afasta o art. 135 do Código Penal (A). O álcool encontrado no sangue de Manoel não muda essa análise (E é errada porque houve crime). Resposta B.",
+          "dispositivo": "CTB, arts. 302 e 304"
+        }
+      ]
+    },
+    {
+      "id": "a15-b5",
+      "titulo": "Embriaguez ao volante (art. 306)",
+      "incidencia": "alta",
+      "lei": {
+        "artigo": "CTB, art. 306",
+        "texto": "Art. 306. Conduzir veículo automotor com capacidade psicomotora alterada em razão da influência de álcool ou de outra substância psicoativa que determine dependência:\n\nPenas - detenção, de seis meses a três anos, multa e suspensão ou proibição de se obter a permissão ou a habilitação para dirigir veículo automotor.\n\n§ 1º As condutas previstas no caput serão constatadas por:\n\nI - concentração igual ou superior a 6 decigramas de álcool por litro de sangue ou igual ou superior a 0,3 miligrama de álcool por litro de ar alveolar; ou\n\nII - sinais que indiquem, na forma disciplinada pelo Contran, alteração da capacidade psicomotora.\n\n§ 2º A verificação do disposto neste artigo poderá ser obtida mediante teste de alcoolemia ou toxicológico, exame clínico, perícia, vídeo, prova testemunhal ou outros meios de prova em direito admitidos, observado o direito à contraprova.\n\n§ 3º O Contran disporá sobre a equivalência entre os distintos testes de alcoolemia ou toxicológicos para efeito de caracterização do crime tipificado neste artigo.\n\n§ 4º Poderá ser empregado qualquer aparelho homologado pelo Instituto Nacional de Metrologia, Qualidade e Tecnologia - INMETRO - para se determinar o previsto no caput."
+      },
+      "explicacao": "O **crime de embriaguez ao volante é um dos mais cobrados**, e **a Aula 17 detalha a Resolução CONTRAN 1.031/2026 (que substituiu a 432/2013)**. **O tipo (caput):** **conduzir veículo automotor com capacidade psicomotora alterada em razão da influência de álcool ou outra substância psicoativa que determine dependência**. **Pena: detenção de 6 meses a 3 anos + multa + suspensão ou proibição de obter habilitação**. **Como se prova (§ 1º):** **(I) critério OBJETIVO: concentração igual ou superior a 6 decigramas de álcool por litro de SANGUE ou igual ou superior a 0,3 miligrama por litro de AR ALVEOLAR; ou (II) critério SUBJETIVO: sinais que indiquem, na forma disciplinada pelo CONTRAN, alteração da capacidade psicomotora**. **Atenção às unidades:** **0,6 g/L de sangue (6 dg/L) equivale a 0,3 mg/L de ar** (**não troque pelo “0,6 mg/L de ar”**). **§ 2º (o item “bafômetro é obrigatório?”):** **a verificação pode ser obtida por teste de alcoolemia ou toxicológico, exame clínico, perícia, vídeo, prova testemunhal ou outros meios em direito admitidos, observado o direito à contraprova**: **NÃO é imprescindível o bafômetro** (**PC-MA 2018**). **§ 3º:** **o CONTRAN dispõe sobre a equivalência entre os testes**. **§ 4º:** **pode-se usar qualquer aparelho homologado pelo INMETRO**. **Tipo penal x infração:** **a infração do art. 165 (Aula 12) é administrativa e não depende do limite do crime**; **o crime exige 0,3 mg/L de ar (ou 6 dg/L de sangue) ou os sinais do inciso II**. **Por isso, quem tem 0,25 mg/L e nenhum sinal não preenche o critério objetivo do crime**. **Na redação do caput não se exige que a condução gere perigo de dano a alguém**. **Processo penal (VUNESP 2018):** **a pena de 6 meses a 3 anos NÃO cabe na transação penal (que só vale até 2 anos), mas cabe suspensão condicional do processo (pena mínima de até 1 ano)**.",
+      "resumo": [
+        "Embriaguez ao volante: conduzir com capacidade psicomotora alterada por álcool ou psicoativa; detenção de 6 meses a 3 anos, multa e suspensão ou proibição de habilitação.",
+        "Constatação objetiva: 6 dg de álcool por litro de sangue ou 0,3 mg por litro de ar alveolar.",
+        "Constatação por sinais de alteração da capacidade psicomotora, na forma do CONTRAN.",
+        "Provas: teste de alcoolemia ou toxicológico, exame clínico, perícia, vídeo, testemunha e outros meios; direito à contraprova.",
+        "Qualquer aparelho homologado pelo INMETRO; CONTRAN dispõe sobre a equivalência dos testes."
+      ],
+      "macete": "306: 6 meses a 3 anos. Prova: 0,6 g/L (sangue) ou 0,3 mg/L (ar) OU SINAIS. Bafômetro NÃO é obrigatório. Aparelho: INMETRO.",
+      "pegadinhas": [
+        "Dizer que a prova do crime exige necessariamente o bafômetro ou o etilômetro (§ 2º admite exame clínico, vídeo, testemunha e outros meios).",
+        "Trocar 0,3 mg/L de ar por 0,6 mg/L de ar (0,6 é g/L de sangue).",
+        "Dizer que só o critério objetivo prova o crime (os sinais também, na forma do CONTRAN).",
+        "Dizer que o art. 306 exige que o condutor tenha causado perigo de dano (o caput não exige).",
+        "Dizer que a pena é de detenção de 2 a 4 anos (6 meses a 3 anos).",
+        "Dizer que a transação penal cabe no crime do art. 306 (a pena máxima de 3 anos impede).",
+        "Esquecer o direito à contraprova."
+      ],
+      "questoes": [
+        {
+          "id": "a15-p07",
+          "tipo": "me",
+          "fonte": {
+            "origem": "prova",
+            "texto": "PC-MA 2018 · Cebraspe",
+            "conferido": true
+          },
+          "enunciado": "Assinale a opção correta a respeito dos crimes de trânsito.",
+          "opcoes": [
+            "A condução de veículo automotor em via pública por motorista com a habilitação suspensa configurará crime apenas se a situação gerar perigo de dano.",
+            "Para a constatação do crime de embriaguez ao volante, é imprescindível a realização de prova por teste de bafômetro ou etilômetro.",
+            "A lesão corporal culposa cometida na direção de veículo automotor por condutor sob a influência de álcool dispensa a representação do ofendido.",
+            "A suspensão da habilitação, aplicada cumulativamente na sentença condenatória por homicídio culposo na direção de veículo automotor, deve ter o mesmo prazo da pena de prisão.",
+            "É causa de aumento de pena a utilização de veículo em que tenham sido adulterados equipamentos ou características que afetem a sua segurança ou o seu funcionamento."
+          ],
+          "gabarito": "C",
+          "comentario": "Na lesão culposa sob influência de álcool não se aplicam os arts. 74, 76 e 88 da Lei 9.099 (inclusive a representação): art. 291, § 1º, I. As outras estão erradas: o bafômetro não é imprescindível (art. 306, § 2º); a suspensão tem duração própria, de dois meses a cinco anos (art. 293); a adulteração do veículo é agravante, e não causa de aumento (art. 298, VI); e violar a suspensão é o crime do art. 307, que não exige perigo de dano.",
+          "dispositivo": "CTB, arts. 291, § 1º, I, 293, 298, VI, 306, § 2º, e 307"
+        },
+        {
+          "id": "a15-p08",
+          "tipo": "me",
+          "fonte": {
+            "origem": "prova",
+            "texto": "PC-SP 2018 · VUNESP",
+            "conferido": true
+          },
+          "enunciado": "Com relação aos crimes de trânsito, é correto afirmar que",
+          "opcoes": [
+            "em qualquer hipótese de lesão corporal culposa, a ação penal será pública condicionada.",
+            "no crime de homicídio culposo a ação penal poderá ser pública condicionada.",
+            "o crime de embriaguez ao volante não admite transação penal, mas nada impede a incidência de suspensão condicional do processo.",
+            "o crime de violação da suspensão ou a proibição de se obter a permissão ou habilitação para dirigir veículo é incompatível com a suspensão condicional de processo.",
+            "o crime de fuga do local do acidente não é considerado uma infração penal de menor potencial ofensivo."
+          ],
+          "gabarito": "C",
+          "comentario": "O art. 306 tem pena de seis meses a três anos: a pena máxima passa de dois anos (não cabe transação penal), mas a pena mínima não passa de um ano (cabe suspensão condicional do processo). As demais estão erradas: na lesão culposa sob álcool não há representação (art. 291, § 1º); o homicídio culposo é de ação pública incondicionada; o art. 307 tem pena de seis meses a um ano, compatível com a suspensão do processo; e o art. 305, com pena máxima de um ano, é de menor potencial ofensivo.",
+          "dispositivo": "CTB, arts. 291, § 1º, 305, 306 e 307"
+        },
+        {
+          "id": "a15-q46",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Conduzir veículo automotor com capacidade psicomotora alterada em razão da influência de álcool ou de outra substância psicoativa que determine dependência é crime punido com detenção, de seis meses a três anos, multa e suspensão ou proibição de se obter a permissão ou a habilitação para dirigir.",
+          "gabarito": "C",
+          "comentario": "Certo. Conduzir veículo automotor com capacidade psicomotora alterada em razão da influência de álcool ou de outra substância psicoativa que determine dependência é crime punido com detenção, de seis meses a três anos, multa e suspensão ou proibição de se obter a permissão ou a habilitação (art. 306, caput). São três penas juntas: detenção, multa e suspensão ou proibição. Infração e crime podem ocorrer juntos: a penalidade administrativa do art. 165 não elide a punição penal (art. 256, § 1º).",
+          "dispositivo": "CTB, art. 306"
+        },
+        {
+          "id": "a15-q47",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "A conduta do art. 306 será constatada por concentração igual ou inferior a 6 decigramas de álcool por litro de sangue ou igual ou superior a 0,3 miligrama de álcool por litro de ar alveolar.",
+          "gabarito": "E",
+          "comentario": "Errado. O item trocou “superior a” por “inferior a”; o correto é “superior a”. A conduta do art. 306 é constatada por concentração igual ou superior a 6 decigramas de álcool por litro de sangue ou igual ou superior a 0,3 miligrama de álcool por litro de ar alveolar (art. 306, § 1º, I). Os números cobrados: 6 decigramas por litro de sangue e 0,3 miligrama por litro de ar alveolar.",
+          "dispositivo": "CTB, art. 306, § 1º, I"
+        },
+        {
+          "id": "a15-q48",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "A conduta do art. 306 será constatada por concentração igual ou superior a 0,6 miligrama de álcool por litro de ar alveolar.",
+          "gabarito": "E",
+          "comentario": "O limite é 0,3 miligrama por litro de ar alveolar (ou 6 decigramas por litro de sangue).",
+          "dispositivo": "CTB, art. 306, § 1º, I"
+        },
+        {
+          "id": "a15-q49",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Os sinais que indiquem, na forma disciplinada pelo CONTRAN, alteração da capacidade psicomotora também constatam a conduta prevista no caput do art. 306.",
+          "gabarito": "C",
+          "comentario": "Certo. Também constatam a conduta do art. 306 os sinais que indiquem, na forma disciplinada pelo Contran, alteração da capacidade psicomotora (art. 306, § 1º, II). O crime não depende só do etilômetro ou do exame de sangue: os sinais de alteração, na forma do Contran, também bastam.",
+          "dispositivo": "CTB, art. 306, § 1º, II"
+        },
+        {
+          "id": "a15-q50",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "A verificação da embriaguez prevista no art. 306 poderá ser obtida mediante teste de alcoolemia ou toxicológico, exame clínico, perícia, vídeo, prova testemunhal ou outros meios de prova em direito admitidos, observado o direito à contraprova.",
+          "gabarito": "C",
+          "comentario": "Certo. A verificação da embriaguez pode ser obtida por teste de alcoolemia ou toxicológico, exame clínico, perícia, vídeo, prova testemunhal ou outros meios de prova em direito admitidos, observado o direito à contraprova (art. 306, § 2º). A lista é aberta, e a contraprova é garantida.",
+          "dispositivo": "CTB, art. 306, § 2º"
+        },
+        {
+          "id": "a15-q51",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "A comprovação do crime de embriaguez ao volante depende, necessariamente, do resultado de teste de bafômetro realizado pelo condutor.",
+          "gabarito": "E",
+          "comentario": "O § 2º do art. 306 admite outros meios de prova, como exame clínico, perícia, vídeo e prova testemunhal.",
+          "dispositivo": "CTB, art. 306, § 2º"
+        },
+        {
+          "id": "a15-q52",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Para determinar a concentração de álcool, poderá ser empregado qualquer aparelho homologado pelo INMETRO, cabendo ao CONTRAN dispor sobre a equivalência entre os distintos testes de alcoolemia ou toxicológicos.",
+          "gabarito": "C",
+          "comentario": "Certo. Para determinar a concentração de álcool, pode ser empregado qualquer aparelho homologado pelo INMETRO (art. 306, § 4º), e cabe ao CONTRAN dispor sobre a equivalência entre os distintos testes de alcoolemia ou toxicológicos (§ 3º). Quem homologa o aparelho é o INMETRO; quem define a equivalência entre os testes é o CONTRAN.",
+          "dispositivo": "CTB, art. 306, §§ 3º e 4º"
+        },
+        {
+          "id": "a15-q53",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O condutor que registra 0,25 mg de álcool por litro de ar alveolar não preenche, por esse resultado, o critério objetivo de concentração do inciso I do § 1º do art. 306.",
+          "gabarito": "C",
+          "comentario": "O inciso I exige concentração igual ou superior a 0,3 mg/L de ar alveolar. Ressalva: ainda podem ser considerados os sinais de alteração da capacidade psicomotora (inciso II).",
+          "dispositivo": "CTB, art. 306, § 1º"
+        },
+        {
+          "id": "a15-q54",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "A redação do caput do art. 306 exige, para a configuração do crime, que a condução do veículo gere perigo de dano a alguém.",
+          "gabarito": "E",
+          "comentario": "O tipo do caput descreve conduzir veículo com capacidade psicomotora alterada em razão da influência de álcool ou de outra substância psicoativa; o perigo de dano é exigido em outros artigos, como o 309 e o 311.",
+          "dispositivo": "CTB, art. 306"
+        },
+        {
+          "id": "a15-p30",
+          "tipo": "me",
+          "fonte": {
+            "origem": "prova",
+            "texto": "TJ/BA 2019 · Cebraspe",
+            "conferido": true
+          },
+          "enunciado": "Pedro, mesmo sabendo que seu amigo Jaime se encontrava embriagado e com a CNH vencida, entregou-lhe a condução de seu veículo automotor. Jaime, tão logo assumiu a direção do veículo, provocou um acidente de trânsito que causou lesões corporais em Maria. Nessa situação hipotética, conforme a jurisprudência pertinente e a Lei n.º 9.503/1997:",
+          "opcoes": [
+            "Jaime responderá pelo delito de lesão corporal culposa na direção de veículo automotor, desde que Maria ofereça representação, exceto se do crime lhe tiver resultado lesão corporal grave ou gravíssima.",
+            "por Jaime ter conduzido o veículo automotor com a CNH vencida, incidirá causa de aumento de pena no delito de lesão corporal culposa na direção de veículo automotor.",
+            "Jaime não responderá pelo crime de embriaguez ao volante, o qual será absorvido pelo delito de lesão corporal culposa na direção de veículo automotor, que será, no entanto, aplicado em sua forma majorada por força do princípio da consunção.",
+            "para que Jaime responda pelo delito de embriaguez ao volante, é imprescindível a aferição de concentração de álcool por litro de sangue superior ao limite permitido pela lei, por se tratar de circunstância objetiva elementar do tipo penal em questão.",
+            "Pedro responderá pelo crime de entrega da direção de veículo automotor a pessoa sem condições de conduzi-lo com segurança, o qual se teria configurado ainda que não tivesse sido demonstrado o perigo concreto de dano a terceiros."
+          ],
+          "gabarito": "E",
+          "comentario": "Passo a passo: o art. 310 pune quem permite, confia ou entrega a direção de veículo automotor a pessoa não habilitada, com habilitação cassada ou suspensa, ou que, por seu estado de saúde ou por embriaguez, não esteja em condições de conduzi-lo com segurança. É crime de perigo ABSTRATO: não precisa provar perigo concreto de dano a terceiros. Por isso Pedro responde (alternativa E). A A erra: a lesão corporal culposa de condutor embriagado dispensa a representação (art. 291, § 1º). A B erra: CNH vencida não é causa de aumento. A C erra: são crimes distintos (não há absorção automática). A D erra: o crime de embriaguez pode ser provado por outros meios, e não só pela concentração de álcool (art. 306, §§ 1º e 2º).",
+          "dispositivo": "CTB, art. 310"
+        },
+        {
+          "id": "a15-q79",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "É possível que provas testemunhais e quaisquer outros meios de prova em direito admitidos sejam utilizados para a comprovação da embriaguez. No entanto, a utilização de imagens e vídeos como provas comprobatórias do estado de embriaguez deverá ser previamente autorizada pela Polícia Judiciária.",
+          "gabarito": "E",
+          "comentario": "Passo a passo: o art. 306, § 2º, admite como prova do crime o teste de alcoolemia, o exame clínico, a perícia, o vídeo, a prova testemunhal ou outros meios de prova em direito admitidos. Não existe necessidade de autorização prévia da Polícia Judiciária para usar imagens e vídeos. Pela resolução atual, esses meios são suplementares aos testes, que devem ser priorizados. ERRADO.",
+          "dispositivo": "CTB, art. 306, § 2º; Res. CONTRAN 1.031/2026"
+        }
+      ]
+    },
+    {
+      "id": "a15-b6",
+      "titulo": "Violar a suspensão e participar de racha (arts. 307 e 308)",
+      "incidencia": "alta",
+      "lei": {
+        "artigo": "CTB, arts. 307 e 308",
+        "texto": "Art. 307. Violar a suspensão ou a proibição de se obter a permissão ou a habilitação para dirigir veículo automotor imposta com fundamento neste Código:\n\nPenas - detenção, de seis meses a um ano e multa, com nova imposição adicional de idêntico prazo de suspensão ou de proibição.\n\nParágrafo único. Nas mesmas penas incorre o condenado que deixa de entregar, no prazo estabelecido no § 1º do art. 293, a Permissão para Dirigir ou a Carteira de Habilitação.\n\nArt. 308. Participar, na direção de veículo automotor, em via pública, de corrida, disputa ou competição automobilística ou ainda de exibição ou demonstração de perícia em manobra de veículo automotor, não autorizada pela autoridade competente, gerando situação de risco à incolumidade pública ou privada:\n\nPenas - detenção, de 6 (seis) meses a 3 (três) anos, multa e suspensão ou proibição de se obter a permissão ou a habilitação para dirigir veículo automotor.\n\n§ 1º Se da prática do crime previsto no caput resultar lesão corporal de natureza grave, e as circunstâncias demonstrarem que o agente não quis o resultado nem assumiu o risco de produzi-lo, a pena privativa de liberdade é de reclusão, de 3 (três) a 6 (seis) anos, sem prejuízo das outras penas previstas neste artigo.\n\n§ 2º Se da prática do crime previsto no caput resultar morte, e as circunstâncias demonstrarem que o agente não quis o resultado nem assumiu o risco de produzi-lo, a pena privativa de liberdade é de reclusão de 5 (cinco) a 10 (dez) anos, sem prejuízo das outras penas previstas neste artigo."
+      },
+      "explicacao": "Dois crimes **de “desobediência” e de “perigo”**. **Violar a suspensão (art. 307):** **dirigir mesmo suspenso ou proibido de obter habilitação, imposto “com fundamento neste Código”**. **Pena: detenção de 6 meses a 1 ano + multa, “com nova imposição adicional de IDÊNTICO prazo de suspensão ou de proibição”** — **a PRF 2019 trocou por “o DOBRO do primeiro prazo”: ERRADO** — **e a banca ainda afirmou que a pena de prisão não poderia ser substituída por restritiva de direitos “em razão da natureza da infração”: também ERRADO** (**o art. 312-A prevê, justamente, as restritivas de direitos para os crimes dos arts. 302 a 312**). **Parágrafo único:** **mesma pena para quem deixa de entregar a CNH no prazo de 48 horas (art. 293, § 1º)**. **Comparação importante:** **o art. 307 não fala em “perigo de dano”; já o art. 309 (dirigir sem habilitação) exige** — **por isso a PC-MA 2018 trocou os dois**. **Racha (art. 308):** **participar, na direção de veículo, em VIA PÚBLICA, de corrida, disputa ou competição, ou exibição/demonstração de perícia em manobra, NÃO AUTORIZADA pela autoridade competente, “gerando situação de risco à incolumidade pública ou privada”**. **Pena: detenção de 6 meses a 3 anos + multa + suspensão ou proibição de habilitação**. **Resultados qualificados (§§ 1º e 2º):** **se resultar lesão GRAVE (§ 1º), a pena de prisão é de RECLUSÃO de 3 a 6 anos; se resultar MORTE (§ 2º), RECLUSÃO de 5 a 10 anos — mas SÓ quando as circunstâncias demonstrarem que o agente NÃO QUIS o resultado nem ASSUMIU o risco de produzi-lo** (**se quis ou assumiu o risco, o crime é outro: doloso**). **É o que a PRF 2019 cobrou (Godofredo e Antônio):** **o racha com lesão corporal grave tem pena de reclusão; e o crime se configura independentemente da lesão, porque a conduta gerou situação de risco**. **Ligação com as aulas anteriores:** **racha é infração gravíssima do art. 173 (Aula 12); a reincidência em 12 meses dos arts. 173 a 175 pode levar à cassação (Aula 14, art. 263, II)**.",
+      "resumo": [
+        "Violar a suspensão ou a proibição de obter habilitação: detenção de 6 meses a 1 ano e multa, com nova imposição adicional de idêntico prazo.",
+        "Mesma pena para o condenado que deixa de entregar a CNH no prazo do art. 293, § 1º.",
+        "Racha: participar, em via pública, de corrida, disputa ou exibição não autorizada, gerando situação de risco.",
+        "Pena do racha: detenção de 6 meses a 3 anos, multa e suspensão ou proibição de habilitação.",
+        "Racha com lesão grave (sem dolo nem assunção do risco): reclusão de 3 a 6 anos; com morte: reclusão de 5 a 10 anos."
+      ],
+      "macete": "307: nova suspensão de IDÊNTICO prazo (não o dobro). 308: RACHA = detenção 6 meses a 3 anos; lesão GRAVE = reclusão 3 a 6; MORTE = reclusão 5 a 10.",
+      "pegadinhas": [
+        "Dizer que a nova imposição adicional do art. 307 é pelo dobro do prazo (é de idêntico prazo).",
+        "Dizer que a pena de prisão do art. 307 não pode ser substituída por restritiva de direitos (o art. 312-A trata da substituição).",
+        "Dizer que o art. 307 só se configura se houver perigo de dano (não há essa exigência).",
+        "Dizer que o racha é crime mesmo em propriedade particular (o tipo exige via pública).",
+        "Dizer que o crime do art. 308 independe de gerar situação de risco (o caput exige o risco à incolumidade pública ou privada).",
+        "Dizer que o resultado morte no racha sempre dá reclusão de 5 a 10 anos mesmo havendo dolo eventual (os §§ 1º e 2º valem se o agente não quis o resultado nem assumiu o risco).",
+        "Dizer que a lesão leve no racha altera a pena do tipo (só a lesão grave tem previsão no § 1º)."
+      ],
+      "questoes": [
+        {
+          "id": "a15-p10",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "prova",
+            "texto": "PRF 2019 · Cebraspe",
+            "conferido": true
+          },
+          "enunciado": "Ao final de uma festa, Godofredo e Antônio realizaram uma disputa automobilística com seus veículos, fazendo manobras arriscadas, em via pública, sem que tivessem autorização para tanto. Nessa contenda, houve colisão dos veículos, o que causou lesão corporal culposa de natureza grave em um transeunte. Considerando a situação hipotética apresentada e o disposto no Código de Trânsito Brasileiro, julgue o item a seguir. Godofredo e Antônio responderiam por crime de trânsito independentemente da lesão corporal causada, pois a conduta de ambos gerou situação de risco à incolumidade pública.",
+          "gabarito": "C",
+          "comentario": "Participar de racha (art. 308) é crime de perigo: basta gerar situação de risco à incolumidade pública ou privada. A lesão causada é um resultado a mais, que agrava a pena, mas o crime existe independentemente dela.",
+          "dispositivo": "CTB, art. 308, caput"
+        },
+        {
+          "id": "a15-p11",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "prova",
+            "texto": "PRF 2019 · Cebraspe",
+            "conferido": true
+          },
+          "enunciado": "Ao final de uma festa, Godofredo e Antônio realizaram uma disputa automobilística com seus veículos, fazendo manobras arriscadas, em via pública, sem que tivessem autorização para tanto. Nessa contenda, houve colisão dos veículos, o que causou lesão corporal culposa de natureza grave em um transeunte. Considerando a situação hipotética apresentada e o disposto no Código de Trânsito Brasileiro, julgue o item a seguir. Godofredo e Antônio estão sujeitos à pena de reclusão, em razão do resultado danoso da conduta delitiva narrada.",
+          "gabarito": "C",
+          "comentario": "Se do racha resulta lesão corporal grave e o agente não quis o resultado nem assumiu o risco de produzi-lo, a pena é de reclusão, de 3 a 6 anos.",
+          "dispositivo": "CTB, art. 308, § 1º"
+        },
+        {
+          "id": "a15-p09",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "prova",
+            "texto": "PRF 2019 · Cebraspe",
+            "conferido": true
+          },
+          "enunciado": "Felipe, ao violar a suspensão para dirigir, foi flagrado e autuado pela autoridade competente, em operação de fiscalização, conduzindo seu veículo automotor em via pública. Nessa situação, Felipe responderá por crime de trânsito e poderá receber como pena nova imposição adicional de suspensão pelo dobro do primeiro prazo, sendo vedada a substituição de pena privativa de liberdade por restritiva de direito, em razão da natureza da infração.",
+          "gabarito": "E",
+          "comentario": "Violar a suspensão é o crime do art. 307, cuja pena inclui nova imposição adicional de idêntico prazo (e não o dobro). E o art. 312-A trata da substituição da pena privativa de liberdade por restritiva de direitos nos crimes dos arts. 302 a 312, o que mostra que a substituição não é vedada em razão da natureza da infração.",
+          "dispositivo": "CTB, arts. 307 e 312-A"
+        },
+        {
+          "id": "a15-q55",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Violar a suspensão ou a proibição de se obter a permissão ou a habilitação para dirigir veículo automotor imposta com fundamento no CTB é crime punido com detenção, de seis meses a um ano, e multa, com nova imposição adicional de idêntico prazo de suspensão ou de proibição.",
+          "gabarito": "C",
+          "comentario": "Certo. Violar a suspensão ou a proibição de se obter a permissão ou a habilitação imposta com fundamento no Código é crime punido com detenção, de seis meses a um ano, e multa, com nova imposição adicional de idêntico prazo de suspensão ou de proibição (art. 307, caput). O art. 307 é o crime; a infração administrativa de dirigir com a habilitação suspensa é a do art. 162, II.",
+          "dispositivo": "CTB, art. 307"
+        },
+        {
+          "id": "a15-q56",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "A nova imposição adicional de suspensão prevista para o crime do art. 307 é pelo dobro do prazo da primeira suspensão.",
+          "gabarito": "E",
+          "comentario": "Errado. A nova imposição adicional é de idêntico prazo, e não do dobro (art. 307, caput). O item trocou “idêntico prazo” por “dobro do prazo”.",
+          "dispositivo": "CTB, art. 307"
+        },
+        {
+          "id": "a15-q57",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O condenado que deixa de entregar, no prazo estabelecido no § 1º do art. 293, a Permissão para Dirigir ou a Carteira de Habilitação incorre nas penas do art. 307.",
+          "gabarito": "C",
+          "comentario": "Certo. O condenado que deixa de entregar, no prazo do § 1º do art. 293 (48 horas após o trânsito em julgado), a Permissão para Dirigir ou a CNH incorre nas penas do art. 307 (art. 307, parágrafo único). Não entregar o documento no prazo recebe a mesma pena de violar a suspensão.",
+          "dispositivo": "CTB, art. 307, parágrafo único"
+        },
+        {
+          "id": "a15-q58",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O crime de violar a suspensão imposta judicialmente, descrito no art. 307, depende de que a condução do veículo gere perigo de dano.",
+          "gabarito": "E",
+          "comentario": "O art. 307 não exige perigo de dano; essa exigência aparece, por exemplo, no art. 309.",
+          "dispositivo": "CTB, art. 307"
+        },
+        {
+          "id": "a15-q59",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Participar, na direção de veículo automotor, em via pública, de corrida, disputa ou competição automobilística, não autorizada pela autoridade competente, gerando situação de risco à incolumidade pública ou privada, é crime punido com detenção, de seis meses a três anos, multa e suspensão ou proibição de se obter a habilitação.",
+          "gabarito": "C",
+          "comentario": "Certo. Participar, na direção de veículo automotor, em via pública, de corrida, disputa ou competição automobilística, não autorizada pela autoridade competente, gerando situação de risco à incolumidade pública ou privada, é crime punido com detenção, de seis meses a três anos, multa e suspensão ou proibição de se obter a permissão ou a habilitação (art. 308, caput). O crime exige a situação de risco. A infração administrativa de disputar corrida é a do art. 173, gravíssima.",
+          "dispositivo": "CTB, art. 308"
+        },
+        {
+          "id": "a15-q60",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Configura o crime do art. 308 a participação em racha realizado em propriedade particular fechada, ainda que não gere risco a terceiros.",
+          "gabarito": "E",
+          "comentario": "O tipo exige via pública e situação de risco à incolumidade pública ou privada.",
+          "dispositivo": "CTB, art. 308"
+        },
+        {
+          "id": "a15-q61",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Se da prática do racha resultar lesão corporal de natureza grave, e as circunstâncias demonstrarem que o agente não quis o resultado nem assumiu o risco de produzi-lo, a pena privativa de liberdade é de reclusão, de três a seis anos.",
+          "gabarito": "C",
+          "comentario": "Certo. Se do racha resultar lesão corporal de natureza grave, e as circunstâncias demonstrarem que o agente não quis o resultado nem assumiu o risco de produzi-lo, a pena privativa de liberdade é de reclusão, de três a seis anos, sem prejuízo das outras penas do artigo (art. 308, § 1º). Lesão grave: 3 a 6 anos; morte: 5 a 10 anos (§ 2º).",
+          "dispositivo": "CTB, art. 308, § 1º"
+        },
+        {
+          "id": "a15-q62",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Se da prática do racha resultar morte, e as circunstâncias demonstrarem que o agente não quis o resultado nem assumiu o risco de produzi-lo, a pena privativa de liberdade é de reclusão de cinco a dez anos.",
+          "gabarito": "C",
+          "comentario": "Certo. Se do racha resultar morte, e as circunstâncias demonstrarem que o agente não quis o resultado nem assumiu o risco de produzi-lo, a pena privativa de liberdade é de reclusão de cinco a dez anos, sem prejuízo das outras penas do artigo (art. 308, § 2º). Lesão grave: 3 a 6 anos (§ 1º); morte: 5 a 10 anos (§ 2º).",
+          "dispositivo": "CTB, art. 308, § 2º"
+        },
+        {
+          "id": "a15-q63",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Se da prática do racha resultar morte, a pena privativa de liberdade é de reclusão de dois a cinco anos.",
+          "gabarito": "E",
+          "comentario": "A pena do § 2º do art. 308 é de reclusão de cinco a dez anos.",
+          "dispositivo": "CTB, art. 308, § 2º"
+        }
+      ]
+    },
+    {
+      "id": "a15-b7",
+      "titulo": "Dirigir sem habilitação, entregar a direção e velocidade incompatível (arts. 309 a 311)",
+      "incidencia": "media",
+      "lei": {
+        "artigo": "CTB, arts. 309, 310 e 311",
+        "texto": "Art. 309. Dirigir veículo automotor, em via pública, sem a devida Permissão para Dirigir ou Habilitação ou, ainda, se cassado o direito de dirigir, gerando perigo de dano:\n\nPenas - detenção, de seis meses a um ano, ou multa.\n\nArt. 310. Permitir, confiar ou entregar a direção de veículo automotor a pessoa não habilitada, com habilitação cassada ou com o direito de dirigir suspenso, ou, ainda, a quem, por seu estado de saúde, física ou mental, ou por embriaguez, não esteja em condições de conduzi-lo com segurança:\n\nPenas - detenção, de seis meses a um ano, ou multa.\n\nArt. 311. Trafegar em velocidade incompatível com a segurança nas proximidades de escolas, hospitais, estações de embarque e desembarque de passageiros, logradouros estreitos, ou onde haja grande movimentação ou concentração de pessoas, gerando perigo de dano:\n\nPenas - detenção, de seis meses a um ano, ou multa."
+      },
+      "explicacao": "Três crimes **com a mesma pena (detenção de 6 meses a 1 ano, ou multa)** e **dois deles dependem de “perigo de dano”**. **Dirigir sem habilitação (art. 309):** **dirigir veículo automotor, EM VIA PÚBLICA, sem a devida PPD/CNH ou se cassado o direito de dirigir, “GERANDO PERIGO DE DANO”**. **Sem perigo, a conduta é só a infração administrativa do art. 162** (**Aula 12**): **crime de perigo concreto**. **Lembre:** **o art. 309 NÃO cobre a suspensão: violar a suspensão é o art. 307, que não exige perigo**. **Entregar a direção (art. 310):** **permitir, confiar ou entregar a direção a: (1) pessoa não habilitada; (2) com habilitação cassada; (3) com o direito de dirigir suspenso; (4) quem, por saúde física ou mental, ou por embriaguez, não esteja em condições de conduzir com segurança**. **É o “crime de quem empresta o carro”**: **o dono, o amigo ou o professor da autoescola**. **Aqui não há exigência de “gerar perigo”**. **Velocidade incompatível (art. 311):** **trafegar em velocidade incompatível com a segurança nas proximidades de escolas, hospitais, estações de embarque e desembarque de passageiros, logradouros estreitos, ou onde haja grande movimentação ou concentração de pessoas, “gerando perigo de dano”**. **Atenção:** **não é qualquer excesso de velocidade; é a velocidade incompatível com a segurança nesses locais** (**o excesso de velocidade comum é infração do art. 218**, **Aula 12**). **Comparação final de “perigo de dano”:** **exigem: 309 e 311; não exigem: 306, 307 e 310**.",
+      "resumo": [
+        "Dirigir sem habilitação ou com direito de dirigir cassado, em via pública, gerando perigo de dano: detenção de 6 meses a 1 ano, ou multa.",
+        "Sem perigo de dano, dirigir sem habilitação é apenas infração administrativa.",
+        "Permitir, confiar ou entregar a direção a não habilitado, cassado, suspenso, ou a quem não tenha condições de saúde ou esteja embriagado: detenção de 6 meses a 1 ano, ou multa.",
+        "Velocidade incompatível com a segurança perto de escolas, hospitais, estações, logradouros estreitos ou aglomerações, gerando perigo de dano: detenção de 6 meses a 1 ano, ou multa.",
+        "Exigem perigo de dano: arts. 309 e 311."
+      ],
+      "macete": "PERIGO DE DANO: 309 (sem CNH) e 311 (velocidade). 310 = EMPRESTA o carro a quem não pode. Os três: detenção de 6 meses a 1 ano, ou multa.",
+      "pegadinhas": [
+        "Dizer que dirigir sem habilitação é sempre crime (precisa gerar perigo de dano; sem isso é só infração administrativa).",
+        "Dizer que o art. 309 cobre quem tem o direito de dirigir suspenso (o art. 309 fala em cassado; a violação da suspensão é o art. 307).",
+        "Dizer que o art. 310 exige que a pessoa que recebeu o veículo cause perigo (o tipo não exige).",
+        "Dizer que o art. 311 pune qualquer excesso de velocidade (pune velocidade incompatível com a segurança nos locais citados, gerando perigo de dano).",
+        "Dizer que o dono do veículo que empresta o carro a pessoa embriagada comete só infração administrativa (também pratica o crime do art. 310).",
+        "Dizer que a pena do art. 310 é de reclusão (é detenção de 6 meses a 1 ano, ou multa)."
+      ],
+      "questoes": [
+        {
+          "id": "a15-p14",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "prova",
+            "texto": "PRF 2019 · Cebraspe",
+            "conferido": true
+          },
+          "enunciado": "Wellington, maior e capaz, sem habilitação ou permissão para dirigir veículo automotor, tomou emprestado de Sandro, também maior e capaz, seu veículo, para visitar a namorada em um bairro próximo àquele onde ambos residiam. Sandro, mesmo ciente da falta de habilitação de Wellington, emprestou o veículo. Considerando a situação hipotética apresentada, julgue o item que se segue, à luz do Código de Trânsito Brasileiro. Sandro responderá por crime de trânsito somente se a condução de Wellington causar perigo de dano.",
+          "gabarito": "E",
+          "comentario": "O crime do art. 310 (entregar a direção a quem não é habilitado) não exige perigo de dano: o STJ o trata como crime de perigo abstrato (Súmula 575). Sandro responde mesmo que a condução não cause perigo concreto.",
+          "dispositivo": "CTB, art. 310"
+        },
+        {
+          "id": "a15-p15",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "prova",
+            "texto": "PRF 2019 · Cebraspe",
+            "conferido": true
+          },
+          "enunciado": "Wellington, maior e capaz, sem habilitação ou permissão para dirigir veículo automotor, tomou emprestado de Sandro, também maior e capaz, seu veículo, para visitar a namorada em um bairro próximo àquele onde ambos residiam. Sandro, mesmo ciente da falta de habilitação de Wellington, emprestou o veículo. Considerando a situação hipotética apresentada, julgue o item que se segue, à luz do Código de Trânsito Brasileiro. Wellington responderá por crime de trânsito, independentemente de gerar perigo de dano ao conduzir o veículo.",
+          "gabarito": "E",
+          "comentario": "O crime de dirigir sem habilitação (art. 309) exige que a condução gere perigo de dano. Sem esse perigo, há apenas a infração administrativa do art. 162.",
+          "dispositivo": "CTB, art. 309"
+        },
+        {
+          "id": "a15-q64",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Dirigir veículo automotor, em via pública, sem a devida Permissão para Dirigir ou Habilitação ou, ainda, se cassado o direito de dirigir, gerando perigo de dano, é crime punido com detenção, de seis meses a um ano, ou multa.",
+          "gabarito": "C",
+          "comentario": "Certo. Dirigir veículo automotor, em via pública, sem a devida Permissão para Dirigir ou Habilitação ou, ainda, se cassado o direito de dirigir, gerando perigo de dano, é crime punido com detenção, de seis meses a um ano, ou multa (art. 309). O crime exige o perigo de dano; sem ele, dirigir sem CNH é só a infração administrativa do art. 162, I.",
+          "dispositivo": "CTB, art. 309"
+        },
+        {
+          "id": "a15-q65",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O condutor que dirige em via pública sem habilitação, sem gerar perigo de dano, comete o crime do art. 309.",
+          "gabarito": "E",
+          "comentario": "O art. 309 exige que a condução gere perigo de dano; sem isso, há apenas a infração administrativa do art. 162.",
+          "dispositivo": "CTB, art. 309"
+        },
+        {
+          "id": "a15-q66",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Permitir, confiar ou entregar a direção de veículo automotor a pessoa não habilitada, com habilitação cassada ou com o direito de dirigir suspenso é crime punido com detenção, de seis meses a um ano, ou multa.",
+          "gabarito": "C",
+          "comentario": "Certo. Permitir, confiar ou entregar a direção de veículo automotor a pessoa não habilitada, com habilitação cassada ou com o direito de dirigir suspenso, ou a quem, por saúde ou embriaguez, não esteja em condições de conduzi-lo com segurança, é crime punido com detenção, de seis meses a um ano, ou multa (art. 310). Não há exigência de perigo de dano, ao contrário do art. 309.",
+          "dispositivo": "CTB, art. 310"
+        },
+        {
+          "id": "a15-q67",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Pratica o crime do art. 310 quem entrega a direção do veículo a pessoa que, por embriaguez, não esteja em condições de conduzi-lo com segurança.",
+          "gabarito": "C",
+          "comentario": "Certo. Pratica o crime do art. 310 quem entrega a direção do veículo a pessoa que, por embriaguez, não esteja em condições de conduzi-lo com segurança (parte final do art. 310). O art. 310 cobre quatro situações: pessoa não habilitada, com habilitação cassada, com direito de dirigir suspenso e pessoa sem condições por estado de saúde física ou mental ou por embriaguez.",
+          "dispositivo": "CTB, art. 310"
+        },
+        {
+          "id": "a15-q68",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O crime de entregar a direção a pessoa não habilitada só se configura se o condutor sem habilitação causar perigo de dano.",
+          "gabarito": "E",
+          "comentario": "Errado. O crime do art. 310 (entregar a direção a pessoa não habilitada) não exige perigo de dano. A exigência de perigo de dano está no art. 309 (dirigir sem habilitação ou com o direito de dirigir cassado) e no art. 311 (velocidade incompatível com a segurança). O item atribuiu ao art. 310 uma exigência que é de outros crimes.",
+          "dispositivo": "CTB, art. 310"
+        },
+        {
+          "id": "a15-q69",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Trafegar em velocidade incompatível com a segurança nas proximidades de escolas, hospitais, estações de embarque e desembarque de passageiros, logradouros estreitos, ou onde haja grande movimentação ou concentração de pessoas, gerando perigo de dano, é crime.",
+          "gabarito": "C",
+          "comentario": "Certo. Trafegar em velocidade incompatível com a segurança nas proximidades de escolas, hospitais, estações de embarque e desembarque de passageiros, logradouros estreitos, ou onde haja grande movimentação ou concentração de pessoas, gerando perigo de dano, é crime punido com detenção, de seis meses a um ano, ou multa (art. 311). O crime exige gerar perigo de dano. Sem esse perigo, a conduta é só a infração administrativa do art. 220, XIV.",
+          "dispositivo": "CTB, art. 311"
+        },
+        {
+          "id": "a15-q70",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O crime do art. 311 pune qualquer excesso de velocidade em rodovia federal, independentemente do local e de gerar perigo de dano.",
+          "gabarito": "E",
+          "comentario": "O art. 311 exige velocidade incompatível com a segurança nos locais descritos e que gere perigo de dano.",
+          "dispositivo": "CTB, art. 311"
+        },
+        {
+          "id": "a15-q71",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "São crimes de trânsito que exigem, em sua redação, que a conduta gere perigo de dano: dirigir sem habilitação (art. 309) e trafegar em velocidade incompatível com a segurança nos locais descritos (art. 311).",
+          "gabarito": "C",
+          "comentario": "Os arts. 309 e 311 trazem a expressão “gerando perigo de dano”.",
+          "dispositivo": "CTB, arts. 309 e 311"
+        },
+        {
+          "id": "a15-p21",
+          "tipo": "me",
+          "fonte": {
+            "origem": "prova",
+            "texto": "PM-GO 2022 · AOCP",
+            "conferido": true
+          },
+          "enunciado": "Referente ao Código de Trânsito Brasileiro (Lei Federal nº 9.503/1997), assinale a alternativa correta.",
+          "opcoes": [
+            "Constitui crime a conduta de permitir, confiar ou entregar a direção de veículo automotor a pessoa que não seja habilitada, independentemente da ocorrência de lesão ou de perigo de dano concreto na condução do veículo.",
+            "É inconstitucional o tipo penal que prevê o crime de fuga do local do acidente (art. 305 do CTB), pois viola o princípio da não incriminação.",
+            "A penalidade de suspensão ou de proibição de se obter a permissão ou a habilitação, para dirigir veículo automotor, tem a duração de seis meses a dois anos.",
+            "Aos crimes cometidos na direção de veículos automotores previstos no CTB, independentemente da pena cominada, não se aplicam as disposições da Lei nº 9.099/1995.",
+            "É incompatível com a Constituição Federal a imposição da pena de suspensão de habilitação para dirigir veículo automotor ao motorista profissional condenado por homicídio culposo no trânsito, pois infringe o direito constitucional ao trabalho."
+          ],
+          "gabarito": "A",
+          "comentario": "Passo a passo: a A está certa e reproduz a Súmula 575 do STJ sobre o art. 310: é crime permitir, confiar ou entregar a direção a pessoa não habilitada (ou em qualquer das situações do artigo) independentemente de lesão ou de perigo concreto. A B erra: o STF considera constitucional o art. 305 (fuga do local). A C erra: a suspensão ou proibição de obter a habilitação dura de dois meses a cinco anos (art. 293). A D erra: o art. 291 manda aplicar a Lei 9.099/1995 \"no que couber\", com regras próprias para a lesão corporal culposa. A E erra: a suspensão da habilitação é pena prevista no art. 302 e alcança também o motorista profissional. Pegadinha da banca: números trocados no art. 293 e \"inconstitucionalidades\" que o STF já afastou.",
+          "dispositivo": "CTB, arts. 310 e 293; Súmula 575 do STJ"
+        },
+        {
+          "id": "a15-p31",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "prova",
+            "texto": "PC/CE 2015 · Vunesp",
+            "conferido": true
+          },
+          "enunciado": "O crime do art. 311 exige perigo de dano para a conduta de trafegar em velocidade incompatível com a segurança nas proximidades de escolas.",
+          "gabarito": "C",
+          "comentario": "Passo a passo: o art. 311 pune quem trafega em velocidade incompatível com a segurança nas proximidades de escolas, hospitais, estações de embarque e desembarque de passageiros, logradouros estreitos ou onde haja grande movimentação ou concentração de pessoas, GERANDO PERIGO DE DANO. Sem perigo de dano, a conduta é só infração administrativa (art. 220). CERTO.",
+          "dispositivo": "CTB, art. 311"
+        }
+      ]
+    },
+    {
+      "id": "a15-b8",
+      "titulo": "Fraude processual e penas restritivas de direitos (arts. 312 e 312-A)",
+      "incidencia": "baixa",
+      "lei": {
+        "artigo": "CTB, arts. 312 e 312-A",
+        "texto": "Art. 312. Inovar artificiosamente, em caso de sinistro automobilístico com vítima, na pendência do respectivo procedimento policial preparatório, inquérito policial ou processo penal, o estado de lugar, de coisa ou de pessoa, a fim de induzir a erro o agente policial, o perito ou o juiz:\n\nPenas - detenção, de seis meses a um ano, ou multa.\n\nParágrafo único. Aplica-se o disposto neste artigo, ainda que não iniciados, quando da inovação, o procedimento preparatório, o inquérito ou o processo aos quais se refere.\n\nArt. 312-A. Para os crimes relacionados nos arts. 302 a 312 deste Código, nas situações em que o juiz aplicar a substituição de pena privativa de liberdade por pena restritiva de direitos, esta deverá ser de prestação de serviço à comunidade ou a entidades públicas, em uma das seguintes atividades:\n\nI - trabalho, aos fins de semana, em equipes de resgate dos corpos de bombeiros e em outras unidades móveis especializadas no atendimento a vítimas de trânsito;\n\nII - trabalho em unidades de pronto-socorro de hospitais da rede pública que recebem vítimas de sinistro de trânsito e politraumatizados;\n\nIII - trabalho em clínicas ou instituições especializadas na recuperação de sinistrados de trânsito;\n\nIV - outras atividades relacionadas a resgate, atendimento e recuperação de vítimas de sinistros de trânsito."
+      },
+      "explicacao": "Dois artigos **para fechar o capítulo**. **Fraude processual (art. 312):** **“inovar artificiosamente”, em caso de sinistro COM VÍTIMA, o estado de lugar, de coisa ou de pessoa, na pendência do procedimento policial preparatório, inquérito policial ou processo penal, “a fim de induzir a erro o agente policial, o perito ou o juiz”**. **Exemplos:** **mudar o carro de lugar, limpar vestígios de sangue, trocar o motorista**. **Pena: detenção de 6 meses a 1 ano, ou multa**. **Parágrafo único:** **o crime existe mesmo que, no momento da inovação, ainda não tenha sido iniciado o procedimento, o inquérito ou o processo** (**“antes mesmo de a polícia chegar”**). **Atenção para a vítima:** **em sinistro sem vítima, o art. 312 não se aplica**. **Penas restritivas (art. 312-A):** **para os crimes dos arts. 302 a 312, quando o juiz substitui a pena privativa de liberdade por restritiva de direitos, ela deve ser PRESTAÇÃO DE SERVIÇO À COMUNIDADE OU A ENTIDADES PÚBLICAS, em uma destas atividades:** **(I) trabalho, aos fins de semana, em equipes de resgate dos bombeiros e outras unidades móveis de atendimento a vítimas de trânsito; (II) trabalho em pronto-socorro de hospitais públicos que recebem vítimas de sinistro e politraumatizados; (III) trabalho em clínicas ou instituições especializadas na recuperação de sinistrados de trânsito; (IV) outras atividades relacionadas a resgate, atendimento e recuperação de vítimas**. **Lógica:** **a pena é “pedagógica”: o infrator trabalha onde vê as consequências do trânsito**. **A Lei 14.599/2023 alterou o inciso III.** **Conexão:** **o art. 312-B (bloco 3 desta aula) afasta o art. 44, I, do CP nos crimes dos arts. 302, § 3º, e 303, § 2º**.",
+      "resumo": [
+        "Fraude processual: inovar artificiosamente o estado de lugar, coisa ou pessoa em sinistro com vítima, para induzir a erro polícia, perito ou juiz; detenção de 6 meses a 1 ano, ou multa.",
+        "O crime existe ainda que o procedimento, inquérito ou processo não tenha sido iniciado.",
+        "Restritiva de direitos nos crimes dos arts. 302 a 312: prestação de serviço à comunidade ou a entidades públicas em atividades de resgate e atendimento de vítimas de trânsito.",
+        "Atividades: resgate (bombeiros), pronto-socorro, clínicas de recuperação, outras atividades de resgate e recuperação."
+      ],
+      "macete": "FRAUDE (312): mexeu na cena para enganar polícia, perito ou juiz, em sinistro COM VÍTIMA. 312-A: serviço à comunidade ONDE O TRÂNSITO MACHUCA (bombeiro, pronto-socorro, clínica de sinistrados).",
+      "pegadinhas": [
+        "Dizer que a fraude processual do CTB vale também para sinistro sem vítima (exige sinistro com vítima).",
+        "Dizer que só há o crime depois de instaurado o inquérito (o parágrafo único alcança antes mesmo do início).",
+        "Dizer que a pena restritiva dos arts. 302 a 312 pode ser qualquer espécie do Código Penal (deve ser prestação de serviço nas atividades do art. 312-A).",
+        "Dizer que o art. 312-A se aplica só ao homicídio e à lesão culposos (alcança os arts. 302 a 312).",
+        "Dizer que a pena do art. 312 é de reclusão (é detenção de 6 meses a 1 ano, ou multa)."
+      ],
+      "questoes": [
+        {
+          "id": "a15-q72",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Inovar artificiosamente, em caso de sinistro automobilístico com vítima, na pendência do procedimento policial preparatório, inquérito policial ou processo penal, o estado de lugar, de coisa ou de pessoa, a fim de induzir a erro o agente policial, o perito ou o juiz, é crime punido com detenção, de seis meses a um ano, ou multa.",
+          "gabarito": "C",
+          "comentario": "Certo. Inovar artificiosamente, em caso de sinistro automobilístico com vítima, na pendência do procedimento policial preparatório, inquérito policial ou processo penal, o estado de lugar, de coisa ou de pessoa, a fim de induzir a erro o agente policial, o perito ou o juiz, é crime (fraude processual) punido com detenção, de seis meses a um ano, ou multa (art. 312, caput). O tipo exige sinistro com vítima e a finalidade de induzir a erro o agente policial, o perito ou o juiz.",
+          "dispositivo": "CTB, art. 312"
+        },
+        {
+          "id": "a15-q73",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O crime do art. 312 aplica-se ainda que, quando da inovação, o procedimento preparatório, o inquérito ou o processo ainda não tenham sido iniciados.",
+          "gabarito": "C",
+          "comentario": "Certo. O art. 312 se aplica ainda que, quando da inovação, o procedimento preparatório, o inquérito ou o processo ainda não tenham sido iniciados (art. 312, parágrafo único). A fraude vale mesmo antes de existir procedimento.",
+          "dispositivo": "CTB, art. 312, parágrafo único"
+        },
+        {
+          "id": "a15-q74",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O crime de inovação artificiosa do art. 312 do CTB aplica-se a qualquer sinistro de trânsito, tenha ou não havido vítima.",
+          "gabarito": "E",
+          "comentario": "Errado. O crime do art. 312 exige sinistro automobilístico com vítima. O item ampliou a regra para qualquer sinistro, tenha ou não havido vítima.",
+          "dispositivo": "CTB, art. 312"
+        },
+        {
+          "id": "a15-q75",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Para os crimes dos arts. 302 a 312, quando o juiz aplicar a substituição da pena privativa de liberdade por pena restritiva de direitos, esta deverá ser de prestação de serviço à comunidade ou a entidades públicas, em atividades como o trabalho em equipes de resgate dos corpos de bombeiros ou em unidades de pronto-socorro de hospitais públicos.",
+          "gabarito": "C",
+          "comentario": "Certo. Para os crimes dos arts. 302 a 312, quando o juiz aplica a substituição da pena privativa de liberdade por pena restritiva de direitos, esta deve ser de prestação de serviço à comunidade ou a entidades públicas, em atividades como o trabalho aos fins de semana em equipes de resgate dos corpos de bombeiros ou em unidades móveis especializadas no atendimento a vítimas de trânsito (I) e o trabalho em unidades de pronto-socorro de hospitais públicos que recebem vítimas de sinistro de trânsito e politraumatizados (II) (art. 312-A).",
+          "dispositivo": "CTB, art. 312-A"
+        },
+        {
+          "id": "a15-q76",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Nos crimes dos arts. 302 a 312 do CTB, o juiz que substitui a pena privativa de liberdade pode escolher livremente qualquer espécie de pena restritiva de direitos prevista no Código Penal.",
+          "gabarito": "E",
+          "comentario": "O art. 312-A impõe a prestação de serviço à comunidade ou a entidades públicas, nas atividades que enumera.",
+          "dispositivo": "CTB, art. 312-A"
+        },
+        {
+          "id": "a15-q77",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Entre as atividades da prestação de serviço previstas no art. 312-A está o trabalho em clínicas ou instituições especializadas na recuperação de sinistrados de trânsito.",
+          "gabarito": "C",
+          "comentario": "Certo. Entre as atividades de prestação de serviço previstas no art. 312-A está o trabalho em clínicas ou instituições especializadas na recuperação de sinistrados de trânsito (inciso III). As atividades têm um tema comum: resgate, atendimento e recuperação de vítimas de sinistros de trânsito (inciso IV).",
+          "dispositivo": "CTB, art. 312-A, III"
+        },
+        {
+          "id": "a15-p18",
+          "tipo": "me",
+          "fonte": {
+            "origem": "prova",
+            "texto": "PC-GO 2022 · AOCP",
+            "conferido": true
+          },
+          "enunciado": "Sobre os crimes previstos no Código de Trânsito, assinale a alternativa INCORRETA.",
+          "opcoes": [
+            "No homicídio culposo cometido na direção de veículo automotor, a pena é aumentada de 1/3 (um terço) à metade, se o agente praticá-lo em faixa de pedestres ou na calçada.",
+            "Nas situações em que o juiz aplicar a substituição de pena privativa de liberdade por pena restritiva de direitos, esta deverá ser de prestação de serviço à comunidade ou a entidades públicas, sendo vedado o trabalho em unidades de pronto-socorro de hospitais da rede pública que recebem vítimas de acidente de trânsito e politraumatizados.",
+            "Constitui crime deixar o condutor do veículo, na ocasião do acidente, de prestar imediato socorro à vítima, ou, não podendo fazê-lo diretamente, por justa causa, deixar de solicitar auxílio da autoridade pública, ainda que a sua omissão seja suprida por terceiros ou que se trate de vítima com morte instantânea ou com ferimentos leves.",
+            "A verificação da capacidade psicomotora alterada em razão da influência de álcool ou de outra substância psicoativa que determine dependência poderá ser obtida mediante teste de alcoolemia ou toxicológico, exame clínico, perícia, vídeo, prova testemunhal ou outros meios de prova em direito admitidos, observado o direito à contraprova.",
+            "Constitui crime dirigir veículo automotor, em via pública, sem a devida habilitação para dirigir, gerando perigo de dano."
+          ],
+          "gabarito": "B",
+          "comentario": "Passo a passo: o enunciado pede a INCORRETA. A B é a incorreta porque o art. 312-A, II, inclui expressamente o trabalho em unidades de pronto-socorro de hospitais da rede pública que recebem vítimas de trânsito entre as atividades de prestação de serviço à comunidade; a frase diz que isso é \"vedado\". As demais estão certas: A (art. 302, § 1º, II: aumento de 1/3 à metade se o homicídio ocorrer em faixa de pedestres ou na calçada), C (art. 304, parágrafo único: pune ainda que o socorro seja suprido por terceiros ou a vítima tenha morte instantânea ou ferimentos leves), D (art. 306, § 2º: meios de prova admitidos) e E (art. 309). Pegadinha da banca: transformar uma possibilidade da lei em proibição.",
+          "dispositivo": "CTB, arts. 302, § 1º, II; 304; 306, § 2º; 309; 312-A"
+        },
+        {
+          "id": "a15-p19",
+          "tipo": "me",
+          "fonte": {
+            "origem": "prova",
+            "texto": "PC-GO 2022 · AOCP",
+            "conferido": true
+          },
+          "enunciado": "É considerado crime de trânsito previsto no Código de Trânsito Brasileiro:",
+          "opcoes": [
+            "dirigir o veículo usando calçado que não se firme nos pés ou que comprometa a utilização dos pedais.",
+            "inovar artificiosamente, em caso de acidente automobilístico com vítima, na pendência do respectivo procedimento policial preparatório, inquérito policial ou processo penal, o estado de lugar, de coisa ou de pessoa, a fim de induzir a erro o agente policial, o perito ou o juiz.",
+            "utilizar as luzes do veículo, o pisca-alerta, exceto em imobilizações ou situações de emergência.",
+            "deixar de manter acesas, à noite, as luzes de posição, quando o veículo estiver parado, para fins de embarque ou desembarque de passageiros e carga ou descarga de mercadorias.",
+            "transportar, em veículo destinado ao transporte de passageiros, carga excedente em desacordo com o estabelecido em regulamento."
+          ],
+          "gabarito": "B",
+          "comentario": "Passo a passo: a pergunta quer o CRIME. O art. 312 pune quem inova artificiosamente o estado de lugar, de coisa ou de pessoa, em sinistro com vítima, para induzir a erro o policial, o perito ou o juiz. As outras alternativas são INFRAÇÕES administrativas: A (art. 252, IV, média), C (art. 251, I, média), D (art. 249, média) e E (art. 248, grave). Macete: crime tem pena de detenção ou multa e fala em processo, perito e juiz; infração fala em penalidade de multa e medida administrativa.",
+          "dispositivo": "CTB, art. 312"
+        }
+      ]
+    }
+  ]
+}

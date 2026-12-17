@@ -1,0 +1,22 @@
+{
+  "titulo": "Prova X · Aula 56 · CTB: disposições finais e transitórias (arts. 313 a 341)",
+  "modelo": "eleven_v4",
+  "vozes": {
+    "ana": "4NRXT5DGqWzIcL6iVqtF",
+    "pedro": "3ULAAai0IVN00DTWA6vF"
+  },
+  "falas": [
+    { "voz": "ana", "texto": "Bem-vindo ao Prova X. Hoje é a Aula 56, a última do curso: as disposições finais e transitórias do Código de Trânsito que faltavam, dos artigos 313 a 341." },
+    { "voz": "pedro", "texto": "Primeiro, o dinheiro das multas. O Contran pode corrigir as multas pelo IPCA do exercício anterior, e não sem limite, divulgando os novos valores com no mínimo noventa dias de antecedência." },
+    { "voz": "ana", "texto": "A receita das multas só vai para sinalização, engenharia de tráfego e de campo, policiamento, fiscalização, renovação de frota, educação de trânsito e habilitação de baixa renda. Não paga despesas gerais do órgão. Cinco por cento das multas vão por mês para o fundo nacional de segurança e educação de trânsito, e a destinação da receita é publicada anualmente na internet." },
+    { "voz": "pedro", "texto": "A recomposição de perdas das concessionárias por falta de pagamento de pedágio não pode passar do total arrecadado com as multas do artigo 209-A. Candidato de baixa renda é o inscrito no CadÚnico, e não basta declaração. O custeio inclui as taxas e despesas da formação e da habilitação." },
+    { "voz": "ana", "texto": "Os órgãos do SNT podem se integrar para ampliar a fiscalização, inclusive compartilhando a receita das multas. As repartições guardam por no mínimo cinco anos os documentos de habilitação, registro, licenciamento e os autos de infração. Eles podem ser digitais, com certificação ICP-Brasil, e a guarda física paralela é dispensada quando atendidos os requisitos." },
+    { "voz": "pedro", "texto": "Os órgãos do SNT facilitam o trabalho dos membros do Contran, do Cetran e do Contrandife. Os Cetran têm apoio técnico e financeiro dos Estados e Municípios que os compõem, e não só da União. E as competências do artigo 21, inciso quinze, e do artigo 24, inciso vinte e dois, passaram aos órgãos ali descritos em primeiro de janeiro de dois mil e vinte e quatro." },
+    { "voz": "ana", "texto": "Agora as normas de transição. O Poder Executivo nomearia os membros do Contran em sessenta dias. E o Contran teria duzentos e quarenta dias para expedir as resoluções necessárias e revisar as anteriores, com prioridade para sinistros e pedestres. Sessenta dias era a nomeação; duzentos e quarenta, as resoluções." },
+    { "voz": "pedro", "texto": "As resoluções anteriores ao Código continuam em vigor no que não conflitem com ele. Não foram todas revogadas. O Ministério da Educação definiria em duzentos e quarenta dias o currículo de segurança e educação de trânsito." },
+    { "voz": "ana", "texto": "O prazo de notificação do artigo 281, parágrafo único, inciso dois, só valeria duzentos e quarenta dias depois da publicação. Veículos escolares e de aprendizagem tiveram até um ano para se adaptar." },
+    { "voz": "pedro", "texto": "Houve prazos para a metodologia de pesagem, de cento e oitenta dias, com penalidade provisória de vinte UFIR por duzentos quilos ou fração. Para as ondulações transversais, um ano: homologadas ou retiradas. E para a aprovação dos sinais do Anexo dois, trezentos e sessenta dias." },
+    { "voz": "ana", "texto": "Até a instalação dos colegiados de recursos, o julgamento ficou com os órgãos então existentes. O Código entrou em vigor cento e vinte dias após a publicação, e não na data da publicação. E revogou dez leis e alguns decretos-leis listados no artigo 341." },
+    { "voz": "pedro", "texto": "Resumindo: multas corrigidas pelo IPCA, com aviso de noventa dias; cinco por cento ao fundo nacional; documentos guardados por cinco anos; Contran nomeado em sessenta dias; resoluções em duzentos e quarenta; Código em vigor cento e vinte dias após a publicação. Com isso, terminamos o curso. Faça os exercícios, revise os macetes e bons estudos. Rumo à aprovação." }
+  ]
+}

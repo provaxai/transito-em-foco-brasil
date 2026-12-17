@@ -1,0 +1,190 @@
+{
+ "geradoEm": "2026-10-29",
+ "aviso": "Contagem feita sobre as questões reais de Legislação de Trânsito do banco do Prova X. Amostra, não é estatística oficial.",
+ "prf_2019_2021": {
+  "total": 82,
+  "porTopico": [
+   {
+    "topico": "Crimes de Trânsito",
+    "qtd": 15
+   },
+   {
+    "topico": "CTV e CTVP",
+    "qtd": 14
+   },
+   {
+    "topico": "",
+    "qtd": 12
+   },
+   {
+    "topico": "Infrações e Penalidades",
+    "qtd": 10
+   },
+   {
+    "topico": "Pesos, Dimensões e Fixação de Cargas",
+    "qtd": 7
+   },
+   {
+    "topico": "Normas Gerais de Circulação",
+    "qtd": 5
+   },
+   {
+    "topico": "Classificação de Danos",
+    "qtd": 4
+   },
+   {
+    "topico": "Sistema Nacional de Trânsito",
+    "qtd": 3
+   },
+   {
+    "topico": "Classificação das Vias e Velocidades Genéricas",
+    "qtd": 2
+   },
+   {
+    "topico": "Motorista Profissional e Pau-de-Arara",
+    "qtd": 2
+   },
+   {
+    "topico": "Embriaguez ao Volante",
+    "qtd": 2
+   },
+   {
+    "topico": "Habilitação",
+    "qtd": 1
+   },
+   {
+    "topico": "Manual Brasileiro de Fiscalização de Trânsito II e Lei 5.970/73",
+    "qtd": 1
+   },
+   {
+    "topico": "Educação para o Trânsito e Sinalização",
+    "qtd": 1
+   },
+   {
+    "topico": "Sinalização de Trânsito",
+    "qtd": 1
+   },
+   {
+    "topico": "Fiscalização de Velocidade por Radares",
+    "qtd": 1
+   },
+   {
+    "topico": "Uso de Capacete para Motociclistas",
+    "qtd": 1
+   }
+  ]
+ },
+ "cebraspe_geral": {
+  "total": 189,
+  "porTopico": [
+   {
+    "topico": "Normas Gerais de Circulação",
+    "qtd": 27
+   },
+   {
+    "topico": "Sistema Nacional de Trânsito",
+    "qtd": 21
+   },
+   {
+    "topico": "Classificação das Vias e Velocidades Genéricas",
+    "qtd": 21
+   },
+   {
+    "topico": "Infrações e Penalidades",
+    "qtd": 20
+   },
+   {
+    "topico": "Crimes de Trânsito",
+    "qtd": 19
+   },
+   {
+    "topico": "CTV e CTVP",
+    "qtd": 14
+   },
+   {
+    "topico": "",
+    "qtd": 12
+   },
+   {
+    "topico": "Sinalização de Trânsito",
+    "qtd": 10
+   },
+   {
+    "topico": "Pesos, Dimensões e Fixação de Cargas",
+    "qtd": 7
+   },
+   {
+    "topico": "Disposições Preliminares do CTB",
+    "qtd": 6
+   },
+   {
+    "topico": "Classificação de Danos",
+    "qtd": 4
+   },
+   {
+    "topico": "Classificação de Veículos quanto à Tração, Espécie e Categoria",
+    "qtd": 4
+   },
+   {
+    "topico": "Anexo I do CTB",
+    "qtd": 3
+   },
+   {
+    "topico": "Motorista Profissional e Pau-de-Arara",
+    "qtd": 3
+   },
+   {
+    "topico": "Pedestres e Cidadão",
+    "qtd": 3
+   },
+   {
+    "topico": "Registro e Licenciamento de Veículos",
+    "qtd": 2
+   },
+   {
+    "topico": "Equipamentos Obrigatórios",
+    "qtd": 2
+   },
+   {
+    "topico": "Embriaguez ao Volante",
+    "qtd": 2
+   },
+   {
+    "topico": "Iluminação, Sinalização e Videomonitoramento",
+    "qtd": 1
+   },
+   {
+    "topico": "Processo de Suspensão e Cassação da CNH",
+    "qtd": 1
+   },
+   {
+    "topico": "Identificação Interna e Externa do Veículo",
+    "qtd": 1
+   },
+   {
+    "topico": "Categorias de Habilitação e Exame de Direção",
+    "qtd": 1
+   },
+   {
+    "topico": "Habilitação",
+    "qtd": 1
+   },
+   {
+    "topico": "Manual Brasileiro de Fiscalização de Trânsito II e Lei 5.970/73",
+    "qtd": 1
+   },
+   {
+    "topico": "Educação para o Trânsito e Sinalização",
+    "qtd": 1
+   },
+   {
+    "topico": "Fiscalização de Velocidade por Radares",
+    "qtd": 1
+   },
+   {
+    "topico": "Uso de Capacete para Motociclistas",
+    "qtd": 1
+   }
+  ]
+ }
+}

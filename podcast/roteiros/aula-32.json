@@ -1,0 +1,30 @@
+{
+  "titulo": "Prova X · Aula 32 · Identificação de veículos: Resolução 968/2022",
+  "modelo": "eleven_v4",
+  "vozes": {
+    "ana": "4NRXT5DGqWzIcL6iVqtF",
+    "pedro": "3ULAAai0IVN00DTWA6vF"
+  },
+  "falas": [
+    { "voz": "ana", "texto": "Bem-vindo ao Prova X. Hoje é a Aula 32: identificação de veículos, a Resolução 968 de 2022, que substituiu a antiga 24 de 1998. O assunto é o VIN, os números gravados no veículo, e o que fazer quando eles somem ou são adulterados." },
+    { "voz": "pedro", "texto": "A Resolução 968 revogou a 24 de 1998 e outras cinco, e vigora desde primeiro de julho de dois mil e vinte e dois, com requisitos para veículos produzidos ou importados a partir de primeiro de janeiro de dois mil e vinte e cinco. Ficam de fora tratores, protótipos de competição, uso bélico e exportação não sujeita a registro." },
+    { "voz": "ana", "texto": "O VIN tem dezessete caracteres: o WMI, com três, que identifica o fabricante; o VDS, com seis, das características; e o VIS, com oito, de distinção. Três mais seis mais oito dá dezessete. Pegadinha: o VIS tem oito, e não três." },
+    { "voz": "pedro", "texto": "O VIN é gravado no lado direito do chassi ou monobloco, com zero vírgula dois milímetro de profundidade. É proibida a punção manual, exceto para fabricantes de até quinhentos veículos por ano." },
+    { "voz": "ana", "texto": "O décimo caractere do VIN é o ano-modelo. Ele só pode ser o ano anterior, o mesmo ou o seguinte ao de fabricação. Dois anos depois, não pode." },
+    { "voz": "pedro", "texto": "A segunda gravação pode ser em relevo, plaqueta ou ETA. Reboques e semirreboques levam na longarina esquerda. Cabine ou monobloco, em quadrante distinto." },
+    { "voz": "ana", "texto": "A ETA tem no mínimo o VIS e é destrutível. Fica na coluna da porta dianteira direita e no compartimento do motor. É vedada qualquer película sobre a ETA e sobre o VIN, exceto a original do fabricante." },
+    { "voz": "pedro", "texto": "O VIS também vai nos vidros: um no para-brisa, um no vidro traseiro e dois em cada lado, exceto nos quebra-ventos. O ano de fabricação é gravado no chassi ou monobloco, em quatro algarismos, com altura de quatro milímetros nas motos e sete milímetros nos demais." },
+    { "voz": "ana", "texto": "Regravações. A regravação depende de prévia autorização do órgão de trânsito, com comprovação de propriedade e originalidade, e só pode ser feita por empresas credenciadas pelo Estado ou pelo Distrito Federal. Qualquer oficina não pode." },
+    { "voz": "pedro", "texto": "A regravação do VIN segue a NBR 15180 de 2004, com zero vírgula dois milímetro. Na regravação de VIN, câmbio, NIEV, cabine e eixos, grava-se em superfície virgem, em local distinto, com os mesmos caracteres e mais a letra R. O macete: mesmo número mais R." },
+    { "voz": "ana", "texto": "Gravação adulterada ou deteriorada é anulada com dois A: um no início e outro no fim. E o erro de fábrica no VIN? O fabricante corrige, anula com A e remarca com o VIN correto mais RF. RF indica regravação de fábrica, e não regravação pelo órgão de trânsito." },
+    { "voz": "pedro", "texto": "Câmbio, eixos, cabine e carroceria podem ser trocados, com comunicação ao órgão de registro. A nota fiscal é entregue em até trinta dias, e o Renavam é atualizado em até trinta dias. A troca de cabine não dispensa a comunicação." },
+    { "voz": "ana", "texto": "A reposição de ETA e plaquetas depende de autorização do órgão de registro após vistoria, com validade de sessenta dias. O pedido é feito por concessionária, com laudo fotográfico, e o proprietário regulariza em até trinta dias. Não são seis meses." },
+    { "voz": "pedro", "texto": "Agora a regularização do motor. Motor substituído: apresentar o veículo ao órgão de trânsito em até sessenta dias da nota fiscal, ou da declaração do frotista, com nota fiscal discriminando marca, cilindros, combustível, cilindrada, potência e número. Não são trinta dias." },
+    { "voz": "ana", "texto": "Motor sem numeração de origem: nova gravação com numeração do órgão de trânsito, após nota fiscal ou comprovação de procedência. Motores usados não podem ter a numeração original alterada ou removida." },
+    { "voz": "pedro", "texto": "Vão imediatamente à autoridade policial os veículos com numeração de motor fora do padrão sem autorização, com numeração removida, ou vinculada a veículo furtado ou roubado, salvo exceções. O próprio órgão de trânsito não regulariza sozinho." },
+    { "voz": "ana", "texto": "A regularização desses casos exige documento da autoridade policial, o DA barra UF, determinação judicial, o DJ barra UF, ou devolução formal após furto ou roubo. DA é decisão administrativa, e DJ é decisão judicial." },
+    { "voz": "pedro", "texto": "A nova gravação do motor é em bloco virgem, com nove dígitos: a sigla da UF mais um sequencial de sete dígitos, feita por empresa autorizada. RM indica remanufaturado de fábrica." },
+    { "voz": "ana", "texto": "Duplicidade de chassi em mais de uma UF: comunicação fundamentada, com laudo de coleta óptica, ficha de montagem e documentos. Em até sessenta dias, acrescenta-se DB ao VIN nos sistemas estadual e Renavam, com restrição administrativa. DB é dublê, e não remanufaturado." },
+    { "voz": "pedro", "texto": "Gravar a placa nos vidros é opcional, e a falta não é infração. As infrações: artigo duzentos e trinta, inciso um, é o sinal identificador suprimido ou adulterado intencionalmente. Artigo duzentos e trinta e sete é suprimido ou danificado sem intenção, ou deixar de informar a troca de agregado. Resumindo: VIN, dezessete caracteres; lado direito; ano-modelo, décimo caractere; regravação, mais R; duplicidade, DB. Faça os exercícios. Bons estudos." }
+  ]
+}

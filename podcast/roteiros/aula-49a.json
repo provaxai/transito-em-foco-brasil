@@ -1,0 +1,22 @@
+{
+  "titulo": "Prova X · Aula 49, parte 1 · Aplicação de multas (Res. 918/2022): AIT, notificação da autuação e defesa",
+  "modelo": "eleven_v4",
+  "vozes": {
+    "ana": "4NRXT5DGqWzIcL6iVqtF",
+    "pedro": "3ULAAai0IVN00DTWA6vF"
+  },
+  "falas": [
+    { "voz": "ana", "texto": "Bem-vindo ao Prova X. Hoje é a Aula 49, parte um: Resolução Contran 918 de 2022, aplicação de multas, arrecadação e repasse. Nesta parte, as definições, o auto de infração, a notificação da autuação e a defesa." },
+    { "voz": "pedro", "texto": "A resolução consolida os procedimentos de aplicação das multas, arrecadação e repasse, revoga a Resolução 619 de 2016, e vigora desde primeiro de abril de dois mil e vinte e dois. A 619 não continua em vigor." },
+    { "voz": "ana", "texto": "O AIT, auto de infração de trânsito, dá início ao processo. A NA, notificação da autuação, dá ciência da infração ao proprietário. A NP, notificação da penalidade, dá ciência da penalidade e do valor da multa." },
+    { "voz": "pedro", "texto": "O órgão autuador autua, julga a defesa e aplica a multa. O órgão arrecadador cobra, recebe e repassa cinco por cento ao Funset, e não dez." },
+    { "voz": "ana", "texto": "O AIT pode ser lavrado por anotação em documento próprio, por talão eletrônico, ou por sistema eletrônico, quando há equipamento com registrador de imagem. A assinatura é dispensada nos AIT impressos das formas dois e três, e no registro eletrônico. O registro por imagem é referendado por autoridade ou agente identificado no AIT." },
+    { "voz": "pedro", "texto": "O AIT assinado pelo condutor vale como NA, mas só se ele for o proprietário ou o principal condutor previamente identificado, e constar a data final da defesa. O AIT leva os dados mínimos do artigo duzentos e oitenta do Código, e sempre que possível identifica-se o condutor na lavratura." },
+    { "voz": "ana", "texto": "A NA ao proprietário é expedida em até trinta dias do cometimento da infração. Sem isso, o AIT é arquivado. Não são cento e oitenta dias: esse é o prazo da notificação da penalidade." },
+    { "voz": "pedro", "texto": "O prazo de defesa na NA não é inferior a trinta dias, contados da expedição ou da publicação por edital. Para NA expedidas antes de doze de abril de dois mil e vinte e um, eram quinze dias." },
+    { "voz": "ana", "texto": "O proprietário ou principal condutor indica o real condutor por formulário que acompanha a NA, com dados do condutor, assinaturas originais e sem rasuras. Sem assinatura do condutor: se for órgão público, ofício e prova da condução; se for outra pessoa jurídica, cláusula de responsabilidade e prova da posse." },
+    { "voz": "pedro", "texto": "Nas condutas do artigo cento e sessenta e dois do Código, o AIT vai ao proprietário pelo artigo cento e sessenta e três, exceto se ele for o condutor, e ao condutor indicado pelo artigo cento e sessenta e dois." },
+    { "voz": "ana", "texto": "O proprietário responde se não houver identificação no prazo, se a identificação for irregular, ou se não houver registro de comunicação de venda. Não é só quando o condutor não é identificado." },
+    { "voz": "pedro", "texto": "O possuidor registrado, por penhor, arrendamento, comodato ou aluguel, equipara-se ao proprietário, e as notificações vão a ele só se o contrato tiver cento e oitenta dias ou mais. A defesa é apreciada inclusive quanto ao mérito. Indeferida, a notificação da penalidade sai em até cento e oitenta dias, ou trezentos e sessenta com defesa prévia em tempo. Resumindo: NA em trinta dias; defesa, trinta dias; NP, cento e oitenta, ou trezentos e sessenta com defesa prévia. No próximo episódio, advertência, recursos e valor da multa. Bons estudos." }
+  ]
+}

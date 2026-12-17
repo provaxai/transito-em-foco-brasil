@@ -1,0 +1,29 @@
+{
+  "titulo": "Prova X · Aula 45, parte 1 · Resolução 1.020/2025 (parte 2): cursos especializados, programa nas escolas, prontuário e competências",
+  "modelo": "eleven_v4",
+  "vozes": {
+    "ana": "4NRXT5DGqWzIcL6iVqtF",
+    "pedro": "3ULAAai0IVN00DTWA6vF"
+  },
+  "falas": [
+    { "voz": "ana", "texto": "Bem-vindo ao Prova X. Hoje é a Aula 45, parte um: a segunda parte da Resolução 1.020 de 2025. Nesta parte, os cursos especializados, o programa de educação para o trânsito nas escolas, o prontuário do condutor e as competências da União e dos Estados." },
+    { "voz": "pedro", "texto": "Os cursos especializados, do artigo sessenta e sete, são para o condutor já habilitado conduzir sete tipos de veículo: transporte coletivo, escolares, produto perigoso, emergência, inclusive ambulância, carga indivisível, mototáxi e motofrete." },
+    { "voz": "ana", "texto": "As etapas, pelo artigo sessenta e oito: exames de aptidão física e mental, cursos teóricos e exames teóricos. Não há exame de direção. O exame médico pode ser reaproveitado, se o candidato for apto sem restrições e estiver dentro da validade." },
+    { "voz": "pedro", "texto": "Os cursos são dados em autoescolas, entidades de EaD, Senat, Escolas Públicas de Trânsito e órgãos do SNT. O conteúdo e a carga horária são definidos pelo órgão máximo executivo da União. Concluído o curso, há o registro no Renach, e depois o exame teórico no órgão estadual ou do Distrito Federal." },
+    { "voz": "ana", "texto": "A aprovação habilita automaticamente, sem nova CNH. Para a fiscalização, o Renach prevalece sobre o campo observações da CNH." },
+    { "voz": "pedro", "texto": "No caso da ambulância, a validade é de cinco anos, e não dez. A atualização, com certificado e registro no Renach, basta, sem novos exames, pelo artigo 145-A do Código." },
+    { "voz": "ana", "texto": "Militares, policiais e bombeiros podem fazer toda a formação na própria corporação, com autorização prévia do órgão máximo executivo da União. A corporação arquiva os documentos por no mínimo cinco anos, coleta a biometria e arca com os custos. O documento digital sai pela União, e o físico pelo Estado ou Distrito Federal." },
+    { "voz": "pedro", "texto": "Agora o Programa Nacional de Educação para o Trânsito nas Escolas. Ele educa crianças, adolescentes, jovens e adultos, integrando o SNT e os sistemas de ensino, com diretrizes do MEC e do órgão máximo executivo da União." },
+    { "voz": "ana", "texto": "Instituições de ensino, públicas ou privadas, aderem por requerimento ao órgão máximo executivo da União, e não ao Cetran. A União define os critérios e se articula com os órgãos estaduais, o Cetran e o Contrandife." },
+    { "voz": "pedro", "texto": "O aluno do ensino médio, em escola integrada ao Programa, pode iniciar a CNH ou a ACC como atividade extracurricular, reconhecida como o curso teórico. Ela não substitui o exame de direção. Os docentes podem dar as aulas teóricas, mas com capacitação técnica específica." },
+    { "voz": "ana", "texto": "Concluído o curso teórico com registro no Renach, o candidato abre o formulário Renach e faz a biometria. Em todas as etapas, há acessibilidade para pessoas com deficiência." },
+    { "voz": "pedro", "texto": "O candidato com deficiência auditiva tem direito a intérprete de Libras e acompanhamento em aulas, sem custos adicionais. A obrigação é do órgão e não pode ser delegada às instituições de ensino. O material audiovisual dos cursos teóricos deve ter legenda oculta e tradução simultânea em Libras." },
+    { "voz": "ana", "texto": "O prontuário do condutor é o repositório sistêmico oficial, centralizado e eletrônico, com integridade, confidencialidade e segurança. Os registros são unificados e padronizados pela União, e não por cada Estado, nem por autoescola." },
+    { "voz": "pedro", "texto": "À União cabem os padrões, a interoperabilidade do Renach, a fiscalização dos órgãos estaduais, a orientação e capacitação, e o acesso digital do condutor. Aos Estados e ao Distrito Federal cabem a atualização tempestiva e a integridade das informações." },
+    { "voz": "ana", "texto": "As informações do prontuário têm fé pública, produzem todos os efeitos legais e são documento idôneo para fins administrativos, judiciais e de fiscalização de trânsito." },
+    { "voz": "pedro", "texto": "A União organiza o Renach, os prontuários e o Banco Nacional de Questões, expede em versão digital a Licença de Aprendizagem, a PID e os documentos de habilitação, e homologa as entidades de EaD e as fornecedoras de soluções tecnológicas. Também fixa o conteúdo e a carga horária dos cursos e as diretrizes do Manual Brasileiro de Exames de Direção Veicular, e fiscaliza as instituições que autoriza." },
+    { "voz": "ana", "texto": "Os Estados e o Distrito Federal credenciam autoescolas, médicos e psicólogos, autorizam instrutores e soluções de monitoramento já homologadas pela União, designam examinadores e realizam os exames." },
+    { "voz": "pedro", "texto": "As taxas seguem razoabilidade e proporcionalidade, sem custos alheios ao serviço e sem finalidade arrecadatória, com valores divulgados nos sítios e informados à União. Os exames seguem a ordem cronológica de agendamento, e é vedado criar critérios adicionais aos da resolução." },
+    { "voz": "ana", "texto": "Resumindo a parte um: especializado, três etapas, sem prática; ambulância, cinco anos; Renach prevalece; União homologa e organiza; Estados credenciam e realizam. No próximo episódio, instrutores, autoescolas e penalidades. Bons estudos." }
+  ]
+}

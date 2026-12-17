@@ -1,0 +1,28 @@
+{
+  "titulo": "Prova X · Aula 44, parte 2 · Cruzamentos rodoferroviários: sinalização horizontal, semáforo, tipos de equipamento e VLT",
+  "modelo": "eleven_v4",
+  "vozes": {
+    "ana": "4NRXT5DGqWzIcL6iVqtF",
+    "pedro": "3ULAAai0IVN00DTWA6vF"
+  },
+  "falas": [
+    { "voz": "ana", "texto": "Bem-vindo de volta ao Prova X. Este é o segundo episódio da Aula 44: sinalização horizontal da passagem de nível, semáforo e campainha, os tipos de equipamento de proteção e os cruzamentos com VLT." },
+    { "voz": "pedro", "texto": "A MCF, marca de cruzamento rodoferroviário, é obrigatória em todas as passagens de nível, e não facultativa. Tem duas partes: a linha de retenção e o retângulo de advertência, com quinze metros entre as linhas transversais." },
+    { "voz": "ana", "texto": "O SIF, a Cruz de Santo André no pavimento, fica dentro do retângulo de advertência, em todas as passagens, junto com o A-41 e o A-39, sem cancela, ou o A-40, com cancela. A MAC indica onde não parar, e é aplicada a critério do projetista, e não em toda passagem." },
+    { "voz": "pedro", "texto": "A linha dupla contínua é usada na aproximação de toda passagem com circulação nos dois sentidos, e ajuda a cumprir os artigos trinta e dois e trinta e três do Código. Vai do R-7 à linha de retenção. Tachão não se aplica em rodovias, vias de trânsito rápido e vias urbanas acima de sessenta quilômetros por hora." },
+    { "voz": "ana", "texto": "A LPP reforça o R-6c. A LRV reforça o R-19, e não deve ser generalizada. A legenda PARE reforça o R-1, em todos os tipos de equipamento de proteção." },
+    { "voz": "pedro", "texto": "O semáforo da passagem de nível tem dois focos circulares vermelhos, na horizontal. Ficam apagados sem trem, e intermitentes quando o trem se aproxima e atravessa. O semáforo veicular convencional, de três cores, não se usa." },
+    { "voz": "ana", "texto": "Semáforo manual: tipos três b, três c, três e e três f. Automático: quatro a e quatro b. Campainha manual: três a, três c, três d e três f. Automática: quatro a e quatro b. Cancela manual: dois b, três d, três e e três f. Automática: tipo cinco. A cancela fica entre a frente do veículo e o trilho, paralela à via férrea, e acompanha o R-1." },
+    { "voz": "pedro", "texto": "Tacha, tachão e cilindro delimitador ficam ao longo das marcas longitudinais, em todos os tipos de equipamento, e nunca transversais ao fluxo. Os dispositivos auxiliares complementam a sinalização e, sozinhos, não regulamentam a circulação; dependem de estudo de engenharia de tráfego." },
+    { "voz": "ana", "texto": "Para controle de velocidade, lombada e sonorizador, avaliados caso a caso. Gradil fixo e rígido e chicana em travessias exclusivas de pedestres e ciclistas, com acessos alternativos vedados. O sinalizador manual é do tipo dois a. O pórtico limitador de altura fica fora da passagem, em ferrovia eletrificada por cabo aéreo, com R-15 e rota alternativa." },
+    { "voz": "pedro", "texto": "Tipos de equipamento. O tipo um é a proteção simples, passiva. Os tipos dois, três, quatro e cinco são de proteção ativa. O tipo zero, passagem de nível particular, não entra no manual. A NBR 15942 define o tipo a usar." },
+    { "voz": "ana", "texto": "Todos os tipos têm R-1, R-6c, R-7, A-41, OLHE ESCUTE, MCF, SIF, linha dupla contínua, legenda PARE e delimitadores." },
+    { "voz": "pedro", "texto": "O tipo dois a é sinalizador manual; o dois b, cancela manual. O três a é campainha manual; o três b, sinal luminoso manual; o três c, campainha e luminoso manual, sem cancela. O três d é campainha e cancela manual; o três e, luminoso e cancela manual; o três f, os três, campainha, luminoso e cancela manual." },
+    { "voz": "ana", "texto": "O quatro a é campainha e luminoso automáticos. O quatro b é igual ao quatro a, mais pórtico. O cinco é a cancela automática. A cancela automática não é o quatro b. Placas, luminosos e campainhas ficam no mesmo suporte, a três vírgula sessenta metros do eixo da linha férrea, sem duplicidade no mesmo sentido, salvo repetição por visibilidade, como o A-41 no tipo quatro b." },
+    { "voz": "pedro", "texto": "Cruzamentos com VLT, na Seção dois. O VLT circula em tráfego compartilhado, opera em marcha à vista e não pode ultrapassar a velocidade máxima autorizada do trecho. Entram na Seção dois os veículos com frenagem de serviço igual ou superior a um vírgula dois, seja qual for o nome: VLT, bonde." },
+    { "voz": "ana", "texto": "Os alertas sonoros do VLT são dois: o gongo, para chamar a atenção, e a buzina, para perigo iminente ou quando o gongo é insuficiente. A circulação do VLT é priorizada: o semáforo é controlado para autorizar a passagem dele e fechar os demais fluxos. Ele tem preferência pelo artigo vinte e nove, inciso doze, por se deslocar sobre trilhos." },
+    { "voz": "pedro", "texto": "Sinais de regulamentação, advertência, inclusive o A-16, e advertência especial, inclusive para pedestres, seguem a Resolução 585 de 2016 e o manual. O sinal Circulação exclusiva de VLT veda a circulação de qualquer outro veículo, vale a partir do ponto de colocação, e termina com o sinal Término." },
+    { "voz": "ana", "texto": "A horizontal do VLT é toda verde. A linha contínua proíbe ultrapassagem e transposição, a seccionada permite, e o pictograma indica via exclusiva. O semáforo do VLT é exclusivo dele, com foco luminoso monocromático branco. Campanhas educativas são necessárias." },
+    { "voz": "pedro", "texto": "Resumindo: MCF em toda passagem; retângulo de quinze metros; semáforo com dois focos vermelhos na horizontal; tipo três c, sem cancela; tipo cinco, cancela automática; VLT, horizontal verde e semáforo branco. Faça os exercícios. Bons estudos." }
+  ]
+}

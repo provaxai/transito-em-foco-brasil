@@ -1,0 +1,624 @@
+{
+  "id": "aula-36",
+  "numero": 36,
+  "titulo": "Transporte de cargas de sólidos a granel: Resolução 946/2022 (antiga 441/2013)",
+  "resumoAula": "A Resolução 946/2022: o que é sólido a granel, carrocerias permitidas, cobertura total da carga, regras da cana-de-açúcar e quais artigos do CTB se aplicam em cada infração (230, IX e X; 231, II e IV; 235).",
+  "edital": "O edital PRF/Cebraspe nº 1/2021 cita a Resolução CONTRAN nº 441/2013 (e suas alterações), revogada pela Resolução CONTRAN nº 946/2022 (em vigor desde 01/04/2022; revogou também as nº 499/2014, 618/2016 e 664/2017). Texto lido: a resolução inteira (seis artigos). Os artigos 230, 231 e 235 do CTB foram conferidos no texto da lei. Não conferi se houve alteração posterior da resolução.",
+  "tempoEstimadoMin": 45,
+  "radar": {
+    "baseadoEm": "Texto integral da Resolução 946/2022 e CTB, arts. 230, 231 e 235. Todas as questões são inéditas. A aula não replica a Res. 441/2013.",
+    "peso": "Aula de peso 2. Cai muito a distinção entre os artigos do CTB aplicáveis (230, IX/X; 231, II; 231, IV; 235) e as exigências de carroceria e cobertura.",
+    "pegadinhas": [
+      "Granel é a carga sólida sem embalagem na carroceria.",
+      "Carroceria não fechada: guardas laterais fechadas ou telas metálicas, e carga totalmente coberta.",
+      "Cana: cordas só para cana inteira de 1,50 a 3,00 m, com distância máxima de 1,50 m entre elas.",
+      "Derramar carga: art. 231, II (gravíssima).",
+      "Passa da carroceria e do limite do CONTRAN: art. 231, IV; só da carroceria: art. 235 (retenção para transbordo).",
+      "Cobertura ou carroceria errada: art. 230, IX ou X (grave)."
+    ]
+  },
+  "blocos": [
+    {
+      "id": "a36-b1",
+      "titulo": "Quando se pode transportar sólido a granel e como cobrir a carga (Res. 946/2022, arts. 1º a 3º)",
+      "incidencia": "alta",
+      "lei": {
+        "artigo": "Res. CONTRAN 946/2022, arts. 1º a 3º",
+        "texto": "Art. 1º Esta Resolução dispõe sobre o transporte de cargas de sólidos a granel nas vias abertas à circulação pública em todo o território nacional.\n\nArt. 2º O transporte de qualquer tipo de sólido a granel em vias abertas à circulação pública, não realizado em carroceria inteiramente fechada, somente será permitido nos seguintes casos: I - veículos com carrocerias de guardas laterais fechadas; e II - veículos com carrocerias de guardas laterais dotadas de telas metálicas com malhas de dimensões que impeçam o derramamento de fragmentos do material transportado.\n\n§ 1º As cargas transportadas deverão estar totalmente cobertas por lonas ou dispositivos similares, que deverão cumprir os seguintes requisitos: I - possibilidade de acionamento manual, mecânico ou automático; II - estar devidamente ancorado à carroceria do veículo; III - cobrir totalmente a carga transportada, de forma eficaz e segura; e IV - estar em bom estado de conservação, de forma a evitar o derramamento da carga transportada.\n\n§ 2º A lona ou dispositivo similar não poderá prejudicar a eficiência dos demais equipamentos obrigatórios.\n\n§ 3º Para fins desta Resolução, entende-se como \"sólido a granel\" qualquer carga sólida fracionada, fragmentada ou em grãos, transformada ou in natura, transportada diretamente na carroceria do veículo sem estar acondicionada em embalagem.\n\n§ 4º A carga transportada não poderá exceder os limites da carroceria do veículo.\n\n§ 5º As disposições deste artigo não se aplicam ao transporte de cargas que tenham regulamentação específica.\n\nArt. 3º Para os veículos utilizados no transporte de cana-de-açúcar, a utilização de cordas para amarração fica restrita à cana-de-açúcar inteira, medindo entre 1,50 m e 3,00 m.\n\nParágrafo único. As cordas devem ter distância máxima entre elas de 1,50 m, impedindo o derramamento da carga na via."
+      },
+      "explicacao": "**Situação do edital:** a **Resolução CONTRAN 441/2013** (alterada pelas **499/2014**, **618/2016** e **664/2017**), do edital, foi **revogada** pela **Resolução CONTRAN 946/2022**, **em vigor desde 1º de abril de 2022**. A 946 é **curta**: **seis artigos**.\n\n**O que é \"sólido a granel\" (art. 2º, § 3º):** **qualquer carga sólida fracionada, fragmentada ou em grãos, transformada ou in natura, transportada DIRETAMENTE na carroceria, SEM embalagem**. (Areia, brita, grãos, cavaco, minério, entulho: o que **não está em saco, caixa ou outra embalagem**.)\n\n**REGRA GERAL (art. 2º):** o transporte de qualquer sólido a granel em vias abertas à circulação pública, **se NÃO for em carroceria INTEIRAMENTE FECHADA**, **só é permitido em dois casos**: **(I)** **carroceria com guardas laterais FECHADAS**; **(II)** **carroceria com guardas laterais com TELAS METÁLICAS**, de **malha que impeça o derramamento de fragmentos** do material.\n\n**E ALÉM DISSO (§ 1º), a carga vai TOTALMENTE COBERTA por lona ou dispositivo similar**, que precisa: **(I)** permitir **acionamento manual, mecânico ou automático**; **(II)** estar **ancorado à carroceria**; **(III)** **cobrir TODA a carga, de forma eficaz e segura**; **(IV)** estar **em bom estado**, para **evitar o derramamento**.\n\n**Mais três regras:** **a lona NÃO pode prejudicar a eficiência dos demais equipamentos obrigatórios** (§ 2º); **a carga NÃO pode exceder os limites da carroceria** (§ 4º); **cargas com regulamentação específica ficam FORA desse artigo** (§ 5º).\n\n**CANA-DE-AÇÚCAR (art. 3º):** **cordas de amarração só para cana INTEIRA, de 1,50 m a 3,00 m**; **distância máxima entre as cordas: 1,50 m**, para **impedir o derramamento**.\n\n**Ligação com outras aulas:** a **fixação e os limites de dimensão da carga** estão na **Aula 19** (Res. 882/2021 e 552/2015); a **carga nas partes externas** do veículo, na **Aula 28** (Res. 955/2022).",
+      "resumo": [
+        "A Res. 946/2022 revogou as Res. 441/2013, 499/2014, 618/2016 e 664/2017 e trata do transporte de sólidos a granel em vias abertas à circulação pública.",
+        "Sólido a granel é a carga sólida fracionada, fragmentada ou em grãos, transportada diretamente na carroceria, sem embalagem.",
+        "Se a carroceria não for inteiramente fechada, só pode ter guardas laterais fechadas ou guardas laterais com telas metálicas que impeçam o derramamento de fragmentos.",
+        "A carga deve estar totalmente coberta por lona ou dispositivo similar, de acionamento manual, mecânico ou automático, ancorado à carroceria, que cubra tudo de forma eficaz e segura e esteja em bom estado.",
+        "A lona não pode prejudicar a eficiência dos demais equipamentos obrigatórios, e a carga não pode exceder os limites da carroceria.",
+        "Cargas com regulamentação específica ficam fora das regras do art. 2º.",
+        "Cana-de-açúcar: cordas só para cana inteira de 1,50 m a 3,00 m, com distância máxima de 1,50 m entre as cordas."
+      ],
+      "macete": "GRANEL = sólido SEM EMBALAGEM na carroceria. Carroceria não fechada? Só com GUARDA LATERAL FECHADA ou TELA METÁLICA + LONA TOTAL (cobre tudo, ancorada, bom estado). Cana: cordas só p/ cana INTEIRA 1,50–3,00 m, cordas a no MÁXIMO 1,50 m uma da outra.",
+      "pegadinhas": [
+        "Dizer que a Res. 441/2013 continua em vigor (revogada pela 946/2022).",
+        "Dizer que a lona dispensa guardas laterais fechadas ou telas (são exigências cumulativas: carroceria com guardas e carga coberta).",
+        "Dizer que basta cobrir a parte de cima da carga (deve cobrir totalmente, de forma eficaz e segura).",
+        "Dizer que a carga pode passar da carroceria se estiver coberta (não pode exceder os limites da carroceria).",
+        "Dizer que as cordas de cana valem para qualquer tamanho (só cana inteira de 1,50 m a 3,00 m).",
+        "Trocar o espaçamento das cordas: distância máxima de 1,50 m entre elas, não mínima."
+      ],
+      "questoes": [
+        {
+          "id": "a36-q01",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "A Resolução CONTRAN 946/2022 dispõe sobre o transporte de cargas de sólidos a granel nas vias abertas à circulação pública em todo o território nacional.",
+          "gabarito": "C",
+          "comentario": "Certo. A Resolução CONTRAN 946/2022 dispõe sobre o transporte de cargas de sólidos a granel nas vias abertas à circulação pública em todo o território nacional (art. 1º).",
+          "dispositivo": "Res. CONTRAN 946/2022, art. 1º"
+        },
+        {
+          "id": "a36-q02",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "A Resolução 946/2022 revogou as Resoluções CONTRAN 441/2013, 499/2014, 618/2016 e 664/2017.",
+          "gabarito": "C",
+          "comentario": "Certo. A Resolução 946/2022 revogou as Resoluções CONTRAN 441/2013, 499/2014, 618/2016 e 664/2017 (art. 5º), e entrou em vigor em 1º de abril de 2022 (art. 6º).",
+          "dispositivo": "Res. CONTRAN 946/2022, art. 5º"
+        },
+        {
+          "id": "a36-q03",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Considera-se sólido a granel qualquer carga sólida fracionada, fragmentada ou em grãos, transformada ou in natura, transportada diretamente na carroceria do veículo sem estar acondicionada em embalagem.",
+          "gabarito": "C",
+          "comentario": "Certo. Sólido a granel é qualquer carga sólida fracionada, fragmentada ou em grãos, transformada ou in natura, transportada diretamente na carroceria do veículo sem estar acondicionada em embalagem (art. 2º, § 3º). Areia, brita e grãos soltos são exemplos.",
+          "dispositivo": "Res. CONTRAN 946/2022, art. 2º, § 3º"
+        },
+        {
+          "id": "a36-q04",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "A carga de sacos de cimento empilhados na carroceria é considerada sólido a granel, para os fins da resolução.",
+          "gabarito": "E",
+          "comentario": "Sólido a granel é o transportado sem embalagem; sacos são embalagem.",
+          "dispositivo": "Res. CONTRAN 946/2022, art. 2º, § 3º"
+        },
+        {
+          "id": "a36-q05",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O transporte de sólido a granel em carroceria não inteiramente fechada só é permitido em veículos com carrocerias de guardas laterais fechadas ou de guardas laterais com telas metálicas de malha que impeça o derramamento de fragmentos.",
+          "gabarito": "C",
+          "comentario": "Certo. O transporte de sólido a granel em carroceria que não seja inteiramente fechada só é permitido em veículos com carrocerias de guardas laterais fechadas (inciso I) ou de guardas laterais dotadas de telas metálicas de malha que impeça o derramamento de fragmentos (inciso II) (art. 2º).",
+          "dispositivo": "Res. CONTRAN 946/2022, art. 2º"
+        },
+        {
+          "id": "a36-q06",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "A carga de sólido a granel pode ser transportada em carroceria aberta sem guardas laterais, desde que coberta por lona.",
+          "gabarito": "E",
+          "comentario": "Se a carroceria não é inteiramente fechada, exige-se guarda lateral fechada ou com tela metálica, além da cobertura da carga.",
+          "dispositivo": "Res. CONTRAN 946/2022, art. 2º, caput e § 1º"
+        },
+        {
+          "id": "a36-q07",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "As cargas transportadas devem estar totalmente cobertas por lonas ou dispositivos similares.",
+          "gabarito": "C",
+          "comentario": "Certo. As cargas transportadas devem estar totalmente cobertas por lonas ou dispositivos similares (art. 2º, § 1º). A cobertura parcial não atende.",
+          "dispositivo": "Res. CONTRAN 946/2022, art. 2º, § 1º"
+        },
+        {
+          "id": "a36-q08",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "A lona ou dispositivo similar deve permitir acionamento manual, mecânico ou automático e estar ancorado à carroceria do veículo.",
+          "gabarito": "C",
+          "comentario": "Certo. A lona ou dispositivo similar deve permitir acionamento manual, mecânico ou automático (inciso I) e estar devidamente ancorado à carroceria do veículo (inciso II) (art. 2º, § 1º).",
+          "dispositivo": "Res. CONTRAN 946/2022, art. 2º, § 1º"
+        },
+        {
+          "id": "a36-q09",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "A lona deve cobrir totalmente a carga, de forma eficaz e segura, e estar em bom estado de conservação, de forma a evitar o derramamento.",
+          "gabarito": "C",
+          "comentario": "Certo. A lona deve cobrir totalmente a carga, de forma eficaz e segura (inciso III), e estar em bom estado de conservação, para evitar o derramamento (inciso IV) (art. 2º, § 1º).",
+          "dispositivo": "Res. CONTRAN 946/2022, art. 2º, § 1º"
+        },
+        {
+          "id": "a36-q10",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "É suficiente que a lona cubra a metade superior da carga, desde que esteja bem amarrada.",
+          "gabarito": "E",
+          "comentario": "Errado. A lona deve cobrir totalmente a carga, de forma eficaz e segura (art. 2º, § 1º, III), e não só a metade superior. Cobertura parcial não atende à resolução.",
+          "dispositivo": "Res. CONTRAN 946/2022, art. 2º, § 1º, III"
+        },
+        {
+          "id": "a36-q11",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "A lona ou dispositivo similar não poderá prejudicar a eficiência dos demais equipamentos obrigatórios.",
+          "gabarito": "C",
+          "comentario": "Certo. A lona ou dispositivo similar não pode prejudicar a eficiência dos demais equipamentos obrigatórios do veículo (art. 2º, § 2º). Cobrir a carga não pode, por exemplo, esconder luzes ou placa.",
+          "dispositivo": "Res. CONTRAN 946/2022, art. 2º, § 2º"
+        },
+        {
+          "id": "a36-q12",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "A carga transportada não poderá exceder os limites da carroceria do veículo.",
+          "gabarito": "C",
+          "comentario": "Certo. A carga transportada não pode exceder os limites da carroceria do veículo (art. 2º, § 4º). Se exceder, aplicam-se o art. 235 ou o art. 231, IV, do CTB, conforme o caso (art. 4º, III e IV).",
+          "dispositivo": "Res. CONTRAN 946/2022, art. 2º, § 4º"
+        },
+        {
+          "id": "a36-q13",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Estando a carga totalmente coberta por lona, é permitido que ela exceda os limites da carroceria.",
+          "gabarito": "E",
+          "comentario": "Errado. Mesmo totalmente coberta por lona, a carga não pode exceder os limites da carroceria (art. 2º, § 4º). A lona resolve o derramamento, e não o excesso de carga para fora da carroceria.",
+          "dispositivo": "Res. CONTRAN 946/2022, art. 2º, § 4º"
+        },
+        {
+          "id": "a36-q14",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "As disposições do art. 2º não se aplicam ao transporte de cargas que tenham regulamentação específica.",
+          "gabarito": "C",
+          "comentario": "Certo. As disposições do art. 2º não se aplicam ao transporte de cargas que tenham regulamentação específica (art. 2º, § 5º). Cargas com norma própria seguem essa norma.",
+          "dispositivo": "Res. CONTRAN 946/2022, art. 2º, § 5º"
+        },
+        {
+          "id": "a36-q15",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "No transporte de cana-de-açúcar, a utilização de cordas para amarração fica restrita à cana inteira, medindo entre 2,00 m e 3,00 m.",
+          "gabarito": "E",
+          "comentario": "Errado. O item trocou “1,50 m” por “2,00 m”; o correto é “1,50 m”. (Res. CONTRAN 946/2022, art. 3º).",
+          "dispositivo": "Res. CONTRAN 946/2022, art. 3º"
+        },
+        {
+          "id": "a36-q16",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "As cordas de amarração da cana-de-açúcar devem ter distância máxima entre elas de 1,20 m, impedindo o derramamento da carga na via.",
+          "gabarito": "E",
+          "comentario": "Errado. O item trocou “1,50 m” por “1,20 m”; o correto é “1,50 m”. (Res. CONTRAN 946/2022, art. 3º, p. único).",
+          "dispositivo": "Res. CONTRAN 946/2022, art. 3º, p. único",
+          "soSimulado": true
+        },
+        {
+          "id": "a36-q17",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "A amarração com cordas é permitida para cana-de-açúcar picada, desde que as cordas fiquem a no máximo 1,50 m umas das outras.",
+          "gabarito": "E",
+          "comentario": "As cordas ficam restritas à cana-de-açúcar inteira, de 1,50 m a 3,00 m.",
+          "dispositivo": "Res. CONTRAN 946/2022, art. 3º",
+          "soSimulado": true
+        },
+        {
+          "id": "a36-q18",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "As cordas de amarração da cana-de-açúcar devem ficar a, no mínimo, 1,50 m umas das outras.",
+          "gabarito": "E",
+          "comentario": "Errado. As cordas de amarração da cana-de-açúcar devem ter distância máxima entre elas de 1,50 m, e não mínima (art. 3º, parágrafo único). O objetivo é impedir o derramamento da carga na via. O uso de cordas fica restrito à cana inteira, medindo entre 1,50 m e 3,00 m (caput).",
+          "dispositivo": "Res. CONTRAN 946/2022, art. 3º, p. único",
+          "soSimulado": true
+        },
+        {
+          "id": "a36-q19",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "A Resolução 441/2013, que o edital cita, continua sendo a norma vigente sobre sólidos a granel.",
+          "gabarito": "E",
+          "comentario": "Errado. A Resolução 441/2013, citada no edital, foi revogada pela Resolução 946/2022 (art. 5º), e a norma vigente sobre sólidos a granel é a 946/2022.",
+          "dispositivo": "Res. CONTRAN 946/2022, art. 5º",
+          "soSimulado": true
+        },
+        {
+          "id": "a36-q20",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Uma carroceria totalmente fechada está sujeita às mesmas exigências de guardas laterais e telas metálicas do art. 2º, incisos I e II.",
+          "gabarito": "E",
+          "comentario": "O art. 2º trata do transporte em carroceria não inteiramente fechada.",
+          "dispositivo": "Res. CONTRAN 946/2022, art. 2º, caput",
+          "soSimulado": true
+        },
+        {
+          "id": "a36-q21",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "A lona pode ser acionada de forma manual, mecânica ou automática, desde que ancorada à carroceria.",
+          "gabarito": "C",
+          "comentario": "Certo. A lona pode ser acionada de forma manual, mecânica ou automática, desde que ancorada à carroceria do veículo (art. 2º, § 1º, I e II).",
+          "dispositivo": "Res. CONTRAN 946/2022, art. 2º, § 1º",
+          "soSimulado": true
+        },
+        {
+          "id": "a36-q22",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "A lona deve cobrir a carga e pode, para isso, prejudicar a eficiência de equipamentos obrigatórios como as lanternas traseiras.",
+          "gabarito": "E",
+          "comentario": "A lona não pode prejudicar a eficiência dos demais equipamentos obrigatórios.",
+          "dispositivo": "Res. CONTRAN 946/2022, art. 2º, § 2º",
+          "soSimulado": true
+        }
+      ]
+    },
+    {
+      "id": "a36-b2",
+      "titulo": "Infrações e penalidades no transporte de sólido a granel (Res. 946/2022, arts. 4º a 6º; CTB, arts. 230, 231 e 235)",
+      "incidencia": "alta",
+      "lei": {
+        "artigo": "Res. CONTRAN 946/2022, arts. 4º a 6º; CTB, arts. 230, IX e X, 231, II e IV, e 235",
+        "texto": "Art. 4º O descumprimento do disposto nesta Resolução implicará, conforme o caso, na aplicação ao infrator das penalidades e medidas administrativas previstas no Código de Trânsito Brasileiro - CTB: I - art. 230, inciso IX ou X: quando o transporte estiver sendo realizado em desacordo com os incisos e §§ 1º e 2º do art. 2º; II - art. 231, inciso II: quando estiver derramando carga sobre a via. III - art. 231, inciso IV: quando a carga estiver ultrapassando simultaneamente os limites da carroceria e um ou mais limites de dimensões estabelecidos por Resolução específica do CONTRAN; e IV - art. 235: quando a carga estiver ultrapassando os limites da carroceria, mas sem ultrapassar os limites de dimensões estabelecidos por Resolução específica do CONTRAN.\n\nParágrafo único. As situações infracionais descritas nas alíneas deste artigo não afastam a possibilidade de aplicação de outras penalidades previstas no CTB.\n\nArt. 5º Ficam revogadas as Resoluções CONTRAN: I - nº 441, de 28 de maio de 2013; II - nº 499, de 28 de agosto de 2014; III - nº 618, de 06 de setembro de 2016; e IV - nº 664, de 18 de maio de 2017.\n\nArt. 6º Esta Resolução entra em vigor em 1º de abril de 2022.\n\nCTB, art. 230 (conferido): Conduzir o veículo: [...] IX - sem equipamento obrigatório ou estando este ineficiente ou inoperante; X - com equipamento obrigatório em desacordo com o estabelecido pelo CONTRAN; [...] Infração - grave; Penalidade - multa; Medida administrativa - retenção do veículo para regularização.\n\nCTB, art. 231 (conferido): Transitar com o veículo: [...] II - derramando, lançando ou arrastando sobre a via: a) carga que esteja transportando; b) combustível ou lubrificante que esteja utilizando; c) qualquer objeto que possa acarretar risco de sinistro: Infração - gravíssima; Penalidade - multa; Medida administrativa - retenção do veículo para regularização; [...] IV - com suas dimensões ou de sua carga superiores aos limites estabelecidos legalmente ou pela sinalização, sem autorização: Infração - grave; Penalidade - multa; Medida administrativa - retenção do veículo para regularização;\n\nCTB, art. 235 (conferido): Conduzir pessoas, animais ou carga nas partes externas do veículo, salvo nos casos devidamente autorizados: Infração - grave; Penalidade - multa; Medida administrativa - retenção do veículo para transbordo."
+      },
+      "explicacao": "**A resolução não cria multa nova.** O **art. 4º** apenas **aponta qual artigo do CTB se aplica** a cada situação. **Quatro situações:**\n\n**1) Descumprir o art. 2º (incisos, § 1º ou § 2º)**: carroceria sem guarda lateral fechada nem tela, **lona ausente, inadequada ou que atrapalha equipamento obrigatório** → **art. 230, IX ou X, do CTB**: **infração GRAVE**, **multa** e **retenção do veículo para regularização**. (**IX**: sem equipamento obrigatório ou ineficiente; **X**: equipamento obrigatório em desacordo com o CONTRAN.)\n\n**2) DERRAMANDO carga sobre a via** → **art. 231, II, do CTB**: **infração GRAVÍSSIMA**, **multa** e **retenção do veículo para regularização**. (O inciso II vale para **derramar, lançar ou arrastar**: **carga**, **combustível ou lubrificante**, **objeto que possa causar sinistro**.)\n\n**3) Carga ultrapassando AO MESMO TEMPO os limites da carroceria E um ou mais limites de dimensões fixados por resolução específica do CONTRAN** → **art. 231, IV, do CTB**: **infração GRAVE**, **multa**, **retenção para regularização**.\n\n**4) Carga ultrapassando os limites da carroceria, MAS SEM ultrapassar os limites de dimensões do CONTRAN** → **art. 235 do CTB**: **infração GRAVE**, **multa**, **retenção do veículo para TRANSBORDO**. (O art. 235 é o de **conduzir pessoas, animais ou carga nas partes externas do veículo**.)\n\n**Como decidir na prova:** **(1)** o problema é **a cobertura ou a carroceria**? → **230, IX ou X**; **(2)** a carga **está caindo** na pista? → **231, II (gravíssima)**; **(3)** a carga **passa da carroceria**: ela **também** passou **o limite de dimensões do CONTRAN** (**comprimento, largura ou altura**, **Aula 19**)? **Sim** → **231, IV**; **Não** → **235**.\n\n**O parágrafo único do art. 4º** diz que essas infrações **não afastam outras penalidades** do CTB.\n\n**Vigência:** a resolução **entrou em vigor em 1º de abril de 2022** (art. 6º) e **revogou** a 441/2013 e as que a alteraram (art. 5º).",
+      "resumo": [
+        "A resolução não cria multa; indica os artigos do CTB aplicáveis.",
+        "Descumprir os incisos, o § 1º ou o § 2º do art. 2º: art. 230, IX ou X, do CTB (grave, multa e retenção para regularização).",
+        "Derramar carga sobre a via: art. 231, II (gravíssima, multa e retenção para regularização).",
+        "Carga que ultrapassa os limites da carroceria e também um ou mais limites de dimensões do CONTRAN: art. 231, IV (grave, multa e retenção para regularização).",
+        "Carga que ultrapassa os limites da carroceria sem ultrapassar os limites de dimensões do CONTRAN: art. 235 (grave, multa e retenção para transbordo).",
+        "As infrações não afastam outras penalidades previstas no CTB.",
+        "Entrada em vigor em 1º de abril de 2022; revogou as Res. 441/2013, 499/2014, 618/2016 e 664/2017."
+      ],
+      "macete": "COBERTURA/CARROCERIA errada = 230 IX/X (GRAVE, retenção p/ regularização). DERRAMANDO = 231, II (GRAVÍSSIMA). Passa da carroceria E do limite do CONTRAN = 231, IV (grave). Passa só da carroceria = 235 (grave, TRANSBORDO).",
+      "pegadinhas": [
+        "Dizer que derramar carga é infração grave (art. 231, II é gravíssima).",
+        "Dizer que a medida administrativa do art. 235 é retenção para regularização (é retenção para transbordo).",
+        "Trocar 231, IV e 235 (231, IV exige ultrapassar também limite de dimensão do CONTRAN; 235 é só ultrapassar a carroceria).",
+        "Dizer que lona inadequada é infração leve (art. 230, IX ou X: grave).",
+        "Dizer que a resolução cria multas próprias (aponta os artigos do CTB).",
+        "Dizer que a infração da resolução afasta outras penalidades do CTB (não afasta)."
+      ],
+      "questoes": [
+        {
+          "id": "a36-q23",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O descumprimento da Resolução 946/2022 implica a aplicação das penalidades e medidas administrativas previstas no CTB, conforme o caso.",
+          "gabarito": "C",
+          "comentario": "Certo. O descumprimento da resolução implica a aplicação das penalidades e medidas administrativas do CTB, conforme o caso (art. 4º). Cada tipo de descumprimento leva a um artigo diferente do CTB.",
+          "dispositivo": "Res. CONTRAN 946/2022, art. 4º"
+        },
+        {
+          "id": "a36-q24",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "A Resolução 946/2022 cria multas próprias para o transporte de sólido a granel, distintas das previstas no CTB.",
+          "gabarito": "E",
+          "comentario": "Ela apenas remete aos artigos do CTB aplicáveis a cada situação.",
+          "dispositivo": "Res. CONTRAN 946/2022, art. 4º"
+        },
+        {
+          "id": "a36-q25",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Transportar sólido a granel em desacordo com os incisos e os §§ 1º e 2º do art. 2º da resolução enseja a aplicação do art. 230, inciso IX ou X, do CTB.",
+          "gabarito": "C",
+          "comentario": "Certo. Transportar sólido a granel em desacordo com os incisos e os §§ 1º e 2º do art. 2º (carroceria, cobertura e lona) enseja a aplicação do art. 230, IX ou X, do CTB (art. 4º, I). É infração grave, com multa e retenção do veículo para regularização.",
+          "dispositivo": "Res. CONTRAN 946/2022, art. 4º, I"
+        },
+        {
+          "id": "a36-q26",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O art. 230, IX e X, do CTB é infração média, com multa e retenção do veículo para regularização.",
+          "gabarito": "E",
+          "comentario": "Errado. O item trocou a gravidade: o correto é “grave”, e não “média”. (CTB, art. 230, IX e X).",
+          "dispositivo": "CTB, art. 230, IX e X"
+        },
+        {
+          "id": "a36-q27",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Transportar sólido a granel com lona inadequada, que não cobre totalmente a carga, é infração leve.",
+          "gabarito": "E",
+          "comentario": "Aplica-se o art. 230, IX ou X, do CTB, que é infração grave.",
+          "dispositivo": "Res. CONTRAN 946/2022, art. 4º, I"
+        },
+        {
+          "id": "a36-q28",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Transitar derramando carga sobre a via enseja a aplicação do art. 231, inciso II, do CTB.",
+          "gabarito": "C",
+          "comentario": "Certo. Transitar derramando carga sobre a via enseja a aplicação do art. 231, II, do CTB (art. 4º, II). É infração gravíssima, com multa e retenção do veículo para regularização.",
+          "dispositivo": "Res. CONTRAN 946/2022, art. 4º, II"
+        },
+        {
+          "id": "a36-q29",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Transitar derramando, lançando ou arrastando sobre a via a carga que esteja transportando é infração grave, com multa e retenção do veículo para regularização.",
+          "gabarito": "E",
+          "comentario": "Errado. O item trocou a gravidade: o correto é “gravíssima”, e não “grave”. (CTB, art. 231, II).",
+          "dispositivo": "CTB, art. 231, II"
+        },
+        {
+          "id": "a36-q30",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Transitar derramando carga sobre a via é infração grave, com multa e retenção do veículo para transbordo.",
+          "gabarito": "E",
+          "comentario": "O art. 231, II, é gravíssima, com retenção para regularização.",
+          "dispositivo": "CTB, art. 231, II"
+        },
+        {
+          "id": "a36-q31",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Quando a carga ultrapassa simultaneamente os limites da carroceria e um ou mais limites de dimensões estabelecidos por resolução específica do CONTRAN, aplica-se o art. 231, inciso IV, do CTB.",
+          "gabarito": "C",
+          "comentario": "Certo. Quando a carga ultrapassa ao mesmo tempo os limites da carroceria e um ou mais limites de dimensões fixados por resolução específica do CONTRAN, aplica-se o art. 231, IV, do CTB (art. 4º, III). Se ultrapassa só a carroceria, sem passar os limites de dimensões, aplica-se o art. 235 (inciso IV).",
+          "dispositivo": "Res. CONTRAN 946/2022, art. 4º, III"
+        },
+        {
+          "id": "a36-q32",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O art. 231, IV, do CTB é infração média, com multa e retenção do veículo para regularização.",
+          "gabarito": "E",
+          "comentario": "Errado. O item trocou a gravidade: o correto é “grave”, e não “média”. (CTB, art. 231, IV).",
+          "dispositivo": "CTB, art. 231, IV"
+        },
+        {
+          "id": "a36-q33",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Quando a carga ultrapassa os limites da carroceria, mas sem ultrapassar os limites de dimensões estabelecidos por resolução específica do CONTRAN, aplica-se o art. 235 do CTB.",
+          "gabarito": "C",
+          "comentario": "Certo. Quando a carga ultrapassa os limites da carroceria, mas não os limites de dimensões fixados por resolução específica do CONTRAN, aplica-se o art. 235 do CTB (art. 4º, IV). Se ultrapassa também esses limites, é o art. 231, IV (inciso III).",
+          "dispositivo": "Res. CONTRAN 946/2022, art. 4º, IV"
+        },
+        {
+          "id": "a36-q34",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O art. 235 do CTB prevê, como medida administrativa, a retenção do veículo para transbordo.",
+          "gabarito": "C",
+          "comentario": "Certo. O art. 235 do CTB prevê, como medida administrativa, a retenção do veículo para transbordo. A infração é grave, com multa. Nos arts. 230 e 231, a retenção é para regularização, e no art. 235, para transbordo.",
+          "dispositivo": "CTB, art. 235"
+        },
+        {
+          "id": "a36-q35",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Se a carga ultrapassa apenas os limites da carroceria, sem exceder os limites de dimensões do CONTRAN, aplica-se o art. 231, IV, do CTB, com retenção para regularização.",
+          "gabarito": "E",
+          "comentario": "Nesse caso aplica-se o art. 235, com retenção para transbordo.",
+          "dispositivo": "Res. CONTRAN 946/2022, art. 4º, IV"
+        },
+        {
+          "id": "a36-q36",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "As infrações descritas no art. 4º não afastam a possibilidade de aplicação de outras penalidades previstas no CTB.",
+          "gabarito": "C",
+          "comentario": "Certo. As situações infracionais descritas no art. 4º não afastam a possibilidade de aplicar outras penalidades previstas no CTB (art. 4º, parágrafo único).",
+          "dispositivo": "Res. CONTRAN 946/2022, art. 4º, p. único"
+        },
+        {
+          "id": "a36-q37",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Constatada a infração do art. 4º da resolução, fica afastada a aplicação de qualquer outra penalidade do CTB.",
+          "gabarito": "E",
+          "comentario": "As infrações não afastam outras penalidades previstas no CTB.",
+          "dispositivo": "Res. CONTRAN 946/2022, art. 4º, p. único"
+        },
+        {
+          "id": "a36-q38",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "A Resolução 946/2022 entrou em vigor em 1º de abril de 2022.",
+          "gabarito": "C",
+          "comentario": "Certo. A Resolução 946/2022 entrou em vigor em 1º de abril de 2022 (art. 6º).",
+          "dispositivo": "Res. CONTRAN 946/2022, art. 6º",
+          "soSimulado": true
+        },
+        {
+          "id": "a36-q39",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Uma carreta transporta areia sem lona, em carroceria com guardas laterais fechadas, e não há derramamento. A infração aplicável é a do art. 230, IX ou X, do CTB.",
+          "gabarito": "C",
+          "comentario": "A carga deve estar totalmente coberta (art. 2º, § 1º); o descumprimento enseja o art. 230, IX ou X.",
+          "dispositivo": "Res. CONTRAN 946/2022, art. 4º, I",
+          "soSimulado": true
+        },
+        {
+          "id": "a36-q40",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Um caminhão transporta brita e deixa cair pedras na pista durante o trajeto. Além de eventual infração pela cobertura, aplica-se o art. 231, II, do CTB.",
+          "gabarito": "C",
+          "comentario": "O derramamento enseja o art. 231, II, e as infrações não afastam outras penalidades.",
+          "dispositivo": "Res. CONTRAN 946/2022, art. 4º, II e p. único",
+          "soSimulado": true
+        },
+        {
+          "id": "a36-q41",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "A infração por derramamento de carga na via aplica-se apenas se o veículo estiver sem lona; com lona, não há infração, ainda que a carga caia.",
+          "gabarito": "E",
+          "comentario": "O art. 231, II, aplica-se quando estiver derramando carga sobre a via, independentemente da lona.",
+          "dispositivo": "Res. CONTRAN 946/2022, art. 4º, II",
+          "soSimulado": true
+        },
+        {
+          "id": "a36-q42",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O art. 4º, I, da resolução remete ao art. 230, IX ou X, do CTB quando a cobertura exigida pelo art. 2º não é observada.",
+          "gabarito": "C",
+          "comentario": "Certo. O art. 4º, I, remete ao art. 230, IX ou X, do CTB quando o transporte é feito em desacordo com os incisos e os §§ 1º e 2º do art. 2º, que tratam, entre outros pontos, da cobertura da carga (art. 4º, I). O art. 230, IX, é equipamento obrigatório ineficiente ou inoperante, e o X, em desacordo com o estabelecido pelo CONTRAN.",
+          "dispositivo": "Res. CONTRAN 946/2022, art. 4º, I",
+          "soSimulado": true
+        },
+        {
+          "id": "a36-q43",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "A medida administrativa do art. 231, IV, do CTB é a retenção do veículo para transbordo.",
+          "gabarito": "E",
+          "comentario": "É retenção para regularização; a retenção para transbordo é a do art. 235.",
+          "dispositivo": "CTB, arts. 231, IV, e 235",
+          "soSimulado": true
+        },
+        {
+          "id": "a36-q44",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O art. 231, II, do CTB abrange também o derramamento de combustível ou lubrificante que o veículo esteja utilizando.",
+          "gabarito": "C",
+          "comentario": "Certo. O art. 231, II, do CTB trata de transitar derramando, lançando ou arrastando sobre a via carga que esteja transportando (alínea a), combustível ou lubrificante que esteja utilizando (alínea b) ou qualquer objeto que possa acarretar risco de sinistro (alínea c). Portanto, abrange o derramamento de combustível ou lubrificante do próprio veículo.",
+          "dispositivo": "CTB, art. 231, II",
+          "soSimulado": true
+        }
+      ]
+    }
+  ]
+}

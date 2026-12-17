@@ -1,0 +1,1462 @@
+{
+  "id": "aula-33",
+  "numero": 33,
+  "titulo": "Habilitação de condutores: Resolução 1.020/2025 (antiga 789/2020)",
+  "resumoAula": "A Resolução 1.020/2025: documentos de habilitação (Permissão para Dirigir, ACC e CNH), etapas da primeira habilitação, exame teórico e de direção, licença de aprendizagem, Permissão para Dirigir de um ano, CNH automática, mudança e adição de categoria, reciclagem, renovação e habilitações estrangeiras.",
+  "edital": "O edital PRF/Cebraspe nº 1/2021 cita a Resolução CONTRAN nº 789/2020 (Anexo I), revogada pela Resolução CONTRAN nº 1.020/2025 (DOU de 01/12/2025; o índice oficial a marca como em vigor). Texto lido: capítulos I a V e artigos 99 a 106 da Resolução 1.020/2025; os arts. 67 a 86, 94 a 98 e 107 em diante (cursos especializados, militares, escolas, prontuário, instrutores, examinadores, autoescolas e disposições finais) estão na Aula 45. A resolução remete a regulamentos específicos para a avaliação psicológica, os exames de aptidão física e mental e o exame toxicológico. Não conferi se a Lei 9.503/1997 (CTB, arts. 140 a 160) foi alterada para acompanhar a resolução; em caso de conflito, prevalece a lei.",
+  "tempoEstimadoMin": 110,
+  "radar": {
+    "baseadoEm": "Texto da Resolução 1.020/2025 (arts. 1º a 66, 87 a 93 e 99 a 106). Todas as questões são inéditas. A aula não replica a Res. 789/2020.",
+    "peso": "Aula de peso 3. Caem os números (30 questões, 20 acertos, 1 hora dobrada, 10 pontos, pesos 1-2-4-6, 2 horas, 10 horas, 180 dias) e as mudanças em relação ao modelo antigo (curso teórico livre, CNH automática).",
+    "pegadinhas": [
+      "Permissão para Dirigir: provisória, um ano, letra P, dirige sem instrutor; CNH automática depois, cancelada de ofício se infração impeditiva for confirmada.",
+      "Exame teórico: 30 questões de 4 alternativas, mínimo de 20 acertos, 1 hora (dobrada para dislexia, TDAH e TEA), sem limite de tentativas.",
+      "Exame de direção: nota começa em zero; leve 1, média 2, grave 4, gravíssima 6; aprovado até 10; avalia a comissão de três.",
+      "Curso teórico: livre escolha, sem carga horária mínima; aulas práticas: mínimo de 2 horas; curso especializado: 10 horas.",
+      "Mudança: C = B há 1 ano; D = B há 2 ou C há 1; E = C há 1; D e E exigem mais de 21 anos.",
+      "Estrangeiro: 180 dias; Permissão Internacional não substitui a CNH; renovação com toxicológico só para C, D e E."
+    ]
+  },
+  "blocos": [
+    {
+      "id": "a33-b1",
+      "titulo": "Documentos de habilitação: Permissão para Dirigir, Autorização para Conduzir Ciclomotor, CNH e cancelamento (Res. 1.020/2025, arts. 1º a 11)",
+      "incidencia": "alta",
+      "lei": {
+        "artigo": "Res. CONTRAN 1.020/2025, arts. 1º a 10",
+        "texto": "Art. 1º Esta Resolução normatiza os procedimentos sobre a aprendizagem, a habilitação e a expedição de documentos de condutores e o processo de formação do candidato à obtenção da Carteira Nacional de Habilitação ou da Autorização para Conduzir Ciclomotor, visando estabelecer um modelo mais acessível, flexível, desburocratizado e orientado à segurança viária.\n\nArt. 3º A autorização para conduzir veículos de propulsão humana e de tração animal compete aos órgãos e entidades executivos de trânsito dos Municípios, conforme disposto no art. 24, inciso XVIII, e no art. 141, § 1º, do Código de Trânsito Brasileiro.\n\nArt. 4º São documentos de habilitação: I - a Permissão para Dirigir; II - a Autorização para Conduzir Ciclomotor; e III - a Carteira Nacional de Habilitação - CNH.\n\n§ 1º A Permissão para Dirigir é o documento de habilitação provisório conferido ao candidato aprovado nos exames teórico e de direção veicular, durante o processo de primeira habilitação, constituindo etapa prévia à expedição da Autorização para Conduzir Ciclomotor ou da CNH.\n\n§ 2º A Autorização para Conduzir Ciclomotor é o documento de habilitação definitivo destinado aos condutores de ciclomotor, veículo de duas ou três rodas, provido de motor de combustão interna, cuja cilindrada não exceda a cinquenta centímetros cúbicos, equivalente a 3,05 polegadas cúbicas, ou de motor de propulsão elétrica com potência máxima de quatro quilowatts, e cuja velocidade máxima de fabricação não exceda a cinquenta quilômetros por hora.\n\n§ 3º A CNH é o documento de habilitação definitivo que habilita o condutor a conduzir veículos automotores, conforme a categoria obtida.\n\n§ 4º O prontuário do condutor é o registro histórico integral de todos os dados e eventos de trânsito relativos ao condutor, organizado e mantido pelo órgão máximo executivo de trânsito da União por meio do Registro Nacional de Carteiras de Habilitação - Renach, permanecendo ativo até o óbito do condutor, independentemente da validade ou cancelamento de seu documento de habilitação.\n\n§ 5º A validade da Permissão para Dirigir é de um ano, contado da data de sua expedição.\n\n§ 6º A validade da CNH ou da Autorização para Conduzir Ciclomotor está condicionada ao prazo de vigência do exame de aptidão física e mental.\n\nArt. 5º As categorias de habilitação são aquelas previstas no art. 143, do Código de Trânsito Brasileiro, observadas as normas complementares editadas pelo Contran e pelo órgão máximo executivo de trânsito da União.\n\n§ 1º Além dos condutores com Autorização para Conduzir Ciclomotor, apenas os habilitados na categoria A estão aptos a conduzirem ciclomotores.\n\n§ 2º O exercício de atividade remunerada ao veículo constará no documento de habilitação, na forma disciplinada por esta Resolução.\n\nArt. 6º A expedição dos documentos de habilitação ocorrerá por meio dos seguintes processos:\n\nI - obtenção: processo de formação do candidato à primeira habilitação, destinado à obtenção da Autorização para Conduzir Ciclomotor ou da CNH nas categorias A ou B;\n\nII - mudança de categoria: processo de formação do condutor habilitado que deseja alterar sua categoria entre B, C, D ou E;\n\nIII - adição de categoria: processo de formação do condutor habilitado na categoria A ou detentor de Autorização para Conduzir Ciclomotor que deseja adicionar a categoria B, ou do condutor habilitado nas categorias B, C, D ou E que deseja adicionar a categoria A ou a Autorização para Conduzir Ciclomotor;\n\nIV - renovação: processo em que o condutor habilitado se submete à realização de novos exames de aptidão física e mental, ou de exame toxicológico de larga janela de detecção, quando exigido, com o objetivo de prorrogar a validade de sua habilitação;\n\nV - atualização: processo em que o condutor habilitado requer a atualização de seu documento de habilitação para inclusão, exclusão ou alteração de observações, ou para atualização de seus dados cadastrais, exceto mudança de endereço;\n\nVI - transferência: processo em que o condutor habilitado requer a alteração de seu registro de habilitação para outra Unidade da Federação, em razão de mudança de residência ou domicílio;\n\nVII - reabilitação: processo destinado ao condutor que teve sua CNH cassada e requer sua reabilitação, nos termos do Código de Trânsito Brasileiro;\n\nVIII - emissão de segunda via: processo em que o condutor habilitado requer a emissão de nova via de seu documento de habilitação, nos casos de perda, dano ou extravio, sem quaisquer alterações nos dados constantes do documento original; ou\n\nIX - reconhecimento de documento de habilitação estrangeiro: processo em que o condutor oriundo de país estrangeiro, nele habilitado, requer a expedição de CNH.\n\nArt. 7º O cancelamento do documento de habilitação ocorrerá nas seguintes hipóteses:\n\nI - por solicitação do condutor, independentemente de motivação;\n\nII - por constatação, em processo administrativo, de irregularidade em sua expedição, assegurados o contraditório e a ampla defesa; ou\n\nIII - pelo cometimento de infrações de trânsito impeditivas, conforme o disposto no art. 51, § 1º.\n\n§ 1º O condutor com documento de habilitação cancelado, em qualquer das hipóteses previstas neste artigo, fica impedido de conduzir ciclomotores ou veículos das categorias A, B, C, D ou E em vias terrestres, enquanto perdurar a situação, sendo considerado inabilitado para todos os efeitos legais.\n\n§ 2º A reversão do cancelamento do documento de habilitação, na hipótese do inciso I, do caput, poderá ser requerida pelo condutor, observados os mesmos procedimentos aplicáveis ao processo de renovação.\n\n§ 3º A baixa definitiva do documento de habilitação ocorrerá exclusivamente com o óbito do condutor.\n\nArt. 8º Os documentos de habilitação serão expedidos em meio físico e digital, conforme modelo e elementos de segurança do Anexo I, terão fé pública e equivalerão a documento de identidade em todo o território nacional.\n\n§ 1º A perda de validade do documento de habilitação restringe-se ao exercício do direito de conduzir veículos automotores em vias terrestres, não afetando sua utilização como documento oficial de identificação, ressalvada a hipótese de baixa definitiva, que deverá ser devidamente registrada no Renach.\n\n§ 2º Os documentos de habilitação somente terão validade quando apresentados na forma estabelecida pelo órgão máximo executivo de trânsito da União, em meio digital, ou no original, em meio físico.\n\nArt. 9º A Permissão para Dirigir e a Autorização para Conduzir Ciclomotor adotarão o mesmo modelo da CNH, distinguindo-se da seguinte forma: I - a Permissão para Dirigir será assinalada pela letra \"P\" na lateral direita do anverso do documento; e II - a Autorização para Conduzir Ciclomotor será indicada em campo específico do documento de habilitação.\n\nArt. 10. Os documentos de habilitação conterão dois números de identificação nacional e um número de identificação da Unidade da Federação responsável pela expedição, da seguinte forma: I - número do registro nacional: gerado pelo sistema informatizado da Base Índice Nacional de Condutores - BINCO, composto de nove caracteres e dois dígitos verificadores, único para cada condutor durante toda a sua existência, sendo vedada sua reutilização; II - número do espelho do documento: formado por nove caracteres e um dígito verificador, que identifica cada espelho expedido; e III - número do formulário Renach: identificação da Unidade da Federação referente ao documento de coleta de dados do candidato ou condutor, gerado a cada serviço, composto de onze caracteres, sendo as duas primeiras posições a sigla da Unidade Federativa expedidora.\n\n§ 1º O número do registro nacional é o indexador do prontuário do condutor e estará vinculado ao seu número de inscrição no Cadastro de Pessoas Físicas - CPF."
+      },
+      "explicacao": "**Situação do edital:** a **Resolução 789/2020 (Anexo I)**, do edital, foi **revogada** pela **Resolução CONTRAN 1.020/2025** (junto com a 265/2007, 321/2009, 558/2015, 849/2021, 889/2021, 928 a 930/2022, 933/2022, 983/2022, 1001/2023 e 1008/2024 e o art. 2º da 1009/2024), **em vigor** (publicada em dezembro de 2025). Ela **reformulou o processo de habilitação**: modelo **“mais acessível, flexível, desburocratizado e orientado à segurança viária”**. **Atenção:** pelo texto da resolução, o **curso teórico não tem carga horária mínima** e **o candidato escolhe livremente onde fazê-lo**.\n\n**Quem autoriza veículos de propulsão humana e de tração animal (art. 3º):** os **Municípios** (art. 24, XVIII, e art. 141, § 1º, do CTB).\n\n**TRÊS documentos de habilitação (art. 4º):**\n\n**PERMISSÃO PARA DIRIGIR (PPD):** **documento PROVISÓRIO** dado a quem é **aprovado nos exames teórico e de direção** na **primeira habilitação**. **Validade de UM ANO**, da data de expedição.\n\n**AUTORIZAÇÃO PARA CONDUZIR CICLOMOTOR (ACC):** documento **DEFINITIVO** para **ciclomotor** (**duas ou três rodas**; **motor a combustão de até 50 cm³** ou **motor elétrico de até 4 kW**; **velocidade máxima de fabricação de até 50 km/h**). **Além dos que têm a ACC, só os habilitados na categoria A conduzem ciclomotor** (art. 5º, § 1º).\n\n**CNH:** documento **DEFINITIVO** que habilita a conduzir **veículos automotores**, conforme a **categoria**. **A validade da CNH e da ACC está condicionada ao prazo de vigência do EXAME DE APTIDÃO FÍSICA E MENTAL** (§ 6º).\n\n**Prontuário do condutor (§ 4º):** **registro histórico integral** de dados e eventos de trânsito, mantido pelo **órgão máximo executivo de trânsito da União** por meio do **Renach**, **ativo até o óbito**, **independentemente da validade ou cancelamento** do documento. **Baixa definitiva só com o óbito** (art. 7º, § 3º).\n\n**Categorias (art. 5º):** as do **art. 143 do CTB**. **Atividade remunerada ao veículo** **consta do documento** (observação).\n\n**NOVE processos (art. 6º):** **obtenção** (primeira habilitação: **ACC ou CNH nas categorias A ou B**); **mudança de categoria** (**entre B, C, D ou E**); **adição de categoria** (A ou ACC → B; B, C, D ou E → A ou ACC); **renovação** (novos exames); **atualização** (inclusão, exclusão ou alteração de observações e dados cadastrais, **exceto mudança de endereço**); **transferência** (outra UF, por mudança de residência ou domicílio); **reabilitação** (CNH **cassada**); **segunda via** (perda, dano ou extravio, sem alteração de dados); **reconhecimento de documento estrangeiro**.\n\n**CANCELAMENTO (art. 7º), três hipóteses:** **(I)** **por solicitação do condutor**, sem precisar de motivo; **(II)** **irregularidade na expedição constatada em processo administrativo**, com **contraditório e ampla defesa**; **(III)** **infrações impeditivas** na PPD (art. 51, § 1º). **Efeito:** o condutor fica **impedido de conduzir ciclomotores ou veículos das categorias A, B, C, D ou E** e é considerado **INABILITADO** para todos os efeitos legais. **Reversão do cancelamento a pedido** segue o **procedimento da renovação**.\n\n**O documento (arts. 8º a 10):** **meio físico e digital**, com **fé pública** e **valor de documento de identidade em todo o território nacional**. **Perder a validade como habilitação NÃO tira o valor como identidade** (só a **baixa definitiva** tira). Vale **apresentado em meio digital ou no original físico**. A **PPD** tem o **mesmo modelo da CNH** com a **letra “P” na lateral direita do anverso**; a **ACC** aparece em **campo específico**. **Números:** **registro nacional (BINCO)**: **9 caracteres + 2 dígitos verificadores**, **único durante toda a vida do condutor**, **vedada a reutilização**, **vinculado ao CPF**; **espelho**: **9 caracteres + 1 dígito**; **formulário Renach**: **11 caracteres**, **2 primeiras = sigla da UF**.",
+      "resumo": [
+        "A Res. 1.020/2025 revogou a 789/2020 (e outras) e reformulou o processo de habilitação.",
+        "Documentos: Permissão para Dirigir (provisória, validade de um ano), Autorização para Conduzir Ciclomotor e CNH (definitivas).",
+        "Ciclomotor: duas ou três rodas, até 50 cm³ (ou 4 kW elétrico) e 50 km/h; conduzem além da ACC apenas os habilitados na categoria A.",
+        "A validade da CNH e da ACC depende da vigência do exame de aptidão física e mental.",
+        "Prontuário do condutor: Renach, ativo até o óbito; baixa definitiva só com o óbito.",
+        "Processos: obtenção, mudança, adição, renovação, atualização, transferência, reabilitação, segunda via e reconhecimento de habilitação estrangeira.",
+        "Cancelamento: a pedido, por irregularidade na expedição (com contraditório e ampla defesa) ou por infração impeditiva na PPD; o condutor fica inabilitado.",
+        "Os documentos têm fé pública e valem como identidade; a PPD leva a letra “P”; o número do registro nacional é único e não se reutiliza."
+      ],
+      "macete": "PPD = PROVISÓRIA, 1 ANO, letra “P”. ACC e CNH = DEFINITIVAS; validade = exame médico. Ciclomotor: 50 cm³ / 4 kW / 50 km/h. Cancelar: a PEDIDO · IRREGULARIDADE · INFRAÇÃO na PPD → INABILITADO. Baixa só com ÓBITO. Documento vale como IDENTIDADE.",
+      "pegadinhas": [
+        "Dizer que a Res. 789/2020 continua em vigor (revogada pela 1.020/2025).",
+        "Dizer que a Permissão para Dirigir vale por dois anos (um ano).",
+        "Dizer que a validade da CNH depende do pagamento de taxas (depende da vigência do exame de aptidão física e mental).",
+        "Dizer que o condutor com CNH vencida deixa de ter documento de identidade (o documento vale como identidade; só a baixa definitiva tira).",
+        "Dizer que o cancelamento a pedido exige justificativa (independentemente de motivação).",
+        "Dizer que o ciclomotor tem até 125 cm³ (até 50 cm³)."
+      ],
+      "questoes": [
+        {
+          "id": "a33-q01",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "A Resolução CONTRAN nº 1.020/2025 normatiza a aprendizagem, a habilitação e a expedição de documentos de condutores e o processo de formação do candidato à CNH ou à Autorização para Conduzir Ciclomotor.",
+          "gabarito": "C",
+          "comentario": "Certo. A Resolução CONTRAN nº 1.020/2025 normatiza a aprendizagem, a habilitação e a expedição de documentos de condutores e o processo de formação do candidato à CNH ou à Autorização para Conduzir Ciclomotor, buscando um modelo mais acessível, flexível, desburocratizado e orientado à segurança viária (art. 1º).",
+          "dispositivo": "Res. CONTRAN 1.020/2025, art. 1º"
+        },
+        {
+          "id": "a33-q02",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "A autorização para conduzir veículos de propulsão humana e de tração animal compete aos órgãos executivos de trânsito dos Estados.",
+          "gabarito": "E",
+          "comentario": "Errado. O item trocou “dos Municípios” por “dos Estados”; o correto é “dos Municípios”. (Res. CONTRAN 1.020/2025, art. 3º).",
+          "dispositivo": "Res. CONTRAN 1.020/2025, art. 3º"
+        },
+        {
+          "id": "a33-q03",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "São documentos de habilitação a Permissão para Dirigir, a Autorização para Conduzir Ciclomotor e a Carteira Nacional de Habilitação.",
+          "gabarito": "C",
+          "comentario": "Certo. São documentos de habilitação a Permissão para Dirigir, a Autorização para Conduzir Ciclomotor e a Carteira Nacional de Habilitação (CNH) (art. 4º, I a III).",
+          "dispositivo": "Res. CONTRAN 1.020/2025, art. 4º"
+        },
+        {
+          "id": "a33-q04",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "A Permissão para Dirigir é o documento de habilitação provisório conferido ao candidato aprovado nos exames teórico e de direção veicular, com validade de um ano.",
+          "gabarito": "C",
+          "comentario": "Certo. A Permissão para Dirigir é o documento de habilitação provisório conferido ao candidato aprovado nos exames teórico e de direção, na primeira habilitação, e vale um ano (art. 4º, §§ 1º e 5º). É a etapa que antecede a CNH ou a Autorização para Conduzir Ciclomotor.",
+          "dispositivo": "Res. CONTRAN 1.020/2025, art. 4º"
+        },
+        {
+          "id": "a33-q05",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "A Permissão para Dirigir tem validade de dois anos, contados da data de sua expedição.",
+          "gabarito": "E",
+          "comentario": "Errado. A Permissão para Dirigir vale um ano, contado da expedição, e não dois (art. 4º, § 5º).",
+          "dispositivo": "Res. CONTRAN 1.020/2025, art. 4º, § 5º"
+        },
+        {
+          "id": "a33-q06",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "A Autorização para Conduzir Ciclomotor destina-se a veículos de duas ou três rodas com motor de combustão de até 50 cm³, ou elétrico de até 4 kW, e velocidade máxima de fabricação de até 200 km/h.",
+          "gabarito": "E",
+          "comentario": "Errado. O item trocou “50 km/h” por “200 km/h”; o correto é “50 km/h”. (Res. CONTRAN 1.020/2025, art. 4º, § 2º).",
+          "dispositivo": "Res. CONTRAN 1.020/2025, art. 4º, § 2º"
+        },
+        {
+          "id": "a33-q07",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Além dos condutores com Autorização para Conduzir Ciclomotor, apenas os habilitados na categoria A estão aptos a conduzir ciclomotores.",
+          "gabarito": "C",
+          "comentario": "Certo. Além dos condutores com Autorização para Conduzir Ciclomotor, só os habilitados na categoria A estão aptos a conduzir ciclomotores (art. 5º, § 1º). Quem tem só a categoria B não pode.",
+          "dispositivo": "Res. CONTRAN 1.020/2025, art. 5º, § 1º"
+        },
+        {
+          "id": "a33-q08",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "A validade da CNH e da Autorização para Conduzir Ciclomotor está condicionada ao prazo de vigência do exame de aptidão física e mental.",
+          "gabarito": "C",
+          "comentario": "Certo. A validade da CNH e da Autorização para Conduzir Ciclomotor está condicionada ao prazo de vigência do exame de aptidão física e mental (art. 4º, § 6º). Já a Permissão para Dirigir vale um ano (§ 5º).",
+          "dispositivo": "Res. CONTRAN 1.020/2025, art. 4º, § 6º"
+        },
+        {
+          "id": "a33-q09",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O prontuário do condutor, mantido pelo órgão máximo executivo de trânsito dos Estados por meio do Renach, permanece ativo até o óbito do condutor, independentemente da validade ou cancelamento do seu documento.",
+          "gabarito": "E",
+          "comentario": "Errado. O item trocou “da União” por “dos Estados”; o correto é “da União”. (Res. CONTRAN 1.020/2025, art. 4º, § 4º).",
+          "dispositivo": "Res. CONTRAN 1.020/2025, art. 4º, § 4º"
+        },
+        {
+          "id": "a33-q10",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O processo de mudança de categoria destina-se ao condutor habilitado que deseja alterar sua categoria entre B, C, D ou E.",
+          "gabarito": "C",
+          "comentario": "Certo. O processo de mudança de categoria destina-se ao condutor habilitado que quer alterar sua categoria entre B, C, D ou E (art. 6º, II). Para quem tem A ou a autorização de ciclomotor e quer a B, ou quem tem B a E e quer a A, o processo é o de adição de categoria (inciso III).",
+          "dispositivo": "Res. CONTRAN 1.020/2025, art. 6º, II"
+        },
+        {
+          "id": "a33-q11",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "A adição de categoria permite ao habilitado nas categorias B, C, D ou E acrescentar a categoria A ou a Autorização para Conduzir Ciclomotor.",
+          "gabarito": "C",
+          "comentario": "Certo. A adição de categoria é o processo do condutor habilitado em B, C, D ou E que quer acrescentar a categoria A ou a Autorização para Conduzir Ciclomotor, ou do habilitado em A ou com autorização de ciclomotor que quer adicionar a B (art. 6º, III).",
+          "dispositivo": "Res. CONTRAN 1.020/2025, art. 6º, III"
+        },
+        {
+          "id": "a33-q12",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O processo de reabilitação destina-se ao condutor que teve sua CNH cassada e requer a reabilitação, nos termos do CTB.",
+          "gabarito": "C",
+          "comentario": "Certo. O processo de reabilitação destina-se ao condutor que teve a CNH cassada e requer a reabilitação, nos termos do CTB (art. 6º, VII). Pelo CTB, a reabilitação pode ser pedida depois de decorridos dois anos da cassação.",
+          "dispositivo": "Res. CONTRAN 1.020/2025, art. 6º, VII"
+        },
+        {
+          "id": "a33-q13",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O cancelamento do documento de habilitação pode ocorrer por solicitação do condutor, independentemente de motivação.",
+          "gabarito": "C",
+          "comentario": "Certo. O cancelamento do documento de habilitação pode ocorrer por solicitação do condutor, independentemente de motivação (art. 7º, I). O condutor com o documento cancelado fica inabilitado para todos os efeitos legais (§ 1º).",
+          "dispositivo": "Res. CONTRAN 1.020/2025, art. 7º, I"
+        },
+        {
+          "id": "a33-q14",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O cancelamento a pedido do condutor exige justificativa fundamentada, analisada pelo órgão de trânsito.",
+          "gabarito": "E",
+          "comentario": "Pode ocorrer por solicitação do condutor, independentemente de motivação.",
+          "dispositivo": "Res. CONTRAN 1.020/2025, art. 7º, I"
+        },
+        {
+          "id": "a33-q15",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O condutor com documento de habilitação cancelado fica impedido de conduzir ciclomotores ou veículos das categorias A, B, C, D ou E, sendo considerado inabilitado para todos os efeitos legais.",
+          "gabarito": "C",
+          "comentario": "Certo. O condutor com documento de habilitação cancelado fica impedido de conduzir ciclomotores ou veículos das categorias A, B, C, D ou E, sendo considerado inabilitado para todos os efeitos legais (art. 7º, § 1º).",
+          "dispositivo": "Res. CONTRAN 1.020/2025, art. 7º, § 1º"
+        },
+        {
+          "id": "a33-q16",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "A baixa definitiva do documento de habilitação ocorrerá exclusivamente com o óbito do condutor.",
+          "gabarito": "C",
+          "comentario": "Certo. A baixa definitiva do documento de habilitação ocorre exclusivamente com o óbito do condutor (art. 7º, § 3º). O prontuário permanece ativo até o óbito, mesmo com o documento cancelado (art. 4º, § 4º).",
+          "dispositivo": "Res. CONTRAN 1.020/2025, art. 7º, § 3º",
+          "soSimulado": true
+        },
+        {
+          "id": "a33-q17",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Os documentos de habilitação têm fé pública e equivalem a documento de identidade em todo o território nacional, e a perda de validade como habilitação não afeta o uso como documento oficial de identificação.",
+          "gabarito": "C",
+          "comentario": "Certo. Os documentos de habilitação têm fé pública e equivalem a documento de identidade em todo o território nacional, e a perda de validade como habilitação não afeta seu uso como documento oficial de identificação (art. 8º e § 1º).",
+          "dispositivo": "Res. CONTRAN 1.020/2025, art. 8º",
+          "soSimulado": true
+        },
+        {
+          "id": "a33-q18",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "A Permissão para Dirigir adota o mesmo modelo da CNH, assinalada pela letra “P” na lateral direita do anverso.",
+          "gabarito": "C",
+          "comentario": "Certo. A Permissão para Dirigir adota o mesmo modelo da CNH, assinalada pela letra “P” na lateral direita do anverso (art. 9º, I). Visualmente, é uma CNH com um “P”.",
+          "dispositivo": "Res. CONTRAN 1.020/2025, art. 9º, I",
+          "soSimulado": true
+        },
+        {
+          "id": "a33-q19",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O número do registro nacional do condutor é único durante toda a sua existência, sendo vedada sua reutilização, e está vinculado ao seu CPF.",
+          "gabarito": "C",
+          "comentario": "Certo. O número do registro nacional do condutor é único durante toda a sua existência, sendo vedada a reutilização, e está vinculado ao seu CPF (art. 10, I, e § 1º).",
+          "dispositivo": "Res. CONTRAN 1.020/2025, art. 10",
+          "soSimulado": true
+        },
+        {
+          "id": "a33-q20",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "A Permissão para Dirigir é um documento de habilitação definitivo, com validade de cinco anos.",
+          "gabarito": "E",
+          "comentario": "Errado. A Permissão para Dirigir é documento provisório, com validade de um ano, e não definitivo, com cinco anos (art. 4º, §§ 1º e 5º). Os documentos definitivos são a CNH e a Autorização para Conduzir Ciclomotor.",
+          "dispositivo": "Res. CONTRAN 1.020/2025, art. 4º, §§ 1º e 5º",
+          "soSimulado": true
+        },
+        {
+          "id": "a33-q21",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "A perda de validade do documento de habilitação impede também sua utilização como documento oficial de identificação.",
+          "gabarito": "E",
+          "comentario": "A perda de validade restringe-se ao direito de conduzir; o documento continua valendo como identidade, ressalvada a baixa definitiva.",
+          "dispositivo": "Res. CONTRAN 1.020/2025, art. 8º, § 1º",
+          "soSimulado": true
+        },
+        {
+          "id": "a33-q22",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O ciclomotor, para fins da resolução, é o veículo de duas ou três rodas com motor de combustão de até 125 cm³.",
+          "gabarito": "E",
+          "comentario": "É o de motor de combustão com cilindrada de até 50 cm³ (ou elétrico de até 4 kW) e velocidade máxima de fabricação de até 50 km/h.",
+          "dispositivo": "Res. CONTRAN 1.020/2025, art. 4º, § 2º",
+          "soSimulado": true
+        },
+        {
+          "id": "a33-q23",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O registro nacional do condutor pode ser reutilizado quando o titular falecer, para evitar a perda de numeração.",
+          "gabarito": "E",
+          "comentario": "É único para cada condutor durante toda a sua existência, sendo vedada sua reutilização.",
+          "dispositivo": "Res. CONTRAN 1.020/2025, art. 10, I",
+          "soSimulado": true
+        },
+        {
+          "id": "a33-q24",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "A Autorização para Conduzir Ciclomotor e a Permissão para Dirigir são documentos definitivos, assim como a CNH.",
+          "gabarito": "E",
+          "comentario": "A Permissão para Dirigir é provisória; a ACC e a CNH são definitivas.",
+          "dispositivo": "Res. CONTRAN 1.020/2025, art. 4º",
+          "soSimulado": true
+        }
+      ]
+    },
+    {
+      "id": "a33-b2",
+      "titulo": "Primeira habilitação: etapas, curso teórico livre, exame teórico, aulas práticas e Licença de Aprendizagem (arts. 12 a 40)",
+      "incidencia": "alta",
+      "lei": {
+        "artigo": "Res. CONTRAN 1.020/2025, arts. 12 a 40",
+        "texto": "Art. 12. O processo de obtenção da CNH ou da Autorização para Conduzir Ciclomotor constitui-se das seguintes etapas:\n\nI - requerimento para início do processo;\n\nII - realização do curso teórico;\n\nIII - abertura do formulário Renach e coleta dos dados biométricos;\n\nIV - realização da avaliação psicológica;\n\nV - realização dos exames de aptidão física e mental;\n\nVI - realização do exame teórico;\n\nVII - realização das aulas práticas de direção veicular;\n\nVIII - realização do exame de direção veicular;\n\nIX - expedição da Permissão para Dirigir; e\n\nX - expedição da CNH ou da Autorização para Conduzir Ciclomotor.\n\nArt. 13. O processo de obtenção da CNH ou da Autorização para Conduzir Ciclomotor será encerrado nas seguintes hipóteses: I - expedição da CNH ou da Autorização para Conduzir Ciclomotor; II - solicitação do próprio candidato; III - inaptidão permanente constatada em avaliação psicológica ou em exames de aptidão física e mental; IV - aplicação de medida administrativa ou sanção prevista no Código de Trânsito Brasileiro ou nesta Resolução; V - não preenchimento dos requisitos mínimos definidos no art. 17; ou VI - óbito do candidato.\n\n§ 1º O processo de formação do candidato permanecerá aberto por tempo indeterminado, e será encerrado apenas nos casos estabelecidos no caput.\n\nArt. 14. A transferência do processo de obtenção da CNH ou da Autorização para Conduzir Ciclomotor entre Unidades da Federação será realizada por meio do Renach, e será admitida somente em caso de alteração de residência ou domicílio para outra Unidade da Federação.\n\nArt. 17. O condutor deverá preencher os seguintes requisitos, que serão verificados ao longo do processo de formação: I - ser penalmente imputável; II - saber ler e escrever; III - possuir documento de identificação reconhecido por Lei; e IV - estar inscrito no Cadastro de Pessoas Físicas - CPF.\n\nArt. 20. Formalizado o requerimento para início do processo de formação, o candidato poderá iniciar o curso teórico, observado o disposto no art. 19, parágrafo único, junto aos seguintes órgãos ou entidades: I - órgão máximo executivo de trânsito da União, realizado na modalidade de Educação a Distância - EaD, do tipo assíncrono; II - autoescolas, realizado na modalidade presencial ou de EaD, dos tipos síncrono ou assíncrono; III - entidades especializadas de ensino EaD; IV - Escolas Públicas de Trânsito; ou V - órgãos ou entidades integrantes do Sistema Nacional de Trânsito.\n\n§ 2º A escolha de que trata o caput caberá exclusivamente ao candidato, que poderá optar, de forma livre e consciente, pelo órgão ou entidade, bem como pela modalidade de aprendizagem que melhor atendam às suas necessidades e preferências, sendo facultada a combinação de mais de uma opção de formação, de modo concomitante ou sucessivo.\n\nArt. 21. Os cursos teóricos destinados ao processo de obtenção da CNH ou da Autorização para Conduzir Ciclomotor não estão sujeitos à carga horária mínima pré-definida, podendo sua duração e estrutura ser livremente estabelecidas pelos órgãos ou entidades de que trata o art. 20, desde que observem o conteúdo didático-pedagógico e as diretrizes fixadas pelo órgão máximo executivo de trânsito da União.\n\nArt. 23. O certificado de conclusão do curso teórico destina-se unicamente a comprovar a participação do candidato em uma das etapas formativas do processo de habilitação, não servindo como prova de domínio dos conteúdos, cuja avaliação compete exclusivamente ao órgão ou entidade executivo de trânsito, por meio dos exames teóricos.\n\nArt. 25. Para a obtenção da Autorização para Conduzir Ciclomotor ou da CNH, é obrigatória a abertura do formulário Renach e a coleta de dados biométricos do interessado junto ao órgão ou entidade executivo de trânsito do Estado e do Distrito Federal com circunscrição sobre o local de residência ou domicílio indicado pelo candidato no Renach.\n\n§ 1º Para os fins desta Resolução, consideram-se dados biométricos os registros da imagem facial, da assinatura e das impressões digitais do interessado.\n\nArt. 30. A avaliação psicológica e os exames de aptidão física e mental observarão o disposto em regulamento específico.\n\nParágrafo único. Tripulantes de aeronaves estarão dispensados dos exames de que trata o caput, seja na condição de candidatos ou de condutores, desde que apresentem Certificado Médico Aeronáutico válido, conforme regulamento da Agência Nacional de Aviação Civil - ANAC, ou cartão de saúde expedido pelas Forças Armadas.\n\nArt. 31. Os exames teóricos consistem em provas objetivas, compostas por questões escritas de múltipla escolha, com quatro alternativas de resposta e apenas uma correta.\n\n§ 2º Os exames deverão ser realizados de forma individual, sendo expressamente vedado ao candidato recorrer a qualquer tipo de consulta.\n\nArt. 32. § 1º Os exames teóricos classificam-se em: I - quanto ao formato: a) físico: quando disponibilizados em meio impresso; b) eletrônico: quando disponibilizados em ambiente digital; II - quanto à forma de aplicação: a) presencial: em local e horário previamente designados, sob supervisão direta de preposto do órgão ou entidade executivo de trânsito competente; b) híbrida: em local e horário previamente designados, sob monitoramento eletrônico; ou c) remota: em local e horário de escolha do candidato, sob monitoramento eletrônico.\n\n§ 4º A realização dos exames teóricos em formato físico ocorrerá apenas em caráter excepcional.\n\nArt. 33. As questões que compõem os exames teóricos serão extraídas do Banco Nacional de Questões, organizado e mantido pelo órgão máximo executivo de trânsito da União.\n\n§ 1º Os exames teóricos conterão trinta questões, distribuídas conforme critérios estabelecidos pelo órgão máximo executivo de trânsito da União.\n\n§ 2º A duração dos exames teóricos será de, no mínimo, uma hora, sendo obrigatoriamente dobrada para candidatos com dislexia, transtorno do déficit de atenção com hiperatividade - TDAH ou transtorno do espectro autista - TEA.\n\nArt. 34. Para aprovação nos exames teóricos, o candidato deverá alcançar aproveitamento mínimo de vinte acertos.\n\n§ 1º O candidato reprovado nos exames teóricos poderá submeter-se a novas avaliações, sem limitação de tentativas, até obter aprovação, sendo que a segunda tentativa poderá ser realizada sem a cobrança de taxas adicionais.\n\nArt. 35. O registro no Renach do resultado de aprovação nos exames teóricos resultará na expedição da Licença de Aprendizagem pelo órgão máximo executivo de trânsito da União, permitindo ao candidato iniciar suas aulas práticas de direção veicular em vias terrestres em veículos da categoria pretendida, com supervisão direta por instrutor de trânsito.\n\n§ 2º A Licença de Aprendizagem será expedida exclusivamente em meio digital, e estará disponível ao candidato e instrutores responsáveis pelas aulas práticas de direção veicular por meio dos canais oficiais do órgão máximo executivo de trânsito da União.\n\n§ 3º A Licença de Aprendizagem terá validade até o término do processo de formação do candidato, podendo, contudo, ser cassada nas hipóteses previstas nesta Resolução.\n\n§ 4º As aulas práticas de direção veicular serão obrigatórias para a obtenção da CNH, sendo dispensadas apenas nos processos destinados à obtenção da Autorização para Conduzir Ciclomotor.\n\nArt. 37. As aulas práticas de direção veicular em vias terrestres somente poderão ocorrer: I - com o candidato portando sua respectiva Licença de Aprendizagem; II - nos termos, horários e locais estabelecidos pelo órgão ou entidade executivo de trânsito; e III - sob acompanhamento e supervisão permanente de instrutor de trânsito devidamente autorizado pelo órgão ou entidade executivo de trânsito competente.\n\nParágrafo único. O candidato deverá apresentar a Licença de Aprendizagem sempre que solicitado pelo instrutor de trânsito responsável ou pela autoridade ou agente da autoridade de trânsito, no momento da fiscalização.\n\nArt. 38. O curso de aulas práticas de direção veicular deverá observar carga horária mínima de duas horas, podendo ser cumprida de forma contínua ou fracionada.\n\n§ 3º Os candidatos que optarem pela obtenção concomitante da habilitação nas categorias A e B, deverão cumprir carga horária mínima de duas horas de aulas práticas para cada categoria.\n\nArt. 39. O veículo utilizado nas aulas práticas poderá ser disponibilizado pelo instrutor de trânsito ou pelo próprio candidato, observados os requisitos definidos nesta Resolução."
+      },
+      "explicacao": "**Etapas da primeira habilitação (art. 12), nesta ordem:** **(I)** requerimento; **(II)** **curso teórico**; **(III)** **abertura do formulário Renach e coleta biométrica**; **(IV)** **avaliação psicológica**; **(V)** **exames de aptidão física e mental**; **(VI)** **exame teórico**; **(VII)** **aulas práticas**; **(VIII)** **exame de direção veicular**; **(IX)** **expedição da Permissão para Dirigir**; **(X)** **expedição da CNH ou da ACC**. **Tudo é registrado no Renach.**\n\n**Requisitos do candidato (art. 17):** **penalmente imputável**; **saber ler e escrever**; **documento de identificação reconhecido por lei**; **CPF**. São verificados **na abertura do formulário Renach**.\n\n**O processo de formação fica aberto por tempo INDETERMINADO** (art. 13, § 1º) e **só se encerra** por: **expedição do documento**, **pedido do candidato**, **inaptidão permanente** (psicológica ou médica), **sanção ou medida administrativa**, **não preenchimento dos requisitos** ou **óbito**. **Transferência entre UFs** só com **mudança de residência ou domicílio**, pelo Renach, **aproveitando as etapas concluídas**.\n\n**CURSO TEÓRICO (arts. 20 a 24): LIVRE ESCOLHA do candidato.** Pode ser feito: no **órgão máximo executivo de trânsito da União (EaD assíncrono)**, em **autoescolas** (presencial ou EaD), em **entidades de EaD**, em **Escolas Públicas de Trânsito** ou em **órgãos do SNT**; **pode combinar opções**. **NÃO há carga horária mínima pré-definida** (art. 21). **O certificado só comprova a participação**, **não o domínio do conteúdo**, que é avaliado **pelo órgão de trânsito nos exames teóricos** (art. 23).\n\n**Renach e biometria (art. 25):** **obrigatórios** e feitos **presencialmente** no órgão de trânsito da **UF de residência ou domicílio**; **dados biométricos = imagem facial, assinatura e impressões digitais**; **só depois** seguem a **avaliação psicológica** e os **exames de aptidão física e mental**. **Tripulantes de aeronaves** ficam **dispensados** desses exames com **Certificado Médico Aeronáutico válido (ANAC)** ou **cartão de saúde das Forças Armadas** (art. 30).\n\n**EXAME TEÓRICO (arts. 31 a 34):** **questões de múltipla escolha com QUATRO alternativas e UMA correta**; **individual, sem consulta**; **30 questões** do **Banco Nacional de Questões**; **duração mínima de 1 hora**, **DOBRADA para candidatos com dislexia, TDAH ou TEA**; **aprovação com no mínimo 20 acertos**; **sem limite de tentativas**, e **a segunda tentativa não paga taxa adicional**. **Formatos:** **físico** (excepcional) ou **eletrônico**; **aplicação** **presencial**, **híbrida** ou **remota**.\n\n**LICENÇA DE APRENDIZAGEM (art. 35):** expedida **pelo órgão máximo executivo de trânsito da União** **após a aprovação no exame teórico**, **só em meio DIGITAL**, com **validade até o fim do processo de formação** (pode ser **cassada**); **permite as aulas práticas em vias terrestres, com supervisão direta de instrutor**. **Aulas práticas são OBRIGATÓRIAS para a CNH**, **dispensadas só para a ACC**.\n\n**AULAS PRÁTICAS (arts. 36 a 40):** com **instrutor autônomo**, de **autoescola**, de **Escola Pública de Trânsito** ou de **órgão do SNT**; **candidato porta a Licença** e a **apresenta ao instrutor ou ao AGENTE DA AUTORIDADE DE TRÂNSITO na fiscalização** (art. 37, p. único); **supervisão permanente de instrutor autorizado**; **carga horária mínima de 2 HORAS**, contínuas ou fracionadas (**2 horas para CADA categoria** se A e B juntas); **o veículo pode ser do instrutor ou do candidato**.",
+      "resumo": [
+        "Etapas: requerimento, curso teórico, Renach e biometria, avaliação psicológica, exames médicos, exame teórico, aulas práticas, exame de direção, Permissão para Dirigir e CNH ou ACC.",
+        "Requisitos: penalmente imputável, saber ler e escrever, documento de identificação e CPF.",
+        "O curso teórico é de livre escolha (União em EaD assíncrono, autoescola, entidades de EaD, Escolas Públicas de Trânsito, órgãos do SNT), sem carga horária mínima; o certificado só comprova participação.",
+        "Renach e biometria (face, assinatura e digitais) presenciais, antes da avaliação psicológica e dos exames médicos.",
+        "Exame teórico: 30 questões de 4 alternativas; mínimo de 20 acertos; 1 hora (dobrada para dislexia, TDAH e TEA); sem limite de tentativas, segunda sem taxa.",
+        "Licença de Aprendizagem: digital, expedida pela União após o exame teórico, válida até o fim do processo; permite aulas práticas com instrutor.",
+        "Aulas práticas: obrigatórias para a CNH (dispensadas para a ACC); mínimo de 2 horas (2 por categoria se A e B juntas); o candidato apresenta a Licença à fiscalização."
+      ],
+      "macete": "TEÓRICO: 30 questões · 4 alternativas · mínimo 20 acertos · 1 h (dobra p/ dislexia, TDAH, TEA) · sem limite de tentativas (2ª sem taxa). CURSO TEÓRICO: livre, SEM carga mínima. AULA PRÁTICA: mínimo 2 h (A+B = 2 h cada). LICENÇA DE APRENDIZAGEM: digital, da União.",
+      "pegadinhas": [
+        "Dizer que a autoescola é obrigatória (o candidato escolhe livremente onde fazer o curso teórico, e pode usar o curso da União em EaD).",
+        "Dizer que o curso teórico tem carga horária mínima de 45 horas (não está sujeito a carga horária mínima).",
+        "Dizer que o exame teórico tem 40 questões e 5 alternativas (30 questões, 4 alternativas, 1 correta).",
+        "Dizer que a aprovação exige 70% de acerto de 30 questões, ou seja, 21 (são vinte acertos).",
+        "Dizer que o candidato reprovado só pode repetir o exame três vezes (sem limite de tentativas).",
+        "Dizer que a Licença de Aprendizagem é impressa e expedida pelo Detran (digital, da União).",
+        "Dizer que as aulas práticas também são obrigatórias para a ACC (dispensadas na ACC)."
+      ],
+      "questoes": [
+        {
+          "id": "a33-q25",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "A abertura do formulário Renach e a coleta de dados biométricos são obrigatórias para a obtenção da CNH ou da Autorização para Conduzir Ciclomotor.",
+          "gabarito": "C",
+          "comentario": "Certo. A abertura do formulário Renach e a coleta dos dados biométricos são etapas obrigatórias do processo de obtenção da CNH ou da Autorização para Conduzir Ciclomotor (art. 25, e art. 12, III). A coleta ocorre depois do curso teórico e antes da avaliação psicológica.",
+          "dispositivo": "Res. CONTRAN 1.020/2025, art. 25"
+        },
+        {
+          "id": "a33-q26",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Para obter a CNH, o candidato deve ser penalmente imputável, saber ler e escrever, possuir documento de identificação reconhecido por lei e estar inscrito no CPF.",
+          "gabarito": "C",
+          "comentario": "Certo. Para obter a CNH, o candidato deve ser penalmente imputável, saber ler e escrever, possuir documento de identificação reconhecido por lei e estar inscrito no CPF (art. 17, I a IV). Esses requisitos são verificados ao longo do processo de formação.",
+          "dispositivo": "Res. CONTRAN 1.020/2025, art. 17"
+        },
+        {
+          "id": "a33-q27",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O processo de formação do candidato permanece aberto por tempo indeterminado e é encerrado apenas nas hipóteses previstas na resolução.",
+          "gabarito": "C",
+          "comentario": "Certo. O processo de formação do candidato permanece aberto por tempo indeterminado e só se encerra nos casos do art. 13 (expedição do documento, solicitação do candidato, inaptidão permanente, medida administrativa ou sanção, requisitos não preenchidos ou óbito) (art. 13, § 1º).",
+          "dispositivo": "Res. CONTRAN 1.020/2025, art. 13"
+        },
+        {
+          "id": "a33-q28",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "A escolha do órgão ou entidade e da modalidade do curso teórico cabe exclusivamente ao candidato, que pode combinar mais de uma opção de formação.",
+          "gabarito": "C",
+          "comentario": "Certo. A escolha do órgão ou entidade e da modalidade do curso teórico cabe exclusivamente ao candidato, que opta livre e conscientemente e pode combinar mais de uma opção de formação, de modo concomitante ou sucessivo (art. 20, § 2º). As opções incluem o curso EaD do órgão máximo da União, autoescolas, entidades de EaD e escolas públicas de trânsito.",
+          "dispositivo": "Res. CONTRAN 1.020/2025, art. 20, § 2º"
+        },
+        {
+          "id": "a33-q29",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O curso teórico pode ser realizado no órgão máximo executivo de trânsito dos Estados, na modalidade de Educação a Distância do tipo assíncrono.",
+          "gabarito": "E",
+          "comentario": "Errado. O item trocou “da União” por “dos Estados”; o correto é “da União”. (Res. CONTRAN 1.020/2025, art. 20, I).",
+          "dispositivo": "Res. CONTRAN 1.020/2025, art. 20, I"
+        },
+        {
+          "id": "a33-q30",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "A matrícula em autoescola é obrigatória para a realização do curso teórico.",
+          "gabarito": "E",
+          "comentario": "A escolha é livre; o curso pode ser feito no órgão da União (EaD), em entidades de EaD, em Escolas Públicas de Trânsito ou em órgãos do SNT.",
+          "dispositivo": "Res. CONTRAN 1.020/2025, art. 20"
+        },
+        {
+          "id": "a33-q31",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Os cursos teóricos não estão sujeitos à carga horária mínima pré-definida.",
+          "gabarito": "C",
+          "comentario": "Certo. Os cursos teóricos para obter a CNH ou a Autorização para Conduzir Ciclomotor não estão sujeitos a carga horária mínima pré-definida: a duração e a estrutura são estabelecidas livremente pelo órgão ou entidade, desde que observem o conteúdo didático-pedagógico e as diretrizes do órgão máximo da União (art. 21).",
+          "dispositivo": "Res. CONTRAN 1.020/2025, art. 21"
+        },
+        {
+          "id": "a33-q32",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O certificado de conclusão do curso teórico serve como prova de domínio dos conteúdos, dispensando o exame teórico.",
+          "gabarito": "E",
+          "comentario": "Destina-se unicamente a comprovar a participação; o domínio é avaliado pelo órgão de trânsito por meio dos exames teóricos.",
+          "dispositivo": "Res. CONTRAN 1.020/2025, art. 23"
+        },
+        {
+          "id": "a33-q33",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Consideram-se dados biométricos os registros da imagem facial, da assinatura e das impressões digitais do interessado.",
+          "gabarito": "C",
+          "comentario": "Certo. Consideram-se dados biométricos os registros da imagem facial, da assinatura e das impressões digitais do interessado (art. 25, § 1º).",
+          "dispositivo": "Res. CONTRAN 1.020/2025, art. 25, § 1º"
+        },
+        {
+          "id": "a33-q34",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Os tripulantes de aeronaves estão dispensados da avaliação psicológica e dos exames de aptidão física e mental se apresentarem Certificado Médico Aeronáutico válido ou cartão de saúde das Forças Armadas.",
+          "gabarito": "C",
+          "comentario": "Certo. Os tripulantes de aeronaves ficam dispensados da avaliação psicológica e dos exames de aptidão física e mental se apresentarem Certificado Médico Aeronáutico válido ou cartão de saúde das Forças Armadas (art. 30, parágrafo único).",
+          "dispositivo": "Res. CONTRAN 1.020/2025, art. 30"
+        },
+        {
+          "id": "a33-q35",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Os exames teóricos consistem em provas de múltipla escolha, com quatro alternativas de resposta e apenas uma correta.",
+          "gabarito": "C",
+          "comentario": "Certo. Os exames teóricos são provas de múltipla escolha, com quatro alternativas de resposta e apenas uma correta (art. 31).",
+          "dispositivo": "Res. CONTRAN 1.020/2025, art. 31"
+        },
+        {
+          "id": "a33-q36",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Os exames teóricos conterão cinquenta questões, extraídas do Banco Nacional de Questões.",
+          "gabarito": "E",
+          "comentario": "Errado. Os exames teóricos contêm trinta questões do Banco Nacional de Questões, e não cinquenta (art. 33, § 1º). A aprovação exige vinte acertos (art. 34).",
+          "dispositivo": "Res. CONTRAN 1.020/2025, art. 33, § 1º"
+        },
+        {
+          "id": "a33-q37",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "A duração dos exames teóricos será de no mínimo uma hora, obrigatoriamente dobrada para candidatos com dislexia, TDAH ou transtorno do espectro autista.",
+          "gabarito": "C",
+          "comentario": "Certo. A duração dos exames teóricos é de no mínimo uma hora, e é obrigatoriamente dobrada para candidatos com dislexia, TDAH ou transtorno do espectro autista (art. 33, § 2º).",
+          "dispositivo": "Res. CONTRAN 1.020/2025, art. 33, § 2º"
+        },
+        {
+          "id": "a33-q38",
+          "tipo": "me",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Para aprovação nos exames teóricos, o candidato deverá alcançar aproveitamento mínimo de:",
+          "opcoes": [
+            "quinze acertos.",
+            "dezoito acertos.",
+            "vinte acertos.",
+            "vinte e quatro acertos.",
+            "vinte e sete acertos."
+          ],
+          "gabarito": "C",
+          "comentario": "Alternativa C. Para aprovação nos exames teóricos, o candidato deve alcançar o mínimo de vinte acertos, em prova de trinta questões (art. 34). Isso equivale a cerca de dois terços de acerto.",
+          "dispositivo": "Res. CONTRAN 1.020/2025, art. 34"
+        },
+        {
+          "id": "a33-q39",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O candidato reprovado nos exames teóricos poderá repeti-los sem limitação de tentativas, e a segunda tentativa poderá ser realizada sem cobrança de taxas adicionais.",
+          "gabarito": "C",
+          "comentario": "Certo. O candidato reprovado nos exames teóricos pode repeti-los sem limitação de tentativas, e a segunda tentativa pode ser feita sem cobrança de taxas adicionais (art. 34, § 1º).",
+          "dispositivo": "Res. CONTRAN 1.020/2025, art. 34, § 1º"
+        },
+        {
+          "id": "a33-q40",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O candidato reprovado nos exames teóricos só pode repeti-los por três vezes, pagando taxa em todas as tentativas.",
+          "gabarito": "E",
+          "comentario": "Não há limitação de tentativas, e a segunda tentativa pode ser feita sem taxa adicional.",
+          "dispositivo": "Res. CONTRAN 1.020/2025, art. 34, § 1º",
+          "soSimulado": true
+        },
+        {
+          "id": "a33-q41",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "A aprovação no exame teórico resulta na expedição, pelo órgão máximo executivo de trânsito dos Estados, da Licença de Aprendizagem, expedida exclusivamente em meio digital.",
+          "gabarito": "E",
+          "comentario": "Errado. O item trocou “da União” por “dos Estados”; o correto é “da União”. (Res. CONTRAN 1.020/2025, art. 35).",
+          "dispositivo": "Res. CONTRAN 1.020/2025, art. 35",
+          "soSimulado": true
+        },
+        {
+          "id": "a33-q42",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "As aulas práticas de direção veicular são obrigatórias para a obtenção da CNH e dispensadas apenas nos processos de obtenção da Autorização para Conduzir Ciclomotor.",
+          "gabarito": "C",
+          "comentario": "Certo. As aulas práticas de direção veicular são obrigatórias para obter a CNH e dispensadas apenas no processo da Autorização para Conduzir Ciclomotor (art. 35, § 4º). Por isso o exame de direção do ciclomotor vem logo depois dos exames teóricos (art. 41, II).",
+          "dispositivo": "Res. CONTRAN 1.020/2025, art. 35, § 4º",
+          "soSimulado": true
+        },
+        {
+          "id": "a33-q43",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O candidato deve apresentar a Licença de Aprendizagem sempre que solicitado pelo instrutor ou pela autoridade ou agente da autoridade de trânsito, no momento da fiscalização.",
+          "gabarito": "C",
+          "comentario": "Certo. O candidato deve apresentar a Licença de Aprendizagem sempre que o instrutor ou a autoridade ou agente de trânsito solicitar, no momento da fiscalização (art. 37, parágrafo único).",
+          "dispositivo": "Res. CONTRAN 1.020/2025, art. 37, p. único",
+          "soSimulado": true
+        },
+        {
+          "id": "a33-q44",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "As aulas práticas devem ter carga horária mínima de duas horas, e quem opta pelas categorias A e B ao mesmo tempo deve cumprir seis horas para cada categoria.",
+          "gabarito": "E",
+          "comentario": "Errado. O item trocou “duas horas” por “seis horas”; o correto é “duas horas”. (Res. CONTRAN 1.020/2025, art. 38).",
+          "dispositivo": "Res. CONTRAN 1.020/2025, art. 38",
+          "soSimulado": true
+        },
+        {
+          "id": "a33-q45",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O curso teórico exige carga horária mínima de 45 horas, em qualquer modalidade.",
+          "gabarito": "E",
+          "comentario": "Os cursos teóricos não estão sujeitos à carga horária mínima pré-definida.",
+          "dispositivo": "Res. CONTRAN 1.020/2025, art. 21",
+          "soSimulado": true
+        },
+        {
+          "id": "a33-q46",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "A Licença de Aprendizagem é expedida em meio físico pelo órgão de trânsito do Estado, após o exame médico.",
+          "gabarito": "E",
+          "comentario": "É expedida pelo órgão máximo executivo de trânsito da União, exclusivamente em meio digital, após a aprovação nos exames teóricos.",
+          "dispositivo": "Res. CONTRAN 1.020/2025, art. 35",
+          "soSimulado": true
+        },
+        {
+          "id": "a33-q47",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "A duração do exame teórico é de no máximo uma hora, igual para todos os candidatos.",
+          "gabarito": "E",
+          "comentario": "É de no mínimo uma hora, obrigatoriamente dobrada para candidatos com dislexia, TDAH ou TEA.",
+          "dispositivo": "Res. CONTRAN 1.020/2025, art. 33, § 2º",
+          "soSimulado": true
+        },
+        {
+          "id": "a33-q48",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O candidato que optar por obter as categorias A e B concomitantemente cumpre apenas duas horas de aulas práticas no total.",
+          "gabarito": "E",
+          "comentario": "Deve cumprir duas horas de aulas práticas para cada categoria.",
+          "dispositivo": "Res. CONTRAN 1.020/2025, art. 38, § 3º",
+          "soSimulado": true
+        },
+        {
+          "id": "a33-q49",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "A avaliação psicológica e os exames de aptidão física e mental podem ser feitos antes da abertura do formulário Renach e da coleta biométrica.",
+          "gabarito": "E",
+          "comentario": "O prosseguimento com esses exames somente ocorre após a abertura do formulário Renach e a coleta dos dados biométricos.",
+          "dispositivo": "Res. CONTRAN 1.020/2025, art. 25, § 2º",
+          "soSimulado": true
+        }
+      ]
+    },
+    {
+      "id": "a33-b3",
+      "titulo": "Exame de direção, Permissão para Dirigir de um ano, CNH automática e infrações impeditivas (arts. 41 a 51)",
+      "incidencia": "alta",
+      "lei": {
+        "artigo": "Res. CONTRAN 1.020/2025, arts. 41 a 51",
+        "texto": "Art. 41. O candidato poderá realizar o exame de direção veicular junto ao órgão ou entidade executivo de trânsito competente: I - após o registro, no Renach, da carga horária mínima de aulas práticas de direção veicular, nos processos de obtenção da CNH, nas categorias A ou B; ou II - após o registro, no Renach, do resultado de aprovação nos exames teóricos, nos processos de obtenção da Autorização para Conduzir Ciclomotor.\n\nArt. 42. O exame de direção veicular será aplicado pelo órgão ou entidade executivo de trânsito com circunscrição sobre o local de residência ou domicilio indicado pelo candidato no Renach, e consistirá na condução do veículo pelo candidato em trajeto previamente definido pelo órgão ou entidade executivo de trânsito competente.\n\nArt. 43. Durante a realização do exame, o candidato será acompanhado por preposto indicado pelo órgão ou entidade executivo de trânsito competente, responsável exclusivamente por: I - transmitir as instruções necessárias à execução do trajeto estabelecido; II - zelar pela segurança do candidato e dos demais usuários da via; e III - registrar as ocorrências relevantes para subsidiar a avaliação da comissão examinadora.\n\n§ 1º A avaliação do exame caberá exclusivamente à comissão de exame de direção veicular, designada pelo órgão ou entidade executivo de trânsito competente, composta por três membros, sendo que pelo menos um deles deverá possuir habilitação na categoria igual ou superior à pretendida pelo candidato.\n\n§ 2º O exame poderá ser submetido a monitoramento eletrônico. § 3º Quando adotado o monitoramento eletrônico dos exames, é direito do candidato ter acesso a todas as informações eletrônicas geradas, podendo utilizá-las em eventual contestação dos resultados.\n\nArt. 44. Os veículos utilizados na realização dos exames de direção veicular poderão ser disponibilizados pelo órgão ou entidade executivo de trânsito competente ou pelo próprio candidato, admitida, em ambos os casos, a utilização de veículo de propriedade de terceiros.\n\nArt. 45. O resultado do exame de direção veicular será expresso em nota variável, iniciando o candidato com pontuação zero, que será acrescida conforme as infrações de trânsito cometidas durante o exame.\n\n§ 1º Cada infração de trânsito cometida corresponderá a um ponto, multiplicado pelo respectivo peso, variável de um a seis, da seguinte forma: I - peso um: infração de trânsito de natureza leve; II - peso dois: infração de trânsito de natureza média; III - peso quatro: infração de trânsito de natureza grave; e IV - peso seis: infração de trânsito de natureza gravíssima.\n\n§ 2º A decisão final sobre o resultado do exame, inclusive quanto à sua interrupção, compete exclusivamente à comissão de exame de direção veicular.\n\nArt. 46. O exame poderá ser interrompido pela comissão de exame de direção veicular quando o candidato: I - demonstrar incapacidade técnica para dar continuidade segura ao trajeto, por imperícia reiterada que impeça a execução dos comandos básicos de direção; ou II - apresentar manifesta instabilidade emocional ou comportamento incompatível com a realização do exame.\n\nParágrafo único. No caso disposto no caput, o exame será considerado não concluído, sem atribuição de nota, devendo o motivo da interrupção ser devidamente registrado pela comissão de exame de direção veicular.\n\nArt. 47. Para aprovação no exame de direção veicular, o candidato deverá ter nota atribuída não superior a dez pontos.\n\n§ 2º O candidato reprovado poderá submeter-se a novas avaliações, sem limitação de tentativas, até alcançar aprovação, sendo que a segunda tentativa poderá ser agendada sem a cobrança de taxas adicionais.\n\n§ 3º O candidato terá direito a nova tentativa no mesmo dia, desde que haja disponibilidade operacional para sua realização.\n\nArt. 48. A expedição da Permissão para Dirigir ocorrerá a partir do registro do resultado de aprovação no exame de direção veicular no Renach, sem a necessidade de solicitação pelo candidato.\n\n§ 3º A partir da expedição da Permissão para Dirigir, o candidato passa a ter a condição de condutor, estando apto a conduzir, em vias terrestres, veículos correspondentes à categoria obtida, sem a necessidade de acompanhamento por instrutor de trânsito, observadas as disposições do Código de Trânsito Brasileiro e os regulamentos do Contran.\n\nArt. 49. A Permissão para Dirigir terá validade de um ano, contado da data de expedição do documento.\n\nParágrafo único. Durante o período de que trata o caput, o condutor não poderá cometer infrações de trânsito de natureza grave ou gravíssima ou ser reincidente em infrações de trânsito de natureza média.\n\nArt. 50. A expedição da CNH ou da Autorização para Conduzir Ciclomotor ocorrerá de forma automática, em substituição à Permissão para Dirigir, após o término do prazo de validade de um ano, previsto no art. 49, sem necessidade de requerimento pelo condutor.\n\nArt. 51. O cometimento de infração de natureza grave ou gravíssima, ou a reincidência em infração de natureza média, durante o período de validade da Permissão para Dirigir, não impede a expedição automática da CNH ou da Autorização para Conduzir Ciclomotor, enquanto não houver decisão administrativa definitiva quanto à penalidade aplicada.\n\n§ 1º Sobrevindo decisão administrativa definitiva que confirme a infração impeditiva, a CNH ou a Autorização para Conduzir Ciclomotor será cancelada de ofício pelo órgão ou entidade executivo de trânsito competente, nos termos do art. 7º.\n\n§ 2º Na hipótese prevista no § 1º, o candidato deverá reiniciar integralmente o processo de habilitação, caso ainda manifeste interesse em obter a CNH ou a Autorização para Conduzir Ciclomotor."
+      },
+      "explicacao": "**Quando pode fazer o EXAME DE DIREÇÃO (art. 41):** **CNH nas categorias A ou B:** **depois do registro no Renach da carga horária mínima de aulas práticas**; **ACC:** **depois do registro da aprovação nos exames teóricos** (não há aulas práticas).\n\n**Como é (arts. 42 a 44):** aplicado pelo **órgão de trânsito da UF de residência ou domicílio**, em **trajeto previamente definido**. **Preposto** acompanha **só** para **transmitir instruções do trajeto**, **zelar pela segurança** e **registrar ocorrências** (**não avalia**). **Quem avalia é a COMISSÃO de exame de direção veicular**: **3 membros**, **pelo menos um habilitado na categoria igual ou superior à pretendida**. Pode haver **monitoramento eletrônico**, e **o candidato tem direito de acesso a todas as informações geradas** para **contestar** o resultado. **O veículo** pode ser **do órgão ou do candidato**, **inclusive de terceiros**.\n\n**NOTA DO EXAME (art. 45): começa em ZERO e SOBE com cada infração**: **cada infração = 1 ponto × peso**: **leve = 1; média = 2; grave = 4; gravíssima = 6**. **APROVADO: nota NÃO SUPERIOR A 10 PONTOS** (art. 47). **A decisão final é só da comissão.** **Interrupção (art. 46):** por **imperícia reiterada** que impeça os comandos básicos, ou **instabilidade emocional ou comportamento incompatível**; o exame fica **não concluído, sem nota**. **Sem limite de tentativas**, **segunda sem taxa**, e **nova tentativa no MESMO DIA** se houver disponibilidade (art. 47, §§ 2º e 3º). **Exemplo:** duas infrações médias (4) + uma grave (4) + duas leves (2) = **10 pontos: aprovado**; uma gravíssima (6) + uma grave (4) + uma leve (1) = **11: reprovado**.\n\n**PERMISSÃO PARA DIRIGIR (arts. 48 e 49):** **expedida automaticamente** após a aprovação, **sem pedido**. **Com ela o candidato passa a ser CONDUTOR e dirige SEM instrutor**, na categoria obtida. **Validade de UM ANO.** **Durante esse ano, o condutor NÃO pode cometer infração GRAVE ou GRAVÍSSIMA nem ser REINCIDENTE em infração MÉDIA.**\n\n**CNH AUTOMÁTICA (arts. 50 e 51):** **após o prazo de um ano**, a **CNH (ou a ACC) é expedida AUTOMATICAMENTE**, **sem requerimento**, **em substituição à PPD**. **Se houve infração impeditiva** (grave, gravíssima ou média reincidente) **durante a PPD**, a **CNH ainda sai automática ENQUANTO NÃO houver decisão administrativa DEFINITIVA** sobre a penalidade. **Se a decisão definitiva confirmar a infração impeditiva, a CNH é CANCELADA DE OFÍCIO** (art. 7º) e o candidato **reinicia INTEGRALMENTE o processo**, se ainda tiver interesse.",
+      "resumo": [
+        "Exame de direção após o registro das aulas práticas (A e B) ou da aprovação no teórico (ACC).",
+        "O preposto transmite instruções, zela pela segurança e registra ocorrências; quem avalia é a comissão de três membros, com pelo menos um habilitado na categoria igual ou superior.",
+        "Nota começa em zero: leve 1, média 2, grave 4, gravíssima 6; aprovado com no máximo 10 pontos.",
+        "Exame interrompido por imperícia reiterada ou instabilidade emocional: não concluído, sem nota.",
+        "Sem limite de tentativas; segunda sem taxa; nova tentativa no mesmo dia se houver disponibilidade.",
+        "A Permissão para Dirigir é expedida automaticamente, dispensa instrutor e vale um ano.",
+        "Durante a PPD, não pode haver infração grave ou gravíssima nem reincidência em média.",
+        "Após um ano, a CNH é expedida automaticamente; havendo infração impeditiva, ela sai enquanto não houver decisão definitiva, e é cancelada de ofício se a decisão confirmar; o candidato reinicia o processo."
+      ],
+      "macete": "NOTA: começa em 0 e SOBE · leve 1 · média 2 · grave 4 · gravíssima 6 · APROVA ≤ 10. COMISSÃO = 3 (1 com categoria igual ou superior). PPD: 1 ANO, sem instrutor. Proibido na PPD: grave, gravíssima, média reincidente. CNH automática; infração confirmada → CANCELADA e recomeça do zero.",
+      "pegadinhas": [
+        "Dizer que a nota do exame começa em 100 e desconta pontos (começa em zero e aumenta).",
+        "Dizer que a infração média vale 3 pontos ou a grave 5 (leve 1, média 2, grave 4, gravíssima 6).",
+        "Dizer que se aprova com menos de 10 pontos, excluindo o 10 (aprova-se com nota não superior a dez).",
+        "Dizer que o preposto que acompanha o candidato dá a nota (a avaliação é só da comissão).",
+        "Dizer que a Permissão para Dirigir exige instrutor no carro (o condutor com PPD dirige sem instrutor).",
+        "Dizer que o condutor deve requerer a CNH ao fim da PPD (é automática).",
+        "Dizer que a infração grave na PPD leva à cassação imediata (a CNH sai automática até decisão definitiva; confirmada, é cancelada de ofício)."
+      ],
+      "questoes": [
+        {
+          "id": "a33-q50",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O exame de direção veicular, nos processos de obtenção da CNH nas categorias A ou B, pode ser realizado após o registro no Renach da carga horária mínima de aulas práticas.",
+          "gabarito": "C",
+          "comentario": "Certo. Nos processos de obtenção da CNH nas categorias A ou B, o exame de direção veicular pode ser feito depois do registro no Renach da carga horária mínima de aulas práticas de direção (art. 41, I).",
+          "dispositivo": "Res. CONTRAN 1.020/2025, art. 41, I"
+        },
+        {
+          "id": "a33-q51",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Nos processos exclusivos de obtenção da Autorização para Conduzir Ciclomotor, o exame de direção veicular pode ser realizado após o registro da aprovação nos exames teóricos.",
+          "gabarito": "C",
+          "comentario": "Certo. Nos processos de obtenção da Autorização para Conduzir Ciclomotor, o exame de direção veicular pode ser feito depois do registro, no Renach, da aprovação nos exames teóricos (art. 41, II). Não há aulas práticas obrigatórias nesse caso.",
+          "dispositivo": "Res. CONTRAN 1.020/2025, art. 41, II"
+        },
+        {
+          "id": "a33-q52",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O exame de direção veicular consiste na condução do veículo pelo candidato em trajeto previamente definido pelo órgão ou entidade executivo de trânsito competente.",
+          "gabarito": "C",
+          "comentario": "Certo. O exame de direção veicular consiste na condução do veículo pelo candidato em trajeto previamente definido pelo órgão ou entidade executivo de trânsito competente, aplicado pelo órgão com circunscrição sobre o local de residência indicado no Renach (art. 42).",
+          "dispositivo": "Res. CONTRAN 1.020/2025, art. 42"
+        },
+        {
+          "id": "a33-q53",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O preposto que acompanha o candidato no exame é responsável por transmitir as instruções do trajeto, zelar pela segurança e registrar as ocorrências relevantes, cabendo a avaliação à comissão de exame.",
+          "gabarito": "C",
+          "comentario": "Certo. O preposto que acompanha o candidato no exame é responsável exclusivamente por transmitir as instruções do trajeto, zelar pela segurança do candidato e dos demais usuários da via e registrar as ocorrências relevantes, e a avaliação cabe à comissão de exame (art. 43, I a III e § 1º).",
+          "dispositivo": "Res. CONTRAN 1.020/2025, art. 43"
+        },
+        {
+          "id": "a33-q54",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "A comissão de exame de direção veicular é composta por três membros, sendo que pelo menos um deve possuir habilitação na categoria igual ou superior à pretendida pelo candidato.",
+          "gabarito": "C",
+          "comentario": "Certo. A comissão de exame de direção veicular é composta por três membros, e pelo menos um deles deve ter habilitação em categoria igual ou superior à pretendida pelo candidato (art. 43, § 1º).",
+          "dispositivo": "Res. CONTRAN 1.020/2025, art. 43, § 1º"
+        },
+        {
+          "id": "a33-q55",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Quando adotado o monitoramento eletrônico, é direito do candidato ter acesso a todas as informações eletrônicas geradas, podendo utilizá-las em eventual contestação dos resultados.",
+          "gabarito": "C",
+          "comentario": "Certo. Quando o exame é submetido a monitoramento eletrônico, é direito do candidato ter acesso a todas as informações eletrônicas geradas e usá-las em eventual contestação dos resultados (art. 43, §§ 2º e 3º).",
+          "dispositivo": "Res. CONTRAN 1.020/2025, art. 43, § 3º"
+        },
+        {
+          "id": "a33-q56",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O veículo utilizado no exame de direção pode ser do órgão de trânsito ou do próprio candidato, admitida a utilização de veículo de propriedade de terceiros.",
+          "gabarito": "C",
+          "comentario": "Certo. Os veículos usados no exame de direção podem ser disponibilizados pelo órgão de trânsito ou pelo próprio candidato, admitida, nos dois casos, a utilização de veículo de propriedade de terceiros (art. 44).",
+          "dispositivo": "Res. CONTRAN 1.020/2025, art. 44"
+        },
+        {
+          "id": "a33-q57",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O resultado do exame de direção veicular é expresso em nota que se inicia em cem pontos e é reduzida a cada infração cometida.",
+          "gabarito": "E",
+          "comentario": "A nota inicia em zero e é acrescida conforme as infrações cometidas.",
+          "dispositivo": "Res. CONTRAN 1.020/2025, art. 45"
+        },
+        {
+          "id": "a33-q58",
+          "tipo": "me",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Na nota do exame de direção veicular, a infração de natureza grave tem peso:",
+          "opcoes": [
+            "um.",
+            "dois.",
+            "três.",
+            "quatro.",
+            "seis."
+          ],
+          "gabarito": "D",
+          "comentario": "Alternativa D. Na nota do exame de direção, cada infração vale um ponto multiplicado por um peso: leve 1, média 2, grave 4 e gravíssima 6 (art. 45, § 1º). A infração grave, portanto, tem peso quatro.",
+          "dispositivo": "Res. CONTRAN 1.020/2025, art. 45, § 1º"
+        },
+        {
+          "id": "a33-q59",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Para aprovação no exame de direção veicular, o candidato deverá ter nota atribuída não superior a dez pontos.",
+          "gabarito": "C",
+          "comentario": "Certo. Para aprovação no exame de direção veicular, a nota atribuída não pode ser superior a dez pontos (art. 47). O candidato começa com zero e vai somando pontos de infração (art. 45).",
+          "dispositivo": "Res. CONTRAN 1.020/2025, art. 47"
+        },
+        {
+          "id": "a33-q60",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O candidato que cometer duas infrações médias, uma grave e duas leves obtém nota 10 e é aprovado.",
+          "gabarito": "C",
+          "comentario": "2×2 + 4 + 2×1 = 10 pontos, que é a nota máxima de aprovação.",
+          "dispositivo": "Res. CONTRAN 1.020/2025, arts. 45 e 47"
+        },
+        {
+          "id": "a33-q61",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O candidato que cometer uma infração gravíssima, uma grave e uma leve obtém nota 10 e é aprovado.",
+          "gabarito": "E",
+          "comentario": "Errado. Uma infração gravíssima (6), uma grave (4) e uma leve (1) somam 11 pontos, acima do limite de dez (arts. 45, § 1º, e 47), e o candidato é reprovado. O item errou ao dizer que a nota seria 10 e haveria aprovação.",
+          "dispositivo": "Res. CONTRAN 1.020/2025, arts. 45 e 47"
+        },
+        {
+          "id": "a33-q62",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O exame pode ser interrompido pela comissão quando o candidato demonstrar incapacidade técnica por imperícia reiterada ou apresentar manifesta instabilidade emocional, sendo considerado não concluído, sem atribuição de nota.",
+          "gabarito": "C",
+          "comentario": "Certo. A comissão pode interromper o exame quando o candidato demonstra incapacidade técnica por imperícia reiterada que impeça os comandos básicos, ou apresenta manifesta instabilidade emocional ou comportamento incompatível. O exame é considerado não concluído, sem atribuição de nota, e o motivo é registrado (art. 46 e parágrafo único).",
+          "dispositivo": "Res. CONTRAN 1.020/2025, art. 46"
+        },
+        {
+          "id": "a33-q63",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O candidato reprovado no exame de direção só pode repeti-lo após seis meses.",
+          "gabarito": "E",
+          "comentario": "Não há limitação de tentativas, a segunda pode ser agendada sem taxa, e há direito a nova tentativa no mesmo dia, se houver disponibilidade operacional.",
+          "dispositivo": "Res. CONTRAN 1.020/2025, art. 47, §§ 2º e 3º"
+        },
+        {
+          "id": "a33-q64",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "A Permissão para Dirigir é expedida a partir do registro da aprovação no exame de direção no Renach, sem necessidade de solicitação pelo candidato.",
+          "gabarito": "C",
+          "comentario": "Certo. A Permissão para Dirigir é expedida a partir do registro, no Renach, da aprovação no exame de direção, sem necessidade de solicitação pelo candidato (art. 48).",
+          "dispositivo": "Res. CONTRAN 1.020/2025, art. 48"
+        },
+        {
+          "id": "a33-q65",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "A partir da expedição da Permissão para Dirigir, o candidato passa a ter a condição de condutor, podendo conduzir veículos da categoria obtida sem acompanhamento de instrutor.",
+          "gabarito": "C",
+          "comentario": "Certo. A partir da expedição da Permissão para Dirigir, o candidato passa a ter a condição de condutor e pode conduzir veículos da categoria obtida sem acompanhamento de instrutor (art. 48, § 3º).",
+          "dispositivo": "Res. CONTRAN 1.020/2025, art. 48, § 3º",
+          "soSimulado": true
+        },
+        {
+          "id": "a33-q66",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Durante a vigência da Permissão para Dirigir, o condutor não poderá cometer infração de natureza grave ou gravíssima nem ser reincidente em infração de natureza média.",
+          "gabarito": "C",
+          "comentario": "Certo. Durante a vigência da Permissão para Dirigir, o condutor não pode cometer infração de natureza grave ou gravíssima nem ser reincidente em infração de natureza média (art. 49, parágrafo único). Se isso ocorrer, a CNH não é expedida (art. 51).",
+          "dispositivo": "Res. CONTRAN 1.020/2025, art. 49, p. único",
+          "soSimulado": true
+        },
+        {
+          "id": "a33-q67",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "A CNH é expedida automaticamente, em substituição à Permissão para Dirigir, após o prazo de um ano, sem necessidade de requerimento pelo condutor.",
+          "gabarito": "C",
+          "comentario": "Certo. A CNH é expedida automaticamente, em substituição à Permissão para Dirigir, ao fim do prazo de um ano, sem necessidade de requerimento do condutor (art. 50).",
+          "dispositivo": "Res. CONTRAN 1.020/2025, art. 50",
+          "soSimulado": true
+        },
+        {
+          "id": "a33-q68",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Ao fim da Permissão para Dirigir, o condutor deve requerer a CNH ao órgão de trânsito, apresentando certidão de que não cometeu infrações.",
+          "gabarito": "E",
+          "comentario": "Errado. Ao fim da Permissão para Dirigir, a CNH é expedida automaticamente, sem requerimento e sem necessidade de certidão (art. 50). O item inventou o requerimento e a certidão.",
+          "dispositivo": "Res. CONTRAN 1.020/2025, art. 50",
+          "soSimulado": true
+        },
+        {
+          "id": "a33-q69",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Se sobrevier decisão administrativa definitiva confirmando infração impeditiva cometida durante a Permissão para Dirigir, a CNH será cancelada de ofício e o candidato deverá reiniciar integralmente o processo de habilitação, se ainda tiver interesse.",
+          "gabarito": "C",
+          "comentario": "Certo. Se sobrevier decisão administrativa definitiva que confirme infração impeditiva cometida durante a Permissão para Dirigir, a CNH é cancelada de ofício e o candidato deve reiniciar integralmente o processo de habilitação, se ainda tiver interesse (art. 51, §§ 1º e 2º).",
+          "dispositivo": "Res. CONTRAN 1.020/2025, art. 51",
+          "soSimulado": true
+        },
+        {
+          "id": "a33-q70",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O preposto que acompanha o candidato no exame de direção atribui a nota final, que é registrada no Renach.",
+          "gabarito": "E",
+          "comentario": "A avaliação cabe exclusivamente à comissão de exame de direção veicular; o preposto transmite instruções, zela pela segurança e registra ocorrências.",
+          "dispositivo": "Res. CONTRAN 1.020/2025, art. 43",
+          "soSimulado": true
+        },
+        {
+          "id": "a33-q71",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O candidato com Permissão para Dirigir só pode conduzir acompanhado de instrutor de trânsito.",
+          "gabarito": "E",
+          "comentario": "A partir da expedição da Permissão para Dirigir, o candidato passa a ser condutor e dirige sem acompanhamento de instrutor.",
+          "dispositivo": "Res. CONTRAN 1.020/2025, art. 48, § 3º",
+          "soSimulado": true
+        },
+        {
+          "id": "a33-q72",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Durante a Permissão para Dirigir, a reincidência em infração leve impede a expedição da CNH.",
+          "gabarito": "E",
+          "comentario": "O impedimento é de infração grave ou gravíssima ou reincidência em infração média.",
+          "dispositivo": "Res. CONTRAN 1.020/2025, art. 49, p. único",
+          "soSimulado": true
+        },
+        {
+          "id": "a33-q73",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Cometida infração grave durante a Permissão para Dirigir, a CNH não é expedida em nenhuma hipótese, mesmo antes de decisão administrativa definitiva.",
+          "gabarito": "E",
+          "comentario": "A CNH é expedida automaticamente enquanto não houver decisão administrativa definitiva; confirmada a infração, será cancelada de ofício.",
+          "dispositivo": "Res. CONTRAN 1.020/2025, art. 51",
+          "soSimulado": true
+        }
+      ]
+    },
+    {
+      "id": "a33-b4",
+      "titulo": "Mudança e adição de categoria, reciclagem, renovação e habilitações estrangeiras (arts. 52 a 106)",
+      "incidencia": "alta",
+      "lei": {
+        "artigo": "Res. CONTRAN 1.020/2025, arts. 52 a 66, 87 a 93 e 99 a 106",
+        "texto": "Art. 52. O processo de mudança de categoria constitui-se das seguintes etapas: I - realização de exame toxicológico de larga janela de detecção; II - realização dos exames de aptidão física e mental; III - realização de curso especializado prático de direção veicular; IV - realização dos exames de direção veicular; e V - expedição da CNH.\n\n§ 1º O exame de aptidão física e mental poderá ser reaproveitado, desde que o resultado seja apto, sem restrições, e esteja dentro do respectivo prazo de validade.\n\n§ 2º A mera adição da categoria A ou da Autorização para Conduzir Ciclomotor para condutores habilitados nas categorias C, D e E não exige novo exame toxicológico.\n\nArt. 53. Para início do processo de mudança de categoria, os condutores interessados deverão preencher os seguintes requisitos:\n\nI - mudança para a categoria C: estar habilitado no mínimo há um ano na categoria B e não ter cometido mais de uma infração gravíssima nos últimos doze meses; ou\n\nII - mudança para as categorias D e E: ser maior de vinte e um anos, não ter cometido mais de uma infração gravíssima nos últimos doze meses e estar habilitado no mínimo:\n\na) há dois anos na categoria B ou há um ano na categoria C, quando pretender habilitar-se na categoria D; ou\n\nb) há um ano na categoria C, quando pretender habilitar-se na categoria E.\n\nArt. 54. O condutor habilitado nas categorias C, D ou E poderá requerer o rebaixamento para qualquer categoria inferior, observadas as seguintes possibilidades: I - da categoria E para D, C ou B; II - da categoria D para C ou B; ou III - da categoria C para B.\n\n§ 1º No rebaixamento de categoria, ficam dispensados as etapas previstas no art. 52, incisos II a IV.\n\n§ 2º Quando o rebaixamento for para a categoria B, aplica-se também a dispensa do exame referido no art. 52, inciso I, além do disposto no §1º.\n\nArt. 57. O curso especializado prático de direção veicular deverá observar carga horária mínima de dez horas, podendo ser cumprida de forma contínua ou fracionada, e será realizado junto aos seguintes órgãos ou entidades: I - autoescolas; II - Serviço Nacional de Aprendizagem do Transporte - Senat; III - Escolas Públicas de Trânsito; ou IV - órgãos ou entidades integrantes do Sistema Nacional de Trânsito.\n\nArt. 62. O processo de adição de categoria constitui-se das seguintes etapas: I - realização dos exames de aptidão física e mental; II - realização das aulas práticas de direção veicular; III - realização dos exames de direção veicular; e IV - expedição da CNH ou da Autorização para Conduzir Ciclomotor.\n\nArt. 66. A adição de categoria poderá ser revertida a qualquer tempo, por solicitação do condutor, observados os mesmos procedimentos aplicáveis ao processo de renovação.\n\nArt. 87. O condutor será submetido a curso de reciclagem nos seguintes casos: I - quando submetido à suspensão do direito de dirigir; II - quando se envolver em sinistro grave para o qual haja contribuído, independentemente de processo judicial; III - quando condenado judicialmente por delito de trânsito; IV - a qualquer tempo, se for constatado que o condutor está colocando em risco a segurança do trânsito; ou V - de forma preventiva, conforme estabelece o art. 261, § 5º do Código de Trânsito Brasileiro.\n\n§ 1º A submissão do condutor ao curso de reciclagem compete ao órgão ou entidade executivo de trânsito do Estado ou do Distrito Federal com circunscrição sobre o local de residência ou domicílio do condutor registrado no Renach.\n\n§ 2º Quando a penalidade de suspensão do direito de dirigir for aplicada por órgão ou entidade diverso dos órgãos ou entidades executivos de trânsito dos Estados e do Distrito Federal, caberá a estes submeter o condutor ao curso de reciclagem, a partir das informações disponibilizadas pelo órgão máximo executivo de trânsito da União.\n\nArt. 88. O processo de formação de reciclagem constitui-se das seguintes etapas: I - realização do curso de reciclagem; e II - realização dos exames teóricos.\n\nParágrafo único. Além das etapas dispostas no caput, o condutor que realizar curso de reciclagem nas hipóteses do art. 87, incisos II, III ou IV deverá se submeter à avaliação psicológica.\n\nArt. 91. § 2º O registro no Renach do resultado de aprovação nos exames teóricos, desde que cumprido o prazo da aplicação da penalidade de suspensão do direito de dirigir, ensejará na eliminação dos pontos que lhe tiverem sido atribuídos, e permitirá que o condutor possa dirigir novamente, sendo devolvida sua CNH, caso tenha sido recolhida pela autoridade competente.\n\nArt. 92. Para a renovação da Autorização para Conduzir Ciclomotor e da CNH, o condutor deve submeter-se, na seguinte ordem, à realização de: I - exame de aptidão física e mental, para Autorização para Conduzir Ciclomotor e CNH em todas as categorias; II - exame toxicológico de larga janela de detecção, caso seja habilitado nas categorias C, D ou E, observadas as disposições em regulamento específico; e III - avaliação psicológica preliminar e complementar, caso exerça atividade remunerada ao veículo.\n\nArt. 93. O condutor pode solicitar, a qualquer momento, junto ao órgão ou entidade executivo de trânsito dos Estados e do Distrito Federal competente: I - a inclusão, na CNH, da informação que exerce atividade remunerada ao veículo, ocasião em que deverá submeter-se à avaliação psicológica, conforme previsto no art. 147, § 3º do Código de Trânsito Brasileiro; II - o rebaixamento das categorias de habilitação C, D ou E para B; III - a reversão da adição de categoria; ou IV - o cancelamento de sua CNH.\n\nArt. 100. O condutor que possua Permissão Internacional para Dirigir expedida no Brasil e cometa infração de trânsito cuja penalidade resulte em suspensão ou cassação do direito de dirigir terá o documento de habilitação nacional, bem como a Permissão Internacional para Dirigir, recolhidos pelo órgão ou entidade executivo de trânsito do Estado ou do Distrito Federal.\n\nParágrafo único. A Permissão Internacional para Dirigir expedida pelo órgão ou entidade executiva de trânsito do Estado ou do Distrito Federal ou por entidade credenciada pelo órgão máximo executivo de trânsito da União não poderá substituir a CNH, e não autoriza a condução de veículo no território nacional quando esta estiver suspensa ou cassada.\n\nArt. 102. O condutor de veículo automotor, oriundo de país estrangeiro e nele habilitado, desde que penalmente imputável no Brasil, poderá dirigir no território nacional quando amparado por convenções ou acordos internacionais, ratificados e aprovados pela República Federativa do Brasil e, igualmente, pela adoção do Princípio da Reciprocidade, no prazo máximo de cento e oitenta dias, respeitada a validade da habilitação de origem.\n\n§ 1º O prazo a que se refere o caput iniciar-se-á a partir da data de entrada do condutor no âmbito territorial brasileiro.\n\n§ 3º O condutor de que trata o caput deverá portar: I - carteira de habilitação estrangeira, dentro do prazo de validade; II - Permissão Internacional para Dirigir acompanhada da carteira de habilitação estrangeira, válidas, quando se tratar de documentos expedidos por Parte Contratante da Convenção de Viena sobre Trânsito Viário de 1968; III - documento de identificação; e IV - documento que comprove a data de entrada no País.\n\n§ 4º O condutor estrangeiro, após o prazo de cento e oitenta dias de estada regular no Brasil, pretendendo continuar a dirigir veículo automotor no âmbito territorial brasileiro, deverá submeter-se aos exames de aptidão física e mental e avaliação psicológica, nos termos do art. 147, do Código de Trânsito Brasileiro, respeitada a sua categoria, com vistas à obtenção da CNH.\n\n§ 6º O disposto nos §§ 1º ao 5º não terá caráter de obrigatoriedade aos diplomatas ou cônsules de carreira e àqueles a eles equiparados.\n\nArt. 103. O condutor de veículo automotor, oriundo de país estrangeiro e nele habilitado, em estada regular, desde que penalmente imputável no Brasil, detentor de habilitação não reconhecida pelo governo brasileiro, poderá dirigir no território nacional mediante a troca da sua habilitação de origem pela equivalente nacional junto ao órgão ou entidade executivo de trânsito dos Estados ou do Distrito Federal, após ser aprovado nos exames de aptidão física e mental, avaliação psicológica e de direção veicular, respeitada a sua categoria, com vista à obtenção da CNH.\n\nArt. 104. Ao cidadão brasileiro habilitado no exterior serão aplicadas as regras estabelecidas nos artigos 102 ou 103, respectivamente, comprovando que mantinha residência normal naquele país por período não inferior a seis meses, quando do momento da expedição da habilitação.\n\n§ 2º Não será reconhecida a habilitação estrangeira do cidadão brasileiro que possuir, pendente de cumprimento no Brasil, penalidade de suspensão do direito de dirigir ou cassação da CNH, bem como esteja proibido, por decisão judicial, de obter a Permissão para Dirigir ou a habilitação, conforme disposto no art. 294, do Código de Transito Brasileiro.\n\nArt. 106. Quando o condutor habilitado em país estrangeiro cometer infração de trânsito, cuja penalidade implique na suspensão do direito de dirigir, a autoridade de trânsito competente tomará as seguintes providências, com base no art. 42 da Convenção de Viena sobre Trânsito Viário de 1968: I - recolher e reter o documento de habilitação, até que expire o prazo da suspensão do direito de usá-la, ou até que condutor saia de território nacional, se a saída ocorrer ante de expirar o prazo; II - comunicar à autoridade que expediu ou em cujo nome foi expedido o documento de habilitação, a suspensão do direito de usá-la, solicitando que notifique o interessado da decisão tomada; e III - indicar no documento de habilitação sua não validade no território nacional, quando se tratar de documento de habilitação com validade internacional."
+      },
+      "explicacao": "**MUDANÇA DE CATEGORIA (arts. 52 a 61)** entre **B, C, D e E**. **Etapas:** **(I)** **exame toxicológico de larga janela de detecção**; **(II)** **exames de aptidão física e mental** (**reaproveitável** se **apto, sem restrições** e **dentro da validade**); **(III)** **curso especializado PRÁTICO de direção**; **(IV)** **exame de direção**; **(V)** **expedição da CNH** (automática). **A mera adição da categoria A ou da ACC por quem é C, D ou E NÃO exige novo toxicológico.**\n\n**REQUISITOS (art. 53):** **para C:** **B há no mínimo um ano** e **no máximo UMA infração gravíssima nos últimos 12 meses**. **Para D e E:** **maior de 21 anos**, **no máximo uma infração gravíssima em 12 meses** e habilitado **para D: há dois anos na B ou há um ano na C**; **para E: há um ano na C**.\n\n**REBAIXAMENTO (art. 54):** quem é **C, D ou E** pode pedir **categoria inferior** (**E→D, C ou B; D→C ou B; C→B**). **Dispensa as etapas II a IV**; **para B, dispensa também o toxicológico**.\n\n**Curso especializado prático (art. 57):** **no mínimo 10 HORAS**, contínuas ou fracionadas, em **autoescolas**, **Senat**, **Escolas Públicas de Trânsito** ou **órgãos do SNT**. **A Licença de Aprendizagem** também é expedida para a mudança (art. 55).\n\n**ADIÇÃO DE CATEGORIA (arts. 62 a 66):** **exames de aptidão física e mental** → **aulas práticas** → **exame de direção** → **expedição**. Se feita **dentro da PPD**, o novo documento é **nova PPD com a mesma validade**; se já é titular de CNH, **nova CNH**. **Pode ser REVERTIDA a qualquer tempo** a pedido, pelo **procedimento da renovação**.\n\n**RECICLAGEM (arts. 87 a 91): casos:** **(I)** **suspensão do direito de dirigir**; **(II)** **sinistro grave para o qual contribuiu**, **mesmo sem processo judicial**; **(III)** **condenação judicial por delito de trânsito**; **(IV)** **a qualquer tempo, se colocar em risco a segurança do trânsito**; **(V)** **preventivamente (art. 261, § 5º, do CTB)**. **Quem submete:** o **órgão do Estado/DF de residência**. **Etapas:** **curso de reciclagem + exames teóricos**; **nos casos II, III e IV, também AVALIAÇÃO PSICOLÓGICA**. **Aprovação no teórico + cumprimento do prazo da suspensão = eliminação dos pontos e devolução da CNH** (se recolhida).\n\n**RENOVAÇÃO (art. 92), NESTA ORDEM:** **(I)** **exame de aptidão física e mental** (todas as categorias, inclusive ACC); **(II)** **exame toxicológico de larga janela** (**categorias C, D e E**); **(III)** **avaliação psicológica preliminar e complementar** (**quem exerce atividade remunerada ao veículo**). **Pedidos a qualquer momento (art. 93):** **incluir atividade remunerada** (com **avaliação psicológica**, art. 147, § 3º, CTB), **rebaixar C, D ou E para B**, **reverter adição de categoria**, **cancelar a CNH**.\n\n**PERMISSÃO INTERNACIONAL PARA DIRIGIR (arts. 99 e 100):** expedida pela **União** (ou por delegação), **modelo do Anexo 7 da Convenção de Viena de 1968**. **Quem a tem e sofre suspensão ou cassação:** **CNH e PID são RECOLHIDAS**; a **PID NÃO substitui a CNH** e **não autoriza dirigir se a CNH está suspensa ou cassada**.\n\n**HABILITAÇÃO ESTRANGEIRA (arts. 101 a 106):** o estrangeiro habilitado **pode dirigir no Brasil por até 180 DIAS**, contados da **entrada no país**, **respeitada a validade da habilitação de origem**, **amparado por convenção ou acordo ratificado e pela reciprocidade**, portando: **habilitação estrangeira válida**; **PID com a habilitação** (se de parte da **Convenção de Viena de 1968**); **documento de identificação**; **comprovante da data de entrada**. **Depois de 180 dias:** **exames de aptidão física e mental e avaliação psicológica** para **obter a CNH**. **Diplomatas e cônsules de carreira: dispensados.** **Habilitação NÃO reconhecida:** **troca pela nacional** após **exames médico, psicológico e de direção**. **Brasileiro habilitado no exterior:** mesmas regras, **comprovando residência normal no país por pelo menos 6 MESES** na expedição (atestado do **consulado**); **não é reconhecida** se houver **suspensão ou cassação pendente** ou **proibição judicial** (art. 294 do CTB). **Infração com suspensão cometida por estrangeiro (art. 106):** **recolher e reter o documento** até **expirar a suspensão** ou até o condutor **sair do país**; **comunicar à autoridade que expediu** o documento; **indicar no documento a não validade no território nacional**, se de **validade internacional**.",
+      "resumo": [
+        "Mudança de categoria entre B, C, D e E: toxicológico, exames médicos (reaproveitáveis), curso especializado prático (mínimo de 10 horas), exame de direção e CNH.",
+        "Para C: B há um ano, no máximo uma gravíssima em 12 meses; para D e E: maior de 21 anos e habilitado há dois anos na B ou um ano na C (D), ou um ano na C (E).",
+        "Rebaixamento de C, D ou E para categoria inferior dispensa os exames; para B, dispensa também o toxicológico.",
+        "Adição de categoria: exames médicos, aulas práticas, exame de direção; pode ser revertida a qualquer tempo.",
+        "Reciclagem: suspensão; sinistro grave com contribuição; condenação por delito de trânsito; risco à segurança; preventiva (art. 261, § 5º, CTB); nos casos II, III e IV, há avaliação psicológica.",
+        "Aprovada a reciclagem e cumprida a suspensão, eliminam-se os pontos e devolve-se a CNH.",
+        "Renovação: exame de aptidão física e mental, toxicológico (C, D e E) e avaliação psicológica (atividade remunerada).",
+        "Estrangeiro habilitado dirige até 180 dias da entrada, com documentos; depois, exames e CNH; diplomatas dispensados.",
+        "Brasileiro habilitado no exterior: residência comprovada por pelo menos 6 meses; Permissão Internacional não substitui a CNH."
+      ],
+      "macete": "MUDANÇA: toxicológico + médico + 10 h práticas + exame. C: B há 1 ano. D: B há 2 anos OU C há 1 ano. E: C há 1 ano. D/E: > 21 anos e ≤ 1 gravíssima em 12 meses. RECICLAGEM: suspensão · sinistro · condenação · risco · preventiva. ESTRANGEIRO: 180 DIAS. PID NÃO substitui CNH.",
+      "pegadinhas": [
+        "Dizer que para a categoria D basta ter a categoria B há um ano (B há dois anos ou C há um ano).",
+        "Dizer que a mudança para D e E pode ser feita aos 18 anos (maior de 21).",
+        "Dizer que o curso especializado prático tem 5 horas (mínimo de 10 horas).",
+        "Dizer que a reciclagem por sinistro grave exige condenação judicial (basta ter contribuído, independentemente de processo judicial).",
+        "Dizer que a Permissão Internacional para Dirigir substitui a CNH suspensa (não substitui, e não autoriza dirigir).",
+        "Dizer que o estrangeiro dirige por até 90 dias (180 dias da entrada no território).",
+        "Dizer que o toxicológico é exigido na renovação de todas as categorias (só C, D e E)."
+      ],
+      "questoes": [
+        {
+          "id": "a33-q74",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O processo de mudança de categoria é composto por exame toxicológico de larga janela de detecção, exames de aptidão física e mental, curso especializado prático de direção, exames de direção e expedição da CNH.",
+          "gabarito": "C",
+          "comentario": "Certo. O processo de mudança de categoria tem cinco etapas: exame toxicológico de larga janela de detecção, exames de aptidão física e mental, curso especializado prático de direção veicular, exames de direção veicular e expedição da CNH (art. 52, I a V).",
+          "dispositivo": "Res. CONTRAN 1.020/2025, art. 52"
+        },
+        {
+          "id": "a33-q75",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O exame de aptidão física e mental pode ser reaproveitado na mudança de categoria, desde que o resultado seja apto, sem restrições, e esteja dentro do prazo de validade.",
+          "gabarito": "C",
+          "comentario": "Certo. O exame de aptidão física e mental pode ser reaproveitado na mudança de categoria, desde que o resultado seja apto, sem restrições, e esteja dentro do prazo de validade (art. 52, § 1º).",
+          "dispositivo": "Res. CONTRAN 1.020/2025, art. 52, § 1º"
+        },
+        {
+          "id": "a33-q76",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "A mera adição da categoria A ou da Autorização para Conduzir Ciclomotor, para condutores habilitados nas categorias C, D e E, não exige novo exame toxicológico.",
+          "gabarito": "C",
+          "comentario": "Certo. A mera adição da categoria A ou da Autorização para Conduzir Ciclomotor para condutores das categorias C, D e E não exige novo exame toxicológico (art. 52, § 2º).",
+          "dispositivo": "Res. CONTRAN 1.020/2025, art. 52, § 2º"
+        },
+        {
+          "id": "a33-q77",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Para a mudança para a categoria C, o condutor deve estar habilitado há no mínimo um ano na categoria B e não ter cometido mais de uma infração gravíssima nos últimos doze meses.",
+          "gabarito": "C",
+          "comentario": "Certo. Para mudar para a categoria C, o condutor deve estar habilitado há no mínimo um ano na categoria B e não ter cometido mais de uma infração gravíssima nos últimos doze meses (art. 53, I).",
+          "dispositivo": "Res. CONTRAN 1.020/2025, art. 53, I"
+        },
+        {
+          "id": "a33-q78",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Para a mudança para as categorias D e E, o condutor deve ser maior de vinte e um anos e não ter cometido mais de uma infração gravíssima nos últimos doze meses.",
+          "gabarito": "C",
+          "comentario": "Certo. Para mudar para as categorias D e E, o condutor deve ser maior de vinte e um anos e não ter cometido mais de uma infração gravíssima nos últimos doze meses, além do tempo de habilitação exigido (art. 53, II). Para a D, são dois anos na B ou um ano na C; para a E, um ano na C.",
+          "dispositivo": "Res. CONTRAN 1.020/2025, art. 53, II"
+        },
+        {
+          "id": "a33-q79",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Para a categoria D, exige-se estar habilitado há quatro anos na categoria B ou há um ano na categoria C; para a categoria E, há um ano na categoria C.",
+          "gabarito": "E",
+          "comentario": "Errado. O item trocou “dois anos” por “quatro anos”; o correto é “dois anos”. (Res. CONTRAN 1.020/2025, art. 53, II).",
+          "dispositivo": "Res. CONTRAN 1.020/2025, art. 53, II"
+        },
+        {
+          "id": "a33-q80",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Para a mudança para a categoria D, basta estar habilitado há um ano na categoria B.",
+          "gabarito": "E",
+          "comentario": "Errado. Para mudar para a categoria D, exige-se estar habilitado há dois anos na categoria B ou há um ano na categoria C (art. 53, II, a), além de ter mais de vinte e um anos. Um ano na B, sozinho, não basta.",
+          "dispositivo": "Res. CONTRAN 1.020/2025, art. 53, II, a"
+        },
+        {
+          "id": "a33-q81",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O condutor habilitado nas categorias C, D ou E pode requerer o rebaixamento para qualquer categoria inferior, ficando dispensadas as etapas do exame de aptidão física e mental, do curso prático e do exame de direção.",
+          "gabarito": "C",
+          "comentario": "Certo. O condutor habilitado nas categorias C, D ou E pode requerer o rebaixamento para qualquer categoria inferior (da E para D, C ou B; da D para C ou B; da C para B), e ficam dispensadas as etapas dos incisos II a IV do art. 52: exames de aptidão física e mental, curso prático e exames de direção (art. 54 e § 1º).",
+          "dispositivo": "Res. CONTRAN 1.020/2025, art. 54"
+        },
+        {
+          "id": "a33-q82",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "No rebaixamento para a categoria B, aplica-se também a dispensa do exame toxicológico.",
+          "gabarito": "C",
+          "comentario": "Certo. No rebaixamento para a categoria B, aplica-se também a dispensa do exame toxicológico (art. 52, I), além das dispensas do § 1º (art. 54, § 2º). O exame toxicológico é exigido de quem tem C, D ou E, e não da B.",
+          "dispositivo": "Res. CONTRAN 1.020/2025, art. 54, § 2º"
+        },
+        {
+          "id": "a33-q83",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O curso especializado prático de direção veicular deve observar carga horária mínima de dez horas, contínuas ou fracionadas.",
+          "gabarito": "C",
+          "comentario": "Certo. O curso especializado prático de direção veicular deve ter carga horária mínima de dez horas, contínuas ou fracionadas, e é feito em autoescolas, no Senat, em Escolas Públicas de Trânsito ou em órgãos do Sistema Nacional de Trânsito (art. 57).",
+          "dispositivo": "Res. CONTRAN 1.020/2025, art. 57"
+        },
+        {
+          "id": "a33-q84",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "A adição de categoria poderá ser revertida a qualquer tempo, por solicitação do condutor, observados os mesmos procedimentos aplicáveis ao processo de renovação.",
+          "gabarito": "C",
+          "comentario": "Certo. A adição de categoria pode ser revertida a qualquer tempo, por solicitação do condutor, observados os mesmos procedimentos aplicáveis à renovação (art. 66).",
+          "dispositivo": "Res. CONTRAN 1.020/2025, art. 66"
+        },
+        {
+          "id": "a33-q85",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O condutor será submetido a curso de reciclagem, entre outros casos, quando se envolver em sinistro grave para o qual haja contribuído, independentemente de processo judicial.",
+          "gabarito": "C",
+          "comentario": "Certo. O condutor é submetido a curso de reciclagem, entre outros casos, quando se envolve em sinistro grave para o qual haja contribuído, independentemente de processo judicial (art. 87, II).",
+          "dispositivo": "Res. CONTRAN 1.020/2025, art. 87, II"
+        },
+        {
+          "id": "a33-q86",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O condutor será submetido a curso de reciclagem quando condenado judicialmente por delito de trânsito e quando submetido à suspensão do direito de dirigir.",
+          "gabarito": "C",
+          "comentario": "Certo. O condutor é submetido a curso de reciclagem quando submetido à suspensão do direito de dirigir (inciso I) e quando condenado judicialmente por delito de trânsito (inciso III) (art. 87). Também nos casos de risco à segurança do trânsito (IV) e de reciclagem preventiva do art. 261, § 5º, do CTB (V).",
+          "dispositivo": "Res. CONTRAN 1.020/2025, art. 87"
+        },
+        {
+          "id": "a33-q87",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "A reciclagem por sinistro grave só é exigida após condenação judicial transitada em julgado.",
+          "gabarito": "E",
+          "comentario": "É exigida quando o condutor se envolve em sinistro grave para o qual haja contribuído, independentemente de processo judicial.",
+          "dispositivo": "Res. CONTRAN 1.020/2025, art. 87, II"
+        },
+        {
+          "id": "a33-q88",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O processo de reciclagem constitui-se do curso de reciclagem e dos exames teóricos, e nos casos de sinistro grave, condenação judicial ou risco à segurança exige também avaliação psicológica.",
+          "gabarito": "C",
+          "comentario": "Certo. O processo de reciclagem constitui-se do curso de reciclagem e dos exames teóricos, e, nos casos de sinistro grave, condenação judicial ou risco à segurança do trânsito, exige também avaliação psicológica (art. 88 e parágrafo único).",
+          "dispositivo": "Res. CONTRAN 1.020/2025, art. 88"
+        },
+        {
+          "id": "a33-q89",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "A aprovação nos exames teóricos da reciclagem, cumprido o prazo da suspensão, elimina os pontos atribuídos ao condutor e permite que ele volte a dirigir, devolvendo-se a CNH recolhida.",
+          "gabarito": "C",
+          "comentario": "Certo. A aprovação nos exames teóricos da reciclagem, cumprido o prazo da suspensão, elimina os pontos atribuídos ao condutor e o libera para voltar a dirigir, com a devolução da CNH recolhida (art. 91, § 2º).",
+          "dispositivo": "Res. CONTRAN 1.020/2025, art. 91, § 2º",
+          "soSimulado": true
+        },
+        {
+          "id": "a33-q90",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Para a renovação da CNH, o condutor submete-se, nesta ordem, ao exame de aptidão física e mental, ao exame toxicológico (se habilitado nas categorias C, D ou E) e à avaliação psicológica (se exercer atividade remunerada ao veículo).",
+          "gabarito": "C",
+          "comentario": "Certo. Para renovar a CNH, o condutor passa, nesta ordem, pelo exame de aptidão física e mental, pelo exame toxicológico (se habilitado nas categorias C, D ou E) e pela avaliação psicológica (se exercer atividade remunerada ao veículo) (art. 92).",
+          "dispositivo": "Res. CONTRAN 1.020/2025, art. 92",
+          "soSimulado": true
+        },
+        {
+          "id": "a33-q91",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O exame toxicológico de larga janela de detecção é exigido na renovação da CNH de todas as categorias.",
+          "gabarito": "E",
+          "comentario": "Errado. O exame toxicológico de larga janela de detecção é exigido na renovação apenas dos habilitados nas categorias C, D ou E (art. 92, II), e não de todas as categorias.",
+          "dispositivo": "Res. CONTRAN 1.020/2025, art. 92, II",
+          "soSimulado": true
+        },
+        {
+          "id": "a33-q92",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O condutor que possui Permissão Internacional para Dirigir e cometa infração que resulte em suspensão ou cassação terá a CNH e a Permissão Internacional recolhidas, e esta não substitui a CNH nem autoriza dirigir com a CNH suspensa ou cassada.",
+          "gabarito": "C",
+          "comentario": "Certo. O condutor que tem Permissão Internacional para Dirigir e comete infração que resulte em suspensão ou cassação tem a CNH e a Permissão Internacional recolhidas, e esta não substitui a CNH nem autoriza dirigir com a CNH suspensa ou cassada (art. 100).",
+          "dispositivo": "Res. CONTRAN 1.020/2025, art. 100",
+          "soSimulado": true
+        },
+        {
+          "id": "a33-q93",
+          "tipo": "me",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O condutor estrangeiro habilitado em seu país, amparado por convenção ou acordo e pela reciprocidade, poderá dirigir no território nacional pelo prazo máximo de:",
+          "opcoes": [
+            "trinta dias.",
+            "noventa dias.",
+            "cento e oitenta dias.",
+            "um ano.",
+            "dois anos."
+          ],
+          "gabarito": "C",
+          "comentario": "Art. 102: cento e oitenta dias, contados da entrada no território, respeitada a validade da habilitação de origem.",
+          "dispositivo": "Res. CONTRAN 1.020/2025, art. 102",
+          "soSimulado": true
+        },
+        {
+          "id": "a33-q94",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O condutor estrangeiro deve portar a habilitação estrangeira válida, a Permissão Internacional para Dirigir (quando de Parte da Convenção de Viena de 1968), documento de identificação e comprovante da data de entrada no país.",
+          "gabarito": "C",
+          "comentario": "Certo. O condutor estrangeiro deve portar a habilitação estrangeira válida, a Permissão Internacional para Dirigir (quando o país for parte da Convenção de Viena de 1968), documento de identificação e comprovante da data de entrada no país (art. 102, § 3º).",
+          "dispositivo": "Res. CONTRAN 1.020/2025, art. 102, § 3º",
+          "soSimulado": true
+        },
+        {
+          "id": "a33-q95",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Após cento e oitenta dias de estada regular, o estrangeiro que pretenda continuar a dirigir deve submeter-se aos exames de aptidão física e mental e à avaliação psicológica, com vistas à obtenção da CNH.",
+          "gabarito": "C",
+          "comentario": "Certo. Passados cento e oitenta dias de estada regular, o estrangeiro que pretenda continuar a dirigir deve se submeter aos exames de aptidão física e mental e à avaliação psicológica, com vistas à obtenção da CNH (art. 102, § 4º).",
+          "dispositivo": "Res. CONTRAN 1.020/2025, art. 102, § 4º",
+          "soSimulado": true
+        },
+        {
+          "id": "a33-q96",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Os diplomatas e cônsules de carreira estão dispensados das exigências do art. 102.",
+          "gabarito": "C",
+          "comentario": "Certo. Os diplomatas e cônsules de carreira estão dispensados das exigências do art. 102 (art. 102, § 6º).",
+          "dispositivo": "Res. CONTRAN 1.020/2025, art. 102, § 6º",
+          "soSimulado": true
+        },
+        {
+          "id": "a33-q97",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Ao brasileiro habilitado no exterior aplicam-se as regras dos arts. 102 ou 103, comprovando que mantinha residência normal no país estrangeiro por período não inferior a seis meses na expedição da habilitação.",
+          "gabarito": "C",
+          "comentario": "Certo. Ao brasileiro habilitado no exterior aplicam-se as regras dos arts. 102 ou 103, desde que comprove que mantinha residência normal no país estrangeiro por período não inferior a seis meses na época da expedição da habilitação (art. 104).",
+          "dispositivo": "Res. CONTRAN 1.020/2025, art. 104",
+          "soSimulado": true
+        },
+        {
+          "id": "a33-q98",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Quando o condutor habilitado em país estrangeiro cometer infração cuja penalidade implique suspensão do direito de dirigir, a autoridade deve recolher e reter o documento até expirar a suspensão ou até a saída do condutor do território nacional.",
+          "gabarito": "C",
+          "comentario": "Certo. Quando o condutor habilitado em país estrangeiro comete infração cuja penalidade implica suspensão do direito de dirigir, a autoridade deve recolher e reter o documento até expirar a suspensão ou até a saída do condutor do território nacional (art. 106, I).",
+          "dispositivo": "Res. CONTRAN 1.020/2025, art. 106, I",
+          "soSimulado": true
+        },
+        {
+          "id": "a33-q99",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Na mudança de categoria, o exame toxicológico de larga janela de detecção é dispensado, por ser exigido apenas na renovação.",
+          "gabarito": "E",
+          "comentario": "É a primeira etapa do processo de mudança de categoria (art. 52, I).",
+          "dispositivo": "Res. CONTRAN 1.020/2025, art. 52, I",
+          "soSimulado": true
+        },
+        {
+          "id": "a33-q100",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "A Permissão Internacional para Dirigir pode ser usada para conduzir no Brasil mesmo com a CNH suspensa, desde que esteja dentro do prazo de validade.",
+          "gabarito": "E",
+          "comentario": "Não substitui a CNH e não autoriza a condução quando esta estiver suspensa ou cassada.",
+          "dispositivo": "Res. CONTRAN 1.020/2025, art. 100, p. único",
+          "soSimulado": true
+        },
+        {
+          "id": "a33-q101",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O estrangeiro habilitado em seu país pode dirigir no Brasil por até 90 dias, contados da data da habilitação.",
+          "gabarito": "E",
+          "comentario": "O prazo é de até 180 dias, contados da data de entrada no território brasileiro.",
+          "dispositivo": "Res. CONTRAN 1.020/2025, art. 102, caput e § 1º",
+          "soSimulado": true
+        },
+        {
+          "id": "a33-q102",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "A reciclagem preventiva e a reciclagem por suspensão dispensam o exame teórico, bastando o curso.",
+          "gabarito": "E",
+          "comentario": "O processo de reciclagem compreende o curso e os exames teóricos.",
+          "dispositivo": "Res. CONTRAN 1.020/2025, art. 88",
+          "soSimulado": true
+        },
+        {
+          "id": "a33-q103",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Para a mudança para a categoria E, exige-se ter a categoria B há dois anos.",
+          "gabarito": "E",
+          "comentario": "Exige-se estar habilitado há um ano na categoria C (além de ser maior de 21 anos e não ter mais de uma infração gravíssima em 12 meses).",
+          "dispositivo": "Res. CONTRAN 1.020/2025, art. 53, II, b",
+          "soSimulado": true
+        },
+        {
+          "id": "a33-q104",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O brasileiro habilitado no exterior tem a habilitação reconhecida mesmo que haja suspensão do direito de dirigir pendente de cumprimento no Brasil.",
+          "gabarito": "E",
+          "comentario": "Não será reconhecida a habilitação estrangeira do brasileiro com suspensão ou cassação pendente, ou proibição judicial.",
+          "dispositivo": "Res. CONTRAN 1.020/2025, art. 104, § 2º",
+          "soSimulado": true
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,1906 @@
+{
+  "id": "aula-46",
+  "numero": 46,
+  "titulo": "Emissão de gases, ruído e som veicular: Resolução 958/2022",
+  "resumoAula": "A Resolução CONTRAN 958/2022: limites de emissão de gases e partículas (ciclos Otto e Diesel e motociclos), fiscalização pelos agentes de trânsito (equipamentos, verificação metrológica, preenchimento do AIT, Arla 32, SCR, OBD e LIM), gases do cárter, proibição de som audível pelo lado externo e as sanções dos arts. 228, 229, 230 e 231 do CTB, além dos procedimentos de medição dos Anexos.",
+  "edital": "A Resolução 958/2022 foi incluída para completar o curso (fiscalização de emissões e de som veicular, ligada aos arts. 228 a 231 do CTB); não verifiquei se o edital PRF/Cebraspe nº 1/2021 a cita nominalmente. Ela revogou normas anteriores sobre o tema (Resoluções 507/1976, 451/2013, 452/2013, 624/2016 e 666/2017), e a aula ensina a norma vigente. Texto lido: Resolução CONTRAN nº 958, de 17 de maio de 2022 (DOU de 25/05/2022; em vigor desde 1º de junho de 2022), arts. 1º a 24, e os Anexos I a V (PDF oficial do site do órgão máximo executivo de trânsito). Observações: as Tabelas 1 a 6 vieram do PDF com colunas desalinhadas; os valores usados na aula foram conferidos pela ordem das linhas e as questões de números exatos se limitam a valores claros (2006 em diante, motociclos e diesel); recomenda-se conferir as tabelas no texto oficial. O art. 18 remete ao \"art. 16\" quando a referência coerente é ao art. 17 (erro do texto publicado). Dos Anexos, a aula traz o essencial de cada procedimento e não reproduz as fórmulas de correção, as figuras de apoio e o método de ensaio detalhado do Anexo V (cárter). Não foram consultadas a Resolução CONAMA 418/2009 nem a Instrução Normativa Ibama 6/2010, apenas citadas pela resolução. A Aula 31 já registra que a Res. 958/2022 revogou a observação 9 do Anexo V da Res. 916/2022. Os arts. 228, 229, 230 e 231 do CTB foram conferidos no texto da lei. Em caso de conflito, prevalece a lei.",
+  "tempoEstimadoMin": 120,
+  "radar": {
+    "baseadoEm": "Texto da Resolução CONTRAN 958/2022 (arts. 1º a 24 e Anexos I a V) e arts. 228, 229, 230 (IX e XII) e 231 (III) do CTB. Todas as questões são inéditas.",
+    "peso": "Aula de peso 2. Pegam: a quais artigos do CTB cada situação se liga (228, 229, 230 IX e XII, 231 III), o que é Arla 32, SCR, OBD e LIM, o valor considerado no AIT (medição menos o erro máximo), as exceções do som externo e as medições dos anexos.",
+    "pegadinhas": [
+      "Som externo: proibido independentemente de volume ou frequência, se perturbar o sossego público; exceções: buzina, alarme, ré, sirene, motor; serviço com autorização local; competição e entretenimento no local.",
+      "CTB: 228 grave com retenção; 229 média com apreensão e remoção; 230 IX e XII gravíssima com remoção; 231 III grave com retenção.",
+      "Arla 32: ureia a 32,5%; infração fora de 30% a 35%, por refratômetro; reservatório sem Arla ou com água é 230 IX; alterar o reservatório original é 230 XII.",
+      "Valor considerado no AIT: medição menos o erro máximo admissível; verificação periódica de equipamento: seis meses (Otto) e doze meses (Diesel).",
+      "NOx acima de 3,5 g/kWh e falhas de OBD, por mais de 48 h; veículo pesado: PTM acima de 3.856 kg ou massa em ordem de marcha acima de 2.720 kg.",
+      "Diesel: opacidade em aceleração livre, valor do fabricante primeiro; fumaça acima de 7,0 m⁻¹ reprova; Otto: descontaminação de 30 s, HC acima de 2000 ppm reprova; moto: marcha lenta, HC acima de 5000 ppm reprova.",
+      "Escapamento similar certificado pelo Inmetro e dentro dos limites não é infração."
+    ]
+  },
+  "blocos": [
+    {
+      "id": "a46-b1",
+      "titulo": "Objeto da Resolução 958/2022 e limites de emissão de gases e partículas: ciclo Otto, motociclos e ciclo Diesel (arts. 1º a 6º)",
+      "incidencia": "media",
+      "lei": {
+        "artigo": "Res. CONTRAN 958/2022, arts. 1º a 6º",
+        "texto": "Ementa: Dispõe sobre os limites de emissões de gases e partículas pelo escapamento de veículos automotores, sua fiscalização pelos agentes de trânsito, requisitos de controle de gases do cárter e sons produzidos por equipamentos utilizados em veículos. Art. 1º Esta Resolução dispõe sobre os limites de emissões de gases e partículas pelo escapamento de veículos automotores, sua fiscalização pelos agentes de trânsito, requisitos de controle de gases do cárter e sons produzidos por equipamentos utilizados em veículos. Art. 2º Os limites de emissões de gases, partículas e os procedimentos de fiscalização a serem praticados pelos órgãos de trânsito, estabelecidos pela Resolução do Conselho Nacional do Meio Ambiente (CONAMA) nº 418, de 25 de novembro de 2009, e suas sucedâneas, deverão observar o disposto neste capítulo.\n\nArt. 3º Para os veículos com motor do ciclo Otto, os limites máximos de emissão de escapamento de CO e HC, de diluição e da velocidade angular do motor são os definidos nas Tabelas 1 e 2 (CO corrigido, em %, em marcha lenta e a 2500 rpm): todos até 1979: 6,0 (gasolina, álcool e gás natural); 1980 a 1988: 5,0; 1989: 4,0; 1990 e 1991: 3,5; 1992 a 1996: 3,0; 1997 a 2002: 1,0; 2003 a 2005: 0,5 (gasolina, álcool e flex) e 1,0 (gás natural); 2006 em diante: 0,3 (gasolina e flex), 0,5 (álcool) e 1,0 (gás natural). HC corrigido (ppm de hexano): até 1991: 700 (gasolina e gás), 1100 (álcool); 1992 a 2002: 700; 2003 a 2005: 200 (gasolina e flex), 250 (álcool), 500 (gás natural); 2006 em diante: 100 (gasolina e flex), 250 (álcool), 500 (gás natural). § 1º Para os casos de veículos que utilizam combustíveis líquido e gasoso, serão considerados os limites de cada combustível. § 2º A velocidade angular de marcha lenta deverá estar na faixa de 600 a 1200 rpm e ser estável dentro de ± 100 rpm. § 3º A velocidade angular em regime acelerado de 2500 rpm deve ter tolerância de ± 200 rpm. § 4º O fator de diluição dos gases de escapamento deve ser igual ou inferior a 2,5. No caso do fator de diluição ser inferior a 1,0, este deverá ser considerado como igual a 1,0, para o cálculo dos valores corrigidos de CO e HC.\n\nArt. 4º Para os motociclos e similares, com motor do ciclo Otto, os limites máximos de emissão de escapamento de CO e HC são os definidos nas Tabelas 3 e 4. Tabela 3 (motor de 4 tempos; CO corrigido % / HC corrigido ppm): até 2002, todas as cilindradas: 7,0 / 3500; 2003 a 2009: menos de 250 cc: 6,0 / 2000; 250 cc ou mais: 4,5 / 2000; a partir de 2010: menos de 250 cc: 2,5 / 600; 250 cc ou mais: 2,0 / 400. Tabela 4 (fabricantes que comprovarem homologação com valores superiores aos da Tabela 3): 2009 a 2013, todas as cilindradas: 3,5 / 2000. Os limites de emissão de gases se aplicam somente aos motociclos e veículos similares com motor do ciclo Otto de quatro tempos. § 1º O fator de diluição dos gases de escapamento deve ser igual ou inferior a 2,5. § 2º A velocidade angular de marcha lenta deverá ser estável dentro de uma faixa de 300 rpm e não exceder os limites mínimo de 700 rpm e máximo de 1400 rpm.\n\nArt. 5º Para os veículos automotores do ciclo Diesel, os limites máximos de opacidade em aceleração livre são os valores certificados e divulgados pelo fabricante. Para veículos automotores do ciclo Diesel que não tiverem seus limites máximos de opacidade em aceleração livre divulgados pelo fabricante, são os estabelecidos nas Tabelas 5 e 6. Tabela 5 (veículos não abrangidos pela Resolução CONAMA 16/95, anteriores a ano-modelo 1996): naturalmente aspirado ou turboalimentado com LDA: 2,5 m⁻¹; turboalimentado: 2,8 m⁻¹. Tabela 6 (veículos a diesel posteriores à vigência da Resolução CONAMA 16/95, ano-modelo 1996 em diante): 1996 a 1999: 2,8 m⁻¹; 2000 e posteriores: 2,3 m⁻¹. Art. 6º Os requisitos técnicos que regulamentam os procedimentos para a fiscalização de veículos do ciclo Diesel e do ciclo Otto, motociclos e assemelhados do ciclo Otto são os constantes dos Anexos I, II, III e IV."
+      },
+      "explicacao": "**Situação:** a **Res. 958/2022** foi incluída para **completar o curso**; ela **revogou as Res. 451/2013 e 452/2013**, entre outras, e a aula ensina a regra **vigente**. **Entrou em vigor em 1º de junho de 2022 (art. 24).**\n\n**OBJETO (art. 1º):** **limites de emissão de GASES e PARTÍCULAS pelo ESCAPAMENTO; FISCALIZAÇÃO pelos agentes de trânsito; controle de gases do CÁRTER; SONS produzidos por equipamentos usados em veículos.** **Os limites e procedimentos seguem a RESOLUÇÃO CONAMA 418/2009 e suas sucedâneas (art. 2º).**\n\n**CICLO OTTO (art. 3º, Tabelas 1 e 2):** **limites de CO e HC em MARCHA LENTA e a 2500 rpm, por ANO DE FABRICAÇÃO e COMBUSTÍVEL (quanto mais novo o veículo, mais rígido o limite).** **Exemplos: CO até 1979 = 6,0%; 1997 a 2002 = 1,0%; de 2006 em diante = 0,3% (gasolina e flex), 0,5% (álcool) e 1,0% (gás natural).** **HC de 2006 em diante: 100 ppm (gasolina e flex), 250 (álcool), 500 (gás natural).** **Veículo com combustível líquido e gasoso: cada combustível com seu limite (§ 1º).** **Marcha lenta: 600 a 1200 rpm, estável dentro de ± 100 rpm (§ 2º); regime acelerado de 2500 rpm com tolerância de ± 200 rpm (§ 3º); FATOR DE DILUIÇÃO igual ou inferior a 2,5, e se for MENOR que 1,0 conta como 1,0 (§ 4º).**\n\n**MOTOCICLOS E SIMILARES (art. 4º, Tabelas 3 e 4):** **só os de MOTOR OTTO de QUATRO TEMPOS.** **Até 2002: CO 7,0% e HC 3500 ppm. 2003 a 2009: menos de 250 cc, 6,0% e 2000; 250 cc ou mais, 4,5% e 2000. A partir de 2010: menos de 250 cc, 2,5% e 600; 250 cc ou mais, 2,0% e 400.** **Tabela 4: fabricantes que comprovem HOMOLOGAÇÃO com valores superiores aos da Tabela 3, de 2009 a 2013: CO 3,5% e HC 2000.** **Marcha lenta estável dentro de faixa de 300 rpm, entre 700 e 1400 rpm (§ 2º); diluição até 2,5 (§ 1º).**\n\n**CICLO DIESEL (art. 5º):** **o limite é a OPACIDADE em ACELERAÇÃO LIVRE; valem os valores CERTIFICADOS e DIVULGADOS PELO FABRICANTE; sem esse valor, valem as Tabelas 5 e 6.** **Tabela 5 (anteriores ao ano-modelo 1996): 2,5 m⁻¹ (naturalmente aspirado ou turboalimentado com LDA) e 2,8 m⁻¹ (turboalimentado).** **Tabela 6 (ano-modelo 1996 em diante): 1996 a 1999 = 2,8 m⁻¹; 2000 e posteriores = 2,3 m⁻¹.** **Procedimentos de fiscalização: Anexos I a IV (art. 6º).**",
+      "resumo": [
+        "A resolução trata de limites de emissão pelo escapamento, fiscalização pelos agentes de trânsito, gases do cárter e sons de equipamentos; limites e procedimentos seguem a Res. CONAMA 418/2009 e sucedâneas; vigência em 1º de junho de 2022.",
+        "Ciclo Otto: limites de CO e HC em marcha lenta e a 2500 rpm por ano de fabricação e combustível; de 2006 em diante, CO de 0,3% (gasolina e flex).",
+        "Marcha lenta de 600 a 1200 rpm, estável dentro de ± 100 rpm; regime de 2500 rpm com tolerância de ± 200 rpm; fator de diluição até 2,5, e abaixo de 1,0 conta como 1,0.",
+        "Motociclos e similares: só motor Otto de quatro tempos; a partir de 2010, menos de 250 cc: CO 2,5% e HC 600 ppm; 250 cc ou mais: CO 2,0% e HC 400 ppm.",
+        "Motociclos: marcha lenta estável dentro de faixa de 300 rpm entre 700 e 1400 rpm; Tabela 4 para fabricantes com homologação superior (2009 a 2013: CO 3,5% e HC 2000).",
+        "Ciclo Diesel: opacidade em aceleração livre; valem os valores certificados e divulgados pelo fabricante; na falta, Tabelas 5 e 6.",
+        "Diesel sem valor do fabricante: anteriores ao ano-modelo 1996, 2,5 ou 2,8 m⁻¹; de 1996 a 1999, 2,8; de 2000 em diante, 2,3 m⁻¹.",
+        "Procedimentos de fiscalização estão nos Anexos I a IV."
+      ],
+      "macete": "OTTO: CO/HC por ANO e COMBUSTÍVEL · mais novo = mais rígido · 2006+: CO 0,3 (gasolina/flex). Marcha lenta 600–1200 ±100 · 2500 rpm ±200 · diluição ≤2,5 (<1,0 vira 1,0). MOTO: só Otto 4 tempos · 2010+: <250cc 2,5/600 · ≥250cc 2,0/400 · lenta 700–1400. DIESEL: opacidade · valor do FABRICANTE primeiro · senão 2,5/2,8 (pré-96) · 2,8 (96–99) · 2,3 (2000+).",
+      "pegadinhas": [
+        "Dizer que os limites do ciclo Otto são iguais para qualquer ano de fabricação (variam por ano e combustível).",
+        "Dizer que o fator de diluição pode chegar a 5,0 (igual ou inferior a 2,5).",
+        "Dizer que a marcha lenta do ciclo Otto deve estar entre 700 e 1400 rpm (isso é para motociclos; para o Otto geral é de 600 a 1200 rpm).",
+        "Dizer que os limites de gases se aplicam a motos de dois tempos (só a quatro tempos).",
+        "Dizer que o diesel é medido por CO e HC (por opacidade, em aceleração livre).",
+        "Dizer que no diesel valem sempre as Tabelas 5 e 6 (valem primeiro os valores certificados e divulgados pelo fabricante).",
+        "Dizer que o diesel de ano-modelo 1998 tem limite de 2,3 m⁻¹ (de 1996 a 1999 é 2,8 m⁻¹; 2,3 m⁻¹ vale de 2000 em diante).",
+        "Dizer que a resolução vigorou desde a publicação (entrou em vigor em 1º de junho de 2022)."
+      ],
+      "questoes": [
+        {
+          "id": "a46-q001",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "A Resolução 958/2022 trata dos limites de emissão de gases e partículas pelo escapamento, de sua fiscalização pelos agentes de trânsito, do controle de gases do cárter e dos sons produzidos por equipamentos em veículos.",
+          "gabarito": "C",
+          "comentario": "Certo. O art. 1º resume o alcance da resolução: limites de gases e partículas no escapamento, fiscalização pelos agentes, controle de gases do cárter e sons de equipamentos usados nos veículos.",
+          "dispositivo": "Res. CONTRAN 958/2022, art. 1º"
+        },
+        {
+          "id": "a46-q002",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Os limites e os procedimentos de fiscalização observam a Resolução CONAMA 418/2009 e suas sucedâneas.",
+          "gabarito": "C",
+          "comentario": "Certo. O art. 2º manda que os limites e os procedimentos de fiscalização sigam a Resolução CONAMA nº 418/2009 e suas sucedâneas. A regra de fundo é do CONAMA; o CONTRAN trata de como os agentes fiscalizam.",
+          "dispositivo": "Res. CONTRAN 958/2022, art. 2º"
+        },
+        {
+          "id": "a46-q003",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Para o ciclo Otto, os limites de CO e HC variam conforme o ano de fabricação e o combustível.",
+          "gabarito": "C",
+          "comentario": "Certo. No ciclo Otto (art. 3º, Tabelas 1 e 2) o limite de CO e HC muda conforme o ano do veículo e o combustível (gasolina, álcool, flex ou gás natural). Quanto mais novo o veículo, mais baixo o limite.",
+          "dispositivo": "Res. CONTRAN 958/2022, art. 3º"
+        },
+        {
+          "id": "a46-q004",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Os limites de CO do ciclo Otto são os mesmos para qualquer ano de fabricação.",
+          "gabarito": "E",
+          "comentario": "Errado. Os limites de CO do ciclo Otto não são únicos: a Tabela 1 os reduz conforme o ano (até 1979: 6,0%; de 2006 em diante: 0,3% para gasolina e flex) e conforme o combustível (art. 3º).",
+          "dispositivo": "Res. CONTRAN 958/2022, art. 3º"
+        },
+        {
+          "id": "a46-q005",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Para veículos de 2006 em diante, o limite de CO é de 0,2% para gasolina e flex.",
+          "gabarito": "E",
+          "comentario": "Errado. O item trocou “0,3%” por “0,2%”; o correto é “0,3%”. (Res. CONTRAN 958/2022, art. 3º, Tabela 1).",
+          "dispositivo": "Res. CONTRAN 958/2022, art. 3º, Tabela 1"
+        },
+        {
+          "id": "a46-q006",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Para veículos de 2006 em diante, o limite de HC é de 100 ppm para gasolina e flex.",
+          "gabarito": "C",
+          "comentario": "Certo. Pela Tabela 2 (art. 3º), de 2006 em diante o HC máximo é 100 ppm para gasolina e flex. Os outros combustíveis têm limite maior: 250 ppm para álcool e 500 ppm para gás natural.",
+          "dispositivo": "Res. CONTRAN 958/2022, art. 3º, Tabela 2"
+        },
+        {
+          "id": "a46-q007",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Para veículos de 2006 em diante movidos a álcool, o limite de HC é de 100 ppm.",
+          "gabarito": "E",
+          "comentario": "Errado. De 2006 em diante, os 100 ppm de HC valem para gasolina e flex. Para álcool o limite é 250 ppm (art. 3º, Tabela 2). A questão trocou o limite do álcool pelo da gasolina.",
+          "dispositivo": "Res. CONTRAN 958/2022, art. 3º, Tabela 2"
+        },
+        {
+          "id": "a46-q008",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Para veículos que usam combustíveis líquido e gasoso, serão considerados os limites de cada combustível.",
+          "gabarito": "C",
+          "comentario": "Certo. Veículo que usa combustível líquido e gasoso (por exemplo, gasolina e gás natural) é avaliado combustível por combustível, e cada um respeita o seu limite (art. 3º, § 1º).",
+          "dispositivo": "Res. CONTRAN 958/2022, art. 3º, § 1º"
+        },
+        {
+          "id": "a46-q009",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "No ciclo Otto, a velocidade angular de marcha lenta deve estar na faixa de 600 a 1200 rpm e ser estável dentro de ± 100 rpm.",
+          "gabarito": "C",
+          "comentario": "Certo. Art. 3º, § 2º: a marcha lenta do ciclo Otto deve ficar entre 600 e 1200 rpm e estável dentro de ±100 rpm. Não confundir com os motociclos, que têm faixa própria (700 a 1400 rpm, art. 4º, § 2º).",
+          "dispositivo": "Res. CONTRAN 958/2022, art. 3º, § 2º"
+        },
+        {
+          "id": "a46-q010",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "No regime acelerado de 2500 rpm, admite-se tolerância de ± 200 rpm.",
+          "gabarito": "C",
+          "comentario": "Certo. No regime acelerado de 2500 rpm admite-se tolerância de ±200 rpm (art. 3º, § 3º). A tolerância da marcha lenta é diferente: ±100 rpm.",
+          "dispositivo": "Res. CONTRAN 958/2022, art. 3º, § 3º"
+        },
+        {
+          "id": "a46-q011",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O fator de diluição dos gases de escapamento deve ser igual ou inferior a 2,5; sendo inferior a 1,0, considera-se 1,0 para o cálculo dos valores corrigidos de CO e HC.",
+          "gabarito": "C",
+          "comentario": "Certo. Art. 3º, § 4º: o fator de diluição deve ser no máximo 2,5. Se der menos de 1,0, usa-se 1,0 no cálculo do CO e do HC corrigidos, para não distorcer o resultado.",
+          "dispositivo": "Res. CONTRAN 958/2022, art. 3º, § 4º"
+        },
+        {
+          "id": "a46-q012",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O fator de diluição dos gases de escapamento pode chegar a 5,0 sem prejuízo da medição.",
+          "gabarito": "E",
+          "comentario": "Errado. O fator de diluição deve ser igual ou inferior a 2,5 (art. 3º, § 4º), e não 5,0. Acima de 2,5 a medição não é aceita e o ensaio precisa ser refeito.",
+          "dispositivo": "Res. CONTRAN 958/2022, art. 3º, § 4º"
+        },
+        {
+          "id": "a46-q013",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Os limites de emissão de gases para motociclos e similares aplicam-se somente aos de motor do ciclo Otto de quatro tempos.",
+          "gabarito": "C",
+          "comentario": "Certo. A nota da Tabela 3 (art. 4º) limita a regra de emissão de gases a motociclos e similares com motor do ciclo Otto de quatro tempos. Os de dois tempos ficam de fora.",
+          "dispositivo": "Res. CONTRAN 958/2022, art. 4º"
+        },
+        {
+          "id": "a46-q014",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Os limites de emissão de gases para motociclos aplicam-se também aos de motor de dois tempos.",
+          "gabarito": "E",
+          "comentario": "Errado. Os limites do art. 4º se aplicam somente aos motociclos e similares de motor Otto de quatro tempos, e não aos de dois tempos.",
+          "dispositivo": "Res. CONTRAN 958/2022, art. 4º"
+        },
+        {
+          "id": "a46-q015",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "A partir de 2010, o limite para motociclos de menos de 250 cc é de CO 3,0% e HC 600 ppm, e para 250 cc ou mais, CO 2,0% e HC 400 ppm.",
+          "gabarito": "E",
+          "comentario": "Errado. O item trocou “2,5%” por “3,0%”; o correto é “2,5%”. (Res. CONTRAN 958/2022, art. 4º, Tabela 3).",
+          "dispositivo": "Res. CONTRAN 958/2022, art. 4º, Tabela 3"
+        },
+        {
+          "id": "a46-q016",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Para motociclos até 2002, de todas as cilindradas, o limite é de 14,0% de CO e 3500 ppm de HC.",
+          "gabarito": "E",
+          "comentario": "Errado. O item trocou “7,0%” por “14,0%”; o correto é “7,0%”. (Res. CONTRAN 958/2022, art. 4º, Tabela 3).",
+          "dispositivo": "Res. CONTRAN 958/2022, art. 4º, Tabela 3",
+          "soSimulado": true
+        },
+        {
+          "id": "a46-q017",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "A Tabela 4 aplica-se a motociclos de fabricantes que comprovarem homologação com valores superiores aos da Tabela 3.",
+          "gabarito": "C",
+          "comentario": "Certo. A Tabela 4 é exceção: vale para fabricantes que comprovarem homologação com valores superiores aos da Tabela 3, e fixa 3,5% de CO e 2000 ppm de HC para motos de 2009 a 2013 (art. 4º).",
+          "dispositivo": "Res. CONTRAN 958/2022, art. 4º, Tabela 4",
+          "soSimulado": true
+        },
+        {
+          "id": "a46-q018",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Nos motociclos, a marcha lenta deve ser estável dentro de uma faixa de 300 rpm, entre os limites de 700 rpm e 1400 rpm.",
+          "gabarito": "C",
+          "comentario": "Certo. Art. 4º, § 2º: nos motociclos a marcha lenta deve ficar estável dentro de uma faixa de 300 rpm, sem passar de 700 rpm no mínimo e 1400 rpm no máximo. É diferente dos 600 a 1200 rpm dos demais veículos Otto.",
+          "dispositivo": "Res. CONTRAN 958/2022, art. 4º, § 2º",
+          "soSimulado": true
+        },
+        {
+          "id": "a46-q019",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Nos motociclos, a marcha lenta deve estar entre 600 e 1200 rpm, como nos demais veículos do ciclo Otto.",
+          "gabarito": "E",
+          "comentario": "Para motociclos, a marcha lenta fica entre 700 e 1400 rpm, estável dentro de faixa de 300 rpm.",
+          "dispositivo": "Res. CONTRAN 958/2022, art. 4º, § 2º",
+          "soSimulado": true
+        },
+        {
+          "id": "a46-q020",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Para os veículos do ciclo Diesel, os limites de opacidade em aceleração livre são os valores certificados e divulgados pelo fabricante.",
+          "gabarito": "C",
+          "comentario": "Certo. No diesel o parâmetro é a opacidade em aceleração livre, e o limite é o valor certificado e divulgado pelo fabricante (art. 5º). As tabelas da resolução só entram quando o fabricante não divulga.",
+          "dispositivo": "Res. CONTRAN 958/2022, art. 5º",
+          "soSimulado": true
+        },
+        {
+          "id": "a46-q021",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Quando o fabricante não divulgar os limites de opacidade, aplicam-se as Tabelas 5 e 6.",
+          "gabarito": "C",
+          "comentario": "Certo. Art. 5º: as Tabelas 5 e 6 funcionam como regra reserva, usada apenas quando o fabricante não divulgou o limite de opacidade do diesel.",
+          "dispositivo": "Res. CONTRAN 958/2022, art. 5º",
+          "soSimulado": true
+        },
+        {
+          "id": "a46-q022",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O limite de opacidade para veículos diesel de 2000 em diante, na Tabela 6, é de 1,8 m⁻¹.",
+          "gabarito": "E",
+          "comentario": "Errado. O item trocou “2,3 m” por “1,8 m”; o correto é “2,3 m”. (Res. CONTRAN 958/2022, art. 5º, Tabela 6).",
+          "dispositivo": "Res. CONTRAN 958/2022, art. 5º, Tabela 6",
+          "soSimulado": true
+        },
+        {
+          "id": "a46-q023",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Na Tabela 6, o limite de opacidade do diesel de 1996 a 1999 é de 3,3 m⁻¹.",
+          "gabarito": "E",
+          "comentario": "Errado. O item trocou “2,8 m” por “3,3 m”; o correto é “2,8 m”. (Res. CONTRAN 958/2022, art. 5º, Tabela 6).",
+          "dispositivo": "Res. CONTRAN 958/2022, art. 5º, Tabela 6",
+          "soSimulado": true
+        },
+        {
+          "id": "a46-q024",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Os veículos diesel são fiscalizados pelos teores de CO e HC em marcha lenta, como os do ciclo Otto.",
+          "gabarito": "E",
+          "comentario": "Errado. O diesel é fiscalizado pela opacidade da fumaça em aceleração livre (art. 5º). A medição de CO e HC em marcha lenta é do ciclo Otto.",
+          "dispositivo": "Res. CONTRAN 958/2022, art. 5º",
+          "soSimulado": true
+        },
+        {
+          "id": "a46-q025",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "No diesel, as Tabelas 5 e 6 prevalecem sempre sobre os valores divulgados pelo fabricante.",
+          "gabarito": "E",
+          "comentario": "Valem primeiro os valores certificados e divulgados pelo fabricante; as tabelas são subsidiárias.",
+          "dispositivo": "Res. CONTRAN 958/2022, art. 5º",
+          "soSimulado": true
+        },
+        {
+          "id": "a46-q026",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Os requisitos técnicos dos procedimentos de fiscalização dos veículos dos ciclos Diesel e Otto e dos motociclos constam dos Anexos I a IV.",
+          "gabarito": "C",
+          "comentario": "Certo. Art. 6º: os requisitos técnicos dos procedimentos de fiscalização para diesel, Otto e motociclos estão nos Anexos I a IV. O Anexo V trata dos gases do cárter.",
+          "dispositivo": "Res. CONTRAN 958/2022, art. 6º",
+          "soSimulado": true
+        },
+        {
+          "id": "a46-q027",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "A Resolução 958/2022 entrou em vigor em 1º de junho de 2022.",
+          "gabarito": "C",
+          "comentario": "Certo. Pelo art. 24, a resolução entrou em vigor em 1º de junho de 2022.",
+          "dispositivo": "Res. CONTRAN 958/2022, art. 24",
+          "soSimulado": true
+        },
+        {
+          "id": "a46-q028",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "A Resolução 958/2022 revogou as Resoluções 451/2013 e 452/2013.",
+          "gabarito": "C",
+          "comentario": "Certo. Art. 23: a Resolução 958/2022 revogou, entre outras, as Resoluções 451/2013 e 452/2013, que tratavam do mesmo assunto.",
+          "dispositivo": "Res. CONTRAN 958/2022, art. 23",
+          "soSimulado": true
+        },
+        {
+          "id": "a46-q029",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "A Resolução 958/2022 trata apenas de emissões de gases pelo escapamento, sem tratar de sons produzidos por equipamentos.",
+          "gabarito": "E",
+          "comentario": "Trata também dos requisitos de controle de gases do cárter e dos sons produzidos por equipamentos utilizados em veículos.",
+          "dispositivo": "Res. CONTRAN 958/2022, art. 1º",
+          "soSimulado": true
+        },
+        {
+          "id": "a46-q030",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Para veículos a gasolina de 1990 e 1991, o limite de CO é de 6,0%.",
+          "gabarito": "E",
+          "comentario": "Para 1990 e 1991 o limite de CO é de 3,5%; 6,0% vale para os fabricados até 1979.",
+          "dispositivo": "Res. CONTRAN 958/2022, art. 3º, Tabela 1",
+          "soSimulado": true
+        },
+        {
+          "id": "a46-q031",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Para motociclos de 2003 a 2009 com 250 cc ou mais, o limite é de CO 6,0% e HC 2000 ppm.",
+          "gabarito": "E",
+          "comentario": "Para 250 cc ou mais o limite é de CO 4,5% e HC 2000 ppm; 6,0% é para menos de 250 cc.",
+          "dispositivo": "Res. CONTRAN 958/2022, art. 4º, Tabela 3",
+          "soSimulado": true
+        },
+        {
+          "id": "a46-q032",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O limite de opacidade do diesel de 2000 em diante, quando o fabricante não divulga valor, é de 2,8 m⁻¹.",
+          "gabarito": "E",
+          "comentario": "Errado. Para diesel de 2000 em diante, sem valor divulgado pelo fabricante, o limite de opacidade é 2,3 m⁻¹, e não 2,8 m⁻¹, que vale para 1996 a 1999 (art. 5º, Tabela 6).",
+          "dispositivo": "Res. CONTRAN 958/2022, art. 5º, Tabela 6",
+          "soSimulado": true
+        }
+      ]
+    },
+    {
+      "id": "a46-b2",
+      "titulo": "Fiscalização da emissão de gases: equipamentos, verificação metrológica, preenchimento do AIT, Arla 32, SCR, OBD e LIM (arts. 7º a 14)",
+      "incidencia": "alta",
+      "lei": {
+        "artigo": "Res. CONTRAN 958/2022, arts. 7º a 14",
+        "texto": "Capítulo II — Da fiscalização da emissão de gases. Art. 7º Para fins de fiscalização, aplicação de penalidades e medidas administrativas, quanto aos níveis de gases, partículas poluentes e ruídos dos veículos em circulação, serão observados os índices estabelecidos pelo CONAMA. Parágrafo único. Os órgãos de trânsito e seus agentes devem observar os limites de emissões de gases, partículas e os procedimentos de fiscalização constantes da Instrução Normativa do Ibama nº 6/2010 e suas alterações e sucedâneas, nos termos desta Resolução.\n\nSeção I — Dos equipamentos de fiscalização e preenchimento do Auto de Infração de Trânsito. Art. 8º Sem prejuízo de outras exigências estabelecidas pelo CONAMA e pelo Inmetro, os equipamentos utilizados para fiscalização metrológica de que trata esta Resolução devem obedecer, no mínimo, aos seguintes requisitos: I - ter seu modelo aprovado pelo Inmetro; e II - ser aprovado na verificação metrológica inicial, eventual, em serviço e periódica, realizadas de acordo com a regulamentação metrológica vigente. § 1º A verificação metrológica periódica deverá ser realizada com a seguinte periodicidade máxima: a) seis meses, no caso de equipamento para medição de poluentes em motores do ciclo Otto; e b) doze meses, no caso de equipamento para medição de poluentes em motores do ciclo Diesel. § 2º Caso configurem infração, os resultados obtidos na medição devem ser impressos e juntados ou transcritos para o Auto de Infração de Trânsito (AIT). § 3º A fiscalização da concentração de ureia do Agente Redutor Líquido NOx Automotivo na concentração de 32,5% (Arla 32) em uso nos reservatórios dos veículos, com utilização de equipamento metrológico, pode ser realizada pelos agentes de fiscalização de trânsito.\n\nArt. 9º O AIT, além das demais exigências contidas em normas específicas, deve ser preenchido, no mínimo, com as seguintes informações: I - medição realizada: resultado obtido pelo equipamento de medição no momento da fiscalização; II - valor considerado: valor considerado para infração, obtido subtraindo-se o erro máximo admissível da medição realizada; III - limite regulamentado: limite máximo permitido de acordo com as normas do CONAMA; IV - nome, marca, modelo e número de série do equipamento utilizado na fiscalização; e V - data da última verificação metrológica. § 1º O erro máximo admissível é o limite de erro aceitável pela regulamentação metrológica na verificação metrológica dos equipamentos de medição. § 2º No caso de fiscalização da concentração de ureia do Arla 32, o valor considerado será qualquer valor situado fora do intervalo de 30% a 35% de concentração de ureia medido através de refratômetro digital, quando aplicável.\n\nSeção II — Da fiscalização de veículos Diesel com PBT acima de 3.856 kg, produzidos a partir de 2012. Art. 10. A fiscalização do sistema destinado ao controle de emissão de gases poluentes, para os veículos pesados com motorização ciclo Diesel, produzidos a partir de 2012, será realizada de acordo com as disposições desta seção, usando as seguintes definições: I - sistema destinado ao controle de emissão de gases poluentes: sistema destinado a atender os limites de emissões definidos pela fase P7 do PROCONVE e suas fases sucedâneas, utilizando atualmente a tecnologia SCR (Selective Catalytic Reduction) ou catalisador de redução seletiva ou EGR (Exhaust Gas Recirculation) ou recirculação de gases de escapamento; II - Redução Catalítica Seletiva (SCR): sistema composto por software de funcionamento, OBD, LIM, sensores, sondas, reservatório de Arla 32, unidade de injeção do Arla 32, unidade de controle de dosagem, catalisador, sistema de escapamento, entre outros; III - EGR: sistema composto por software de funcionamento, OBD, LIM, sensores, filtros de partículas, catalisador, sistema de escapamento, entre outros;\n\nIV - Arla 32: abreviação para Agente Redutor Líquido de NOx Automotivo, solução aquosa composta por água desmineralizada e ureia em grau industrial, com características e especificações definidas na Instrução Normativa do Ibama nº 23/2009, com concentração de 32,5% de ureia técnica de alta pureza em água desmineralizada, reagente usado para o controle da emissão de óxidos de nitrogênio (NOx) no gás de escapamento dos veículos e motores diesel equipados com os sistemas de SCR; V - Lâmpada indicadora de mau funcionamento (LIM): é o meio visível que informa ao condutor do veículo e ao agente de trânsito um mau funcionamento do sistema de controle de emissões; VI - Sistema OBD: Sistema de Autodiagnose de Bordo utilizado no controle de emissões com a capacidade de detectar a ocorrência de falhas e de identificar sua localização provável por meio de códigos de falha armazenados na memória do sistema eletrônico do gerenciamento do motor e transferi-los a um equipamento computadorizado; VII - veículo pesado: veículo automotor para o transporte de passageiros e/ou carga, com massa total máxima autorizada maior que 3.856 kg ou massa do veículo em ordem de marcha maior que 2.720 kg, projetado para o transporte de passageiros e/ou carga; VIII - Negro de Eriocromo T: reagente indicador de complexação, que indica com fidedignidade a utilização de água comum, com presença de minerais, água não desmineralizada, situação em que a reação apresenta a cor entre o rosa e o violeta, e a cor azul quando utilizada água desmineralizada, isenta de minerais.\n\nArt. 11. A fiscalização do sistema destinado ao controle de emissão de gases poluentes pode ser realizada mediante inspeção visual, utilização de leitor de OBD, ou da LIM no painel do veículo. Parágrafo único. A fiscalização descrita no caput não restringe ou impede a fiscalização dos limites de emissões por meio de outros equipamentos para medição de emissões poluentes, regulamentados nesta Resolução ou outro dispositivo legal que venha a complementá-la. Art. 12. Os agentes de fiscalização de trânsito podem realizar coleta do líquido do reservatório de Arla 32 do veículo para posterior análise pericial. Art. 13. A verificação do líquido em uso no reservatório de Arla 32 do veículo pode também ser realizada por meio do uso de teste colorimétrico utilizando o reagente Negro de Eriocromo T. Art. 14. É proibida a alteração do reservatório original e do sistema de injeção de Arla 32. Parágrafo único. A viabilidade de instalação de reservatório adicional de Arla 32 deverá ser objeto de estudo no âmbito da Câmara Temática de Assuntos Veiculares, Ambientais e Transporte Rodoviário (CTVAT)."
+      },
+      "explicacao": "**ÍNDICES (art. 7º):** **para fiscalizar, aplicar penalidades e medidas administrativas quanto a gases, partículas e RUÍDOS dos veículos em circulação, valem os ÍNDICES do CONAMA.** **Os órgãos de trânsito e seus agentes seguem os limites e procedimentos da INSTRUÇÃO NORMATIVA IBAMA nº 6/2010 (e alterações).**\n\n**EQUIPAMENTOS (art. 8º):** **modelo APROVADO pelo INMETRO + aprovação na verificação metrológica INICIAL, EVENTUAL, EM SERVIÇO e PERIÓDICA.** **VERIFICAÇÃO PERIÓDICA no MÁXIMO a cada SEIS MESES para equipamento de medição em motor OTTO e a cada DOZE MESES para motor DIESEL.** **Se configurar infração, o RESULTADO é IMPRESSO e JUNTADO ou TRANSCRITO ao AIT (§ 2º).** **Os agentes podem fiscalizar a concentração de UREIA do ARLA 32 (32,5%) com equipamento metrológico (§ 3º).**\n\n**O QUE VAI NO AIT (art. 9º), NO MÍNIMO CINCO ITENS:** **I MEDIÇÃO REALIZADA (resultado do equipamento); II VALOR CONSIDERADO = medição MENOS o ERRO MÁXIMO ADMISSÍVEL (é o que vale para a infração); III LIMITE REGULAMENTADO (CONAMA); IV NOME, MARCA, MODELO e NÚMERO DE SÉRIE do equipamento; V DATA DA ÚLTIMA VERIFICAÇÃO METROLÓGICA.** **No ARLA 32, o valor considerado é qualquer valor FORA do intervalo de 30% a 35% de ureia, medido com REFRATÔMETRO digital (§ 2º).**\n\n**DIESEL PESADO A PARTIR DE 2012 (arts. 10 a 14):** **vale para veículo de ciclo Diesel com PBT ACIMA de 3.856 kg produzido a partir de 2012.** **SISTEMA DE CONTROLE: atende à fase P7 do PROCONVE e sucedâneas, com SCR (redução catalítica seletiva) ou EGR (recirculação de gases).** **SCR: software, OBD, LIM, sensores, sondas, RESERVATÓRIO e INJEÇÃO de ARLA 32, dosagem, catalisador e escapamento.** **ARLA 32: solução de ÁGUA DESMINERALIZADA e UREIA em grau industrial a 32,5%, IN IBAMA 23/2009, reduz NOx.** **LIM: luz que avisa o condutor e o AGENTE de mau funcionamento.** **OBD: autodiagnose de bordo, com códigos de falha.** **VEÍCULO PESADO: massa total máxima autorizada MAIOR que 3.856 kg OU massa em ordem de marcha MAIOR que 2.720 kg.** **Negro de Eriocromo T: indica ÁGUA COMUM (rosa a violeta) × ÁGUA DESMINERALIZADA (AZUL).**\n\n**COMO FISCALIZAR (arts. 11 a 14):** **INSPEÇÃO VISUAL, LEITOR DE OBD ou LIM no painel; não impede a medição por outros equipamentos (art. 11).** **O agente pode COLETAR o líquido do reservatório de Arla 32 para ANÁLISE PERICIAL (art. 12) e usar TESTE COLORIMÉTRICO com Negro de Eriocromo T (art. 13).** **É PROIBIDA a alteração do reservatório original e do sistema de injeção de Arla 32; reservatório ADICIONAL é objeto de ESTUDO da CTVAT (art. 14).**",
+      "resumo": [
+        "Na fiscalização de gases, partículas e ruídos valem os índices do CONAMA e os procedimentos da Instrução Normativa Ibama 6/2010.",
+        "Equipamentos: modelo aprovado pelo Inmetro e aprovação nas verificações metrológicas inicial, eventual, em serviço e periódica (seis meses no Otto e doze meses no Diesel).",
+        "Resultado de medição que configure infração é impresso e juntado ou transcrito ao AIT.",
+        "O AIT traz, no mínimo: medição realizada, valor considerado (medição menos o erro máximo admissível), limite regulamentado, dados do equipamento e data da última verificação metrológica.",
+        "Arla 32: ureia a 32,5%; valor considerado é qualquer valor fora do intervalo de 30% a 35%, medido com refratômetro digital.",
+        "A seção do Diesel pesado vale para PBT acima de 3.856 kg produzidos a partir de 2012, com SCR ou EGR; veículo pesado também é o de massa em ordem de marcha acima de 2.720 kg.",
+        "Fiscalização do sistema por inspeção visual, leitor de OBD ou LIM; coleta de líquido para perícia e teste colorimétrico com Negro de Eriocromo T (água comum: rosa a violeta; desmineralizada: azul).",
+        "É proibida a alteração do reservatório original e do sistema de injeção de Arla 32; reservatório adicional depende de estudo da CTVAT."
+      ],
+      "macete": "ÍNDICES = CONAMA · procedimento = IN Ibama 6/2010. Equipamento: INMETRO + verificação inicial/eventual/em serviço/PERIÓDICA (OTTO 6 meses · DIESEL 12). AIT: MEDIDO · CONSIDERADO (medido − erro máx.) · LIMITE · EQUIPAMENTO · DATA da verificação. ARLA 32: 32,5% ureia · infração fora de 30–35% (refratômetro). Pesado: >3.856 kg PBT ou >2.720 kg em ordem de marcha. SCR/EGR · OBD · LIM. Negro de Eriocromo: rosa/violeta = água comum · azul = desmineralizada. Reservatório original: NÃO mexer.",
+      "pegadinhas": [
+        "Dizer que o valor considerado no AIT é o resultado bruto da medição (é o resultado menos o erro máximo admissível).",
+        "Dizer que a verificação periódica do equipamento Otto é anual e a do Diesel semestral (Otto: seis meses; Diesel: doze meses).",
+        "Dizer que o equipamento não precisa de aprovação do Inmetro (o modelo deve ser aprovado).",
+        "Dizer que o Arla 32 é infração só quando a ureia está abaixo de 30% (qualquer valor fora do intervalo de 30% a 35%).",
+        "Dizer que a ureia do Arla 32 tem concentração de 50% (32,5%).",
+        "Dizer que veículo pesado é o de PBT acima de 2.720 kg (3.856 kg de massa total máxima autorizada, ou 2.720 kg de massa em ordem de marcha).",
+        "Dizer que o agente não pode coletar o líquido do reservatório (pode coletar para análise pericial).",
+        "Dizer que o reagente Negro de Eriocromo T fica azul com água comum (azul indica água desmineralizada; rosa a violeta, água comum).",
+        "Dizer que se pode instalar reservatório adicional de Arla 32 livremente (objeto de estudo da CTVAT; o original não pode ser alterado)."
+      ],
+      "questoes": [
+        {
+          "id": "a46-q033",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Para a fiscalização dos níveis de gases, partículas poluentes e ruídos dos veículos em circulação, serão observados os índices estabelecidos pelo CONAMA.",
+          "gabarito": "C",
+          "comentario": "Certo. O art. 7º manda usar, na fiscalização e na aplicação de penalidades e medidas administrativas, os índices de gases, partículas e ruídos fixados pelo CONAMA.",
+          "dispositivo": "Res. CONTRAN 958/2022, art. 7º"
+        },
+        {
+          "id": "a46-q034",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Os órgãos de trânsito e seus agentes devem observar os procedimentos de fiscalização da Instrução Normativa do Ibama nº 6/2010 e suas alterações e sucedâneas.",
+          "gabarito": "C",
+          "comentario": "Certo. Art. 7º, parágrafo único: os órgãos de trânsito e seus agentes seguem os limites e procedimentos da Instrução Normativa Ibama nº 6/2010 e de suas alterações e sucedâneas.",
+          "dispositivo": "Res. CONTRAN 958/2022, art. 7º, p. único"
+        },
+        {
+          "id": "a46-q035",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Os equipamentos de fiscalização devem ter o modelo aprovado pelo Inmetro e ser aprovados nas verificações metrológicas inicial, eventual, em serviço e periódica.",
+          "gabarito": "C",
+          "comentario": "Certo. O art. 8º exige equipamento com modelo aprovado pelo Inmetro e aprovado nas verificações metrológicas inicial, eventual, em serviço e periódica. Sem isso a medição não sustenta a autuação.",
+          "dispositivo": "Res. CONTRAN 958/2022, art. 8º"
+        },
+        {
+          "id": "a46-q036",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Basta que o equipamento tenha sido verificado uma vez, na fabricação, para ser usado em fiscalização.",
+          "gabarito": "E",
+          "comentario": "Exige aprovação nas verificações inicial, eventual, em serviço e periódica.",
+          "dispositivo": "Res. CONTRAN 958/2022, art. 8º, II"
+        },
+        {
+          "id": "a46-q037",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "A verificação metrológica periódica do equipamento para motores do ciclo Otto deve ocorrer no máximo a cada três meses.",
+          "gabarito": "E",
+          "comentario": "Errado. O item trocou “seis meses” por “três meses”; o correto é “seis meses”. (Res. CONTRAN 958/2022, art. 8º, § 1º, a).",
+          "dispositivo": "Res. CONTRAN 958/2022, art. 8º, § 1º, a"
+        },
+        {
+          "id": "a46-q038",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "A verificação metrológica periódica do equipamento para motores do ciclo Diesel deve ocorrer no máximo a cada doze meses.",
+          "gabarito": "C",
+          "comentario": "Certo. Art. 8º, § 1º, b: o equipamento para motores do ciclo Diesel passa por verificação metrológica periódica a cada 12 meses, no máximo.",
+          "dispositivo": "Res. CONTRAN 958/2022, art. 8º, § 1º, b"
+        },
+        {
+          "id": "a46-q039",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "A verificação periódica do equipamento para o ciclo Otto é de doze meses, e a do ciclo Diesel, de seis.",
+          "gabarito": "E",
+          "comentario": "Errado. Está invertido: equipamento para ciclo Otto tem verificação periódica a cada seis meses, e o do ciclo Diesel a cada doze (art. 8º, § 1º).",
+          "dispositivo": "Res. CONTRAN 958/2022, art. 8º, § 1º"
+        },
+        {
+          "id": "a46-q040",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Caso configurem infração, os resultados da medição devem ser impressos e juntados ou transcritos para o AIT.",
+          "gabarito": "C",
+          "comentario": "Certo. Se o resultado da medição configurar infração, ele deve ser impresso e juntado ou transcrito para o AIT (art. 8º, § 2º), para que o autuado veja a prova.",
+          "dispositivo": "Res. CONTRAN 958/2022, art. 8º, § 2º"
+        },
+        {
+          "id": "a46-q041",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Os agentes de fiscalização de trânsito podem fiscalizar a concentração de ureia do Arla 32 com equipamento metrológico.",
+          "gabarito": "C",
+          "comentario": "Certo. Art. 8º, § 3º: os agentes de fiscalização de trânsito podem fiscalizar a concentração de ureia do Arla 32 (a 32,5%) nos reservatórios, usando equipamento metrológico.",
+          "dispositivo": "Res. CONTRAN 958/2022, art. 8º, § 3º"
+        },
+        {
+          "id": "a46-q042",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O AIT deve conter, no mínimo, a medição realizada, o valor considerado, o limite regulamentado, os dados do equipamento e a data da última verificação metrológica.",
+          "gabarito": "C",
+          "comentario": "Certo. O art. 9º lista o mínimo do AIT nessa fiscalização: medição realizada, valor considerado, limite regulamentado, nome, marca, modelo e número de série do equipamento, e data da última verificação metrológica.",
+          "dispositivo": "Res. CONTRAN 958/2022, art. 9º"
+        },
+        {
+          "id": "a46-q043",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O valor considerado para a infração é obtido subtraindo-se o erro máximo admissível da medição realizada.",
+          "gabarito": "C",
+          "comentario": "Certo. Art. 9º, II: o valor considerado para a infração é a medição realizada menos o erro máximo admissível do equipamento. Isso garante que só seja autuado quem ultrapassou o limite com folga de medição.",
+          "dispositivo": "Res. CONTRAN 958/2022, art. 9º, II"
+        },
+        {
+          "id": "a46-q044",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O valor considerado para a infração é o resultado bruto da medição, sem desconto de erro do equipamento.",
+          "gabarito": "E",
+          "comentario": "Obtém-se subtraindo o erro máximo admissível da medição realizada.",
+          "dispositivo": "Res. CONTRAN 958/2022, art. 9º, II"
+        },
+        {
+          "id": "a46-q045",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O erro máximo admissível é o limite de erro aceitável pela regulamentação metrológica na verificação dos equipamentos de medição.",
+          "gabarito": "C",
+          "comentario": "Certo. Art. 9º, § 1º: erro máximo admissível é o limite de erro aceito pela regulamentação metrológica na verificação do equipamento de medição. É o valor descontado da medição para chegar ao valor considerado.",
+          "dispositivo": "Res. CONTRAN 958/2022, art. 9º, § 1º"
+        },
+        {
+          "id": "a46-q046",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "No caso do Arla 32, o valor considerado é qualquer valor fora do intervalo de 60% a 35% de concentração de ureia, medido por refratômetro digital.",
+          "gabarito": "E",
+          "comentario": "Errado. O item trocou “30%” por “60%”; o correto é “30%”. (Res. CONTRAN 958/2022, art. 9º, § 2º).",
+          "dispositivo": "Res. CONTRAN 958/2022, art. 9º, § 2º"
+        },
+        {
+          "id": "a46-q047",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "A concentração de ureia do Arla 32 só configura irregularidade se ficar abaixo de 30%.",
+          "gabarito": "E",
+          "comentario": "Qualquer valor fora do intervalo de 30% a 35%, para mais ou para menos.",
+          "dispositivo": "Res. CONTRAN 958/2022, art. 9º, § 2º"
+        },
+        {
+          "id": "a46-q048",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "A seção sobre veículos diesel pesados aplica-se aos veículos com PBT acima de 964 kg produzidos a partir de 2012.",
+          "gabarito": "E",
+          "comentario": "Errado. O item trocou “3.856 kg” por “964 kg”; o correto é “3.856 kg”. (Res. CONTRAN 958/2022, art. 10).",
+          "dispositivo": "Res. CONTRAN 958/2022, art. 10",
+          "soSimulado": true
+        },
+        {
+          "id": "a46-q049",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O sistema de controle de emissões utiliza atualmente a tecnologia SCR ou EGR, para atender à fase P7 do PROCONVE e sucedâneas.",
+          "gabarito": "C",
+          "comentario": "Certo. Art. 10, I: o sistema de controle de emissões visa cumprir a fase P7 do PROCONVE e as seguintes, e hoje usa a tecnologia SCR (redução catalítica seletiva) ou EGR (recirculação de gases de escapamento).",
+          "dispositivo": "Res. CONTRAN 958/2022, art. 10, I",
+          "soSimulado": true
+        },
+        {
+          "id": "a46-q050",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O Arla 32 é solução aquosa de água desmineralizada e ureia em grau industrial, com concentração de 33,0%, usada para controlar a emissão de NOx nos sistemas SCR.",
+          "gabarito": "E",
+          "comentario": "Errado. O item trocou “32,5%” por “33,0%”; o correto é “32,5%”. (Res. CONTRAN 958/2022, art. 10, IV).",
+          "dispositivo": "Res. CONTRAN 958/2022, art. 10, IV",
+          "soSimulado": true
+        },
+        {
+          "id": "a46-q051",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O Arla 32 é um aditivo de combustível usado para aumentar a potência do motor diesel.",
+          "gabarito": "E",
+          "comentario": "É o Agente Redutor Líquido de NOx Automotivo, usado para controlar a emissão de óxidos de nitrogênio.",
+          "dispositivo": "Res. CONTRAN 958/2022, art. 10, IV",
+          "soSimulado": true
+        },
+        {
+          "id": "a46-q052",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "A lâmpada indicadora de mau funcionamento (LIM) informa ao condutor e ao agente de trânsito um mau funcionamento do sistema de controle de emissões.",
+          "gabarito": "C",
+          "comentario": "Certo. Art. 10, V: a LIM é a lâmpada do painel que avisa o condutor, e também o agente de trânsito, que há mau funcionamento no sistema de controle de emissões.",
+          "dispositivo": "Res. CONTRAN 958/2022, art. 10, V",
+          "soSimulado": true
+        },
+        {
+          "id": "a46-q053",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O OBD é o sistema de autodiagnose de bordo, que detecta falhas e identifica sua localização provável por códigos de falha armazenados na memória do sistema eletrônico.",
+          "gabarito": "C",
+          "comentario": "Certo. Art. 10, VI: o OBD é a autodiagnose de bordo. Ele detecta falhas e indica a provável localização delas por códigos de falha guardados na memória do sistema eletrônico.",
+          "dispositivo": "Res. CONTRAN 958/2022, art. 10, VI",
+          "soSimulado": true
+        },
+        {
+          "id": "a46-q054",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Veículo pesado é o de massa total máxima autorizada maior que 15.424 kg ou de massa em ordem de marcha maior que 2.720 kg, projetado para transporte de passageiros e/ou carga.",
+          "gabarito": "E",
+          "comentario": "Errado. O item trocou “3.856 kg” por “15.424 kg”; o correto é “3.856 kg”. (Res. CONTRAN 958/2022, art. 10, VII).",
+          "dispositivo": "Res. CONTRAN 958/2022, art. 10, VII",
+          "soSimulado": true
+        },
+        {
+          "id": "a46-q055",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O reagente Negro de Eriocromo T apresenta cor entre o rosa e o violeta quando o líquido é água comum, e azul quando é água desmineralizada.",
+          "gabarito": "C",
+          "comentario": "Certo. Art. 10, VIII: no teste colorimétrico a cor do reagente indica o tipo de líquido. Entre rosa e violeta é água comum, e azul é água desmineralizada, o que ajuda a identificar o reservatório abastecido com líquido que não seja Arla 32.",
+          "dispositivo": "Res. CONTRAN 958/2022, art. 10, VIII",
+          "soSimulado": true
+        },
+        {
+          "id": "a46-q056",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "No teste com Negro de Eriocromo T, a cor azul indica a presença de água comum com minerais no reservatório.",
+          "gabarito": "E",
+          "comentario": "O azul indica água desmineralizada; água comum apresenta rosa a violeta.",
+          "dispositivo": "Res. CONTRAN 958/2022, art. 10, VIII",
+          "soSimulado": true
+        },
+        {
+          "id": "a46-q057",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "A fiscalização do sistema de controle pode ser feita por inspeção visual, leitor de OBD ou pela LIM no painel, sem impedir a fiscalização por outros equipamentos de medição.",
+          "gabarito": "C",
+          "comentario": "Certo. Art. 11: a fiscalização do sistema de controle pode ser feita por inspeção visual, leitor de OBD ou pela LIM no painel, e isso não impede o uso de outros equipamentos de medição.",
+          "dispositivo": "Res. CONTRAN 958/2022, art. 11",
+          "soSimulado": true
+        },
+        {
+          "id": "a46-q058",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Os agentes de fiscalização podem coletar o líquido do reservatório de Arla 32 para posterior análise pericial.",
+          "gabarito": "C",
+          "comentario": "Certo. Art. 12: os agentes podem coletar o líquido do reservatório de Arla 32 para análise pericial posterior. A coleta preserva a prova caso o condutor conteste a adulteração.",
+          "dispositivo": "Res. CONTRAN 958/2022, art. 12",
+          "soSimulado": true
+        },
+        {
+          "id": "a46-q059",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "A verificação do líquido do reservatório de Arla 32 também pode ser feita por teste colorimétrico com Negro de Eriocromo T.",
+          "gabarito": "C",
+          "comentario": "Certo. Art. 13: além da medição com equipamento, a verificação do líquido do reservatório de Arla 32 pode ser feita por teste colorimétrico com o reagente Negro de Eriocromo T.",
+          "dispositivo": "Res. CONTRAN 958/2022, art. 13",
+          "soSimulado": true
+        },
+        {
+          "id": "a46-q060",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "É proibida a alteração do reservatório original e do sistema de injeção de Arla 32, e a viabilidade de reservatório adicional será objeto de estudo da CTVAT.",
+          "gabarito": "C",
+          "comentario": "Certo. Art. 14: é proibido alterar o reservatório original e o sistema de injeção de Arla 32. A viabilidade de reservatório adicional ainda seria objeto de estudo da CTVAT (Câmara Temática de Veículos e Aspectos Técnicos).",
+          "dispositivo": "Res. CONTRAN 958/2022, art. 14",
+          "soSimulado": true
+        },
+        {
+          "id": "a46-q061",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "É permitido instalar reservatório adicional de Arla 32 livremente, desde que o original seja mantido.",
+          "gabarito": "E",
+          "comentario": "A viabilidade de reservatório adicional deverá ser objeto de estudo na CTVAT.",
+          "dispositivo": "Res. CONTRAN 958/2022, art. 14, p. único",
+          "soSimulado": true
+        },
+        {
+          "id": "a46-q062",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O valor considerado para a infração de emissão é obtido somando-se o erro máximo admissível à medição realizada.",
+          "gabarito": "E",
+          "comentario": "É obtido subtraindo-se o erro máximo admissível da medição realizada.",
+          "dispositivo": "Res. CONTRAN 958/2022, art. 9º, II",
+          "soSimulado": true
+        },
+        {
+          "id": "a46-q063",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O AIT de infração de emissão dispensa a data da última verificação metrológica e os dados do equipamento.",
+          "gabarito": "E",
+          "comentario": "O AIT deve conter nome, marca, modelo e número de série do equipamento e a data da última verificação metrológica.",
+          "dispositivo": "Res. CONTRAN 958/2022, art. 9º, IV e V",
+          "soSimulado": true
+        },
+        {
+          "id": "a46-q064",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "A fiscalização do sistema de controle de emissões só pode ser feita com opacímetro, sendo vedado o uso do leitor de OBD.",
+          "gabarito": "E",
+          "comentario": "Pode ser feita por inspeção visual, leitor de OBD ou LIM, sem impedir a medição por outros equipamentos.",
+          "dispositivo": "Res. CONTRAN 958/2022, art. 11",
+          "soSimulado": true
+        },
+        {
+          "id": "a46-q065",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Os agentes de trânsito não podem coletar o líquido do reservatório de Arla 32, apenas observá-lo.",
+          "gabarito": "E",
+          "comentario": "Errado. O art. 12 autoriza os agentes a coletar o líquido do reservatório de Arla 32 para análise pericial posterior. Eles não ficam limitados a observar.",
+          "dispositivo": "Res. CONTRAN 958/2022, art. 12",
+          "soSimulado": true
+        },
+        {
+          "id": "a46-q066",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "A LIM é o sistema de autodiagnose de bordo que armazena códigos de falha.",
+          "gabarito": "E",
+          "comentario": "Essa é a definição do OBD; a LIM é a lâmpada indicadora de mau funcionamento.",
+          "dispositivo": "Res. CONTRAN 958/2022, art. 10, V e VI",
+          "soSimulado": true
+        }
+      ]
+    },
+    {
+      "id": "a46-b3",
+      "titulo": "Gases do cárter, sons produzidos por equipamentos, sanções do CTB e disposições finais (arts. 15 a 24)",
+      "incidencia": "alta",
+      "lei": {
+        "artigo": "Res. CONTRAN 958/2022, arts. 15 a 24; CTB, arts. 228, 229, 230 (IX e XII) e 231 (III)",
+        "texto": "Capítulo III — Dos requisitos de controle de emissão de gases do cárter de motores veiculares. Art. 15. Os veículos automotores produzidos ou importados de quatro ou mais rodas, com peso superior a 400 kg e velocidade máxima superior a 50 km/h, movidos a gasolina, devem ser dotados de sistema de controle de emissão dos gases do cárter do motor que atenda às exigências estabelecidas no Anexo V. Art. 16. A conformidade de modelo do veículo com as exigências constantes do Anexo V será comprovada por atestado emitido pelo próprio fabricante, importador ou por instituto especializado, por meio de ensaios realizados em seus laboratórios.\n\nCapítulo IV — Da fiscalização de sons produzidos por equipamentos utilizados em veículos. Art. 17. Fica proibida a utilização, em veículos de qualquer espécie, de equipamento que produza som audível pelo lado externo, independentemente do volume ou frequência, que perturbe o sossego público, nas vias terrestres abertas à circulação. Parágrafo único. O agente de trânsito deve registrar, no campo de observações do AIT, a forma de constatação do fato gerador da infração. Art. 18. Excetuam-se do disposto no art. 16 (o texto publicado remete ao art. 16; a referência coerente é ao art. 17) os ruídos produzidos por: I - buzinas, alarmes, sinalizadores de marcha a ré, sirenes, pelo motor e demais componentes obrigatórios do próprio veículo; II - veículos prestadores de serviço com emissão sonora de publicidade, divulgação, entretenimento e comunicação, desde que estejam portando autorização emitida pelo órgão ou entidade local competente; e III - veículos de competição e os de entretenimento público, somente nos locais de competição ou de apresentação devidamente estabelecidos e permitidos pelas autoridades competentes.\n\nCapítulo V — Das sanções. Art. 19. O descumprimento do disposto nesta Resolução implicará, conforme o caso, na aplicação ao infrator das penalidades e medidas administrativas previstas no CTB: I - art. 228: veículo utilizando equipamento com som em volume ou frequência em desacordo com o permitido nesta Resolução; II - art. 229: veículo utilizando aparelho de alarme ou que produza sons e ruído que perturbem o sossego público, em desacordo com o permitido nesta Resolução; III - art. 230, inciso IX: a) identificação, por meio de leitor de OBD, de emissão de NOx superior a 3,5 g/kWh por mais de 48 h de operação do motor; b) identificação de falhas no sistema de controle de emissões de gases registradas e identificadas por meio de leitor de OBD ou computador de bordo por mais de 48 h; c) falta de fusível ou fusível danificado do sistema de controle de emissões de gases; d) catalisador ausente ou danificado; e) reservatório sem Arla 32, ou abastecido com água ou outro líquido; f) reservatório com Arla 32 adulterado ou irregular, verificado com refratômetro ou reagente Negro de Eriocromo T; g) utilização de emulador ou chip que altera o funcionamento do sistema; h) qualquer outro componente do sistema de controle de emissões de gases desconectado, obstruído, danificado ou suprimido que impeça seu correto funcionamento; e i) utilização de combustível com especificação técnica diferente do especificado pela legislação vigente ou PROCONVE; IV - art. 230, inciso XII: veículo com alteração no reservatório original de Arla 32 ou no sistema de injeção; e V - art. 231, inciso III: produzindo gases ou partículas em níveis superiores aos estabelecidos pelo CONAMA.\n\n§ 1º Deve constar no campo de observações do AIT a situação verificada que configurou a infração. § 2º Os tipos infracionais e as situações descritas nos incisos e alíneas deste artigo não afastam a possibilidade de aplicação de outras infrações, penalidades e medidas administrativas previstas no CTB. Art. 20. Não configura infração a substituição parcial ou total do sistema de escapamento original por outro similar, desde que respeitados os limites de emissões de gases e poluentes e seja certificado pelo Inmetro. Art. 21. Os atos administrativos decorrentes da presente Resolução não elidem as punições originárias de ilícitos penais, conforme disposições de lei. Art. 22. Os Anexos desta Resolução encontram-se disponíveis no sítio eletrônico do órgão máximo executivo de trânsito da União. Art. 23. Fica revogada a observação 9 do anexo V da Resolução CONTRAN nº 916, de 28 de março de 2022, e as Resoluções CONTRAN: I - nº 507, de 30 de setembro de 1976; II - nº 451, de 28 de agosto de 2013; III - nº 452, de 26 de setembro de 2013; IV - nº 624, de 19 de outubro de 2016; e V - nº 666, de 18 de março de 2017. Art. 24. Esta Resolução entra em vigor em 1º de junho de 2022.\n\nCTB (texto conferido): Art. 228. Usar no veículo equipamento com som em volume ou frequência que não sejam autorizados pelo CONTRAN: Infração - grave; Penalidade - multa; Medida administrativa - retenção do veículo para regularização. Art. 229. Usar indevidamente no veículo aparelho de alarme ou que produza sons e ruído que perturbem o sossego público, em desacordo com normas fixadas pelo CONTRAN: Infração - média; Penalidade - multa e apreensão do veículo; Medida administrativa - remoção do veículo. Art. 230. Conduzir o veículo: [...] IX - sem equipamento obrigatório ou estando este ineficiente ou inoperante; [...] XII - com equipamento ou acessório proibido: Infração - gravíssima; Penalidade - multa e apreensão do veículo; Medida administrativa - remoção do veículo. Art. 231. Transitar com o veículo: [...] III - produzindo fumaça, gases ou partículas em níveis superiores aos fixados pelo CONTRAN: Infração - grave; Penalidade - multa; Medida administrativa - retenção do veículo para regularização."
+      },
+      "explicacao": "**CÁRTER (arts. 15 e 16):** **veículos PRODUZIDOS ou IMPORTADOS de QUATRO ou mais rodas, com PESO acima de 400 kg e VELOCIDADE MÁXIMA acima de 50 km/h, movidos a GASOLINA, devem ter SISTEMA DE CONTROLE DE EMISSÃO DOS GASES DO CÁRTER (Anexo V).** **A conformidade do MODELO é comprovada por ATESTADO do PRÓPRIO FABRICANTE, do IMPORTADOR ou de INSTITUTO ESPECIALIZADO, por ensaios em seus laboratórios.**\n\n**SOM EXTERNO (arts. 17 e 18):** **PROIBIDO, em veículo de QUALQUER espécie, usar equipamento que produza SOM AUDÍVEL PELO LADO EXTERNO, INDEPENDENTEMENTE DE VOLUME OU FREQUÊNCIA, que PERTURBE O SOSSEGO PÚBLICO, nas vias terrestres abertas à circulação.** **O agente registra no campo OBSERVAÇÕES do AIT COMO CONSTATOU o fato.** **EXCEÇÕES (art. 18): BUZINAS, ALARMES, sinalizadores de MARCHA A RÉ, SIRENES, o MOTOR e componentes OBRIGATÓRIOS do próprio veículo; VEÍCULOS PRESTADORES DE SERVIÇO com emissão sonora de publicidade, divulgação, entretenimento e comunicação, COM AUTORIZAÇÃO do órgão ou entidade LOCAL; VEÍCULOS DE COMPETIÇÃO e de ENTRETENIMENTO PÚBLICO, SÓ nos locais de competição ou apresentação estabelecidos e permitidos.** **O art. 18 diz \"art. 16\", mas a referência coerente é ao art. 17 (erro do texto publicado).**\n\n**SANÇÕES (art. 19) E O QUE O CTB DIZ:**\n\n**ART. 228 DO CTB (som em volume ou frequência em desacordo): GRAVE, multa e RETENÇÃO para regularização.** **ART. 229 (alarme ou sons e ruídos que perturbem o sossego público): MÉDIA, multa e APREENSÃO do veículo, com REMOÇÃO.** **ART. 230, IX (sem equipamento obrigatório ou ineficiente ou inoperante): GRAVÍSSIMA, multa e apreensão, remoção.** **Situações do art. 19, III (as nove alíneas): NOx acima de 3,5 g/kWh por MAIS DE 48 h; falhas do sistema por MAIS DE 48 h (OBD ou computador de bordo); FALTA ou DANO de FUSÍVEL do sistema; CATALISADOR AUSENTE ou DANIFICADO; RESERVATÓRIO SEM Arla 32 ou com ÁGUA ou outro líquido; Arla 32 ADULTERADO ou IRREGULAR (refratômetro ou Negro de Eriocromo T); EMULADOR ou CHIP; qualquer componente DESCONECTADO, OBSTRUÍDO, DANIFICADO ou SUPRIMIDO; COMBUSTÍVEL diferente do especificado.** **ART. 230, XII (equipamento ou acessório proibido): GRAVÍSSIMA — aqui: ALTERAÇÃO do RESERVATÓRIO ORIGINAL de Arla 32 ou do sistema de INJEÇÃO.** **ART. 231, III (fumaça, gases ou partículas acima do fixado): GRAVE, multa e RETENÇÃO para regularização — aqui: gases ou partículas acima do CONAMA.**\n\n**PARÁGRAFOS E FINAIS:** **a situação verificada vai no campo OBSERVAÇÕES do AIT (§ 1º); os tipos e situações NÃO afastam OUTRAS infrações, penalidades e medidas do CTB (§ 2º).** **NÃO é infração substituir o escapamento original, no todo ou em parte, por OUTRO SIMILAR, desde que respeitados os LIMITES de emissões e que seja CERTIFICADO PELO INMETRO (art. 20).** **Os atos administrativos NÃO ELIDEM as punições de ILÍCITOS PENAIS (art. 21).** **ANEXOS no sítio do órgão máximo executivo da União (art. 22).** **Revoga a observação 9 do Anexo V da Res. 916/2022 e as Res. 507/1976, 451/2013, 452/2013, 624/2016 e 666/2017 (art. 23).** **Vigência: 1º de JUNHO de 2022 (art. 24).**",
+      "resumo": [
+        "Veículos de quatro ou mais rodas, acima de 400 kg e acima de 50 km/h, a gasolina, devem ter controle de emissão dos gases do cárter (Anexo V); a conformidade do modelo é atestada pelo fabricante, importador ou instituto especializado.",
+        "É proibido usar, em qualquer veículo, equipamento que produza som audível externamente, independentemente do volume ou frequência, que perturbe o sossego público; o agente registra no AIT como constatou.",
+        "Excetuam-se buzinas, alarmes, sinalizadores de ré, sirenes, motor e componentes obrigatórios; veículos de serviço com som de publicidade e comunicação autorizados pelo órgão local; veículos de competição e entretenimento público nos locais permitidos.",
+        "Art. 228 do CTB: grave, multa e retenção; art. 229: média, multa e apreensão, com remoção; art. 230, IX e XII: gravíssima, multa e apreensão, com remoção; art. 231, III: grave, multa e retenção.",
+        "Situações do art. 230, IX: NOx acima de 3,5 g/kWh por mais de 48 h, falhas por mais de 48 h, fusível ausente ou danificado, catalisador ausente ou danificado, reservatório sem Arla 32 ou com outro líquido, Arla adulterado, emulador ou chip, componente desconectado ou suprimido, combustível diferente do especificado.",
+        "Alteração do reservatório original de Arla 32 ou do sistema de injeção: art. 230, XII; gases ou partículas acima do CONAMA: art. 231, III.",
+        "Não configura infração substituir o escapamento por similar, respeitados os limites e certificado pelo Inmetro.",
+        "Os atos administrativos não elidem punições penais; a resolução revoga as Res. 451/2013, 452/2013 e outras, e vigora desde 1º de junho de 2022."
+      ],
+      "macete": "CÁRTER: 4+ rodas · >400 kg · >50 km/h · gasolina · Anexo V. SOM: proibido SEM olhar volume · observação no AIT. Exceções: buzina, alarme, ré, sirene, motor · serviço COM autorização · competição/entretenimento no LOCAL. CTB: 228 grave+retenção · 229 média+apreensão · 230 IX/XII gravíssima+remoção · 231 III grave+retenção. Escapamento similar: INMETRO. Vigência: 1º/6/2022.",
+      "pegadinhas": [
+        "Dizer que a proibição de som externo depende de passar de determinado volume (independe de volume ou frequência, desde que perturbe o sossego público).",
+        "Dizer que sirene e buzina dependem de autorização do órgão local (são exceção como componentes obrigatórios ou de uso próprio do veículo).",
+        "Dizer que veículo de propaganda sonora pode circular sem autorização (precisa de autorização do órgão ou entidade local competente).",
+        "Dizer que o art. 229 do CTB é infração grave com retenção (é média, com multa e apreensão e remoção).",
+        "Dizer que o art. 228 gera remoção do veículo (retenção para regularização).",
+        "Dizer que gases acima do limite do CONAMA é art. 230 (é art. 231, III, infração grave, retenção).",
+        "Dizer que reservatório sem Arla 32 é art. 231 (é art. 230, IX).",
+        "Dizer que a alteração do reservatório original de Arla 32 é art. 230, IX (é art. 230, XII).",
+        "Dizer que trocar o escapamento por similar sempre é infração (não é, se respeitados os limites e certificado pelo Inmetro).",
+        "Dizer que falha do sistema é infração desde o primeiro minuto (OBD: falhas por mais de 48 h; NOx superior a 3,5 g/kWh por mais de 48 h)."
+      ],
+      "questoes": [
+        {
+          "id": "a46-q067",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Os veículos produzidos ou importados de quatro ou mais rodas, com peso superior a 800 kg e velocidade máxima superior a 50 km/h, movidos a gasolina, devem ter controle de emissão dos gases do cárter conforme o Anexo V.",
+          "gabarito": "E",
+          "comentario": "Errado. O item trocou “400 kg” por “800 kg”; o correto é “400 kg”. (Res. CONTRAN 958/2022, art. 15).",
+          "dispositivo": "Res. CONTRAN 958/2022, art. 15"
+        },
+        {
+          "id": "a46-q068",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "A exigência do controle de gases do cárter vale para veículos movidos a diesel de qualquer peso.",
+          "gabarito": "E",
+          "comentario": "Aplica-se a veículos a gasolina, de quatro ou mais rodas, com peso superior a 400 kg e velocidade máxima superior a 50 km/h.",
+          "dispositivo": "Res. CONTRAN 958/2022, art. 15"
+        },
+        {
+          "id": "a46-q069",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "A conformidade do modelo com o Anexo V é comprovada por atestado do fabricante, do importador ou de instituto especializado, por ensaios em seus laboratórios.",
+          "gabarito": "C",
+          "comentario": "Certo. Art. 16: a conformidade do modelo com o Anexo V (gases do cárter) é comprovada por atestado do fabricante, do importador ou de instituto especializado, com ensaios nos laboratórios deles.",
+          "dispositivo": "Res. CONTRAN 958/2022, art. 16"
+        },
+        {
+          "id": "a46-q070",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "É proibida a utilização, em veículos de qualquer espécie, de equipamento que produza som audível pelo lado externo, independentemente do volume ou frequência, que perturbe o sossego público.",
+          "gabarito": "C",
+          "comentario": "Certo. Art. 17: é proibido, em veículo de qualquer espécie, equipamento que produza som audível por fora e perturbe o sossego público, independentemente do volume ou da frequência.",
+          "dispositivo": "Res. CONTRAN 958/2022, art. 17"
+        },
+        {
+          "id": "a46-q071",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "A proibição de som externo só se aplica quando o volume ultrapassa o limite em decibéis fixado pela resolução.",
+          "gabarito": "E",
+          "comentario": "A proibição vale independentemente do volume ou frequência, desde que perturbe o sossego público.",
+          "dispositivo": "Res. CONTRAN 958/2022, art. 17"
+        },
+        {
+          "id": "a46-q072",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O agente de trânsito deve registrar no campo de observações do AIT a forma de constatação do fato gerador da infração sonora.",
+          "gabarito": "C",
+          "comentario": "Certo. Art. 17, parágrafo único: o agente deve registrar no campo de observações do AIT a forma como constatou o fato, já que o som não é medido por aparelho nesse caso.",
+          "dispositivo": "Res. CONTRAN 958/2022, art. 17, p. único"
+        },
+        {
+          "id": "a46-q073",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Buzinas, alarmes, sinalizadores de marcha a ré, sirenes, o motor e demais componentes obrigatórios do veículo estão excetuados da proibição de som externo.",
+          "gabarito": "C",
+          "comentario": "Certo. O art. 18, I tira da proibição os ruídos de buzinas, alarmes, sinalizadores de marcha a ré, sirenes, do motor e dos demais componentes obrigatórios do veículo, que fazem parte do uso normal.",
+          "dispositivo": "Res. CONTRAN 958/2022, art. 18, I"
+        },
+        {
+          "id": "a46-q074",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Veículos prestadores de serviço com emissão sonora de publicidade ou comunicação são excetuados, desde que portem autorização do órgão ou entidade local competente.",
+          "gabarito": "C",
+          "comentario": "Certo. Art. 18, II: veículo prestador de serviço com som de publicidade, divulgação, entretenimento ou comunicação só é excetuado se portar autorização do órgão ou entidade local competente.",
+          "dispositivo": "Res. CONTRAN 958/2022, art. 18, II"
+        },
+        {
+          "id": "a46-q075",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Veículos de publicidade sonora são livres para circular com som externo, sem autorização, em vias públicas.",
+          "gabarito": "E",
+          "comentario": "A exceção depende de autorização emitida pelo órgão ou entidade local competente.",
+          "dispositivo": "Res. CONTRAN 958/2022, art. 18, II"
+        },
+        {
+          "id": "a46-q076",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Veículos de competição e de entretenimento público só estão excetuados nos locais de competição ou apresentação estabelecidos e permitidos pelas autoridades.",
+          "gabarito": "C",
+          "comentario": "Certo. Art. 18, III: veículos de competição e de entretenimento público só estão excetuados nos locais de competição ou apresentação devidamente estabelecidos e permitidos pelas autoridades. Fora deles vale a proibição.",
+          "dispositivo": "Res. CONTRAN 958/2022, art. 18, III"
+        },
+        {
+          "id": "a46-q077",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O uso de equipamento com som em volume ou frequência não autorizado é infração do art. 228 do CTB, grave, com multa e retenção do veículo para regularização.",
+          "gabarito": "C",
+          "comentario": "Certo. Art. 19, I, da resolução remete ao art. 228 do CTB: som em volume ou frequência não permitidos é infração grave, com multa e retenção do veículo para regularização.",
+          "dispositivo": "CTB, art. 228"
+        },
+        {
+          "id": "a46-q078",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O art. 228 do CTB prevê, como medida administrativa, a remoção do veículo.",
+          "gabarito": "E",
+          "comentario": "A medida administrativa é a retenção do veículo para regularização.",
+          "dispositivo": "CTB, art. 228"
+        },
+        {
+          "id": "a46-q079",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Usar aparelho de alarme ou que produza sons e ruídos que perturbem o sossego público é infração do art. 229 do CTB, média, com multa e apreensão do veículo, e remoção.",
+          "gabarito": "C",
+          "comentario": "Certo. Art. 19, II, remete ao art. 229 do CTB: aparelho de alarme ou som que perturbe o sossego é infração média, com multa e apreensão do veículo, e remoção. Compare com o art. 228, que é grave e só retém o veículo.",
+          "dispositivo": "CTB, art. 229"
+        },
+        {
+          "id": "a46-q080",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O art. 229 do CTB é infração grave, com multa e retenção do veículo.",
+          "gabarito": "E",
+          "comentario": "É infração média, com multa e apreensão do veículo, e remoção.",
+          "dispositivo": "CTB, art. 229"
+        },
+        {
+          "id": "a46-q081",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "A identificação por leitor de OBD de emissão de NOx superior a 3,5 g/kWh por mais de 48 h de operação do motor configura o art. 230, IX, do CTB.",
+          "gabarito": "C",
+          "comentario": "Certo. Art. 19, III, a: emissão de NOx acima de 3,5 g/kWh por mais de 48 h de operação do motor, identificada por leitor de OBD, enquadra-se no art. 230, IX, do CTB.",
+          "dispositivo": "Res. CONTRAN 958/2022, art. 19, III, a"
+        },
+        {
+          "id": "a46-q082",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Falhas no sistema de controle de emissões registradas por mais de 48 h, identificadas por leitor de OBD ou computador de bordo, configuram o art. 230, IX.",
+          "gabarito": "C",
+          "comentario": "Certo. Art. 19, III, b: falhas no sistema de controle de emissões registradas por mais de 48 h, lidas no OBD ou no computador de bordo, enquadram-se no art. 230, IX.",
+          "dispositivo": "Res. CONTRAN 958/2022, art. 19, III, b",
+          "soSimulado": true
+        },
+        {
+          "id": "a46-q083",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Falta ou dano de fusível do sistema de controle de emissões e catalisador ausente ou danificado configuram o art. 230, IX.",
+          "gabarito": "C",
+          "comentario": "Certo. Art. 19, III, c e d: falta ou dano de fusível do sistema de controle de emissões e catalisador ausente ou danificado enquadram-se no art. 230, IX.",
+          "dispositivo": "Res. CONTRAN 958/2022, art. 19, III, c e d",
+          "soSimulado": true
+        },
+        {
+          "id": "a46-q084",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Reservatório sem Arla 32, ou abastecido com água ou outro líquido, configura o art. 230, IX, do CTB.",
+          "gabarito": "C",
+          "comentario": "Certo. Art. 19, III, e: reservatório sem Arla 32, ou abastecido com água ou outro líquido, enquadra-se no art. 230, IX. Reservatório com Arla 32 adulterado ou irregular também (alínea f).",
+          "dispositivo": "Res. CONTRAN 958/2022, art. 19, III, e",
+          "soSimulado": true
+        },
+        {
+          "id": "a46-q085",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Reservatório sem Arla 32 configura o art. 231, III, do CTB, por produzir gases em excesso.",
+          "gabarito": "E",
+          "comentario": "Configura o art. 230, IX (sem equipamento obrigatório ou ineficiente ou inoperante).",
+          "dispositivo": "Res. CONTRAN 958/2022, art. 19, III, e",
+          "soSimulado": true
+        },
+        {
+          "id": "a46-q086",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "A utilização de emulador ou chip que altera o funcionamento do sistema de controle de emissões configura o art. 230, IX.",
+          "gabarito": "C",
+          "comentario": "Certo. Art. 19, III, g: usar emulador ou chip que altera o funcionamento do sistema de controle de emissões enquadra-se no art. 230, IX, do CTB.",
+          "dispositivo": "Res. CONTRAN 958/2022, art. 19, III, g",
+          "soSimulado": true
+        },
+        {
+          "id": "a46-q087",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "A utilização de combustível com especificação diferente da exigida pela legislação ou pelo PROCONVE configura o art. 230, IX.",
+          "gabarito": "C",
+          "comentario": "Certo. Art. 19, III, i: combustível com especificação técnica diferente da exigida pela legislação ou pelo PROCONVE enquadra-se no art. 230, IX.",
+          "dispositivo": "Res. CONTRAN 958/2022, art. 19, III, i",
+          "soSimulado": true
+        },
+        {
+          "id": "a46-q088",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "A alteração do reservatório original de Arla 32 ou do sistema de injeção configura o art. 230, XII, do CTB.",
+          "gabarito": "C",
+          "comentario": "Certo. Art. 19, IV: alterar o reservatório original de Arla 32 ou o sistema de injeção enquadra-se no art. 230, XII, e não no inciso IX, que cobre as demais falhas do sistema.",
+          "dispositivo": "Res. CONTRAN 958/2022, art. 19, IV",
+          "soSimulado": true
+        },
+        {
+          "id": "a46-q089",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "A alteração do reservatório original de Arla 32 configura o art. 230, IX, e não o inciso XII.",
+          "gabarito": "E",
+          "comentario": "Configura o art. 230, XII (equipamento ou acessório proibido).",
+          "dispositivo": "Res. CONTRAN 958/2022, art. 19, IV",
+          "soSimulado": true
+        },
+        {
+          "id": "a46-q090",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Produzir gases ou partículas em níveis superiores aos estabelecidos pelo CONAMA configura o art. 231, III, do CTB, infração grave com retenção para regularização.",
+          "gabarito": "C",
+          "comentario": "Certo. Art. 19, V: gases ou partículas acima do limite do CONAMA configuram o art. 231, III, do CTB, infração grave, com multa e retenção do veículo para regularização.",
+          "dispositivo": "Res. CONTRAN 958/2022, art. 19, V; CTB, art. 231",
+          "soSimulado": true
+        },
+        {
+          "id": "a46-q091",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Produzir gases acima do limite do CONAMA configura infração gravíssima do art. 230.",
+          "gabarito": "E",
+          "comentario": "Configura o art. 231, III, infração grave, com multa e retenção.",
+          "dispositivo": "Res. CONTRAN 958/2022, art. 19, V; CTB, art. 231, III",
+          "soSimulado": true
+        },
+        {
+          "id": "a46-q092",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "A infração do art. 230, IX e XII, do CTB é gravíssima, com multa e apreensão do veículo, e remoção.",
+          "gabarito": "E",
+          "comentario": "Errado. As infrações do art. 230, IX e XII, do CTB são graves, com multa e retenção do veículo para regularização. Não são gravíssimas, e a apreensão com remoção é medida do art. 229 (som que perturba o sossego), que é média.",
+          "dispositivo": "CTB, art. 230",
+          "soSimulado": true
+        },
+        {
+          "id": "a46-q093",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Deve constar no campo de observações do AIT a situação verificada que configurou a infração.",
+          "gabarito": "C",
+          "comentario": "Certo. Art. 19, § 1º: o AIT deve trazer no campo de observações a situação verificada que configurou a infração, para o autuado saber o que foi constatado.",
+          "dispositivo": "Res. CONTRAN 958/2022, art. 19, § 1º",
+          "soSimulado": true
+        },
+        {
+          "id": "a46-q094",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Os tipos infracionais da resolução não afastam a aplicação de outras infrações, penalidades e medidas administrativas previstas no CTB.",
+          "gabarito": "C",
+          "comentario": "Certo. Art. 19, § 2º: os tipos infracionais da resolução não impedem a aplicação de outras infrações, penalidades e medidas administrativas do CTB que também se apliquem ao caso.",
+          "dispositivo": "Res. CONTRAN 958/2022, art. 19, § 2º",
+          "soSimulado": true
+        },
+        {
+          "id": "a46-q095",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Não configura infração a substituição parcial ou total do escapamento original por outro similar, desde que respeitados os limites de emissões e certificado pelo Inmetro.",
+          "gabarito": "C",
+          "comentario": "Certo. Art. 20: trocar o escapamento, total ou parcialmente, por outro similar não é infração se forem respeitados os limites de emissões e houver certificação do Inmetro.",
+          "dispositivo": "Res. CONTRAN 958/2022, art. 20",
+          "soSimulado": true
+        },
+        {
+          "id": "a46-q096",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Qualquer substituição do escapamento original configura infração, ainda que o novo seja certificado pelo Inmetro.",
+          "gabarito": "E",
+          "comentario": "Não configura infração a substituição por outro similar, respeitados os limites e certificado pelo Inmetro.",
+          "dispositivo": "Res. CONTRAN 958/2022, art. 20",
+          "soSimulado": true
+        },
+        {
+          "id": "a46-q097",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Os atos administrativos decorrentes da resolução não elidem as punições originárias de ilícitos penais.",
+          "gabarito": "C",
+          "comentario": "Certo. Art. 21: os atos administrativos decorrentes da resolução não afastam as punições dos ilícitos penais. A multa de trânsito não impede, por exemplo, a responsabilização criminal.",
+          "dispositivo": "Res. CONTRAN 958/2022, art. 21",
+          "soSimulado": true
+        },
+        {
+          "id": "a46-q098",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "A Resolução 958/2022 entra em vigor em 1º de junho de 2022 e revoga, entre outras, as Resoluções 451/2013 e 452/2013.",
+          "gabarito": "C",
+          "comentario": "Certo. Os arts. 23 e 24 dizem que a resolução entra em vigor em 1º de junho de 2022 e revoga, entre outras, as Resoluções 451/2013 e 452/2013.",
+          "dispositivo": "Res. CONTRAN 958/2022, arts. 23 e 24",
+          "soSimulado": true
+        },
+        {
+          "id": "a46-q099",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O uso de som externo é infração apenas se ultrapassar determinado volume, ainda que não perturbe o sossego público.",
+          "gabarito": "E",
+          "comentario": "A proibição incide quando o som audível externamente perturba o sossego público, independentemente de volume ou frequência.",
+          "dispositivo": "Res. CONTRAN 958/2022, art. 17",
+          "soSimulado": true
+        },
+        {
+          "id": "a46-q100",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Sirenes e buzinas dependem de autorização do órgão local para ficarem fora da proibição de som externo.",
+          "gabarito": "E",
+          "comentario": "Estão excetuadas como componentes obrigatórios ou de uso próprio do veículo; a autorização local vale para veículos prestadores de serviço com som de publicidade.",
+          "dispositivo": "Res. CONTRAN 958/2022, art. 18",
+          "soSimulado": true
+        },
+        {
+          "id": "a46-q101",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Gases e partículas acima do fixado pelo CONAMA configuram o art. 230, IX, gravíssima com remoção.",
+          "gabarito": "E",
+          "comentario": "Configuram o art. 231, III, grave, com multa e retenção para regularização.",
+          "dispositivo": "CTB, art. 231, III",
+          "soSimulado": true
+        },
+        {
+          "id": "a46-q102",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "A substituição do escapamento original por outro similar é infração mesmo que certificado pelo Inmetro e dentro dos limites.",
+          "gabarito": "E",
+          "comentario": "Não configura infração se respeitados os limites de emissões e certificado pelo Inmetro.",
+          "dispositivo": "Res. CONTRAN 958/2022, art. 20",
+          "soSimulado": true
+        },
+        {
+          "id": "a46-q103",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "A resolução revogou a Resolução 960/2022, que trata de vidros e películas.",
+          "gabarito": "E",
+          "comentario": "Revogou a observação 9 do Anexo V da Res. 916/2022 e as Res. 507/1976, 451/2013, 452/2013, 624/2016 e 666/2017.",
+          "dispositivo": "Res. CONTRAN 958/2022, art. 23",
+          "soSimulado": true
+        }
+      ]
+    },
+    {
+      "id": "a46-b4",
+      "titulo": "Anexos da Resolução 958/2022: definições, procedimento para Diesel, para Otto, para motociclos e controle de gases do cárter",
+      "incidencia": "media",
+      "lei": {
+        "artigo": "Res. CONTRAN 958/2022, Anexos I a V",
+        "texto": "Anexo I — Definições. Marcha lenta: regime de trabalho em que a velocidade angular do motor especificada pelo fabricante deve ser mantida durante a operação do motor sem carga e com os controles do sistema de alimentação de combustível, acelerador e afogador, na posição de repouso. Motor do ciclo Diesel: motor que funciona segundo o princípio de ignição por compressão. Motor do ciclo Otto: motor que possui ignição por centelha. Opacidade: medida de absorção de luz sofrida por um feixe luminoso ao atravessar uma coluna de gás de escapamento, expressa em m⁻¹, entre os fluxos de luz emergente e incidente. Veículo bicombustível: veículo com dois tanques distintos para combustíveis diferentes, excluindo-se o reservatório auxiliar de partida. Veículo flex: veículo que pode funcionar com gasolina ou álcool etílico hidratado combustível ou qualquer mistura desses dois combustíveis num mesmo tanque. CO corrigido e HC corrigido: valores medidos corrigidos quanto à diluição dos gases amostrados.\n\nAnexo II — Procedimento de fiscalização de veículos do ciclo Diesel. As medições devem ser realizadas com opacímetro que atenda à NBR 12897, correlacionável com um opacímetro de amostragem com 0,43 m de comprimento efetivo da trajetória da luz, certificado pelo Inmetro. Instala-se o medidor de velocidade angular; verificam-se as velocidades de marcha lenta e de máxima livre (corte), com tolerância adicional de +100 rpm e –200 rpm na máxima livre e de ± 100 rpm na marcha lenta. Se o valor de velocidade angular de máxima livre não atender ao especificado, o veículo é REPROVADO; se a marcha lenta estiver fora da faixa, é REPROVADO, mas deve ser submetido à medição da opacidade. Se ocorrer anormalidade na aceleração, o agente deve desacelerar imediatamente e o veículo é REJEITADO por funcionamento irregular do motor. A sonda do opacímetro é introduzida pelo menos 300 mm no escapamento, com o motor em marcha lenta. Se houver emissão excessiva de fumaça preta, aceleram-se duas vezes até a máxima livre, insere-se a sonda e acelera-se até cerca de 75% da rotação de corte, por até 5 s; se a opacidade for superior a 7,0 m⁻¹, a medição é interrompida e o veículo é REPROVADO. No procedimento completo, o acelerador é acionado de modo contínuo e rápido (no máximo em 1 s), sem golpes, até o final do curso, mantido por no máximo 5 s; reacelera-se no máximo em 5 s após a estabilização. Três acelerações consecutivas com rotação abaixo da faixa de corte: REPROVADO. Tempo de elevação da rotação acima de 4,5 s: a aceleração é desconsiderada; na terceira vez, o teste é interrompido e o veículo é REJEITADO. O procedimento é realizado de 4 a 10 vezes; desprezada a primeira aceleração, três medições consecutivas válidas são aquelas em que a diferença entre máximo e mínimo não passa de 0,5 m⁻¹; o resultado é a média aritmética dos três valores. Aprovado: Certificado de Aprovação do Veículo; caso contrário, Relatório de Inspeção do Veículo; o selo de aprovação é a critério do órgão. O opacímetro nunca deve estar posicionado na direção da fumaça do escapamento.\n\nAnexo III — Procedimento para o ciclo Otto, exceto motociclos e assemelhados. A sonda é introduzida pelo menos 300 mm no escapamento; o analisador interrompe a medição se o CO2 medido for inferior a 3%. Antes da medição, descontamina-se o óleo do cárter por aceleração a 2500 ± 200 rpm, sem carga e sem afogador, por no mínimo 30 segundos. Em seguida, mede-se CO, HC e CO2 a 2500 ± 200 rpm e calcula-se o fator de diluição; se superior a 2,5, verifica-se a sonda e reinicia-se o ensaio, e persistindo, o veículo é reprovado. Se os valores atendem aos limites, o motor é desacelerado e nova medição é feita em marcha lenta; atendendo nos dois regimes, e aprovado na inspeção visual e na rotação de marcha lenta, o veículo é APROVADO. Se CO e/ou HC a 2500 rpm não atenderem e o HC for inferior a 2000 ppm, o motor é mantido nessa rotação por até 180 segundos, com medições sucessivas. Em qualquer etapa, se o HC superar 2000 ppm, o ensaio é interrompido e o veículo está REPROVADO. Antes da medição, o analisador deve garantir concentrações residuais de HC inferiores a 20 ppm.\n\nAnexo IV — Procedimento para motociclos e assemelhados do ciclo Otto. Instala-se dispositivo de adaptação ao escapamento (adaptador externo com coifa flexível ou interno), com tubo extensor reto de pelo menos 400 mm de comprimento e diâmetro máximo de 60 mm. O veículo é posicionado perpendicular ao solo, com as rodas apoiadas e o motor em marcha lenta, com o acelerador na posição de repouso. A medição de CO, CO2 e HC é feita em marcha lenta; se a rotação de marcha lenta estiver fora da faixa, o veículo é REPROVADO. Se o fator de diluição for superior a 2,5, verifica-se a sonda e reinicia-se; persistindo na segunda tentativa, REPROVADO, salvo casos autorizados por dificuldade de adaptação. Se o HC for superior a 5000 ppm, o ensaio é interrompido e o veículo REPROVADO. Se CO e HC corrigidos não atenderem, o motor é acelerado rapidamente por três vezes consecutivas, retorna à marcha lenta e nova medição é feita; não atendendo, REPROVADO. Antes da medição, o analisador deve garantir HC residual inferior a 20 ppm.\n\nAnexo V — Requisitos de controle de emissão de gases do cárter. Padrão admissível: a massa de hidrocarbonetos contidos nos gases do cárter não respirados pelo motor deve ser inferior a 0,15% da massa de combustível consumido pelo motor. Aplica-se aos motores de combustão interna movidos a gasolina, exceto os de duas ou três rodas cujo peso máximo é inferior a 400 kg e/ou cuja velocidade máxima de projeto não atinge 50 km/h. Cárter: todos recipientes ou dutos do motor, internos ou externos, que tenham conexão com seus depósitos de óleo de lubrificação. O motor deve ter sido submetido a amaciamento equivalente a 3.000 km no mínimo."
+      },
+      "explicacao": "**Incidência MÉDIA: os anexos são procedimentos técnicos de medição; o que cai é o essencial.**\n\n**DEFINIÇÕES (Anexo I):** **MARCHA LENTA: motor sem carga, controles de combustível, acelerador e afogador em REPOUSO.** **DIESEL: ignição por COMPRESSÃO. OTTO: ignição por CENTELHA.** **OPACIDADE: absorção de luz por um feixe através dos gases, em m⁻¹.** **BICOMBUSTÍVEL: dois TANQUES distintos (sem contar o reservatório auxiliar de partida). FLEX: gasolina, álcool ou qualquer mistura no MESMO tanque.** **CO e HC CORRIGIDOS: valores medidos corrigidos pela DILUIÇÃO.**\n\n**DIESEL (Anexo II):** **OPACÍMETRO conforme a NBR 12897, certificado pelo INMETRO, correlacionável com trajetória de 0,43 m.** **SONDA com pelo menos 300 mm no escapamento.** **Rotação de máxima livre fora do especificado: REPROVADO. Marcha lenta fora da faixa: REPROVADO, mas MEDE a opacidade.** **Anormalidade na aceleração: desacelera na hora e o veículo é REJEITADO por funcionamento irregular.** **Fumaça preta excessiva: acelera duas vezes, insere a sonda e acelera a cerca de 75% da rotação de corte por até 5 s; opacidade ACIMA de 7,0 m⁻¹ = REPROVADO e interrompe.** **Procedimento completo: acelerador contínuo e rápido (até 1 s), sem golpes, mantido por no máximo 5 s; nova aceleração em no máximo 5 s.** **Tempo de elevação da rotação acima de 4,5 s: desconsidera; na TERCEIRA vez, REJEITADO.** **Três acelerações consecutivas abaixo da rotação de corte: REPROVADO.** **De 4 a 10 medições; despreza a PRIMEIRA; três consecutivas válidas com diferença entre máximo e mínimo de NO MÁXIMO 0,5 m⁻¹; resultado = MÉDIA dos três.** **Aprovado: CERTIFICADO DE APROVAÇÃO; reprovado: RELATÓRIO DE INSPEÇÃO; selo a critério do órgão.** **O opacímetro NUNCA fica na direção da fumaça.**\n\n**OTTO, EXCETO MOTOS (Anexo III):** **sonda com 300 mm no mínimo; CO2 medido abaixo de 3% interrompe a medição.** **DESCONTAMINAÇÃO do óleo do cárter: 2500 ± 200 rpm, sem carga e sem afogador, por NO MÍNIMO 30 s.** **Medição a 2500 rpm e depois em MARCHA LENTA.** **Diluição acima de 2,5: verifica a sonda e repete; persistindo, REPROVADO.** **Se CO e/ou HC a 2500 rpm não atenderem e HC for abaixo de 2000 ppm: mantém a rotação por ATÉ 180 s, com medições sucessivas.** **HC acima de 2000 ppm em qualquer etapa: interrompe e REPROVADO.** **HC residual do analisador abaixo de 20 ppm.**\n\n**MOTOCICLOS (Anexo IV):** **ADAPTADOR (externo com coifa flexível ou interno) e TUBO EXTENSOR reto de pelo menos 400 mm e diâmetro máximo de 60 mm; veículo PERPENDICULAR ao solo, rodas apoiadas, marcha lenta, acelerador em repouso.** **Medição só em MARCHA LENTA.** **Rotação fora da faixa: REPROVADO. Diluição acima de 2,5: repete; na SEGUNDA tentativa, REPROVADO (salvo casos autorizados).** **HC acima de 5000 ppm: interrompe, REPROVADO.** **CO e HC fora: acelera RAPIDAMENTE TRÊS VEZES seguidas, volta à marcha lenta e mede de novo.**\n\n**CÁRTER (Anexo V):** **padrão: massa de hidrocarbonetos dos gases do cárter não respirados pelo motor abaixo de 0,15% da massa de combustível consumido.** **Aplica-se a motores a gasolina, EXCETO os de duas ou três rodas com peso máximo abaixo de 400 kg e/ou velocidade máxima de projeto abaixo de 50 km/h.** **Motor amaciado por no mínimo 3.000 km.**",
+      "resumo": [
+        "Marcha lenta: motor sem carga e controles em repouso; Diesel é ignição por compressão e Otto, por centelha; opacidade é a absorção de luz em m⁻¹.",
+        "Diesel: opacímetro NBR 12897 certificado pelo Inmetro; sonda de pelo menos 300 mm; máxima livre fora do valor: reprovado; marcha lenta fora: reprovado, mas mede a opacidade.",
+        "Diesel: fumaça preta excessiva com opacidade acima de 7,0 m⁻¹ reprova; de 4 a 10 medições, descarta a primeira, três consecutivas com diferença de até 0,5 m⁻¹ e resultado pela média.",
+        "Otto: descontaminação do cárter a 2500 ± 200 rpm por no mínimo 30 s; diluição acima de 2,5 repete e depois reprova; HC acima de 2000 ppm interrompe e reprova; mantém até 180 s se HC abaixo de 2000.",
+        "Motociclos: adaptador e tubo extensor de pelo menos 400 mm e diâmetro máximo de 60 mm; medição em marcha lenta; HC acima de 5000 ppm reprova; três acelerações rápidas antes de nova medição.",
+        "Aprovado recebe Certificado de Aprovação do Veículo; reprovado, Relatório de Inspeção do Veículo; selo a critério do órgão.",
+        "Cárter: hidrocarbonetos abaixo de 0,15% da massa de combustível consumido; vale para motores a gasolina, exceto os de duas ou três rodas abaixo de 400 kg e/ou abaixo de 50 km/h.",
+        "O analisador deve garantir HC residual abaixo de 20 ppm antes de cada medição (Otto e motociclos)."
+      ],
+      "macete": "DIESEL: sonda ≥300 mm · >7,0 m⁻¹ reprova · 4–10 medições · descarta a 1ª · 3 válidas ≤0,5 · MÉDIA · 4,5 s · REPROVADO (resultado) × REJEITADO (funcionamento irregular). OTTO: descontamina 30 s a 2500 ±200 · diluição ≤2,5 · HC >2000 para · até 180 s. MOTO: extensor ≥400 mm, ≤60 mm · só marcha lenta · HC >5000 para · 3 acelerações. CÁRTER: <0,15% · 3.000 km.",
+      "pegadinhas": [
+        "Dizer que no Diesel se mede CO e HC com sonda de 100 mm (opacímetro, sonda de pelo menos 300 mm).",
+        "Dizer que o Diesel é aprovado com opacidade de 8,0 m⁻¹ na fumaça preta (acima de 7,0 m⁻¹ reprova e interrompe).",
+        "Dizer que no Diesel todas as medições entram no resultado (descarta-se a primeira e usa-se a média de três consecutivas válidas).",
+        "Dizer que a descontaminação do cárter no Otto dura 10 segundos (no mínimo 30 segundos).",
+        "Dizer que, no Otto, HC acima de 2000 ppm leva a manter o motor por 180 s (interrompe e reprova; os 180 s são para HC abaixo de 2000 ppm).",
+        "Dizer que a medição nos motociclos é feita a 2500 rpm (em marcha lenta).",
+        "Dizer que o tubo extensor do motociclo tem 100 mm (pelo menos 400 mm de comprimento e diâmetro máximo de 60 mm).",
+        "Dizer que a motocicleta com diluição acima de 2,5 é reprovada de imediato (verifica a sonda; reprova na segunda tentativa).",
+        "Confundir REPROVADO e REJEITADO (rejeitado é o funcionamento irregular do motor durante o ensaio)."
+      ],
+      "questoes": [
+        {
+          "id": "a46-q104",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Marcha lenta é o regime de trabalho em que a velocidade angular especificada pelo fabricante é mantida com o motor sem carga e com os controles de combustível, acelerador e afogador em repouso.",
+          "gabarito": "C",
+          "comentario": "Certo. Anexo I: marcha lenta é o regime do motor sem carga, na velocidade angular especificada pelo fabricante, com combustível, acelerador e afogador em posição de repouso.",
+          "dispositivo": "Res. CONTRAN 958/2022, Anexo I"
+        },
+        {
+          "id": "a46-q105",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Motor do ciclo Diesel é o que funciona por ignição por compressão, e o do ciclo Otto, o que possui ignição por centelha.",
+          "gabarito": "C",
+          "comentario": "Certo. Anexo I: o diesel funciona por ignição por compressão, e o Otto por ignição por centelha (vela). É essa diferença que explica fiscalizar o diesel pela fumaça e o Otto pelos gases.",
+          "dispositivo": "Res. CONTRAN 958/2022, Anexo I"
+        },
+        {
+          "id": "a46-q106",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Motor do ciclo Otto funciona por ignição por compressão, e o do ciclo Diesel, por centelha.",
+          "gabarito": "E",
+          "comentario": "Está trocado: Diesel é ignição por compressão; Otto, por centelha.",
+          "dispositivo": "Res. CONTRAN 958/2022, Anexo I"
+        },
+        {
+          "id": "a46-q107",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Opacidade é a medida de absorção de luz por um feixe que atravessa uma coluna de gás de escapamento, expressa em m⁻¹.",
+          "gabarito": "C",
+          "comentario": "Certo. Anexo I: opacidade mede a absorção de luz de um feixe que atravessa uma coluna de gás de escapamento, e é expressa em m⁻¹. É a medida usada no diesel.",
+          "dispositivo": "Res. CONTRAN 958/2022, Anexo I"
+        },
+        {
+          "id": "a46-q108",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Veículo flex é o que funciona com gasolina, álcool ou qualquer mistura dos dois num mesmo tanque, e o bicombustível tem dois tanques distintos.",
+          "gabarito": "C",
+          "comentario": "Certo. Anexo I: o flex usa gasolina, álcool ou qualquer mistura dos dois no mesmo tanque, e o bicombustível tem dois tanques distintos, sem contar o reservatório auxiliar de partida.",
+          "dispositivo": "Res. CONTRAN 958/2022, Anexo I"
+        },
+        {
+          "id": "a46-q109",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "No Diesel, as medições devem ser feitas com opacímetro conforme a NBR 12897, certificado pelo Inmetro.",
+          "gabarito": "C",
+          "comentario": "Certo. Anexo II, item 1: a medição no diesel usa opacímetro conforme a NBR 12897, correlacionável com opacímetro de 0,43 m de trajetória de luz, certificado pelo Inmetro.",
+          "dispositivo": "Res. CONTRAN 958/2022, Anexo II, item 1"
+        },
+        {
+          "id": "a46-q110",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "A sonda do opacímetro deve ser introduzida pelo menos 300 mm no escapamento, com o motor em marcha lenta.",
+          "gabarito": "C",
+          "comentario": "Certo. Anexo II, item 2.9: a sonda é introduzida pelo menos 300 mm no escapamento, com o motor em marcha lenta. Esse mínimo vale também para o ciclo Otto (Anexo III).",
+          "dispositivo": "Res. CONTRAN 958/2022, Anexo II, item 2.9"
+        },
+        {
+          "id": "a46-q111",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Se a velocidade angular de máxima livre não atender ao valor especificado, o veículo diesel é reprovado.",
+          "gabarito": "C",
+          "comentario": "Certo. Anexo II, item 2.4: se a velocidade angular de máxima livre (corte) não atende ao especificado, o veículo é reprovado. Marcha lenta fora da faixa também reprova, mas a opacidade ainda é medida.",
+          "dispositivo": "Res. CONTRAN 958/2022, Anexo II, item 2.4"
+        },
+        {
+          "id": "a46-q112",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Se a marcha lenta do veículo diesel estiver fora da faixa, o veículo é reprovado e dispensado da medição da opacidade.",
+          "gabarito": "E",
+          "comentario": "Será reprovado, mas deverá ser submetido à medição da opacidade.",
+          "dispositivo": "Res. CONTRAN 958/2022, Anexo II, item 2.5"
+        },
+        {
+          "id": "a46-q113",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Se ocorrer anormalidade durante a aceleração, o agente deve desacelerar imediatamente, e o veículo é rejeitado por funcionamento irregular do motor.",
+          "gabarito": "C",
+          "comentario": "Certo. Anexo II, item 2.7: diante de anormalidade na aceleração, o agente desacelera imediatamente e o veículo é rejeitado por funcionamento irregular do motor. Rejeitado não é o mesmo que reprovado por opacidade.",
+          "dispositivo": "Res. CONTRAN 958/2022, Anexo II, item 2.7"
+        },
+        {
+          "id": "a46-q114",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Com emissão excessiva de fumaça preta, se a opacidade for superior a 12,0 m⁻¹, a medição é interrompida e o veículo é reprovado.",
+          "gabarito": "E",
+          "comentario": "Errado. O item trocou “7,0 m” por “12,0 m”; o correto é “7,0 m”. (Res. CONTRAN 958/2022, Anexo II, item 2.10).",
+          "dispositivo": "Res. CONTRAN 958/2022, Anexo II, item 2.10"
+        },
+        {
+          "id": "a46-q115",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "No procedimento completo, o acelerador deve ser acionado de modo contínuo e rápido, em no máximo 1 s, sem golpes, até o final do curso.",
+          "gabarito": "C",
+          "comentario": "Certo. Anexo II, item 2.11: o acelerador é acionado de modo contínuo e rápido, em no máximo 1 s, sem golpes, até o fim do curso, e mantido por no máximo 5 s.",
+          "dispositivo": "Res. CONTRAN 958/2022, Anexo II, item 2.11"
+        },
+        {
+          "id": "a46-q116",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Se o tempo de elevação da rotação ultrapassar 4,5 s, a aceleração é desconsiderada, e se isso ocorrer pela terceira vez, o veículo é rejeitado.",
+          "gabarito": "C",
+          "comentario": "Certo. Anexo II, item 2.16: elevação da rotação em mais de 4,5 s anula aquela aceleração, e se isso se repetir pela terceira vez o teste é interrompido e o veículo é rejeitado.",
+          "dispositivo": "Res. CONTRAN 958/2022, Anexo II, item 2.16"
+        },
+        {
+          "id": "a46-q117",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O procedimento de medição do diesel é realizado de 4 a 20 vezes, desprezando-se a primeira aceleração.",
+          "gabarito": "E",
+          "comentario": "Errado. O item trocou “10 vezes” por “20 vezes”; o correto é “10 vezes”. (Res. CONTRAN 958/2022, Anexo II, item 2.17).",
+          "dispositivo": "Res. CONTRAN 958/2022, Anexo II, item 2.17"
+        },
+        {
+          "id": "a46-q118",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O resultado do ensaio do diesel é a média aritmética de três valores consecutivos cuja diferença entre máximo e mínimo não seja superior a 0,4 m⁻¹.",
+          "gabarito": "E",
+          "comentario": "Errado. O item trocou “0,5 m” por “0,4 m”; o correto é “0,5 m”. (Res. CONTRAN 958/2022, Anexo II, item 2.17).",
+          "dispositivo": "Res. CONTRAN 958/2022, Anexo II, item 2.17"
+        },
+        {
+          "id": "a46-q119",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O resultado do ensaio do diesel é o maior valor de opacidade registrado entre todas as acelerações.",
+          "gabarito": "E",
+          "comentario": "Errado. O resultado do ensaio do diesel é a média aritmética de três medições consecutivas válidas, cuja diferença entre o máximo e o mínimo não passa de 0,5 m⁻¹, com a primeira aceleração desprezada (Anexo II, item 2.17). Não é o maior valor registrado.",
+          "dispositivo": "Res. CONTRAN 958/2022, Anexo II, item 2.17",
+          "soSimulado": true
+        },
+        {
+          "id": "a46-q120",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O veículo aprovado recebe o Certificado de Aprovação do Veículo, podendo receber selo de aprovação a critério do órgão; o reprovado recebe o Relatório de Inspeção do Veículo.",
+          "gabarito": "C",
+          "comentario": "Certo. Anexo II, itens 3 e 4: o veículo aprovado recebe o Certificado de Aprovação do Veículo, e o selo de aprovação fica a critério do órgão. O reprovado recebe o Relatório de Inspeção do Veículo.",
+          "dispositivo": "Res. CONTRAN 958/2022, Anexo II, itens 3 e 4",
+          "soSimulado": true
+        },
+        {
+          "id": "a46-q121",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O opacímetro nunca deve estar posicionado na direção da fumaça do escapamento, inclusive ao zerar a escala.",
+          "gabarito": "C",
+          "comentario": "Certo. Anexo II, item 8: o opacímetro nunca deve ficar posicionado na direção da fumaça do escapamento, nem mesmo ao zerar a escala, para a fumaça não falsear a leitura.",
+          "dispositivo": "Res. CONTRAN 958/2022, Anexo II, item 8",
+          "soSimulado": true
+        },
+        {
+          "id": "a46-q122",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "No ciclo Otto, antes da medição deve-se descontaminar o óleo do cárter com aceleração a 2500 ± 200 rpm, sem carga, por no mínimo 120 segundos.",
+          "gabarito": "E",
+          "comentario": "Errado. O item trocou “30 segundos” por “120 segundos”; o correto é “30 segundos”. (Res. CONTRAN 958/2022, Anexo III).",
+          "dispositivo": "Res. CONTRAN 958/2022, Anexo III",
+          "soSimulado": true
+        },
+        {
+          "id": "a46-q123",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "A descontaminação do cárter no ciclo Otto exige apenas 10 segundos de aceleração a 2500 rpm.",
+          "gabarito": "E",
+          "comentario": "Errado. A descontaminação do óleo do cárter no ciclo Otto exige aceleração a 2500 ± 200 rpm, sem carga e sem afogador, por no mínimo 30 segundos, e não apenas 10 (Anexo III, item 1, b).",
+          "dispositivo": "Res. CONTRAN 958/2022, Anexo III, 1, b",
+          "soSimulado": true
+        },
+        {
+          "id": "a46-q124",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "No ciclo Otto, o analisador interrompe a medição se o CO2 medido for inferior a 8%, para assegurar o correto posicionamento da sonda.",
+          "gabarito": "E",
+          "comentario": "Errado. O item trocou “3%” por “8%”; o correto é “3%”. (Res. CONTRAN 958/2022, Anexo III, 1, a).",
+          "dispositivo": "Res. CONTRAN 958/2022, Anexo III, 1, a",
+          "soSimulado": true
+        },
+        {
+          "id": "a46-q125",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Se o fator de diluição for superior a 2,5, verifica-se o posicionamento da sonda e reinicia-se o ensaio; persistindo o valor, o veículo é reprovado.",
+          "gabarito": "C",
+          "comentario": "Certo. Anexo III, item 1, d: se o fator de diluição passar de 2,5, verifica-se o posicionamento da sonda e reinicia-se o ensaio. Se o valor persistir, o veículo é reprovado.",
+          "dispositivo": "Res. CONTRAN 958/2022, Anexo III, 1, d",
+          "soSimulado": true
+        },
+        {
+          "id": "a46-q126",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Se CO e/ou HC a 2500 rpm não atenderem aos limites e o HC for inferior a 2000 ppm, o motor é mantido nessa rotação por até 90 segundos, com medições sucessivas.",
+          "gabarito": "E",
+          "comentario": "Errado. O item trocou “180 segundos” por “90 segundos”; o correto é “180 segundos”. (Res. CONTRAN 958/2022, Anexo III, 1, g e h).",
+          "dispositivo": "Res. CONTRAN 958/2022, Anexo III, 1, g e h",
+          "soSimulado": true
+        },
+        {
+          "id": "a46-q127",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Em qualquer etapa do ciclo Otto, se o HC for superior a 2000 ppm, o motor é mantido por até 180 segundos para tentar a aprovação.",
+          "gabarito": "E",
+          "comentario": "O ensaio é interrompido para não danificar os analisadores e o veículo é reprovado.",
+          "dispositivo": "Res. CONTRAN 958/2022, Anexo III, 1, c",
+          "soSimulado": true
+        },
+        {
+          "id": "a46-q128",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Nos motociclos, a medição de CO, CO2 e HC é feita em regime de marcha lenta, com adaptador e tubo extensor reto de pelo menos 400 mm e diâmetro máximo de 60 mm.",
+          "gabarito": "C",
+          "comentario": "Certo. Anexo IV: nos motociclos mede-se CO, CO2 e HC em marcha lenta, com adaptador e tubo extensor reto de pelo menos 400 mm de comprimento e diâmetro máximo de 60 mm.",
+          "dispositivo": "Res. CONTRAN 958/2022, Anexo IV",
+          "soSimulado": true
+        },
+        {
+          "id": "a46-q129",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Nos motociclos, a medição é feita a 2500 rpm, como nos automóveis.",
+          "gabarito": "E",
+          "comentario": "Errado. Nos motociclos a medição é feita em regime de marcha lenta (Anexo IV, 1, d), e não a 2500 rpm. O regime de 2500 rpm é o do procedimento dos demais veículos do ciclo Otto (Anexo III).",
+          "dispositivo": "Res. CONTRAN 958/2022, Anexo IV, 1, d",
+          "soSimulado": true
+        },
+        {
+          "id": "a46-q130",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Nos motociclos, se o HC for superior a 5000 ppm, o ensaio é interrompido e o veículo é reprovado.",
+          "gabarito": "C",
+          "comentario": "Certo. Anexo IV, 1, g: se o HC medido no motociclo passar de 5000 ppm, o ensaio é interrompido e o veículo é reprovado, sem esperar o fim do procedimento.",
+          "dispositivo": "Res. CONTRAN 958/2022, Anexo IV, 1, g",
+          "soSimulado": true
+        },
+        {
+          "id": "a46-q131",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Nos motociclos, se CO e HC corrigidos não atenderem, o motor é acelerado rapidamente por dois vezes consecutivas, retorna à marcha lenta e nova medição é feita.",
+          "gabarito": "E",
+          "comentario": "Errado. O item trocou “três vezes” por “dois vezes”; o correto é “três vezes”. (Res. CONTRAN 958/2022, Anexo IV, 1, h).",
+          "dispositivo": "Res. CONTRAN 958/2022, Anexo IV, 1, h",
+          "soSimulado": true
+        },
+        {
+          "id": "a46-q132",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O padrão admissível de gases do cárter é a massa de hidrocarbonetos não respirados pelo motor inferior a 0,18% da massa de combustível consumido.",
+          "gabarito": "E",
+          "comentario": "Errado. O item trocou “0,15%” por “0,18%”; o correto é “0,15%”. (Res. CONTRAN 958/2022, Anexo V).",
+          "dispositivo": "Res. CONTRAN 958/2022, Anexo V",
+          "soSimulado": true
+        },
+        {
+          "id": "a46-q133",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O controle de gases do cárter aplica-se aos motores a gasolina, exceto os de duas ou três rodas com peso máximo inferior a 1.600 kg e/ou velocidade máxima de projeto inferior a 50 km/h.",
+          "gabarito": "E",
+          "comentario": "Errado. O item trocou “400 kg” por “1.600 kg”; o correto é “400 kg”. (Res. CONTRAN 958/2022, Anexo V, 2.1).",
+          "dispositivo": "Res. CONTRAN 958/2022, Anexo V, 2.1",
+          "soSimulado": true
+        },
+        {
+          "id": "a46-q134",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O padrão admissível de gases do cárter é de 1,5% da massa de combustível consumido.",
+          "gabarito": "E",
+          "comentario": "Errado. O padrão admissível de gases do cárter é inferior a 0,15% da massa de combustível consumido, e não 1,5% (Anexo V, item 1). A questão multiplicou o limite por dez.",
+          "dispositivo": "Res. CONTRAN 958/2022, Anexo V, 1",
+          "soSimulado": true
+        },
+        {
+          "id": "a46-q135",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "No Diesel, a sonda do opacímetro é introduzida cerca de 100 mm no escapamento.",
+          "gabarito": "E",
+          "comentario": "Errado. No diesel a sonda do opacímetro é introduzida pelo menos 300 mm no escapamento, e não cerca de 100 mm (Anexo II, item 2.9).",
+          "dispositivo": "Res. CONTRAN 958/2022, Anexo II, 2.9",
+          "soSimulado": true
+        },
+        {
+          "id": "a46-q136",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "No Diesel, uma única medição de opacidade já determina o resultado do ensaio.",
+          "gabarito": "E",
+          "comentario": "O procedimento é realizado de 4 a 10 vezes e o resultado é a média de três valores consecutivos válidos.",
+          "dispositivo": "Res. CONTRAN 958/2022, Anexo II, 2.17",
+          "soSimulado": true
+        },
+        {
+          "id": "a46-q137",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "No ciclo Otto, com fator de diluição superior a 2,5, o veículo é reprovado imediatamente, sem nova tentativa.",
+          "gabarito": "E",
+          "comentario": "Verifica-se o posicionamento da sonda e reinicia-se o ensaio; persistindo o valor elevado, o veículo é reprovado.",
+          "dispositivo": "Res. CONTRAN 958/2022, Anexo III, 1, d",
+          "soSimulado": true
+        },
+        {
+          "id": "a46-q138",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Nos motociclos, o tubo extensor tem no máximo 400 mm e no mínimo 60 mm de diâmetro.",
+          "gabarito": "E",
+          "comentario": "O tubo extensor reto deve ter pelo menos 400 mm de comprimento e diâmetro máximo de 60 mm.",
+          "dispositivo": "Res. CONTRAN 958/2022, Anexo IV, 1, a",
+          "soSimulado": true
+        },
+        {
+          "id": "a46-q139",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O padrão de gases do cárter exige amaciamento do motor de 300 km.",
+          "gabarito": "E",
+          "comentario": "O motor deve ter sido submetido a amaciamento equivalente a 3.000 km no mínimo.",
+          "dispositivo": "Res. CONTRAN 958/2022, Anexo V, 3.1",
+          "soSimulado": true
+        }
+      ]
+    }
+  ]
+}

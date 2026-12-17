@@ -1,0 +1,1027 @@
+{
+  "id": "aula-34",
+  "numero": 34,
+  "titulo": "Registro, licenciamento e transferência de propriedade de veículos: Resolução 1.027/2026 (antiga 809/2020)",
+  "resumoAula": "A Resolução 1.027/2026: CRLV-e único e digital, registro no Renavam, quando se exige novo CRV, requisitos do licenciamento anual (inclusive recall e multas) e transferência de propriedade (intenção de venda, comunicação de venda, ATPV-e, prazos de 30 e 60 dias).",
+  "edital": "O edital PRF/Cebraspe nº 1/2021 cita a Resolução CONTRAN nº 809/2020 (CRLV-e), revogada pela Resolução CONTRAN nº 1.027/2026 (que também revogou as Res. 817/2021 e 999/2023), em vigor desde a publicação. Texto lido: arts. 1º a 38 e 59 a 61. Os capítulos sobre plataformas de transferência, despachantes e sanções (arts. 39 a 58) e os anexos não foram estudados. Os artigos 121, 124, 131 e 134 do CTB foram conferidos no texto da lei. Em caso de conflito, prevalece a lei.",
+  "tempoEstimadoMin": 90,
+  "radar": {
+    "baseadoEm": "Texto da Resolução 1.027/2026 (arts. 1º a 38) e CTB, arts. 124, 131 e 134. Todas as questões são inéditas. A aula não replica a Res. 809/2020.",
+    "peso": "Aula de peso 3. Caem o CRLV-e digital e a regra da fiscalização, os casos de novo CRV, os requisitos do licenciamento e os prazos de 30 e 60 dias na transferência.",
+    "pegadinhas": [
+      "CRLV-e só digital; na fiscalização só se exige quando o agente não acessa os sistemas, podendo ser digital ou impresso com QRCode.",
+      "Novo CRV: transferência, mudança de Município, alteração de característica, remarcação de chassi ou motor, mudança de categoria.",
+      "Licenciamento: registro regular, sem restrições, tributos e multas quitados (de quem for) e recall atendido.",
+      "Transferência: intenção de venda, comunicação de venda, transferência com novo CRLV-e; a intenção não transfere a propriedade.",
+      "Prazos: novo proprietário 30 dias; antigo proprietário 60 dias, sob responsabilidade solidária.",
+      "ATPV-e: uma ativa por veículo, só assinatura eletrônica; custodiada só pela União."
+    ]
+  },
+  "blocos": [
+    {
+      "id": "a34-b1",
+      "titulo": "CRLV-e, registro do veículo e apresentação do documento na fiscalização (Res. 1.027/2026, arts. 1º a 10)",
+      "incidencia": "alta",
+      "lei": {
+        "artigo": "Res. CONTRAN 1.027/2026, arts. 2º a 10",
+        "texto": "Art. 2º O Certificado de Registro e Licenciamento de Veículo em meio digital - CRLV-e conterá, vinculados em um único documento, o Certificado de Registro de Veículo e o Certificado de Licenciamento Anual, conforme disposto nos arts. 121 e 131 do Código de Trânsito Brasileiro, observado o modelo e as especificações gerais estabelecidos nesta Resolução e no Anexo III.\n\n§ 3º O CRLV-e será expedido exclusivamente em meio digital e disponibilizado ao proprietário por meio dos aplicativos ou sistemas disponibilizados pelo órgão máximo executivo de trânsito da União ou pelo órgão ou entidade executivo de trânsito do Estado ou do Distrito Federal de registro do veículo, sendo dispensada sua emissão em meio físico, sem prejuízo da apresentação de versão impressa na forma do § 7º.\n\n§ 4º O órgão máximo executivo de trânsito da União disponibilizará sistema eletrônico para validação do CRLV-e, ou sua versão impressa, por meio da leitura do código de barras bidimensional dinâmico, Quick Response Code - QRCode, inserido no documento.\n\n§ 5º O QRCode será gerado a partir de algoritmo específico, de propriedade do órgão máximo executivo de trânsito da União e será composto pelos dados individuais do veículo obtidos por meio do Renavam.\n\n§ 6º Para fins de fiscalização de trânsito, a apresentação do CRLV-e somente será exigida quando não for possível o acesso às informações do veículo pelos sistemas informatizados disponibilizados aos agentes de fiscalização.\n\n§ 7º Na hipótese prevista no § 6º, o condutor poderá apresentar o CRLV-e: I - em formato digital, por meio dos aplicativos ou sistemas disponibilizados pelo órgão máximo executivo de trânsito da União ou pelo órgão ou entidade executivo de trânsito do Estado ou do Distrito Federal de registro do veículo; ou II - em versão impressa, desde que preservadas a legibilidade das informações e a possibilidade de validação do documento por meio do QRCode.\n\nArt. 3º Todo veículo automotor, articulado, reboque ou semirreboque, deve ter seu registro efetivado no Renavam.\n\n§ 1º O registro do veículo será realizado perante o órgão ou entidade executivo de trânsito do Estado ou do Distrito Federal do domicílio ou da residência do proprietário, mediante interoperabilidade com o Renavam, na forma estabelecida pelo órgão máximo executivo de trânsito da União.\n\n§ 2º Antes de seu primeiro registro, o veículo deverá ter seu pré-cadastro efetivado na Base Índice Nacional - BIN do Renavam, na forma disciplinada pelo órgão máximo executivo de trânsito da União.\n\nArt. 4º A expedição de Certificado de Registro de Veículo, inclusive nos casos de primeiro registro, emissão de novo certificado ou segunda via, ocorrerá exclusivamente em meio digital, por meio do CRLV-e, vedada a emissão de Certificado de Registro de Veículo em meio físico, sem prejuízo da validade dos documentos físicos regularmente expedidos anteriormente, observado o disposto no art. 59.\n\nArt. 5º A efetivação do primeiro registro de veículo novo observará as seguintes etapas: I - interoperabilidade com o registro de movimentação de saída de estoque do veículo no Registro Nacional de Veículos em Estoque - Renave; II - validação dos dados de pré-cadastro do veículo; III - registro das informações no Renavam; IV - emplacamento do veículo, observado o disposto em regulamentação específica; e V - expedição do CRLV-e.\n\nParágrafo único. O registro somente será efetivado quando inexistirem inconsistências cadastrais, restrições impeditivas ou divergências entre as informações declaradas e aquelas constantes do Renavam.\n\nArt. 6º Será obrigatória a expedição de novo Certificado de Registro de Veículo sempre que: I - for transferida a propriedade; II - o proprietário mudar o Município de domicílio ou residência; III - for alterada qualquer característica do veículo; IV - houver remarcação de chassi ou motor; e V - houver mudança de categoria.\n\nArt. 7º São requisitos para a expedição de novo Certificado de Registro de Veículo: I - a existência de Certificado de Licenciamento Anual; II - a inexistência de restrições administrativas, judiciais ou cadastrais impeditivas; e III - a quitação dos débitos relativos a tributos, encargos e multas de trânsito vinculados ao veículo, independentemente da responsabilidade pelas infrações cometidas.\n\n§ 1º A expedição de novo Certificado de Registro de Veículo decorrente de transferência de propriedade dependerá, adicionalmente: I - da realização de vistoria de identificação veicular, nos termos da regulamentação específica; e II - da apresentação, em meio físico ou eletrônico, conforme o caso, do comprovante de transferência de propriedade de que trata o art. 25, devidamente firmado pelo antigo proprietário e pelo novo proprietário.\n\n§ 2º A expedição de novo Certificado de Registro de Veículo decorrente de alteração de característica do veículo dependerá, adicionalmente, da emissão de Certificado de Segurança Veicular, quando exigido pela regulamentação específica.\n\nArt. 8º A desmaterialização do Certificado de Registro de Veículo consiste na inutilização definitiva de sua versão física, com a consequente perda de validade para fins registrais, de transferência de propriedade ou para quaisquer outros efeitos administrativos.\n\n§ 1º A desmaterialização do Certificado de Registro de Veículo em meio físico ocorrerá: I - mediante solicitação do proprietário ao Tabelionato de Notas ou ao órgão ou entidade executivo de trânsito do Estado ou do Distrito Federal do seu domicílio ou residência; II - automaticamente, sempre que houver a expedição de novo Certificado de Registro de Veículo; III - quando ocorrer o cancelamento da comunicação de venda; ou IV - quando for solicitada a emissão de segunda via do Certificado de Registro de Veículo.\n\n§ 3º A desmaterialização do Certificado de Registro de Veículo em meio físico não prejudica a autenticidade, a integridade, a validade jurídica e a rastreabilidade dos dados registrais constantes do Renavam, nem altera direitos, garantias, gravames ou restrições vinculados ao veículo.\n\nArt. 10. A transferência de jurisdição de veículo entre Unidades Federativas será processada mediante integração entre o Renavam e os sistemas dos órgãos ou entidades executivos de trânsito dos Estados e do Distrito Federal de origem e de destino.\n\nParágrafo único. A transferência de jurisdição não prejudicará a validade, a publicidade ou a oponibilidade das garantias, dos gravames e das restrições anteriormente registrados, que permanecerão vinculados ao cadastro do veículo."
+      },
+      "explicacao": "**Situação do edital:** a **Resolução 809/2020 (CRLV-e)**, do edital, foi **revogada** pela **Resolução CONTRAN 1.027/2026** (que também revogou a **817/2021** e a **999/2023**), **em vigor desde a publicação** (agosto de 2026). Ela **normatiza o registro, o licenciamento e a transferência de propriedade** de veículos, com **assinatura eletrônica avançada ou qualificada** e foco em **segurança jurídica, prevenção a fraudes e proteção do adquirente de boa-fé**. As **leis de base** são os **arts. 121 a 134 do CTB**.\n\n**O CRLV-e (art. 2º):** reúne **num único documento digital** o **Certificado de Registro de Veículo (CRV)** e o **Certificado de Licenciamento Anual (CLA)** (arts. 121 e 131 do CTB). **É expedido EXCLUSIVAMENTE em meio digital**; **a emissão física está dispensada** (**vedada** a emissão de CRV físico, art. 4º), **sem prejuízo da validade dos documentos físicos expedidos antes** (art. 59). **Validação por QRCode dinâmico**, gerado a partir de **algoritmo da União** com os **dados do Renavam**.\n\n**NA FISCALIZAÇÃO (§§ 6º e 7º), o ponto mais importante para o agente:** **a apresentação do CRLV-e SÓ É EXIGIDA quando NÃO é possível acessar as informações do veículo pelos SISTEMAS INFORMATIZADOS dos agentes de fiscalização.** Nesse caso o condutor pode mostrar o CRLV-e **em formato digital (aplicativo)** ou **impresso**, **desde que legível e validável pelo QRCode**.\n\n**REGISTRO (art. 3º):** **todo veículo automotor, articulado, reboque e semirreboque** deve ser registrado **no Renavam**, **no órgão de trânsito do Estado ou do DF do DOMICÍLIO ou RESIDÊNCIA do proprietário**; **antes do primeiro registro, há pré-cadastro na BIN (Base Índice Nacional)**.\n\n**PRIMEIRO REGISTRO de veículo NOVO (art. 5º), nesta ordem:** **(I)** **interoperabilidade com a saída de estoque no Renave (Registro Nacional de Veículos em Estoque)**; **(II)** **validação do pré-cadastro**; **(III)** **registro no Renavam**; **(IV)** **emplacamento**; **(V)** **expedição do CRLV-e**. **Só se efetiva sem inconsistências, restrições impeditivas ou divergências.**\n\n**NOVO CRV obrigatório quando (art. 6º):** **transferência de propriedade**; **mudança de MUNICÍPIO de domicílio ou residência do proprietário**; **alteração de característica do veículo**; **remarcação de chassi ou motor**; **mudança de categoria**.\n\n**Requisitos do novo CRV (art. 7º):** **CLA** existente; **ausência de restrições** administrativas, judiciais ou cadastrais; **quitação de tributos, encargos e multas de trânsito vinculados ao veículo**, **independentemente de quem seja o responsável pela infração**. **Se for transferência:** **mais** a **vistoria de identificação veicular** e o **comprovante de transferência assinado** pelo antigo e pelo novo proprietário. **Se for alteração de característica:** **CSV**, quando exigido (**Aula 31**).\n\n**DESMATERIALIZAÇÃO (art. 8º):** **inutilização definitiva da versão FÍSICA do CRV**, que **perde a validade** registral e de transferência. **Ocorre:** **a pedido** (tabelionato de notas ou órgão de trânsito), **automaticamente** com **novo CRV**, no **cancelamento da comunicação de venda** ou na **segunda via**. **Não prejudica** a validade jurídica dos dados do Renavam **nem altera direitos, gravames ou restrições**.\n\n**Mudança de UF (art. 10):** **transferência de jurisdição** por **integração do Renavam com os sistemas dos dois Estados**; **gravames e restrições permanecem** vinculados ao cadastro.",
+      "resumo": [
+        "A Res. 1.027/2026 revogou as Res. 809/2020, 817/2021 e 999/2023 e normatiza registro, licenciamento e transferência de propriedade.",
+        "O CRLV-e reúne o CRV e o CLA e é expedido exclusivamente em meio digital, com validação por QRCode dinâmico.",
+        "Na fiscalização, o CRLV-e só é exigido quando não é possível acessar as informações do veículo pelos sistemas dos agentes; pode ser apresentado digital ou impresso (legível e validável).",
+        "Todo veículo automotor, articulado, reboque e semirreboque é registrado no Renavam, no órgão do Estado ou DF do domicílio ou residência do proprietário, após pré-cadastro na BIN.",
+        "Primeiro registro de veículo novo: Renave, validação do pré-cadastro, Renavam, emplacamento e CRLV-e.",
+        "Novo CRV obrigatório na transferência, mudança de Município, alteração de característica, remarcação de chassi ou motor e mudança de categoria.",
+        "Requisitos: CLA, ausência de restrições e quitação de tributos, encargos e multas; na transferência, vistoria de identificação e comprovante assinado.",
+        "Desmaterialização inutiliza o CRV físico; não altera gravames; mudança de UF por integração entre os Estados."
+      ],
+      "macete": "CRLV-e = CRV + CLA, SÓ DIGITAL, QRCode. FISCALIZAÇÃO: só pede se o SISTEMA do agente não acessar. Novo CRV: TRANSFERÊNCIA · MUDOU DE MUNICÍPIO · ALTEROU característica · REMARCOU chassi/motor · MUDOU categoria. Pré-cadastro na BIN → Renave → Renavam → placa → CRLV-e.",
+      "pegadinhas": [
+        "Dizer que a Res. 809/2020 continua em vigor (revogada pela 1.027/2026).",
+        "Dizer que o agente deve sempre exigir o CRLV-e do condutor (só quando não é possível acessar o veículo pelos sistemas informatizados).",
+        "Dizer que o CRLV-e impresso nunca vale na fiscalização (vale se legível e validável por QRCode).",
+        "Dizer que o registro é feito no Estado onde o veículo foi comprado (do domicílio ou residência do proprietário).",
+        "Dizer que a mudança de bairro exige novo CRV (mudança de Município).",
+        "Dizer que a desmaterialização do CRV físico cancela gravames do veículo (não altera direitos, gravames ou restrições)."
+      ],
+      "questoes": [
+        {
+          "id": "a34-q01",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O CRLV-e contém, vinculados em um único documento, o Certificado de Registro de Veículo e o Certificado de Licenciamento Anual.",
+          "gabarito": "C",
+          "comentario": "Certo. O CRLV-e contém, vinculados em um único documento, o Certificado de Registro de Veículo (art. 121 do CTB) e o Certificado de Licenciamento Anual (art. 131 do CTB) (art. 2º). Antes eram dois documentos separados.",
+          "dispositivo": "Res. CONTRAN 1.027/2026, art. 2º"
+        },
+        {
+          "id": "a34-q02",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O CRLV-e é expedido exclusivamente em meio digital, sendo vedada a emissão de Certificado de Registro de Veículo em meio físico.",
+          "gabarito": "C",
+          "comentario": "Certo. O CRLV-e é expedido exclusivamente em meio digital, sem emissão em meio físico (art. 2º, § 3º), e a expedição do Certificado de Registro de Veículo, inclusive em primeiro registro, novo certificado ou segunda via, ocorre só por CRLV-e (art. 4º). O CRLV-e pode ser apresentado impresso, na forma do art. 2º, § 7º.",
+          "dispositivo": "Res. CONTRAN 1.027/2026, arts. 2º e 4º"
+        },
+        {
+          "id": "a34-q03",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Os documentos físicos regularmente expedidos antes da resolução permanecem válidos.",
+          "gabarito": "C",
+          "comentario": "Certo. Os documentos físicos regularmente expedidos antes da resolução continuam válidos (art. 4º, observado o art. 59). O que acabou foi a emissão de novos certificados de registro em papel.",
+          "dispositivo": "Res. CONTRAN 1.027/2026, arts. 4º e 59"
+        },
+        {
+          "id": "a34-q04",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O CRLV-e pode ser validado por meio da leitura do QRCode dinâmico inserido no documento.",
+          "gabarito": "C",
+          "comentario": "Certo. O órgão máximo executivo de trânsito da União disponibiliza sistema eletrônico para validar o CRLV-e, ou sua versão impressa, pela leitura do código de barras bidimensional dinâmico (QRCode) inserido no documento (art. 2º, § 4º). O QRCode é gerado por algoritmo do órgão da União, com os dados do Renavam (§ 5º).",
+          "dispositivo": "Res. CONTRAN 1.027/2026, art. 2º, § 4º"
+        },
+        {
+          "id": "a34-q05",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Para fins de fiscalização de trânsito, a apresentação do CRLV-e somente será exigida quando não for possível o acesso às informações do veículo pelos sistemas informatizados disponibilizados aos agentes.",
+          "gabarito": "C",
+          "comentario": "Certo. Na fiscalização de trânsito, a apresentação do CRLV-e só é exigida quando não for possível acessar as informações do veículo pelos sistemas informatizados disponíveis aos agentes (art. 2º, § 6º). Em regra, o agente consulta o sistema.",
+          "dispositivo": "Res. CONTRAN 1.027/2026, art. 2º, § 6º"
+        },
+        {
+          "id": "a34-q06",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O agente de fiscalização deve exigir o CRLV-e do condutor em toda abordagem, ainda que consiga acessar as informações do veículo pelos sistemas.",
+          "gabarito": "E",
+          "comentario": "A apresentação só é exigida quando não for possível o acesso pelos sistemas informatizados.",
+          "dispositivo": "Res. CONTRAN 1.027/2026, art. 2º, § 6º"
+        },
+        {
+          "id": "a34-q07",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Na hipótese de exigência do documento, o condutor pode apresentar o CRLV-e em formato digital ou em versão impressa, desde que preservadas a legibilidade e a possibilidade de validação pelo QRCode.",
+          "gabarito": "C",
+          "comentario": "Certo. Quando a apresentação é exigida, o condutor pode apresentar o CRLV-e em formato digital, por aplicativos ou sistemas do órgão da União ou do órgão de registro, ou em versão impressa, desde que preservadas a legibilidade e a possibilidade de validação pelo QRCode (art. 2º, § 7º).",
+          "dispositivo": "Res. CONTRAN 1.027/2026, art. 2º, § 7º"
+        },
+        {
+          "id": "a34-q08",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O CRLV-e em versão impressa não é aceito na fiscalização, que exige a apresentação em aplicativo.",
+          "gabarito": "E",
+          "comentario": "A versão impressa é aceita, desde que legível e validável pelo QRCode.",
+          "dispositivo": "Res. CONTRAN 1.027/2026, art. 2º, § 7º"
+        },
+        {
+          "id": "a34-q09",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Todo veículo automotor, articulado, reboque ou semirreboque deve ter seu registro efetivado no Renavam, perante o órgão de trânsito do Estado ou do DF do domicílio ou residência do proprietário.",
+          "gabarito": "C",
+          "comentario": "Certo. Todo veículo automotor, articulado, reboque ou semirreboque deve ter seu registro efetivado no Renavam (art. 3º), perante o órgão ou entidade executivo de trânsito do Estado ou do DF do domicílio ou da residência do proprietário, mediante interoperabilidade com o Renavam (§ 1º).",
+          "dispositivo": "Res. CONTRAN 1.027/2026, art. 3º"
+        },
+        {
+          "id": "a34-q10",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Antes do primeiro registro, o veículo deve ter seu pré-cadastro efetivado na Base Índice Nacional (BIN) do Renavam.",
+          "gabarito": "C",
+          "comentario": "Certo. Antes do primeiro registro, o veículo deve ter o pré-cadastro efetivado na Base Índice Nacional (BIN) do Renavam, na forma disciplinada pelo órgão máximo executivo de trânsito da União (art. 3º, § 2º).",
+          "dispositivo": "Res. CONTRAN 1.027/2026, art. 3º, § 2º"
+        },
+        {
+          "id": "a34-q11",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O primeiro registro de veículo novo observa, entre outras etapas, a interoperabilidade com a saída de estoque no Renave, o emplacamento e a expedição do CRLV-e.",
+          "gabarito": "C",
+          "comentario": "Certo. O primeiro registro de veículo novo observa as etapas de interoperabilidade com a saída de estoque no Renave, validação do pré-cadastro, registro no Renavam, emplacamento e expedição do CRLV-e (art. 5º, I a V).",
+          "dispositivo": "Res. CONTRAN 1.027/2026, art. 5º"
+        },
+        {
+          "id": "a34-q12",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Será obrigatória a expedição de novo Certificado de Registro de Veículo quando for transferida a propriedade, quando o proprietário mudar o Município de domicílio ou residência, quando for alterada qualquer característica do veículo, em caso de remarcação de chassi ou motor e na mudança de categoria.",
+          "gabarito": "C",
+          "comentario": "Certo. É obrigatória a expedição de novo Certificado de Registro de Veículo na transferência de propriedade, na mudança de Município de domicílio ou residência do proprietário, na alteração de qualquer característica do veículo, na remarcação de chassi ou motor e na mudança de categoria (art. 6º). Essas hipóteses se repetem na lista do art. 13 (CRLV-e).",
+          "dispositivo": "Res. CONTRAN 1.027/2026, art. 6º"
+        },
+        {
+          "id": "a34-q13",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "A mudança de endereço do proprietário dentro do mesmo Município exige a expedição de novo Certificado de Registro de Veículo.",
+          "gabarito": "E",
+          "comentario": "A obrigatoriedade decorre da mudança do Município de domicílio ou residência.",
+          "dispositivo": "Res. CONTRAN 1.027/2026, art. 6º, II"
+        },
+        {
+          "id": "a34-q14",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "São requisitos para expedição de novo Certificado de Registro de Veículo a existência de CLA, a inexistência de restrições impeditivas e a quitação de tributos, encargos e multas de trânsito vinculados ao veículo, independentemente da responsabilidade pelas infrações.",
+          "gabarito": "C",
+          "comentario": "Certo. São requisitos para expedir novo Certificado de Registro de Veículo a existência de CLA, a inexistência de restrições impeditivas e a quitação de tributos, encargos e multas de trânsito vinculados ao veículo, independentemente da responsabilidade pelas infrações (art. 7º).",
+          "dispositivo": "Res. CONTRAN 1.027/2026, art. 7º"
+        },
+        {
+          "id": "a34-q15",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "A transferência de propriedade exige, adicionalmente, vistoria de identificação veicular e comprovante de transferência assinado pelo antigo e pelo novo proprietário.",
+          "gabarito": "C",
+          "comentario": "Certo. A transferência de propriedade exige, além dos requisitos do art. 7º, vistoria de identificação veicular e comprovante de transferência assinado pelo antigo e pelo novo proprietário (art. 7º, § 1º).",
+          "dispositivo": "Res. CONTRAN 1.027/2026, art. 7º, § 1º"
+        },
+        {
+          "id": "a34-q16",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "A desmaterialização do Certificado de Registro de Veículo em meio físico não altera direitos, garantias, gravames ou restrições vinculados ao veículo.",
+          "gabarito": "C",
+          "comentario": "Certo. A desmaterialização do Certificado de Registro de Veículo em meio físico não altera direitos, garantias, gravames ou restrições vinculados ao veículo (art. 8º, § 3º). Só muda o formato do documento, e não a situação jurídica do veículo.",
+          "dispositivo": "Res. CONTRAN 1.027/2026, art. 8º, § 3º",
+          "soSimulado": true
+        },
+        {
+          "id": "a34-q17",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "A desmaterialização do Certificado de Registro de Veículo físico extingue os gravames e restrições vinculados ao veículo.",
+          "gabarito": "E",
+          "comentario": "Não prejudica a validade jurídica dos dados do Renavam nem altera direitos, garantias, gravames ou restrições.",
+          "dispositivo": "Res. CONTRAN 1.027/2026, art. 8º, § 3º",
+          "soSimulado": true
+        },
+        {
+          "id": "a34-q18",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "A transferência de jurisdição entre Unidades Federativas é processada por integração entre o Renavam e os sistemas dos órgãos de origem e de destino, permanecendo vinculados ao cadastro as garantias, gravames e restrições registrados.",
+          "gabarito": "C",
+          "comentario": "Certo. A transferência de jurisdição entre Unidades Federativas é processada por integração entre o Renavam e os sistemas dos órgãos de origem e de destino, e as garantias, gravames e restrições registrados permanecem vinculados ao cadastro (art. 10).",
+          "dispositivo": "Res. CONTRAN 1.027/2026, art. 10",
+          "soSimulado": true
+        },
+        {
+          "id": "a34-q19",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "A Resolução 809/2020 continua sendo a norma vigente sobre o CRLV-e, pois a Resolução 1.027/2026 apenas a complementa.",
+          "gabarito": "E",
+          "comentario": "A Res. 1.027/2026 revogou as Res. 809/2020, 817/2021 e 999/2023.",
+          "dispositivo": "Res. CONTRAN 1.027/2026, art. 60",
+          "soSimulado": true
+        },
+        {
+          "id": "a34-q20",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O registro do veículo é feito no órgão de trânsito do Estado onde ele foi comprado, independentemente do domicílio do proprietário.",
+          "gabarito": "E",
+          "comentario": "É feito no Estado ou DF do domicílio ou residência do proprietário.",
+          "dispositivo": "Res. CONTRAN 1.027/2026, art. 3º, § 1º",
+          "soSimulado": true
+        },
+        {
+          "id": "a34-q21",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "No primeiro registro de veículo novo, o emplacamento ocorre antes da validação dos dados do pré-cadastro.",
+          "gabarito": "E",
+          "comentario": "A ordem é: Renave, validação do pré-cadastro, registro no Renavam, emplacamento e CRLV-e.",
+          "dispositivo": "Res. CONTRAN 1.027/2026, art. 5º",
+          "soSimulado": true
+        },
+        {
+          "id": "a34-q22",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Para expedir novo CRV na transferência, basta a quitação dos tributos; a vistoria de identificação veicular é dispensada.",
+          "gabarito": "E",
+          "comentario": "Exige-se, adicionalmente, vistoria de identificação veicular e o comprovante de transferência assinado.",
+          "dispositivo": "Res. CONTRAN 1.027/2026, art. 7º, § 1º",
+          "soSimulado": true
+        },
+        {
+          "id": "a34-q23",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O CRV físico expedido antes da resolução perde a validade no dia da vigência da nova norma.",
+          "gabarito": "E",
+          "comentario": "Os documentos físicos regularmente expedidos anteriormente permanecem válidos.",
+          "dispositivo": "Res. CONTRAN 1.027/2026, arts. 4º e 59",
+          "soSimulado": true
+        }
+      ]
+    },
+    {
+      "id": "a34-b2",
+      "titulo": "Licenciamento anual do veículo (Res. 1.027/2026, arts. 11 a 13)",
+      "incidencia": "alta",
+      "lei": {
+        "artigo": "Res. CONTRAN 1.027/2026, arts. 11 a 13",
+        "texto": "Art. 11. O licenciamento do veículo constitui procedimento administrativo destinado a autorizar sua circulação em vias terrestres, mediante comprovação do atendimento aos requisitos legais, tributários, técnicos e administrativos previstos na legislação de trânsito.\n\n§ 1º O licenciamento do veículo é obrigatório e deverá ser renovado anualmente, ressalvadas as hipóteses de exceção previstas no Código de Trânsito Brasileiro e na regulamentação do Contran.\n\n§ 2º O licenciamento do veículo será realizado pelo órgão ou entidade executivo de trânsito do Estado ou do Distrito Federal em que o veículo estiver registrado, mediante integração com o Renavam.\n\n§ 3º Os órgãos ou entidades executivos de trânsito dos Estados e do Distrito Federal deverão informar ao órgão máximo executivo de trânsito da União, na forma por ele estabelecida: I - a metodologia e o cronograma de licenciamento aplicáveis aos veículos sob sua jurisdição; II - os valores das taxas e demais encargos incidentes sobre o procedimento de licenciamento, bem como os métodos e formas de pagamento; e III - os dados necessários à atualização e à conformidade dos registros de licenciamento no Renavam.\n\nArt. 12. O licenciamento do veículo será realizado exclusivamente em meio digital, mediante a expedição do CRLV-e.\n\n§ 1º O licenciamento anual dependerá: I - da regularidade do registro do veículo; II - da inexistência de restrições administrativas, judiciais ou cadastrais impeditivas; III - da quitação dos débitos relativos a tributos, encargos e multas de trânsito vinculados ao veículo, independentemente da responsabilidade pelas infrações cometidas; e IV - do atendimento às campanhas de chamamento de consumidores para substituição ou reparo de veículos incluídas no Certificado de Licenciamento Anual.\n\n§ 2º O órgão máximo executivo de trânsito da União estabelecerá os procedimentos, requisitos técnicos, critérios operacionais e mecanismos sistêmicos necessários ao registro, à disponibilização, ao controle, à validação e à rastreabilidade das informações relativas às campanhas de chamamento de consumidores para substituição ou reparo de veículos, inclusive quanto: I - ao registro da data e da hora de inclusão, de atualização e de baixa dessas informações no Renavam; e II - às situações de excepcionalidade na aplicação do disposto no inciso IV do § 1º, nos termos do art. 131, §§ 4º a 7º, do Código de Trânsito Brasileiro.\n\nArt. 13. O CRLV-e será expedido obrigatoriamente: I - no registro do veículo; II - no licenciamento anual do veículo; III - na transferência de propriedade; IV - na mudança de Município de domicílio ou residência do proprietário; V - na alteração de qualquer característica do veículo; VI - na mudança de categoria; VII - no caso de remarcação de chassi ou motor; e VIII - nos casos previstos em regulamentos complementares em que seja necessária a emissão de um Certificado de Registro de Veículo.\n\nCTB, art. 131 (conferido): § 1º O primeiro licenciamento será feito simultaneamente ao registro. § 2º O veículo somente será considerado licenciado estando quitados os débitos relativos a tributos, encargos e multas de trânsito e ambientais, vinculados ao veículo, independentemente da responsabilidade pelas infrações cometidas. § 3º Ao licenciar o veículo, o proprietário deverá comprovar sua aprovação nas inspeções de segurança veicular e de controle de emissões de gases poluentes e de ruído, conforme disposto no art. 104. § 4º As informações referentes às campanhas de chamamento de consumidores para substituição ou reparo de veículos realizadas a partir de 1º de outubro de 2019 e não atendidas no prazo de 1 (um) ano, contado da data de sua comunicação, deverão constar do Certificado de Licenciamento Anual."
+      },
+      "explicacao": "**O que é (art. 11):** **procedimento administrativo que AUTORIZA a circulação do veículo em vias terrestres**, mediante comprovação dos requisitos **legais, tributários, técnicos e administrativos**. **Obrigatório e RENOVADO ANUALMENTE**, ressalvadas as exceções do CTB e do CONTRAN. É feito **pelo órgão do Estado ou do DF em que o veículo está REGISTRADO**, **integrado ao Renavam**.\n\n**Os Estados informam à União:** **metodologia e cronograma** do licenciamento; **valores das taxas e encargos** e **formas de pagamento**; **dados para atualizar os registros no Renavam** (**transparência ao cidadão**, **interoperabilidade** e **sincronismo**).\n\n**Só em meio DIGITAL (art. 12):** o licenciamento resulta na **expedição do CRLV-e**.\n\n**O licenciamento anual DEPENDE de (art. 12, § 1º):**\n\n**I.** **regularidade do registro**;\n\n**II.** **inexistência de restrições administrativas, judiciais ou cadastrais impeditivas**;\n\n**III.** **quitação de tributos, encargos e MULTAS DE TRÂNSITO vinculados ao veículo**, **independentemente de quem seja o responsável pela infração**;\n\n**IV.** **atendimento às campanhas de chamamento (RECALL)** incluídas no CLA.\n\n**Recall (art. 131, §§ 4º a 7º, do CTB):** as campanhas **realizadas a partir de 1º de outubro de 2019** e **não atendidas em 1 ano** **passam a constar do CLA**; **depois disso o veículo só é licenciado com a comprovação** do atendimento. A União regula **o registro da data e da hora** de inclusão, atualização e baixa no Renavam e as **excepcionalidades**.\n\n**Inspeções (art. 131, § 3º, do CTB):** ao licenciar, o proprietário comprova **aprovação nas inspeções de segurança veicular e de controle de emissões e ruído** (**art. 104 do CTB**, quando exigidas). **O primeiro licenciamento é feito junto com o registro** (§ 1º). **O veículo só é considerado licenciado com os débitos quitados** (**tributos, encargos e multas de trânsito e ambientais**, § 2º).\n\n**CRLV-e é expedido OBRIGATORIAMENTE (art. 13):** **no registro**; **no licenciamento anual**; **na transferência de propriedade**; **na mudança de Município**; **na alteração de característica**; **na mudança de categoria**; **na remarcação de chassi ou motor**; e **nos demais casos em que seja necessário um novo CRV**. **Circular sem estar registrado e licenciado:** **art. 230, V, do CTB** (**conduzir veículo que não esteja registrado e devidamente licenciado**).",
+      "resumo": [
+        "Licenciamento é o procedimento que autoriza a circulação em vias terrestres; é obrigatório e renovado anualmente, com ressalvas do CTB.",
+        "É feito pelo órgão do Estado ou DF em que o veículo está registrado, integrado ao Renavam.",
+        "Os Estados informam à União a metodologia, o cronograma, as taxas e as formas de pagamento.",
+        "O licenciamento é exclusivamente digital, com expedição do CRLV-e.",
+        "Depende de registro regular, ausência de restrições, quitação de tributos, encargos e multas de trânsito, e atendimento às campanhas de recall incluídas no CLA.",
+        "Recall posterior a 1º/10/2019 e não atendido em um ano passa a constar do CLA e impede o licenciamento sem comprovação.",
+        "O CRLV-e é expedido no registro, no licenciamento anual, na transferência, na mudança de Município, na alteração de característica, na mudança de categoria e na remarcação de chassi ou motor.",
+        "Conduzir veículo não registrado e licenciado: art. 230, V, do CTB."
+      ],
+      "macete": "LICENCIAR = AUTORIZA circular, ANUAL, DIGITAL. Depende de: REGISTRO regular · SEM restrições · TRIBUTOS e MULTAS quitados (de quem for) · RECALL atendido. Primeiro licenciamento = junto com o registro. Sem registro/licenciamento = art. 230, V.",
+      "pegadinhas": [
+        "Dizer que o licenciamento é facultativo (obrigatório e renovado anualmente).",
+        "Dizer que as multas só precisam ser quitadas se forem do atual proprietário (quitação independentemente de quem tenha cometido a infração).",
+        "Dizer que o recall nunca impede o licenciamento (campanhas posteriores a 1º/10/2019 e não atendidas em um ano passam a constar do CLA e condicionam o licenciamento).",
+        "Dizer que o licenciamento é feito no Estado onde o veículo circula (Estado ou DF em que está registrado).",
+        "Dizer que o licenciamento emite CRLV em papel (exclusivamente em meio digital).",
+        "Dizer que o primeiro licenciamento é posterior ao registro, em outro momento (simultâneo ao registro)."
+      ],
+      "questoes": [
+        {
+          "id": "a34-q24",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O licenciamento do veículo é o procedimento administrativo destinado a autorizar sua circulação em vias terrestres, mediante comprovação dos requisitos legais, tributários, técnicos e administrativos.",
+          "gabarito": "C",
+          "comentario": "Certo. O licenciamento é o procedimento administrativo destinado a autorizar a circulação do veículo em vias terrestres, mediante comprovação do atendimento aos requisitos legais, tributários, técnicos e administrativos previstos na legislação de trânsito (art. 11).",
+          "dispositivo": "Res. CONTRAN 1.027/2026, art. 11"
+        },
+        {
+          "id": "a34-q25",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O licenciamento do veículo é obrigatório e deve ser renovado anualmente, ressalvadas as hipóteses de exceção previstas no CTB e na regulamentação do Contran.",
+          "gabarito": "C",
+          "comentario": "Certo. O licenciamento é obrigatório e deve ser renovado anualmente, ressalvadas as hipóteses de exceção previstas no CTB e na regulamentação do Contran (art. 11, § 1º).",
+          "dispositivo": "Res. CONTRAN 1.027/2026, art. 11, § 1º"
+        },
+        {
+          "id": "a34-q26",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O licenciamento é realizado pelo órgão de trânsito do Estado ou do DF em que o veículo estiver registrado, mediante integração com o Renavam.",
+          "gabarito": "C",
+          "comentario": "Certo. O licenciamento é feito pelo órgão ou entidade executivo de trânsito do Estado ou do DF em que o veículo estiver registrado, mediante integração com o Renavam (art. 11, § 2º).",
+          "dispositivo": "Res. CONTRAN 1.027/2026, art. 11, § 2º"
+        },
+        {
+          "id": "a34-q27",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O licenciamento pode ser realizado pelo órgão de trânsito de qualquer Estado, independentemente de onde o veículo esteja registrado.",
+          "gabarito": "E",
+          "comentario": "É realizado pelo órgão do Estado ou do DF em que o veículo estiver registrado.",
+          "dispositivo": "Res. CONTRAN 1.027/2026, art. 11, § 2º"
+        },
+        {
+          "id": "a34-q28",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O licenciamento do veículo é realizado exclusivamente em meio digital, mediante a expedição do CRLV-e.",
+          "gabarito": "C",
+          "comentario": "Certo. O licenciamento é feito exclusivamente em meio digital, mediante a expedição do CRLV-e (art. 12).",
+          "dispositivo": "Res. CONTRAN 1.027/2026, art. 12"
+        },
+        {
+          "id": "a34-q29",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O licenciamento anual depende da regularidade do registro, da inexistência de restrições impeditivas, da quitação dos débitos de tributos, encargos e multas de trânsito vinculados ao veículo e do atendimento às campanhas de chamamento incluídas no CLA.",
+          "gabarito": "C",
+          "comentario": "Certo. O licenciamento anual depende da regularidade do registro, da inexistência de restrições administrativas, judiciais ou cadastrais impeditivas, da quitação dos débitos de tributos, encargos e multas de trânsito vinculados ao veículo e do atendimento às campanhas de chamamento (recall) incluídas no CLA (art. 12, § 1º, I a IV).",
+          "dispositivo": "Res. CONTRAN 1.027/2026, art. 12, § 1º"
+        },
+        {
+          "id": "a34-q30",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "A quitação das multas de trânsito exigida no licenciamento é devida independentemente da responsabilidade pelas infrações cometidas.",
+          "gabarito": "C",
+          "comentario": "Certo. A quitação das multas de trânsito exigida no licenciamento é devida independentemente da responsabilidade pelas infrações cometidas (art. 12, § 1º, III, e art. 131, § 2º, do CTB). Ou seja, o veículo só é considerado licenciado com os débitos quitados, mesmo que a infração tenha sido de outro condutor.",
+          "dispositivo": "Res. CONTRAN 1.027/2026, art. 12, § 1º, III"
+        },
+        {
+          "id": "a34-q31",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Só precisam ser quitadas, para o licenciamento, as multas cometidas na vigência da propriedade atual do veículo.",
+          "gabarito": "E",
+          "comentario": "A quitação independe da responsabilidade pelas infrações cometidas.",
+          "dispositivo": "Res. CONTRAN 1.027/2026, art. 12, § 1º, III"
+        },
+        {
+          "id": "a34-q32",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "As campanhas de chamamento para recall não atendidas no prazo de um ano passam a constar do CLA, e depois disso o veículo só será licenciado mediante comprovação do atendimento.",
+          "gabarito": "C",
+          "comentario": "Certo. As campanhas de chamamento (recall) não atendidas no prazo de um ano passam a constar do CLA, e depois disso o veículo só é licenciado mediante comprovação do atendimento (art. 12, § 1º, IV, e art. 131, §§ 4º e 5º, do CTB).",
+          "dispositivo": "Res. CONTRAN 1.027/2026, art. 12, e CTB, art. 131"
+        },
+        {
+          "id": "a34-q33",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "As campanhas de recall nunca interferem no licenciamento do veículo, por constarem apenas de comunicação ao proprietário.",
+          "gabarito": "E",
+          "comentario": "Constam do CLA e condicionam o licenciamento, nos termos do art. 131, §§ 4º a 7º, do CTB.",
+          "dispositivo": "Res. CONTRAN 1.027/2026, art. 12, § 1º, IV"
+        },
+        {
+          "id": "a34-q34",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Ao licenciar o veículo, o proprietário deve comprovar a aprovação nas inspeções de segurança veicular e de controle de emissões de gases poluentes e ruído, conforme o art. 104 do CTB.",
+          "gabarito": "C",
+          "comentario": "Certo. Ao licenciar o veículo, o proprietário deve comprovar a aprovação nas inspeções de segurança veicular e de controle de emissões de gases poluentes e de ruído, conforme o art. 104 do CTB (art. 131, § 3º, do CTB).",
+          "dispositivo": "CTB, art. 131, § 3º"
+        },
+        {
+          "id": "a34-q35",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O primeiro licenciamento do veículo será feito simultaneamente ao registro.",
+          "gabarito": "C",
+          "comentario": "Certo. O primeiro licenciamento é feito simultaneamente ao registro do veículo (art. 131, § 1º, do CTB). O licenciamento anual só começa a contar depois.",
+          "dispositivo": "CTB, art. 131, § 1º"
+        },
+        {
+          "id": "a34-q36",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O CRLV-e é expedido obrigatoriamente no registro do veículo, no licenciamento anual, na transferência de propriedade, na mudança de Município, na alteração de característica, na mudança de categoria e na remarcação de chassi ou motor.",
+          "gabarito": "C",
+          "comentario": "Certo. O CRLV-e é expedido obrigatoriamente no registro do veículo, no licenciamento anual, na transferência de propriedade, na mudança de Município de domicílio ou residência do proprietário, na alteração de qualquer característica do veículo, na mudança de categoria e na remarcação de chassi ou motor (art. 13). O inciso VIII abre espaço para casos de regulamentos complementares.",
+          "dispositivo": "Res. CONTRAN 1.027/2026, art. 13"
+        },
+        {
+          "id": "a34-q37",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O CRLV-e só é expedido no licenciamento anual, e não nas demais hipóteses de novo certificado de registro.",
+          "gabarito": "E",
+          "comentario": "É expedido obrigatoriamente em todas as hipóteses do art. 13, inclusive registro, transferência e remarcação.",
+          "dispositivo": "Res. CONTRAN 1.027/2026, art. 13"
+        },
+        {
+          "id": "a34-q38",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Conduzir veículo que não esteja registrado e devidamente licenciado caracteriza infração do art. 230, inciso V, do CTB.",
+          "gabarito": "C",
+          "comentario": "Certo. Conduzir veículo que não esteja registrado e devidamente licenciado é infração do art. 230, V, do CTB.",
+          "dispositivo": "CTB, art. 230, V"
+        },
+        {
+          "id": "a34-q39",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O licenciamento anual independe da quitação das multas de trânsito, que são cobradas separadamente.",
+          "gabarito": "E",
+          "comentario": "A quitação de tributos, encargos e multas é requisito do licenciamento.",
+          "dispositivo": "Res. CONTRAN 1.027/2026, art. 12, § 1º, III",
+          "soSimulado": true
+        },
+        {
+          "id": "a34-q40",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O licenciamento pode ser feito em meio físico, com emissão de CRLV em papel, a critério do proprietário.",
+          "gabarito": "E",
+          "comentario": "É realizado exclusivamente em meio digital, mediante a expedição do CRLV-e.",
+          "dispositivo": "Res. CONTRAN 1.027/2026, art. 12",
+          "soSimulado": true
+        },
+        {
+          "id": "a34-q41",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O primeiro licenciamento do veículo é feito um ano depois do registro.",
+          "gabarito": "E",
+          "comentario": "O primeiro licenciamento é feito simultaneamente ao registro.",
+          "dispositivo": "CTB, art. 131, § 1º",
+          "soSimulado": true
+        },
+        {
+          "id": "a34-q73",
+          "tipo": "me",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O CRLV-e (Certificado de Registro e Licenciamento de Veículo eletrônico) será expedido obrigatoriamente, EXCETO:",
+          "opcoes": [
+            "no caso de indicação do motorista principal.",
+            "no registro do veículo.",
+            "na mudança de categoria.",
+            "no caso de remarcação de chassi."
+          ],
+          "gabarito": "A",
+          "comentario": "Passo a passo: o CRLV-e reúne o CRV e o CLA e é expedido, obrigatoriamente, no registro do veículo, no licenciamento anual, na transferência de propriedade, na mudança de Município, na alteração de característica do veículo, na mudança de categoria e na remarcação de chassi ou motor. A indicação do motorista principal (que apenas define o condutor habitual) não gera novo CRLV-e. Resposta A (a exceção). Atenção: a Res. CONTRAN 809/2020 foi revogada pela 1.027/2026, mas essa lista de situações continua valendo.",
+          "dispositivo": "Res. CONTRAN 1.027/2026, art. 13",
+          "soSimulado": true
+        }
+      ]
+    },
+    {
+      "id": "a34-b3",
+      "titulo": "Transferência de propriedade: intenção de venda, comunicação de venda, ATPV-e e as três modalidades (Res. 1.027/2026, arts. 14 a 38)",
+      "incidencia": "alta",
+      "lei": {
+        "artigo": "Res. CONTRAN 1.027/2026, arts. 14 a 38 (seleção) e CTB, arts. 123 e 134",
+        "texto": "Art. 14. A transferência de propriedade de veículo ocorrerá nas seguintes modalidades: I - transferência convencional; II - transferência eletrônica; e III - transferência eletrônica custodiada.\n\n§ 1º Considera-se transferência convencional aquela em que uma ou mais etapas do processo de transferência de propriedade, ressalvada a vistoria de identificação veicular, dependam de atendimento presencial, apresentação física de documentos, processamento manual, reconhecimento de firma em meio físico ou da prática de atos não integralmente realizados em ambiente digital.\n\n§ 2º Considera-se transferência eletrônica aquela em que todas as etapas do processo de transferência de propriedade, ressalvada a vistoria de identificação veicular, sejam realizadas integralmente em meio digital, mediante integração sistêmica, processamento eletrônico de dados, autenticação dos usuários para acesso aos sistemas eletrônicos e utilização de assinaturas eletrônicas avançadas ou qualificadas para manifestação de vontade.\n\n§ 3º Considera-se transferência eletrônica custodiada a modalidade de transferência eletrônica realizada em ambiente digital integrado a mecanismos de custódia, liquidação financeira e execução simultânea das obrigações relacionadas à transação, compreendendo, inclusive: I - o pagamento do veículo; II - a quitação dos tributos, encargos, multas e demais débitos vinculados ao veículo e necessários à efetivação da transferência de propriedade em curso; III - o pagamento de taxas e contraprestações de serviços relacionados ao processo de transferência; e IV - a transferência simultânea de propriedade de veículos utilizados como forma de pagamento da transação, quando for o caso.\n\nArt. 15. § 1º O órgão máximo executivo de trânsito da União poderá executar somente as modalidades de transferência eletrônica e de transferência eletrônica custodiada. § 2º Os órgãos ou entidades executivos de trânsito dos Estados e do Distrito Federal poderão executar somente as modalidades de transferência convencional e de transferência eletrônica.\n\nArt. 16. A execução da transferência de propriedade de veículo observará as seguintes etapas: I - registro da intenção de venda; II - comunicação de venda; e III - transferência de propriedade do veículo, com a correspondente expedição de novo CRLV-e.\n\n§ 2º As etapas de transferência de propriedade de que trata o caput aplicam-se independentemente da existência de contraprestação financeira, inclusive nas hipóteses de doação, sucessão, integralização societária, adjudicação, determinação judicial ou quaisquer outras formas de alteração da titularidade do veículo previstas na legislação.\n\n§ 3º Na hipótese de veículo com Certificado de Registro de Veículo válido expedido em meio físico, fica dispensado o registro prévio da intenção de venda no Renavam, devendo a manifestação ser formalizada na Autorização para Transferência de Propriedade do Veículo constante do verso do documento, e o processamento sistêmico ter início com o registro da comunicação de venda.\n\nArt. 17. Além das etapas de que trata o art. 16, para a efetivação da transferência de propriedade, com a expedição de novo CRLV-e, será necessária a realização de vistoria de identificação veicular, nos termos de regulamentação específica.\n\nArt. 18. O processo de transferência de propriedade de veículo terá início com o registro de intenção de venda no Renavam.\n\n§ 1º O registro de intenção de venda constitui requisito obrigatório e prévio para a execução de qualquer modalidade de transferência de propriedade de veículo, ressalvado o disposto no art. 16, § 3º.\n\n§ 2º Nos processos de transferência de propriedade executados pelos órgãos ou entidades executivos de trânsito dos Estados e do Distrito Federal, o registro da intenção de venda deverá ser realizado perante o órgão ou entidade responsável pelo registro do veículo, vedado o processamento em Unidade Federativa diversa.\n\nArt. 19. A intenção de venda deverá ser manifestada formalmente pelo proprietário constante do registro do veículo no Renavam, por uma das seguintes formas: I - mediante preenchimento e assinatura da Autorização para Transferência de Propriedade do Veículo, constante no verso de Certificado de Registro de Veículo válido, emitido em meio físico; II - por solicitação de geração da Autorização para Transferência de Propriedade do Veículo em meio digital - ATPV-e realizada eletronicamente em soluções, sistemas ou plataformas disponibilizados pelo órgão máximo executivo de trânsito da União ou pelos órgãos ou entidades executivos de trânsito dos Estados e do Distrito Federal; ou III - por solicitação de geração da ATPV-e realizada eletronicamente em plataformas de transferência eletrônica homologadas pelo órgão máximo executivo de trânsito da União.\n\n§ 1º A manifestação e o registro da intenção de venda não implicam, isoladamente, a transferência da propriedade do veículo nem a alteração das responsabilidades a ele vinculadas, constituindo tão somente etapa preparatória e requisito prévio para o processamento da transferência de propriedade.\n\nArt. 20. Nos casos em que o veículo possuir Certificado de Registro de Veículo válido expedido em meio físico, a manifestação da intenção de venda deverá ser realizada mediante o preenchimento, pelo proprietário, dos campos constantes da Autorização para Transferência de Propriedade do Veículo disponível no verso do documento.\n\n§ 1º A manifestação de intenção de venda de que trata o caput dependerá: I - da assinatura manuscrita do proprietário na Autorização para Transferência de Propriedade do Veículo; e II - do reconhecimento de firma por autenticidade da assinatura aposta no documento, em Tabelionato de Notas.\n\nArt. 22. O registro da intenção de venda poderá ser cancelado, a qualquer tempo, por solicitação do proprietário do veículo, desde que a comunicação de venda ainda não tenha sido realizada.\n\nArt. 23. A comunicação de venda corresponde ao registro formal do comprovante de transferência de propriedade do veículo, de que trata o art. 124, inciso III, do Código de Trânsito Brasileiro, junto ao Renavam e aos órgãos ou entidades executivos de trânsito dos Estados e do Distrito Federal, produzindo os efeitos previstos na legislação de trânsito e nos regulamentos do Contran.\n\n§ 1º A comunicação de venda tem por finalidade: I - registrar a declaração de alienação e a informação relativa à entrega do veículo, sem prejuízo dos gravames, das restrições e dos direitos reais de garantia regularmente constituídos e registrados; II - atribuir publicidade e rastreabilidade ao processo de transferência de propriedade; III - subsidiar a atualização cadastral do veículo e de seu futuro proprietário; e IV - produzir os efeitos administrativos e legais relacionados à responsabilidade sobre o veículo, nos termos da legislação aplicável.\n\nArt. 25. Constitui comprovante de transferência de propriedade do veículo: I - a Autorização para Transferência de Propriedade do Veículo constante no verso de Certificado de Registro de Veículo expedido em meio físico; II - a Autorização para Transferência de Propriedade do Veículo em meio digital - ATPV-e; e III - outro instrumento eletrônico regulamentado pelo Contran, exclusivo para casos específicos.\n\nArt. 26. A Autorização para Transferência de Propriedade do Veículo constante no verso de Certificado de Registro de Veículo expedido em meio físico deverá conter as assinaturas manuscritas do antigo proprietário e do novo proprietário com reconhecimento de firma por autenticidade em Tabelionato de Notas.\n\n§ 2º Para fins de processamento da transferência de propriedade e expedição de novo Certificado de Registro de Veículo, o novo proprietário deverá, no prazo máximo de trinta dias, apresentar a Autorização para Transferência de Propriedade do Veículo devidamente preenchida e assinada ao órgão ou entidade executivo de trânsito do Estado ou do Distrito Federal competente para registro da comunicação de venda.\n\n§ 3º O antigo proprietário deverá providenciar cópia autenticada da Autorização para Transferência de Propriedade do Veículo devidamente preenchida e assinada, para fins de comprovação da alienação do veículo, caso o novo proprietário não adote as providências previstas no § 2º.\n\n§ 4º Não sendo adotadas pelo novo proprietário as providências previstas no § 2º, o antigo proprietário deverá encaminhar ao órgão ou entidade executivo de trânsito do Estado ou do Distrito Federal responsável pelo registro do veículo, no prazo máximo de sessenta dias, a cópia autenticada de que trata o § 3º, sob pena de responsabilização solidária pelas penalidades impostas e suas reincidências até a data do efetivo registro da comunicação de venda.\n\n§ 10. O registro eletrônico da comunicação de venda desobriga o antigo proprietário e o novo proprietário da adoção dos procedimentos previstos nos §§ 2º ao 4º.\n\nArt. 27. § 3º Para os fins desta Resolução, a ATPV-e gerada somente será considerada formalizada como comprovante de transferência de propriedade após o registro, no Renavam, das assinaturas eletrônicas do antigo e do novo proprietário, não produzindo, antes disso, os efeitos da comunicação de venda ou da transferência de propriedade.\n\n§ 5º Somente poderá existir uma ATPV-e ativa por veículo.\n\nArt. 28. § 1º É vedada a aposição de assinatura manuscrita na ATPV-e, sendo admitidas exclusivamente assinaturas eletrônicas avançadas ou qualificadas.\n\n§ 4º Registradas no Renavam as assinaturas eletrônicas do antigo proprietário e do novo proprietário na ATPV-e e concluídas as validações sistêmicas previstas nesta Resolução, a comunicação de venda será automaticamente gerada e registrada no Renavam.\n\nArt. 29. A ATPV-e poderá ser cancelada por solicitação do proprietário do veículo, desde que ainda não tenha sido registrada a comunicação de venda no Renavam.\n\n§ 2º Após o registro da comunicação de venda, a ATPV-e somente poderá ser cancelada por decisão judicial, fraude ou erro material comprovado em processo administrativo, ou distrato formal das partes antes da efetivação da transferência.\n\nArt. 30. O registro da comunicação de venda no Renavam produzirá os efeitos previstos no art. 134 do Código de Trânsito Brasileiro e nas demais disposições legais aplicáveis.\n\nParágrafo único. A comunicação de venda não altera, por si só, a responsabilidade por tributos, encargos, gravames, multas ou outras obrigações cuja atribuição seja disciplinada em legislação específica.\n\nArt. 31. A efetivação da transferência de propriedade do veículo ocorrerá mediante a expedição de novo Certificado de Registro e Licenciamento de Veículo em meio digital - CRLV-e em nome do novo proprietário, observados os requisitos previstos no art. 7º.\n\nArt. 35. Na modalidade de transferência eletrônica custodiada, a efetivação da transferência de propriedade será processada exclusivamente pelo órgão máximo executivo de trânsito da União, diretamente ou por intermédio de plataformas de transferência eletrônica homologadas.\n\nArt. 36. A escolha da modalidade de transferência de propriedade do veículo, bem como da solução, sistema, plataforma ou órgão responsável pelo processamento da operação, constitui prerrogativa do proprietário do veículo que iniciar o processo de transferência.\n\n§ 2º É vedado aos órgãos ou entidades executivos de trânsito dos Estados e do Distrito Federal restringir, impedir ou criar embaraços à utilização das modalidades ou soluções de transferência eletrônica e transferência eletrônica custodiada previstas nesta Resolução.\n\nArt. 37. Serão processadas preferencialmente por meio de transferência eletrônica as transferências de propriedade decorrentes de: I - alienação, na forma da legislação aplicável, de veículo apreendido ou removido; II - determinação judicial que implique transferência da propriedade; III - leilão; IV - doação a órgão ou entidade da administração pública; V - consolidação da propriedade em execução de garantia real; e VI - comercialização de veículos em que participe estabelecimento aderente ao Renave.\n\nArt. 38. As taxas relativas à transferência de propriedade do veículo previstas pelos órgãos ou entidades executivos de trânsito dos Estados e do Distrito Federal permanecerão devidas na forma da legislação aplicável, inclusive quando a operação for processada por meio das modalidades de transferência eletrônica ou transferência eletrônica custodiada.\n\nCTB, art. 134 (conferido): No caso de transferência de propriedade, expirado o prazo previsto no § 1º do art. 123 sem que o novo proprietário tenha tomado as providências necessárias à efetiva expedição do novo Certificado de Registro de Veículo, o antigo proprietário deverá encaminhar ao órgão executivo de trânsito do Estado ou do Distrito Federal, no prazo de 60 (sessenta) dias, cópia autenticada do comprovante de transferência de propriedade, devidamente assinado e datado, sob pena de ter que se responsabilizar solidariamente pelas penalidades impostas e suas reincidências até a data da comunicação."
+      },
+      "explicacao": "**TRÊS modalidades (art. 14):**\n\n**CONVENCIONAL:** **uma ou mais etapas dependem de atendimento presencial, documentos físicos, processamento manual ou reconhecimento de firma em papel** (**ressalvada a vistoria de identificação**).\n\n**ELETRÔNICA:** **todas as etapas em meio digital**, com **integração sistêmica**, **autenticação dos usuários** e **assinatura eletrônica AVANÇADA ou QUALIFICADA** (**ressalvada a vistoria**).\n\n**ELETRÔNICA CUSTODIADA:** é eletrônica **com custódia e liquidação financeira simultâneas**: **pagamento do veículo**, **quitação de tributos, multas e débitos**, **taxas** e, se for o caso, **transferência simultânea de veículo dado em pagamento**; **conclusão e obrigações financeiras ocorrem de forma coordenada**. **Não inclui oferta ou concessão de crédito/financiamento.**\n\n**Quem executa (art. 15):** a **União só executa a eletrônica e a eletrônica custodiada**; **os Estados e o DF só a convencional e a eletrônica**. **A custodiada é processada EXCLUSIVAMENTE pela União** (art. 35), diretamente ou por plataformas homologadas. **Escolher a modalidade é prerrogativa do proprietário que inicia** o processo; **os Estados não podem criar embaraços** às modalidades eletrônicas (art. 36).\n\n**TRÊS ETAPAS (art. 16), valem até para doação, sucessão e decisão judicial:** **(I)** **registro da INTENÇÃO DE VENDA**; **(II)** **COMUNICAÇÃO DE VENDA**; **(III)** **transferência**, com **novo CRLV-e**. **Mais a vistoria de identificação veicular** (art. 17). **Com CRV FÍSICO válido, dispensa-se o registro prévio da intenção de venda** (a manifestação vai no **verso**, a ATPV).\n\n**INTENÇÃO DE VENDA (arts. 18 a 22):** **é o INÍCIO do processo**, **requisito obrigatório e prévio**, **registrado no Renavam**, **no órgão do registro do veículo (não em outra UF)**. **Feita pelo proprietário constante do Renavam**: **(I)** **assinando a ATPV no verso do CRV físico** (**assinatura manuscrita + reconhecimento de firma por autenticidade em tabelionato**), **(II)** **gerando a ATPV-e** em sistema da União ou dos Estados, ou **(III)** em **plataforma homologada**. **Ela NÃO transfere a propriedade nem muda responsabilidades** (§ 1º). **Pode ser CANCELADA a qualquer tempo, desde que a comunicação de venda ainda NÃO tenha sido feita** (art. 22).\n\n**COMUNICAÇÃO DE VENDA (arts. 23, 24 e 30):** **registro formal do comprovante de transferência** (**art. 124, III, do CTB**) no Renavam e nos órgãos estaduais. **Serve para:** **registrar a declaração de alienação e a entrega do veículo** (**sem prejuízo de gravames**), **dar publicidade e rastreabilidade**, **atualizar o cadastro** e **produzir efeitos sobre a responsabilidade** (**art. 134 do CTB**). **Só é registrada se não houver restrição impeditiva** (**exceto** apreensão, confisco judicial, leilão de veículo recolhido ou doação a órgão público). **A comunicação de venda NÃO altera, por si, a responsabilidade por tributos, multas e gravames** (art. 30, parágrafo único).\n\n**COMPROVANTE DE TRANSFERÊNCIA (art. 25):** **(I)** **ATPV no verso do CRV físico**; **(II)** **ATPV-e**; **(III)** **outro instrumento eletrônico regulamentado pelo CONTRAN**. **ATPV física:** **assinaturas manuscritas do antigo e do novo proprietário com reconhecimento de firma por autenticidade em tabelionato** (art. 26).\n\n**PRAZOS (art. 26, §§ 2º a 4º, e art. 134 do CTB):** o **NOVO proprietário** tem **até 30 DIAS** para apresentar a ATPV ao órgão. **Se não o fizer**, o **ANTIGO proprietário** deve ter **cópia autenticada** e **enviá-la ao órgão do registro em até 60 DIAS**, **sob pena de responsabilidade SOLIDÁRIA pelas penalidades e reincidências até a data do registro da comunicação de venda**. **O registro eletrônico da comunicação de venda DESOBRIGA** os dois desses procedimentos (§ 10).\n\n**ATPV-e (arts. 27 a 29):** **gerada só pela União**, **só após a intenção de venda**; **só vale como comprovante depois do registro das assinaturas eletrônicas do antigo e do novo proprietário no Renavam**; **só pode haver UMA ATPV-e ATIVA por veículo**. **É vedada assinatura manuscrita**; **só assinaturas eletrônicas avançadas ou qualificadas**; **registradas as duas assinaturas, a comunicação de venda é GERADA AUTOMATICAMENTE**. **Cancelamento:** **a pedido, até o registro da comunicação de venda**; **depois dela**, só por **decisão judicial**, **fraude ou erro material comprovado** ou **distrato formal** das partes antes da efetivação.\n\n**Efetivação (art. 31):** **expedição do novo CRLV-e em nome do novo proprietário**, com os **requisitos do art. 7º**. **Preferencialmente por transferência eletrônica (art. 37):** **veículo apreendido ou removido alienado**, **decisão judicial**, **leilão**, **doação a órgão público**, **consolidação de propriedade fiduciária** e **venda com participação de estabelecimento aderente ao Renave**. **As taxas estaduais continuam devidas** em qualquer modalidade (art. 38).",
+      "resumo": [
+        "Modalidades: convencional (alguma etapa física), eletrônica (tudo digital, assinatura avançada ou qualificada) e eletrônica custodiada (com custódia e liquidação financeira simultâneas).",
+        "A União executa só a eletrônica e a custodiada; Estados e DF, só a convencional e a eletrônica; a custodiada é exclusiva da União.",
+        "Etapas: registro da intenção de venda, comunicação de venda e transferência com novo CRLV-e, além da vistoria de identificação.",
+        "A intenção de venda inicia o processo, é requisito prévio, não transfere a propriedade e pode ser cancelada até a comunicação de venda.",
+        "Com CRV físico, o proprietário assina a ATPV no verso, com reconhecimento de firma por autenticidade, e dispensa-se o registro prévio da intenção.",
+        "A comunicação de venda registra o comprovante de transferência (art. 124, III, do CTB), produz os efeitos do art. 134 e não altera por si a responsabilidade por multas e tributos.",
+        "Novo proprietário: 30 dias para apresentar a ATPV; antigo proprietário: 60 dias para enviar cópia autenticada, sob responsabilidade solidária; o registro eletrônico desobriga ambos.",
+        "ATPV-e: só uma ativa por veículo, só assinatura eletrônica, comunicação de venda automática após as duas assinaturas; cancelamento após a comunicação só por decisão judicial, fraude ou erro, ou distrato.",
+        "Efetivação: novo CRLV-e; taxas estaduais continuam devidas."
+      ],
+      "macete": "3 MODALIDADES: convencional · eletrônica · custodiada (só União). 3 ETAPAS: INTENÇÃO → COMUNICAÇÃO → TRANSFERÊNCIA (novo CRLV-e). Novo dono: 30 DIAS. Antigo dono: 60 DIAS (senão responde SOLIDÁRIO). ATPV-e: UMA ativa, SÓ assinatura eletrônica. Intenção cancela até a COMUNICAÇÃO.",
+      "pegadinhas": [
+        "Dizer que a comunicação de venda transfere a responsabilidade por multas e tributos para o novo proprietário (não altera, por si, essa responsabilidade).",
+        "Dizer que o registro da intenção de venda já transfere a propriedade (é apenas etapa preparatória).",
+        "Dizer que o novo proprietário tem 60 dias e o antigo 30 (novo: 30 dias; antigo: 60 dias, depois do prazo do novo).",
+        "Dizer que a transferência eletrônica custodiada é executada pelos Detrans (exclusivamente pela União, diretamente ou por plataformas homologadas).",
+        "Dizer que a ATPV-e aceita assinatura manuscrita digitalizada (vedada; só avançada ou qualificada).",
+        "Dizer que podem coexistir várias ATPV-e ativas para o mesmo veículo (somente uma).",
+        "Dizer que a intenção de venda pode ser cancelada mesmo após a comunicação de venda (só enquanto a comunicação não foi realizada)."
+      ],
+      "questoes": [
+        {
+          "id": "a34-q42",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "A transferência de propriedade de veículo ocorre nas modalidades convencional, eletrônica e eletrônica custodiada.",
+          "gabarito": "C",
+          "comentario": "Certo. A transferência de propriedade de veículo ocorre nas modalidades convencional, eletrônica e eletrônica custodiada (art. 14). A diferença está em quanto do processo é digital e em haver ou não custódia da transação.",
+          "dispositivo": "Res. CONTRAN 1.027/2026, art. 14"
+        },
+        {
+          "id": "a34-q43",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Considera-se transferência convencional aquela em que uma ou mais etapas do processo dependam de atendimento presencial, apresentação física de documentos, processamento manual ou reconhecimento de firma em meio físico, ressalvada a vistoria de identificação veicular.",
+          "gabarito": "C",
+          "comentario": "Certo. A transferência convencional é aquela em que uma ou mais etapas dependem de atendimento presencial, apresentação física de documentos, processamento manual, reconhecimento de firma em papel ou atos não totalmente digitais, ressalvada a vistoria de identificação veicular (art. 14, § 1º).",
+          "dispositivo": "Res. CONTRAN 1.027/2026, art. 14, § 1º"
+        },
+        {
+          "id": "a34-q44",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Na transferência eletrônica, todas as etapas são realizadas em meio digital, com utilização de assinaturas eletrônicas avançadas ou qualificadas.",
+          "gabarito": "C",
+          "comentario": "Certo. Na transferência eletrônica, todas as etapas são feitas em meio digital, com integração sistêmica, autenticação dos usuários e assinaturas eletrônicas avançadas ou qualificadas, ressalvada a vistoria de identificação (art. 14, § 2º).",
+          "dispositivo": "Res. CONTRAN 1.027/2026, art. 14, § 2º"
+        },
+        {
+          "id": "a34-q45",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "A transferência eletrônica custodiada é executada em ambiente digital com custódia, liquidação financeira e execução simultânea das obrigações, incluindo o pagamento do veículo e a quitação dos débitos vinculados.",
+          "gabarito": "C",
+          "comentario": "Certo. A transferência eletrônica custodiada é feita em ambiente digital integrado a mecanismos de custódia, liquidação financeira e execução simultânea das obrigações da transação, incluindo o pagamento do veículo e a quitação dos débitos vinculados necessários à transferência (art. 14, § 3º).",
+          "dispositivo": "Res. CONTRAN 1.027/2026, art. 14, § 3º"
+        },
+        {
+          "id": "a34-q46",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Os órgãos de trânsito dos Estados e do DF podem executar a transferência eletrônica custodiada diretamente, com plataformas próprias.",
+          "gabarito": "E",
+          "comentario": "A custodiada é processada exclusivamente pelo órgão máximo executivo de trânsito da União, diretamente ou por plataformas homologadas.",
+          "dispositivo": "Res. CONTRAN 1.027/2026, art. 35"
+        },
+        {
+          "id": "a34-q47",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "A execução da transferência de propriedade observa as etapas de registro da intenção de venda, comunicação de venda e transferência com expedição de novo CRLV-e, e aplica-se independentemente de contraprestação financeira, inclusive em doação e sucessão.",
+          "gabarito": "C",
+          "comentario": "Certo. A execução da transferência de propriedade observa as etapas de registro da intenção de venda, comunicação de venda e transferência com a expedição de novo CRLV-e, e vale independentemente de contraprestação financeira, inclusive em doação, sucessão, integralização societária, adjudicação e determinação judicial (art. 16 e § 2º).",
+          "dispositivo": "Res. CONTRAN 1.027/2026, art. 16"
+        },
+        {
+          "id": "a34-q48",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Para a efetivação da transferência com a expedição de novo CRLV-e é necessária a realização de vistoria de identificação veicular.",
+          "gabarito": "C",
+          "comentario": "Certo. Além das etapas do art. 16, a efetivação da transferência, com expedição de novo CRLV-e, exige vistoria de identificação veicular, nos termos de regulamentação específica (art. 17).",
+          "dispositivo": "Res. CONTRAN 1.027/2026, art. 17"
+        },
+        {
+          "id": "a34-q49",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O processo de transferência de propriedade tem início com o registro de intenção de venda no Renavam, requisito obrigatório e prévio, ressalvado o caso de CRV físico válido.",
+          "gabarito": "C",
+          "comentario": "Certo. O processo de transferência começa com o registro de intenção de venda no Renavam, que é requisito obrigatório e prévio para executar a transferência (art. 18, § 1º). A exceção é o veículo com Certificado de Registro válido em meio físico, para o qual o registro prévio é dispensado e o processo começa com a comunicação de venda (art. 16, § 3º).",
+          "dispositivo": "Res. CONTRAN 1.027/2026, art. 18"
+        },
+        {
+          "id": "a34-q50",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "A intenção de venda deve ser manifestada pelo proprietário constante do registro no Renavam, por assinatura da ATPV no verso do CRV físico ou por geração da ATPV-e.",
+          "gabarito": "C",
+          "comentario": "Certo. A intenção de venda é manifestada pelo proprietário constante do registro no Renavam, por assinatura da ATPV no verso do CRV físico ou por geração da ATPV-e (art. 19).",
+          "dispositivo": "Res. CONTRAN 1.027/2026, art. 19"
+        },
+        {
+          "id": "a34-q51",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O registro da intenção de venda transfere imediatamente a propriedade do veículo e as responsabilidades a ele vinculadas ao adquirente indicado.",
+          "gabarito": "E",
+          "comentario": "Não implica, isoladamente, a transferência da propriedade nem a alteração das responsabilidades; é etapa preparatória.",
+          "dispositivo": "Res. CONTRAN 1.027/2026, art. 19, § 1º"
+        },
+        {
+          "id": "a34-q52",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O registro da intenção de venda pode ser cancelado a qualquer tempo pelo proprietário, desde que a comunicação de venda ainda não tenha sido realizada.",
+          "gabarito": "C",
+          "comentario": "Certo. O registro da intenção de venda pode ser cancelado a qualquer tempo pelo proprietário, desde que a comunicação de venda ainda não tenha sido realizada (art. 22).",
+          "dispositivo": "Res. CONTRAN 1.027/2026, art. 22"
+        },
+        {
+          "id": "a34-q53",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "A comunicação de venda corresponde ao registro formal do comprovante de transferência de propriedade, de que trata o art. 124, III, do CTB, produzindo os efeitos do art. 134 do CTB.",
+          "gabarito": "C",
+          "comentario": "Certo. A comunicação de venda corresponde ao registro formal do comprovante de transferência de propriedade previsto no art. 124, III, do CTB, produzindo os efeitos do art. 134 do CTB (arts. 23 e 30). O art. 134 trata da responsabilidade solidária do antigo proprietário pelas infrações até a comunicação.",
+          "dispositivo": "Res. CONTRAN 1.027/2026, arts. 23 e 30"
+        },
+        {
+          "id": "a34-q54",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "A comunicação de venda transfere ao novo proprietário a responsabilidade por todos os tributos, multas e gravames anteriores ao registro.",
+          "gabarito": "E",
+          "comentario": "A comunicação de venda não altera, por si só, a responsabilidade por tributos, encargos, gravames e multas, que seguem a legislação específica.",
+          "dispositivo": "Res. CONTRAN 1.027/2026, art. 30, p. único"
+        },
+        {
+          "id": "a34-q55",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "A comunicação de venda somente será registrada se não houver restrição administrativa, judicial ou cadastral que impeça a transferência, salvo nos casos de apreensão, confisco judicial, leilão de veículo recolhido a depósito ou doação a órgãos públicos.",
+          "gabarito": "C",
+          "comentario": "Certo. A comunicação de venda só é registrada se não houver restrição administrativa, judicial ou cadastral que impeça a transferência, salvo nos casos de apreensão, confisco judicial, leilão de veículo recolhido a depósito ou doação a órgãos públicos (art. 24 e parágrafo único).",
+          "dispositivo": "Res. CONTRAN 1.027/2026, art. 24"
+        },
+        {
+          "id": "a34-q56",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Constitui comprovante de transferência de propriedade a ATPV constante no verso do CRV físico, a ATPV-e e outro instrumento eletrônico regulamentado pelo Contran, exclusivo para casos específicos.",
+          "gabarito": "C",
+          "comentario": "Certo. Constituem comprovante de transferência de propriedade a ATPV constante no verso do CRV físico, a ATPV-e e outro instrumento eletrônico regulamentado pelo Contran, exclusivo para casos específicos (art. 25).",
+          "dispositivo": "Res. CONTRAN 1.027/2026, art. 25"
+        },
+        {
+          "id": "a34-q57",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O novo proprietário deve apresentar a ATPV preenchida e assinada ao órgão de trânsito no prazo máximo de trinta dias.",
+          "gabarito": "C",
+          "comentario": "Certo. O novo proprietário deve apresentar a ATPV preenchida e assinada ao órgão de trânsito no prazo máximo de trinta dias (art. 26, § 2º).",
+          "dispositivo": "Res. CONTRAN 1.027/2026, art. 26, § 2º",
+          "soSimulado": true
+        },
+        {
+          "id": "a34-q58",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Se o novo proprietário não adotar as providências, o antigo proprietário deve encaminhar ao órgão de trânsito, em até quinze dias, cópia autenticada da ATPV, sob pena de responsabilização solidária pelas penalidades e suas reincidências até o registro da comunicação de venda.",
+          "gabarito": "E",
+          "comentario": "Errado. O item trocou “sessenta dias” por “quinze dias”; o correto é “sessenta dias”. (Res. CONTRAN 1.027/2026, art. 26, § 4º).",
+          "dispositivo": "Res. CONTRAN 1.027/2026, art. 26, § 4º",
+          "soSimulado": true
+        },
+        {
+          "id": "a34-q59",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O novo proprietário tem sessenta dias para apresentar a ATPV, e o antigo proprietário, trinta dias para enviar a cópia autenticada.",
+          "gabarito": "E",
+          "comentario": "Está trocado: novo proprietário, 30 dias; antigo proprietário, 60 dias.",
+          "dispositivo": "Res. CONTRAN 1.027/2026, art. 26, §§ 2º e 4º",
+          "soSimulado": true
+        },
+        {
+          "id": "a34-q60",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O registro eletrônico da comunicação de venda desobriga o antigo e o novo proprietário dos procedimentos de apresentação e envio da ATPV física.",
+          "gabarito": "C",
+          "comentario": "Certo. O registro eletrônico da comunicação de venda desobriga o antigo e o novo proprietário dos procedimentos de apresentação e envio da ATPV física (art. 26, § 10).",
+          "dispositivo": "Res. CONTRAN 1.027/2026, art. 26, § 10",
+          "soSimulado": true
+        },
+        {
+          "id": "a34-q61",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Somente pode existir uma ATPV-e ativa por veículo, e é vedada a assinatura manuscrita, admitindo-se apenas assinaturas eletrônicas avançadas ou qualificadas.",
+          "gabarito": "C",
+          "comentario": "Certo. Só pode existir uma ATPV-e ativa por veículo (art. 27, § 5º), e é vedada a assinatura manuscrita, sendo admitidas apenas assinaturas eletrônicas avançadas ou qualificadas (art. 28, § 1º).",
+          "dispositivo": "Res. CONTRAN 1.027/2026, arts. 27 e 28",
+          "soSimulado": true
+        },
+        {
+          "id": "a34-q62",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Registradas no Renavam as assinaturas eletrônicas do antigo e do novo proprietário na ATPV-e, a comunicação de venda é gerada e registrada automaticamente.",
+          "gabarito": "C",
+          "comentario": "Certo. Registradas no Renavam as assinaturas eletrônicas do antigo e do novo proprietário na ATPV-e, a comunicação de venda é gerada e registrada automaticamente (art. 28, § 4º). Não há ato adicional de comunicação.",
+          "dispositivo": "Res. CONTRAN 1.027/2026, art. 28, § 4º",
+          "soSimulado": true
+        },
+        {
+          "id": "a34-q63",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Após o registro da comunicação de venda, a ATPV-e pode ser cancelada livremente pelo antigo proprietário, por simples solicitação.",
+          "gabarito": "E",
+          "comentario": "Só por decisão judicial, fraude ou erro material comprovado em processo administrativo, ou distrato formal das partes antes da efetivação.",
+          "dispositivo": "Res. CONTRAN 1.027/2026, art. 29, § 2º",
+          "soSimulado": true
+        },
+        {
+          "id": "a34-q64",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "A efetivação da transferência de propriedade ocorre com a expedição de novo CRLV-e em nome do novo proprietário, observados os requisitos do art. 7º.",
+          "gabarito": "C",
+          "comentario": "Certo. A efetivação da transferência de propriedade ocorre com a expedição de novo CRLV-e em nome do novo proprietário, observados os requisitos do art. 7º (art. 31).",
+          "dispositivo": "Res. CONTRAN 1.027/2026, art. 31",
+          "soSimulado": true
+        },
+        {
+          "id": "a34-q65",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "A escolha da modalidade de transferência é prerrogativa do proprietário que iniciar o processo, sendo vedado aos órgãos estaduais criar embaraços às modalidades eletrônicas.",
+          "gabarito": "C",
+          "comentario": "Certo. A escolha da modalidade de transferência é prerrogativa do proprietário que inicia o processo, e é vedado aos órgãos estaduais criar embaraços às modalidades eletrônicas (art. 36 e § 2º).",
+          "dispositivo": "Res. CONTRAN 1.027/2026, art. 36",
+          "soSimulado": true
+        },
+        {
+          "id": "a34-q66",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "As taxas estaduais de transferência permanecem devidas mesmo quando a operação for processada por transferência eletrônica ou eletrônica custodiada.",
+          "gabarito": "C",
+          "comentario": "Certo. As taxas estaduais de transferência continuam devidas mesmo quando a operação é processada por transferência eletrônica ou eletrônica custodiada (art. 38).",
+          "dispositivo": "Res. CONTRAN 1.027/2026, art. 38",
+          "soSimulado": true
+        },
+        {
+          "id": "a34-q67",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O antigo proprietário tem trinta dias para encaminhar a cópia autenticada da ATPV ao órgão de trânsito, sob pena de responsabilidade solidária.",
+          "gabarito": "E",
+          "comentario": "O prazo do antigo proprietário é de sessenta dias; trinta dias é o prazo do novo proprietário.",
+          "dispositivo": "Res. CONTRAN 1.027/2026, art. 26, §§ 2º e 4º",
+          "soSimulado": true
+        },
+        {
+          "id": "a34-q68",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Com CRV físico válido, é indispensável o registro prévio da intenção de venda no Renavam antes de qualquer outra etapa.",
+          "gabarito": "E",
+          "comentario": "Nesse caso fica dispensado o registro prévio; a manifestação é formalizada na ATPV do verso.",
+          "dispositivo": "Res. CONTRAN 1.027/2026, art. 16, § 3º",
+          "soSimulado": true
+        },
+        {
+          "id": "a34-q69",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "A ATPV-e pode ser assinada de forma manuscrita, desde que digitalizada e anexada ao sistema.",
+          "gabarito": "E",
+          "comentario": "É vedada a assinatura manuscrita; admitem-se só assinaturas eletrônicas avançadas ou qualificadas.",
+          "dispositivo": "Res. CONTRAN 1.027/2026, art. 28, § 1º",
+          "soSimulado": true
+        },
+        {
+          "id": "a34-q70",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Podem existir várias ATPV-e ativas ao mesmo tempo para o mesmo veículo, desde que de compradores diferentes.",
+          "gabarito": "E",
+          "comentario": "Errado. Só pode existir uma ATPV-e ativa por veículo (art. 27, § 5º). O item admitiu várias ATPV-e ao mesmo tempo, para compradores diferentes, o que a resolução não permite.",
+          "dispositivo": "Res. CONTRAN 1.027/2026, art. 27, § 5º",
+          "soSimulado": true
+        },
+        {
+          "id": "a34-q71",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "A transferência eletrônica é a única modalidade em que o proprietário não pode escolher o órgão ou a plataforma.",
+          "gabarito": "E",
+          "comentario": "A escolha da modalidade e da solução é prerrogativa do proprietário que inicia o processo.",
+          "dispositivo": "Res. CONTRAN 1.027/2026, art. 36",
+          "soSimulado": true
+        },
+        {
+          "id": "a34-q72",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "A transferência eletrônica custodiada dispensa o pagamento das taxas estaduais de transferência.",
+          "gabarito": "E",
+          "comentario": "Errado. As taxas estaduais de transferência permanecem devidas em qualquer modalidade, inclusive na eletrônica custodiada (art. 38). A custódia trata do pagamento e da liquidação da transação, e não dispensa as taxas.",
+          "dispositivo": "Res. CONTRAN 1.027/2026, art. 38",
+          "soSimulado": true
+        }
+      ]
+    }
+  ]
+}

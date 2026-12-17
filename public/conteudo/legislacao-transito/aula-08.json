@@ -1,0 +1,1487 @@
+{
+  "id": "aula-08",
+  "numero": 8,
+  "titulo": "Veículos: classificação e equipamentos",
+  "resumoAula": "O Capítulo IX do CTB (arts. 96 a 117): como os veículos se classificam, o que é preciso para modificar, o limite de peso e dimensões (com a AET), a inspeção, os equipamentos obrigatórios, os vidros e a identificação por chassi e placa.",
+  "edital": "Lei nº 9.503/1997 (CTB), Capítulo IX (arts. 96 a 117), com as alterações da Lei nº 14.071/2020 (edital PRF/Cebraspe 2021). As resoluções do CONTRAN sobre equipamentos são tratadas na Aula 22, e as sobre pesos e dimensões, na Aula 19.",
+  "tempoEstimadoMin": 80,
+  "radar": {
+    "baseadoEm": "Questões reais de Legislação de Trânsito do banco do Prova X (PRF 2021 e outras bancas). Amostra, não estatística oficial.",
+    "peso": "Aula de peso 3. O art. 96 (classificação) e o art. 105 (equipamentos obrigatórios) são clássicos de múltipla escolha; o art. 111 (cortinas) caiu na PRF 2021. Os números do peso (4.536 kg, tolerância) e os prazos de inspeção são o que mais derruba.",
+    "pegadinhasClassicas": [
+      "Aluguel e aprendizagem são categorias, e não espécies; competição e coleção são espécies.",
+      "Triciclo, quadriciclo, motoneta e motocicleta: veículos de passageiros e de carga.",
+      "Equipamentos da bicicleta: campainha, sinalização noturna e retrovisor esquerdo (não são da motocicleta).",
+      "Registrador instantâneo: escolar, mais de dez lugares e carga acima de 4.536 kg.",
+      "Cortinas fechadas em movimento: vedadas, salvo com retrovisores em ambos os lados.",
+      "Autuação por excesso de peso: só acima do limite mais a tolerância.",
+      "AET: autoridade com circunscrição sobre a via; prazo certo; não exime de danos; guindaste, 6 meses.",
+      "Isenção de inspeção do veículo novo: 3 anos (particular, até 7 passageiros) e 2 anos (demais).",
+      "Passageiros em veículo de carga: só sem linha regular de ônibus, a título precário, até 12 meses.",
+      "Ano de fabricação no chassi nunca pode ser alterado; regravação só com autorização.",
+      "Placa traseira lacrada; duas ou três rodas sem placa dianteira.",
+      "Placa verde e amarela: só as autoridades federais do art. 115, § 2º."
+    ]
+  },
+  "blocos": [
+    {
+      "id": "a8-b1",
+      "titulo": "Classificação dos veículos: tração, espécie e categoria (art. 96)",
+      "incidencia": "alta",
+      "lei": {
+        "artigo": "CTB, art. 96",
+        "texto": "Art. 96. Os veículos classificam-se em:\n\nI - quanto à tração:\n\na) automotor;\n\nc) de propulsão humana;\n\nd) de tração animal;\n\ne) reboque ou semi-reboque;\n\nII - quanto à espécie:\n\na) de passageiros:\n\n1 - bicicleta;\n\n2 - ciclomotor;\n\n3 - motoneta;\n\n4 - motocicleta;\n\n5 - triciclo;\n\n6 - quadriciclo;\n\n7 - automóvel;\n\n8 - microônibus;\n\n9 - ônibus;\n\n10 - bonde;\n\n11 - reboque ou semi-reboque;\n\n12 - charrete;\n\nb) de carga:\n\n1 - motoneta;\n\n2 - motocicleta;\n\n3 - triciclo;\n\n4 - quadriciclo;\n\n5 - caminhonete;\n\n6 - caminhão;\n\n7 - reboque ou semi-reboque;\n\n8 - carroça;\n\n9 - carro-de-mão;\n\nc) misto:\n\n1 - camioneta;\n\n2 - utilitário;\n\n3 - outros;\n\nd) de competição;\n\ne) de tração:\n\n1 - caminhão-trator;\n\n2 - trator de rodas;\n\n3 - trator de esteiras;\n\n4 - trator misto;\n\nf) especial:\n\n1. motocicleta;\n\n2. triciclo;\n\n3. automóvel;\n\n4. micro-ônibus;\n\n5. ônibus;\n\n6. reboque ou semirreboque;\n\n7. camioneta;\n\n8. caminhão;\n\n9. caminhão-trator;\n\n10. caminhonete;\n\n11. utilitário;\n\n12. motor-casa;\n\ng) de coleção;\n\nIII - quanto à categoria:\n\na) oficial;\n\nb) de representação diplomática, de repartições consulares de carreira ou organismos internacionais acreditados junto ao Governo brasileiro;\n\nc) particular;\n\nd) de aluguel;\n\ne) de aprendizagem."
+      },
+      "explicacao": "O art. 96 é **a base de toda classificação**, e a banca adora **tirar um item da lista** ou **trocá-lo de coluna**. São **três critérios**, e vale decorar cada um. **Quanto à tração (4):** **automotor, propulsão humana, tração animal e reboque/semirreboque**. **Quanto à espécie (7):** **passageiros, carga, misto, competição, tração, especial e coleção**. **Quanto à categoria (5):** **oficial, representação diplomática (e organismos internacionais), particular, aluguel e aprendizagem**. O erro mais comum é **misturar os critérios**: **“aluguel” e “aprendizagem” são categoria**, e **não espécie**; **“competição” e “coleção” são espécie**, e **não categoria**; e **“elétrico” não aparece** em nenhuma lista. Dentro da **espécie**, decore dois pontos de pegadinha: **motoneta, motocicleta, triciclo e quadriciclo aparecem em duas listas** (**passageiros e carga**), enquanto a **bicicleta, o ônibus e a charrete** são **só de passageiros** e a **carroça e o carro-de-mão** são **só de carga**. Os **mistos** são **camioneta, utilitário e outros**. E o **motor-casa** está na espécie **especial**.",
+      "resumo": [
+        "Tração: automotor; propulsão humana; tração animal; reboque ou semirreboque.",
+        "Espécie: passageiros; carga; misto; competição; tração; especial; coleção.",
+        "Categoria: oficial; representação diplomática (e organismos internacionais); particular; aluguel; aprendizagem.",
+        "Motoneta, motocicleta, triciclo e quadriciclo: passageiros e carga.",
+        "Bicicleta, ônibus, microônibus, bonde e charrete: só passageiros. Carroça e carro-de-mão: só carga.",
+        "Mistos: camioneta, utilitário e outros. Tração: caminhão-trator e tratores (rodas, esteiras e misto).",
+        "Motor-casa: espécie especial."
+      ],
+      "macete": "TRAÇÃO = 4. ESPÉCIE = PCM-CTEC (Passageiros, Carga, Misto, Competição, Tração, Especial, Coleção). CATEGORIA = quem usa o veículo (oficial, diplomática, particular, ALUGUEL, APRENDIZAGEM).",
+      "pegadinhas": [
+        "Colocar “aluguel” ou “aprendizagem” entre as espécies (são categorias).",
+        "Colocar “competição” ou “coleção” entre as categorias (são espécies).",
+        "Incluir “elétrico” na classificação quanto à tração.",
+        "Dizer que o triciclo ou a motoneta são só veículos de passageiros (também são de carga).",
+        "Trocar charrete (passageiros) e carroça (carga).",
+        "Dizer que o motor-casa é espécie de passageiros ou de carga (é especial)."
+      ],
+      "questoes": [
+        {
+          "id": "a8-p01",
+          "tipo": "me",
+          "fonte": {
+            "origem": "prova",
+            "texto": "TRF 1ª Região 2007 · FCC",
+            "conferido": true
+          },
+          "enunciado": "Quanto à espécie, os veículos classificam-se em: de passageiros, de carga, misto, de competição, especial, de coleção, e",
+          "opcoes": [
+            "de aluguel.",
+            "elétrico.",
+            "de tração.",
+            "de aprendizagem."
+          ],
+          "gabarito": "C",
+          "comentario": "A espécie “de tração” completa o rol do art. 96, II, “e”. “Aluguel” e “aprendizagem” são categorias; “elétrico” não consta da classificação.",
+          "dispositivo": "CTB, art. 96, II"
+        },
+        {
+          "id": "a8-p02",
+          "tipo": "me",
+          "fonte": {
+            "origem": "prova",
+            "texto": "TRE/SE 2007 · FCC",
+            "conferido": true
+          },
+          "enunciado": "Quanto à categoria, os veículos classificam-se em: oficial; de representação diplomática, de repartições consulares de carreira ou organismos internacionais acreditados junto ao governo brasileiro; de aluguel; particular; e",
+          "opcoes": [
+            "de tração animal.",
+            "especial.",
+            "de competição.",
+            "de aprendizagem.",
+            "de coleção."
+          ],
+          "gabarito": "D",
+          "comentario": "A quinta categoria é a de aprendizagem (art. 96, III, “e”). Os demais itens são tração (inciso I) ou espécie (inciso II).",
+          "dispositivo": "CTB, art. 96, III"
+        },
+        {
+          "id": "a8-p03",
+          "tipo": "me",
+          "fonte": {
+            "origem": "prova",
+            "texto": "Detran-MA 2018 · FCC",
+            "conferido": true
+          },
+          "enunciado": "Considere os seguintes veículos:\nI. Motoneta.\nII. Triciclo.\nIII. Charrete.\nIV. Carroça.\nV. Carro de mão.\nQuanto à espécie, são exemplos de veículos de carga os que constam APENAS em",
+          "opcoes": [
+            "I, II e III.",
+            "I, II e IV.",
+            "I, III e V.",
+            "III, IV e V.",
+            "I, II, IV e V."
+          ],
+          "gabarito": "E",
+          "comentario": "Motoneta, triciclo, carroça e carro-de-mão estão na lista de veículos de carga (art. 96, II, “b”). A charrete é veículo de passageiros.",
+          "dispositivo": "CTB, art. 96, II, “a” e “b”"
+        },
+        {
+          "id": "a8-p04",
+          "tipo": "me",
+          "fonte": {
+            "origem": "prova",
+            "texto": "Prefeitura de Olinda/PE 2011 · IAUPE",
+            "conferido": true
+          },
+          "enunciado": "A motoneta, pela legislação de trânsito, é considerada, quanto à espécie, veículo de",
+          "opcoes": [
+            "carga e misto.",
+            "misto.",
+            "tração e de passageiro.",
+            "passageiro e carga.",
+            "coleção."
+          ],
+          "gabarito": "D",
+          "comentario": "A motoneta consta tanto da lista de passageiros quanto da de carga (art. 96, II, “a”, 3 e “b”, 1).",
+          "dispositivo": "CTB, art. 96, II"
+        },
+        {
+          "id": "a8-q01",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Quanto à tração, os veículos classificam-se em automotor, de propulsão humana, de tração animal e reboque ou semirreboque.",
+          "gabarito": "C",
+          "comentario": "Rol do art. 96, I (a alínea “b”, que tratava de veículo elétrico, foi revogada).",
+          "dispositivo": "CTB, art. 96, I"
+        },
+        {
+          "id": "a8-q02",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Veículo de aluguel e veículo de aprendizagem são classificados, quanto à espécie, respectivamente como de passageiros e misto.",
+          "gabarito": "E",
+          "comentario": "Aluguel e aprendizagem são categorias (art. 96, III), e não espécies.",
+          "dispositivo": "CTB, art. 96, III"
+        },
+        {
+          "id": "a8-q03",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O triciclo e o quadriciclo constam do rol dos veículos de passageiros e também do rol dos veículos de carga.",
+          "gabarito": "C",
+          "comentario": "Certo. Triciclo e quadriciclo aparecem tanto no rol dos veículos de passageiros (art. 96, II, a, itens 5 e 6) quanto no rol dos veículos de carga (art. 96, II, b, itens 3 e 4). O mesmo acontece com a motoneta, a motocicleta e o reboque ou semirreboque. Ou seja, o mesmo tipo de veículo pode estar nas duas espécies.",
+          "dispositivo": "CTB, art. 96, II, “a” e “b”"
+        },
+        {
+          "id": "a8-q04",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "A camioneta e o utilitário são exemplos de veículos da espécie mista.",
+          "gabarito": "C",
+          "comentario": "Certo. A espécie mista reúne camioneta, utilitário e outros (art. 96, II, c). Isso combina com o Anexo I: veículo misto é o destinado ao transporte simultâneo de carga e passageiro, e utilitário é um veículo misto de uso versátil, inclusive fora de estrada.",
+          "dispositivo": "CTB, art. 96, II, “c”",
+          "soSimulado": true
+        },
+        {
+          "id": "a8-q05",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O motor-casa é classificado, quanto à espécie, como veículo de passageiros.",
+          "gabarito": "E",
+          "comentario": "O motor-casa integra a espécie especial (art. 96, II, “f”, 12).",
+          "dispositivo": "CTB, art. 96, II, “f”",
+          "soSimulado": true
+        },
+        {
+          "id": "a8-q06",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Os veículos de competição e os veículos de coleção são classificados quanto à categoria.",
+          "gabarito": "E",
+          "comentario": "Errado. Veículos de competição e de coleção são classificados quanto à espécie (art. 96, II, d e g), e não quanto à categoria. A classificação quanto à categoria tem cinco itens: oficial, de representação diplomática, particular, de aluguel e de aprendizagem (inciso III). Guarde as três classificações do art. 96: tração (I), espécie (II) e categoria (III).",
+          "dispositivo": "CTB, art. 96, II",
+          "soSimulado": true
+        },
+        {
+          "id": "a8-q65",
+          "tipo": "me",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O art. 96 do Código de Trânsito Brasileiro dispõe sobre a classificação de veículos. Relacione a segunda coluna à primeira: 1. Classificação quanto à tração. 2. Classificação quanto à espécie. 3. Classificação quanto à categoria. ( ) Oficial, particular, de aluguel, de aprendizagem. ( ) Automotor, elétrico, reboque, de tração animal. ( ) De passageiros, de carga, de competição, de tração. Assinale a alternativa que apresenta a sequência correta da coluna da direita, de cima para baixo.",
+          "opcoes": [
+            "1, 2 e 3.",
+            "3, 1 e 2.",
+            "3, 2 e 1.",
+            "1, 3 e 2.",
+            "2, 3 e 1."
+          ],
+          "gabarito": "B",
+          "comentario": "Passo a passo: o art. 96 classifica os veículos de três jeitos. Quanto à TRAÇÃO: automotor, elétrico, de propulsão humana, de tração animal, reboque ou semirreboque. Quanto à ESPÉCIE: de passageiros, de carga, misto, de competição, de tração, especial e de coleção. Quanto à CATEGORIA: oficial, de representação diplomática, particular, de aluguel e de aprendizagem. A primeira linha (oficial, particular, aluguel, aprendizagem) é categoria (3); a segunda (automotor, elétrico, reboque, tração animal) é tração (1); a terceira (passageiros, carga, competição, tração) é espécie (2). Sequência 3, 1 e 2: alternativa B. Macete: TRAÇÃO = como o veículo anda; ESPÉCIE = para que serve; CATEGORIA = quem é o dono ou o uso.",
+          "dispositivo": "CTB, art. 96",
+          "soSimulado": true
+        },
+        {
+          "id": "a8-p12",
+          "tipo": "me",
+          "fonte": {
+            "origem": "prova",
+            "texto": "PRF 2009 · Funrio",
+            "conferido": true
+          },
+          "enunciado": "As características dos veículos, suas especificações básicas, configuração e condições essenciais para registro, licenciamento e circulação serão estabelecidas pelo CONTRAN, em função de suas aplicações. Os veículos classificam-se em:",
+          "opcoes": [
+            "quanto à categoria como: caminhão-trator; trator de rodas; trator de esteiras; trator misto; especial; de coleção.",
+            "quanto à espécie como de passageiros: motoneta; motocicleta; triciclo; quadriciclo; caminhonete; caminhão; reboque ou semirreboque; carroça; carro de mão.",
+            "quanto à espécie como de carga: bicicleta; ciclomotor; motoneta; motocicleta; triciclo; quadriciclo; automóvel; micro-ônibus; ônibus; bonde; reboque ou semirreboque; charrete.",
+            "quanto à espécie como misto: oficial; de representação diplomática, de repartições consulares de carreira ou organismos internacionais acreditados junto ao Governo brasileiro; particular; de aluguel; de aprendizagem.",
+            "quanto à tração como: automotor; elétrico; de propulsão humana; de tração animal; reboque ou semirreboque."
+          ],
+          "gabarito": "E",
+          "comentario": "Passo a passo: a E é a única que classifica certo. Quanto à tração, o art. 96, I, lista: automotor, elétrico, de propulsão humana, de tração animal e reboque ou semirreboque. A A chama de categoria o que é espécie (caminhão-trator, tratores, especial, coleção). A B põe na lista de passageiros veículos de carga (caminhonete, caminhão, carroça, carro de mão). A C põe na lista de carga veículos de passageiros (bicicleta, automóvel, ônibus, bonde, charrete). A D chama de espécie \"misto\" o que é categoria (oficial, particular, aluguel, aprendizagem).",
+          "dispositivo": "CTB, art. 96, I"
+        },
+        {
+          "id": "a8-p13",
+          "tipo": "me",
+          "fonte": {
+            "origem": "prova",
+            "texto": "TRF 5 2008 · FCC",
+            "conferido": true
+          },
+          "enunciado": "A classificação de veículos se dá quanto à tração, categoria e",
+          "opcoes": [
+            "competição.",
+            "carga.",
+            "propulsão.",
+            "espécie.",
+            "finalidade."
+          ],
+          "gabarito": "D",
+          "comentario": "Passo a passo: o art. 96 classifica os veículos quanto à TRAÇÃO, quanto à ESPÉCIE e quanto à CATEGORIA. Faltava, portanto, a espécie (alternativa D). Competição e carga são tipos DENTRO da espécie; propulsão (de propulsão humana) é tipo DENTRO da tração; finalidade não é critério do CTB.",
+          "dispositivo": "CTB, art. 96"
+        },
+        {
+          "id": "a8-p14",
+          "tipo": "me",
+          "fonte": {
+            "origem": "prova",
+            "texto": "TRF 4 2007 · FCC",
+            "conferido": true
+          },
+          "enunciado": "Quanto à tração, os veículos classificam-se em: automotor, elétrico, de propulsão humana, de tração animal e",
+          "opcoes": [
+            "utilitário.",
+            "ciclomotor.",
+            "reboque ou semirreboque.",
+            "triciclo.",
+            "caminhão-trator."
+          ],
+          "gabarito": "C",
+          "comentario": "Passo a passo: quanto à tração, o art. 96, I, lista: automotor, elétrico, de propulsão humana, de tração animal e reboque ou semirreboque (alternativa C). Utilitário não é classe do CTB; ciclomotor e triciclo são exemplos de veículos de PASSAGEIROS (espécie); caminhão-trator é veículo da espécie \"de tração\", e não classe de tração.",
+          "dispositivo": "CTB, art. 96, I"
+        },
+        {
+          "id": "a8-p15",
+          "tipo": "me",
+          "fonte": {
+            "origem": "prova",
+            "texto": "DETRAN/MA 2018 · FCC",
+            "conferido": true
+          },
+          "enunciado": "Considere: I. Automotor. II. Elétrico. III. De propulsão humana. IV. Particular. V. De aprendizagem. VI. De competição. São classificados quanto à categoria os veículos que constam APENAS em",
+          "opcoes": [
+            "I e II.",
+            "I, II e III.",
+            "IV e V.",
+            "IV e VI.",
+            "III, V e VI."
+          ],
+          "gabarito": "C",
+          "comentario": "Passo a passo: as classes de CATEGORIA do art. 96, III, são: oficial, de representação diplomática, particular, de aluguel e de aprendizagem. Dos itens, só \"particular\" (IV) e \"de aprendizagem\" (V) são categorias: alternativa C. Automotor, elétrico e de propulsão humana são classes de TRAÇÃO; \"de competição\" é ESPÉCIE.",
+          "dispositivo": "CTB, art. 96, III"
+        },
+        {
+          "id": "a8-p16",
+          "tipo": "me",
+          "fonte": {
+            "origem": "prova",
+            "texto": "AMC/CE 2008 · Imparh",
+            "conferido": true
+          },
+          "enunciado": "O agente de trânsito, ao preencher o auto de infração, deve inscrever dados sobre o veículo, considerando-se a sua classificação. Em uma das opções a seguir, temos uma indicação correta dessa classificação com uma exemplificação correspondente. Escolha essa opção.",
+          "opcoes": [
+            "Quanto à tração: automotor e de passageiros.",
+            "Quanto à espécie: de passageiros e de competição.",
+            "Quanto à espécie: de passageiros e de representação diplomática.",
+            "Quanto à categoria: reboque e elétrico."
+          ],
+          "gabarito": "B",
+          "comentario": "Passo a passo: a B está certa porque \"de passageiros\" e \"de competição\" são classes de ESPÉCIE (art. 96, II). A A mistura tração (automotor) com espécie (passageiros). A C mistura espécie (passageiros) com categoria (representação diplomática). A D mistura espécie/tração (reboque) com tração (elétrico), e as duas não são categoria. Dica: ao ler cada classe, pergunte \"isso é tração, espécie ou categoria?\" e veja se as duas pertencem ao mesmo critério.",
+          "dispositivo": "CTB, art. 96"
+        },
+        {
+          "id": "a8-p17",
+          "tipo": "me",
+          "fonte": {
+            "origem": "prova",
+            "texto": "Pref. de Abreu e Lima 2008 · Conupe",
+            "conferido": true
+          },
+          "enunciado": "O quadriciclo é considerado veículo de",
+          "opcoes": [
+            "passageiros.",
+            "carga.",
+            "passageiro e carga.",
+            "competição.",
+            "coleção."
+          ],
+          "gabarito": "C",
+          "comentario": "Passo a passo: o quadriciclo aparece, na classificação quanto à espécie, tanto na lista dos veículos de passageiros quanto na dos de carga (art. 96, II, a e b). Por isso: passageiros e carga, alternativa C. Mesmo caso de motoneta, motocicleta, triciclo e reboque/semirreboque. Só estão APENAS em passageiros bicicleta, ciclomotor, automóvel, micro-ônibus, ônibus, bonde e charrete; só em carga: caminhonete, caminhão, carroça e carro de mão.",
+          "dispositivo": "CTB, art. 96, II"
+        },
+        {
+          "id": "a8-p18",
+          "tipo": "me",
+          "fonte": {
+            "origem": "prova",
+            "texto": "Pref. de Betim 2008 · Fumarc",
+            "conferido": true
+          },
+          "enunciado": "Os veículos classificam-se, quanto à tração, nas categorias abaixo, EXCETO:",
+          "opcoes": [
+            "Elétrico.",
+            "Automotor.",
+            "Ciclomotor.",
+            "Reboque ou semirreboque."
+          ],
+          "gabarito": "C",
+          "comentario": "Passo a passo: quanto à tração, os veículos são automotor, elétrico, de propulsão humana, de tração animal e reboque ou semirreboque (art. 96, I). Ciclomotor NÃO é classe de tração: é veículo automotor, de duas ou três rodas, e entra na ESPÉCIE de passageiros. Resposta C.",
+          "dispositivo": "CTB, art. 96, I"
+        },
+        {
+          "id": "a8-p20",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "prova",
+            "texto": "PRF 2004 · Cespe",
+            "conferido": true
+          },
+          "enunciado": "O CTB classifica os veículos, quanto à tração, em: automotores, elétricos, de propulsão humana, de tração animal, reboques e semirreboques.",
+          "gabarito": "C",
+          "comentario": "Passo a passo: o art. 96, I, classifica os veículos, quanto à tração, em automotor, elétrico, de propulsão humana, de tração animal e reboque ou semirreboque. O item repete exatamente essas classes. CERTO.",
+          "dispositivo": "CTB, art. 96, I"
+        }
+      ]
+    },
+    {
+      "id": "a8-b2",
+      "titulo": "Características, modificações, blindagem e veículo de competição (arts. 97, 98, 106 e 110)",
+      "incidencia": "media",
+      "lei": {
+        "artigo": "CTB, arts. 97, 98, 106 e 110",
+        "texto": "Art. 97. As características dos veículos, suas especificações básicas, configuração e condições essenciais para registro, licenciamento e circulação serão estabelecidas pelo CONTRAN, em função de suas aplicações.\n\nArt. 98. Nenhum proprietário ou responsável poderá, sem prévia autorização da autoridade competente, fazer ou ordenar que sejam feitas no veículo modificações de suas características de fábrica.\n\n§ 1º Os veículos e motores novos ou usados que sofrerem alterações ou conversões são obrigados a atender aos mesmos limites e exigências de emissão de poluentes e ruído previstos pelos órgãos ambientais competentes e pelo CONTRAN, cabendo à entidade executora das modificações e ao proprietário do veículo a responsabilidade pelo cumprimento das exigências.\n\n§ 2º Veículos classificados na espécie misto, tipo utilitário, carroçaria jipe poderão ter alterado o diâmetro externo do conjunto formado por roda e pneu, observadas restrições impostas pelo fabricante e exigências fixadas pelo Contran.\n\nArt. 106. No caso de fabricação artesanal ou de modificação de veículo ou, ainda, quando ocorrer substituição de equipamento de segurança especificado pelo fabricante, será exigido, para licenciamento e registro, certificado de segurança expedido por instituição técnica credenciada por órgão ou entidade de metrologia legal, conforme norma elaborada pelo CONTRAN.\n\nParágrafo único. Quando se tratar de blindagem de veículo, não será exigido qualquer outro documento ou autorização para o registro ou o licenciamento.\n\nArt. 110. O veículo que tiver alterada qualquer de suas características para competição ou finalidade análoga só poderá circular nas vias públicas com licença especial da autoridade de trânsito, em itinerário e horário fixados."
+      },
+      "explicacao": "Aqui a ideia é: **o veículo anda do jeito que saiu de fábrica**, e **qualquer mudança exige autorização**. Quem **define as características** (especificações básicas, configuração, condições para **registro, licenciamento e circulação**) é o **CONTRAN** (art. 97). Quem **modifica** as características de fábrica **precisa de prévia autorização da autoridade competente** (art. 98), e o veículo modificado ou convertido **continua obrigado a cumprir os limites de poluentes e ruído**, **sob responsabilidade de quem executou a modificação e do proprietário**. Há uma **exceção** do § 2º: o **utilitário com carroçaria jipe** pode alterar o **diâmetro do conjunto roda e pneu**, respeitando o fabricante e as regras do CONTRAN. Para **fabricação artesanal, modificação ou troca de equipamento de segurança**, o art. 106 exige, para **licenciamento e registro**, o **certificado de segurança** emitido por **instituição técnica credenciada por órgão de metrologia legal**. E **blindagem** tem tratamento especial no parágrafo único: **não se exige outro documento ou autorização** para registrar ou licenciar. Por fim, o veículo **adaptado para competição** (art. 110) só circula na via pública **com licença especial**, **em itinerário e horário fixados**.",
+      "resumo": [
+        "Características, especificações e condições para registro, licenciamento e circulação: definidas pelo CONTRAN.",
+        "Modificar característica de fábrica: prévia autorização da autoridade competente.",
+        "Veículo alterado ou convertido: atende aos mesmos limites de poluentes e ruído; responsabilidade do executor da modificação e do proprietário.",
+        "Utilitário carroçaria jipe: pode alterar o diâmetro roda mais pneu, nos limites do fabricante e do CONTRAN.",
+        "Fabricação artesanal, modificação ou troca de equipamento de segurança: certificado de segurança de instituição técnica credenciada.",
+        "Blindagem: nenhum outro documento ou autorização para registro ou licenciamento.",
+        "Veículo de competição: licença especial da autoridade de trânsito, em itinerário e horário fixados."
+      ],
+      "macete": "Mexeu no carro? PEÇA licença (art. 98) e, se for artesanal ou modificado, leve CERTIFICADO de segurança (art. 106). Blindagem: sem papelada extra.",
+      "pegadinhas": [
+        "Dizer que o proprietário pode modificar o veículo sem autorização, bastando comunicar depois.",
+        "Dizer que o veículo modificado fica isento de limites de poluentes e ruído.",
+        "Atribuir a responsabilidade só ao proprietário (é também de quem executou a modificação).",
+        "Dizer que a blindagem exige autorização específica de outro órgão para o registro.",
+        "Dizer que o veículo de competição pode circular livremente na via pública.",
+        "Atribuir ao fabricante, e não ao CONTRAN, a definição das condições para registro e circulação."
+      ],
+      "questoes": [
+        {
+          "id": "a8-q07",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "As características dos veículos, suas especificações básicas, configuração e condições essenciais para registro, licenciamento e circulação serão estabelecidas pelo CONTRAN, em função de suas aplicações.",
+          "gabarito": "C",
+          "comentario": "Certo. As características dos veículos, suas especificações básicas, configuração e condições essenciais para registro, licenciamento e circulação são estabelecidas pelo CONTRAN, em função de suas aplicações (art. 97). Quem define as características técnicas é o CONTRAN, e o Código fixa só o quadro geral.",
+          "dispositivo": "CTB, art. 97"
+        },
+        {
+          "id": "a8-q08",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Nenhum proprietário ou responsável poderá, sem prévia autorização da autoridade competente, fazer ou ordenar que sejam feitas no veículo modificações de suas características de fábrica.",
+          "gabarito": "C",
+          "comentario": "Certo. Ninguém pode, sem prévia autorização da autoridade competente, fazer ou ordenar modificações nas características de fábrica do veículo (art. 98, caput). A palavra-chave é “prévia”: a autorização vem antes da modificação. Conduzir o veículo com a cor ou característica alterada é infração grave (art. 230, VII).",
+          "dispositivo": "CTB, art. 98"
+        },
+        {
+          "id": "a8-q09",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Os veículos que sofrerem alterações ou conversões ficam dispensados de atender aos limites de emissão de poluentes e ruído aplicáveis aos veículos de fábrica.",
+          "gabarito": "E",
+          "comentario": "O art. 98, § 1º, obriga-os a atender aos mesmos limites, com responsabilidade da entidade executora e do proprietário.",
+          "dispositivo": "CTB, art. 98, § 1º"
+        },
+        {
+          "id": "a8-q10",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "No caso de fabricação artesanal ou de modificação de veículo, será exigido, para licenciamento e registro, certificado de segurança expedido por instituição técnica credenciada por órgão ou entidade de metrologia legal.",
+          "gabarito": "C",
+          "comentario": "Certo. Na fabricação artesanal ou na modificação do veículo, e também quando se substitui equipamento de segurança especificado pelo fabricante, exige-se para licenciamento e registro o certificado de segurança expedido por instituição técnica credenciada por órgão ou entidade de metrologia legal, conforme norma do CONTRAN (art. 106). Quando se tratar de blindagem, não será exigido qualquer outro documento ou autorização para o registro ou o licenciamento (parágrafo único).",
+          "dispositivo": "CTB, art. 106"
+        },
+        {
+          "id": "a8-q11",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Para o registro ou o licenciamento de veículo blindado, exige-se, além do certificado de segurança, autorização específica de outro órgão público.",
+          "gabarito": "E",
+          "comentario": "O parágrafo único do art. 106 diz que, na blindagem, não será exigido qualquer outro documento ou autorização.",
+          "dispositivo": "CTB, art. 106, parágrafo único"
+        },
+        {
+          "id": "a8-q12",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O veículo que tiver alterada qualquer de suas características para competição ou finalidade análoga só poderá circular nas vias públicas com licença especial da autoridade de trânsito, em itinerário e horário fixados.",
+          "gabarito": "C",
+          "comentario": "Certo. O veículo que teve alterada qualquer característica para competição ou finalidade análoga só pode circular nas vias públicas com licença especial da autoridade de trânsito, em itinerário e horário fixados (art. 110). São três condições juntas: licença especial, itinerário fixado e horário fixado.",
+          "dispositivo": "CTB, art. 110"
+        },
+        {
+          "id": "a8-q13",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O utilitário com carroçaria jipe poderá ter alterado o diâmetro externo do conjunto formado por roda e pneu, observadas restrições impostas pelo fabricante e exigências fixadas pelo CONTRAN.",
+          "gabarito": "C",
+          "comentario": "Certo. O veículo misto, tipo utilitário, carroçaria jipe, pode ter alterado o diâmetro externo do conjunto roda e pneu, observadas as restrições do fabricante e as exigências do CONTRAN (art. 98, § 2º). É uma exceção específica à regra do caput, que exige autorização prévia para modificar características de fábrica. Vale só para a espécie misto, tipo utilitário, carroçaria jipe.",
+          "dispositivo": "CTB, art. 98, § 2º"
+        },
+        {
+          "id": "a8-q54",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Os veículos classificados na espécie misto, tipo utilitário, carroçaria jipe poderão ter alterado o diâmetro externo do conjunto formado por roda e pneu, observadas as restrições impostas pelo fabricante e as exigências fixadas pelo Contran.",
+          "gabarito": "C",
+          "comentario": "Passo a passo: o art. 98, § 2º, permite que os veículos da espécie misto, tipo utilitário, carroçaria jipe tenham alterado o diâmetro externo do conjunto roda e pneu, observadas as restrições do fabricante e as exigências do Contran. O item reproduz a regra. CERTO. É uma exceção à regra do caput, que exige prévia autorização para modificar as características de fábrica.",
+          "dispositivo": "CTB, art. 98, § 2º"
+        },
+        {
+          "id": "a8-q60",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Quando se tratar de blindagem de veículo, não será exigido qualquer outro documento ou autorização para o registro ou o licenciamento.",
+          "gabarito": "C",
+          "comentario": "Passo a passo: o parágrafo único do art. 106 diz que, tratando-se de blindagem de veículo, não será exigido qualquer outro documento ou autorização para o registro ou o licenciamento. Item CERTO. O caput continua exigindo certificado de segurança para fabricação artesanal, modificação ou troca de equipamento de segurança. Pegadinha da banca: exigir autorização especial para blindar.",
+          "dispositivo": "CTB, art. 106, parágrafo único"
+        }
+      ]
+    },
+    {
+      "id": "a8-b3",
+      "titulo": "Peso, dimensões, tolerância, AET e proteção da carga (arts. 99 a 102)",
+      "incidencia": "alta",
+      "lei": {
+        "artigo": "CTB, arts. 99 a 102",
+        "texto": "Art. 99. Somente poderá transitar pelas vias terrestres o veículo cujo peso e dimensões atenderem aos limites estabelecidos pelo CONTRAN.\n\n§ 1º O excesso de peso será aferido por equipamento de pesagem ou pela verificação de documento fiscal, na forma estabelecida pelo CONTRAN.\n\n§ 2º Será tolerado um percentual sobre os limites de peso bruto total e peso bruto transmitido por eixo de veículos à superfície das vias, quando aferido por equipamento, na forma estabelecida pelo CONTRAN.\n\n§ 3º Os equipamentos fixos ou móveis utilizados na pesagem de veículos serão aferidos de acordo com a metodologia e na periodicidade estabelecidas pelo CONTRAN, ouvido o órgão ou entidade de metrologia legal.\n\n§ 4º Somente poderá haver autuação, por ocasião da pesagem do veículo, quando o veículo ou a combinação de veículos ultrapassar os limites de peso fixados, acrescidos da respectiva tolerância.\n\n§ 5º O fabricante fará constar em lugar visível da estrutura do veículo e no Renavam o limite técnico de peso por eixo, na forma definida pelo Contran.\n\nArt. 100. Nenhum veículo ou combinação de veículos poderá transitar com lotação de passageiros, com peso bruto total, ou com peso bruto total combinado com peso por eixo, superior ao fixado pelo fabricante, nem ultrapassar a capacidade máxima de tração da unidade tratora.\n\n§ 1º Os veículos de transporte coletivo de passageiros poderão ser dotados de pneus extralargos.\n\n§ 2º O Contran regulamentará o uso de pneus extralargos para os demais veículos.\n\n§ 3º É permitida a fabricação de veículos de transporte de passageiros de até 15 m (quinze metros) de comprimento na configuração de chassi 8x2.\n\nArt. 101. Ao veículo ou à combinação de veículos utilizados no transporte de carga que não se enquadre nos limites de peso e dimensões estabelecidos pelo Contran, poderá ser concedida, pela autoridade com circunscrição sobre a via, autorização especial de trânsito, com prazo certo, válida para cada viagem ou por período, atendidas as medidas de segurança consideradas necessárias, conforme regulamentação do Contran.\n\n§ 1º A autorização será concedida mediante requerimento que especificará as características do veículo ou combinação de veículos e de carga, o percurso, a data e o horário do deslocamento inicial.\n\n§ 2º A autorização não exime o beneficiário da responsabilidade por eventuais danos que o veículo ou a combinação de veículos causar à via ou a terceiros.\n\n§ 3º Aos guindastes autopropelidos ou sobre caminhões poderá ser concedida, pela autoridade com circunscrição sobre a via, autorização especial de trânsito, com prazo de seis meses, atendidas as medidas de segurança consideradas necessárias.\n\n§ 4º O Contran estabelecerá os requisitos mínimos e específicos a serem observados pela autoridade com circunscrição sobre a via para a concessão da autorização de que trata o caput deste artigo quando o veículo ou a combinação de veículos trafegar exclusivamente em via rural não pavimentada, os quais deverão contemplar o caráter diferenciado e regional dessas vias.\n\nArt. 102. O veículo de carga deverá estar devidamente equipado quando transitar, de modo a evitar o derramamento da carga sobre a via.\n\nParágrafo único. O CONTRAN fixará os requisitos mínimos e a forma de proteção das cargas de que trata este artigo, de acordo com a sua natureza."
+      },
+      "explicacao": "Esse bloco é **o dia a dia da PRF na balança**. A regra geral (art. 99): **só trafega o veículo cujo peso e dimensões estejam nos limites do CONTRAN**. O **excesso de peso** é verificado **por equipamento de pesagem ou pela verificação de documento fiscal**. Detalhe que cai muito: há **tolerância percentual** (sobre o **PBT** e sobre o **peso por eixo**) **quando a aferição é por equipamento**, e **só se pode autuar** se o veículo **passar do limite somado à tolerância** (§ 4º). Os **valores da tolerância** estão em **resolução do CONTRAN** (e não no CTB), e você vai ver isso na **Aula 19**. O art. 100 prende o veículo ao **limite do fabricante**: **lotação, PBT, PBTC e peso por eixo** não podem passar do que o fabricante fixou, **nem a capacidade máxima de tração** da unidade tratora. Para quem **não cabe nos limites**, o art. 101 prevê a **AET (Autorização Especial de Trânsito)**: concedida **pela autoridade com circunscrição sobre a via**, **com prazo certo**, **válida por viagem ou por período**, mediante **requerimento** (características do veículo e da carga, percurso, data e horário de saída). **A AET não exime** de responsabilidade por **danos à via ou a terceiros**. **Guindastes** têm AET de **seis meses**. E o art. 102 manda o **veículo de carga** estar equipado para **não derramar a carga** (requisitos fixados pelo CONTRAN).",
+      "resumo": [
+        "Só trafega veículo cujo peso e dimensões atendam aos limites do CONTRAN.",
+        "Excesso de peso: aferido por equipamento de pesagem ou por documento fiscal.",
+        "Tolerância percentual sobre PBT e peso por eixo (quando aferido por equipamento); autuação só acima do limite mais a tolerância.",
+        "Fabricante informa o limite técnico de peso por eixo em lugar visível e no Renavam.",
+        "Proibido exceder lotação, PBT, PBTC e peso por eixo do fabricante, e a capacidade máxima de tração.",
+        "AET: autoridade com circunscrição sobre a via; prazo certo; por viagem ou por período; mediante requerimento.",
+        "AET não exime de responsabilidade por danos à via ou a terceiros. Guindastes: AET de 6 meses.",
+        "Veículo de carga deve estar equipado para evitar o derramamento da carga."
+      ],
+      "macete": "Pesou? Limite + TOLERÂNCIA: só aí autua. Passou do limite legal? AET, com PRAZO CERTO e responsabilidade de quem usa. Guindaste: 6 MESES.",
+      "pegadinhas": [
+        "Dizer que o excesso de peso só se constata por balança (também é por documento fiscal).",
+        "Dizer que se autua ao passar do limite, ignorando a tolerância.",
+        "Dizer que a AET exime o beneficiário de danos causados à via ou a terceiros.",
+        "Dizer que a AET é concedida pelo CONTRAN ou pela União (é da autoridade com circunscrição sobre a via).",
+        "Trocar o prazo da AET dos guindastes (6 meses).",
+        "Dizer que o limite de peso é só o do CONTRAN, esquecendo o limite técnico fixado pelo fabricante."
+      ],
+      "questoes": [
+        {
+          "id": "a8-q14",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Somente poderá transitar pelas vias terrestres o veículo cujo peso e dimensões atenderem aos limites estabelecidos pelo CONTRAN.",
+          "gabarito": "C",
+          "comentario": "Certo. Só pode transitar pelas vias terrestres o veículo cujo peso e dimensões atendam aos limites estabelecidos pelo CONTRAN (art. 99, caput). Quando o veículo de carga não se enquadra nesses limites, é possível a autorização especial de trânsito (art. 101).",
+          "dispositivo": "CTB, art. 99"
+        },
+        {
+          "id": "a8-q15",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O excesso de peso será aferido por equipamento de pesagem ou pela verificação de documento fiscal, na forma estabelecida pelo CONTRAN.",
+          "gabarito": "C",
+          "comentario": "Certo. O excesso de peso é aferido por equipamento de pesagem ou pela verificação de documento fiscal, na forma estabelecida pelo CONTRAN (art. 99, § 1º). São dois meios: a pesagem e o documento fiscal.",
+          "dispositivo": "CTB, art. 99, § 1º"
+        },
+        {
+          "id": "a8-q16",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Será tolerado um percentual sobre os limites de peso bruto total e de peso bruto transmitido por eixo, quando a aferição for feita por equipamento, na forma estabelecida pelo CONTRAN.",
+          "gabarito": "C",
+          "comentario": "Certo. Há tolerância percentual sobre os limites de peso bruto total e de peso bruto transmitido por eixo, quando a aferição é feita por equipamento (art. 99, § 2º). A autuação só pode ocorrer se o veículo ou a combinação ultrapassar os limites de peso acrescidos da tolerância (§ 4º).",
+          "dispositivo": "CTB, art. 99, § 2º"
+        },
+        {
+          "id": "a8-q17",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Na pesagem do veículo, a autuação é cabível sempre que o peso ultrapassar o limite legal, independentemente de tolerância.",
+          "gabarito": "E",
+          "comentario": "O § 4º do art. 99 só permite a autuação quando os limites de peso fixados, acrescidos da respectiva tolerância, forem ultrapassados.",
+          "dispositivo": "CTB, art. 99, § 4º"
+        },
+        {
+          "id": "a8-q18",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O fabricante fará constar em lugar visível da estrutura do veículo e no Renavam o limite técnico de peso por eixo, na forma definida pelo CONTRAN.",
+          "gabarito": "C",
+          "comentario": "Certo. O fabricante deve fazer constar, em lugar visível da estrutura do veículo e no Renavam, o limite técnico de peso por eixo, na forma definida pelo CONTRAN (art. 99, § 5º). O dado vai em dois lugares: na estrutura do veículo e no Renavam.",
+          "dispositivo": "CTB, art. 99, § 5º"
+        },
+        {
+          "id": "a8-q19",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Nenhum veículo ou combinação de veículos poderá transitar com peso bruto total superior ao fixado pelo fabricante, nem ultrapassar a capacidade máxima de tração da unidade tratora.",
+          "gabarito": "C",
+          "comentario": "Certo. Nenhum veículo ou combinação pode transitar com lotação de passageiros, peso bruto total, ou peso bruto total combinado com peso por eixo superior ao fixado pelo fabricante, nem ultrapassar a capacidade máxima de tração da unidade tratora (art. 100, caput). Aqui o limite é o do fabricante; os limites de peso e dimensões do art. 99 são os do CONTRAN.",
+          "dispositivo": "CTB, art. 100"
+        },
+        {
+          "id": "a8-q20",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "A autorização especial de trânsito poderá ser concedida pela autoridade com circunscrição sobre a via, com prazo certo, válida para cada viagem ou por período.",
+          "gabarito": "C",
+          "comentario": "Certo. A autoridade com circunscrição sobre a via pode conceder autorização especial de trânsito ao veículo ou à combinação de carga fora dos limites de peso e dimensões do CONTRAN, com prazo certo, válida para cada viagem ou por período (art. 101, caput). O pedido especifica as características do veículo e da carga, o percurso, a data e o horário do deslocamento inicial (§ 1º), e a autorização não exime o beneficiário da responsabilidade por danos à via ou a terceiros (§ 2º).",
+          "dispositivo": "CTB, art. 101"
+        },
+        {
+          "id": "a8-q21",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "A autorização especial de trânsito exime o beneficiário da responsabilidade por eventuais danos que o veículo ou a combinação de veículos causar à via ou a terceiros.",
+          "gabarito": "E",
+          "comentario": "O art. 101, § 2º, diz que a autorização não exime o beneficiário dessa responsabilidade.",
+          "dispositivo": "CTB, art. 101, § 2º"
+        },
+        {
+          "id": "a8-q22",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Aos guindastes autopropelidos ou sobre caminhões poderá ser concedida autorização especial de trânsito com prazo de seis meses, atendidas as medidas de segurança consideradas necessárias.",
+          "gabarito": "C",
+          "comentario": "Certo. Aos guindastes autopropelidos ou sobre caminhões pode ser concedida autorização especial de trânsito com prazo de seis meses, atendidas as medidas de segurança necessárias (art. 101, § 3º). O número cobrado é seis meses.",
+          "dispositivo": "CTB, art. 101, § 3º"
+        },
+        {
+          "id": "a8-q23",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O veículo de carga deverá estar devidamente equipado quando transitar, de modo a evitar o derramamento da carga sobre a via.",
+          "gabarito": "C",
+          "comentario": "Certo. O veículo de carga deve estar devidamente equipado ao transitar, de modo a evitar o derramamento da carga sobre a via (art. 102, caput). O CONTRAN fixa os requisitos mínimos e a forma de proteção das cargas, conforme a natureza delas (parágrafo único). Transitar derramando carga sobre a via é infração gravíssima (art. 231, II).",
+          "dispositivo": "CTB, art. 102"
+        },
+        {
+          "id": "a8-q55",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Somente poderá haver autuação, por ocasião da pesagem do veículo, quando o veículo ou a combinação de veículos ultrapassar os limites de peso fixados, acrescidos da respectiva tolerância.",
+          "gabarito": "C",
+          "comentario": "Passo a passo: o art. 99, § 4º, só permite a autuação, na pesagem, quando o veículo ou a combinação ultrapassar os limites de peso fixados acrescidos da tolerância. Ou seja, o excesso que fica dentro da tolerância não gera autuação. Item CERTO. Relacione com o § 2º: a tolerância sobre o PBT e o peso por eixo vale quando a aferição é por equipamento.",
+          "dispositivo": "CTB, art. 99, § 4º"
+        },
+        {
+          "id": "a8-q56",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "É permitida a fabricação de veículos de transporte de passageiros de até 17 m de comprimento na configuração de chassi 8x2.",
+          "gabarito": "E",
+          "comentario": "Passo a passo: o art. 100, § 3º, permite a fabricação de veículos de transporte de passageiros de até 15 m de comprimento na configuração de chassi 8x2. O item fala em 17 m. ERRADO. Pegadinha da banca: trocar a medida. Guarde: 15 m e chassi 8x2.",
+          "dispositivo": "CTB, art. 100, § 3º"
+        },
+        {
+          "id": "a8-q57",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Ao veículo ou à combinação de veículos utilizados no transporte de carga que não se enquadre nos limites de peso e dimensões estabelecidos pelo Contran, poderá ser concedida, pela autoridade com circunscrição sobre a via, autorização especial de trânsito, com prazo certo, válida para cada viagem ou por período. A autorização não exime o beneficiário da responsabilidade por eventuais danos que o veículo ou a combinação de veículos causar à via ou a terceiros.",
+          "gabarito": "C",
+          "comentario": "Passo a passo: o art. 101, caput, permite a autoridade com circunscrição sobre a via conceder autorização especial de trânsito (AET), com prazo certo, para cada viagem ou por período, a veículo de carga que não se enquadre nos limites de peso e dimensões. O § 2º completa: a autorização não exime o beneficiário da responsabilidade por danos à via ou a terceiros. O item reúne as duas regras corretamente. CERTO.",
+          "dispositivo": "CTB, art. 101, caput e § 2º"
+        },
+        {
+          "id": "a8-q58",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Os veículos de transporte coletivo de passageiros poderão ser dotados de pneus extralargos, quando não ultrapassarem 15 m de comprimento.",
+          "gabarito": "E",
+          "comentario": "Passo a passo: o art. 100, § 1º, diz que os veículos de transporte coletivo de passageiros poderão ser dotados de pneus extralargos, sem condicionar a qualquer comprimento. Os 15 m aparecem no § 3º, que trata da fabricação de veículos de passageiros na configuração de chassi 8x2. O item mistura as duas regras. ERRADO. Pegadinha da banca: juntar condições de parágrafos diferentes.",
+          "dispositivo": "CTB, art. 100, §§ 1º e 3º"
+        },
+        {
+          "id": "a8-p21",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "prova",
+            "texto": "PRF 2008 · Cespe",
+            "conferido": true
+          },
+          "enunciado": "O transporte de passageiros em veículos de carga, remunerado ou não, poderá ser autorizado eventualmente e a título precário.",
+          "gabarito": "C",
+          "comentario": "Passo a passo: o art. 108 diz que, onde não houver linha regular de ônibus, a autoridade com circunscrição sobre a via poderá autorizar, a título precário, o transporte de passageiros em veículo de carga ou misto, desde que obedecidas as condições de segurança do Código e do CONTRAN. A regra é exceção, depende de autorização e é provisória. CERTO.",
+          "dispositivo": "CTB, art. 108"
+        }
+      ]
+    },
+    {
+      "id": "a8-b4",
+      "titulo": "Segurança veicular e inspeção obrigatória (arts. 103 e 104)",
+      "incidencia": "media",
+      "lei": {
+        "artigo": "CTB, arts. 103 e 104",
+        "texto": "Art. 103. O veículo só poderá transitar pela via quando atendidos os requisitos e condições de segurança estabelecidos neste Código e em normas do CONTRAN.\n\n§ 1º Os fabricantes, os importadores, os montadores e os encarroçadores de veículos deverão emitir certificado de segurança, indispensável ao cadastramento no RENAVAM, nas condições estabelecidas pelo CONTRAN.\n\n§ 2º O CONTRAN deverá especificar os procedimentos e a periodicidade para que os fabricantes, os importadores, os montadores e os encarroçadores comprovem o atendimento aos requisitos de segurança veicular, devendo, para isso, manter disponíveis a qualquer tempo os resultados dos testes e ensaios dos sistemas e componentes abrangidos pela legislação de segurança veicular.\n\n§ 3º O Contran poderá autorizar, em caráter experimental e por período prefixado, a circulação de veículos ou combinação de veículos em condições não previstas no caput deste artigo.\n\nArt. 104. Os veículos em circulação terão suas condições de segurança, de controle de emissão de gases poluentes e de ruído avaliadas mediante inspeção, que será obrigatória, na forma e periodicidade estabelecidas pelo CONTRAN para os itens de segurança e pelo CONAMA para emissão de gases poluentes e ruído.\n\n[...]\n\n§ 5º Será aplicada a medida administrativa de retenção aos veículos reprovados na inspeção de segurança e na de emissão de gases poluentes e ruído.\n\n§ 6º Estarão isentos da inspeção de que trata o caput deste artigo, durante 3 (três) anos a partir do primeiro licenciamento, os veículos novos classificados na categoria particular, com capacidade para até 7 (sete) passageiros, desde que mantenham suas características originais de fábrica e não se envolvam em sinistro de trânsito com danos de média ou grande monta.\n\n§ 7º Para os demais veículos novos, o período de que trata o § 6º deste artigo será de 2 (dois) anos, desde que mantenham suas características originais de fábrica e não se envolvam em sinistro de trânsito com danos de média ou grande monta."
+      },
+      "explicacao": "A lógica é: **o veículo novo nasce certificado** e **o veículo em uso é inspecionado**. No art. 103, **fabricantes, importadores, montadores e encarroçadores** emitem o **certificado de segurança**, **indispensável para o cadastro no RENAVAM**, e o **CONTRAN** pode autorizar **circulação experimental, por período prefixado**, em condições não previstas. O art. 104 cria a **inspeção obrigatória** dos veículos em circulação: **o CONTRAN** define forma e periodicidade dos **itens de segurança**, e o **CONAMA** define a dos **gases poluentes e ruído** (**cuidado: cada um cuida do seu pedaço**). Quem **reprova** na inspeção de segurança ou na de emissões sofre **retenção do veículo** (§ 5º). Os **prazos de isenção** são o ponto numérico: **veículo novo particular com até 7 passageiros: 3 anos** desde o primeiro licenciamento; **demais veículos novos: 2 anos**. As **duas condições** para manter a isenção: **conservar as características originais de fábrica** e **não se envolver em sinistro com danos de média ou grande monta**. Isso se liga ao art. 230, XVIII (conduzir veículo reprovado na inspeção), que você verá na aula de infrações.",
+      "resumo": [
+        "Veículo só circula se atender aos requisitos de segurança do CTB e das normas do CONTRAN.",
+        "Fabricantes, importadores, montadores e encarroçadores emitem certificado de segurança, indispensável ao cadastro no RENAVAM.",
+        "CONTRAN pode autorizar circulação experimental, por período prefixado.",
+        "Inspeção obrigatória: itens de segurança (CONTRAN) e gases e ruído (CONAMA).",
+        "Reprovação na inspeção: medida administrativa de retenção.",
+        "Isenção: veículo novo particular até 7 passageiros, 3 anos; demais veículos novos, 2 anos.",
+        "Condições da isenção: manter características de fábrica e não sofrer sinistro com danos de média ou grande monta."
+      ],
+      "macete": "Isenção de inspeção: 3 anos (particular, até 7 lugares) e 2 anos (demais). CONTRAN cuida da SEGURANÇA; CONAMA cuida de GASES e RUÍDO.",
+      "pegadinhas": [
+        "Trocar os prazos de isenção (3 e 2 anos).",
+        "Dizer que a isenção vale para qualquer veículo particular, sem limite de passageiros.",
+        "Atribuir ao CONTRAN a inspeção de emissão de gases e ruído (é do CONAMA).",
+        "Dizer que a reprovação gera apenas multa, sem retenção.",
+        "Esquecer que a isenção depende de manter as características de fábrica e de não ter danos de média ou grande monta.",
+        "Dizer que o certificado de segurança é emitido pelo órgão de trânsito (é dos fabricantes, importadores, montadores e encarroçadores)."
+      ],
+      "questoes": [
+        {
+          "id": "a8-q24",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O veículo só poderá transitar pela via quando atendidos os requisitos e condições de segurança estabelecidos no CTB e em normas do CONTRAN.",
+          "gabarito": "C",
+          "comentario": "Certo. O veículo só pode transitar quando atendidos os requisitos e condições de segurança do Código e das normas do CONTRAN (art. 103, caput). O § 3º permite ao Contran autorizar, em caráter experimental e por período prefixado, a circulação de veículos em condições não previstas no caput.",
+          "dispositivo": "CTB, art. 103"
+        },
+        {
+          "id": "a8-q25",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Os fabricantes, os importadores, os montadores e os encarroçadores de veículos deverão emitir certificado de segurança, indispensável ao cadastramento no RENAVAM, nas condições estabelecidas pelo CONTRAN.",
+          "gabarito": "C",
+          "comentario": "Certo. Fabricantes, importadores, montadores e encarroçadores devem emitir o certificado de segurança, indispensável ao cadastramento no RENAVAM, nas condições estabelecidas pelo CONTRAN (art. 103, § 1º). Os quatro sujeitos são fabricantes, importadores, montadores e encarroçadores, e o certificado é condição para o cadastro no Renavam.",
+          "dispositivo": "CTB, art. 103, § 1º"
+        },
+        {
+          "id": "a8-q26",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "A inspeção dos veículos em circulação é facultativa, na forma e periodicidade estabelecidas pelo CONTRAN para os itens de segurança e pelo CONAMA para emissão de gases poluentes e ruído.",
+          "gabarito": "E",
+          "comentario": "Errado. O item trocou “obrigatória” por “facultativa”; o correto é “obrigatória”. A inspeção dos veículos em circulação é obrigatória, na forma e periodicidade fixadas pelo CONTRAN para os itens de segurança e pelo CONAMA para a emissão de gases poluentes e ruído (art. 104, caput). Cada órgão cuida de uma parte: CONTRAN, segurança; CONAMA, gases e ruído.",
+          "dispositivo": "CTB, art. 104"
+        },
+        {
+          "id": "a8-q27",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Será aplicada a medida administrativa de retenção aos veículos reprovados na inspeção de segurança e na de emissão de gases poluentes e ruído.",
+          "gabarito": "C",
+          "comentario": "Certo. Aplica-se a medida administrativa de retenção aos veículos reprovados na inspeção de segurança e na de emissão de gases poluentes e ruído (art. 104, § 5º). A medida prevista para a reprovação é a retenção.",
+          "dispositivo": "CTB, art. 104, § 5º"
+        },
+        {
+          "id": "a8-q28",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Os veículos novos da categoria particular, com capacidade para até sete passageiros, ficam isentos da inspeção durante nove anos a partir do primeiro licenciamento, desde que mantenham as características originais e não se envolvam em sinistro com danos de média ou grande monta.",
+          "gabarito": "E",
+          "comentario": "Errado. O item trocou “três anos” por “nove anos”; o correto é “três anos”. Os veículos novos da categoria particular, com capacidade para até 7 passageiros, ficam isentos da inspeção por 3 anos a partir do primeiro licenciamento, desde que mantenham as características originais de fábrica e não se envolvam em sinistro com danos de média ou grande monta (art. 104, § 6º). Os pontos cobrados: 3 anos, até 7 passageiros, categoria particular, características originais e nenhum sinistro de média ou grande monta.",
+          "dispositivo": "CTB, art. 104, § 6º"
+        },
+        {
+          "id": "a8-q29",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Para os demais veículos novos, o período de isenção da inspeção é de dois anos, desde que mantenham suas características originais de fábrica e não se envolvam em sinistro de trânsito com danos de média ou grande monta.",
+          "gabarito": "C",
+          "comentario": "Certo. Para os demais veículos novos, o período de isenção da inspeção é de 2 anos, com as mesmas condições: manter as características originais de fábrica e não se envolver em sinistro com danos de média ou grande monta (art. 104, § 7º). Compare: particulares de até 7 passageiros, 3 anos (§ 6º); demais veículos novos, 2 anos (§ 7º).",
+          "dispositivo": "CTB, art. 104, § 7º"
+        },
+        {
+          "id": "a8-q30",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O período de isenção da inspeção veicular é de três anos para todos os veículos novos, qualquer que seja a categoria ou a capacidade de passageiros.",
+          "gabarito": "E",
+          "comentario": "Os três anos valem para os particulares com até sete passageiros (§ 6º). Os demais veículos novos têm dois anos (§ 7º).",
+          "dispositivo": "CTB, art. 104, §§ 6º e 7º"
+        },
+        {
+          "id": "a8-q63",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "É de competência do CONTRAN a especificação dos procedimentos e da periodicidade para que fabricantes, importadores, montadores e encarroçadores comprovem o atendimento aos requisitos de segurança veicular.",
+          "gabarito": "C",
+          "comentario": "Passo a passo: o art. 103, § 2º, diz que o CONTRAN deve especificar os procedimentos e a periodicidade para que fabricantes, importadores, montadores e encarroçadores comprovem o atendimento aos requisitos de segurança veicular, mantendo disponíveis os resultados dos testes e ensaios. Item CERTO.",
+          "dispositivo": "CTB, art. 103, § 2º"
+        },
+        {
+          "id": "a8-q64",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Os requisitos para a circulação dos veículos devem obedecer, além dos previstos no Código de Trânsito, às normas editadas pelo CONTRAN.",
+          "gabarito": "C",
+          "comentario": "Passo a passo: o art. 103, caput, diz que o veículo só poderá transitar pela via quando atendidos os requisitos e condições de segurança estabelecidos no CTB e em normas do CONTRAN. Item CERTO.",
+          "dispositivo": "CTB, art. 103, caput"
+        },
+        {
+          "id": "a8-p19",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "prova",
+            "texto": "PRF 2004 · Cespe",
+            "conferido": true
+          },
+          "enunciado": "Um veículo só poderá transitar pela via pública quando atender aos requisitos e condições de segurança estabelecidos no CTB e em normas do DETRAN.",
+          "gabarito": "E",
+          "comentario": "Passo a passo: o art. 103 diz que o veículo só poderá transitar pela via quando atendidos os requisitos e condições de segurança estabelecidos no Código e em normas do CONTRAN. O item troca CONTRAN por DETRAN. ERRADO. Pegadinha da banca: trocar o órgão normativo (CONTRAN, que edita as regras) pelo executivo (DETRAN, que registra e fiscaliza).",
+          "dispositivo": "CTB, art. 103"
+        }
+      ]
+    },
+    {
+      "id": "a8-b5",
+      "titulo": "Equipamentos obrigatórios (art. 105)",
+      "incidencia": "alta",
+      "lei": {
+        "artigo": "CTB, art. 105",
+        "texto": "Art. 105. São equipamentos obrigatórios dos veículos, entre outros a serem estabelecidos pelo CONTRAN:\n\nI - cinto de segurança, conforme regulamentação específica do CONTRAN, com exceção dos veículos destinados ao transporte de passageiros em percursos em que seja permitido viajar em pé;\n\nII - para os veículos de transporte e de condução escolar, os de transporte de passageiros com mais de dez lugares e os de carga com peso bruto total superior a quatro mil, quinhentos e trinta e seis quilogramas, equipamento registrador instantâneo inalterável de velocidade e tempo;\n\nIII - encosto de cabeça, para todos os tipos de veículos automotores, segundo normas estabelecidas pelo CONTRAN;\n\nV - dispositivo destinado ao controle de emissão de gases poluentes e de ruído, segundo normas estabelecidas pelo CONTRAN.\n\nVI - para as bicicletas, a campainha, sinalização noturna dianteira, traseira, lateral e nos pedais, e espelho retrovisor do lado esquerdo.\n\nVII - equipamento suplementar de retenção - air bag frontal para o condutor e o passageiro do banco dianteiro.\n\nVIII - luzes de rodagem diurna.\n\n§ 1º O CONTRAN disciplinará o uso dos equipamentos obrigatórios dos veículos e determinará suas especificações técnicas.\n\n§ 2º Nenhum veículo poderá transitar com equipamento ou acessório proibido, sendo o infrator sujeito às penalidades e medidas administrativas previstas neste Código.\n\n§ 3º Os fabricantes, os importadores, os montadores, os encarroçadores de veículos e os revendedores devem comercializar os seus veículos com os equipamentos obrigatórios definidos neste artigo, e com os demais estabelecidos pelo CONTRAN.\n\n§ 4º O CONTRAN estabelecerá o prazo para o atendimento do disposto neste artigo.\n\n§ 5º A exigência estabelecida no inciso VII do caput deste artigo será progressivamente incorporada aos novos projetos de automóveis e dos veículos deles derivados, fabricados, importados, montados ou encarroçados, a partir do 1º (primeiro) ano após a definição pelo Contran das especificações técnicas pertinentes e do respectivo cronograma de implantação e a partir do 5º (quinto) ano, após esta definição, para os demais automóveis zero quilômetro de modelos ou projetos já existentes e veículos deles derivados.\n\n§ 6º A exigência estabelecida no inciso VII do caput deste artigo não se aplica aos veículos destinados à exportação."
+      },
+      "explicacao": "Esse é o **artigo mais cobrado do capítulo**, e o rol é de **decorar**: **cinto de segurança**, **registrador instantâneo inalterável de velocidade e tempo (o “tacógrafo”)**, **encosto de cabeça**, **dispositivo de controle de gases e ruído**, **equipamentos da bicicleta**, **air bag frontal** e **luzes de rodagem diurna**. Os pontos de pegadinha: **cinto**: obrigatório, **menos** nos veículos de **transporte de passageiros em percursos em que se pode viajar em pé** (ônibus urbano). **Registrador (inciso II):** obrigatório para **transporte e condução escolar**, **transporte de passageiros com mais de dez lugares** e **carga com PBT superior a 4.536 kg**. **Encosto de cabeça:** **todos os veículos automotores**. **Bicicleta:** **campainha, sinalização noturna (dianteira, traseira, lateral e nos pedais) e espelho retrovisor do lado ESQUERDO**: a banca gosta de **trocar bicicleta por motocicleta** ou o **lado esquerdo pelo direito**. **Air bag:** frontal, **condutor e passageiro da frente**. E a regra de fiscalização do § 2º: **nenhum veículo trafega com equipamento ou acessório proibido**, sob **penalidades e medidas administrativas**. Os **fabricantes e revendedores** têm que **vender com os equipamentos obrigatórios** (§ 3º). **A lista é aberta**: “**entre outros a serem estabelecidos pelo CONTRAN**”.",
+      "resumo": [
+        "Lista aberta: “entre outros a serem estabelecidos pelo CONTRAN”.",
+        "Cinto de segurança: exceto em transporte de passageiros em percursos em que se pode viajar em pé.",
+        "Registrador instantâneo inalterável de velocidade e tempo: transporte e condução escolar; passageiros com mais de 10 lugares; carga com PBT acima de 4.536 kg.",
+        "Encosto de cabeça: todos os veículos automotores.",
+        "Dispositivo de controle de emissão de gases e ruído.",
+        "Bicicleta: campainha; sinalização noturna dianteira, traseira, lateral e nos pedais; espelho retrovisor do lado esquerdo.",
+        "Air bag frontal (condutor e passageiro do banco dianteiro) e luzes de rodagem diurna.",
+        "Proibido transitar com equipamento ou acessório proibido; fabricantes e revendedores vendem com os equipamentos obrigatórios."
+      ],
+      "macete": "Registrador: ESCOLAR, mais de 10 LUGARES, carga acima de 4.536 kg. Bicicleta: CAMPAINHA + SINAL NOTURNO + retrovisor ESQUERDO. A bicicleta, e NÃO a moto, tem campainha.",
+      "pegadinhas": [
+        "Atribuir os equipamentos da bicicleta (campainha, retrovisor esquerdo) à motocicleta.",
+        "Trocar o peso de 4.536 kg do registrador por 3.500 kg ou 10.000 kg.",
+        "Dizer que o cinto de segurança não é exigido em veículo escolar (a exceção é só o transporte em pé).",
+        "Dizer que o encosto de cabeça vale apenas para automóveis (vale para todos os automotores).",
+        "Trocar o lado do espelho da bicicleta (é o esquerdo).",
+        "Considerar a lista do art. 105 como fechada (o CONTRAN pode estabelecer outros)."
+      ],
+      "questoes": [
+        {
+          "id": "a8-p05",
+          "tipo": "me",
+          "fonte": {
+            "origem": "prova",
+            "texto": "Detran-AM 2022 · IBFC",
+            "conferido": true
+          },
+          "enunciado": "Não se apresenta como equipamento obrigatório veicular estabelecido pelo CONTRAN:",
+          "opcoes": [
+            "cinto de segurança, de acordo com regulamentação específica do CONTRAN, exceto veículos destinados ao transporte de passageiros em percursos em que seja permitido viajar em pé.",
+            "equipamento suplementar de retenção, air bag frontal para o condutor e o passageiro do banco dianteiro.",
+            "para as motocicletas, a campainha, sinalização noturna dianteira, traseira, lateral e nos pedais, e espelho retrovisor do lado esquerdo.",
+            "encosto de cabeça, para todos os tipos de veículos automotores, segundo normas estabelecidas pelo CONTRAN."
+          ],
+          "gabarito": "C",
+          "comentario": "Campainha, sinalização noturna dianteira, traseira, lateral e nos pedais e espelho retrovisor do lado esquerdo são equipamentos obrigatórios das bicicletas (art. 105, VI), e não das motocicletas.",
+          "dispositivo": "CTB, art. 105, VI"
+        },
+        {
+          "id": "a8-p06",
+          "tipo": "me",
+          "fonte": {
+            "origem": "prova",
+            "texto": "Dom Martins 2016 · Gualimp",
+            "conferido": true
+          },
+          "enunciado": "O equipamento registrador instantâneo inalterável de velocidade e tempo é obrigatório para:",
+          "opcoes": [
+            "todos os carros de passeio que transportarem crianças.",
+            "os veículos de transporte e de condução escolar, os de transporte de passageiros com mais de dez lugares e os de carga com peso bruto total superior a quatro mil, quinhentos e trinta e seis quilogramas.",
+            "os veículos de transporte de passageiros com menos de dez lugares e os de carga com peso bruto total superior a dez mil, quinhentos e trinta quilogramas.",
+            "todas as motocicletas que transportarem crianças."
+          ],
+          "gabarito": "B",
+          "comentario": "Alternativa B. O registrador instantâneo inalterável de velocidade e tempo é obrigatório para os veículos de transporte e de condução escolar, os de transporte de passageiros com mais de dez lugares e os de carga com peso bruto total superior a 4.536 kg (art. 105, II). As demais alternativas mudam o critério: carros de passeio e motocicletas que transportem crianças (A e D), passageiros com menos de dez lugares e um PBT de 10.530 kg (C) são números e hipóteses que não estão na lei.",
+          "dispositivo": "CTB, art. 105, II"
+        },
+        {
+          "id": "a8-q31",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O cinto de segurança é equipamento facultativo dos veículos, com exceção dos veículos destinados ao transporte de passageiros em percursos em que seja permitido viajar em pé.",
+          "gabarito": "E",
+          "comentario": "Errado. O item trocou “obrigatório” por “facultativo”; o correto é “obrigatório”. O cinto de segurança é equipamento obrigatório dos veículos, conforme a regulamentação do CONTRAN, com exceção dos veículos destinados ao transporte de passageiros em percursos em que seja permitido viajar em pé (art. 105, I). A exceção depende do percurso: só vale onde a lei permite passageiros em pé.",
+          "dispositivo": "CTB, art. 105, I"
+        },
+        {
+          "id": "a8-q32",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O equipamento registrador instantâneo inalterável de velocidade e tempo é obrigatório para os veículos de carga com peso bruto total superior a 3.500 quilogramas.",
+          "gabarito": "E",
+          "comentario": "Errado. O limite do art. 105, II é de peso bruto total superior a 4.536 kg (quatro mil, quinhentos e trinta e seis quilogramas), e não de 3.500 kg. O item trocou o número. O equipamento também é obrigatório para os veículos de transporte e condução escolar e para os de transporte de passageiros com mais de dez lugares.",
+          "dispositivo": "CTB, art. 105, II"
+        },
+        {
+          "id": "a8-q33",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O encosto de cabeça é equipamento facultativo para todos os tipos de veículos automotores, segundo normas estabelecidas pelo CONTRAN.",
+          "gabarito": "E",
+          "comentario": "Errado. O item trocou “obrigatório” por “facultativo”; o correto é “obrigatório”. O encosto de cabeça é equipamento obrigatório para todos os tipos de veículos automotores, segundo as normas do CONTRAN (art. 105, III). A expressão “todos os tipos de veículos automotores” é a pista do item.",
+          "dispositivo": "CTB, art. 105, III"
+        },
+        {
+          "id": "a8-q34",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Para as bicicletas, são equipamentos facultativos a campainha, a sinalização noturna dianteira, traseira, lateral e nos pedais, e o espelho retrovisor do lado esquerdo.",
+          "gabarito": "E",
+          "comentario": "Errado. O item trocou “obrigatórios” por “facultativos”; o correto é “obrigatórios”. Para as bicicletas, os equipamentos obrigatórios são a campainha, a sinalização noturna dianteira, traseira, lateral e nos pedais, e o espelho retrovisor do lado esquerdo (art. 105, VI). O espelho é só do lado esquerdo.",
+          "dispositivo": "CTB, art. 105, VI"
+        },
+        {
+          "id": "a8-q35",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O espelho retrovisor obrigatório das bicicletas é o do lado direito.",
+          "gabarito": "E",
+          "comentario": "O art. 105, VI, fala em espelho retrovisor do lado esquerdo.",
+          "dispositivo": "CTB, art. 105, VI"
+        },
+        {
+          "id": "a8-q36",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "São equipamentos facultativos dos veículos o air bag frontal para o condutor e o passageiro do banco dianteiro e as luzes de rodagem diurna.",
+          "gabarito": "E",
+          "comentario": "Errado. O item trocou “obrigatórios” por “facultativos”; o correto é “obrigatórios”. São equipamentos obrigatórios o air bag frontal para o condutor e o passageiro do banco dianteiro (art. 105, VII) e as luzes de rodagem diurna (VIII). O air bag é incorporado progressivamente aos novos projetos de automóveis (§ 5º), e a exigência não se aplica aos veículos destinados à exportação (§ 6º).",
+          "dispositivo": "CTB, art. 105, VII e VIII"
+        },
+        {
+          "id": "a8-q37",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O rol de equipamentos obrigatórios do art. 105 é taxativo, não podendo o CONTRAN estabelecer outros equipamentos.",
+          "gabarito": "E",
+          "comentario": "O caput do art. 105 diz “entre outros a serem estabelecidos pelo CONTRAN”.",
+          "dispositivo": "CTB, art. 105, caput"
+        },
+        {
+          "id": "a8-q38",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Nenhum veículo poderá transitar com equipamento ou acessório proibido, sendo o infrator sujeito às penalidades e medidas administrativas previstas no CTB.",
+          "gabarito": "C",
+          "comentario": "Certo. Nenhum veículo pode transitar com equipamento ou acessório proibido, e o infrator fica sujeito às penalidades e medidas administrativas do Código (art. 105, § 2º). Conduzir o veículo com equipamento ou acessório proibido é infração grave, com retenção do veículo para regularização (art. 230, XII).",
+          "dispositivo": "CTB, art. 105, § 2º"
+        },
+        {
+          "id": "a8-p11",
+          "tipo": "me",
+          "fonte": {
+            "origem": "prova",
+            "texto": "Detran-AM 2022 · IBFC",
+            "conferido": true
+          },
+          "enunciado": "Um veículo só poderá transitar quando atender aos requisitos e condições de segurança estabelecidos no Código de Trânsito e nas normas do CONTRAN. Assinale a alternativa incorreta sobre os equipamentos de segurança obrigatórios dos veículos.",
+          "opcoes": [
+            "Cinto de segurança.",
+            "Encosto de cabeça.",
+            "Dispositivo de controle de emissão de gases poluentes.",
+            "Estojo de primeiros socorros."
+          ],
+          "gabarito": "D",
+          "comentario": "Passo a passo: a questão pede a alternativa INCORRETA. O art. 105 lista como obrigatórios o cinto de segurança (I), o encosto de cabeça (III) e o dispositivo de controle de emissão de gases poluentes e de ruído (V). O estojo de primeiros socorros não consta do rol do art. 105 nem da lista de equipamentos obrigatórios da Res. Contran 912/2022, então a D é a incorreta. Pegadinha da banca: incluir um item que \"parece\" obrigatório pelo senso comum, mas não está na lei.",
+          "dispositivo": "CTB, art. 105"
+        },
+        {
+          "id": "a8-q59",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "São equipamentos facultativos dos veículos, entre outros, as luzes de rodagem diurna.",
+          "gabarito": "E",
+          "comentario": "Errado. O item trocou “obrigatórios” por “facultativos”; o correto é “obrigatórios”. (CTB, art. 105, VIII).",
+          "dispositivo": "CTB, art. 105, VIII"
+        },
+        {
+          "id": "a8-p25",
+          "tipo": "me",
+          "fonte": {
+            "origem": "prova",
+            "texto": "Pref. de Tanguá 2016 · Funrio",
+            "conferido": true
+          },
+          "enunciado": "Um equipamento obrigatório em veículos automotores é:",
+          "opcoes": [
+            "buzina.",
+            "farol de neblina.",
+            "ar-condicionado.",
+            "direção hidráulica."
+          ],
+          "gabarito": "A",
+          "comentario": "Passo a passo: a buzina consta da lista de equipamentos obrigatórios do Anexo I da Resolução CONTRAN nº 993/2023 (que substituiu a 912/2022, antes a 14/1998), para automóveis, caminhões, ônibus e motos. Farol de neblina, ar-condicionado e direção hidráulica são conforto ou equipamento facultativo: não são obrigatórios. Resposta A.",
+          "dispositivo": "Res. CONTRAN 993/2023, Anexo I"
+        }
+      ]
+    },
+    {
+      "id": "a8-b6",
+      "titulo": "Aluguel, transporte em veículo de carga, vidros e inscrições (arts. 107 a 109, 111, 113 e 117)",
+      "incidencia": "media",
+      "lei": {
+        "artigo": "CTB, arts. 107 a 109, 111, 113 e 117",
+        "texto": "Art. 107. Os veículos de aluguel, destinados ao transporte individual ou coletivo de passageiros, deverão satisfazer, além das exigências previstas neste Código, às condições técnicas e aos requisitos de segurança, higiene e conforto estabelecidos pelo poder competente para autorizar, permitir ou conceder a exploração dessa atividade.\n\nArt. 108. Onde não houver linha regular de ônibus, a autoridade com circunscrição sobre a via poderá autorizar, a título precário, o transporte de passageiros em veículo de carga ou misto, desde que obedecidas as condições de segurança estabelecidas neste Código e pelo CONTRAN.\n\nParágrafo único. A autorização citada no caput não poderá exceder a doze meses, prazo a partir do qual a autoridade pública responsável deverá implantar o serviço regular de transporte coletivo de passageiros, em conformidade com a legislação pertinente e com os dispositivos deste Código.\n\nArt. 109. O transporte de carga em veículos destinados ao transporte de passageiros só pode ser realizado de acordo com as normas estabelecidas pelo CONTRAN.\n\nArt. 111. É vedado, nas áreas envidraçadas do veículo:\n\nII - o uso de cortinas, persianas fechadas ou similares nos veículos em movimento, salvo nos que possuam espelhos retrovisores em ambos os lados.\n\nIII - aposição de inscrições, películas refletivas ou não, painéis decorativos ou pinturas, quando comprometer a segurança do veículo, na forma de regulamentação do CONTRAN.\n\nParágrafo único. É proibido o uso de inscrição de caráter publicitário ou qualquer outra que possa desviar a atenção dos condutores em toda a extensão do pára-brisa e da traseira dos veículos, salvo se não colocar em risco a segurança do trânsito.\n\nArt. 113. Os importadores, as montadoras, as encarroçadoras e fabricantes de veículos e autopeças são responsáveis civil e criminalmente por danos causados aos usuários, a terceiros, e ao meio ambiente, decorrentes de falhas oriundas de projetos e da qualidade dos materiais e equipamentos utilizados na sua fabricação.\n\nArt. 117. Os veículos de transporte de carga e os coletivos de passageiros deverão conter, em local facilmente visível, a inscrição indicativa de sua tara, do peso bruto total (PBT), do peso bruto total combinado (PBTC) ou capacidade máxima de tração (CMT) e de sua lotação, vedado o uso em desacordo com sua classificação."
+      },
+      "explicacao": "Esse bloco junta **regras pequenas que caem como itens soltos**. **Aluguel (art. 107):** além do CTB, atende aos **requisitos fixados pelo poder que autoriza a atividade** (segurança, higiene e conforto). **Transporte de passageiros em veículo de carga ou misto (art. 108):** só **onde não houver linha regular de ônibus**, a **título precário**, por **autorização da autoridade com circunscrição sobre a via**, por **no máximo 12 meses**; depois disso a autoridade **deve implantar o serviço regular**. **Carga em veículo de passageiros (art. 109):** só **conforme normas do CONTRAN**. **Vidros (art. 111):** **cortinas ou persianas fechadas** em veículo em movimento são **vedadas, salvo nos veículos com espelhos retrovisores nos dois lados** (e **foi cobrado na PRF 2021**), e a **inscrição ou película** é proibida quando **compromete a segurança**; a **publicidade no para-brisa e na traseira** é proibida, **salvo se não colocar em risco a segurança do trânsito**. **Responsabilidade (art. 113):** **fabricantes e montadoras** respondem **civil e criminalmente** por danos causados por **falhas de projeto e de qualidade** dos materiais. **Inscrição (art. 117):** veículos de **carga** e **coletivos** devem exibir **tara, PBT, PBTC ou CMT e lotação**, em **local facilmente visível**. Esse último é conferido pela **PRF** na pesagem.",
+      "resumo": [
+        "Veículo de aluguel: além do CTB, requisitos do poder que autoriza a atividade (segurança, higiene e conforto).",
+        "Passageiros em veículo de carga ou misto: só onde não houver linha regular de ônibus; a título precário; no máximo 12 meses.",
+        "Carga em veículo de passageiros: só conforme normas do CONTRAN.",
+        "Cortinas ou persianas fechadas em veículo em movimento: vedadas, salvo se houver retrovisores em ambos os lados.",
+        "Inscrições, películas e pinturas nos vidros: vedadas quando comprometerem a segurança, na forma do CONTRAN.",
+        "Publicidade no para-brisa e na traseira: proibida, salvo se não colocar em risco a segurança do trânsito.",
+        "Fabricantes e montadoras: responsabilidade civil e criminal por falhas de projeto e de qualidade dos materiais.",
+        "Veículos de carga e coletivos: inscrição visível de tara, PBT, PBTC ou CMT e lotação."
+      ],
+      "macete": "Cortina fechada: só com os DOIS retrovisores. Passageiros na carroceria de carga: sem ônibus, PRECÁRIO e até 12 MESES.",
+      "pegadinhas": [
+        "Dizer que cortinas fechadas são sempre proibidas, sem a exceção dos dois retrovisores.",
+        "Trocar 12 meses por 18 ou 24 meses na autorização precária.",
+        "Dizer que a autorização precária vale mesmo onde haja linha regular de ônibus.",
+        "Dizer que a responsabilidade do fabricante é apenas civil.",
+        "Aplicar o art. 117 a veículos de passeio (ele vale para os de carga e os coletivos de passageiros).",
+        "Dizer que a publicidade no para-brisa é proibida em qualquer hipótese."
+      ],
+      "questoes": [
+        {
+          "id": "a8-p07",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "prova",
+            "texto": "PRF 2021 · Cebraspe",
+            "conferido": true
+          },
+          "enunciado": "Veículos em movimento em via pública que possuam espelhos retrovisores em ambos os lados poderão usar cortinas nas áreas envidraçadas.",
+          "gabarito": "C",
+          "comentario": "O art. 111, II, veda o uso de cortinas, persianas fechadas ou similares nos veículos em movimento, salvo nos que possuam espelhos retrovisores em ambos os lados.",
+          "dispositivo": "CTB, art. 111, II"
+        },
+        {
+          "id": "a8-q39",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Os veículos de aluguel destinados ao transporte de passageiros deverão satisfazer, além das exigências do CTB, às condições técnicas e aos requisitos de segurança, higiene e conforto estabelecidos pelo poder competente para autorizar a exploração da atividade.",
+          "gabarito": "C",
+          "comentario": "Certo. Os veículos de aluguel, destinados ao transporte individual ou coletivo de passageiros, devem satisfazer, além das exigências do Código, às condições técnicas e aos requisitos de segurança, higiene e conforto estabelecidos pelo poder competente para autorizar, permitir ou conceder a exploração da atividade (art. 107). Os três requisitos adicionais são segurança, higiene e conforto.",
+          "dispositivo": "CTB, art. 107"
+        },
+        {
+          "id": "a8-q40",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Onde não houver linha regular de ônibus, a autoridade com circunscrição sobre a via poderá autorizar, a título precário, o transporte de passageiros em veículo de carga ou misto, desde que obedecidas as condições de segurança do CTB e do CONTRAN.",
+          "gabarito": "C",
+          "comentario": "Certo. Onde não há linha regular de ônibus, a autoridade com circunscrição sobre a via pode autorizar, a título precário, o transporte de passageiros em veículo de carga ou misto, desde que obedecidas as condições de segurança do Código e do CONTRAN (art. 108, caput). A autorização não pode passar de doze meses; depois disso a autoridade pública deve implantar o serviço regular de transporte coletivo (parágrafo único).",
+          "dispositivo": "CTB, art. 108"
+        },
+        {
+          "id": "a8-q41",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "A autorização para transporte de passageiros em veículo de carga ou misto pode ter prazo de até dezoito meses.",
+          "gabarito": "E",
+          "comentario": "O parágrafo único do art. 108 limita a autorização a doze meses.",
+          "dispositivo": "CTB, art. 108, parágrafo único"
+        },
+        {
+          "id": "a8-q42",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O transporte de carga em veículos destinados ao transporte de passageiros só pode ser realizado de acordo com as normas estabelecidas pelo CONTRAN.",
+          "gabarito": "C",
+          "comentario": "Certo. O transporte de carga em veículos destinados ao transporte de passageiros só pode ser realizado de acordo com as normas estabelecidas pelo CONTRAN (art. 109). É o inverso do art. 108, que trata do transporte de passageiros em veículo de carga ou misto e depende de autorização da autoridade com circunscrição sobre a via.",
+          "dispositivo": "CTB, art. 109"
+        },
+        {
+          "id": "a8-q43",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "É proibido o uso de inscrição de caráter publicitário em toda a extensão do para-brisa e da traseira dos veículos, salvo se não colocar em risco a segurança do trânsito.",
+          "gabarito": "C",
+          "comentario": "Certo. É proibido o uso de inscrição de caráter publicitário, ou de qualquer outra que possa desviar a atenção dos condutores, em toda a extensão do para-brisa e da traseira dos veículos, salvo se não colocar em risco a segurança do trânsito (art. 111, parágrafo único). A proibição não é absoluta: a ressalva é “salvo se não colocar em risco a segurança do trânsito”.",
+          "dispositivo": "CTB, art. 111, parágrafo único"
+        },
+        {
+          "id": "a8-q44",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Os importadores, as montadoras, as encarroçadoras e os fabricantes de veículos e autopeças são responsáveis apenas civilmente por danos causados a usuários e terceiros decorrentes de falhas de projeto.",
+          "gabarito": "E",
+          "comentario": "O art. 113 prevê responsabilidade civil e criminal, inclusive por danos ao meio ambiente.",
+          "dispositivo": "CTB, art. 113"
+        },
+        {
+          "id": "a8-q45",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Os veículos de transporte de carga e os coletivos de passageiros deverão conter, em local facilmente visível, a inscrição indicativa de sua tara, do PBT, do PBTC ou CMT e de sua lotação.",
+          "gabarito": "C",
+          "comentario": "Certo. Os veículos de transporte de carga e os coletivos de passageiros devem conter, em local facilmente visível, a inscrição da tara, do PBT, do PBTC ou da capacidade máxima de tração (CMT) e da lotação, vedado o uso em desacordo com a classificação do veículo (art. 117). Para decorar: tara, PBT, PBTC ou CMT e lotação.",
+          "dispositivo": "CTB, art. 117"
+        },
+        {
+          "id": "a8-p09",
+          "tipo": "me",
+          "fonte": {
+            "origem": "prova",
+            "texto": "Detran-AM 2022 · IBFC",
+            "conferido": true
+          },
+          "enunciado": "A Lei nº 9.503, de 23 de setembro de 1997, estabelece uma primeira condição, na qual é vedado, nas áreas envidraçadas do veículo, o uso de cortinas, persianas fechadas ou similares, nos veículos em movimento. Numa segunda condição, é vedado, nas áreas envidraçadas do veículo, a aposição de inscrições, películas refletivas ou não, painéis decorativos ou pinturas. Sobre o assunto exposto, assinale a alternativa correta.",
+          "opcoes": [
+            "A primeira condição é aceita nos veículos que possuam espelhos retrovisores em ambos os lados.",
+            "A primeira condição é aceita desde que não exceda 30% da área envidraçada.",
+            "A segunda condição é aceita na existência de retrovisor central.",
+            "A segunda condição é aceita desde que não exceda 30% da área envidraçada."
+          ],
+          "gabarito": "A",
+          "comentario": "Passo a passo: o art. 111, II, proíbe cortinas, persianas fechadas ou similares nos veículos em movimento, \"salvo nos que possuam espelhos retrovisores em ambos os lados\". Por isso a A está certa. A B inventa um limite de 30% da área envidraçada, que não existe para cortinas. O inciso III veda inscrições, películas, painéis decorativos ou pinturas \"quando comprometer a segurança do veículo, na forma de regulamentação do Contran\": a C inventa o \"retrovisor central\" e a D inventa outro limite de 30%. Pegadinha da banca: colocar números e exceções que a lei não traz.",
+          "dispositivo": "CTB, art. 111, II e III"
+        },
+        {
+          "id": "a8-q61",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "É vedado, nas áreas envidraçadas do veículo, o uso de cortinas, persianas fechadas ou similares nos veículos em movimento, salvo nos que possuam espelhos retrovisores em ambos os lados.",
+          "gabarito": "C",
+          "comentario": "Passo a passo: o art. 111, II, veda o uso de cortinas, persianas fechadas ou similares nas áreas envidraçadas dos veículos em movimento, salvo nos que possuam espelhos retrovisores em ambos os lados. O item repete a regra com a exceção. CERTO. Pegadinha da banca: trocar a exceção (por exemplo, \"salvo se houver retrovisor central\").",
+          "dispositivo": "CTB, art. 111, II"
+        },
+        {
+          "id": "a8-p24",
+          "tipo": "me",
+          "fonte": {
+            "origem": "prova",
+            "texto": "DETRAN/AM 2022 · IBFC",
+            "conferido": true
+          },
+          "enunciado": "É permitido, nas áreas envidraçadas do veículo:",
+          "opcoes": [
+            "o uso de persianas fechadas ou similares nos veículos em movimento que possuam espelhos retrovisores em ambos os lados.",
+            "a aposição de painéis decorativos ou pinturas, ainda que venha a comprometer a segurança do veículo, na forma de regulamentação do CONTRAN.",
+            "o uso de cortinas nos veículos em movimento que não possuam espelhos retrovisores em ambos os lados.",
+            "a aposição de películas refletivas, ainda que venha a comprometer a segurança do veículo, na forma de regulamentação do CONTRAN."
+          ],
+          "gabarito": "A",
+          "comentario": "Passo a passo: o art. 111, I, veda nas áreas envidraçadas o uso de cortinas, persianas fechadas ou similares nos veículos em movimento, SALVO nos que possuam espelhos retrovisores em ambos os lados. Por isso a A está certa. A C inverte a exceção. As inscrições, películas e pinturas (B e D) só são vedadas quando comprometerem a segurança do veículo, na forma de regulamentação do CONTRAN; as alternativas dizem \"ainda que venha a comprometer\", o contrário da regra.",
+          "dispositivo": "CTB, art. 111"
+        }
+      ]
+    },
+    {
+      "id": "a8-b7",
+      "titulo": "Identificação do veículo: chassi, placas e cores (arts. 114 a 116)",
+      "incidencia": "alta",
+      "lei": {
+        "artigo": "CTB, arts. 114 a 116",
+        "texto": "Art. 114. O veículo será identificado obrigatoriamente por caracteres gravados no chassi ou no monobloco, reproduzidos em outras partes, conforme dispuser o CONTRAN.\n\n§ 1º A gravação será realizada pelo fabricante ou montador, de modo a identificar o veículo, seu fabricante e as suas características, além do ano de fabricação, que não poderá ser alterado.\n\n§ 2º As regravações, quando necessárias, dependerão de prévia autorização da autoridade executiva de trânsito e somente serão processadas por estabelecimento por ela credenciado, mediante a comprovação de propriedade do veículo, mantida a mesma identificação anterior, inclusive o ano de fabricação.\n\n§ 3º Nenhum proprietário poderá, sem prévia permissão da autoridade executiva de trânsito, fazer, ou ordenar que se faça, modificações da identificação de seu veículo.\n\nArt. 115. O veículo será identificado externamente por meio de placas dianteira e traseira, sendo esta lacrada em sua estrutura, obedecidas as especificações e modelos estabelecidos pelo CONTRAN.\n\n§ 1º Os caracteres das placas serão individualizados para cada veículo e o acompanharão até a baixa do registro, sendo vedado seu reaproveitamento.\n\n§ 2º As placas com as cores verde e amarela da Bandeira Nacional serão usadas somente pelos veículos de representação pessoal do Presidente e do Vice-Presidente da República, dos Presidentes do Senado Federal e da Câmara dos Deputados, do Presidente e dos Ministros do Supremo Tribunal Federal, dos Ministros de Estado, do Advogado-Geral da União e do Procurador-Geral da República.\n\n§ 3º Os veículos de representação dos Presidentes dos Tribunais Federais, dos Governadores, Prefeitos, Secretários Estaduais e Municipais, dos Presidentes das Assembléias Legislativas, das Câmaras Municipais, dos Presidentes dos Tribunais Estaduais e do Distrito Federal, e do respectivo chefe do Ministério Público e ainda dos Oficiais Generais das Forças Armadas terão placas especiais, de acordo com os modelos estabelecidos pelo CONTRAN.\n\n§ 4º Os aparelhos automotores destinados a puxar ou a arrastar maquinaria de qualquer natureza ou a executar trabalhos de construção ou de pavimentação são sujeitos ao registro na repartição competente, se transitarem em via pública, dispensados o licenciamento e o emplacamento.\n\n[...]\n\n§ 5º O disposto neste artigo não se aplica aos veículos de uso bélico.\n\n§ 6º Os veículos de duas ou três rodas são dispensados da placa dianteira.\n\n[...]\n\n§ 9º As placas que possuírem tecnologia que permita a identificação do veículo ao qual estão atreladas são dispensadas da utilização do lacre previsto no caput, na forma a ser regulamentada pelo Contran.\n\nArt. 116. Os veículos de propriedade da União, dos Estados e do Distrito Federal, devidamente registrados e licenciados, ou aqueles sob posse dos órgãos de segurança pública, somente quando estritamente usados em serviço reservado de caráter policial, poderão usar placas particulares, obedecidos os critérios e os limites estabelecidos pela legislação que regula o uso de veículo oficial.\n\nParágrafo único. As placas a que se refere o caput deste artigo serão concedidas mediante solicitação aos órgãos executivos de trânsito dos Estados e do Distrito Federal e serão vinculadas ao órgão de segurança pública solicitante."
+      },
+      "explicacao": "A **identificação do veículo** tem duas camadas, e a PRF **confere as duas na abordagem**. **Por dentro (art. 114):** os **caracteres gravados no chassi ou no monobloco**, **reproduzidos em outras partes**. Quem **grava** é o **fabricante ou montador**, e o **ano de fabricação não pode ser alterado**. Se for preciso **regravar**, é necessária **prévia autorização da autoridade executiva de trânsito**, **estabelecimento credenciado**, **comprovação de propriedade** e **mesma identificação anterior (inclusive o ano)**. **Por fora (art. 115):** **placas dianteira e traseira**, e a **traseira é lacrada na estrutura**. As placas são **individualizadas**, acompanham o veículo **até a baixa do registro** e **não podem ser reaproveitadas**. **Veículos de duas ou três rodas** são **dispensados da placa dianteira**. Placas com **tecnologia de identificação** podem **dispensar o lacre**, **conforme regulamento**. **Cores:** a placa **verde e amarela** da Bandeira só vale para **Presidente e Vice, presidentes do Senado e da Câmara, presidente e ministros do STF, ministros de Estado, AGU e PGR**. **Governadores, prefeitos e outras autoridades** (§ 3º) usam **placas especiais** do CONTRAN. **Máquinas de obra** são sujeitas a **registro**, mas **dispensadas de licenciamento e emplacamento**. E o **art. 116** autoriza **placas particulares** (comuns) nos **veículos da União, dos Estados e do DF** e dos **órgãos de segurança pública**, **somente quando estritamente usados em serviço reservado de caráter policial**, concedidas pelo **órgão executivo estadual** e **vinculadas ao órgão solicitante**. Se você fizer abordagem com viatura descaracterizada, é isso.",
+      "resumo": [
+        "Identificação interna: caracteres gravados no chassi ou monobloco, reproduzidos em outras partes.",
+        "Gravação pelo fabricante ou montador; ano de fabricação não pode ser alterado.",
+        "Regravação: prévia autorização da autoridade executiva de trânsito, estabelecimento credenciado, prova de propriedade, mesma identificação.",
+        "Identificação externa: placas dianteira e traseira; a traseira é lacrada.",
+        "Placas: individualizadas, acompanham o veículo até a baixa, sem reaproveitamento. Duas ou três rodas: sem placa dianteira.",
+        "Placa verde e amarela: apenas representação pessoal de Presidente, Vice, presidentes do Senado e da Câmara, presidente e ministros do STF, ministros de Estado, AGU e PGR.",
+        "Governadores, prefeitos, secretários e outros: placas especiais do CONTRAN.",
+        "Veículos oficiais e de segurança pública: placa particular só em serviço reservado de caráter policial."
+      ],
+      "macete": "Chassi: o ANO nunca muda. Placa traseira: LACRADA. Placa verde-amarela: só o ALTO ESCALÃO FEDERAL listado. Placa fria na viatura: só serviço RESERVADO policial.",
+      "pegadinhas": [
+        "Dizer que o ano de fabricação pode ser regravado junto com o chassi.",
+        "Dizer que a regravação dispensa autorização prévia, se feita por oficina credenciada.",
+        "Dizer que a placa dianteira também é lacrada (o CTB fala em lacrar a traseira).",
+        "Estender a placa verde e amarela a governadores, prefeitos e secretários (eles usam placas especiais).",
+        "Exigir placa dianteira de motocicletas e triciclos.",
+        "Dizer que a placa pode ser reaproveitada em outro veículo após a baixa."
+      ],
+      "questoes": [
+        {
+          "id": "a8-p08",
+          "tipo": "me",
+          "fonte": {
+            "origem": "prova",
+            "texto": "Detran-AM 2022 · IBFC",
+            "conferido": true
+          },
+          "enunciado": "A identificação do veículo é obrigatória e guarda particularidades e informações que dependem de características construtivas, bem como do uso ao qual se destina o veículo. Sobre o assunto, analise as afirmativas abaixo:\nI. O veículo será identificado obrigatoriamente por caracteres gravados no chassi ou no monobloco.\nII. A gravação será realizada pelo fabricante ou montador.\nIII. As regravações, quando necessárias, dependerão de prévia autorização da autoridade executiva de trânsito.\nIV. Apenas o proprietário poderá fazer modificações da identificação de seu veículo.\nEstão corretas as afirmativas:",
+          "opcoes": [
+            "I e II apenas.",
+            "III apenas.",
+            "I, II e III apenas.",
+            "I e III apenas."
+          ],
+          "gabarito": "C",
+          "comentario": "I, II e III reproduzem o art. 114. O item IV está errado: o § 3º diz que nenhum proprietário poderá, sem prévia permissão da autoridade executiva de trânsito, modificar a identificação do veículo.",
+          "dispositivo": "CTB, art. 114"
+        },
+        {
+          "id": "a8-q46",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "A gravação dos caracteres de identificação no chassi ou monobloco será realizada pelo fabricante ou montador, e o ano de fabricação não poderá ser alterado.",
+          "gabarito": "C",
+          "comentario": "Certo. A gravação dos caracteres de identificação no chassi ou monobloco é feita pelo fabricante ou montador, de modo a identificar o veículo, o fabricante e as características, além do ano de fabricação, que não pode ser alterado (art. 114, § 1º). O ponto cobrado é que o ano de fabricação não pode ser alterado, nem mesmo na regravação (§ 2º).",
+          "dispositivo": "CTB, art. 114, § 1º"
+        },
+        {
+          "id": "a8-q47",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "As regravações dos caracteres de identificação dependerão de prévia autorização da autoridade executiva de trânsito, serão processadas por estabelecimento credenciado, mediante comprovação de propriedade, mantida a mesma identificação anterior, inclusive o ano de fabricação.",
+          "gabarito": "C",
+          "comentario": "Certo. A regravação dos caracteres de identificação só pode ser feita com prévia autorização da autoridade executiva de trânsito, por estabelecimento por ela credenciado, com prova de propriedade, mantida a mesma identificação anterior, inclusive o ano de fabricação (art. 114, § 2º). O proprietário também não pode modificar a identificação do veículo sem prévia permissão da autoridade (§ 3º).",
+          "dispositivo": "CTB, art. 114, § 2º"
+        },
+        {
+          "id": "a8-q48",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "O veículo será identificado externamente por placas dianteira e traseira, sendo a dianteira lacrada em sua estrutura.",
+          "gabarito": "E",
+          "comentario": "O art. 115 diz que a placa traseira é a que será lacrada em sua estrutura.",
+          "dispositivo": "CTB, art. 115, caput"
+        },
+        {
+          "id": "a8-q49",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Os caracteres das placas serão individualizados para cada veículo e o acompanharão até a baixa do registro, sendo vedado seu reaproveitamento.",
+          "gabarito": "C",
+          "comentario": "Certo. Os caracteres das placas são individualizados para cada veículo e o acompanham até a baixa do registro, sendo vedado o reaproveitamento (art. 115, § 1º). A placa não passa de um veículo para outro: cada combinação de caracteres pertence a um só veículo.",
+          "dispositivo": "CTB, art. 115, § 1º"
+        },
+        {
+          "id": "a8-q50",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "As placas com as cores verde e amarela da Bandeira Nacional poderão ser usadas pelos veículos de representação de Governadores e Prefeitos.",
+          "gabarito": "E",
+          "comentario": "O § 2º do art. 115 restringe essas placas aos veículos de representação pessoal de autoridades federais listadas. Governadores e Prefeitos usam placas especiais (§ 3º).",
+          "dispositivo": "CTB, art. 115, §§ 2º e 3º"
+        },
+        {
+          "id": "a8-q51",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Os veículos de duas ou três rodas são dispensados da placa dianteira.",
+          "gabarito": "C",
+          "comentario": "Certo. Os veículos de duas ou três rodas são dispensados da placa dianteira (art. 115, § 6º). O caput exige placas dianteira e traseira, esta lacrada na estrutura do veículo. Os veículos de duas ou três rodas usam apenas a placa traseira.",
+          "dispositivo": "CTB, art. 115, § 6º"
+        },
+        {
+          "id": "a8-q52",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Os veículos de propriedade da União, dos Estados e do DF, ou aqueles sob posse dos órgãos de segurança pública, somente quando estritamente usados em serviço reservado de caráter policial, poderão usar placas particulares.",
+          "gabarito": "C",
+          "comentario": "Certo. Os veículos da União, dos Estados e do DF, devidamente registrados e licenciados, ou os que estejam sob posse dos órgãos de segurança pública, só podem usar placas particulares quando estritamente usados em serviço reservado de caráter policial, nos critérios da legislação do veículo oficial (art. 116, caput). As placas são concedidas por solicitação aos órgãos executivos de trânsito dos Estados e do DF e vinculadas ao órgão de segurança pública solicitante (parágrafo único).",
+          "dispositivo": "CTB, art. 116"
+        },
+        {
+          "id": "a8-q53",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "As placas particulares de veículos usados em serviço reservado de caráter policial serão concedidas pelo órgão executivo de trânsito da União e vinculadas ao órgão de segurança pública solicitante.",
+          "gabarito": "E",
+          "comentario": "O parágrafo único do art. 116 prevê a concessão por solicitação aos órgãos executivos de trânsito dos Estados e do DF.",
+          "dispositivo": "CTB, art. 116, parágrafo único"
+        },
+        {
+          "id": "a8-p10",
+          "tipo": "me",
+          "fonte": {
+            "origem": "prova",
+            "texto": "Detran-AM 2022 · IBFC",
+            "conferido": true
+          },
+          "enunciado": "O Código de Trânsito considera alterações de cor de veículos aquelas realizadas por meio de pintura ou adesivamento em área superior a determinada porcentagem do veículo, excluídas as áreas envidraçadas. A este respeito, assinale a alternativa correta.",
+          "opcoes": [
+            "É considerada alteração de cor aquela realizada em área superior a 30%.",
+            "É considerada alteração de cor aquela realizada a partir de 75%.",
+            "É considerada alteração de cor aquela realizada em área superior a 50%.",
+            "É considerada alteração de cor aquela realizada em área superior a 25%."
+          ],
+          "gabarito": "C",
+          "comentario": "Passo a passo: considera-se alteração de cor a feita por pintura ou adesivamento em área superior a 50% do veículo, excluídas as áreas envidraçadas (Res. Contran 916/2022, art. 14). Por isso a resposta é a C. Os números 30%, 75% e 25% das outras alternativas não existem na norma. Quando não dá para distinguir uma cor predominante, a cor registrada é \"fantasia\". Pegadinha da banca: confundir com outros percentuais do assunto, como a transmitância mínima de 70% dos vidros.",
+          "dispositivo": "Res. CONTRAN 916/2022, art. 14"
+        },
+        {
+          "id": "a8-q62",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "inedita",
+            "texto": "Inédita · Prova X"
+          },
+          "enunciado": "Os tratores e demais aparelhos automotores destinados a puxar ou a arrastar maquinaria agrícola ou a executar trabalhos agrícolas, desde que facultados a transitar em via pública, são sujeitos ao registro único, sem ônus, em cadastro específico do Ministério da Agricultura e Pecuária, acessível aos componentes do Sistema Nacional de Trânsito.",
+          "gabarito": "C",
+          "comentario": "Passo a passo: o art. 115, § 4º-A, diz que os tratores e demais aparelhos automotores que puxam ou arrastam maquinaria agrícola ou executam trabalhos agrícolas, quando facultados a transitar em via pública, ficam sujeitos ao registro único, sem ônus, em cadastro específico do Ministério da Agricultura e Pecuária, acessível aos componentes do SNT. Item CERTO. Já os aparelhos de construção e pavimentação (§ 4º) têm registro na repartição competente, com dispensa de licenciamento e emplacamento.",
+          "dispositivo": "CTB, art. 115, § 4º-A"
+        },
+        {
+          "id": "a8-p22",
+          "tipo": "ce",
+          "fonte": {
+            "origem": "prova",
+            "texto": "CBM/DF 2011 · Cespe",
+            "conferido": true
+          },
+          "enunciado": "Não viola a legislação de trânsito o fato de a placa dianteira de um veículo do Corpo de Bombeiros Militar não estar lacrada em sua estrutura.",
+          "gabarito": "C",
+          "comentario": "Passo a passo: o art. 115 diz que o veículo será identificado externamente por placas dianteira e traseira, sendo ESTA (a traseira) lacrada em sua estrutura. Só a placa traseira é lacrada, então a dianteira sem lacre não viola a lei. CERTO. Detalhe: as placas com tecnologia que identifique o veículo dispensam o lacre, nos termos do CONTRAN.",
+          "dispositivo": "CTB, art. 115"
+        },
+        {
+          "id": "a8-p23",
+          "tipo": "me",
+          "fonte": {
+            "origem": "prova",
+            "texto": "Pref. de Olinda 2011 · IAUPE",
+            "conferido": true
+          },
+          "enunciado": "Assinale a alternativa CORRETA referente à identificação do veículo.",
+          "opcoes": [
+            "O veículo de representação do Procurador-Geral da República terá placa especial.",
+            "Os caracteres das placas serão individualizados para cada veículo e o acompanharão até a baixa do registro, sendo permitido seu reaproveitamento.",
+            "Os veículos de duas ou três rodas são dispensados da placa dianteira.",
+            "O veículo de representação pessoal do Presidente da República terá placa oficial na cor branca.",
+            "O proprietário do veículo poderá fazer modificações na identificação de seu veículo, sem prévia permissão da autoridade competente."
+          ],
+          "gabarito": "C",
+          "comentario": "Passo a passo: o art. 115, § 6º, dispensa da placa dianteira os veículos de duas ou três rodas (alternativa C). A A erra: o veículo do Procurador-Geral da República usa placa nas cores verde e amarela da Bandeira Nacional, e não placa \"especial\" (art. 115, § 2º). A B erra: o reaproveitamento dos caracteres é VEDADO (§ 1º). A D erra: a placa do Presidente da República é verde e amarela, e não branca. A E erra: modificar a identificação depende de prévia permissão da autoridade executiva de trânsito.",
+          "dispositivo": "CTB, art. 115, § 6º"
+        }
+      ]
+    }
+  ]
+}
