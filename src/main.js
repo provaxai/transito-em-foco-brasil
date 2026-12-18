@@ -49,7 +49,7 @@ app.innerHTML = `
     <div class="topo-acoes">
       <span id="estado-rede" class="rede" hidden>offline</span>
       <a id="conta-topo" class="tema" href="#/conta" aria-label="Sua conta" title="Sua conta"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4 3.6-7 8-7s8 3 8 7"/></svg></a>
-      <a id="busca-topo" class="tema" href="#/busca" aria-label="Buscar no texto da lei e nas explicações" title="Buscar no texto da lei"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg></a>
+      <a id="busca-topo" class="tema tema-busca" href="#/busca" aria-label="Buscar no texto da lei e nas explicações" title="Buscar no texto da lei"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg><span class="topo-busca-texto">Buscar</span></a>
       <button id="fonte-botao" class="tema tema-letra" type="button" aria-haspopup="true"><span aria-hidden="true">A<small>A</small></span></button>
       <button id="tema" class="tema" type="button"></button>
     </div>

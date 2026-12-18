@@ -2404,6 +2404,116 @@ main:has(.ini-faixa) > .destaque p { font-size: 0.8rem; }
   .ini-curso .painel-dia { grid-template-columns: auto minmax(0, 1fr) auto; }
   .ini-curso .pd-pontos { display: none; }
 }
+/* Etapa 1 · revisão Linear / Raycast / Notion / Khan Academy / Brilliant */
+.topo-busca-texto { display: none; }
+.at-cab-texto, .ir-titulo { display: flex; flex-direction: column; gap: 0.12rem; min-width: 0; }
+.at-cab-texto small, .ir-titulo small {
+  color: var(--suave); font-size: 0.62rem; font-weight: 750; line-height: 1.2;
+  letter-spacing: 0.11em; text-transform: uppercase;
+}
+.at-cab-texto strong { color: var(--texto); font-size: 1rem; line-height: 1.3; }
+.ir-topo { align-items: center; }
+.ir-topo .ir-titulo h2 { margin: 0; }
+.ini-meio > .ini-atividade, .ini-meio > .ini-rotina { height: 100%; }
+.ini-rotina { display: flex; flex-direction: column; }
+.ini-rotina .ir-corpo { flex: 1; }
+.ini-rotina .ir-plano { margin-top: auto; }
+
+/* A próxima atividade mostra o ciclo completo, não apenas um link para a aula. */
+.at-passos {
+  position: relative; grid-column: 1 / -1; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr));
+  list-style: none; margin: 0.8rem 0 0; padding: 0;
+}
+.at-passos::before {
+  content: ""; position: absolute; top: 11px; left: 16.66%; right: 16.66%; height: 1px;
+  background: var(--borda);
+}
+.at-passos li {
+  position: relative; z-index: 1; display: flex; flex-direction: column; align-items: center; gap: 0.3rem;
+  margin: 0; color: var(--suave); font-size: 0.68rem; font-weight: 600; line-height: 1.2; text-align: center;
+}
+.at-passos b {
+  display: grid; place-items: center; width: 23px; height: 23px; border: 1px solid var(--borda);
+  border-radius: 50%; background: var(--papel); color: var(--suave); font-size: 0.67rem; font-weight: 750;
+  font-variant-numeric: tabular-nums;
+}
+.at-passos li.atual { color: var(--texto); font-weight: 700; }
+.at-passos li.atual b { border-color: var(--azul); background: var(--azul); color: #fff; box-shadow: 0 0 0 3px var(--papel); }
+
+/* Números alinhados e comparáveis; os rótulos agora dizem exatamente o que medem. */
+.ini-num.card { justify-content: flex-start; text-align: left; }
+.ini-num .in-txt { width: 100%; }
+.ini-num strong { font-variant-numeric: tabular-nums; }
+
+/* Percentual e ação deixam os dois cartões de progresso autoexplicativos. */
+.pr-selo { align-items: center; }
+.pr-porcentagem {
+  margin-left: auto; padding: 0.12rem 0.42rem; border: 1px solid var(--borda); border-radius: 6px;
+  background: var(--fundo); color: var(--azul-medio); font-size: 0.69rem; font-weight: 750;
+  font-variant-numeric: tabular-nums; letter-spacing: 0;
+}
+.pr-selo .pr-prazo { flex-basis: 100%; margin-top: 0.05rem; font-size: 0.7rem; }
+.preparo-grade .mini { display: flex; align-items: center; justify-content: space-between; gap: 0.5rem; width: 100%; line-height: 1.35; }
+.pr-link { flex: none; color: var(--azul-medio); font-size: 0.7rem; font-weight: 700; white-space: nowrap; }
+.preparo:hover .pr-link { text-decoration: underline; text-underline-offset: 3px; }
+
+/* Ferramentas em um único espaço de trabalho: divisões internas, não sete cartões soltos. */
+.ferramentas-secao { margin: 1.5rem 0 1rem; }
+.ferramentas-secao .secao-topo { margin-bottom: 0.7rem; }
+.ferramentas-secao .secao-topo .secao { margin: 0; }
+.ferramentas-secao .ini-ferr {
+  gap: 1px; margin: 0; overflow: hidden; background: var(--borda-inicio);
+  border: 1px solid var(--borda-inicio); border-radius: 13px;
+}
+.ferramentas-secao .ini-ferr .ferramenta {
+  min-height: 88px; padding: 1rem 0.9rem; background: var(--papel); border: 0; border-radius: 0;
+  transition: background-color 0.16s ease;
+}
+.ferramentas-secao .ini-ferr .ferramenta:hover { background: color-mix(in srgb, var(--azul-medio) 4%, var(--papel)); }
+.ferramentas-secao .ini-ferr .ferramenta .ico { background: var(--azul-claro); }
+.ferramentas-secao .ini-ferr .ferramenta:hover .ico { background: var(--azul); color: #f0c757; }
+
+:root[data-tema="dark"] .pr-porcentagem { background: #0f1b31; color: #a9c3f5; }
+:root[data-tema="dark"] .pr-link { color: #8db4ff; }
+:root[data-tema="dark"] .at-passos li.atual b { border-color: #31578f; background: #203c69; color: #f3ca61; }
+:root[data-tema="dark"] .ferramentas-secao .ini-ferr .ferramenta .ico { background: #1a2a4a; color: #a9c3f5; }
+:root[data-tema="dark"] .ferramentas-secao .ini-ferr .ferramenta:hover .ico { background: #284f93; color: #f3ca61; }
+
+@media (min-width: 760px) {
+  .ferramentas-secao .ini-ferr { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+  .ferramentas-secao .ferramenta:last-child:nth-child(4n + 3) { grid-column: span 2; }
+  .ferramentas-secao .ferramenta:last-child:nth-child(4n + 2) { grid-column: span 3; }
+  .ini-faixa {
+    display: grid; grid-template-columns: minmax(0, 1fr) auto; column-gap: 2rem;
+    min-height: 180px; padding: 1.35rem 1.6rem;
+  }
+  .ini-faixa .if-kicker, .ini-faixa h2, .ini-faixa .inicio-data, .ini-faixa .if-frase { grid-column: 1; }
+  .ini-faixa .if-frase { max-width: 46rem; margin-bottom: 0; }
+  .ini-faixa .if-botao { grid-column: 2; grid-row: 1 / 5; align-self: center; margin: 0; white-space: nowrap; }
+  .ini-atividade { grid-template-columns: 8.5rem minmax(0, 1fr); }
+}
+@media (min-width: 960px) {
+  .tema-busca { display: flex; width: auto; gap: 0.5rem; padding: 0 0.8rem; }
+  .topo-busca-texto { display: inline; font-size: 0.78rem; font-weight: 650; }
+}
+@media (max-width: 759px) {
+  .ferramentas-secao .ferramenta:last-child:nth-child(odd) { grid-column: 1 / -1; }
+  .at-cab { align-items: flex-start; }
+  .at-cab-texto strong { font-size: 0.94rem; }
+  .at-passos { margin-top: 0.7rem; }
+  .preparo-grade .mini { align-items: flex-start; flex-direction: column; gap: 0.2rem; }
+  .pr-selo .pr-prazo { flex-basis: auto; }
+  .ferramentas-secao { margin-top: 1.25rem; }
+  .ferramentas-secao .ini-ferr .ferramenta { min-height: 88px; padding: 0.85rem 0.65rem; column-gap: 0.6rem; }
+  .ferramentas-secao .ini-ferr .ferramenta .ico { width: 31px; height: 31px; }
+}
+@media (max-width: 430px) {
+  .at-cab-texto small, .ir-titulo small { font-size: 0.58rem; }
+  .at-passos li { font-size: 0.65rem; }
+  .pr-porcentagem { font-size: 0.65rem; }
+  .ferramentas-secao .secao-nota { max-width: 9rem; text-align: right; }
+}
 @media (prefers-reduced-motion: reduce) {
-  .ini-faixa .if-botao, .ini-curso .card-materia, .ini-curso .painel-dia, .materia-acao { transition: none; }
+  .ini-faixa .if-botao, .ini-curso .card-materia, .ini-curso .painel-dia, .materia-acao,
+  .ferramentas-secao .ini-ferr .ferramenta { transition: none; }
 }

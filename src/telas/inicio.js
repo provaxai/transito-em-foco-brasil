@@ -53,15 +53,21 @@ function proximaAtividade(materia, indice, p) {
 /** Quadro "Sua próxima atividade": onde o aluno está e quanto falta do bloco. */
 function cartaoAtividade(a) {
   if (!a) return ''
+  const etapa = !a.feitas ? 1 : a.feitas < a.total ? 2 : 3
   return `<a class="card card-link ini-atividade" href="${a.href}">
     <img class="at-fig" src="/img/proxima-sinalizacao.webp" alt="" width="720" height="405" />
-    <span class="at-cab"><span>Sua próxima atividade</span><span class="at-acao">Abrir bloco <span aria-hidden="true">→</span></span></span>
+    <span class="at-cab"><span class="at-cab-texto"><small>Roteiro de estudo</small><strong>Sua próxima atividade</strong></span><span class="at-acao">Abrir bloco <span aria-hidden="true">→</span></span></span>
     <span class="at-txt">
       <span class="at-selo">${a.feitas && a.rotulo === 'Comece por aqui' ? 'Continue estudando' : a.rotulo}</span>
       <strong>Aula ${a.numeroAula} · Bloco ${a.n} de ${a.blocos}</strong>
       <span class="at-titulo">${esc(a.titulo)}</span>
     </span>
     <span class="at-prog">${barra(a.feitas, a.total, 'Questões do bloco')}<small>${a.feitas} de ${a.total} questões</small></span>
+    <ol class="at-passos" aria-label="Sequência de aprendizagem">
+      <li ${etapa === 1 ? 'class="atual" aria-current="step"' : ''}><b>1</b><span>Estudar</span></li>
+      <li ${etapa === 2 ? 'class="atual" aria-current="step"' : ''}><b>2</b><span>Praticar</span></li>
+      <li ${etapa === 3 ? 'class="atual" aria-current="step"' : ''}><b>3</b><span>Revisar</span></li>
+    </ol>
   </a>`
 }
 
@@ -93,7 +99,8 @@ const ferramenta = (href, icone, titulo, texto) =>
 /** As ferramentas em quadros pequenos, na ordem do método (ouvir, estudar, treinar, revisar) e o TAF. Simulado e revisão de erros ficam só no menu. */
 function quadrosDeFerramentas({ nEpisodios, cartoesHoje }) {
   const noCaderno = totalNoCaderno()
-  return `<h2 class="secao">Ferramentas</h2>
+  return `<section class="ferramentas-secao" aria-labelledby="t-ferramentas">
+    <div class="secao-topo"><h2 class="secao" id="t-ferramentas">Ferramentas</h2><span class="secao-nota">Consulta, prática e revisão</span></div>
     <div class="ini-ferr">${[
       nEpisodios ? ferramenta('#/podcast', 'podcast', 'Podcast', `${nEpisodios} episódios`) : '',
       ferramenta('#/radar/legislacao-transito', 'radar', 'Radar da prova', 'O que mais cai'),
@@ -102,7 +109,8 @@ function quadrosDeFerramentas({ nEpisodios, cartoesHoje }) {
       ferramenta('#/cartoes', 'cartoes', 'Flashcards', cartoesHoje ? `${cartoesHoje} para rever` : 'Números e prazos'),
       ferramenta('#/caderno', 'caderno', 'Meu caderno', noCaderno ? `${noCaderno} ${noCaderno === 1 ? 'item' : 'itens'}` : 'Guardadas e anotações'),
       ferramenta('#/taf', 'taf', 'Treino do TAF', COBRANCA && !temAcesso() ? 'Grátis para testar' : 'Prova física'),
-    ].join('')}</div>`
+    ].join('')}</div>
+  </section>`
 }
 
 /** As três tarefas do dia: estudar, treinar e revisar. */
@@ -119,7 +127,7 @@ function rotinaDeHoje({ p, situacao, erros, href }) {
   ]
   const n = tarefas.filter((t) => t.ok).length
   return `<section class="card ini-rotina" aria-labelledby="t-rotina">
-    <div class="ir-topo"><h2 id="t-rotina">Sua rotina de hoje</h2><span class="ir-cont" role="img" aria-label="${n} de 3 tarefas feitas">${n} de 3</span></div>
+    <div class="ir-topo"><div class="ir-titulo"><small>Plano diário</small><h2 id="t-rotina">Sua rotina de hoje</h2></div><span class="ir-cont" role="img" aria-label="${n} de 3 tarefas feitas">${n} de 3</span></div>
     <div class="ir-corpo">
     <ul>${tarefas.map((t) => `<li><a href="${t.href}" class="${t.ok ? 'feita' : ''}"><i aria-hidden="true">${t.ok ? '✓' : ''}</i><span>${t.nome}<span class="so-leitor">${t.ok ? ', feito' : ''}</span></span><small>${t.dica}</small></a></li>`).join('')}</ul>
     </div>
@@ -134,18 +142,18 @@ function cartoesDePreparo(preparo, meta, diasProva) {
     <div class="secao-topo"><h2 class="secao" id="t-preparo">Seu progresso</h2><span class="secao-nota">Blocos e próxima meta</span></div>
     <div class="preparo-grade">
     <a class="card card-link preparo" href="#/estatisticas">
-      <p class="pr-selo">Seu preparo${prazo}</p>
+      <p class="pr-selo"><span>Seu preparo</span><span class="pr-porcentagem">${pct(preparo.treinados, preparo.total)}%</span>${prazo}</p>
       <p class="pr-num">${preparo.treinados} <small>de ${preparo.total} blocos treinados</small></p>
       ${barra(preparo.treinados, preparo.total, 'Blocos treinados')}
-      <p class="mini">Um bloco conta com ${POR_BLOCO} questões feitas.</p>
+      <p class="mini"><span>Um bloco conta com ${POR_BLOCO} questões feitas.</span><span class="pr-link">Ver estatísticas <span aria-hidden="true">→</span></span></p>
     </a>
     ${
       meta
         ? `<a class="card card-link preparo" href="${meta.href}">
-      <p class="pr-selo">Próxima meta</p>
+      <p class="pr-selo"><span>Próxima meta</span><span class="pr-porcentagem">${pct(meta.feito, meta.total)}%</span></p>
       <p class="pr-meta">${meta.titulo}</p>
       ${barra(meta.feito, meta.total, 'Andamento da meta')}
-      <p class="mini">${meta.feito} de ${meta.total}</p>
+      <p class="mini"><span>${meta.feito} de ${meta.total}</span><span class="pr-link">Abrir meta <span aria-hidden="true">→</span></span></p>
     </a>`
         : ''
     }
@@ -240,8 +248,8 @@ export async function telaInicio(raiz) {
       ${atividade ? `<a class="if-botao" href="${atividade.href}">${atividade.botao} <span aria-hidden="true">→</span></a>` : ''}
     </section>
     <div class="ini-numeros">
-      ${numero('feitas', '#/estatisticas', milhar(feitas), 'respondidas')}
-      ${numero('acerto', '#/estatisticas', preparo.respondidas >= 10 ? preparo.acerto + '%' : '—', 'de acerto')}
+      ${numero('feitas', '#/estatisticas', milhar(feitas), 'questões respondidas')}
+      ${numero('acerto', '#/estatisticas', preparo.respondidas >= 10 ? preparo.acerto + '%' : '—', 'taxa de acerto')}
       ${numero('revisoes', '#/revisao', erros, erros === 1 ? 'revisão pendente' : 'revisões pendentes')}
       ${numero('seguidos', '#/estatisticas', seq, seq === 1 ? 'dia seguido' : 'dias seguidos')}
     </div>

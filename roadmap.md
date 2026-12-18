@@ -3,6 +3,7 @@
 - [x] Importar o repositório original e registrar a comparação inicial.
 - [x] Etapa 1: refinar o painel de disciplinas e verificar desktop, tablet e celular.
 - [x] Preparar a comparação antes/depois e o relatório da etapa 1.
+- [ ] Refinar novamente o painel com referências de Linear, Raycast, Notion, Khan Academy e Brilliant.
 - [ ] Aguardar aprovação explícita da etapa 1.
 - [ ] Etapa 2: refinar a página interna da disciplina somente após aprovação.
 
