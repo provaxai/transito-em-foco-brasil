@@ -2237,6 +2237,10 @@ body:has(.ini-faixa) { background: var(--fundo-inicio); }
 .abas a .aba-texto { width: auto; font-size: 12px; line-height: 1; text-align: center; }
 
 /* Cabeçalho do painel */
+.ini-faixa .if-video { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: 72% 61%; opacity: 0; pointer-events: none; }
+.ini-faixa .if-video.tocando { opacity: 0.6; }
+.ini-faixa > :not(.if-video) { position: relative; z-index: 1; }
+.ini-faixa:has(.if-video)::after { content: ""; position: absolute; inset: 0; pointer-events: none; background: linear-gradient(90deg, var(--azul) 0%, transparent 100%); }
 .ini-faixa {
   min-height: 202px; justify-content: center; margin-bottom: 1rem; padding: 1.55rem 1.8rem;
   border: 1px solid rgba(255, 255, 255, 0.08); border-radius: 15px;

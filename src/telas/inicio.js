@@ -241,6 +241,7 @@ export async function telaInicio(raiz) {
     `<a class="card card-link ini-num ${icone}" href="${rota}"><span class="in-ico" aria-hidden="true"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">${ICONES_NUMERO[icone]}</svg></span><span class="in-txt"><strong>${valor}</strong><small>${texto}</small></span></a>`
   raiz.innerHTML = `
     <section class="ini-faixa">
+      ${window.matchMedia('(prefers-reduced-motion: reduce)').matches || navigator.connection?.saveData ? '' : '<video class="if-video" autoplay muted loop playsinline preload="metadata" poster="/img/faixa-rodovia.webp" aria-hidden="true" tabindex="-1"><source src="/__l5e/assets-v1/3721891d-51b2-4b78-b730-1b98fe5711e5/provax-rodovia-loop.mp4" type="video/mp4" /></video>'}
       <p class="if-kicker"><span aria-hidden="true"></span>Seu painel de preparação</p>
       <p class="inicio-data">${dataDeHoje()}</p>
       <h2>${saudacao()} Vamos estudar?</h2>
@@ -271,6 +272,13 @@ export async function telaInicio(raiz) {
       <h3>Salve seu progresso</h3>
       <p class="suave">Crie uma conta grátis e estude em qualquer aparelho, sem perder suas respostas, flashcards e simulados.</p>
     </a>`}`
+  const video = raiz.querySelector('.if-video')
+  if (video) {
+    video.muted = true
+    video.addEventListener('playing', () => video.classList.add('tocando'))
+    video.addEventListener('error', () => video.classList.remove('tocando'))
+    video.play()?.catch(() => video.classList.remove('tocando'))
+  }
 }
 
 const normaliza = (t) => String(t || '').toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g, '')

@@ -5,6 +5,7 @@
   "type": "module",
   "scripts": {
     "dev": "vite --port 5174",
+    "build:dev": "vite build --mode development",
     "build": "node scripts/validar-conteudo.mjs && vite build && node scripts/proteger-conteudo.mjs",
     "preview": "vite preview --port 4174",
     "icones": "node scripts/gerar-icones.mjs",
